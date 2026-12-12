@@ -39,6 +39,19 @@ factGroups:
         - ", "
         - - Skeleton (Race)
           - /skeleton-race
+      - - Faction
+        - - Tech Hunters
+          - /tech-hunters
+        - "; "
+        - - Anti-Slavers
+          - /anti-slavers
+        - " for spawns in "
+        - - Spring
+          - /spring
+        - " and "
+        - - The Free City
+          - /the-free-city
+        - cite: "1"
       - - Gender
         - 45% female chance
   - heading: Items
@@ -312,3 +325,7 @@ Stats randomize by 5
 
 _The Statistics here are taken from [FCS](/forgotten-construction-set).  
 Skills will be multiplied by the racial multiplier. Players should also be aware that non-player characters also level up while fighting._
+
+## References
+
+<ol class="references"><li id="cite_note-1"><span class="mw-cite-backlink"><a href="#cite_ref-1">↑</a></span> <span class="reference-text">From the squads that place this character in the game data of vanilla Kenshi 1.0.68. Waystation bars were saved as Tech Hunters in the checked saves from the original game. The Anti-Slavers spawns in Spring and The Free City (a world-state version of Free Settlement) come from the data and did not occur in those saves. Script, record IDs and save check: <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://github.com/teppuM/kenshi-test-data/tree/f4857c2/character-factions">kenshi-test-data</a>. Retrieved December 1, 2026.</span></li></ol>

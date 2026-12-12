@@ -1,4 +1,4 @@
 ---
 const {parts,href}=Astro.props;
 ---
-{parts.map(part => Array.isArray(part) ? <a href={href(part[1])}>{part[0]}</a> : typeof part === 'string' ? part : part.list ? <ul>{part.list.map(items=><li><Astro.self parts={items} {href}/></li>)}</ul> : part.strong ? <strong>{part.href ? <a href={href(part.href)}>{part.text}</a> : part.text}</strong> : part.strike ? <s>{part.href ? <a href={href(part.href)}>{part.text}</a> : part.text}</s> : <br/>)}
+{parts.map(part => Array.isArray(part) ? <a href={href(part[1])}>{part[0]}</a> : typeof part === 'string' ? part : part.list ? <ul>{part.list.map(items=><li><Astro.self parts={items} {href}/></li>)}</ul> : part.cite ? <sup id={'cite_ref-'+part.cite} class="reference" tabindex="-1"><a href={'#cite_note-'+part.cite}><span class="cite-bracket">[</span>{part.cite}<span class="cite-bracket">]</span></a></sup> : part.strong ? <strong>{part.href ? <a href={href(part.href)}>{part.text}</a> : part.text}</strong> : part.strike ? <s>{part.href ? <a href={href(part.href)}>{part.text}</a> : part.text}</s> : <br/>)}
