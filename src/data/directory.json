@@ -89,6 +89,10 @@
               "href": "/category/modding-guide"
             },
             {
+              "label": "MeitouClient",
+              "href": "/meitouclient"
+            },
+            {
               "label": "Removed content",
               "href": "/category/removed-content"
             }
@@ -891,6 +895,49 @@
             {
               "label": "Wildlife",
               "href": "/wildlife"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "MeitouClient",
+      "groups": [
+        {
+          "title": "Engine & Play",
+          "links": [
+            {
+              "label": "Overview",
+              "href": "/meitouclient"
+            },
+            {
+              "label": "Multiplayer and Clans",
+              "href": "/meitouclient/multiplayer"
+            },
+            {
+              "label": "Obsolete Workshop mods",
+              "href": "/meitouclient/obsolete-mods"
+            }
+          ]
+        },
+        {
+          "title": "Modding",
+          "links": [
+            {
+              "label": "Community mods",
+              "href": "/modding/meitou"
+            },
+            {
+              "label": "Code mod hooks",
+              "href": "/modding/meitou/code-mod-hooks"
+            },
+            {
+              "label": "Porting RE_Kenshi mods",
+              "href": "/modding/meitou/porting-re-kenshi-mods"
+            },
+            {
+              "label": "Make a saddle pack",
+              "href": "/modding/meitou/make-a-saddle-pack"
             }
           ]
         }

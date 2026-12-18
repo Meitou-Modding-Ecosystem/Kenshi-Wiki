@@ -9,7 +9,7 @@ const { kind, outline, href } = Astro.props;
     <a href="/" class="masthead" aria-label="Kenshi Wiki main page"><img src="/kenshi-logo.png" width="135" height="135" alt="Kenshi Wiki"/></a>
     <nav class="rail-navigation" aria-labelledby="primary-title"><h2 id="primary-title">Navigation</h2>
       <div class="shortcuts"><a href="/" aria-label="Main page" title="Main page" aria-current={kind==='home'?'page':undefined}><Icon name="home"/></a><a href={href('/random')} aria-label="Random page" title="Random page"><Icon name="dice"/></a></div>
-      <div class="primary-links">{['Gameplay','Guides','Modding'].map(t=><a href={href('/'+t.toLowerCase())}>{t}</a>)}</div>
+      <div class="primary-links">{['Gameplay','Guides','Modding','MeitouClient'].map(t=><a href={href('/'+t.toLowerCase())}>{t}</a>)}</div>
     </nav>
     {outline.length>0 && <nav class="page-outline" aria-label="On this page"><details id="article-outline" open><summary>On this page</summary>
       <Outline sections={outline}/></details></nav>}
