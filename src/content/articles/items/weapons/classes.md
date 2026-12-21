@@ -59,4 +59,4 @@ Weapon quality is determined by the manufacturer. Shown below are the manufactur
 -   [Cross](/cross): There was at some point in history a legendary master smith, of whom nothing is known except his (...her?) name from the blade inscriptions: "Cross".  The blades never rust or need sharpening, and are said to be unbreakable.  There are only a handful in existence.
     -   \[Meitou\]
 -   [Homemade](/homemade), the playermade weapons.
-    -   All models included, except for [Meitou](/meitou) and [Edge Type 3](/edgewalkers).
+    -   All models included, except for [Meitou](/meitou-weapons) and [Edge Type 3](/edgewalkers).

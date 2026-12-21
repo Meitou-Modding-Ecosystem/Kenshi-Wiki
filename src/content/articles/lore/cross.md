@@ -14,7 +14,7 @@ layout: lore
 
 ## Overview
 
-They are the only person known to create weapons of [Meitou](/meitou) quality. There is not much else known about this person. There only seems to be one or two of each weapon made by Cross that have been found by modern (or still-living ancient) people. Weapons of this quality are the strongest of their kind.
+They are the only person known to create weapons of [Meitou](/meitou-weapons) quality. There is not much else known about this person. There only seems to be one or two of each weapon made by Cross that have been found by modern (or still-living ancient) people. Weapons of this quality are the strongest of their kind.
 
 ## Mods
 

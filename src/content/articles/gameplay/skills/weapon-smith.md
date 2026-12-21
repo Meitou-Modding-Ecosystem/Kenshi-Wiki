@@ -23,7 +23,7 @@ High quality weapons are unlocked by the skill (stat) of the crafter, the two hi
 
 <table class="wikitable"><caption>Weapons Grades by Level</caption><tbody><tr><th>Quality</th><th>Level Range</th></tr><tr><td>Rusted Junk</td><td>1</td></tr><tr><td>Rusting Blade</td><td>10</td></tr><tr><td>Mid-Grade Salvage</td><td>15</td></tr><tr><td>Old Refitted Blade</td><td>20</td></tr><tr><td>Refitted Blade</td><td>25</td></tr><tr><td>Catun No.1</td><td>30</td></tr><tr><td>Catun No.2</td><td>35</td></tr><tr><td>Catun No.3</td><td>40</td></tr><tr><td>Mk I</td><td>50</td></tr><tr><td>Mk II</td><td>55</td></tr><tr><td>Mk III</td><td>60</td></tr><tr><td>Edge Type 1</td><td>70</td></tr><tr><td>Edge Type 2*</td><td>75</td></tr><tr><td>Edge Type 3*</td><td>80</td></tr></tbody></table>
 
-\* Edge Type 2 quality weapons can not be crafted consistently and a critical success must be achieved in order to craft one. Edge Type 3 and [Meitou](/meitou) weapons are only able to be crafted through [Modding](/category/modding).
+\* Edge Type 2 quality weapons can not be crafted consistently and a critical success must be achieved in order to craft one. Edge Type 3 and [Meitou](/meitou-weapons) weapons are only able to be crafted through [Modding](/category/modding).
 
 ### Critical Success Chance
 

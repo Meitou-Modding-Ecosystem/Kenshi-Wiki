@@ -28,7 +28,7 @@ factGroups:
 
 The **Ashlands** is an ashen landscape which was the domain of the [Second Empire](/second-empire). Groups of Skeletons and Iron Spiders of the [Skeleton Legion](/skeleton-legion) patrol this area, alongside the occasional [Cleanser Unit](/cleanser-unit). There are also large clouds of [Poison Gas](/weather-effects#gas) which periodically appear in this area. As such, players are advised to bring [Fog Masks](/fog-mask) (Or one of the other two 100% gas protection helmets) if their characters are vulnerable to this danger.
 
-This Zone is a very good source of [Research Artifacts](/research-artifacts) as well as multiple [Meitou](/meitou) and [Edgewalker](/edgewalkers) grade weapons.
+This Zone is a very good source of [Research Artifacts](/research-artifacts) as well as multiple [Meitou](/meitou-weapons) and [Edgewalker](/edgewalkers) grade weapons.
 
 ## Inhabitants
 

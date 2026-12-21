@@ -105,4 +105,4 @@ If **Slave Mistress Grace** and **Slave Market Master** are both killed/imprison
 
 ## Trivia
 
--   **Slave Mistress Grace**, [Lady Kana](/lady-kana) and [Slave Mistress Ren](/slave-mistress-ren) all use [Meitou](/meitou)\-grade [Wakizashi](/wakizashi).
+-   **Slave Mistress Grace**, [Lady Kana](/lady-kana) and [Slave Mistress Ren](/slave-mistress-ren) all use [Meitou](/meitou-weapons)\-grade [Wakizashi](/wakizashi).

@@ -28,3 +28,16 @@
 .utility-gallery figcaption {font-size:14px;color:var(--quiet);padding:6px 0}
 .utility-article .import-history {clear:both;margin-top:35px;border-top:1px solid var(--edge)}
 @media(max-width:760px){.utility-facts{float:none;width:auto;margin:16px 0}.utility-gallery{grid-template-columns:1fr}.utility-article h1{font-size:30px}.utility-article table{font-size:14px}.utility-article th,.utility-article td{padding:5px 7px}}
+.meitou-actions {display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.meitou-actions a {display:inline-flex;align-items:center;min-height:40px;padding:4px 16px;border:1px solid var(--edge);border-radius:2px;background:var(--cell);font-weight:600;text-decoration:none}
+.meitou-actions a:first-child {border-color:var(--brass);background:var(--hover);color:var(--text)}
+.meitou-actions a:hover {background:var(--hover);text-decoration:underline}
+.ports-filter:not([hidden]) {display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0}
+.ports-filter label {font-weight:600}
+.ports-filter input {font:inherit;min-height:36px;width:min(100%,20rem);padding:4px 8px;border:1px solid var(--edge);border-radius:2px;background:var(--cell);color:var(--text)}
+.ports-filter output {color:var(--quiet);font-size:15px}
+.utility-article .ports-table {max-width:70rem;max-height:32rem;overflow:auto;border-block:1px solid var(--edge)}
+.utility-article .ports-table thead th {position:sticky;top:0;background:var(--chrome)}
+.ports-note {display:block;font-size:14px}
+.hatnote {font-style:italic;color:var(--quiet)}
+.ports-table td:nth-child(2) {white-space:nowrap}

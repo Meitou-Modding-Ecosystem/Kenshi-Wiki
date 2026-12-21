@@ -1,10 +1,22 @@
 import {activeUtilityPaths,originalUtilities,contactEndpoints,proseUtilities,historicalSourceRedirects,isGeneratedUtilityPath,utilityStage} from './utility-routes.mjs';
 import {workRoute,workIndexRoute,isWorkRoute} from './work-routes.mjs';
 import policy from '../../conversion/category-policy.json' with { type: 'json' };
-import snapshot from '../../conversion/reference.json' with { type: 'json' };
+import reference from '../../conversion/reference.json' with { type: 'json' };
 
 import additions from '../../conversion/additions.json' with {type:'json'};
-export { snapshot, policy, additions };
+// The imported registry stays frozen. An article that gives up its address is listed in additions.json.
+export function applyMoves(base, moves=[]) {
+  const pending=new Map(moves.map(move=>[move.id,move])),paths=new Map(moves.map(move=>[move.from,move.to]));
+  const articles=base.articles.map(article=>{
+    const move=pending.get(article.id);if(!move)return article;
+    if(move.from!==article.path)throw Error('Moved article has a different original path: '+move.id);
+    pending.delete(article.id);return {...article,path:move.to};
+  });
+  if(pending.size)throw Error('Move names an unknown article: '+[...pending.keys()].join(', '));
+  return {...base,articles,redirects:base.redirects.map(rule=>paths.has(rule.to)?{...rule,to:paths.get(rule.to)}:rule)};
+}
+export const snapshot=applyMoves(reference,additions.moves);
+export { policy, additions };
 export function composeRegistry(base, added) {
   if(added.baselineRevision!==base.revision) throw Error('Addition baseline mismatch');
   return {...base,articles:[...base.articles,...added.articles]};

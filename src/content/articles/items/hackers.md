@@ -32,7 +32,7 @@ Hackers are a relatively uncommon weapon type and rarely show up in shops (with 
 
 ## Meitou Weapon Locations
 
-_Main article: [Meitou](/meitou)_
+_Main article: [Meitou](/meitou-weapons)_
 
 There are four Meitou weapons which belong to the Hacker Class:
 

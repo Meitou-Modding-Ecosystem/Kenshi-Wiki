@@ -29,7 +29,7 @@ factGroups:
 
 **The Elder** is the leader of the [Skeleton Bandits](/skeleton-bandits) faction. Talking to him at [Iron HQ](/iron-hq) allows you to join his faction regardless of race with the right dialogue choices.
 
-He is also notable for his [Meitou](/meitou)\-grade [Ringed Sabre](/ringed-sabre) as well as a valuable [AI Core](/ai-core), however, removing this core causes him to die.
+He is also notable for his [Meitou](/meitou-weapons)\-grade [Ringed Sabre](/ringed-sabre) as well as a valuable [AI Core](/ai-core), however, removing this core causes him to die.
 
 <div class="creature-drops">
 <table class="wikitable creature-table">

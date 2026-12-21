@@ -61,7 +61,7 @@ factCaption: A lightweight version of the combat cleaver that can be worn on the
 
 This weapon has inventory dimensions of **1x7**. It can be equipped in both the primary and secondary weapon slots.
 
-[Meitou](/meitou)\-quality weapon can be found on [Head of Agriculture](/head-of-agriculture) in [Ashland Dome I](/ashland-dome-i).
+[Meitou](/meitou-weapons)\-quality weapon can be found on [Head of Agriculture](/head-of-agriculture) in [Ashland Dome I](/ashland-dome-i).
 
 ## Crafting
 

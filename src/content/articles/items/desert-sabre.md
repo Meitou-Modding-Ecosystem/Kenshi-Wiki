@@ -65,7 +65,7 @@ In the item's stats, "Spider" and "Small Spider" refer to the races of [Skin Spi
 
 This weapon has inventory dimensions of **2x8**, meaning it can only be used as a primary weapon.
 
-The [Meitou](/meitou)\-version of this weapon can be found on [Eyegore](/eyegore), martial captain of [United Cities](/united-cities).
+The [Meitou](/meitou-weapons)\-version of this weapon can be found on [Eyegore](/eyegore), martial captain of [United Cities](/united-cities).
 
 ## Crafting
 

@@ -57,7 +57,7 @@ factCaption: A smaller, lighter katana with a straight blade that is easier to p
 
 The **Ninja Blade** is a sleek and lightweight weapon. This weapon is often used by ninjas and assassins. It has the lowest cut damage of any [Katana](/katanas), even an Edge Type 3 [Katana](/katana) deals more cut damage than a Cross quality Ninja Blade.
 
-If you are too poor to afford a normal Katana, or still want to use a Ninja Blade... For whatever reason, you will find the [Meitou](/meitou) version of this weapon in the hands of [Dimak](/dimak) in the [Tower of Ninjas](/tower-of-ninjas).
+If you are too poor to afford a normal Katana, or still want to use a Ninja Blade... For whatever reason, you will find the [Meitou](/meitou-weapons) version of this weapon in the hands of [Dimak](/dimak) in the [Tower of Ninjas](/tower-of-ninjas).
 
 This weapon has inventory dimensions of **1x7**. It can be equipped in both the primary and secondary weapon slots.
 
