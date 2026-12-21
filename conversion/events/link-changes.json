@@ -1,0 +1,143 @@
+[
+  {
+    "name": "event-pilots",
+    "resolved": [
+      "/bandit-demands",
+      "/category/events",
+      "/prayer-day",
+      "/tax-collector"
+    ],
+    "introduced": [
+      "/anti-slaver-reinforcements",
+      "/bandit-rage",
+      "/cannibal-raid",
+      "/cannibal-swarm",
+      "/caravan-visit",
+      "/coast-raid",
+      "/flotsam-ninja-reinforcements",
+      "/hound-reinforcements",
+      "/rebel-farmers-reinforcements",
+      "/scrawny-raid",
+      "/shek-challenge",
+      "/shek-challengers-band-of-bones",
+      "/shek-kingdom-reinforcements",
+      "/slave-capture",
+      "/the-fog",
+      "/traders-guild-route",
+      "/united-cities-route"
+    ]
+  },
+  {
+    "name": "event-structures",
+    "resolved": [
+      "/base-assault",
+      "/crab-tournament",
+      "/elite-hunter-assault"
+    ],
+    "introduced": [
+      "/update/0.60"
+    ]
+  },
+  {
+    "name": "event-trade-stock",
+    "resolved": [
+      "/caravan-visit",
+      "/farm-trader",
+      "/materials-trader"
+    ],
+    "introduced": []
+  },
+  {
+    "name": "event-overview-and-routes",
+    "resolved": [
+      "/events",
+      "/flotsam-ninjas-route",
+      "/shek-kingdom-route",
+      "/the-holy-nation-route",
+      "/traders-guild-route",
+      "/united-cities-route",
+      "/world-state-routes"
+    ],
+    "introduced": []
+  },
+  {
+    "name": "event-siblings-1",
+    "resolved": [
+      "/anti-slaver-reinforcements",
+      "/bandit-rage",
+      "/bandit-raid",
+      "/beast-trader",
+      "/blooded-raid",
+      "/cannibal-raid",
+      "/cannibal-swarm",
+      "/challenger-of-the-undefeated",
+      "/coast-raid",
+      "/crabbed-ones",
+      "/drug-bust",
+      "/enemy-hunt",
+      "/eyegores-assault",
+      "/flotsam-ninja-reinforcements",
+      "/hive-attack-southern-hive",
+      "/hive-attack-western-hive",
+      "/hive-eviction",
+      "/holy-assault",
+      "/holy-nation-assault-inquisitor",
+      "/holy-nation-assault-major",
+      "/holy-nation-assault-minor"
+    ],
+    "introduced": []
+  },
+  {
+    "name": "event-siblings-2",
+    "resolved": [
+      "/holy-nation-reinforcements",
+      "/hound-check-in",
+      "/hound-reinforcements",
+      "/hounds-welcome",
+      "/invincible-vengeance",
+      "/jonin-assault",
+      "/mighty-canhead-event",
+      "/ninja-raid",
+      "/nobles-wrath",
+      "/nobles-wrath-assault",
+      "/raid",
+      "/rebel-farmers-reinforcements",
+      "/red-sabre-raid",
+      "/retribution-of-god",
+      "/return-for-blood",
+      "/return-for-tribute",
+      "/revenge-of-the-hounds",
+      "/scrawny-raid",
+      "/shek-challenge",
+      "/shek-challengers-band-of-bones",
+      "/shek-challengers-shek-kingdom"
+    ],
+    "introduced": []
+  },
+  {
+    "name": "event-siblings-3",
+    "resolved": [
+      "/shek-kingdom-reinforcements",
+      "/shek-proving",
+      "/shek-revenge",
+      "/skin-harvest",
+      "/slave-capture",
+      "/slave-raid",
+      "/southern-hive-visit",
+      "/stone-golems-revenge",
+      "/stone-rat-assault",
+      "/stone-rat-visit",
+      "/tax-evasion-enforcement",
+      "/tax-man-visit",
+      "/the-big-skin-harvest",
+      "/the-fog",
+      "/thug-attack",
+      "/traders-guild-visit",
+      "/tribute-round",
+      "/united-cities-assault",
+      "/united-cities-reinforcements",
+      "/wrath-of-god"
+    ],
+    "introduced": []
+  }
+]

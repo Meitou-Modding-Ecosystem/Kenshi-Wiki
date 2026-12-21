@@ -1,0 +1,114 @@
+[
+  {
+    "number": 1,
+    "name": "technology-pilots",
+    "folder": "01-technology-pilots",
+    "articles": 5,
+    "pages": 1607,
+    "verified": 5,
+    "icons": 0,
+    "links": {
+      "resolved": 4,
+      "introduced": 18,
+      "remaining": 713
+    }
+  },
+  {
+    "number": 2,
+    "name": "technology-structures",
+    "folder": "02-technology-structures",
+    "articles": 3,
+    "pages": 1610,
+    "verified": 8,
+    "icons": 0,
+    "links": {
+      "resolved": 3,
+      "introduced": 0,
+      "remaining": 710
+    }
+  },
+  {
+    "number": 3,
+    "name": "technology-siblings-1",
+    "folder": "03-technology-siblings-1",
+    "articles": 21,
+    "pages": 1631,
+    "verified": 29,
+    "icons": 0,
+    "links": {
+      "resolved": 21,
+      "introduced": 0,
+      "remaining": 689
+    }
+  },
+  {
+    "number": 4,
+    "name": "technology-siblings-2",
+    "folder": "04-technology-siblings-2",
+    "articles": 21,
+    "pages": 1652,
+    "verified": 50,
+    "icons": 0,
+    "links": {
+      "resolved": 25,
+      "introduced": 0,
+      "remaining": 664
+    }
+  },
+  {
+    "number": 5,
+    "name": "technology-siblings-3",
+    "folder": "05-technology-siblings-3",
+    "articles": 21,
+    "pages": 1673,
+    "verified": 71,
+    "icons": 0,
+    "links": {
+      "resolved": 21,
+      "introduced": 0,
+      "remaining": 643
+    }
+  },
+  {
+    "number": 6,
+    "name": "technology-siblings-4",
+    "folder": "06-technology-siblings-4",
+    "articles": 21,
+    "pages": 1694,
+    "verified": 92,
+    "icons": 0,
+    "links": {
+      "resolved": 25,
+      "introduced": 0,
+      "remaining": 618
+    }
+  },
+  {
+    "number": 7,
+    "name": "technology-siblings-5",
+    "folder": "07-technology-siblings-5",
+    "articles": 21,
+    "pages": 1715,
+    "verified": 113,
+    "icons": 0,
+    "links": {
+      "resolved": 21,
+      "introduced": 0,
+      "remaining": 597
+    }
+  },
+  {
+    "number": 8,
+    "name": "technology-siblings-6",
+    "folder": "08-technology-siblings-6",
+    "articles": 21,
+    "pages": 1736,
+    "verified": 134,
+    "icons": 0,
+    "links": {
+      "resolved": 24,
+      "introduced": 1,
+      "remaining": 574
+    }
+  }
+]

@@ -1,0 +1,131 @@
+{
+  "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+  "pages": [
+    {
+      "path": "/about-kenshi",
+      "sourceFile": "src/pages/about-kenshi.astro",
+      "sourceRevision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+      "sha256": "3ff555ced644b5e736bc39ae3f76d8daefabad65a1773dac128955a486b84d42",
+      "authors": [
+        "VlcekM",
+        "mattresspad"
+      ],
+      "history": "https://github.com/mattresspad/kenshi-wiki/commits/83abc179fafa63b826d7f2662c4a18a134a9e6c1/src/pages/about-kenshi.astro",
+      "bookmarks": [
+        "Gameplay",
+        "Squads_and_outposts",
+        "Combat_and_injuries",
+        "Races",
+        "Factions",
+        "Development",
+        "Gallery",
+        "See_also"
+      ]
+    },
+    {
+      "path": "/contributors",
+      "sourceFile": "src/pages/contributors.astro",
+      "sourceRevision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+      "sha256": "60a6d89f24f75db93ac156f9007e40ec089f6f7e1b155fd0e0261179b03c88ea",
+      "authors": [
+        "VlcekM",
+        "mattresspad"
+      ],
+      "history": "https://github.com/mattresspad/kenshi-wiki/commits/83abc179fafa63b826d7f2662c4a18a134a9e6c1/src/pages/contributors.astro",
+      "bookmarks": [
+        "licensing",
+        "outland",
+        "typography",
+        "artwork"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "path": "/images/kenshi/header.jpg",
+      "sourceFile": "public/images/kenshi/header.jpg",
+      "sha256": "55298205483bb3db605d6881ee5555fdf39264fe134ea54bbb4d4ad91e01ae9e",
+      "visualCaptionCheck": "Reviewed against image; illustrative historical Steam artwork, version unestablished.",
+      "pinnedGitBlob": "e276bb25342c440fe80ad5c13e91ebe7d05a6fd9"
+    },
+    {
+      "path": "/images/kenshi/screenshot-1.jpg",
+      "sourceFile": "public/images/kenshi/screenshot-1.jpg",
+      "sha256": "6045a697dc3896284cae39f5e868691b71b7226956e258d659886d647ef719d7",
+      "visualCaptionCheck": "Reviewed against image; illustrative historical Steam artwork, version unestablished.",
+      "pinnedGitBlob": "1e1b5d88a7779b82711db9de8f722278a1480c1b"
+    },
+    {
+      "path": "/images/kenshi/screenshot-2.jpg",
+      "sourceFile": "public/images/kenshi/screenshot-2.jpg",
+      "sha256": "da1328704bdc622d348816c71033d1e1f18e3c2a79a0331af6ad9c904f39ecc4",
+      "visualCaptionCheck": "Reviewed against image; illustrative historical Steam artwork, version unestablished.",
+      "pinnedGitBlob": "769c39167b6e020e8e20e2d3558b235025c9eb80"
+    },
+    {
+      "path": "/images/kenshi/screenshot-3.jpg",
+      "sourceFile": "public/images/kenshi/screenshot-3.jpg",
+      "sha256": "6aeb20b1ae1c321dec76987bcc9fc6b3328d7d55a9c42ccfa1fb8605dc836ae4",
+      "visualCaptionCheck": "Reviewed against image; illustrative historical Steam artwork, version unestablished.",
+      "pinnedGitBlob": "0bcef7d0c9cc5746d29687047b73a340958e7062"
+    },
+    {
+      "path": "/images/kenshi/screenshot-4.jpg",
+      "sourceFile": "public/images/kenshi/screenshot-4.jpg",
+      "sha256": "90ded4a78007181fdc5f98a69cb00c58118edae725ba0eb7a56a653542b13c65",
+      "visualCaptionCheck": "Reviewed against image; illustrative historical Steam artwork, version unestablished.",
+      "pinnedGitBlob": "d09fc761643c1478c2836acc657551acc8da6ebf"
+    },
+    {
+      "path": "/images/kenshi/screenshot-5.jpg",
+      "sourceFile": "public/images/kenshi/screenshot-5.jpg",
+      "sha256": "2593c7aee6062c03d71800f49b642dc55e969e02897c2354c6a73bcc23303f22",
+      "visualCaptionCheck": "Reviewed against image; illustrative historical Steam artwork, version unestablished.",
+      "pinnedGitBlob": "5f115bb17cf2bb23cd5d2dde11fcc1e0904da53e"
+    },
+    {
+      "path": "/images/kenshi/screenshot-6.jpg",
+      "sourceFile": "public/images/kenshi/screenshot-6.jpg",
+      "sha256": "0be715bad2d984c334c101b075c7abd160ce3d1736604cf601726a403d3d0e5a",
+      "visualCaptionCheck": "Reviewed against image; illustrative historical Steam artwork, version unestablished.",
+      "pinnedGitBlob": "d30def950a4678176fd3bbf4eef27c9ba2feddbb"
+    }
+  ],
+  "reviewDate": "2026-11-20",
+  "claims": [
+    {
+      "claim": "Single-player, squad control, base construction and injuries",
+      "source": "https://lofigames.com/about-kenshi/",
+      "outcome": "Supported; paraphrased compactly"
+    },
+    {
+      "claim": "Lo-Fi developer and publisher; Windows; 6 December 2018 full release",
+      "source": "https://store.steampowered.com/app/233860/Kenshi/",
+      "outcome": "Supported by listing"
+    },
+    {
+      "claim": "Chris Hunt founded studio 2006; Early Access 2013; team expanded 2014",
+      "source": "https://lofigames.com/about/about-us/",
+      "outcome": "Supported by official studio history"
+    }
+  ],
+  "openFindings": [
+    {
+      "id": "utility-media-permissions",
+      "type": "media",
+      "status": "unresolved",
+      "claim": "Seven game images are preserved with existing artwork attribution; additional permission and current-version representativeness are not established."
+    },
+    {
+      "id": "utility-hardware-requirements",
+      "type": "technical verification",
+      "status": "unresolved",
+      "claim": "Official pages differ on hardware requirement numbers; overview links to Steam rather than harmonizing them."
+    }
+  ],
+  "adaptations": [
+    "Replace prototype demonstration prose with sourced concise overview.",
+    "Preserve utility bookmarks and pinned source history separately from article identities.",
+    "Preserve historical Vector/RimWorld acknowledgements through immutable sources; independently authored active styling."
+  ]
+}

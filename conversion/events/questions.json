@@ -1,0 +1,202 @@
+[
+  [
+    "events-chance-and-distance",
+    null,
+    "Max Chance|Near Range|Max Range|scales down|six hours|6 hours",
+    "Daily chances, periodic checks and distance scaling require compatible units and trigger semantics.",
+    "Retain the imported wording; compare versioned records, dialogue and observed behavior with provenance before proposing a correction.",
+    "Imported values and narrative are not independent gameplay verification."
+  ],
+  [
+    "events-repeat-and-followups",
+    null,
+    "Repeat Limit|Loss Triggers|Victory Triggers|trigger.*hours|hours.*trigger",
+    "Preserve initial, repeat and follow-up timers and the unspecified victory/loss viewpoint; do not combine ranges into a new probability.",
+    "Retain the imported wording; compare versioned records, dialogue and observed behavior with provenance before proposing a correction.",
+    "Imported values and narrative are not independent gameplay verification."
+  ],
+  [
+    "events-world-state-gates",
+    null,
+    "alive|imprison|captur|killed|dead|allied|enemy|relation",
+    "World-state and relationship prerequisites need exact conditional validation, including death versus imprisonment.",
+    "Retain the imported wording; compare versioned records, dialogue and observed behavior with provenance before proposing a correction.",
+    "Imported values and narrative are not independent gameplay verification."
+  ],
+  [
+    "events-third-party-import",
+    null,
+    "third.party|import|reload|save",
+    "Third-party defeat and save/import effects remain qualified reports, not a verified reset mechanism.",
+    "Retain the imported wording; compare versioned records, dialogue and observed behavior with provenance before proposing a correction.",
+    "Imported values and narrative are not independent gameplay verification."
+  ],
+  [
+    "events-reinforcements",
+    null,
+    "reinforcement|Ignores No.Go|Territorial Trigger",
+    "Reinforcement eligibility, no-go behavior and territorial trigger semantics remain to be verified.",
+    "Retain the imported wording; compare versioned records, dialogue and observed behavior with provenance before proposing a correction.",
+    "Imported values and narrative are not independent gameplay verification."
+  ],
+  [
+    "events-payments-dialogue",
+    null,
+    "pay|payment|fee|tribute|c\\.[0-9]|dialogue",
+    "Dialogue-specific payments, fees and consequences need versioned dialogue/source checks.",
+    "Retain the imported wording; compare versioned records, dialogue and observed behavior with provenance before proposing a correction.",
+    "Imported values and narrative are not independent gameplay verification."
+  ],
+  [
+    "events-stock-values",
+    [
+      "caravan-visit",
+      "farm-trader",
+      "materials-trader"
+    ],
+    "Possible Stock|table",
+    "Stock prices, availability, rarity labels and blank image cells remain inherited; a table does not establish weights or full illustration coverage.",
+    "Retain the imported wording; compare versioned records, dialogue and observed behavior with provenance before proposing a correction.",
+    "Imported values and narrative are not independent gameplay verification."
+  ],
+  [
+    "events-tax-incomplete",
+    [
+      "tax-collector"
+    ],
+    "Agreeing to pay",
+    "Tax Collector leaves the payment result incomplete: the 140â€“160 hour delay does not name its scheduled event.",
+    "Retain the imported wording; compare versioned records, dialogue and observed behavior with provenance before proposing a correction.",
+    "Imported values and narrative are not independent gameplay verification."
+  ],
+  [
+    "events-overview-confirm",
+    [
+      "events"
+    ],
+    "//confirm",
+    "The Events overview explicitly flags the Anti-Slaver protection statement for confirmation.",
+    "Retain the imported wording; compare versioned records, dialogue and observed behavior with provenance before proposing a correction.",
+    "Imported values and narrative are not independent gameplay verification."
+  ],
+  [
+    "events-route-objectives",
+    [
+      "world-state-routes",
+      "flotsam-ninjas-route",
+      "shek-kingdom-route",
+      "the-holy-nation-route",
+      "traders-guild-route",
+      "united-cities-route"
+    ],
+    "quest|goal|target|dialogue|route|cease|spawn",
+    "Route-guide interpretations of objectives and world-state results need dialogue and game-state evidence; preserve WIP notices and quotations.",
+    "Retain the imported wording; compare versioned records, dialogue and observed behavior with provenance before proposing a correction.",
+    "Imported values and narrative are not independent gameplay verification."
+  ],
+  [
+    "events-unlinked-routes",
+    [
+      "world-state-routes",
+      "flotsam-ninjas-route",
+      "shek-kingdom-route",
+      "the-holy-nation-route",
+      "traders-guild-route",
+      "united-cities-route"
+    ],
+    "Anti.Slavers Route|Rebel Farmers Route",
+    "These route names occur as unlinked prose, but no matching article exists in the frozen inventory. Investigate aliases or omitted material; do not invent destinations.",
+    "Retain the imported wording; compare versioned records, dialogue and observed behavior with provenance before proposing a correction.",
+    "Imported values and narrative are not independent gameplay verification."
+  ],
+  [
+    "events-historical-base",
+    [
+      "base-assault"
+    ],
+    "0\\.60|0\\.62|scrap|replaced|previous",
+    "Base Assault describes a removed historical system; its rules must not be represented as current event mechanics.",
+    "Retain the imported wording; compare versioned records, dialogue and observed behavior with provenance before proposing a correction.",
+    "Imported values and narrative are not independent gameplay verification."
+  ],
+  [
+    "events-tournament-rounds",
+    [
+      "crab-tournament"
+    ],
+    "round|Round|bug|stuck|trigger|Mystery",
+    "Tournament sequencing, fallback rounds and reported navigation/trigger bugs require testing; named creature links alone do not verify event behavior.",
+    "Retain the imported wording; compare versioned records, dialogue and observed behavior with provenance before proposing a correction.",
+    "Imported values and narrative are not independent gameplay verification."
+  ],
+  [
+    "events-overview-trigger-units",
+    [
+      "events"
+    ],
+    "2,500|2500|units|gate|frequency|hours",
+    "The overview distinguishes base attacks from events. Preserve its settings, cooldown ranges and units without inferring equivalence to event-panel meters.",
+    "Retain the imported wording; compare versioned records, dialogue and observed behavior with provenance before proposing a correction.",
+    "Imported values and narrative are not independent gameplay verification."
+  ],
+  [
+    "events-broken-vanilla",
+    null,
+    "bug|broken|cannot trigger|not real|missing a squad",
+    "Several event variants are described as broken or impossible in vanilla. Preserve version qualifications, including Coast Raid 1.0.64 and The Fog 1.0.68; distinguish intended records from observed triggers.",
+    "Preserve imported qualifications; investigate pinned dialogue/event records and reproducible game behavior before correcting.",
+    "Record semantics, version applicability and actual behavior remain unverified."
+  ],
+  [
+    "events-eyegore-chance",
+    [
+      "eyegores-assault"
+    ],
+    "200%|50%|individuals set",
+    "Eyegore’s 200% chance and trigger-dependent force totals are imported values. Do not clamp them or reinterpret them as independently verified probabilities.",
+    "Preserve imported qualifications; investigate pinned dialogue/event records and reproducible game behavior before correcting.",
+    "Record semantics, version applicability and actual behavior remain unverified."
+  ],
+  [
+    "events-flotsam-trigger-disagreement",
+    [
+      "events",
+      "flotsam-ninja-reinforcements"
+    ],
+    "Flotsam Ninja Reinforcements|Holy Nation Assault",
+    "The overview lists Inquisitor while the reinforcement article lists Major among triggers. The article also reports a missing Yayoi squad. Compare exact event records before reconciling either statement.",
+    "Preserve imported qualifications; investigate pinned dialogue/event records and reproducible game behavior before correcting.",
+    "Record semantics, version applicability and actual behavior remain unverified."
+  ],
+  [
+    "events-shek-delay-disagreement",
+    [
+      "shek-revenge",
+      "shek-challengers-shek-kingdom"
+    ],
+    "200|272|9.25|hours",
+    "Shek Revenge reports a 72–200 hour follow-up to Shek Challengers while the recipient lists 200–272 hours; 72–150 hours is also labeled about 9.25 days. Preserve both pending event/units validation.",
+    "Preserve imported qualifications; investigate pinned dialogue/event records and reproducible game behavior before correcting.",
+    "Record semantics, version applicability and actual behavior remain unverified."
+  ],
+  [
+    "events-route-incompleteness",
+    [
+      "the-holy-nation-route",
+      "world-state-routes",
+      "flotsam-ninjas-route"
+    ],
+    "To be added|Editor|Work in Progress|stub|Absolver",
+    "Route guides retain unfinished sections and speculative editorial descriptions. Distinguish quoted dialogue from the unquoted victory narration and verify the stated post-Esata dialogue loop.",
+    "Preserve imported qualifications; investigate pinned dialogue/event records and reproducible game behavior before correcting.",
+    "Record semantics, version applicability and actual behavior remain unverified."
+  ],
+  [
+    "events-force-size",
+    null,
+    "squads|individuals|characters|squad",
+    "Preserve per-squad ranges, total force targets and rare alternatives separately; they may not add up arithmetically under the engine spawning rules.",
+    "Preserve imported qualifications; investigate pinned dialogue/event records and reproducible game behavior before correcting.",
+    "Record semantics, version applicability and actual behavior remain unverified."
+  ]
+]

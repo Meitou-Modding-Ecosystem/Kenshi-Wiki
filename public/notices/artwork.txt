@@ -1,0 +1,123 @@
+Kenshi Wiki restoration artwork
+
+The sun, moon, pulse, clock, house, die and contributors glyphs are original wiki line drawings. WebFCS's clipboard and magnifier were drawn for the wiki.
+https://github.com/mattresspad/kenshi-wiki/blob/0c9b4348592605169315b6dd613dde1c220d1237/src/components/UiIcon.astro
+
+Meitou's two-moon favicon derivative was selected by the project's creator for its link. A general redistribution license was not supplied.
+https://meitou.kenshi.wiki/
+
+The Map and KenshiDB marks came through WebFCS's map-icon.svg and database-icon.svg, which identify SVG Repo as the source. Individual artists, item URLs and terms remain unconfirmed.
+
+The platform marks are 48-pixel derivatives from Prd's wiki resource directory. The marks belong to their respective platforms. The frozen inventory records the filenames and provenance; per-file redistribution grants are unverified.
+  lo-fi-games.webp    KenshiOfficialIcon.webp     Lo-Fi Games
+  steam.webp          SteamOfficialIcon.png       Valve
+  workshop.webp       SteamWorkshopIcon.png       Valve / Workshop variant
+  steam-forums.webp   SteamForumsIcon.png         Valve / forums variant
+  reddit.webp         RedditOfficialIcon.png      Reddit
+  nexus.webp          NexusModsOfficialIcon.png   Nexus Mods
+  discord.webp        DiscordOfficialIcon.png     Discord
+  gog.webp            GoGOfficialIcon.png         GOG
+  humble-bundle.webp  HumbleBundleOfficialIcon.png  Humble Bundle
+  x.webp              XOfficialIcon.png           X
+  facebook.webp       FacebookOfficialIcon.png    Meta / Facebook
+  instagram.webp      InstagramOfficialIcon.png   Meta / Instagram
+
+https://github.com/mattresspad/kenshi-wiki/blob/0c9b4348592605169315b6dd613dde1c220d1237/public/notices/artwork.txt
+
+GitHub's mark uses Octicons v9.6.0. See Octicons-MIT.txt. GitHub retains its brand rights.
+https://github.com/primer/octicons/blob/v9.6.0/icons/mark-github.svg
+
+The ribbon uses Exo 2, by Natanael Gama and the Exo 2 Project Authors under SIL OFL 1.1. See Exo-2-OFL.txt.
+https://github.com/google/fonts/tree/main/ofl/exo2
+
+The two guide images preserve Prd's recorded Pack Bull test and Maestro fitting view. The in-game image depicts Kenshi. The Transport release's CC0 grant applies to the sample mesh and texture. The article credits and evidence links accompany the guide.
+https://github.com/mattresspad/kenshi-wiki/commit/1ce0ec1c8121874779541500e38f25c2912e12d4
+https://github.com/mattresspad/MeitouTransport/blob/v0.3.0-playtest.4/LICENSING.md
+
+Backpack inventory icons and the 35 item icons in geography articles (public/icons/items) are Lo-Fi Games’ Kenshi artwork. The images come from the original icon files or renders of the game meshes and textures using MeitouClient’s meitou-tools icons. The tool is GPL-3.0-or-later. Each filename contains the item’s game record ID.
+https://github.com/mattresspad/kenshi-wiki/blob/83abc179fafa63b826d7f2662c4a18a134a9e6c1/public/notices/artwork.txt
+
+The 48 × 32 loading screen tip marker (public/icons/talk.png) is Lo-Fi Games’ pic_PointerTalk frame from Kenshi’s UI atlas, data/gui/gfx/Kenshi_UI.png. Its region is defined in data/gui/images/kenshi_images.xml. The prototype extracted this frame unchanged with scripts/split-ui-atlas.mjs. The artwork record lists no separate redistribution permission.
+https://github.com/mattresspad/kenshi-wiki/blob/83abc179fafa63b826d7f2662c4a18a134a9e6c1/public/notices/artwork.txt
+
+The six item-icon files used by the Animals overview were restored unchanged from the same pinned public/icons/items source. Fauna reuses them in its Image column; they do not establish complete creature portrait coverage. See conversion/animals/reference.json for SHA-256 checksums and conversion/animals/review.json for that limitation. The Lo-Fi Games artwork notice above applies.
+
+Characters restoration: 83 distinct referenced Kenshi inventory icons at revision 83abc179 (8 already present; 75 added). These retain the Kenshi item-art attribution and permission status recorded above. Checksums: conversion/characters/reference.json. Inventory icons do not establish complete character-portrait or gallery coverage.
+
+Equipment and Items restoration: 354 distinct inventory images from pinned source 83abc179; 129 reused and 225 restored. Body and infobox images retain the Kenshi item-art credit and permission status above. Checksums and initial presence: conversion/items/reference.json and asset-intake.json. Captions retain their recorded article source and license. This does not establish complete original media coverage or fill unassessed blank table cells.
+
+Buildings restoration: 126 distinct referenced item images are reused unchanged from pinned source 83abc179. They retain the Kenshi artwork credit and recorded permission status above. Checksums: conversion/buildings/reference.json. These inventory icons do not establish complete building-image or gallery coverage.
+
+Books and Lore restoration: 35 distinct book-item images from pinned source 83abc179; two reused and 33 restored unchanged. The Kenshi item-art attribution and recorded permission status above apply. Checksums: conversion/lore/reference.json. Inventory icons do not establish complete original-media coverage.
+
+Manufacturers and historical restoration: 3 distinct referenced item images verified against 83abc179 (0 reused; 3 restored unchanged). Existing Kenshi item-art credit and recorded permission status apply. Checksums: conversion/manufacturers/assets.json. Missing illustrations remain unassessed.
+
+About Kenshi utility restoration: seven pinned game images
+
+public/images/kenshi/header.jpg and screenshot-1.jpg through screenshot-6.jpg
+are resized versions of artwork from Lo-Fi Games' Kenshi listing on Steam
+(app 233860). In file order, the Steam image identifiers are:
+  header           fa72ac8a032fd876780cd5b554e4c03b4976ef74/header.jpg
+  screenshot-1     933aa89a4d370c1bcb96cb7497287e835b7cff7b
+  screenshot-2     3a9b3141a14e74bd3c57b811b0d1a895eaf1b412
+  screenshot-3     50f3aee47c4c148944c955328e6e235d32777b8b
+  screenshot-4     fc0b1146577f0187ab0563ad3f1d9065b4156b4f
+  screenshot-5     a46da906067e6f2791a59cb449940cb9ed9609aa
+  screenshot-6     d12a3f68e9c440d1fc0035783dc796a52b924482
+Source: https://store.steampowered.com/app/233860/Kenshi/
+Publisher press resources: https://lofigames.com/press/
+
+Redistribution terms for these store images remain unconfirmed in the recorded notice. Availability through Steam or the press kit does not itself grant a general redistribution license. Kenshi is a Lo-Fi Games mark.
+Pinned source: https://github.com/mattresspad/kenshi-wiki/blob/83abc179fafa63b826d7f2662c4a18a134a9e6c1/public/notices/artwork.txt
+SHA-256 and Git blob checks: conversion/utilities/sources.json. Restored images do not establish current-version representation.
+
+Repository acknowledgement artwork
+
+.github/assets/pindrop.png is the PinDrop icon, supplied by Yurii for use beside the PinDrop acknowledgement in the repository README. This restores the archived file without extending that permission to other uses.
+Source: https://pindrop.gg/apple-touch-icon.png
+Recorded permission: https://github.com/mattresspad/kenshi-wiki/blob/83abc179fafa63b826d7f2662c4a18a134a9e6c1/public/notices/artwork.txt
+SHA-256: d5ef4e2c0c33d79716880d2af4f81ec237405904e4b67ee1cc26936d120053ac
+
+Home artwork and wiki branding restoration — 25 November 2026
+
+The fourteen Home topic images, sidebar logo, Home wordmark and favicon are
+restored unchanged from prototype revision 83abc179fafa63b826d7f2662c4a18a134a9e6c1.
+Original filenames, Git blob IDs, SHA-256 checksums and placements are recorded
+in /notices/restored-game-artwork.json. This restores the recorded uses in the
+independently written frame; it does not reinstate the prototype's styling.
+
+public/images/kenshi/main-page/*.webp are 200-pixel square crops of screenshots
+from Lo-Fi Games' Kenshi press gallery, under:
+https://lofigames.com/wp-content/uploads/photo-gallery/
+  basics       Gameplay/1.jpg           resources    Gameplay/14.jpg
+  gameplay     Gameplay/captured.jpg    technology   Gameplay/3.jpg
+  extras       Gameplay/4.jpg           building     Gameplay/13.jpg
+  skills       Gameplay/2.jpg           characters   Gameplay/Capture5.png
+  world        Gameplay/capture6.jpg    races        Gameplay/screenshot_2896.jpg
+  factions     Gameplay/8.jpg           fauna        Gameplay/gorillos (1).jpg
+Source: https://lofigames.com/press/
+
+gear.png and armour.png in the same folder depict the game's Katana
+(476-gamedata.base) and Samurai Helmet (2145-gamedata.base), fitted to 200-pixel
+squares. The archived katana is diagonal; the helmet edges are clipped and
+faded. These preparations are retained unchanged.
+
+public/kenshi-wordmark.png was added by VlcekM in prototype commit 5a5eed9.
+public/kenshi-logo.png and public/favicon.ico arrived with the prototype in
+56200ac. The composite logo and favicon's exact origins remain unconfirmed;
+restoring their files does not settle those provenance questions.
+
+Kenshi and its game artwork belong to Lo-Fi Games. Other creators retain their
+respective rights. These images are separate from the website's MIT software
+license and the article text's Creative Commons licenses. This independent fan
+wiki does not claim endorsement by Lo-Fi Games.
+
+Prd reports contacting Lo-Fi Games about these uses. No response or additional
+permission is recorded at this restoration. Attribution, availability on another
+wiki and an unanswered request are not recorded as permission. Existing reuse
+questions remain open. Permission information or concerns can be sent privately
+through /contact/copyright or admin@kenshi.wiki; the maintainer can review a
+request to change credits, alter a use or remove material.
+
+Pinned source inventory:
+https://github.com/mattresspad/kenshi-wiki/blob/83abc179fafa63b826d7f2662c4a18a134a9e6c1/public/notices/artwork.txt

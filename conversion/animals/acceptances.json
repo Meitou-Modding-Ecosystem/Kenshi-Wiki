@@ -1,0 +1,72 @@
+[
+  {
+    "number": 1,
+    "name": "animal-pilots",
+    "folder": "01-animal-pilots",
+    "articles": 3,
+    "pages": 529,
+    "verified": 3,
+    "icons": 0,
+    "links": {
+      "resolved": 4,
+      "introduced": 7,
+      "remaining": 1259
+    }
+  },
+  {
+    "number": 2,
+    "name": "animal-structures",
+    "folder": "02-animal-structures",
+    "articles": 3,
+    "pages": 532,
+    "verified": 6,
+    "icons": 0,
+    "links": {
+      "resolved": 3,
+      "introduced": 1,
+      "remaining": 1257
+    }
+  },
+  {
+    "number": 3,
+    "name": "animal-overview-and-care",
+    "folder": "03-animal-overview-and-care",
+    "articles": 3,
+    "pages": 535,
+    "verified": 9,
+    "icons": 6,
+    "links": {
+      "resolved": 3,
+      "introduced": 3,
+      "remaining": 1257
+    }
+  },
+  {
+    "number": 4,
+    "name": "animal-siblings-1",
+    "folder": "04-animal-siblings-1",
+    "articles": 18,
+    "pages": 553,
+    "verified": 27,
+    "icons": 6,
+    "links": {
+      "resolved": 19,
+      "introduced": 2,
+      "remaining": 1240
+    }
+  },
+  {
+    "number": 5,
+    "name": "animal-siblings-2",
+    "folder": "05-animal-siblings-2",
+    "articles": 18,
+    "pages": 571,
+    "verified": 45,
+    "icons": 6,
+    "links": {
+      "resolved": 18,
+      "introduced": 1,
+      "remaining": 1223
+    }
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "number": 1,
+    "name": "crafting-construction",
+    "folder": "01-crafting-construction",
+    "articles": 2,
+    "pages": 1601,
+    "verified": 2,
+    "icons": 0,
+    "links": {
+      "resolved": 3,
+      "introduced": 3,
+      "remaining": 699
+    }
+  }
+]

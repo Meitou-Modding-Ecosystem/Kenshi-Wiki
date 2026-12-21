@@ -1,0 +1,58 @@
+[
+  {
+    "number": 1,
+    "name": "lore-pilots",
+    "folder": "01-lore-pilots",
+    "articles": 3,
+    "pages": 2025,
+    "verified": 3,
+    "icons": 1,
+    "links": {
+      "resolved": 5,
+      "introduced": 5,
+      "remaining": 315
+    }
+  },
+  {
+    "number": 2,
+    "name": "lore-structures",
+    "folder": "02-lore-structures",
+    "articles": 3,
+    "pages": 2028,
+    "verified": 6,
+    "icons": 1,
+    "links": {
+      "resolved": 3,
+      "introduced": 1,
+      "remaining": 313
+    }
+  },
+  {
+    "number": 3,
+    "name": "lore-siblings-1",
+    "folder": "03-lore-siblings-1",
+    "articles": 22,
+    "pages": 2050,
+    "verified": 28,
+    "icons": 19,
+    "links": {
+      "resolved": 22,
+      "introduced": 1,
+      "remaining": 292
+    }
+  },
+  {
+    "number": 4,
+    "name": "lore-siblings-2",
+    "folder": "04-lore-siblings-2",
+    "articles": 21,
+    "pages": 2071,
+    "verified": 49,
+    "icons": 35,
+    "links": {
+      "resolved": 21,
+      "introduced": 0,
+      "remaining": 271
+    }
+  }
+]

@@ -1,0 +1,253 @@
+{
+  "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+  "articles": [
+    {
+      "id": "bar-thug",
+      "existence": "Permanent ID, address, pinned checksum, categories and one characters/ editable home checked.",
+      "content": "Disambiguation inspected: retain six distinct character links and the separate faction link; do not collapse the shared label.",
+      "organization": "Reviewed 2 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/bar-thug.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "f4c639df73872dd6a36388d68222b2a36566414e48402fc2b425b03ee510e043"
+      },
+      "questions": [
+        "claim:remainder-disambiguation"
+      ],
+      "assessment": "Disambiguation inspected: retain six distinct character links and the separate faction link; do not collapse the shared label."
+    },
+    {
+      "id": "skeleton-survivor",
+      "existence": "Permanent ID, address, pinned checksum, categories and one characters/recruits/ editable home checked.",
+      "content": "Recruit description, quoted offer, eight source tables, equipment and dialogue-package identity inspected. Price and spawn/world-state claims remain unverified; preserve the randomization qualification.",
+      "organization": "Reviewed 0 headings and 8 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/skeleton-survivor.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "765ac527b734fb37edfd6a4c462857b03f3d988ce5b0607b37909b894f9a636d"
+      },
+      "questions": [
+        "claim:remainder-recruit"
+      ],
+      "assessment": "Recruit description, quoted offer, eight source tables, equipment and dialogue-package identity inspected. Price and spawn/world-state claims remain unverified; preserve the randomization qualification."
+    },
+    {
+      "id": "kenshi-2",
+      "existence": "Permanent ID, address, pinned checksum, categories and one reference/game/ editable home checked.",
+      "content": "Development overview and 30 citation targets inspected. Separate plans, speculation and release expectations; retain the recorded source date rather than presenting a newly verified update.",
+      "organization": "Reviewed 3 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/kenshi-2.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "10f29f9ab15af75e089278a70eca5121c4c27682f56f21fe5d2fd1ca9bb29ca9"
+      },
+      "questions": [
+        "claim:remainder-development",
+        "claim:remainder-media"
+      ],
+      "assessment": "Development overview and 30 citation targets inspected. Separate plans, speculation and release expectations; retain the recorded source date rather than presenting a newly verified update."
+    },
+    {
+      "id": "changelog",
+      "existence": "Permanent ID, address, pinned checksum, categories and one reference/game/ editable home checked.",
+      "content": "Chronological structure, 533 version headings, stable/experimental distinctions, literal notes and the single comparison table inspected. Preservation checks cover the full text; individual historical fixes have not been independently reproduced.",
+      "organization": "Reviewed 533 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/changelog.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "f3522fbcb56f5ebe99e1c34f578acc5be3f7a883811ceadd21e15afde4d9f31c"
+      },
+      "questions": [
+        "claim:remainder-changelog",
+        "claim:remainder-media"
+      ],
+      "assessment": "Chronological structure, 533 version headings, stable/experimental distinctions, literal notes and the single comparison table inspected. Preservation checks cover the full text; individual historical fixes have not been independently reproduced."
+    },
+    {
+      "id": "credits",
+      "existence": "Permanent ID, address, pinned checksum, categories and one reference/game/ editable home checked.",
+      "content": "Game credits, names, roles and seven grouped headings inspected. Preserve contributor wording and distinguish this game-credit list from wiki contribution guidance.",
+      "organization": "Reviewed 7 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/credits.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "464a2526bc63a8d5caeed0b265ffaf996a252508a07e3f83dc25cf737533e81b"
+      },
+      "questions": [
+        "claim:remainder-credits",
+        "claim:remainder-media"
+      ],
+      "assessment": "Game credits, names, roles and seven grouped headings inspected. Preserve contributor wording and distinguish this game-credit list from wiki contribution guidance."
+    },
+    {
+      "id": "kenshi-original-soundtrack",
+      "existence": "Permanent ID, address, pinned checksum, categories and one reference/game/ editable home checked.",
+      "content": "Track list, credited composer, source quotation and dynamic-music description inspected. Price is a historical source claim, not a current offer.",
+      "organization": "Reviewed 1 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/kenshi-original-soundtrack.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "b5ee871e4eb82c01298106cd5aa5f487a91197f427b71f2736217536fa6cbde7"
+      },
+      "questions": [
+        "claim:remainder-commerce",
+        "claim:remainder-media"
+      ],
+      "assessment": "Track list, credited composer, source quotation and dynamic-music description inspected. Price is a historical source claim, not a current offer."
+    },
+    {
+      "id": "steam-trading-cards",
+      "existence": "Permanent ID, address, pinned checksum, categories and one reference/game/ editable home checked.",
+      "content": "Card subjects and badge/reward prose inspected. Missing card artwork and reward terminology remain sourcing tasks; retain original qualifications.",
+      "organization": "Reviewed 3 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/steam-trading-cards.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "2e510674b9bdf510838c6dff164dfb49d3346ed1649a8729169ecb82e25ccf80"
+      },
+      "questions": [
+        "claim:remainder-commerce",
+        "claim:remainder-media"
+      ],
+      "assessment": "Card subjects and badge/reward prose inspected. Missing card artwork and reward terminology remain sourcing tasks; retain original qualifications."
+    },
+    {
+      "id": "barges",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/world-elements/ editable home checked.",
+      "content": "World-object description, three model suffixes and location links inspected. Preserve the inferred history without treating it as demonstrated geology or lore.",
+      "organization": "Reviewed 1 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/barges.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "2acb46a905a91a14579eba22ece10e4174f58a614bd0ccd0e82d1c1b73dbdcdb"
+      },
+      "questions": [
+        "claim:remainder-world"
+      ],
+      "assessment": "World-object description, three model suffixes and location links inspected. Preserve the inferred history without treating it as demonstrated geology or lore."
+    },
+    {
+      "id": "birds",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/world-elements/ editable home checked.",
+      "content": "Short world-effect description and five locations inspected. The assertion that birds do nothing remains a verification question.",
+      "organization": "Reviewed 1 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/birds.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "a7664fa52f341433af0d2971c2a129f5aac54ab3bc870108ae128c77cee74bdd"
+      },
+      "questions": [
+        "claim:remainder-world"
+      ],
+      "assessment": "Short world-effect description and five locations inspected. The assertion that birds do nothing remains a verification question."
+    },
+    {
+      "id": "urchin",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/world-elements/ editable home checked.",
+      "content": "Object name LandUrchin01, southern-location links and speculative origin inspected. Preserve the explicit uncertainty about fauna, flora and past water levels.",
+      "organization": "Reviewed 1 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/urchin.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "91e74dbe1be49bd550b689327316a4b14d900d5342685c93a4905523b33260a2"
+      },
+      "questions": [
+        "claim:remainder-world"
+      ],
+      "assessment": "Object name LandUrchin01, southern-location links and speculative origin inspected. Preserve the explicit uncertainty about fauna, flora and past water levels."
+    },
+    {
+      "id": "ska",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/unused/ editable home checked.",
+      "content": "Unused FCS town description, faction, town type and one Citizen resident inspected. Do not imply this record is an obtainable or visible settlement.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/ska.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "dba3d96855f1b6250922b0194944c47c01e41121632922c354ee1ad153068361"
+      },
+      "questions": [
+        "claim:remainder-world"
+      ],
+      "assessment": "Unused FCS town description, faction, town type and one Citizen resident inspected. Do not imply this record is an obtainable or visible settlement."
+    },
+    {
+      "id": "emperor-anzai",
+      "existence": "Permanent ID, address, pinned checksum, categories and one characters/historical/ editable home checked.",
+      "content": "Historical ruler relationships and Puppet source link inspected. Preserve the belief qualification around Longen and the nobles; narrative inference remains open.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/emperor-anzai.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "e0a3f004b1bd44bac1dfb6d79077d5447020c887ea0e6886b1e62eae5dc961d1"
+      },
+      "questions": [
+        "claim:remainder-world"
+      ],
+      "assessment": "Historical ruler relationships and Puppet source link inspected. Preserve the belief qualification around Longen and the nobles; narrative inference remains open."
+    },
+    {
+      "id": "kenshi-wiki",
+      "existence": "Permanent ID, address, pinned checksum, categories and one reference/wiki/ editable home checked.",
+      "content": "Old Fandom landing-page material, its counts and four layout tables inspected. Preserve as a labeled historical document; it does not describe the current rebuild's services or totals.",
+      "organization": "Reviewed 3 headings and 4 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/kenshi-wiki.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "1272c0b65a82aac651ebebfb7369ccf6441952199f92b10ae5794da8c898d986"
+      },
+      "questions": [
+        "claim:remainder-historical-wiki",
+        "claim:remainder-media"
+      ],
+      "assessment": "Old Fandom landing-page material, its counts and four layout tables inspected. Preserve as a labeled historical document; it does not describe the current rebuild's services or totals."
+    },
+    {
+      "id": "kenshi/lua",
+      "existence": "Permanent ID, address, pinned checksum, categories and one reference/wiki/ editable home checked.",
+      "content": "Historical Scribunto/module/template instructions inspected. Explicitly distinguish them from the current Git-backed Astro wiki; retain source examples and related links.",
+      "organization": "Reviewed 1 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/kenshi/lua.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "3214d41d13a676593e171b35240f8638435d72613bf4d8d1ea8a964263279309"
+      },
+      "questions": [
+        "claim:remainder-historical-wiki"
+      ],
+      "assessment": "Historical Scribunto/module/template instructions inspected. Explicitly distinguish them from the current Git-backed Astro wiki; retain source examples and related links."
+    },
+    {
+      "id": "kenshi-dedicated-server-providers",
+      "existence": "Permanent ID, address, pinned checksum, categories and one reference/multiplayer/ editable home checked.",
+      "content": "Inherited provider table and minimum-slot price qualification inspected. Preserve values, blank cells, locations and features as historical listings, without implying verified present service availability.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/kenshi-dedicated-server-providers.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "40464aede2297918053f74d992c7bb3e8dd9c411250cef1ebc819a0e95b9184c"
+      },
+      "questions": [
+        "claim:remainder-historical-wiki",
+        "claim:remainder-provider-mismatch"
+      ],
+      "assessment": "Inherited provider table and minimum-slot price qualification inspected. Preserve values, blank cells, locations and features as historical listings, without implying verified present service availability."
+    },
+    {
+      "id": "dedicated-server-providers/rules",
+      "existence": "Permanent ID, address, pinned checksum, categories and one reference/multiplayer/ editable home checked.",
+      "content": "Inherited listing-editing and moderation instructions inspected. Preserve as historical Fandom policy; it does not establish present FreshWiki permissions or sanctions.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/dedicated-server-providers/rules.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "11635465c60b4a53d370c9e8941642a33b5d024b49126d54811d8e6f5c746bbc"
+      },
+      "questions": [
+        "claim:remainder-historical-wiki"
+      ],
+      "assessment": "Inherited listing-editing and moderation instructions inspected. Preserve as historical Fandom policy; it does not establish present FreshWiki permissions or sanctions."
+    }
+  ],
+  "editorialChanges": []
+}

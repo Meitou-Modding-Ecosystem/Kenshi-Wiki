@@ -1,0 +1,156 @@
+[
+  {
+    "number": 1,
+    "name": "building-pilots",
+    "folder": "01-building-pilots",
+    "articles": 3,
+    "pages": 1436,
+    "verified": 3,
+    "icons": 0,
+    "links": {
+      "resolved": 4,
+      "introduced": 13,
+      "remaining": 794
+    }
+  },
+  {
+    "number": 2,
+    "name": "building-variants",
+    "folder": "02-building-variants",
+    "articles": 3,
+    "pages": 1439,
+    "verified": 6,
+    "icons": 0,
+    "links": {
+      "resolved": 3,
+      "introduced": 5,
+      "remaining": 796
+    }
+  },
+  {
+    "number": 3,
+    "name": "building-conditions",
+    "folder": "03-building-conditions",
+    "articles": 3,
+    "pages": 1442,
+    "verified": 9,
+    "icons": 0,
+    "links": {
+      "resolved": 3,
+      "introduced": 5,
+      "remaining": 798
+    }
+  },
+  {
+    "number": 4,
+    "name": "building-overviews",
+    "folder": "04-building-overviews",
+    "articles": 3,
+    "pages": 1445,
+    "verified": 12,
+    "icons": 45,
+    "links": {
+      "resolved": 3,
+      "introduced": 12,
+      "remaining": 807
+    }
+  },
+  {
+    "number": 5,
+    "name": "building-siblings-1",
+    "folder": "05-building-siblings-1",
+    "articles": 22,
+    "pages": 1467,
+    "verified": 34,
+    "icons": 68,
+    "links": {
+      "resolved": 23,
+      "introduced": 9,
+      "remaining": 793
+    }
+  },
+  {
+    "number": 6,
+    "name": "building-siblings-2",
+    "folder": "06-building-siblings-2",
+    "articles": 22,
+    "pages": 1489,
+    "verified": 56,
+    "icons": 68,
+    "links": {
+      "resolved": 22,
+      "introduced": 12,
+      "remaining": 783
+    }
+  },
+  {
+    "number": 7,
+    "name": "building-siblings-3",
+    "folder": "07-building-siblings-3",
+    "articles": 22,
+    "pages": 1511,
+    "verified": 78,
+    "icons": 126,
+    "links": {
+      "resolved": 22,
+      "introduced": 8,
+      "remaining": 769
+    }
+  },
+  {
+    "number": 8,
+    "name": "building-siblings-4",
+    "folder": "08-building-siblings-4",
+    "articles": 22,
+    "pages": 1533,
+    "verified": 100,
+    "icons": 126,
+    "links": {
+      "resolved": 22,
+      "introduced": 4,
+      "remaining": 751
+    }
+  },
+  {
+    "number": 9,
+    "name": "building-siblings-5",
+    "folder": "09-building-siblings-5",
+    "articles": 22,
+    "pages": 1555,
+    "verified": 122,
+    "icons": 126,
+    "links": {
+      "resolved": 22,
+      "introduced": 5,
+      "remaining": 734
+    }
+  },
+  {
+    "number": 10,
+    "name": "building-siblings-6",
+    "folder": "10-building-siblings-6",
+    "articles": 22,
+    "pages": 1577,
+    "verified": 144,
+    "icons": 126,
+    "links": {
+      "resolved": 22,
+      "introduced": 3,
+      "remaining": 715
+    }
+  },
+  {
+    "number": 11,
+    "name": "building-siblings-7",
+    "folder": "11-building-siblings-7",
+    "articles": 22,
+    "pages": 1599,
+    "verified": 166,
+    "icons": 126,
+    "links": {
+      "resolved": 22,
+      "introduced": 6,
+      "remaining": 699
+    }
+  }
+]

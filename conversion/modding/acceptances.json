@@ -1,0 +1,114 @@
+[
+  {
+    "number": 1,
+    "name": "modding-fcs",
+    "folder": "01-modding-fcs",
+    "articles": 3,
+    "pages": 2074,
+    "verified": 3,
+    "icons": 0,
+    "links": {
+      "resolved": 3,
+      "introduced": 2,
+      "remaining": 270
+    }
+  },
+  {
+    "number": 2,
+    "name": "modding-structures",
+    "folder": "02-modding-structures",
+    "articles": 3,
+    "pages": 2077,
+    "verified": 6,
+    "icons": 0,
+    "links": {
+      "resolved": 3,
+      "introduced": 2,
+      "remaining": 269
+    }
+  },
+  {
+    "number": 3,
+    "name": "modding-pr43",
+    "folder": "03-modding-pr43",
+    "articles": 4,
+    "pages": 2081,
+    "verified": 10,
+    "icons": 0,
+    "links": {
+      "resolved": 4,
+      "introduced": 8,
+      "remaining": 273
+    }
+  },
+  {
+    "number": 4,
+    "name": "modding-projects",
+    "folder": "04-modding-projects",
+    "articles": 4,
+    "pages": 2085,
+    "verified": 14,
+    "icons": 0,
+    "links": {
+      "resolved": 3,
+      "introduced": 1,
+      "remaining": 271
+    }
+  },
+  {
+    "number": 5,
+    "name": "modding-siblings-1",
+    "folder": "05-modding-siblings-1",
+    "articles": 23,
+    "pages": 2108,
+    "verified": 37,
+    "icons": 0,
+    "links": {
+      "resolved": 23,
+      "introduced": 12,
+      "remaining": 260
+    }
+  },
+  {
+    "number": 6,
+    "name": "modding-siblings-2",
+    "folder": "06-modding-siblings-2",
+    "articles": 23,
+    "pages": 2131,
+    "verified": 60,
+    "icons": 0,
+    "links": {
+      "resolved": 23,
+      "introduced": 7,
+      "remaining": 244
+    }
+  },
+  {
+    "number": 7,
+    "name": "modding-siblings-3",
+    "folder": "07-modding-siblings-3",
+    "articles": 22,
+    "pages": 2153,
+    "verified": 82,
+    "icons": 0,
+    "links": {
+      "resolved": 22,
+      "introduced": 9,
+      "remaining": 231
+    }
+  },
+  {
+    "number": 8,
+    "name": "modding-siblings-4",
+    "folder": "08-modding-siblings-4",
+    "articles": 22,
+    "pages": 2175,
+    "verified": 104,
+    "icons": 0,
+    "links": {
+      "resolved": 17,
+      "introduced": 11,
+      "remaining": 225
+    }
+  }
+]

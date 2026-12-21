@@ -1,0 +1,100 @@
+[
+  {
+    "number": 1,
+    "name": "event-pilots",
+    "folder": "01-event-pilots",
+    "articles": 3,
+    "pages": 1945,
+    "verified": 3,
+    "icons": 0,
+    "links": {
+      "resolved": 4,
+      "introduced": 17,
+      "remaining": 389
+    }
+  },
+  {
+    "number": 2,
+    "name": "event-structures",
+    "folder": "02-event-structures",
+    "articles": 3,
+    "pages": 1948,
+    "verified": 6,
+    "icons": 0,
+    "links": {
+      "resolved": 3,
+      "introduced": 1,
+      "remaining": 387
+    }
+  },
+  {
+    "number": 3,
+    "name": "event-trade-stock",
+    "folder": "03-event-trade-stock",
+    "articles": 3,
+    "pages": 1951,
+    "verified": 9,
+    "icons": 0,
+    "links": {
+      "resolved": 3,
+      "introduced": 0,
+      "remaining": 384
+    }
+  },
+  {
+    "number": 4,
+    "name": "event-overview-and-routes",
+    "folder": "04-event-overview-and-routes",
+    "articles": 7,
+    "pages": 1958,
+    "verified": 16,
+    "icons": 0,
+    "links": {
+      "resolved": 7,
+      "introduced": 0,
+      "remaining": 377
+    }
+  },
+  {
+    "number": 5,
+    "name": "event-siblings-1",
+    "folder": "05-event-siblings-1",
+    "articles": 21,
+    "pages": 1979,
+    "verified": 37,
+    "icons": 0,
+    "links": {
+      "resolved": 21,
+      "introduced": 0,
+      "remaining": 356
+    }
+  },
+  {
+    "number": 6,
+    "name": "event-siblings-2",
+    "folder": "06-event-siblings-2",
+    "articles": 21,
+    "pages": 2000,
+    "verified": 58,
+    "icons": 0,
+    "links": {
+      "resolved": 21,
+      "introduced": 0,
+      "remaining": 335
+    }
+  },
+  {
+    "number": 7,
+    "name": "event-siblings-3",
+    "folder": "07-event-siblings-3",
+    "articles": 20,
+    "pages": 2020,
+    "verified": 78,
+    "icons": 0,
+    "links": {
+      "resolved": 20,
+      "introduced": 0,
+      "remaining": 315
+    }
+  }
+]

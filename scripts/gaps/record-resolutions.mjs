@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {readFileSync,writeFileSync,existsSync} from 'node:fs';
+import {appendAcceptedResolutions} from './core.mjs';
+const get=file=>JSON.parse(readFileSync(file));
+const family=process.argv[2]??'races',acceptanceFile='conversion/'+family+'/acceptances.json';
+const report=get('reports/gaps/register.json'),accepted=get(acceptanceFile),last=accepted.at(-1);
+assert.equal(last?.pages,report.scope.currentPages,'Accept the current batch before recording resolutions');
+const file='conversion/gaps/resolutions.json',history=existsSync(file)?get(file):{version:1,records:[]};
+const updated=appendAcceptedResolutions(history,report,acceptanceFile+'#'+last.name);
+writeFileSync(file,JSON.stringify(updated,null,2)+'\n');console.log(updated.records.length+' accepted resolution records retained.');

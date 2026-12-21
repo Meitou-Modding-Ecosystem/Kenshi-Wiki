@@ -1,0 +1,2041 @@
+{
+  "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+  "articles": [
+    {
+      "id": "technology",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: A bigger, better research desk would allow us to research bigger, better things.Tech Level Description Tech defines the level of development (the highest level of research bench you can build). New levels allow the player to build new structures and research further. Characters with higher science skill will research new tech faster. Technology falls into 8 different categories, with 6 different levels, the higher-level permits more advanced technology in their respective category. Some tech can only be learned from blueprints. For a complete overview and a technology tree go here. For a category page of everything relating to technology go here. Technology Branches Core Tech Crafting Tech Defense Tech Electrics Tech Farming Tech Industry Tech Smithing Tech Training Tech",
+      "organization": "Reviewed 1 headings and 0 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/technology.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "6ce457de816bf240e3c810207f0bc8874bcf789253faae79420ca9ccff779f2c"
+      },
+      "questions": [
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "tech-tree",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: User:Skelliboi: I made up a quick tech tree based off of the wiki information as of 02/16/2020 I think it is accurate for 1.0.40 build if it is not I can try to edit it at a later date since I have been unable to find a tech tree myself in the 7 years I’ve played I got frustrated and did it myself. I don’t care if you spread it I’m not here for recognition I’m here as a lover of the game. User:FrankieWuzTaken: Removed a few research which no longer exist. Fixed some typos… Quite shoddily to be honest but hey it gets the job done. Also moved Lockpicking 3 to Technology 4 section as well as listed all materials needed for each research. Lone researches with “,” after an item means it uses the two items listed. The lines show which research uses those materials. The Red lines just split up some materials to make it less confusing. Research with multiple “levels” like Advanced Battery Capacity show the materials in order. So the first one is for the first level shown and so on. Major props to Skelliboi for making this in the first place. Note Counting the amount of books, ancient science books, engineering research and AI cores showed in the tech tree (Not sure if i counted right) are: 317 Books 157 Ancient Science Books 19 Engineering Researches 29 AI Cores For adding you need these extra items: c.15,000 2x Cactus 2x Cotton 2x Hemp 2x RiceWeed 2x Wheatstraw",
+      "organization": "Reviewed 1 headings and 0 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/tech-tree.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "b4f076642f1cd2250418a10afee6cee7cb07e48add938f0de810addf2e0d5f68"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-tree-missing-diagram"
+      ]
+    },
+    {
+      "id": "tech-level-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Tech Level 3 Details Estimated Time 10 Hours Tech Level 2 Costs 10 Books Requirements Tech Level 2 Results New Building(s) Research Bench III Required For Tech Level 4 A bigger, better research desk would allow us to research bigger, better things.In-game description Tech Level 4 Details Estimated Time 16 Hours Tech Level 3 Costs 4 Ancient Science Books Requirements Tech Level 3 Results New Building(s) Research Bench IV Required For Tech Level 5 Tech Level 5 Details Estimated Time 24 Hours Tech Level 4 Costs 8 Ancient Science Books Requirements Tech Level 4 Results New Building(s) Research Bench V Required For Tech Level 6 Tech Level 6 Details Estimated Time 32 Hours Tech Level 5 Costs 2 AI Cores Requirements Tech Level 5 Results New Building(s) Research Bench VI Tech Levels serve as a gating mechanism to other Technologies. They ensure that a player must research in tiers before reaching late game technological wonders such as Hydroponics or Automated Mining Tech. Players are required to begin their research with a Small Research Bench at Tech Level I. Progression to Tech Level II unlocks Research Bench II, and so forth. These advancements are made by researching the next tier and having the appropriate materials. Books are the only requirement initially for many forms of research. Greater levels require rarer items such as Ancient Science Books or AI Cores.",
+      "organization": "Reviewed 35 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/tech-level-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "c7bfc92b71b6e42779b2f2bafe113b7c224edf7aebec573372ff82ebdc54d506"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "small-house-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: We need something bigger than a shack if we are going to get any work done.In-game description Small House is Core Tech which unlocks the ability for players to construct a Storm House. This research is required to research and unlock Tech Level 2. Storm Houses are required for Tech Level 2 because they are large enough to fit a Research Bench II inside of them. They have a roof which is accessible to the player, allowing for four times the building space compared to the Small Shack.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/small-house-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "309f65b04ee987debe8a54d5aac13379930402e0b8b218eb2c07c2a2a215a4fd"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "robotics-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: This article is about Robotics technology research. For the Robotics skill, see Robotics. Regular first aid kits are no help for Skeletons, we would need to craft special machinery kits to repair any damage.In-game description Robotics is Crafting Tech which unlocks the ability for the player to construct and use a Robotics Bench. This research is necessary for some later research, most notably research into crafting Robot Limbs, starting with Hiver Skeleton Arms.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/robotics-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "2c6d7dbfbb686a4ab0fd949963359aa6bd39940e083823c2eaf91781f0428c84"
+      },
+      "questions": [
+        "claim:technology-hiver-first-research",
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints",
+        "claim:technology-robotics-duration-conflict"
+      ]
+    },
+    {
+      "id": "advanced-battery-capacity-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Advanced Battery Capacity 2 Details Estimated Time 7 Hours Tech Level 5 Costs 2 Ancient Science Books Requirements Batteries, Advanced Battery Capacity Results Improvements +60 Power capacity to Battery Bank Required For Advanced Battery Capacity 3 Advanced Battery Capacity 3 Details Estimated Time 11 Hours Tech Level 5 Costs 3 Ancient Science Books Requirements Batteries, Advanced Battery Capacity 2 Results Improvements +60 Power capacity to Battery Bank Required For Advanced Battery Capacity 4 Advanced Battery Capacity 4 Details Estimated Time 16 Hours Tech Level 5 Costs 4 Ancient Science Books Requirements Batteries, Advanced Battery Capacity 3 Results Improvements +60 Power capacity to Battery Bank Required For Advanced Battery Capacity 5 Advanced Battery Capacity 5 Details Estimated Time 24 Hours Tech Level 5 Costs 5 Ancient Science Books Requirements Batteries, Advanced Battery Capacity 4 Results Improvements +60 Power capacity to Battery Bank Required For Advanced Battery Capacity 6 Advanced Battery Capacity 6 Details Estimated Time 35 Hours Tech Level 5 Costs 6 Ancient Science Books Requirements Batteries, Advanced Battery Capacity 5 Results Improvements +60 Power capacity to Battery Bank Each advancement in this study can increase battery capacity by 60In-game description Advanced Battery Capacity are Electrics Tech upgrades to player outposts. This technology does not require any building upgrades, instead instantly changing the values already in place.",
+      "organization": "Reviewed 44 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/advanced-battery-capacity-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "f0476dfa1cd2f98196cdd1aed5dbdc79631904acb605f34943c79f2b031cbdb3"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints",
+        "claim:technology-tier-order"
+      ]
+    },
+    {
+      "id": "crafting-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Well, I guess we'll be crafting our own gear from now on then... Since it's gonna cost a POOBILLION Cats to buy a stinkin' loaf of bread now!Hobbs, if Longen is not alive Crafting Tech is one of the Technology branches. This tech category primarily involves the creation of Fabrics and Robot Limbs. A lot of research which the player might consider to be crafting (Splints, Clothing Manufacture, etc.) are actually contained in the Smithing Tech branch. Tech Level 1 Tech Level 2 Tech Level 3 Tech Level 4 Tech Level 5 Tech Level 6",
+      "organization": "Reviewed 6 headings and 16 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/crafting-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "95c0dd3b46ad2cc55b5028fa0b8528e1091eb4f42de71ec1c61a1d4e8b6443c7"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints",
+        "claim:technology-robotics-duration-conflict"
+      ]
+    },
+    {
+      "id": "basic-weapon-smithing-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: The starting point of crafting our own weapons.In-game Description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/basic-weapon-smithing-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "de3d7d5a4a7bb229391fd592b166c0a9d933223462086dd9e19cb1b07385e8ac"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "advanced-battery-power-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Advanced Battery Power 2 Details Estimated Time 7 Hours Tech Level 5 Costs 2 Ancient Science Books Requirements Batteries, Advanced Battery Power Results Improvements +10 Power to Battery Bank Required For Advanced Battery Power 3 Advanced Battery Power 3 Details Estimated Time 14 Hours Tech Level 5 Costs 3 Ancient Science Books Requirements Batteries, Advanced Battery Power 2 Results Improvements +10 Power to Battery Bank Required For Advanced Battery Power 4 Advanced Battery Power 4 Details Estimated Time 28 Hours Tech Level 5 Costs 4 Ancient Science Books Requirements Batteries, Advanced Battery Power 3 Results Improvements +10 Power to Battery Bank Required For Advanced Battery Power 5 Advanced Battery Power 5 Details Estimated Time 55 Hours Tech Level 5 Costs 8 Ancient Science Books Requirements Batteries, Advanced Battery Power 4 Results Improvements +10 Power to Battery Bank Required For Advanced Battery Power 6 Advanced Battery Power 6 Details Estimated Time 110 Hours Tech Level 5 Costs 16 Ancient Science Books Requirements Batteries, Advanced Battery Power 5 Results Improvements +10 Power to Battery Bank A potential 10kw increase to battery output powerIn-game description Advanced Battery Power is Electrics Tech which upgrades the Battery Bank building. This research is instantly applied to the player’s outposts and does not require building upgrades to be in effect.",
+      "organization": "Reviewed 44 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/advanced-battery-power-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "7921109334320fe41a197162564e100c033b48d505a2849aa15703d06938d5d1"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints",
+        "claim:technology-tier-order"
+      ]
+    },
+    {
+      "id": "advanced-cooking-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Better food can be made if more ingredients are availableIn-game description Advanced Cooking is Tech which unlocks the ability to cook high quality food.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/advanced-cooking-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "d86f4cda44f6499dc90d76359f920f74e3c436f7a7c84570482902b345863ead"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "advanced-harpoonery-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Contains theories for ridiculous looking, advanced harpoon turret designs that can supposedly fire multiple shots.In-game description Advanced Harpoonery is Defense Tech which unlocks the ability to research new types of Turrets.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/advanced-harpoonery-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "874e0eaf15a03794f3495faf4ed01030ff572ff7b65805359cbcac59520ac507"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "advanced-medicine-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Advanced first aid kits would last longer and save more lives.In-game description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/advanced-medicine-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "509492ce4ab0edb4e6d4f8c0d95d714634558b0729001a704ee44b71eaac98d4"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "advanced-splints-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Splint kits would allow medics to add support to leg injuries, helping you out-run cannibals and stuff.In-game description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/advanced-splints-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "f175a9016deabbd6d6dfc5f5588d60011f1827b691f9035a8d9b7f1de1cd5c09"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "advanced-stone-mining-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Advanced Stone Mining 2 Details Estimated Time 6 Hours Tech Level 4 Costs 2 Ancient Science Book Requirements Improved Stone Mining, Automated Mining Tech, Advanced Stone Mining Results New Building(s) Stone Mine VI Required For Hybrid Stone Mine Advanced Stone Mining is Industry Tech required to unlock higher level Stone Mines.",
+      "organization": "Reviewed 9 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/advanced-stone-mining-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "787222b7a30943f3f6e439d5b3a9af1603575529c15f725959e3f43aeef3882b"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "advanced-training-dummies-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: A specially made training dummy, its pretty clever. It will let rookies train their attack skills up to level 15. There's no way a rookie can take his training any further than this without facing real combat.In-game description Advanced Training Dummies is Training Tech.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/advanced-training-dummies-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "394a773653516f767bd6875cced24867053f85ec6453e42ab13d08e8f64af698"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "advanced-weapon-grades-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Advanced Weapon Grades 2 Details Estimated Time 3 Hours Tech Level 4 Costs 2 Ancient Science Books Requirements Basic Weapon Grades, Advanced Weapon Grades Results Improvements Allow Crafting Weapon Model: Catun No.3 Required For Advanced Weapon Grades 3 One day we will have the greatest swordsmiths in the world and blades that can cut a man clean in half with a single cut. Today though, we will have generic rubbish.In-game Description Advanced Weapon Grades 3 Details Estimated Time 4 Hours Tech Level 5 Costs 3 Ancient Science Books Requirements Basic Weapon Grades, Advanced Weapon Grades 2 Results Improvements Allow Crafting Weapon Model: Mk I Required For Advanced Weapon Grades 4 Advanced Weapon Grades 4 Details Estimated Time 4 Hours Tech Level 5 Costs 4 Ancient Science Books Requirements Basic Weapon Grades, Advanced Weapon Grades 3 Results Improvements Allow Crafting Weapon Model: Mk II Required For Advanced Weapon Grades 5 Advanced Weapon Grades 5 Details Estimated Time 5 Hours Tech Level 5 Costs 5 Ancient Science Books Requirements Basic Weapon Grades, Advanced Weapon Grades 4 Results Improvements Allow Crafting Weapon Model: Mk III",
+      "organization": "Reviewed 35 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/advanced-weapon-grades-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "e627912d111d917cb204f8cea6291fc1e9d4f0f4bbd0ae89c38fb05f963bfdca"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "advanced-weapon-smithing-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Advanced Weapon Smithing 2 Details Estimated Time 4 hours Tech Level 5 Costs 2 Ancient Science Books Requirements Advanced Weapon Smithing Results New Building(s) Weapon Smith III A better bench is needed to make the higher level stuff.In-game description For a list of all the weapons that can be smithed click here: List of Player Made Weapons.",
+      "organization": "Reviewed 8 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/advanced-weapon-smithing-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "70b10306e81b4c740683ad89e051bf21ccd77926cbdd001cb8b2502bd16fa1b3"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "advanced-wind-generator-theory-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: A more powerful large wind generator, with double the potential output.In-game description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/advanced-wind-generator-theory-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "c055b2e8550664982b4bd3f3256eecfe14138d24bf96540369f800f63133d5b9"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "amplified-generators-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Amplified Generators 2 Details Estimated Time 6 Hours Tech Level 5 Costs 2 Ancient Science Books Requirements Fuel Generator Theory, Amplified Generators Results Improvements +15 Power to Generator II A further 15kw upgrade to all generators.In-game description Amplified Generators are Electrics Tech which instantly upgrades Power generators for all of the player’s outposts. Contrary to the description, this upgrade only applies towards the 2nd version of fuel generator.",
+      "organization": "Reviewed 8 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/amplified-generators-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "d6ac61324302aa4d241be97a9e16e7fc0a562211421f340b20460c0a7cf4615b"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints",
+        "claim:technology-tier-order"
+      ]
+    },
+    {
+      "id": "assassin-training-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Assassin Training II Details Estimated Time 3 Hours Tech Level 3 Costs 4 Books Requirements Assassin Training Results New Building(s) Assassination Dummy II Required For Assassin Training III Assassin Training III Details Estimated Time 4 Hours Tech Level 4 Costs 6 Books Requirements Assassin Training II Results New Building(s) Assassination Dummy III Train like a ninja and learn to knock people out from behind.In-game description",
+      "organization": "Reviewed 17 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/assassin-training-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "02ecba47172b4de7a45b4476c17b39d94235b505b59d2ff20ac4818b78e4efd8"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "automated-hybrid-mine-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Table-only source reviewed; values, labels, units and links retained.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/automated-hybrid-mine-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "5612e936b79740d1a78a9c28ed93d4b8e66386ebc6a8324e953322631998df62"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "automated-mining-tech-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: We're not going to get any further mining resources by hand. It's time to take it to the next level!In-game description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/automated-mining-tech-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "8c8e92d13e884951746ed1805628e5cb946b62b73069dab713a8d781602d52e9"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "automatic-flour-grinding-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Automatic Flour Grinding is Farming Tech which allows the player to construct an Automatic Grain Silo. This research makes turning Wheatstraw into Strawflour more convenient. Players who plan on Cooking Bread often should consider completing this research.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/automatic-flour-grinding-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "48ef951fb8b4acc234accad1010fbb3de1bf5a1dac27097e9057396e279cdeb0"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "automatic-loom-cotton-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: An automatic version of the loom that requires minimal human workIn-game Description Automatic Loom (cotton) is Crafting Tech research which allows the player to construct a Cotton Auto-Loom. This is the cotton equivalent of Automatic Loom (Hemp). This research can be helpful for players who craft a lot of armour and create Fabrics from Cotton.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/automatic-loom-cotton-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "f80467f03431fa4149a5cbe044bd28d61dfa4e86c3734105db6233b05d1f4d62"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "automatic-loom-hemp-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: An automatic version of the loom that requires minimal human workIn-game Description Automatic Loom (Hemp) is Crafting Tech research which allows the player to construct a Hemp Auto-Loom. This is the Hemp equivalent of Automatic Loom (Cotton). This research can be helpful for players who craft a lot of armour and create Fabrics from Hemp. Though caution should be taken as Hemp is considered to be Illegal by the United Cities.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/automatic-loom-hemp-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "58ebebac24034a63f28c2f908a5e84d11964b53053d853dc60341b37147cf6cd"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "baking-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Wheatstraw isn't edible until you bake it into bread.In-game description Baking is Farming Tech which allows the player to construct buildings related to Strawflour and Bread.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/baking-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "39f675cbde0b000d87e23590ced333ac986dbf28a8b5dfb3ae8540bab1f8a543"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "basic-exterior-lighting-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Some basic lighting so we're not working in the darknessIn-game description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/basic-exterior-lighting-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "b3329ef8745c09c92fced42f5b48e68e5e984fe79eb0d31c459cc6db0a09478c"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "basic-first-aid-kits-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: First aid kits save lives, we need to look at being able to create our own.In-game description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/basic-first-aid-kits-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "2c1b61a64c0c6079bd348efa9b937049bbe864af2754903308a84c91dc916479"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "basic-weapon-grades-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: One day we will have the greatest swordsmiths in the world and blades that can cut a man clean in half with a single cut. Today though, we will have rusted junk.In-game Description Basic Weapon Grades is Smithing Tech which unlocks better craftable grades. After researching this, these weapon models are automatically craftable to any characters with the required levels. Weapon Smithing is the only type of crafting which requires additional research to improve output. Basic Weapon Grades (2) Details Estimated Time 2 Hours Tech Level 2 Costs 3 Books Requirements Basic Weapon Grades, Basic Weapon Smithing Results Improvements Allow Crafting Weapon Model: Mid-Grade Salvage Required For Basic Weapon Grades (3) Basic Weapon Grades (3) Details Estimated Time 3 Hours Tech Level 2 Costs 4 Books Requirements Basic Weapon Grades (2), Basic Weapon Smithing Results Improvements Allow Crafting Weapon Model: Old Refitted Blade Required For Basic Weapon Grades (4) Basic Weapon Grades (4) Details Estimated Time 3 Hours Tech Level 2 Costs 5 Books Requirements Basic Weapon Grades (3) Results Improvements Allow Crafting Weapon Model: Refitted Blade Required For Basic Weapon Grades (5) Basic Weapon Grades (5) Details Estimated Time 7 Hours Tech Level 3 Costs 6 Books Requirements Basic Weapon Grades (4) Results Improvements Allow Crafting Weapon Model: Catun No.1 Required For Advanced Weapon Grades",
+      "organization": "Reviewed 36 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/basic-weapon-grades-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "aa12a1e1b9812d555cdcd965da6767d3c349c1e945dce10c22fc897e47e7037c"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "batteries-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Batteries can store excess power and keep things running during emergencies. They are especially important if you rely on wind power.In-game quote Batteries is Electrics Tech which unlocks the ability to construct Battery Banks. There are many research paths to upgrade these buildings after. Batteries are not built fully charged and need a power source as input.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/batteries-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "0aae64e515ab020b0bdcf216e57c4ec1d2378ed06eafd44e724ae8544b617ed7"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "battery-capacity-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Battery Capacity 2 Details Estimated Time 5 Hours Tech Level 3 Costs 4 Books Requirements Battery Capacity Results Improvements +60 Power Capacity to Battery Bank Required For Battery Capacity 3 Battery Capacity 3 Details Estimated Time 7 Hours Tech Level 3 Costs 5 Books Requirements Battery Capacity 2 Results Improvements +60 Power Capacity to Battery Bank Required For Battery Capacity 4 Battery Capacity 4 Details Estimated Time 10 Hours Tech Level 3 Costs 6 Books Requirements Battery Capacity 3 Results Improvements +60 Power Capacity to Battery Bank Each advancement in this study can increase battery capacity by 60In-game quote",
+      "organization": "Reviewed 26 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/battery-capacity-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "e97741c4c1df9ef50eeb2e6f1ab607b890bc3834958fc92e1e3d0600e5d89cc5"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints",
+        "claim:technology-tier-order"
+      ]
+    },
+    {
+      "id": "battery-power-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Battery Power 2 Details Estimated Time 5 Hours Tech Level 3 Costs 3 Books Requirements Batteries, Battery Power Results Improvements +10 Power to Battery Bank Required For Battery Power 3 Battery Power 3 Details Estimated Time 9 Hours Tech Level 3 Costs 4 Books Requirements Batteries, Battery Power 2 Results Improvements +10 Power to Battery Bank Required For Battery Power 4 Battery Power 4 Details Estimated Time 17 Hours Tech Level 3 Costs 8 Books Requirements Batteries, Battery Power 3 Results Improvements +10 Power to Battery Bank A potential 10kw increase to battery output powerIn-game description Battery Power is Electrics Tech which allows the player to upgrade their Battery Bank buildings. This research does not require the buildings to be rebuilt and will be implemented instantaneously. This research is good for players who have large bases or simply want to use more power without more generators.",
+      "organization": "Reviewed 26 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/battery-power-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "945295df45b4b1da618753f0ee4ea09956630893a422cd3b67996997e0f910e6"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints",
+        "claim:technology-tier-order"
+      ]
+    },
+    {
+      "id": "beds-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Somewhere to rest and heal faster.In-game description Beds is a Level II Core Tech which allows the player to construct Beds. This research is a must-have for all players, as even Skeleton characters can benefit from beds. Having player-owned beds can save a small number of Cats if built in town and can be the difference between life and death for players who have built a secluded outpost.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/beds-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "b9302e1fd2306eeb321ab2023cd2f42f0c97c9baf32989e5901c428c83876797"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "better-training-dummies-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: A better training dummy would let rookies train their attack skills up to about level 10.In-game description Better Training Dummies is Training Tech which allows the player to build upgraded Training Dummy buildings.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/better-training-dummies-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "1bdc307d96a78ef033e65a84a539c6961ffa5b871bb40e3d02dddff2f8a5cfac"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "biofuel-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: An ancient way of turning crops into generator fuel. Choose between electricity or starvation!In-game description Biofuel is Electrics Tech which unlocks the ability to construct two types of Biofuel Distilleries. Research into the third type of distillery is available after completion of this research. In areas where Power cannot be adequately generated from the wind, Generators are necessary. Since large quantities of Fuel are generally not available in shops, players should research the generation of biofuel.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/biofuel-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "02a8b4ee314ea0dac626f91c699f6b85368e966c2aa2bc905e2a8523483235ba"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "cactus-farming-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: A crop suitable for dry environments.In-game description Cactus Farming is Farming Tech which allows you to build a cactus farm. This research is very useful for players building outposts in dry environments. The cacti can be used as ingredients for Dustwiches or Chewsticks. With Rum Brewing researched players can also make Cactus Rum and sell it for a good profit.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/cactus-farming-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "8a6d1080961bee2cfa7d4c34509e46d3bed865c05e9f802146cd401ed9ec05f8"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "chain-armour-crafting-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Chainmail eh? That's going to be bloody fiddly isn't it?In-game description Chain Armour Crafting is Smithing Tech which unlocks the ability to create Chainmail Sheets and construct a Chain Armour Crafting Bench. All Armour made from chainmail requires additional Blueprints to craft. Players should ensure that their outpost has a good source of Steel Bars and Fabrics, both of which are required for creating Chain Armour. Making Chainmail Sheets is a good way to train a character’s Armour Smith stat.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/chain-armour-crafting-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "1b7257913cf9035090d305708436a423f9add3a6c9a7ab8fa196fd8788a6e820"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "clothing-manufacture-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: With this we could craft clothes and stuff. For wearing\"In-game description Clothing Manufacture is Smithing Tech which allows the player to construct a Clothing Bench and allows the crafting of a few items with that bench.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/clothing-manufacture-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "bd5f081a87e542acfca51097412d124643b5b4438d5758211670e768a0bfec55"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "composite-runners-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Using a lower friction material for the slide of a crossbow could increase the power by another 5%In-game description Bugs This research is currently bugged and will not add an additional 5% damage to Mounted Crossbows or Mounted Crossbow MkII if done after Crossbow Turret Strings (Tech). If done prior to the 10% research, it will be overwritten by it later. If not after the Crossbow Turret Strings research, it will override the 10% bonus with the 5% one until you save/load the game at which point the Crossbow Turret Strings (Tech) multiplier of 1.1x will be used again making this research useless. Attempts at modding this research to give 1.15x instead of 1.05x will result in the same overwrite of 1.1x after reloading. References",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/composite-runners-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "0f61162bc120243450182800e1ca905b78389a796a34ec9cfd238c482a1a424e"
+      },
+      "questions": [
+        "claim:technology-composite-runners-reload",
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "cooking-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: This tech is the introduction of tech for cooking.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/cooking-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "c7dcbc653dd032975019ff9016fddae850a93456da0e4a029eee2be3d392e86e"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "copper-alloys-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Copper Alloy Plates are required for more high-tech engineering projects.In-game description This research, available with a level 4 research bench, allows the player to craft Copper Alloy Plates and storage for them, that are used in a variety of high end-game buildings and defenses.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/copper-alloys-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "dea5f7b91d0ff68972780ea5f9db5d292da33eecec65000034f6df31a5af1ced"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "core-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Because knowledge is a valuable thing in this world. Someone has to try and protect it and spread it around.Bookshop Trader Tech Level 1 Gear Storage Item Storage Public Sales Small House Tech Level 2 Tech Level 2 Beds Medium Building Shells Tech Level 3 Tech Level 3 Heavy Building Foundations Large Building Shells Outpost Type III Tech Level 4 Tech Level 4 Copper Alloys Outpost Type IV Tech Level 5 Tech Level 5 Tech Level 6 Tech Level 6 None",
+      "organization": "Reviewed 6 headings and 0 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/core-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "4fdb059785a43dee430f3a267178edf2c34e20e7254b98d590369ea4ba2d84ff"
+      },
+      "questions": []
+    },
+    {
+      "id": "corpse-disposal-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Corpses make a mess and attract scavengers and predators and all kinds of trouble. Incineration would be the most effective solution.In-game description Corpse Disposal is Defense Tech which unlocks the ability to construct a Corpse Furnace. Certain fauna, such as river raptors, consume corpses. If players do not wish to attract these animals, they should use a corpse furnace to incinerate dead bodies collected near their outpost.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/corpse-disposal-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "f38e68a8fe5c34832bd8f6684d50ffb649a67d2d718fc5de91be662f851ebb40"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "cotton-farming-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: If we can farm cotton we can use it to manufacture fabrics.In-game description Cotton Farming is Farming Tech which allows the player to construct Cotton farms. This technology is good for players who have an outpost in a Zone which has a Green Environment. Cotton is a legal alternative to Hemp, and is used in the creation of Fabrics.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/cotton-farming-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "3daf5c1d771b691083649aadc09e86b58619ba5fe54efd2fef5b646094d00b4c"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "crossbow-bolts-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: A bench that would enable us to craft ammunition for crossbowsIn-game Description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/crossbow-bolts-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "372c7290e1fb4e2425bcd240d36af5ad37371a51b596c8d1c8b0842c34189373"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "crossbow-crafting-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: A bench where we could craft our own crossbowsIn-game Description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/crossbow-crafting-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "20eed3fd84826cefcfe2af9c095cb750a0b2bffcb72a82e75f2129a20e4e391b"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "crossbow-turret-spotlight-fitting-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: A spotlight that can be fitted to the mounted crossbow to help against night attacks.In-game description Crossbow Turret Spotlight Fitting is Defense Tech which allows the player to construct Turrets with Lighting. This research is helpful to players who rely on Turrets for base defence, as working in the dark can negatively affect ranged combat stats.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/crossbow-turret-spotlight-fitting-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "f2bb0aa004a7b3e72f19dfbdb502807a4bc3d7d8df0d3893c61f233a387185c2"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "crossbow-turret-strings-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: A fancier crossbow string technology that could increase the power of all mounted crossbows by 10%.In-game description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/crossbow-turret-strings-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "627d75072876236f0af7921fa725d9c409677a1fe970e84c82d7d6d3e175994f"
+      },
+      "questions": [
+        "claim:technology-composite-runners-reload",
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "defense-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Oh the sound of a harpoon slicing through skull, right on target. It's been too long...Headshot, after being hired < Back to Technology. Tech Level 1 Makeshift Walls Tech Level 2 Mounted Crossbows Corpse Disposal Crossbow Turret Strings Defensive Walls Tech Level 3 Composite Runners Crossbow Turret Spotlight Fitting Imprisonment Mounted Crossbows II Prototype Harpoon Turrets Tech Level 4 Advanced Harpoonery Double-Barrel Harpoon Turret Double-Barrel Turret Spotlight Fitting Harpoon Turret Spotlight Fitting Harpoon Turrets mkII Tech Level 5 Large Defensive Walls Revolving-Barrel Harpoon Turret Tech Level 6 Strong Defensive Walls",
+      "organization": "Reviewed 6 headings and 0 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/defense-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "04af2d008e6d5bf3281399314cbd6ebcb50c257cf642d731d06e814f81874fa4"
+      },
+      "questions": []
+    },
+    {
+      "id": "defensive-walls-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Solid walls that we can actually stand and build turrets on.In-game description Defensive Walls is Defense Tech which unlocks the ability to construct better walls, gates, and ramps. These walls are able to have turrets mounted on them.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/defensive-walls-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "cb956aef1edecd09ba538e7c869aa864920bbce76158ec0ca183beb67ce7a026"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "desert-cooking-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Food that can be produced in desert environmentsIn-game description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/desert-cooking-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "0e382151cbb16e7cf3b9ebf24c6e617fb608dc270748f0ef8a2f2e7df6d8e0cb"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "double-barrel-harpoon-turret-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Two shots instead of one, how great would that be?In-game description Double-Barrel Harpoon Turret is Defense Tech which unlocks the Double-Barrel Harpoon Turret. Players intending on using this turret in the dark should consider researching Double-Barrel Turret Spotlight Fitting. DBHTs can be upgraded to the lighted version.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/double-barrel-harpoon-turret-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "4fdf32d339dccf1cd58d512130c1b29b5a0e281f05ba8fb7a69b71b04e8915be"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "double-barrel-turret-spotlight-fitting-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: A spotlight fitting for the double-barrel harpoon turrets.In-game description Double-Barrel Turret Spotlight Fitting is Defense Tech which allows players to construct Double-Barrel Harpoon Turrets with Lighting. Having proper lighting at night improves accuracy when using ranged weapons.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/double-barrel-turret-spotlight-fitting-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "7921bcbb7ac2b7f1d093a2e01a03d20f1d7b98d69569294d070bf1c1015a46fd"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "durable-arms-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Table-only source reviewed; values, labels, units and links retained.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/durable-arms-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "ffcf896f3000976dc87d2673f0032780f419cc89f0accf76c673b66ea47d1b50"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "edgewalkers-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Table-only source reviewed; values, labels, units and links retained.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/edgewalkers-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "ff9aae9d42cb2219de2f42959a72168120d40920c102adff1e18074f4a2a01fa"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "electrical-crafting-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Here we could craft fundamental electrical components and parts.In-game description Electrical Crafting is Electrics Tech which allows players to craft and store Electrical Components at the Electrical Workbench.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/electrical-crafting-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "0498a500d57cb31939aac8aa9b8d0df4a8cffc54e14fd61c9a8e10a204b52761"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "electrics-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Wind generators can generate power out of nothing! Free energy!Wind Generator Theory description < Back to Technology. Tech Level 1 Fuel Generator Theory Wind Generator Theory Indoor Lighting Tech Level 2 Biofuel Basic Exterior Lighting Light Wind Generator Theory Light Post Tech Level 3 Batteries Battery Capacity 1 - 4 Battery Power 1 - 4 Electrical Crafting Heavy Generator Theory Hemp Oil Biofuel Light Post Efficiency Search Lights Skeleton Repair Beds Upgraded Small Generators 1 - 2 Tech Level 4 Advanced Wind Generator Theory Tech Level 5 Advanced Battery Capacity 1-6 Advanced Battery Power 1-6 Amplified Generators 1-2 Tech Level 6 None",
+      "organization": "Reviewed 6 headings and 0 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/electrics-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "df0743cdebd968a1d079cbe5cbdb67125e4c23bc30b9e7bbcbbe81826d0bd5d1"
+      },
+      "questions": []
+    },
+    {
+      "id": "extra-durable-legs-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Advanced high-tech legs like what the skeletons have.Research menu",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/extra-durable-legs-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "bca86c6bdd4cc735e192d7ea875d7a57a0803d211f85f1f254a0e88df864159e"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "extra-strong-arms-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Table-only source reviewed; values, labels, units and links retained.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/extra-strong-arms-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "19fe90351ef54118ad48e0281b5f6288c85a84dd754e010bbd557db14f403cb7"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "fabric-manufacture-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: If we can make our own fabric it makes clothing and armour crafting more cost-effective.In-game description Fabric Manufacture is Crafting Tech which unlocks a Fabric Loom that converts Cotton into Fabrics. This technology is not required for Hemp-Based Fabric, which unlocks the Hemp version of this building. Players planning on making cotton-based fabrics should construct their base in a Green Environment, as there is no Hydroponics building for Cotton.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/fabric-manufacture-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "e41c30dfcc388ad6254634f2d431faf2efe133d6687d5a7090f441fbcc5449aa"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "farming-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Lord Okran, grant my crops protection!Holy Citizen, after spotting a Raptor eating crops < Back to Technology. Tech Level 1 Cooking Cotton Farming Riceweed Farming Cactus Farming Wheatstraw Farming Baking Tech Level 2 Sake Distillation Grog Distillation Hemp Farming Rum Brewing Desert Cooking Advanced Cooking Tech Level 3 Hashish Production Tech Level 4 Automatic Flour Grinding Tech Level 5 Hydroponics Hydroponic Hemp Hydroponic Riceweed Hydroponic Vegetables Hydroponic Wheatstraw Tech Level 6 None",
+      "organization": "Reviewed 6 headings and 0 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/farming-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "715a6c95cf87492c5adb5e580bd8328d5d76dc1ce1539d998d990b2f200c5905"
+      },
+      "questions": []
+    },
+    {
+      "id": "fuel-generator-theory-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: An electricity generator that runs on fuel.In-game description Fuel Generator Theory is Electrics Tech which unlocks the ability to construct Small Generators. Generators consume Fuel to create Power.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/fuel-generator-theory-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "242b3b2355b6e7b7678f47c989003fe2860776bf07aee1bc2466392bb9f098a4"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "fully-automatic-ore-drill-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Table-only source reviewed; values, labels, units and links retained.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/fully-automatic-ore-drill-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "5879cfbc4d60038ee62555d74a8fa0034d7338dcaa7afcd910fc1194311a631f"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "gear-storage-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Storage for various types of weapons and armourIn-game description Gear Storage is Core Tech which unlocks various weapon and armour Storage containers. This is free research which can be completed quickly early-game. Players who plan on doing Armour, Crossbow, and/or Weapon Smithing should complete this research.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/gear-storage-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "097a55205d9d4283f03555cca8dd0d3812234dab69a421ed452081ee046233d5"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "grog-distillation-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: A very common alchoholic drink, it would be a good source of income if we could produce it.In-game Description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/grog-distillation-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "c0dbeeb985a9501cec89365990936bbda41715a537232f6837162609eb81a000"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "harpoon-turret-spotlight-fitting-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: An option to fit a spotlight to turrets for aiding against night attacks.In-game description",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/harpoon-turret-spotlight-fitting-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "509033c999ef1fd133fd6d4b25dc8170921ba6c614de765e3611fb55ea6c4aed"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "harpoon-turrets-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Harpoon Turrets mkII Details Estimated Time 4 Hours Tech Level 4 Costs 2 Ancient Science Books Requirements Prototype Harpoon Turrets Results New Building(s) Harpoon Turret MkII Required For Advanced Harpoonery, Harpoon Turret Spotlight Fitting A new weapon technology that should be more powerful and accurate than crossbow technology can achieve.In-game description Harpoon Turrets is Defense Tech which allows players to construct basic turrets. There are many related research options which improve accuracy and speed. Turrets are not reliant on power or ammunition, so players can build them entirely standalone. Players may find them to be useful weapons against to use against large enemies like Leviathans or to fend off base raids. This is especially true when paired with other defenses, such as walls and gates. Turrets can be built mounted on walls and the roofs of many building types.",
+      "organization": "Reviewed 9 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/harpoon-turrets-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "6ce13fba9237639adf3d61bb164166f058c1a324b8ab133b2031dd05c7acb4de"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints",
+        "claim:technology-turret-power"
+      ]
+    },
+    {
+      "id": "hashish-production-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: The production of hashish is dangerous, but potentially the most profitable.In-game Description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/hashish-production-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "921d6be258bad3cb58f2cbad506134a2b87c3ebf0a009ae29955e365568da9f8"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "hats-and-headgear-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: A whole load of hats that could be crafted.In-game Description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/hats-and-headgear-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "691c58821cf041a1a5d28eea21f986c6f2efb9bf8686f0d9eaf849f01991bd31"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "heavy-building-foundations-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: This would solve a fundamental engineering problem and enable us to build larger, sturdier structures.In-game description Heavy Building Foundations is Core Tech which can be researched at Tech Level 3 on a Research Bench. This technology doesn’t unlock anything but does pave the way to more research into Buildings. This research is a must-have for players planning on constructing an unbeatable Outpost.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/heavy-building-foundations-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "78b2501339c61b07f9354a0d9154d5eb950cc2e54af0f3301993d9c681081db7"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "heavy-generator-theory-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: An improved fuel generator. Larger and more powerful.In-game description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/heavy-generator-theory-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "c817539a08527faf60d3912fab9758ab6c4454de935bcda923d1e611e52749b0"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "heavy-weapons-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Heavy weapons. Ridiculed by many and often hailed as \"cock extensions\", nothing is more amusing than watching some idiot try to fight with a weapon he can barely lift. But, if you work very, very hard, if you master it and build the necessary strength... maybe, just maybe you could become something very dangerous...In-game Description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/heavy-weapons-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "4d543edae21f0d99826ef2e35a3b433fd3a872d0f09b2b04825b31793c69b1f4"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "hemp-based-fabric-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: An alternative source of fabric manufacture, much more efficient but may be illegal in some parts.In-game description Hemp-Based Fabric is Crafting Tech which unlocks a Fabric Loom that converts Hemp into Fabrics. This technology is not required for Fabric Manufacture, which unlocks the Cotton version of this building. Players planning on making hemp-based fabrics should construct their base in a Swamp Environment or invest in Hydroponic Hemp farming technology. While hemp is faster at generating fabrics, hemp is also an illegal item in many factions. Players should be aware of that before constructing a hemp farm in territory controlled by the United Cities.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/hemp-based-fabric-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "87d894cc7b72b16f28219d28dc22883e97a2732eb68d21186e4dbc011404336f"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "hemp-farming-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Hemp is a much more efficient source of fabrics, and can also be used for narcotics or medicineIn-game description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/hemp-farming-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "4eef6935938f8c7de85cb603b08f96ce65f85cfeb6b9514f4d3887d781b31d9e"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "hemp-oil-biofuel-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Refining of hemp oil for an alternative method of biofuel production.In-game Description Hemp Oil Biofuel is Electrics Tech which allows players to construct a Biofuel Distillery which can convert Hemp into Fuel. This research is a great choice for players building bases in The Swamp, where Hemp is plentiful and wind is not.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/hemp-oil-biofuel-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "b4797ca6fe375378f108af23b2349eb11f79f3d3b06116e70d3e86bb9309f1e9"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "high-speed-legs-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Advanced high-tech legs like what the skeletons have.Research menu High-Speed Legs is Crafting Tech which unlocks the ability to craft the Robot Limbs named “Scout Leg”.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/high-speed-legs-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "438559681af010f303afbe6a91d330297bef15a6f7b1004093417725397e2249"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "hiver-skeleton-arms-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: A copy of the Hiver's \"Economy Arms\" technology.- Research menu",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/hiver-skeleton-arms-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "c277cc7963ba6fb2f488403cddf9eaa8e9f9f830cea7bda12af2e3e2e532424e"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "hiver-skeleton-legs-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: A copy of the Hiver's \"Economy Legs\" technology, this will be the steppingstone to replacement limb production.- Research menu Hiver Skeleton Legs is Crafting Tech and the first research into crafting Robot Limbs.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/hiver-skeleton-legs-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "acafa2f82316a1ca2c19a4a991bde88a604557c64c229de3758b61650358d3df"
+      },
+      "questions": [
+        "claim:technology-hiver-first-research",
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "hybrid-stone-mine-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Why bother with 2 machines that could be combined into one? A stone mine that immediately produces building materialsIn-game description Hybrid Stone Mine is Industry Tech research which players can complete to combine Stone Mine buildings with Stone Processors. This technology isn’t available until Tech Level 5, and typically by that level construction of most Buildings is more reliant on Iron Plates than it is on Building Materials.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/hybrid-stone-mine-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "998f5d2ce8f4f1ee0decccd60570bba21a1cc3b32841e1d83f16371be44499f8"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "hydroponics-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Hydroponic Hemp Details Estimated Time 6 Hours Tech Level 5 Costs 4 Ancient Science Books Requirements Hemp Farming, Hydroponics Results New Building(s) Hydroponic Hemp Hydroponic Riceweed Details Estimated Time 6 Hours Tech Level 5 Costs 4 Ancient Science Books Requirements Riceweed Farming, Hydroponics Results New Building(s) Hydroponic Riceweed Hydroponic Vegetables Details Estimated Time 6 Hours Tech Level 5 Costs 4 Ancient Science Books Requirements Hydroponics Results New Building(s) Hydroponic Vegetables Hydroponic Wheatstraw Details Estimated Time 6 Hours Tech Level 5 Costs 2 Ancient Science Books Requirements Wheatstraw Farming, Hydroponics Results New Building(s) Hydroponic Wheatstraw A way to reliably grow crops indoors would be the ultimate advantage for survival outposts deep in inhospitable zones where food can not normally be grown.In-game description After researching Hydroponics, characters can research how to make hydroponic growing stations for four different types of crops. Only Hemp, Riceweed, Greenfruit, and Wheatstraw can be grown with hydroponics. Hydroponics Bays are smaller than outdoor farms but can allow for bases to be built in any area without concern for what Environment it is. Hydroponic farms require Water and Power to grow. If there is not enough power, farms can pause growth or grow at a decreased rate. After completing all the research, characters can build Hydroponics with 4 Iron Plates, 2 Electrical Components, and 10 of their desired crop.",
+      "organization": "Reviewed 32 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/hydroponics-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "35e58180685d812e07a0f44f462c5210e56f23ba44b489bc971dfe9c41043c85"
+      },
+      "questions": [
+        "claim:technology-hydroponics-cost-discrepancy",
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "imprisonment-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: We could build cages. This would allow us to capture and interrogate certain people, temporarily store bounties, or even keep hostages for ransom. Actually this is starting to sound pretty wrong, be careful we don't end up going down the wrong path. Imprisonment is a Defense Tech which allows the player to construct their own Prisoner Cages. This research is important to players who like to capture characters and use them for combat training, or to stockpile multiple bounties to turn them in at a later date.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/imprisonment-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "7521ac2b7bb31a3da827b9c6c91da758d8e9ce08648150fed1ce90dfcbf69445"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "improved-stone-mining-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Improved Stone Mining (2) Details Estimated Time 2 Hours Tech Level 2 Costs 4 Books Requirements Improved Stone Mining Results New Building(s) Stone Mine III Required For Improved Stone Mining (3) Improved Stone Mining (3) Details Estimated Time 4 Hours Tech Level 3 Costs 5 Books Requirements Improved Stone Mining (2) Results New Building(s) Stone Mine IV",
+      "organization": "Reviewed 17 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/improved-stone-mining-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "adb3fefe5cceed37f8e52aa866fd0f87ec10759b79ab124c14b03767730f58a8"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "indoor-lighting-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Some basic lighting so we're not working in the darknessIn-game description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/indoor-lighting-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "5f4b0983b8130490bbc4da7df67fdec7394f4e783d2c315c05ad94ac19c320f7"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "industry-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Machines building more machines to build more machines with...Skeleton character, talking about Floodlands Industry Tech is a Technology branch which includes research into mining and refineries. < Back to Technology. Tech Level 1 Iron Plates Improved Stone Mining Storage Boxes: Farming Storage Boxes Storage Boxes: Ore Tech Level 2 Iron Plates 2 Improved Stone Mining 2 Powered Stone Refinery Storage Boxes: Crafting Wells II Tech Level 3 Automated Mining Tech Improved Stone Mining 3 Iron Plates 3 Ore Drill Rain Collector Steel Bars Stone Refinery Upgrade Wells III Tech Level 4 Advanced Stone Mining 1-2 Iron Plates 4 Steel Bars 2 Stone Refinery Upgrade 2-3 Semi-Automatic Ore Drill Tech Level 5 Fully Automatic Ore Drill Hybrid Stone Mine Iron Plates 5 Tech Level 6 Automated Hybrid Mine Steel Bars 3",
+      "organization": "Reviewed 6 headings and 0 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/industry-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "f5f971fb6342526d6a06eddb808178c7903cf2a48ed51a882f27dff5e3ba0910"
+      },
+      "questions": []
+    },
+    {
+      "id": "iron-plates-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Iron plates are a fundamental building material for machinery. It's vital that we can make our own.In-game description Iron Plates II Details Estimated Time 4 Hours Tech Level 2 Costs 2 Books Requirements Iron Plates Results New Building(s) Iron Refinery Required For Iron Plates (3) Iron Plates III Details Estimated Time 6 Hours Tech Level 3 Costs 3 Books Requirements Iron Plates (2) Results New Building(s) Iron Refinery II Required For Iron Plates (4) Iron Plates IV Details Estimated Time 8 Hours Tech Level 4 Costs 4 Books Requirements Iron Plates (3) Results New Building(s) Iron Refinery III Required For Iron Plates IV Iron Plates V Details Estimated Time 6 Hours Tech Level 5 Costs 4 Ancient Science Books Requirements Iron Plates (4) Results New Building(s) Iron Refinery IV",
+      "organization": "Reviewed 35 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/iron-plates-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "e1bab5586485af7cd3781bd92b13c8538837d389e10e75fc378bc8cabcc9b6d1"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-iron-plates-self-edge",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "item-storage-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Item Storage is a Crafting Tech which gives players the ability to construct general Storage containers as well as Food-specific containers. This research is free and quick and should be done by all players. General Storage Chest and Boxes are convenient for use when players only have a couple of a specific item and don’t want to construct a specific storage container. Food Store and Animal Feeders hold all types of food and characters will run to take from them whenever they’re hungry enough to eat.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/item-storage-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "f39443a830f5f6df4cef7cd670e43df31d18f73ad271e88f991abc96016557bd"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "large-building-shells-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Much larger building shells with more secure workspaceIn-game description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/large-building-shells-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "e8652c8cef0ece525cc4019c98713c334557af9cf20776e565d4d796da669bec"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "large-defensive-walls-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: To make our walls any bigger we would need to rebuild them with stronger foundations.In-game description Note that you will not be able to Upgrade existing Defensive Walls to subsequent higher levels; you will have to dismantle your existing walls and replace them.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/large-defensive-walls-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "a54daf624349d3a1e6e34805b11ce230117af4395f715b921a48245c34ceee23"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "leather-armour-crafting-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: With this we would have the basis to make our own clothing and light armour. The same equipment could also be used to make under-armour and bandagesIn-game description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/leather-armour-crafting-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "fbe7361169382895f37119d14e302b47d03a03ce9178e4c96d719a1e82bc7820"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "light-post-efficiency-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: A more energy-efficient light postIn-game description Light Post Efficiency is Electrics Tech which unlocks the ability to construct upgraded Light Posts.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/light-post-efficiency-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "79225c6fe64c06b88324407c8799ba440904091c4f438f73340c502a7feb884f"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "light-post-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: A stand-alone electrical light. On a post.In-game description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/light-post-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "b2c138edc4d06ecdd2810c8a54245d3c8ab0729e72c5b96c687f02d2b5455275"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "light-wind-generator-theory-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Smaller lighter generators would work better in environments with low wind, or provide more consistent power where weather is erratic.In-game description Light Wind Generator Theory is Electrics Tech which allows the player to construct Small Wind Generators. Wind generators rely on weather. Players should prospect their surroundings before constructing a wind generator in their Outpost or on the roof of a Player-Owned Building in Town.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/light-wind-generator-theory-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "80a4db2205fa906f29b9a4be226cc0663e9703aee5bbcd5fc4ea3ed51fde465c"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "lockpick-training-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Lockpick Training II Details Estimated Time 3 Hours Tech Level 2 Costs 4 Books Requirements Lockpick Training Results New Building(s) Locksmith Training Box II Required For Lockpick Training III Lockpick Training III Details Estimated Time 4 Hours Tech Level 4 Costs 6 Books Requirements Lockpick Training II Results New Building(s) Locksmith Training Box III Learning to picklocks is hard to get started in. It's too late to learn once you're locked in a cage, training is needed to get your foot on the ladder.In-game Description",
+      "organization": "Reviewed 17 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/lockpick-training-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "83c7479c86e7e77ee035e7333ba358a52fa2504bdacfff18969df2b4b49ea3a1"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "makeshift-walls-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Defensive walls that would keep all those bastard bandits out.In-game description Makeshift Walls are Defense Tech which allows the player to construct Makeshift Walls and gates. These buildings can be replaced by better walls after further research.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/makeshift-walls-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "a42cbd99e81921e0928e208cfc927108c4aa32f091e45c06c62d06cb0ae0ff63"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "medicine-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Better first aid kits would last longer and save more lives.In-game description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/medicine-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "d0525ccf12c9b3a992e7d7f1bf7bd36884951a76152ec5abc0a925820121d05f"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "medium-building-shells-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Bigger buildings with more space.In-game description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/medium-building-shells-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "523f890f87b433aa2acbb83c5554cfd79da2fa9c4301e280294aba2d83e729df"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "mounted-crossbows-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Mounted Crossbows II Details Estimated Time 4 Hours Tech Level 3 Costs 1 Ancient Science Book Requirements Mounted Crossbows Results New Building(s) Mounted Crossbow mkII Required For Crossbow Turret Spotlight Fitting Heavy ranged weapons could defend the walls and keep bandits off our gates. Mounting on the walls would be best, because once an enemy gets too close you would be vulnerable to attack.In-game description",
+      "organization": "Reviewed 9 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/mounted-crossbows-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "dfbd5fccef28bd8d37f3ea74d7050dada4823db5f97d9f56838934faa981b13d"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "ore-drill-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Since version 1.0 it seems the Ore Drill 2 has been removed from the FCS. There is now only Ore Drill (Ore Drill I), Semi-automatic Ore Drill (Ore Drill II) and Fully Automatic Ore Drill (Ore Drill III (Automated)). Some players are still finding the Ore Drill 2 research on their research list, though. Ore Drill 2 (Pointless) Details Estimated Time 4 Hours Tech Level 3 Costs 3 Ancient Science Books Requirements Ore Drill This would speed up mining a great dealIn-game Description Level 2 of this tech is pointless since it does not unlock or upgrade anything.",
+      "organization": "Reviewed 6 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/ore-drill-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "b40c524fc52b1ff4991aa99f1d806d4cd9c5844373f58bf24731af1dc0cf3363"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-ore-drill-legacy",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "outpost-type-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Outpost Type IV Details Estimated Time 4 Hours Tech Level 4 Costs 2 Engineering Research Requirements Outpost Type III, Heavy Building Foundations Results New Building(s) Outpost s-IV Outpost Type Tech allows the player to build Outpost Type structures, Outpost s-III and Outpost s-IV. This tech is not available with the Research Bench only: you must obtain Advanced Outpost Blueprints and use it to unlock this research tree.",
+      "organization": "Reviewed 8 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/outpost-type-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "722854c51dc6464b8e90e7573a50e4c08a21a3261eda3f4eed2dad9ade48c224"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "plate-armour-crafting-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Serious armour needs solid buggerin' plates of steel stuck on to it.In-game Description Plate Armour Crafting is Smithing Tech which allows the player to construct a Heavy Armour Smithy and a Plate Beating Station.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/plate-armour-crafting-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "f32e1b09604620fa85c78d8061e3316b51ad84198d0a86c28be7bc03d7bc31ff"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "powered-stone-refinery-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: The Stone Processor requires too much manpower, we need to improve the design so we can get more output with less workers, but it's going to need to be powered by a generator.In-game description Powered Stone Refinery is Industry Tech which allows players to construct Stone Processor II. This research is a stepping stone to further building upgrades and eventually Hybrid Stone Mine. The building this research unlocks is beneficial to players who frequently create Building Materials.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/powered-stone-refinery-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "ee82799a4af55e4692f94a1656ab2d8d1a4bf30c6ea996f6fe7cca9b22cf9cb6"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "public-sales-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: It would save us a lot of running around to sell goods if we could get the customers to come to us.In-game description Public Sales is Core Tech which allows players to construct Shop Counters. Players who are interested in making some money through trading may want to complete this research. However, characters will only buy items which are on their shopping list, making this only a reliable way to sell vices and first aid kits.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/public-sales-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "16d19d88ccda862a66e711b7c408e6ce4cb60d17159a3e1aff3586d0f8498d45"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "rain-collector-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Placing these on the roofs of buildings can collect the rainwater in areas where wells can't be used.In-game Description Rain Collectors create Water items based on the current weather. This research is a must-have for players who have Hydroponics in rainy Zones.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/rain-collector-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "7df190aa4dae635629bef96c64f2f0582d8e69cadfb41362c87d94a315c83156"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "revolving-barrel-harpoon-turret-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: This crazy design could fire 6 shots in rapid succession, although it would probably sacrifice some power and accuracy.In-game description Revolving-Barrel Harpoon Turret is Defense Tech which unlocks the ability to construct a new type of Turret.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/revolving-barrel-harpoon-turret-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "d966eb25831fbee730b2a89c4e5405fac202382039b68083d1661e80f59ace71"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "riceweed-farming-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: A common crop in the swampsIn-game description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/riceweed-farming-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "a1db711f3207f37597de286323fc399e824763e33dfe658df3e4872dd5b2c7cb"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "rum-brewing-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: If we have water, and we have cactus, then we could brew rum...In-game description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/rum-brewing-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "904656af45d75f96f071d2eb980c40647a298cf36a99628f7f7616afe03087b5"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "sake-distillation-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Sake is a traditional Swamper's drink, but also very popular in the United Cities. Alcohol production is often a good source of income.In-Game Description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/sake-distillation-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "123cd1df922c3706367d6699b6a7bd663deb46b62807e0658b585ec220d33473"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "search-lights-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: A powerful searchlight for mounting on gates and wallsIn-game description Search Lights is Electrics Tech which unlocks the ability to construct Searchlights on the sides of walls and gates. Searchlights provide light to larger areas than Torch Posts and Electrical Torch Posts. They can almost cover an entire farm, which can greatly increase farm yields by decreasing the ‘working in darkness’ stat drain.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/search-lights-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "65f6e2b8c11f8354ed6f21b0f236a47146571a6f397b235f1eb158ef1ac2dc76"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "semi-automatic-ore-drill-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: A semi-automatic drilling machine that only needs a single operatorIn-game Description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/semi-automatic-ore-drill-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "802deb2ebf1992b7c31e032319f2f5cb5dbda88941c6bacdc0f079f915ddc759"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "simple-clothing-types-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: More types of clothing available to craft.In-game description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/simple-clothing-types-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "d95fcdd20caa6b8c70411ae31d2c3a94574711c806bfef83ec0b31edf6ce3857"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "simple-training-dummies-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Damn rookies are useless. Keep getting beat up because they can't hit anything. A basic training dummy would let them train their attack skills up to about level 5.In-game description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/simple-training-dummies-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "92db572d53376ced47de0729b7ce062ca94ede3cb1fc3d19d52632bae4b501fb"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "skeleton-arms-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Advanced high-tech arms like what the skeletons have.Research menu",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/skeleton-arms-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "e61696ae34ee42fa0b70d9c068ea33380b6cc0a910148850b32da0f749e59c00"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "skeleton-legs-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Advanced high-tech legs like what the skeletons have.Research menu Skeleton Legs is Crafting Tech which unlocks the ability to craft the Robot Limbs named “Skeleton Leg”. This research is needed to unlock the rest of the craftable legs, except for Economy Legs which are unlocked in the prerequisite.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/skeleton-legs-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "1677cdaf2bb80fd7577cb0b65d38fe6f589f0b3ca1998c3f7f673e554e09437d"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "skeleton-repair-beds-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: As skeletons get constantly damaged and repaired their bodies start to wear down. When this wear becomes too much it can be repaired at a repair bed.In-game Description By researching Skeleton Repair Beds, players unlock the ability to construct a Skeleton Repair Bed. This research is a must-have for players who have a lot of Skeleton player characters or characters who are equipped with many Robot Limbs.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/skeleton-repair-beds-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "fd9710421f5229a994c1f80eb4e0d6c914017059cf9aafb601f10c099010eec4"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "sleeping-bags-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Useful things for any traveller.In-game Description Sleeping Bags is Crafting Tech which allows the player to craft a Sleeping Bag on a Medical Workbench. Sleeping Bag items can be used to construct Camp Beds.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/sleeping-bags-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "b4def669ac54da2fb1ecde00385e699c79a9daf4d00e31111f83d3f267b8acdc"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "smithing-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: It takes at least four smiths and at least twenty nights to forge a fine blade worthy of a warrior...Catun Scrapmaster < Back to Technology. Tech Level 1 Hats and Headgear Clothing Manufacture Basic Weapon Grades 1 Basic Weapon Smithing Simple Clothing Types Tech Level 2 Basic Weapon Grades 2-4 Crossbow Bolts Weapon Melting Leather Armor Crafting Heavy Weapons Tech Level 3 Advanced Weapon Smithing 1 Basic Weapon Grades 5 Medicine Plate Armour Crafting Splints Crossbow Crafting Tech Level 4 Advanced Medicine Advanced Splints Advanced Weapon Grades 1-2 Chain Armour Crafting Tech Level 5 Advanced Weapon Grades 3-5 Advanced Weapon Smithing 2 Tech Level 6 Edgewalkers",
+      "organization": "Reviewed 6 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/smithing-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "205725dc655144e438e0eda69821f236c00d332b116d7f26e2c395950160fb1d"
+      },
+      "questions": [
+        "claim:technology-import-version-time"
+      ]
+    },
+    {
+      "id": "splints-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Splint kits would allow medics to add support to leg injuries, helping you out-run cannibals and stuff.In-game Description Splints is Smithing Tech which unlocks the ability to craft Splint Kits on a Medical Workbench. Players who use Splint Kits often to improve damaged limb functionality should consider researching this technology.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/splints-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "39d4a6ea9ec720c7aceb3e054c9365a96af9ae64441ffc67d3cae2c2d0561321"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "stealth-legs-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Advanced high-tech legs like what the skeletons have.Research menu",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/stealth-legs-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "fafcacfe8cd5304d11823b161441920d5265b2de69817d3dac595e1e9c98935d"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "steel-bars-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Steel Bars 2 Details Estimated Time 6 Hours Tech Level 4 Costs 2 Ancient Science Books Requirements Steel Bars Results New Building(s) Steel Refinery II Required For Steel Bars 3 Steel Bars 3 Details Estimated Time 12 Hours Tech Level 6 Costs 3 Ancient Science Books Requirements Steel Bars 2 Results New Building(s) Steel Refinery III Steel bars are used to craft advanced weapons and gear, we can refine them from raw iron ore.In-game description Steel Bars is Industry Tech which unlocks the ability for the player to construct and use a Steel Refinery.",
+      "organization": "Reviewed 17 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/steel-bars-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "e561f1d387b880429955254bbadd1fcd69b1bf29c87707d388464b33142b9934"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "stone-refinery-upgrade-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Stone Refinery Upgrade 2 Details Estimated Time 6 Hours Tech Level 4 Costs 5 Books Requirements Powered Stone Refinery, Stone Refinery Upgrade Results New Building(s) Stone Processor IV Required For Stone Refinery Upgrade 3 Stone Refinery Upgrade 3 Details Estimated Time 6 Hours Tech Level 4 Costs 6 Books Requirements Powered Stone Refinery, Stone Refinery Upgrade 2 Results New Building(s) Stone Processor V The Stone Processor requires too much manpower, we need to improve the design so we can get more output with less workers.In-game description Stone Refinery Upgrade is Industry Tech which unlocks some improved versions of the Stone Processor. Players who create a lot of Building Materials, either for construction or trade, should consider doing this research for their outposts.",
+      "organization": "Reviewed 17 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/stone-refinery-upgrade-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "d6361fed80bb170eeaa027c1355f243d1d99f96b56201ad0d94e7b7d924833e2"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "storage-boxes-crafting-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Things will go a lot smoother if we organise an efficient method to store and distribute our raw materials. Otherwise things are going to get jammed up.In-game description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/storage-boxes-crafting-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "69c3e2e0661e428af346692c31627beb8eb37b4ef3ca6e20bca9cad1f7a4014c"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "storage-boxes-farming-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Farms by nature take a long time to grow, then suddenly harvest season comes and you have mountains of crops everywhere and nowhere to put them. Storage is important, be ready for harvest.In-game description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/storage-boxes-farming-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "28aa7782d0625ce303b7b07bb4c921116805f350053deb4366e99bff6118ef7f"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "storage-boxes-ore-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Things will go a lot smoother if we organise an efficient method to store and distribute our raw materials. Otherwise things are going to get jammed up. In-game description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/storage-boxes-ore-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "414c54471e2317210910f033cd77dd4f3ada666c36bf9fa64066dcf41e295dec"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "storage-boxes-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Things will go a lot smoother if we organize an efficient method to store and distribute our raw materials. Otherwise things are going to get jammed up. If a dude wants to haul a load of raw stone to the stone processor, and his inventory is full of iron ore, what's he gonna do? Exactly. He needs some kind of storage box. Geez!In-game description Storage Boxes is Industry Tech which allows the player to build two new item-specific Storage buildings. These buildings store Raw Stone and Building Materials. This research pairs well with research into Stone Mine and Stone Processor buildings.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/storage-boxes-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "c667074526f8200e05e52621bd01219f7096efc8b4821ee77564fff57dfe3f92"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "strong-defensive-walls-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Allows you to build the Tier IV walls and gates. Note that you will not be able to Upgrade existing Defensive Walls to subsequent higher levels; you will have to dismantle your existing walls and replace them.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/strong-defensive-walls-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "c71328a2fc7afc025b0ef7b3c110395a031120128d46c0aa6cc33c20952b0233"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "thievery-training-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Thievery Training II Details Estimated Time 4 Hours Tech Level 3 Costs 4 Books Requirements Thievery Training Results New Building(s) Thief Training Boxes II Required For Thievery Training III Thievery Training III Details Estimated Time 4 Hours Tech Level 4 Costs 8 Books Requirements Thievery Training II Results New Building(s) Thief Training Boxes III Learning to pick locks is hard to get started in. It's too late to learn once you're locked in a cage, training is needed to get your foot on the ladder.In-game description",
+      "organization": "Reviewed 17 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/thievery-training-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "8f6ee0eaed79cc934291d7bd43f2ed2463ab362b7925fc16148245539264a605"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "training-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: [...] I'll hum some tunes, squat some hunter grandads and punch some monster bones. I'll be trained up ready come next week, just watch me.Chad, before being hired < Back to Technology. Tech Level 1 Simple Training Dummies Lockpick Training Tech Level 2 Turret Training Better Training Dummies Lockpick Training II Turret Training II Assassin Training Thievery Training Tech Level 3 Advanced Training Dummies Assassin Training II Turret Training III Thievery Training II Tech Level 4 Assassin Training III Lockpick Training III Thievery Training III Tech Level 5 None Tech Level 6 None",
+      "organization": "Reviewed 6 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/training-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "731ce2012846736e2c375b8f266bcfebb1283041ba9c0253df32550265785300"
+      },
+      "questions": [
+        "claim:technology-import-version-time"
+      ]
+    },
+    {
+      "id": "turret-training-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: A practice turret would be a quick way to train up some basic competence in the use of mounted turret weaponsIn-game description Turret Training II Details Estimated Time 4 hours Tech Level 2 Costs 2 Books Requirements Turret Training Results New Building(s) Training Turret MkII Required For Turret Training III Turret Training III Details Estimated Time 5 Hours Tech Level 3 Costs 4 Books Requirements Turret Training II Results New Building(s) Training Turret MkIII",
+      "organization": "Reviewed 17 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/turret-training-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "02631d21bf64fbf3b1dc95e1881743e1331bec288e2977a13829657d0c446a70"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "upgraded-small-generators-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Upgraded Small Generators 2 Details Estimated Time 4 hours Tech Level 3 Costs 4 Books Requirements Upgraded Small Generators Results Improvements 15w upgrade to Small Generator A further 15w upgrade to all small generators.In-game description",
+      "organization": "Reviewed 8 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/upgraded-small-generators-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "7f66e34736e7d15f52c4c620350c99ff84c55007027cc7f35bd8158ef793db24"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints",
+        "claim:technology-tier-order"
+      ]
+    },
+    {
+      "id": "weapon-melting-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: A big furnace that could melt down old metal weapons and armour back into raw iron.In-game description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/weapon-melting-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "17e2dff8ce7dcb7c814242990ad1e3fd57f47daa219df4df3d6d585e34c576a1"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "weapon-smithing-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: This article is a Work in Progress. It may contain out of date or incomplete information. One day we will have the greatest swordsmiths in the world and blades that can cut a man clean in half with a single cut. Today though, we will have generic rubbish.In-game description Weapon Smithing 2 Details Estimated Time 3 Hours Tech Level 2 Costs - Requirements Weapon Smithing Results New Item(s) Heavy Iron Club Improvements Grade: Model #003 Required For Weapon Smithing III Weapon Smithing 3 Details Estimated Time 3 Hours Tech Level 2 Costs - Requirements Weapon Smithing II Results Improvements Grade: Industrial 004 Weapon Smithing 4 Details Estimated Time 5 Hours Tech Level 3 Results Improvements Grade: Catun No. 1 Grade: Industrial 005 Weapon Smithing 5 Details Estimated Time 6 Hours Tech Level 3 Results New Item(s) Grade: Catun No. 2 Grade: Industrial 007 Weapon Smithing 6 Details Estimated Time 7 Hours Tech Level 3 Results Improvements Grade Catun No. 3 Grade: Industrial 008 Weapon Smithing 7 Details Estimated Time 9 Hours Tech Level 3 Results Improvements Grade: Catun No. 4 Weapon Smithing 8 Details Estimated Time 14 Hours Tech Level 4 Results Improvements Grade: MkIII Weapon Smithing 9 Details Estimated Time 17 Hours Tech Level 4 Results Improvements Grade: MkIV Weapon Smithing 10 Details Estimated Time 27 Hours Tech Level 5 Results Improvements Grade: MkV Weapon Smithing 11 Details Estimated Time 34 Hours Tech Level 5 Results Improvements Grade: MkVI Weapon Smithing 12 Details Estimated Time 55 Hours Tech Level 6 Results Improvements Grade: Edge Type 1 For a list of all the weapons that can be crafted through smithing, click here: List of Player Made Weapons Models These weapon models unlock at separate versions of this tech, listed below. Rusted Junk Rusting Blade Mid-Grade Salvage Old Refitted Blade Refitted Blade Catun No.1 Catun No.2 Catun No.3 Mk I Mk II Mk III Edge Type 1 Edge Type 2* *Note that Edge Type 2 weapons may only be crafted via a “critical success” from your smith. Currently, there is no vanilla method to craft Edge Type 3 or Meitou weapons yourself. Weapon Smithing 14 Details Estimated Time 87 Hours Tech Level 6 Results Improvements Grade: Edge Type 5",
+      "organization": "Reviewed 79 headings and 0 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/weapon-smithing-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "1c55d7a97ae3c4385f50fa746e65062d0b45551859deed87b421b094df736c11"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints",
+        "claim:technology-weapon-smithing-legacy"
+      ]
+    },
+    {
+      "id": "wells-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Wells III Details Estimated Time 5 Hours Tech Level 3 Costs 1 Ancient Science Book Requirements Wells II Results New Building(s) Well III Upgrading our wells to reach deeper and access more water.In-game description Wells is Industry Tech which allows the player to construct Well buildings. This technology leads to Rain Collector, technology which unlocks another building that generates Water items. Players who have built an outpost in a Zone which does not have rain may find this research useful. Players who make use of Hydroponics should also research wells.",
+      "organization": "Reviewed 8 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/wells-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "a20e03fbbd27a506934b3e15cecae287a48831bcfe51ae4737d442e64f0a87ef"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "wheatstraw-farming-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: A good all-round sturdy crop, though it needs grinding before you can make food.In-game description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/wheatstraw-farming-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "6cc64791a35fccfaa57d74e9baf86d2c7dec073154ff175caea4db7fc5c884ba"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    },
+    {
+      "id": "wind-generator-theory-tech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/technology/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Wind generators can generate power out of nothing! Free energy! At this stage we will have to buy the components needed to build it with.In-game description",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; research versions, costs and unlocks are distinct from crafting/blueprint availability. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/wind-generator-theory-tech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "8beca40c62f1bd5ec2482f272920bca7c5ad31184fc22b6e91c9d642b6b95dfc"
+      },
+      "questions": [
+        "claim:technology-import-version-time",
+        "claim:technology-research-unlocks-blueprints"
+      ]
+    }
+  ],
+  "editorialChanges": [
+    {
+      "id": "research-typed-lists",
+      "change": "Retain source unlock list items and links inside typed facts; unsupported or nested markup fails.",
+      "evidence": "scripts/conversion/source.mjs"
+    },
+    {
+      "id": "research-property-headers",
+      "change": "Label recognized two-column property rows with semantic headers. Preserve all cells, values, merged rows and source order; no research sorting.",
+      "evidence": "src/lib/research-tables.mjs"
+    },
+    {
+      "id": "research-version-notices",
+      "change": "Keep imported version qualifications before the description as notes. This is not a fresh test against that version.",
+      "evidence": "src/lib/article.mjs"
+    },
+    {
+      "id": "tech-tree-missing-diagram",
+      "change": "Add a reader-visible note identifying the absent imported diagram while retaining the authors and qualified totals.",
+      "evidence": "src/content/articles/gameplay/technology/tech-tree.md"
+    },
+    {
+      "id": "research-phone-wrapping",
+      "change": "Keep linked quote credits inline and wrap narrow research-property panels on phones; retain all cells and source order.",
+      "evidence": "src/styles/articles.css"
+    }
+  ]
+}

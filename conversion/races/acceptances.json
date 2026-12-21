@@ -1,0 +1,58 @@
+[
+  {
+    "number": 1,
+    "name": "race-pilots",
+    "folder": "01-race-pilots",
+    "articles": 3,
+    "pages": 495,
+    "verified": 3,
+    "icons": 0,
+    "links": {
+      "resolved": 3,
+      "introduced": 29,
+      "remaining": 1264
+    }
+  },
+  {
+    "number": 2,
+    "name": "race-structures",
+    "folder": "02-race-structures",
+    "articles": 3,
+    "pages": 498,
+    "verified": 6,
+    "icons": 0,
+    "links": {
+      "resolved": 3,
+      "introduced": 15,
+      "remaining": 1276
+    }
+  },
+  {
+    "number": 3,
+    "name": "race-siblings-1",
+    "folder": "03-race-siblings-1",
+    "articles": 14,
+    "pages": 512,
+    "verified": 20,
+    "icons": 0,
+    "links": {
+      "resolved": 14,
+      "introduced": 4,
+      "remaining": 1266
+    }
+  },
+  {
+    "number": 4,
+    "name": "race-siblings-2",
+    "folder": "04-race-siblings-2",
+    "articles": 13,
+    "pages": 525,
+    "verified": 33,
+    "icons": 0,
+    "links": {
+      "resolved": 13,
+      "introduced": 3,
+      "remaining": 1256
+    }
+  }
+]

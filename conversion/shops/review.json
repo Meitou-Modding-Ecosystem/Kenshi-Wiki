@@ -1,0 +1,2033 @@
+{
+  "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+  "articles": [
+    {
+      "id": "adventurer-bar",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 44856-rebirth.mod Adventurer Bar is a vendor found in Tech Hunter settlements. This bar has more high-tech and adventuring equipment than most other bars. Possible Locations Black Scratch Spring Waystations World’s End Depending on certain World States, this vendor might spawn in these locations: The Free City Residents Waystation Barman Drifter Housemates Ninja Guard (6 to 8) Possible Stock Blueprints Bolts: Heavies Bolts: Longs Bolts: Regulars Camp Shelter Mercenary Tent Scrap Tent Maps Map of the Shek Kingdom Map of the Swamps Map of the United Cities (Extended Territories) Map of Vain Map to Mongrel Map to World’s End",
+      "organization": "Reviewed 4 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/adventurer-bar.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "e36aeb5d82c090f9eba7f40d6727090510c33c193cd81223e79baa7fa4848782"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "armour-kings-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 50249-rebirth.mod Armour King’s Shop is a hidden unique armour shop found in Drowned Ruins in the river Wend. It carries some of the highest quality armour in the game, for those that can afford it. This shop also rents out beds upstairs for free if the player is in need of healing. Residents Armour King Armour King’s Thrall (4) Security Spider II This location has a gear Artifacts value of c.150,000, meaning it will spawn armour and weapons from the Artifacts system. Artifacts spawned Desert Sabre [Model # Edge Type 1] Guardless Katana [Model # Mk I] Topper [Model # Mk III] Vendor List Relative Armour Quality chances : Standard = 2 High = 80 Specialist = 110 Masterwork = 50 Possible Stock",
+      "organization": "Reviewed 3 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/armour-kings-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "56d4b46c9ef11daf3eec2b89b6e833c899c096f14baf4f90940c7cddf3648039"
+      },
+      "questions": [
+        "claim:shops-armour-king-quality-weights",
+        "claim:shops-artifact-restock-claims",
+        "claim:shops-missing-stock-cells",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "bakery",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 14488-rebirth.mod Bakery is essentially a bar found in a few Town Overrides. This is a different vendor from the other bakeries, Holy Bakery and Empire Bakery. Due to Trade Cultures, this vendor might have item restrictions depending on which location it is in. Possible Locations Depending on certain World States, this vendor might spawn in these locations: Blister Hill Port South Slave Farm South Residents Barman Shop Guard (1) Possible Stock",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/bakery.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "04ee519a897a3007e6d7c4da50629d24a9a8afd29cc9828c67cc39a1ae288775"
+      },
+      "questions": [
+        "claim:shops-bakery-zero-stock",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-trade-culture-effects",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "scraphouse",
+      "existence": "Existing permanent ID, /scraphouse address and locations/sites/scraphouse.md home retained. Original location and shop identifiers are both preserved.",
+      "content": "Reviewed vendor capacity 160-240, 48-hour restock qualification, guard quantities and ages, fixed artifact/special-item list, relative manufacturer and item-pool weights, theft advice and blueprint list. These remain imported claims; no new gameplay verification is asserted.",
+      "organization": "Existing three-heading geographic layout, grouped inventory, qualifications, source history and correction route retained. Blank grades/manufacturers, paired record identifiers and old map link remain investigation items.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/scraphouse.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "21ec787c9461c7a38fb0798686d19a9f89688c9abbb83b96811407928fd25a26"
+      },
+      "questions": [
+        "claim:shops-artifact-restock-claims",
+        "claim:shops-scraphouse-inventory",
+        "claim:shops-scraphouse-two-record-ids",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "holy-nation-bar",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 43355-Dialogue.mod Holy Nation Bar is the bar specifically found in The Holy Nation. This variant is used in all Holy Nation towns which have a bar. The most distinct difference between this bar and ones found outside The Holy Nation is that this bar’s residents are exclusively human races. These bars comes in generally 2 types of buildings within the Holy Nation, including L-House (more common) and Snailhouse. Possible Locations Bad Teeth Blister Hill Holy Military Base Stack Bad Teeth override (Phoenix dead, Seta alive) Drin override (Tengu and Inaba dead, Valtena alive) Residents Holy Barman Shop Guard holy (2) Possible Stock Wanted Posters WANTED: Butcher Of Black Scratch WANTED: Ells WANTED: Moll WANTED: The Black Dragon Duo WANTED: The Canyonlands Killer WANTED: The Preacher WANTED: The Red Bandit WANTED: Voodoo Brothers WANTED: Sand Ninja Oni Galley L House Bughouse",
+      "organization": "Reviewed 6 headings and 2 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/holy-nation-bar.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "2be001ffa63aa594a4d6c97da840da37f514e43b99e61f688404434228b04558"
+      },
+      "questions": [
+        "claim:shops-missing-stock-cells",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-unassessed-media",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "empire-trade-culture",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/trading/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Empire Trade Culture is a trade culture which removes cultural items from The Holy Nation and as well as other food items, this culture applies mostly to United Cities locations. It’s not to be confused with the similar, yet distinct, Empire Southwest Trade Culture. Locations Raider Camp Trader’s Edge Waystation (Border Zone) All locations controlled by Empire Peasants, Traders Guild, and United Cities. Illegal Possible Stock Trivia Although the Empire Trade Culture forbids Greenfruit-related items, many nobles appear to have the privilege of eating Cooked Vegetables (as can be seen in their inventory) and Emperor Tengu’s “Seal” is also a Greenfruit. Some soldiers also appear to be able to give the player Greenfruit after they took pity/have been bribed.",
+      "organization": "Reviewed 3 headings and 2 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/empire-trade-culture.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "f84ac91ed52314cf3454b644ee6dd6d7f749610e22aa031a1d96aae63f3094c1"
+      },
+      "questions": [
+        "claim:shops-missing-stock-cells",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-trade-culture-effects"
+      ]
+    },
+    {
+      "id": "hiver-merchant-caravan",
+      "existence": "Permanent ID, address, pinned checksum, categories and one characters/traders/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Hiver Merchant Caravan is a group of roaming Western Hivers. The Hive Caravan Boss will likely harass the player in hopes of trading with them. Characters Hive Caravan Boss Caravan Drone (8 to 10) Pack Beast (2 to 3 at adult age) Zones Flats Lagoon Heng The Great Desert Vain Possible Stock",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/hiver-merchant-caravan.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "a667c7b543256007caaceff9306ae5e1e8e71af91c04aadcc5bb49e709703320"
+      },
+      "questions": [
+        "claim:shops-caravan-variants",
+        "claim:shops-missing-stock-cells",
+        "claim:shops-stock-prices-and-rarity"
+      ]
+    },
+    {
+      "id": "flophouse",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: A Flophouse is a type of building that is found in almost all cities in Old World. A Flophouse, also referred to as an inn, is a place where you can rent beds for c.100 so your characters can sleep and recover health. It is also possible to place NPCs at Flophouses to rest. There is no charge for placing NPCs in a Flophouse bed. The establishment is always run by an NPC named Mr. Floppy. If you interact with the counter Mr. Floppy stands behind you can purchase first aid kits. Flophouses are not removed from the game entirely, however. Despite not being set to spawn anywhere, the unique recruit Horse requests that the player pay his bill at a flophouse. Now, you look like the adventuring type, correct me if I'm wrong... So how about you pay off my bill at the Flophouse, we band together and we finish what me and my squad started? We'll be rich, roamer, you and me!Horse",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/flophouse.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "072b61d80bd3263ac084a1b62aed956d2f74030cfe01e0b86db09fa0de1cb763"
+      },
+      "questions": [
+        "claim:shops-removed-vendors"
+      ]
+    },
+    {
+      "id": "wandering-trader",
+      "existence": "Permanent ID, address, pinned checksum, categories and one characters/traders/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Wandering Traders are another NPC of the Traders Guild. They travel between cities with an armed escort of Caravan Guards. They sell basic items like a normal shop keeper and will buy from you as usual. Unlike other traders in the game, they do carry a weapon.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/wandering-trader.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "e4a497d32e3ee44075a25689bde280b900f481246549baba02c82d7b234486a9"
+      },
+      "questions": [
+        "claim:shops-removed-vendors"
+      ]
+    },
+    {
+      "id": "how-to-make-a-npc-bed-available-for-the-player-to-sleep-on",
+      "existence": "Permanent ID, address, pinned checksum, categories and one modding/guides/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: If you want certain beds to be accessible for the player to use in game, you need to edit the squad file that owns/spawns in that building. Make public beds true and either day or a night public. If there is no day of time public the character will say ‘This is not mine’ when trying to sleep on the bed.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/how-to-make-a-npc-bed-available-for-the-player-to-sleep-on.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "1985bae2addcfb23b2e67fdf9f6f01f7e16c06b419b28d8c24785c7129fa5fa3"
+      },
+      "questions": [
+        "claim:shops-bed-access-instructions"
+      ]
+    },
+    {
+      "id": "how-vendor-lists-work-and-how-to-set-one-up-a-modding-guide",
+      "existence": "Permanent ID, address, pinned checksum, categories and one modding/guides/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: This article is a Work in Progress. It may contain out of date or incomplete information. How the vendor lists work: For the purpose of this guide I am calling the person holding the vendor list (fe. a barman) a seller and the combination of all vendor lists a shop inventory. A shop window is the UI window that the player sees when they buy and sell things, the result of all the randomization pulls from all the lists. A seller is a NPC character, usually a leader of a squad. They do not have to be a leader, but being a leader has its benefits. Sometimes you want the leader to have other dialogue with the player, so in those cases you might want a non-leader to held the shop inventory. Or you could set up a housemate. A seller must have a shop keeper dialogue to be able to sell items (DA_TRADE in a dialogue line in PLAYER_TALK_TO_ME event) There can be only one shop inventory per squad, so if you need multiple sellers with different inventories for your shop building, you must set up housemates. One shop inventory can pull from several vendor lists (and usually does) Faction trade culture affects the shop inventory contents. So, all illegal items set in the trade culture will be omitted from the inventory, even if they are set up in a vendor list that is included in the seller’s squad. Some factions without a trade culture will obey the region’s main faction trade culture. Each item has a % chance to appear (rarity) and the chance is calculated against all the other items on the same vendor list AND all the other vendor lists on the inventory. Most shops and vendor lists are shared between several places in game, so if you edit one in any way you edit them all. For this reason, replace with a copy before starting your edits. This way the alterations affect only the shop you are working on. A special item is an item that will always be picked for the shop, and they will take one item spot from the item count each (if multiple). Items in vendor lists with a spawn chance of 0 are treated like a 100 chance. A vendor list is also the loot item list for the building chests and shop counters. If a vendor has their “is trader” value set to TRUE then the amount of items they have for sale is based off their “vendor fill total amount”. A shop will have between 0.8x to 1.2x whatever value is set. (So 100 would range between 80 to 120) Each vendor list has a max item number called items count. This max item number is only used if the vendor has trader set to FALSE. This value will then replace the vendor fill amount total to determine the items spawned. Unlike “vendors fill total amount” the value is not randomized. PUT YOUR RAREST CHANCE ITEMS ON TOP OF THE LIST (yes, the die rolls against the chance per item one at a time from top down). Important to add that if the vendor is a wandering trader (And trader is set to false) their “items count” will be multiplied by however many animals they have that are carrying their inventory. Using the (Holy nation variant) “Caravan NW” squad as an example. They can have between 1 to 3 Packbulls. Their vendor list has 40 items. So they will have 40, 80 or 120 items for sale depending on if they have 1, 2 or 3 bulls Vendors not tied to a building (‘town residents’ settings on a SQUAD_TEMPLATE), will have a 25000 cats cap, for buying items in the DA_TRADE dialogue. This seems to be hard coded into the game, and cant be changed in the FCS. If the vendor is tied to a building, you can use ‘vendor money’ on SQUAD_TEMPLATE to increase their available money beyond the 25000. See also Creating New Towns for info on squad spawning in specific houses and about housemates and Creating a Special Placeable/Lootable Item for Your Town. Simplest way to add desired items to an existing inventory of an existing shop: Find the vendor list name you’d like to add, or make a new vendor list Open the squad file of the person you want this list to be added to (they must have also a shop keeper’s dialogue) In the top a drop down menu, find vendors (second to bottom) Choose the list you want to add Adjust the percentage on the squad list of all vendors in the squad’s list. They are in relevance to each other. You can go like 400 on them if you want your vendor list to be more prevalent (pulled from 4 times more often) The more vendor lists a squad has on their shop inventory, the less one of the vendors list contents will be present in the shop window. This is why I suggest having a housemate seller to just sell fe. construction goods, if you want to be certain that shop has that item (type) exactly. In detail: The following instructions are from timor1234 on the Steam forum post: https://steamcommunity.com/app/233860/discussions/3/1739980540120440391/ with additions by Cattrina (me). -Frankiewuzhere added some extra info. Creating a vendor list Find the Vendor Lists menu, it is at the bottom of the Game World left panel. Right click on any item on the list, pick new item (or duplicate if you want to make a variation list). Give the list a name. Add items to the list. Select an item type from the drop down menu and click add button. Press add and find it in the list or use a search word in the bottom of the list to find it even easier. Give each item a chance % of them appearing. 400% means four items. 0.5% means every other die roll no item is picked. Adding a list to a seller Find the shop you want to add the new vendor list to. Double click the shop, pick ‘vendors’ from the drop down menu in the right top corner and press add. Pick ‘new item’ in the list that appears and create your vendor list OR select an already made vendor list here. If you want to add something to only one specific shop in one specific town (resident) Find that shop (resident) in the town menu and replace it with a copy, enter it by double clicking (to prevent altering all shops with the same name) Give that shop a slightly different name Add the vendor list you made to that shop (do not add that item to an existing vendor list because they are shared). You can alternatively add that item to that shop as a special item. Most shops and vendor lists are shared between several places in game, so if you edit one in any way you edit them all, but if you replace those with copies you are now only editing your copy. Be cautious: even in your copy almost every squad member, AI package, vendor list, dialogue package etc_,_ should be replaced with copies before editing them, unless you want to apply those changes in other places as well, because they are shared. Very few things are unique and apply only to one place or squad. So, to be sure, replace with a copy. Tip: when you are in town window, vendor window, squad window etc, just click on something in the menu and see if an explanation on what it does appears on the bottom of the window, most times it will. Blueprints in shops Each blueprint of a certain item (e.g. “Wakizashis” or “Iron Hat”) can spawn only ONCE per Vendor List (but can still spawn multiple times per Vendor, if Vendor has several Vendor Lists containing that blueprint.)",
+      "organization": "Reviewed 7 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/how-vendor-lists-work-and-how-to-set-one-up-a-modding-guide.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "2480433c90847047537a8d79facc84a819219f07174fce60df131a4ceef8f4c1"
+      },
+      "questions": [
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-trade-culture-effects",
+        "claim:shops-vendor-tutorial-mechanics",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "bars",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/trading/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Loading screen tip: Go to bars to find new characters to recruit, you can also find bodyguards to hire and other interesting individuals Bars are the gathering hubs of most cities. A shelter from the harshness of the wasteland to recover, bars provide many amenities. The local Barman readily supplies alcohol, bread and food (barring the Skeleton Bar) and as such there is no shortage of adventurers gathered in these watering holes. This makes bars the ideal place to recruit new squad members. You may even come across some of the land’s more eccentric denizens in the form of Unique Recruits. One may also employ the services of Mercenaries (or Tech Hunters/Cannibal Hunters) or sell ill gotten goods to a Thief Fence in these dens of iniquity. Specific Bars Adventurer Bar Bar of Mourn Black Market Bar Blackshifter Casino Bar Crab Bar The Dancing Skeleton Deadcat Bar Big Empire Bar Empire Bar Small Empire Bar Flats Lagoon Bar Holy Nation Bar Independent Bar Shek Bar Skeleton Bar Slaver Bar Smugglers Bar Bakeries Empire Bakery Bakery Holy Bakery",
+      "organization": "Reviewed 2 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/bars.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "ac9e4f5112ea15c9b4ddfa1decb026a5da76d8ece50df2554107ba6d397a100b"
+      },
+      "questions": []
+    },
+    {
+      "id": "equipment-shops",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/trading/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: This article is a Work in Progress. It may contain out of date or incomplete information. Equipment Shops are stores which trade exclusive equipment types, like Armour, Clothing, Footwear or Weapons. Such traders can be found in most towns. Specific stock varies by location or faction. Players should be aware that these locations may not be the only vendors selling their specific type. Through the Artifacts system, vendors can spawn items randomly even if they are not a part of their set vendor lists. Armour Shops These shops sell armour of all types, although usually Body Armour and Legwear. Armour King’s Shop Crab Smithy Drifter’s Last General Shop Empire Armor Shop Flotsam Armory Heft Armory Holy Armour Shop Mongrel Armor Shop Ronin Armor Shop Shek Armor Shop Clothing Shops Clothing shops sell equipment which is typically Clothing or low grade Light Armour. Clothing Shop Clothes Shop Mongrel Clothes Shop Used Clothing Shop Headgear Shops These shops primarily sell Headgear. Headgear Shop Holy Headgear Shop Sho-Battai Headgear Shop Footwear Shops These shops primarily sell Footwear and travel supplies. Boot Shop Holy Boot Shop Weapon Shops Weapons Shops are merchants who trade exclusively in arms. Weapons Traders can be found in most towns. Stock may vary by faction or location. Shops which have a gear artifact value can also spawn weapons randomly through the Artifacts system. Another shop which sells weapons is the Black Market Bar. Specific Weapon Shops Catun Scrapmasters Empire Weapon Shop Holy Weapon Shop Mongrel Weapon Shop Ronin Weapon Shop Scraphouse Shek Weapon Shop Small Empire Weapon Shop Shark Smithy Ranger Shops Ranger Shops are vendors which primarily sell crossbows and crossbow bolts. Adventurer Ranger Shop Empire Ranger Shop Other Equipment Shops which sell backpacks: Travel Gear Travel and Repairs Shop Shops which sell Robot Limbs: Travel and Repairs Shop Shops which sell lanterns: Hive Trader Hive Caravan Boss",
+      "organization": "Reviewed 8 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/equipment-shops.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "c101cf1dc627fb51eefddf24cada83a08e513f3ffbbdbcb59c26794cbb081037"
+      },
+      "questions": [
+        "claim:shops-artifact-restock-claims"
+      ]
+    },
+    {
+      "id": "traders",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/trading/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Madness! Everybody needs supplies, no-hive...Hive Caravan Boss, after being declined trade Traders in Kenshi are NPCs who focus on the buying and selling of goods for profit. Traders can be found in Major Towns and most Minor Outposts. For the Category page please go here. Types of Traders Bars Equipment Shops General Item Trader Farm Shops Thief Fence Trade Goods Trader Travel Supplies Shop Trade Cultures Trade Cultures dictate whether some items spawn in locations as well as whether an item or building is illegal or not. Trade Cultures are tied to factions, meaning that the same building spawned as a United Cities building can have slightly different items than if it was spawned as part of the Holy Nation. Ashland Trade Culture Empire Trade Culture Free Traders Trade Culture Empire Lawless Trade Culture Empire Southwest Trade Culture The Holy Nation Trade Culture Southeast Trade Culture Shek Kingdom Trade Culture Skeletons Trade Culture Slavers Trade Culture Swamper Trade Culture Trading with an unconscious squad member An unconscious squad member can still trade while another member carries them. During a trade, click their portrait: their inventory takes the carrier’s place beside the trader’s, and items can be sold from it and bought back into it.[1]",
+      "organization": "Reviewed 3 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/traders.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "7c10c67aa12391920648d35fb5e151b4822ab565a764f8b019de92745435d317"
+      },
+      "questions": [
+        "claim:shops-trade-culture-effects"
+      ]
+    },
+    {
+      "id": "trade-goods-trader",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/trading/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: This article is a stub. You can help the Kenshi Wiki by expanding it. Trade Goods Shops are merchants who deal with items of value meant for Trade. The price of these items is modified by what town the Trade Goods Trader is in. These prices are randomized per game. Stock will also vary by location or faction. Specific Shops Empire General Shop General Shop Hive Trader",
+      "organization": "Reviewed 1 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/trade-goods-trader.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "93b4225f47592f32cac8f50140accc0965aace9b70687241bb6bac74d922d8d2"
+      },
+      "questions": [
+        "claim:shops-stock-prices-and-rarity"
+      ]
+    },
+    {
+      "id": "travel-supplies-shops",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/trading/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Travel Supply Shops tend to carry goods one might need while exploring out in the world. Such as Backpacks, Maps, Footwear, and Medical Items. They are found in most towns. Stock may vary by location or faction. Specific Shops Travel Gear Travel and Repairs Shop Sub-Types of Item Trader Travel Supplies Shop - Adventurer Travel Supplies Shop - Empire Travel Supplies Shop - Holy Nation Travel Supplies Shop - Mini Travel Supplies Shop - Mongrel Travel Supplies Shop - Super Adventurer Travel Supplies Shop - Swamper",
+      "organization": "Reviewed 2 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/travel-supplies-shops.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "bf00b9cb887a9f7d0d235b8bcbee3399da3773a268c0483f2ca9e3d2236e3165"
+      },
+      "questions": []
+    },
+    {
+      "id": "adventurer-mechanical-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 44855-rebirth.mod Adventurer Mechanical Shop is a shop which sells all crops except for Riceweed and construction materials. This shop is also capable of spawning Artifacts, as such it may spawn items not in the list. These items, however, will not respawn when the shop restocks. Towns marked with an asterisk (*) will have the shop spawn artifacts. Locations Black Scratch Flats Lagoon* Waystations World’s End* Depending on World States, this vendor might spawn in these locations: Admag Bad Teeth Squin Stack The Free City Residents Ronin Construction Trader Ninja Guard (5) Possible Stock Blueprints Advanced Outpost Blueprints Advanced Harpoonery Basic Furniture Random Furniture",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/adventurer-mechanical-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "b83f5789b2abcd1014a6187fec2efb5a08ad79c00d47cc6ed52704bb85e8c11e"
+      },
+      "questions": [
+        "claim:shops-artifact-restock-claims",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "adventurer-ranger-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 95787-rebirth.mod Adventurer Ranger Shop is a Ranger Shop controlled by the Tech Hunters. This shop has better stock than the Empire Ranger Shop. Possible Locations Black Scratch Flats Lagoon Mongrel Spring World’s End Residents Tech Hunter Shopkeeper Shinobi Guard (2 to 4) Possible Stock Blueprints Bolts: Heavies Bolts: Longs Bolts: Regulars Eagle’s Cross (rare) Junkbow (rare) Oldworld Bow MkI (uncommon) Oldworld Bow MkII (rare) Ranger Spring Bat Tooth Pick",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/adventurer-ranger-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "19fe33f7ba02eb0f3d97dd85f050ee29f336600f18a9c45dfdcc730ff70732ed"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "anti-slaver-hq",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 62175-rebirth.modAnti-Slaver HQ is the headquarters of the Anti-Slavers faction, located in Spring. The headquarters is in a swamp dome and is located in the center of town. Residents Tinfist Grey Anti-Slaver Jonin (HQ Variant) Anti-Slaver (HQ Variant) Interior The interior has a sleeping area, training area with 6 Training Dummies, a kitchen, cages, a storage area, and a main sitting area. Item Spawns There are several container types, including wood barrels, metal chests, wood chests, baskets and weapon cabinets. The containers mostly hold stealth gear and Katanas. Trivia In the back, there are beds that can be rented for 100 c. The interior Layout follows the “Faction HQ Cages",
+      "organization": "Reviewed 4 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/anti-slaver-hq.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "6f2e6598cbf4928a67fcd0f530a365539dcb87bcce00f21f7b583144bf8cbc46"
+      },
+      "questions": []
+    },
+    {
+      "id": "ashland-trade-culture",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/trading/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Ashland Trade Culture is a trade culture which removes book items from the vendor lists of locations linked to it. Locations Barrier Tower Sniper Tower All locations controlled by Ancient Ruins: Ancient Labs Ancient Tech Lab Ashland Dome Ruin Crumbling Labs Dead Workshop Deadland Workshop Empty Lab Infested Lab Lab Ruin Post-Ancient Workshop Reprogramming Workshop Ruined Control Tower Swamped Lab Workshop Complex Possible Stock",
+      "organization": "Reviewed 1 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/ashland-trade-culture.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "c8f5b4be8229941d768ea28ce24987f51a7d379716556e4d50d52da3ac8b64c7"
+      },
+      "questions": [
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-trade-culture-effects"
+      ]
+    },
+    {
+      "id": "bank",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 56132-rebirth.mod Bank is a Traders Guild location found in Trader’s Edge. This location has a copy of the life-changing lore book Money is Freedom. Despite storing some valuable items such as Leviathan Pearls, this institution does not provide any banking services to the player. Residents Traders Guard (5) This location has an item artifacts value of c.25,000, meaning it will spawn additional items through the Artifacts system. Possible Stock",
+      "organization": "Reviewed 1 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/bank.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "8fee166a1329303442f7c07772cd9e73868ee40a86e0d9ae595501091e974afc"
+      },
+      "questions": [
+        "claim:shops-artifact-restock-claims",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "bar-of-mourn",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 95554-Mourn.mod Bar of Mourn is the bar specifically found in Mourn. This bar has unique dialogue relating to the Great White Gorillo. But is otherwise similar to the standard Black Market Bar. Residents Mourn Barman Ninja Guard (4) Possible Stock Possible Stock",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/bar-of-mourn.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "a45e40d8cc01923c91a62b19a248617b8f0ce7ef1a6dfcb2626530e58a826aa2"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "battery-station",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Battery Stations are small buildings in towns that house most, if not all, of the towns battery banks. They are easily accessed by simply unlocking the door through Lockpicking and can even have small trinkets in them such as small statues or rarely bread. Otherwise they are purely aesthetic.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/battery-station.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "7ff03b4bc93d3bf60576dfc9cc918507c710719d10e14c539ba140a6a6aa38b3"
+      },
+      "questions": []
+    },
+    {
+      "id": "black-market-bar",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 44422-rebirth.mod Black Market Bar is a small bar owned by the Trade Ninjas. Although primarily a bar, this shop also sells a variety of construction materials and weapons. This bar accepts all sorts of stolen goods, unless of course the commodities that you sell them are stolen directly from them. Possible Locations Rebel Base The Hub Depending on certain World States, this vendor might spawn in these locations: Heft (override) Heng (override) Stoat (override) takeover Residents Barman Ninja Guard (2 to 4) Possible Stock",
+      "organization": "Reviewed 2 headings and 2 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/black-market-bar.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "a233ec8b949075a6293777da4a906acc718e6a4e621b9a054f4a01ac8c671b30"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "blackshifter-casino-bar",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 50639-rebirth.mod Put your money where your mouth is and come play Crawlin' for Cats! Blackshifter Casino Bar is a unique bar only found in The Swamp. Blackshifters run the bar. Players can speak to the Casino Dealer to gamble, 100 Cats at a time. Players cannot trade with this location. Possible Locations Mud Town Shark Depending on World States, there may be a Independent Bar found in these locations: Shark Residents Swamper Casino Dealer Blackshifter (5) This location also happens to contain Letter To Darkbrow and Memo From Big Grim. Possible Stock",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/blackshifter-casino-bar.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "693e78c43a7bc47920a2674ee0552746c607e0559482bacbd28a40509b07a85a"
+      },
+      "questions": [
+        "claim:shops-loot-access-and-spawning",
+        "claim:shops-override-copy-labels",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "boot-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 1824-gamedata.base Boot Shop is a shop which sells Footwear and travel items. This location can potentially sell the blueprint for Drifter’s Boots. Possible Locations Mongrel Depending on certain World States, this vendor might be found in: Blister Hill Stoat Residents Boot Trader Shop Guard (1 to 2) Possible Stock",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/boot-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "99619ed92c23d7094630a92cf90c17db3d85960edbf9e53008f4c2b4ee0a2daa"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "catun-scrapmasters",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 52334-rebirth.mod Catun Scrapmasters is a unique weapon shop found in Catun. This vendor is controlled by the United Cities. This is the home of the Catun Scrapmaster weapons manufacturer. This shop exclusively sells weapons manufactured by the Catun Scrapmasters. Residents Catun Scrapmaster Citizen (4) Possible Stock Blueprints Wakizashis Ninja Blades Ringed Sabres Sabres Holed Sabres Desert Sabres Foreign Sabres Naginatas Katanas Nodachi Polearms Longswords Jittes Toppers",
+      "organization": "Reviewed 1 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/catun-scrapmasters.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "3f3a6c2bff639dd8fba2d74d5a8fc958cad6bfaa43e8f9fd2aff973b5bb632cd"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "clothes-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: This article is about the HN Clothes Shop. For the united cities variant, see Clothing Shop. 43400-Dialogue.mod Holy Clothes Shop is a shop which sells Clothing and some Armour in The Holy Nation. Possible Locations Blister Hill Bad Teeth Stack Depending on World States, this vendor might spawn in these locations: Bad Teeth half-destroyed Residents Holy Clothing Trader Holy Shop Guard (1 to 2) Possible Stock Blueprints Black Cloth Shirt Blackened Chain Shirt Blackened Chainmail Cargopants [reinforced] Cargopants [sneaky chain] Cargopants [padded] Chain Shirt Chainmail Drifter’s Boots Drifter’s Leather Jacket Drifter’s Leather Pants Halfpants [reinforced] Halfpants [sneaky chain] Halfpants [padded] Leather Shirt Leather Turtleneck Leather Vest Monk Pants Monk Robe Ninja Gi Ninja Pants Rag Shirt Sandogasa Straw Hat Stout Hessian Uniform Turtleneck Wooden Sandals Gallery",
+      "organization": "Reviewed 3 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/clothes-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "e85e029812616d058b9349d67e683051bc9b0afc08d6701760a89c96f5e2d25e"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-unassessed-media",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "clothing-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: This article is about the UC Clothing Shop. For the holy nation variant, see Clothes Shop. 1190-gamedata.base Clothing Shop is a shop which sells Clothing and some Armour in the United Cities Possible Locations Brink Heft Heng Stoat Depending on World States, this vendor might spawn in these locations: Blister Hill Residents UC Armour Trader Shop Guard (2) Possible Stock Blueprints Black Cloth Shirt Blackened Chain Shirt Blackened Chainmail Cargopants [reinforced] Cargopants [sneaky chain] Cargopants [padded] Chain Shirt Chainmail Drifter’s Boots Drifter’s Leather Jacket Drifter’s Leather Pants Halfpants [reinforced] Halfpants [sneaky chain] Halfpants [padded] Leather Shirt Leather Turtleneck Leather Vest Monk Pants Monk Robe Ninja Gi Ninja Pants Rag Shirt Sandogasa Straw Hat Stout Hessian Uniform Turtleneck Wooden Sandals",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/clothing-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "359b00e6a372d560946957492df75f10460d68f208d5c0a782d23b714701bc0c"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "crab-bar",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 65826-rebirth.modCrab Bar is the bar specifically found in Crab Town. This bar is the home of bilingual unique recruit Lumi. Residents Crab Barman Housemates Crab Patron (2 to 3) Crab Raider (2 to 4) Twitchy Bar Thug (1 to 2) Possible Stock",
+      "organization": "Reviewed 1 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/crab-bar.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "9c7442c79a1bf067196e276b005350ecf4a58b1ad220c6a93b800bb49316443d"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "crab-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 65953-Dialogue.modCrab Shop is a vendor for the Crab Raiders found in Crab Town and Crab Village. Players can purchase Crabs at this location. This store only exists as long as the Crab Queen has not been killed or imprisoned. Residents Crab Man Crab (4 to 8) at 0.1x to 0.3x age when spawned",
+      "organization": "Reviewed 1 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/crab-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "362e28a65c865bd74c4c44ed723aa8cb20a24926c564425c61043674f9e29f32"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "crab-smithy",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 62833-rebirth.mod Crab Smithy is a vendor for the Crab Raiders found in Crab Town and Crab Village. The shopkeeper is a Crabsmith. A Crab Raider and a Crab Raider Civilian can also be found in this shop. This store only exists as long as the Crab Queen has not been killed or imprisoned. Residents Crabsmith Crab Raider Civilian Crab Raider Possible Stock Blueprints Crab Armour Crab Helmet Crab Shoes Crab Trousers Rusty Chain Shirt Rusty Chainmail",
+      "organization": "Reviewed 1 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/crab-smithy.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "c3836624fe8dfdd50839d432673ea40129711237c74d3ccf4757080492055f3a"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "deadcat-bar",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 50345-rebirth.mod Deadcat Bar is a bar and flophouse inside a Swamp Dome found in the northern Fishing Village. The bar is a good place to find a couple of unique recruits. Residents Deadcat Vendor Possible Stock Wanted Posters Bugmaster Dust King Ells The Canyonlands Killer The Preacher The Red Bandit Tinfish Giant King Gurgler Voodoo Brothers",
+      "organization": "Reviewed 1 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/deadcat-bar.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "e305836dd552dce9b6465f4f97f9473bde0946978738e10ac7d78a4d90469102"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "deadcat-big-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 50978-rebirth.mod Deadcat Big Shop is a travel shop. Possible Locations Fishing Village Stone Rat Village Swamp Village Depending on certain World States, this vendor may spawn in these locations: Grayflayer Village (Travel Shop) Stone Rat Village (Hounds) Residents Deadcat Vendor Possible Stock",
+      "organization": "Reviewed 2 headings and 2 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/deadcat-big-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "92998a63c97f5ff542cbe2862f8d0a625251f65e2074ae4209963d3744d280df"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "drifters-last-general-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 1194-gamedata.base Drifter’s Last General Shop is a shop which sells Footwear, Headgear and travel items. Possible Locations Drifter’s Last Residents Boot Trader Possible Stock",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/drifters-last-general-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "b7f11ef5f9872ae5ec8f75d7aba947e69d7adef55e4b7ebd4a960a99e85f17a5"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "empire-armor-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 1177-gamedata.base Empire Armour Shop is the standard Armour Shop found in the United Cities. Possible Locations Bark Drifter’s Last Many town overrides of Bark and Drifter’s Last can still spawn this vendor. Residents UC Armour Trader Shop Guard Possible Stock Blueprints Mercenary Plate Plated Longboots Samurai Clothpants Samurai Boots Samurai Armour Samurai Helmet Samurai Legplates Armoured Face Plates Plate Jacket Flared Helmet Masked Helmet Police Helmet Spiked Helmet Visored Helmet Mercenary Leather Armour Hachigane Side-Angle Hachigane Iron Hat Black Plate Jacket",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/empire-armor-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "8625dbf04678c00606e3d7e5dfb793807160f2b9791226fe52150a9ed707f81a"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "empire-armory",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 56040-rebirth.mod Empire Armory is an Armory found in the United Cities. Armour-wise, this location has the same stock as Empire Armour Shop. This location cannot be purchased from. Possible Locations Drin Depending on World States, this vendor might be available at the following location: Okran’s Shield Residents Samurai Samurai Conscript (3 to 5) Note: this list is incomplete and is missing the blueprints and weapons which can spawn in this vendor. Possible Stock Blueprints Mercenary Plate Plated Longboots Samurai Clothpants Samurai Boots Samurai Armour Samurai Helmet Samurai Legplates Armoured Face Plates Plate Jacket Flared Helmet Masked Helmet Police Helmet Spiked Helmet Visored Helmet Mercenary Leather Armour Hachigane Side-Angle Hachigane Iron Hat Black Plate Jacket",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/empire-armory.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "7838d11e2b841da66b7c615d796b1fde1f0c2bb7795ad91b9e67067499ea9c12"
+      },
+      "questions": [
+        "claim:shops-incomplete-record-placeholders",
+        "claim:shops-loot-access-and-spawning",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "empire-bakery",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 56137-rebirth.mod Empire Bakery is essentially a bar found in a few United Cities locations. This is a different vendor from the Holy Nation equivalent, Holy Bakery. Possible Locations Heft Sho-Battai Stoat Depending on certain World States, this vendor might spawn in these locations: Blister Hill Sho-Battai Stoat Residents Baker Shop Guard (1 to 2) Possible Stock",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/empire-bakery.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "23dc76aee5d77ca7ad181917e29aac3cead7e008f26e537ecffd16e57a9423f3"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "empire-bar",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 13241-Escapes.mod Empire Bar is a vendor found in United Cities settlements. Using beds at this vendor costs c.150. This bar is larger than the Small Empire Bar and smaller than the Empire Big Bar, making it the intermediate version of bars in the series of Empire Bars. Possible Locations Bark Brink Clownsteady Sho-Battai Stoat Drin Depending on certain World States, this vendor might spawn in these locations: Bark (Empire Peasant) Residents Barman Shop Guard (2 to 3) Possible Stock Wanted Posters Big Bo Blue Eyes Jaegar The Mad Old Grey Razor The Canyonlands Killer Tinfist White Eyebrow Simion Savant the Skin Eater Valamon Gutterhead Giant King Gurgler Gorrillo Voodoo Brothers Cannibal Leaders Sand Ninja Oni",
+      "organization": "Reviewed 3 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/empire-bar.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "b5495222197f339b5735bab8b7b5c2b3a4289ae5b322822d1aacc76ad1fb336f"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "empire-big-bar",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 56130-rebirth.mod Empire Big Bar is a vendor found in United Cities settlements. Renting a bed in this bar costs c.150. This bar is larger than Empire Bar and Small Empire Bar, making it the largest variant of Empire Bars. Possible Locations Heft Heng Sho-Battai Depending on certain World States, this vendor might spawn in these locations: Drifter’s Last half destroyed Heng half destroyed Sho-Battai half destroyed Sho-Battai (Empire Peasant) Stoat half destroyed Residents Barman Shop Guard (3) Possible Stock Wanted Posters Big Bo Blue Eyes Jaegar The Mad Old Grey Razor The Canyonlands Killer Tinfist White Eyebrow Simion Savant the Skin Eater Valamon Gutterhead Giant King Gurgler Gorrillo Voodoo Brothers Cannibal Leaders Sand Ninja Oni",
+      "organization": "Reviewed 3 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/empire-big-bar.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "3500e3bc056e74bcc2b51f56e316d8f77408d9d46722e15a4d871828c1cddd62"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "empire-general-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 52330-rebirth.mod Empire General Shop is a Traders Guild vendor found in the United Cities. This shop is a slightly bigger version of the General Shop. This location is controlled by the Traders Guild, so it will never stock hemp or riceweed. Possible Locations Heft Heng Sho-Battai Stoat Depending on World States, there may be a Independent Bar found in these locations: Blister Hill Sho-Battai Residents Trade Goods Shopkeeper Shop Guard (3) Possible Stock",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/empire-general-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "3858b51f3f3ed6b61d3ee99a7351c33a20802895ed4439efaaa04701b3fd3e2a"
+      },
+      "questions": [
+        "claim:shops-override-copy-labels",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "empire-general-storage",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 56041-rebirth.mod Empire General Storage is a building found in the United Cities. It is an empty storehouse with guards. Possible Locations Drin Sho-Battai Stoat Depending on World States, this vendor might also be found in: Blister Hill Sho-Battai Stoat Residents Samurai Conscript (2 to 3)",
+      "organization": "Reviewed 2 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/empire-general-storage.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "92420d58334464eca45ee2d2c169fef99a7c3487ca11cb6e0bace3cf0ca35a61"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "empire-lawless-trade-culture",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/trading/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Empire Lawless Trade Culture is a trade culture which removes cultural items from The Holy Nation and several food items. It’s similar to the Empire Trade Culture with the notable exception there is no illegal buildings and goods. Since there is no illegal goods in a territory ruled by this trade culture, Hashish and Bloodrum are sold without particular bonuses, except if a complementary trade culture applies locally like the Empire Southwest Trade Culture. It’s the case at the Flats Lagoon : Tech Hunters are tied to Empire Lawless Trade Culture but Empire Southwest Trade Culture is applied locally. That’s why Tech Hunters buy Hemp and Hashish at better prices at Flats Lagoon than Black Scratch despite the fact those two cities are ruled by the same faction. Factions : Anti-Slavers Machinists Scavengers Tech Hunters Gorillo Bandit Locations : Fort Simion Fort Yabuta Free Settlement The Bastion All locations controlled by Anti-Slavers, potentially The Free City and Trader’s Edge depending on World States. All locations controlled by Tech Hunters, potentially Stoat depending on World States. Forbidden items (unspawnable items, things you won’t find) : The Holy Flame A Holy Purpose Holy Edict Bloodrum Hashish Hemp Rice Bowl Riceweed Gohan Dried Fish Grand Fish Thinfish Cooked Vegetables Small Emperor Statue Illegal buildings (builds that are considered illegal and will trigger the dialogue event) : None Illegal goods (contraband) : None Trade prices (multiplier for trade prices) : None",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/empire-lawless-trade-culture.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "ddbd6a74613b594ce47e0ca8d4c08d7f824f2241da9a3878df5df06a7f06fbc5"
+      },
+      "questions": [
+        "claim:shops-trade-culture-effects",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "empire-mechanical-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 2240-gamedata.base Empire Mechanical Shop is a Machinists vendor found in the United Cities. This vendor is specific to the United Cities mostly due to the books it stocks. Possible Locations Clownsteady Drifter’s Last Catun Stoat Sho-Battai Bark Heng Heft Residents UC Construction Trader Shop Guard (1 to 2) Possible Stock",
+      "organization": "Reviewed 2 headings and 2 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/empire-mechanical-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "c5ebf9064b8dddf82dffcd4641dcc722af17ce657945b9b20347a3901cfa9ee3"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "empire-ranger-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 95739-__Mourn.mod Empire Ranger Shop is a Weapons Shop controlled by the Tech Hunters. This shop has lower quality stock than the Adventurer Ranger Shop. Possible Locations Bark Catun Clownsteady Drifter’s Last Heft Stoat Sho-Battai Depending on World States, this vendor might spawn in: Bark Blister Hill Clownsteady Sho-Battai Stoat Trader’s Edge Residents Tech Hunter Shopkeeper Ronin Crossbow Trader Shinobi Guard (2 to 4) Shop Guard (2) Possible Stock Blueprints Bolts: Heavies (rare) Bolts: Longs (rare) Bolts: Regulars Junkbow (rare) Ranger (uncommon) Spring Bat (uncommon) Tooth Pick (uncommon)",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/empire-ranger-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "343267a7735cbe70a34291f33ee0b59f041aca83859a4d0f6cdd2e61341f7e0f"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "empire-southwest-trade-culture",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/trading/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Empire Southwest Trade Culture (named in the FCS empire SW override) is a trade culture which modifies the value of Hemp and Hashish. No one faction uses this trade culture, as it’s only applied at certain locations, which need particular World States to be active. This trade culture could be complementary with a another one, like Empire Trade Culture. If it’s happens the value of Hemp and Hashish override the similar value of the other concern trade culture. This is the case for Catun (Empire Trade Culture (United Cities) & Empire South West Trade Culture), Mourn and Flats Lagoon (Empire Lawless Trade Culture (Tech Hunters) & Empire South West Trade Culture). The purpose of this trade culture is only modifying the current value of Hemp and Hashish locally. That means it could be still illegal to sell it depending of the faction who controlled the location. Factions : None. Locations : Catun Clownsteady Clownsteady (override) malnourished 1 Clownsteady (override) malnourished 2 Cult Village (override) slaver take over Drifter’s Last Drifter’s Last (override) half destroyed Drifter’s Last (override) slaver take over Eyesocket Fishing village (override) slaver take over Flats Lagoon Manhunter Base Mourn Slave Farm Slave Farm South Slave Markets Tengu’s Vault Trade prices (multiplier for trade prices) :",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/empire-southwest-trade-culture.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "d686cf057c0ab7c73f0a9321d2d1ff25481539dcbdec16e9977db7cbee8c78d2"
+      },
+      "questions": [
+        "claim:shops-trade-culture-effects",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "empire-weapon-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 56131-rebirth.mod Empire Weapon Shops are weapon shops owned by the Traders Guild found in United Cities. This shop is the larger version of Small Empire Weapon Shop, and therefore also contains a larger variety and quantities than it’s counterpart. Possible Locations Heng Stoat Residents UC Weapon Trader Shop Guard (3 to 4) In Heng, this shop is capable of spawning Artifacts, as such it may spawn items not in the list. These items, however, will not respawn when the shop restocks. Possible Stock Blueprints Desert Sabres Foreign Sabres Holed Sabres Jittes Katanas Longswords Naginatas Ninja Blades Nodachi Polearms Ringed Sabres Sabres Wakizashis",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/empire-weapon-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "b179270d61d82448b67dae1933f735b4b7ba8b88823b90ff41eccc411421ca58"
+      },
+      "questions": [
+        "claim:shops-artifact-restock-claims",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "farm-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 53642-rebirth.mod A Farm Shop is a Free Traders vendor located in some towns. As implied, it sells mostly farming supplies. The trader also sells animals as well as food for them. Locations Bark Black Scratch Brink Farming Village Fishing Village Heft Heng Stoat Depending on certain World States, this vendor might spawn in these locations: Bark Blister Hill Heng Holy Farm Port North Port South Slave Farm South Residents Shop Guard Animals Garru (1 to 2 at 40% adult age) Bonedog (1 at -10% adult age) Possible Stock Hemp and Rice Bowl have been removed from this vendor because of the Free Traders’ Trade Culture.",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/farm-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "cc6c76925297bb7b29578e10dfd68f26b4fb643097429981e34753e20ea058fd"
+      },
+      "questions": [
+        "claim:shops-farm-animal-age",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-trade-culture-effects",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "fish-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 1533585-__world reactions Slavers.modFish Shop is a vendor of the Free Traders that can be found in town overrides of the faction and of the Empire Peasants. Possible Locations Depending on certain World States, this vendor may be found in these locations: Port North (Empire Peasants) Port South (Empire Peasants) Slave Farm South (Free Traders) Residents Peasant (2) Possible Stock",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/fish-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "552f14686d080d25a4ce2ff869fb9628ed2e8192432a434e7f19a749b5ac75a3"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "flats-lagoon-bar",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 95581-__Mourn.mod Flats Lagoon Bar is the bar specifically found in Flats Lagoon. This bar is the cool hangout spot of legendary tech hunter Chad. Residents Lagoon Barman Drifter Housemates Ninja Guard (6 to 8) Possible Stock",
+      "organization": "Reviewed 1 headings and 2 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/flats-lagoon-bar.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "512acf4dfe1bacd140194a272c8cbac5b298c96b4a1e60d7b8b577356684ff0e"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "flotsam-armory",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 50348-rebirth.mod Flotsam Armory are weapon, armour, and supply shops of the Flotsam Ninjas. Most supplies from the Flotsam can be bought from here, aside from food. Possible Locations Flotsam Village Depending on certain World States, this vendor might spawn in these locations: Blister Hill Rebirth Residents Flotsam Ninja (3) Flotsam Refugee (3) Possible Stock",
+      "organization": "Reviewed 2 headings and 2 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/flotsam-armory.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "601e0ac1398e17940105afb835328e676c2d324c000c5d890c33244ed1f869c5"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "flotsam-bar",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 1535073-rebirth.mod Flotsam Bakery is a bar of the Flotsam Ninjas. Flotsam Unique recruits can be found here. Possible Locations Flotsam Village Residents Flotsam Refugee Possible Stock",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/flotsam-bar.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "505e68cca14c98893737d9bbc6f98e8568c43b377c335da97ae2188811c61e53"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "free-traders-trade-culture",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/trading/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Free Traders Trade Culture (named in the FCS empire but more worldy) is a trade culture very similar to Empire Trade Culture but more food items can spawn like Greenfruit, Gohan and Riceweed. Factions: Free Traders Locations: All locations controlled by Free Traders, potentially Drifter’s Last and Slave Farm South depending on World States. Forbidden items (unspawnable items, things you won’t find): The Holy Flame A Holy Purpose Holy Edict Bloodrum Hashish Hemp Rice Bowl Grand Fish Thinfish Cooked Vegetables Small Emperor Statue Illegal buildings (builds that are considered illegal and will trigger the dialogue event): Biofuel Distillery (Hemp) Hemp Farm Illegal goods (contraband): Hashish Bloodrum Hemp Trade prices (multiplier for trade prices):",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/free-traders-trade-culture.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "8dfb33623d602764404422381a86979cdcce74877aff6cba0878bf449fef36c8"
+      },
+      "questions": [
+        "claim:shops-trade-culture-effects",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "general-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 1174-gamedata.base General Shop is a vendor found primarily in Shek Kingdom and (Southern) United Cities major settlements. It has a much smaller stock than the United Cities exclusive Empire General Shop. Possible Locations Admag Bark Catun Clownsteady Drifter’s Last Last Stand Mongrel Squin Depending on World States, there may be an Independent Bar found in these locations: Admag Bad Teeth Bark Clownsteady Drifter’s Last Squin Stack Residents Trade Goods Shopkeeper Shop Guard (2 to 3) Some locations which this vendor spawns might restrict the items it stocks. Possible Stock",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/general-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "9e0f28df54311751937169a727358ee962a9fd3edc8f6d69893381efdff7580d"
+      },
+      "questions": [
+        "claim:shops-override-copy-labels",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "headgear-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 2254-gamedata.base Headgear Shop is a shop which sells Headgear and related blueprints. Possible Locations Black Scratch Deadcat Flats Lagoon World’s End Residents Ronin Hat Trader Ninja Guard This location has a gear Artifacts value of 50,000 Cats, meaning it will spawn armour and weapons from the Artifacts system. Possible Stock Blueprints Straw Hat Rattan Hat Masked Helmet Visored Helmet Tagelmust Bandana Side-Angle Hachigane Iron Hat Karuta Zukin Kusari Zukin Black Bandana Red Bandana Armoured Face Plates Armoured Hood Sandogasa",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/headgear-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "e7e97626c682a518e3bae1eef95874972a5831aa92f41acbc1cbed85b43eef84"
+      },
+      "questions": [
+        "claim:shops-artifact-restock-claims",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "heft-armory",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 56182-rebirth.mod Heft Armour Shop is an Armour Shop of the Tech Hunters found in Heft. Possible Locations Heft Depending on certain World States, this vendor might spawn in these locations: Heft (Empire Peasants) Residents UC Armour Trader Ninja Guard (3) Possible Stock Blueprints Mercenary Plate Plated Longboots Samurai Clothpants Samurai Boots Samurai Armour Samurai Helmet Samurai Legplates Armoured Face Plates Plate Jacket Flared Helmet Masked Helmet Police Helmet Spiked Helmet Visored Helmet Mercenary Leather Armour Hachigane Side-Angle Hachigane Iron Hat Black Plate Jacket",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/heft-armory.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "9cd48cc008830e04d6896c3049cea9a5a64d19cc3bb1812d0ff9042f5beb48f1"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "hive-robotics-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 96264-__Southern hive.mod Hive Robotics Shop is a store of the Western Hive. This vendor is one of a few shops which sells robot limbs. However, the limbs here are the cheapest and least desirable prosthetics in the game. Locations Hive Village Distant Hive Village Residents Hive Trader robotics Soldier Drone (3 to 4) Possible Stock",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/hive-robotics-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "39f9ee8bd3e79611667f52329737feb374dc337c1c3b03a2c4964402b1dd8e01"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "hive-trader",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 42199-rebirth.modHive Traders are vendors of the Western Hive. Possible Locations Hive Village Distant Hive Village Residents Hive Trader (Character) Soldier Drone Possible Stock Blueprints Polearms Plated Drifter’s Leather Pants Blackened Chain Hive Shirt Hiver Chain Shirt Leather Hive Vest Rusted Hive Shirt",
+      "organization": "Reviewed 3 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/hive-trader.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "7cf856240f01ee25b3568eaaaf4fcd4dd380e616d905ca5b8d2f91f12332eb94"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "hiver-trader-caravan",
+      "existence": "Permanent ID, address, pinned checksum, categories and one characters/traders/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Hive Trader Caravan is a group of Western Hive exploring the world for trade. Talking to the Boss will allow you to purchase materials, food, and economy limbs. Typically, the ranking of quantity of commodities from these 3 vendors from many to little would be: Food, First Aid & Repair Kits: Survival Items > Mats > Crops Building Materials: Mats > Survival Items > Crops Farming Materials: Crops Robotic Limbs: Survival Items > Mats A Hive Caravan Boss has three vendors list. Hiver Trader Caravan (survival items): a lot of food item, aid kit, repair kit and some economy robot limbs, Building Materials and Iron Plates Hiver Trader Caravan (mats): a lot of building materials and iron plates, some food item, aid kit and repair kit and few economy robot limbs. Hiver Trader Caravan (crops): a lot of Wheatstraw and Cactus, some Hemp and few Cotton. Few food items, a basic first aid kit a fuel barrel, few “authentic” repair kits, a couple of electrical components, a couple of research books, some building materials and iron plates. Zones",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/hiver-trader-caravan.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "d0f42bb070684a2c2ddbe1a0fdf0aef113be957c70828fa117227ab7089ade2a"
+      },
+      "questions": [
+        "claim:shops-caravan-variants"
+      ]
+    },
+    {
+      "id": "holy-armor-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: This article is a Work in Progress. It may contain out of date or incomplete information. Needs to add a overview interier image for floor 1 40547-rebirth.mod Holy Armor Shop is the standard Armour Shop found in The Holy Nation. Like other HN-themed shops, this one only contains greenlander humans. Possible Locations Bad Teeth Blister Hill Holy Military Base Stack Residents Holy Armour Trader Shop Guard (2) Possible Stock Blueprints Heart Protector Gallery",
+      "organization": "Reviewed 3 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/holy-armor-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "87d41ea62e9ace347472b490e6d4b804f3013fb20f5b2da4393aa1ead745209f"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-unassessed-media",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "holy-armory",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: This article is a Work in Progress. It may contain out of date or incomplete information. Needs to include weapons stock 40546-rebirth.mod Holy Armory is an armoury found in The Holy Nation. Possible Locations Bad Teeth Blister Hill Holy Military Base Stack Okran’s Shield Okran’s Fist Residents Holy Sentinel (4 to 6) Possible Stock Blueprints Fragment Axe Heart Protector Long Cleaver Paladin’s Cross Polearms Gallery",
+      "organization": "Reviewed 3 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/holy-armory.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "e2f4e329491f05a95de3df6ba051cb587ce3395e3228e49a1a72736aec5aaad7"
+      },
+      "questions": [
+        "claim:shops-incomplete-record-placeholders",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-unassessed-media",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "holy-bakery",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: This article is a Work in Progress. It may contain out of date or incomplete information. Need a exterier begining image 40553-rebirth.mod Holy Bakery is essentially a bar found in The Holy Nation. Holy Bakeries sell less items than Holy Nation Bars and have no guards. Possible Locations Stack Holy Military Base Okran’s Fist Bad Teeth Bad Teeth override (Phoenix dead, Seta alive) Residents Holy Servant Possible Stock Gallery",
+      "organization": "Reviewed 3 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/holy-bakery.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "58081bd320563a5a11ea13f1373f177e77ad4162bef8641fc963a3865c726247"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-unassessed-media",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "holy-boot-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 43353-Dialogue.mod Holy Boot Shop is a shop which sells Footwear and travel items. This location can potentially sell the blueprint for Drifter’s Boots. This vendor is different from the Boot Shop because it only spawns human characters and sells fewer items. Possible Locations Blister Hill Stack Depending on certain World States, this vendor might be found in: Bad Teeth Residents Holy Boot Trader Shop Guard holy (1 to 2) Possible Stock Gallery",
+      "organization": "Reviewed 3 headings and 2 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/holy-boot-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "519da6106d2a3ba20923fac72f27c5adb933acea252bd6b607acdfe91cfb6357"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-unassessed-media",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "holy-general-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 1534419-rebirth.mod Holy General Shop is a vendor found in the The Holy Nation. Possible Locations Bad Teeth Blister Hill Stack Residents Trade Goods Shopkeeper Shop Guard (2 to 3) Some locations which this vendor spawns might restrict the items it stocks. Possible Stock",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/holy-general-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "5dba00a0404934c8a33cdc893d8faee1c4f24205491a40744c0104f4f36c3664"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "holy-general-storage",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: This article is a Work in Progress. It may contain out of date or incomplete information. Need info. {{{string id}}} A Holy Nation General Storage are dedicated storage buildings located in Holy Nation towns and outputs. Gallery",
+      "organization": "Reviewed 1 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/holy-general-storage.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "9be9be4b5405a8a790cc6a859572222f3490e35bff57fc0128ea537eea468764"
+      },
+      "questions": [
+        "claim:shops-incomplete-record-placeholders",
+        "claim:shops-unassessed-media"
+      ]
+    },
+    {
+      "id": "holy-headgear-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 2253-gamedata.base Holy Headgear Shop is a shop which sells Headgear in The Holy Nation. Possible Locations Blister Hill Stack Depending on certain World States, this vendor might be found in: Bad Teeth Residents Holy Hat Trader Holy Sentinel (1 to 2) Possible Stock Blueprints Tin Can Turban Bucket Zukin Karuta Zukin Kusari Zukin Gallery",
+      "organization": "Reviewed 3 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/holy-headgear-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "6a38a7edc20ecf3591339abbabd8df70d39b5ef9c9804d8bfcd911060342844c"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-unassessed-media",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "holy-hospital",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 40549-rebirth.mod Holy Hospital is a vendor found in The Holy Nation’s various military settlements. Holy Hospitals sell Medical Items. By talking to the surgeon, players can open the Character Customization screen for their selected character for a small sum of cats. Possible Locations Holy Military Base Okran’s Fist (& half-destroyed) Okran’s Shield Residents Surgeon Doctor (4) Trade culture can prevent some items from spawning in this list. Possible Stock Blueprints Basic First Aid Kits Medicine Splints",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/holy-hospital.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "50cfb2204d8e60ccaf51a41b9f85082621daecddb926b0dfb849429a126419e5"
+      },
+      "questions": [
+        "claim:shops-repair-and-bed-services",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-trade-culture-effects",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "holy-mechanical-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 2241-gamedata.base Holy Mechanical Shop is a shop which sells construction materials. Locations Bad Teeth Blister Hill Stack Depending on World States, this vendor might spawn in these locations: Bad Teeth Residents Holy Construction Trader Possible Stock Blueprints Advanced Outpost Blueprints Advanced Harpoonery Basic Furniture Random Furniture Gallery",
+      "organization": "Reviewed 3 headings and 2 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/holy-mechanical-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "373c1207a95905c42ae0a260cb3759baacb153422bdd935f093776d7c75b911e"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-unassessed-media",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "holy-nation-barracks",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: This article is a Work in Progress. It may contain out of date or incomplete information. Need info. {{{string id}}} Holy Nation Barracks are specialized military buildings found in faction towns, military bases. They feature faction guards, training gear, and beds. Gallery",
+      "organization": "Reviewed 1 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/holy-nation-barracks.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "71446db4532d9393bba55208a574000e4c9bfa0fcabf6c1b79b063e2693c72ca"
+      },
+      "questions": [
+        "claim:shops-incomplete-record-placeholders",
+        "claim:shops-unassessed-media"
+      ]
+    },
+    {
+      "id": "holy-nation-police-station",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: This article is a Work in Progress. It may contain out of date or incomplete information. Need more info. {{{string id}}} Holy Nation Police Station are Police Station located in the Holy Nation, including towns like Blister Hill and Stack. Gallery",
+      "organization": "Reviewed 1 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/holy-nation-police-station.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "f40707eab6a866904348c6c4cdeb2acb13a47111de94bef50b4cfac6f6273135"
+      },
+      "questions": [
+        "claim:shops-incomplete-record-placeholders",
+        "claim:shops-unassessed-media"
+      ]
+    },
+    {
+      "id": "holy-nation-power-station",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: This article is a Work in Progress. It may contain out of date or incomplete information. Need further info. {{{string id}}} Holy Nation Power Stations are Small Shack, located in major Holy Nation cities and towns, which provides electricity. Possible Locations Bad Teeth Blister Hill Stack Gallery",
+      "organization": "Reviewed 2 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/holy-nation-power-station.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "e58050136376147f4ca89bbefef03d4349feb179dde61f3a39a438dcf437d3fd"
+      },
+      "questions": [
+        "claim:shops-incomplete-record-placeholders",
+        "claim:shops-unassessed-media"
+      ]
+    },
+    {
+      "id": "holy-throne",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: This article is a Work in Progress. It may contain out of date or incomplete information. Need information. {{{string id}}} The Throne is located at Blister Hill and is where the Holy Lord Phoenix resides. Gallery",
+      "organization": "Reviewed 1 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/holy-throne.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "5466b21cf76d08fffcb8454dab02d5dd2909cdef69a6ba9c417ca0af240ca8f2"
+      },
+      "questions": [
+        "claim:shops-incomplete-record-placeholders",
+        "claim:shops-unassessed-media"
+      ]
+    },
+    {
+      "id": "holy-weapon-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 2238-gamedata.base Holy Weapon Shops are weapon shops found in The Holy Nation. All weapons sold in this location are of Ancient quality. Possible Locations Bad Teeth Blister Hill Residents Holy Weapon Trader Shop Guard (2) Shop Guard (holy) (1) Possible Stock Blueprints Long Cleavers Sabres Ringed Sabres Fragment Axe Cleavers Paladin’s Cross Combat Cleaver Polearms Short-Cleaver Gallery",
+      "organization": "Reviewed 3 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/holy-weapon-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "31a9e9e5e7d2af4250f843d0903e2d3306f7bfb80d6f8669a5016d78dbca3543"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-unassessed-media",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "hospital",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 14469-rebirth.mod Hospital is a vendor found in Town Overrides. Hospitals sell Medical Items. By talking to the surgeon, players can open the Character Customization screen for their selected character for some amount of money. These vendors are essentially the exact same as Holy Hospitals. Possible Locations Depending on World States, this vendor might spawn in Blister Hill Okran’s Shield Rebirth Residents Surgeon Doctor (4) Possible Stock Blueprints Basic First Aid Kits Medicine Splints",
+      "organization": "Reviewed 3 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/hospital.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "595d4854b8a2ddeed84ae6c81e442085c72cbccfacf95e3f42d280d8a8b64a50"
+      },
+      "questions": [
+        "claim:shops-repair-and-bed-services",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "independent-bar",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 40560-rebirth.mod Independent Bar is a bar found in Mongrel. There are typically three instances of this vendor in Mongrel. Possible Locations Mongrel Depending on World States, there may be a Independent Bar found in these locations: Blister Hill Clownsteady Drifter’s Last Heng Residents Barman Shop Guard The items found in these bars might vary due to trade culture. As the Mongrel faction does not appear to have a trade culture, these bars might even sell Bloodrum. Possible Stock",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/independent-bar.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "54898926ccf5efb86f1f249d5ee3facaaceaf2fb8d79d69e76ac2a7422142fa3"
+      },
+      "questions": [
+        "claim:shops-override-copy-labels",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-trade-culture-effects",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "mercenary-smithy",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 1533777-__world reactios swamp.mod Mercenary Smithy is a vendor specifically found in the Manhunter Base when it was occupied by Mercenary Guild. Residents Peasant Mercenary (2) Possible Stock",
+      "organization": "Reviewed 1 headings and 2 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/mercenary-smithy.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "952aec66a75144ed57b3ea802a5f6950f82f0178616dce490acd6e09ab7da6a1"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "mercenary-travel-gear",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 1533776-__world reactios swamp.mod Mercenary Travel Gear is a Tech Hunters vendor unique to the Mercenary Base. It is quite similar to the standard Travel Gear found in other Tech Hunters locations. With the difference being that they sell more variety of food items. Possible Locations Depending on certain World States, this vendor may be found in these locations: Manhunter Base, Mercenary Guild Residents Tech Hunter Shopkeeper Mercenary (1 to 2) This location has an item Artifacts value of c.100,000, so it should spawn some additional items through the artifacts system. Possible Stock",
+      "organization": "Reviewed 2 headings and 2 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/mercenary-travel-gear.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "25df27bbf3cfbfa209081bff0c421b154229a711bb0caa36191dac86db3ca6f3"
+      },
+      "questions": [
+        "claim:shops-artifact-restock-claims",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "mongrel-armor-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 57329-rebirth.mod Best armour you'll find in the city. Probably the best armour you'll see for the rest of your life, since you're stuck here. Mongrel Armour Shop is an armour shop found in Mongrel. This shop is unique in the way that it has Shek Warriors as their guards rather than the standard Shop Guard. Possible Locations Mongrel Residents Ronin Armour Trader Shek Warrior (2) This shop is capable of spawning Artifacts, as such it may spawn items not in the list. These items, however, will not respawn when the shop restocks. Possible Stock Possible Stock Armour Blueprints Armoured Face Plates Ashland Hat Ashlander Stormgoggles Black Plate Jacket Blackened Chainmail Tagelmust Dustcoat Plate Jacket Rusty Chainmail Tagelmust Tagelmust Unholy Chest Plate White Plate Jacket",
+      "organization": "Reviewed 3 headings and 2 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/mongrel-armor-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "2bfc7635a386cda375b980e44a510b13033ef8e8a381f894de124ad9a205c933"
+      },
+      "questions": [
+        "claim:shops-artifact-restock-claims",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "mongrel-clothes-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 1192-gamedata.base Mongrel Clothes Shop is a shop which sells Clothing and some Armour in Mongrel, it is also possible to buy some blueprints from this area. Possible Locations Mongrel Residents Ronin Armour Trader Shop Guard (2) This shop is capable of spawning Artifacts, as such it may spawn items not in the list. These items, however, will not respawn when the shop restocks provided that they are purchased. Possible Stock Blueprints Black Cloth Shirt Blackened Chain Shirt Blackened Chainmail Cargopants [reinforced] Cargopants [sneaky chain] Cargopants [padded] Chain Shirt Chainmail Drifter’s Boots Drifter’s Leather Jacket Drifter’s Leather Pants Halfpants [reinforced] Halfpants [sneaky chain] Halfpants [padded] Leather Shirt Leather Turtleneck Leather Vest Monk Pants Monk Robe Ninja Gi Ninja Pants Rag Shirt Sandogasa Straw Hat Stout Hessian Uniform Turtleneck Wooden Sandals",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/mongrel-clothes-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "a57744e6dc211806969857ac8c85f8b907e9390f4643cb111cba77cef12530a0"
+      },
+      "questions": [
+        "claim:shops-artifact-restock-claims",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "mongrel-hq",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 42068-rebirth.mod Mongrel HQ is the headquarters of the Mongrel faction. Arc, the leader of Mongrel, resides here. It houses three Undertakers and is heavily guarded by the Shinobi Guards. Plenty of mid quality Shinobi gear can be found here. Special Items Full Maril’s Diary Series Mission Graeme: Status",
+      "organization": "Reviewed 1 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/mongrel-hq.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "54952f65357142b359821177235182a89ea5e81f7d4ed22e9a76eb40e91793f9"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "mongrel-robotics-workshop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 95790-rebirth.mod This is where skeletons can get their permanent injuries fixed up, probably not much use to you Humans......unless of course the fog men eat your legs off or something. Then I could fit you up with some nice new ones. Haha!Skeleton Doctor A Robotics Workshop is a store dealing in Robot Limbs and other necessities for Skeletons. Robotics Workshops are located in Small Shacks. Only a Skeleton Doctor works in this shop. There is a Robotic Bed that will restore the “wear” damage that caps a Skeleton’s max condition. This bed is also usable by any humanoid with Robotic Limbs, and it will restore max condition to those limbs as well. In addition to restoring max condition, it increases the heal speed of Skeletons and Robotic Limbs just as sleeping in a normal bed helps organic parts. There is a similar, larger shop in Black Desert City called Robotics Shop. There is an almost identical shop found Robotics Workshop in many other locations. Locations Mongrel Residents Skeleton Doctor Possible Stock",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/mongrel-robotics-workshop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "e4f64013e97e83429cd3f11239ba6cf95c329cc273d8545cc474808941b42ca6"
+      },
+      "questions": [
+        "claim:shops-repair-and-bed-services",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity"
+      ]
+    },
+    {
+      "id": "mongrel-tech-workshop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 64652-rebirth.mod Mongrel Tech Workshop is a mechanical shop of Mongrel. This Workshop is the Mongrel-exclusive version of the Travel and Repairs Shop. Like the Repair Shop, It offers the use of Skeleton Repair Beds on the second floor. Possible Locations Mongrel Residents Ronin Construction Trader Shop Guard (3) Possible Stock",
+      "organization": "Reviewed 2 headings and 2 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/mongrel-tech-workshop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "d6ba1cafc8794c847656b37477aff062e50fd61a43f82c29cb7193226ede6ce8"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "mongrel-weapon-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 57327-rebirth.mod Mongrel Weapon Shop is a vendor unique to Mongrel. Residents Ronin Weapon Trader Ninja Guard (3) This shop is capable of spawning Artifacts, as such it may spawn items not in the list. These items, however, will not respawn when the shop restocks. Possible Stock Blueprints Wakizashis Ninja Blades Ringed Sabres Sabres Holed Sabres Desert Sabres Foreign Sabres Naginatas Katanas Polearms Short-Cleaver",
+      "organization": "Reviewed 1 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/mongrel-weapon-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "e5b2925956d2525d2335f4e3416fea43ddcbad7e907e992c9f76b2eb93c5d299"
+      },
+      "questions": [
+        "claim:shops-artifact-restock-claims",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "narkos-evil-tower",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: This article is a stub. You can help the Kenshi Wiki by expanding it. Narko’s Evil Tower is a walled in Ancient Tech Lab guarded by The Holy Nation. It can be found in Narko’s Trap. Inside the tower, there will be 2 Security Spiders, which aspiring tech hunters will have to fight or sneak past. At least 3 AI Cores, 2 Engineering Research and 13 Ancient Science Books can be found at this location. Two of the AI cores are found in the 73 Lock Complexity Ancient Safe at the top. The last one is usually inside another of the Ancient Safes.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/narkos-evil-tower.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "2473222fa234eb7e21d29840a5811cdc9d1f7779e68743288d353629bdd3fbe8"
+      },
+      "questions": []
+    },
+    {
+      "id": "noble-house",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: {{{string id}}}A Noble House is a building in United Cities and Slave Traders locations. This is the home of Nobles and their guards. Often there will be guards standing outside the doors. Nobles lead their lives of luxury inside these palace-like residences. A lucky thief may profit from the riches stored inside. Be aware though, being caught committing theft inside a Noble House will incur a Noble’s Wrath on the players outpost. Locations & Residents Stoat Lord Inaba Hooded Empire Noble Guard (5) Drifter’s Last² Lady Merin Hooded Empire Noble Guard (5) Sho-Battai¹ Lord Nagata Hooded Empire Noble Guard (4) Heft Lord Ohta Hooded Empire Noble Guard (5) Bark Lady Sanda Sanda’s Noble Guard (5 to 8) Hooded Empire Noble Guard (5) Catun² Lord Shiro Hooded Empire Noble Guard (4) Brink Lady Tsugi Hooded Empire Noble Guard (5) Heng³ Lord Yoshinaga Hooded Empire Noble Guard (5) Eyesocket Slave Master Grande Hooded Empire Noble Guard (4) Samurai Heavy (4) Slave Markets Slave Market Master Hooded Empire Noble Guard (4) Samurai Heavy (4) Port South Slave Master Wada Hooded Empire Noble Guard (4) Samurai Heavy (4) Port North Lady Kana Hooded Empire Noble Guard (4) Samurai Heavy (4) Slave Farm South Slave Mistress Grace Hooded Empire Noble Guard (4) Samurai Heavy (4) Slave Farm Slave Mistress Ren Hooded Empire Noble Guard (4) Samurai Heavy (4) Stone Camp Slave Master Haga Hooded Empire Noble Guard (4) Samurai Heavy (4) South Stone Camp Slave Master Ruben Hooded Empire Noble Guard (4) Samurai Heavy (4) 1. The Noble House here spawns as a Bughouse. As the characters here are tied to World States that affect the town they are in, they will, of course, not remain in the town if they have been taken out, as such they will almost never reappear in malnourished, half-destroyed, destroyed, or takeover versions of the town. Exceptions are made for United Cities towns turned into a malnourished or half-destroyed state via elimination of the surrounding slave masters or Tengu. These UC Nobles can still remain if only these external nobles are eliminated. 2. These UC towns have no exterior nobles that can influence it, as such only the death or imprisonment of the noble inside can affect it. 3. Heng is not affected at all by the state of Yoshinaga. As it is connected to Trader’s Edge, it is instead Longen’s wellbeing that is taken into account. All items have the same relative chance. These locations also have a possibility of spawning money in the form of Cats or String of Cats items. Possible Stock",
+      "organization": "Reviewed 17 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/noble-house.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "d7619fe4cc74b5e044af133f7c33b7d7296f9f68369c55a4729b1b370d4aeb7e"
+      },
+      "questions": [
+        "claim:shops-incomplete-record-placeholders",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-unassessed-media",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "palace-of-the-crab-queen",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 62825-rebirth.mod This article is a Work in Progress. It may contain out of date or incomplete information. Palace of the Crab Queen is a Faction HQ for the Crab Raiders. This location has a gear Artifacts value of c.90,000, meaning it will spawn armour and weapons from the Artifacts system. Possible Stock",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/palace-of-the-crab-queen.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "37110beb11e3bd29e8cfdb58cc718bdfef10b618901d856ba11315e1b0956167"
+      },
+      "questions": [
+        "claim:shops-artifact-restock-claims",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "police-station",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 1120-gamedata.basePolice Station Towers are buildings found in most major faction cities. Find them by looking for signs posted near the door, or by clicking on the building and checking the name. In Police Stations, players are able to turn in bounties by imprisoning the bounty yourself in one of the cages, talking to the Police Chief, Hundred Guardian, or Inquisitor usually standing behind a table. If you talk and give bounties to the chief, they will take them to the second floor and place them in one of the many cells, with the prisoner’s weapon stored in one of the nearby containers. They will be available to buy from the chief with a huge 75% discount (better to take their equipment and sell it separately before you turn them in). However, dead bounties will only net you half the reward. Dead or alive, most bounties will raise the relation with the faction by 2 points, but be warned, this will only happen if you take them to the chief directly, not imprison the bounty yourself. If the cells are full, you can still turn in bounties to the chief. They’ll take them from you if they aren’t carrying someone else, but you’ll still receive the bounty and increased relations even if their hands are occupied. Typically, if all the cells are full, the chiefs would normally throw the body outside. This can be exploited, allowing a player to repeatedly turn in the body for a bounty. There are training dummies here that can be used. The residents (unless allied) will however not approve and berate the player for doing so. Possible Locations United Cities Brink Catun Clownsteady Heft Heng Sho-Battai Stoat Shek Kingdom Admag Squin Last Stand The Great Fortress The Holy Nation (See Police Station) Blister Hill Stack Residents United Cities Police Chief Samurai Police (8 to 16) Shek Kingdom Hundred Guardian Shek Warrior The residents work in shifts, half the Police will be out patrolling the town, while the other will stay inside the station, using the beds or dummies.",
+      "organization": "Reviewed 7 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/police-station.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "20efd8ba7ff244b43bbc10191c2705eac1055b4cbe0f1956d36b24b794f17990"
+      },
+      "questions": [
+        "claim:shops-police-bounty-behavior",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "ranger-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: A Ranger Shop is a Weapons Shop that sells Crossbows and bolts. These locations cannot be found in the Shek Kingdom or The Holy Nation. Below are the two variations of Ranger Shops and lists of which locations they can typically be found in. Depending on World States, these vendors might be available in additional locations.",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/ranger-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "3e98efb24061df71bc4248e3c9cf8a45549c7fc0de0b46ac8e8bffef5f718ad2"
+      },
+      "questions": [
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "robotics-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 95828-__december17.mod A human?... It's not everyday I get a human customer... but, sure, I've got plenty of parts that should fit you fine indeed... Did you travel all the way here just for my expertise?... Gosh... I'm flattered... I don't blame you though, human, flesh is good for nothing but rotting... Where was I going with this? Robotics Shop is a store dealing with Robot Limbs and other necessities for Skeletons. This specific shop can only be found in Black Desert City, however players can find the similar Robotics Workshop in many other locations. Locations Black Desert City Residents Skeleton Civilian (5 to 6) Possible Stock",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/robotics-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "333a23c390576ce5bc8f63bd74a30ba580d1e11eae511a4cfb5dcbb6727e4949"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "robotics-workshop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 64665-rebirth.mod This is where skeletons can get their permanent injuries fixed up, probably not much use to you Humans......unless of course the fog men eat your legs off or something. Then I could fit you up with some nice new ones. Haha!Skeleton Doctor A Robotics Workshop is a store dealing in Robot Limbs and other necessities for Skeletons. Robotics Workshops are located in Small Shacks. Only a Skeleton Doctor works in this shop. There is a Robotic Bed that will restore the “wear” damage that caps a Skeleton’s max condition. This bed is also usable by any humanoid with Robotic Limbs, and it will restore max condition to those limbs as well. In addition to restoring max condition, it increases the heal speed of Skeletons and Robotic Limbs just as sleeping in a normal bed helps organic parts. There is a similar, larger shop in Black Desert City called Robotics Shop. There is an almost identical shop found in Mongrel, Mongrel Robotics Workshop. Locations Black Scratch Heft Heng Waystation Depending on World States, this vendor might spawn in these locations: Heng Residents Skeleton Doctor Possible Stock",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/robotics-workshop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "70a1de6e34c8d8f1971a6b4aa6b4839c638b1d9eb6f29aed777ffea613865657"
+      },
+      "questions": [
+        "claim:shops-repair-and-bed-services",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "ronin-armor-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 1533850-rebirth.mod Ronin Armor Shop is an Armour Shop of the Tech Hunters and Flotsam Ninjas. Possible Locations Flats Lagoon World’s End Depending on certain World States, this vendor might spawn in these locations: Blister Hill (Flotsam Ninjas) Residents Ronin Armour Trader Shop Guard Possible Stock",
+      "organization": "Reviewed 3 headings and 2 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/ronin-armor-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "3ee3d53f5cb485025bc21eebdcd22fc77ea99b71e72f48196dee3d0fd0640b55"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "ronin-mechanical-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 2242-gamedata.base Ronin Mechanical Shop is a vendor found in some territories taken over by the Empire Peasants and the Free Traders. It replaces the Empire Mechanical Shop, with the only difference being the lack of UC Books. Possible Locations Depending on certain World States, this vendor might spawn in these locations: Clownsteady (Empire Peasants) Drifter’s Last (Free Traders) Residents Ronin Construction Trader Shop Guard Possible Stock",
+      "organization": "Reviewed 2 headings and 2 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/ronin-mechanical-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "89a874a96e19ec3b919f48a4d497549e54a758b62e6ee7e31621855902c7cf81"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "ronin-weapon-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 2239-gamedata.base Ronin Weapon Shops are weapon shops. Possible Locations Fishing Village World’s End Depending on certain World States, this vendor might spawn in these locations: Blister Hill Residents Ronin Weapon Trader Shop Guard (2) Possible Stock Blueprints Wakizashis Ringed Sabres Katanas Nodachi Naginatas Sabres The Plank Toppers",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/ronin-weapon-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "b89e8693e88588a51dababa6a249bb07ed8940b852078d13a134fd1b903d26e8"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "rot-big-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 98542-Dialogue.mod Rot Big Shop is a travel shop. It is identical to the Deadcat Big Shop except that it is located solely in Rot. Residents Deadcat Vendor Possible Stock",
+      "organization": "Reviewed 1 headings and 2 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/rot-big-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "596e767a932440e31a14fecbf680ad1e77174b988fdd307d428a52dcfdd3bd2f"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "shark-big-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 50976-rebirth.mod Shark Big Shop is a vendor of the Swampers. Possible Locations Shark Depending on certain World States, this vendor might spawn in these locations: Shark (blackshifter) Shark (grayflayer) Shark (all dead) Residents Swamper Mech Shop Possible Stock",
+      "organization": "Reviewed 2 headings and 2 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/shark-big-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "dda32ae647263095f673addc96f06548da7e66874c2921251dcec83141b08361"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "shark-smithy",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 50973-rebirth.mod Shark Smithy is a vendor specifically found in Shark. Residents Swamper Non-Gang Hound This location has a Gear Artifacts value of c.25,000, meaning it will spawn additional items through the Artifacts system. Possible Stock",
+      "organization": "Reviewed 1 headings and 2 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/shark-smithy.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "fbf3632fdeb8a20e0463face2e2cf8d3a650cd8a0aee4f198830c21b63085775"
+      },
+      "questions": [
+        "claim:shops-artifact-restock-claims",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "shark-travel-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 50972-rebirth.mod Shark Travel Shop is a vendor specifically found in Shark. Residents Swamper Non-Gang Hound If the Hounds lose control of Shark, the Hound character who guards this shop is replaced by a second Swamper Non-Gang. Possible Stock",
+      "organization": "Reviewed 1 headings and 2 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/shark-travel-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "7558ed3e7dc6e1dec9b1f2326309a9f9268faaaf83cd4a5bd30f5eeda6420e5f"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "shek-armor-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 2245-gamedata.base Shek Armour Shops are armour shops found in Shek Kingdom cities. Possible Locations Admag Squin Last Stand Depending on certain World States, this vendor might spawn in these locations: Bad Teeth Shek takeover Heng Empire Peasant takeover Okran’s Shield Shek takeover Stack Shek takeover Residents Ronin Armour Trader Shek Warrior Possible Stock Possible Stock",
+      "organization": "Reviewed 2 headings and 2 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/shek-armor-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "7599fa02b56c1c9f9e557d49c31e0aa9df30fc4c74118ccf20cfe81230212cc8"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "shek-bar",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 51483-rebirth.mod Shek Bar is a bar found in the Shek Kingdom. This variant is used in all Shek Kingdom towns which have a bar. The most distinct difference between this bar and ones found outside Shek Kingdom is that this bar’s residents are exclusively Shek races. Possible Locations Admag Last Stand Squin Depending on World States, there may be a Independent Bar found in these locations: Admag Bad Teeth Squin Stack Residents Shek Barman Admag Shop Guard Possible Stock",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/shek-bar.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "953ca51e329471cd87c606501692c93c41df1da54376e4568c4eee6a9390b241"
+      },
+      "questions": [
+        "claim:shops-override-copy-labels",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "shek-kingdom-trade-culture",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/trading/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Shek Kingdom Trade Culture is a trade culture which removes cultural items from Holy Nation, several technology items, food items and all alcohol except Cactus Rum. Hashish is illegal but not buildings who are tied to hashish production, neither is Hemp. List of factions concerned by this trade culture : Shek Kingdom Forbidden items (unspawnable items, things you won’t find) : Advanced First Aid Kit Advanced Splint Kit AI Core Ancient Science Book Birth Of The Phoenix Bloodrum Capacitor Cooked Vegetables CPU Unit Foodcube Fuel Generator Core Greenfruit Grind Machine Motor Hashish Power Core Rice Bowl Riceweed Sake Small Emperor Statue The Holy Flame Bread Gohan Grog Empty Grog Can Illegal buildings (builds that are considered illegal and will trigger the dialogue event) : None Illegal goods (contraband) : Hashish Trade prices (multiplier for trade prices) :",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/shek-kingdom-trade-culture.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "c15a50ff89d8166a83c9439987e4df8827258798cf191563ff7d79efe1fd0ff8"
+      },
+      "questions": [
+        "claim:shops-trade-culture-effects"
+      ]
+    },
+    {
+      "id": "shek-police-station",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 11627-Dialogue (10).modShek Police Stations are Watchtowers found in Shek Kingdom cities. In the Police Station, players are able to turn in bounties at the Hundred Guardian manning the desk. Dead bounties are worth only half the reward. Bounties are then taken by the Chief to the second floor and placed in one of the many cells, with the prisoner’s weapon stored in one of the nearby containers. The player can skip the process of talking to the Guardian and still obtain the reward by directly placing the bounty in one of the cages. There are training dummies here that can be used. The residents (unless allied) will however not approve and berate the player for doing so. Possible Locations Admag Squin Depending on certain World States, this resident might spawn in these locations: Bad Teeth Stack Residents Hundred Guardian (4 to 6) Housemates Hundred Guardian",
+      "organization": "Reviewed 3 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/shek-police-station.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "f9d7a9c79326bb5cd57cacc6bead0cd68fbc71c732732748b4ce9246f221bcff"
+      },
+      "questions": [
+        "claim:shops-police-bounty-behavior",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "shek-weapon-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 51311-rebirth.mod Shek Weapon Shops are weapon shops found in Shek Kingdom cities. These shops mostly sell Heavy Weapons, a most common choice of weapons for sheks. Possible Locations Admag Squin Last Stand Depending on certain World States, this vendor might spawn in these locations: Bad Teeth Shek takeover Okran’s Shield Shek takeover Stack Shek takeover Residents Shek Retainer Shek Warrior (1 to 2) Possible Stock Blueprints Plank Fragment Axe Long Cleaver",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/shek-weapon-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "269c7a107ff50a8dd0071ab04d4f3cb6aafde28ce850bdcfdee6178f9b96f039"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "sho-battai-headgear-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 2252-gamedata.base Sho-Battai Headgear Shop is a shop which sells Headgear in Sho-Battai. This independent vendor is not affected by the death of Lord Nagata, but will not stick around if Lady Kana is harmed. This vendor will reappear, however, if the Empire Peasants overtake Sho-Battai. Residents UC Hat Vendor Shop Guard Possible Stock Blueprints Straw Hat Bandana Hachigane Karuta Zukin Kusari Zukin Black Bandana Red Bandana",
+      "organization": "Reviewed 1 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/sho-battai-headgear-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "433af41d39bc34f3d8ef8f7e5ee7e8fa212915c718f4aa33e32d07329abccf65"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "skeleton-bar",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 56158-rebirth.mod Finally gave up on life outside, did you? I don't blame you. Days are dull here but it beats trying to reason with the humans... and our disgruntled ones. Let them fix their own mess.Skeleton Barman Skeleton Bar is the bar specifically found in Black Desert City. Unlike most bars this vendor doesn’t sell foodstuffs. Sadneil can be found loitering here. This bar is also the sneaky hideout of the outlaw Razor. Residents Skeleton Barman Security Spider II Sadneil Razor Possible Stock",
+      "organization": "Reviewed 1 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/skeleton-bar.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "1f119592fc5fba3e0b3b9db92833995e591a2489f96e2fa1ee7af5088b48a137"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "skeletons-trade-culture",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/trading/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Skeletons Trade Culture is a trade culture which removes few books from the Holy Nation. Factions Skeletons Locations Old Control Tower The Forgotten Throne Forbidden items A Holy Purpose Holy Edict The Holy Crusade The Holy Flame",
+      "organization": "Reviewed 3 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/skeletons-trade-culture.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "1c2f46aa60e591698f8085eecbde0343cdc7d63e5edfe4b39b4e830e70057ba9"
+      },
+      "questions": [
+        "claim:shops-trade-culture-effects"
+      ]
+    },
+    {
+      "id": "slave-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Slave Shops are shops run by the Slave Traders faction that sell characters that have been captured, shackled and turned into slaves. They generally consist of many iron cages, along with chests for confiscated possessions. Slave Shops are fixtures in most United Cities settlements, where slavery is a form of commerce; though the Holy Nation employs slave labor, no Slave Shops are available in their cities. Slave shops will spawn with a handful of already enslaved characters, though Slave Traders, Slave Hunters and Manhunters will periodically ‘restock’ the shop by picking up unconscious characters and placing them in the cages (the vice-versa could also happen where Slave Traders patrols relocate the slaves to one of the nearest slave camp) These factions will enslave any unconscious character they encounter, not only those they have personally defeated. This presents a danger in the event that a player’s characters are incapacitated in or near a town in the United Cities; rather than being apprehended by the police or left to be rescued by other characters in the player’s faction, there exists the possibility that they are instead cast into slavery. The player can purchase slaves from a slave shop, though it is not guaranteed that they will become a member of the player’s faction. One effectively buys a slave’s freedom, with the same result as breaking them out of the cage and unlocking the shackles. The player can sell multiple bandit characters such as Starving Vagrants and Rebel Farmers as slaves in these shops for c.400 each, they can also sell their own party members for varying number of cats depending on their skill. This can be an easy way to get some money early-game, given their frequency in the desert and low-skills. Slave Shops stay open all night, making it difficult to break in and flee slaves from their cages. Further, once freed, slaves will generally either flee the city at full speed or follow the player in anticipation of leaving the city; in either case, the town guards will generally brutalize and recapture them. Freeing slaves is effective Lockpicking training but when seen counts as “terrorism” and will incur a Bounty. If the player can manage to safely escort a slave some distance outside the city’s walls, they can also provide a source of fresh recruits. Possible Locations Bark Eyesocket Heft Port North (3) Port South (3) Sho-Battai Slave Farm (3) Slave Markets South Stone Camp (2) Stone Camp Stoat Trader’s Edge Residents Slaver Boss Slaver Guard (2)",
+      "organization": "Reviewed 2 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/slave-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "0ff0521c30a35f4ffaaed5fc3430e7130afd82f454920e3a149a2c385fc60677"
+      },
+      "questions": [
+        "claim:shops-loot-access-and-spawning"
+      ]
+    },
+    {
+      "id": "slaver-barracks",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 54541-rebirth.mod Slaver Barracks is a barracks specifically found in slave farms and camps. This variant is part of the Slave Traders faction. Despite being called a ‘Slaver Bar’ in the game, it is not one, functioning more of a Barracks where slavers relax in town. There is a similarly named Slaver Bar that functions as a real bar. Possible Locations Eyesocket Port North Port South Slave Farm Slave Farm South South Stone Camp Stone Camp Depending on World States, there may be a Slaver Bar found in these locations: Cult Village Fishing Village Holy Farm Holy Mines Residents Slaver Guard Housemates slaver town guard patrol x 1 Slaver Guard x 14 slave camp wardens w/ slaves x 6 Slaver Slave Possible Stock",
+      "organization": "Reviewed 3 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/slaver-barracks.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "021caf06739d15f3737ce377d1f6b85ed237ba525cb86514a0da9beb175a261c"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "slavers-trade-culture",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/trading/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Slavers Trade Culture is a trade culture which removes cultural items from Holy Nation and some food items. Forbidden items are identical to the Empire Trade Culture, Empire Lawless Trade Culture and Southeast Trade Culture. List of factions concerned by this trade culture: Slavers Forbidden items (unspawnable items, things you won’t find): The Holy Flame A Holy Purpose Holy Edict Bloodrum Hashish Hemp Rice Bowl Riceweed Gohan Dried Fish Grand Fish Thinfish Cooked Vegetables Small Emperor Statue Illegal buildings (builds that are considered illegal and will trigger the dialogue event): None Illegal goods (contraband): Bloodrum Hashish Hemp Trade prices (multiplier for trade prices):",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/slavers-trade-culture.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "b8e81def6f2dc53fa5ba83d5e9766c4845cd81b8a8e00b78bbb423e37a8b0d8b"
+      },
+      "questions": [
+        "claim:shops-trade-culture-effects"
+      ]
+    },
+    {
+      "id": "small-empire-bar",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 64853-rebirth.mod Small Empire Bar is a vendor found in United Cities settlements. Renting the beds in this bar costs c.150. This bar is smaller than Empire Bar and Empire Big Bar, making it the smallest variant of Empire Bars. Possible Locations Farming Village Depending on World States, this vendor might be found in these locations: Bark Residents Barman Shop Guard Possible Stock Wanted Posters Big Bo Blue Eyes Jaegar The Mad Old Grey Razor The Canyonlands Killer Tinfist White Eyebrow Simion Savant the Skin Eater Valamon Gutterhead Giant King Gurgler Gorrillo Voodoo Brothers Cannibal Leaders Sand Ninja Oni",
+      "organization": "Reviewed 3 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/small-empire-bar.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "bf47cc28f7d5fcb6e4cd88ae3ae97f7c8fbd50eb2f9796829f09cd23a46d41b4"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "small-empire-weapon-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 1175-gamedata.base Small Empire Weapon Shops are weapon shops owned by the Traders Guild found in United Cities. This shop is the smaller version of Empire Weapon Shop, and therefore also contains a smaller variety and quantities than it’s counterpart. Possible Locations Bark Brink Clownsteady Sho-Battai Stoat Depending on certain World States, this vendor might spawn in these locations: Blister Hill Sho-Battai Stoat Residents UC Weapon Trader Shop Guard (1 to 2) Possible Stock Blueprints Ninja Blades Ringed Sabres Sabres Holed Sabres",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/small-empire-weapon-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "5f8180cb2cf0334cd799da7d31b674cf60502cf8083fe2b3c76878fcf0012bd3"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "southeast-trade-culture",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/trading/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Southeast Trade Culture is a trade culture identical to Empire Lawless Trade Culture. It’s removes cultural items from The Holy Nation and several food items. Since there is no illegal goods at locations ruled by this trade culture, Hashish and Bloodrum are sell withouth particular bonuses. Factions : None. ** Locations** : Crab Town Crab Village Crab Village (override) destroyed Crab Village (override) Reaver takeover Cult Village Forbidden items (unspawnable items, things you won’t find) : The Holy Flame A Holy Purpose Holy Edict Bloodrum Hashish Hemp Rice Bowl Riceweed Gohan Dried Fish Grand Fish Thinfish Cooked Vegetables Small Emperor Statue Illegal buildings (builds that are considered illegal and will trigger the dialogue event) : None Illegal goods (contraband) : None Trade prices (multiplier for trade prices) : None",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/southeast-trade-culture.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "4440ee134a107595bd5aec908a505260872a695d761e199e91170198afa6fddc"
+      },
+      "questions": [
+        "claim:shops-trade-culture-effects",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "swamp-general-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 50968-rebirth.mod Swamp General Shop is a vendor found in The Swamp. Possible Locations Mud Town Shark Residents Swamper Non-Gang Hound Possible Stock",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/swamp-general-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "9f025d609be94157ade54ccbf5c5ede3216596909f1cf0135fe7a91404a2c9dc"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "swamper-trade-culture",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/trading/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Swamper Trade Culture is a trade culture which removes cultural items from Holy Nation and several food items. List of factions concerned by this trade culture : Blackshifters Grayflayers Hounds Reavers Stone Rat Swampers Forbidden items (unspawnable items, things you won’t find) : A Holy Purpose Birth Of The Phoenix Book Of Grace Book Of Sacrifice Bread Cactus Chewsticks Cooked Vegetables Cotton Dustwich Empty Grog Can Empty Rum Bottle Foodcube Greenfruit Grind Machine Grog Holy Edict Meatwrap Cactus Rum The Holy Flame Wheatstraw Illegal buildings (builds that are considered illegal and will trigger the dialogue event) : None Illegal goods (contraband) : None Trade prices (multiplier for trade prices) :",
+      "organization": "Reviewed 0 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/swamper-trade-culture.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "22ee74583176baf3cdbafcf5eb0b4d0786351651e29b7cd34d2bbcde7b2bb276"
+      },
+      "questions": [
+        "claim:shops-trade-culture-effects"
+      ]
+    },
+    {
+      "id": "tech-hunter-bar",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: {{{string id}}} The Tech Hunter Bar is the building HQ of the Tech Hunters (according to the FCS). Location Black Scratch Residents Shinobi Guard x9 Tech Hunter Guard x9 Undertaker x3 Trivia While the FCS does show there should be a vendor at this location, none spawn. This may be due to several issues with the AI in the building. It is possible for Drifters and/or Mercenaries to spawn at this location.",
+      "organization": "Reviewed 3 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/tech-hunter-bar.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "8a6144d78debb2db799702a015280b88021deb3fb3c74649278067cf8a6eaf59"
+      },
+      "questions": [
+        "claim:shops-incomplete-record-placeholders",
+        "claim:shops-loot-access-and-spawning",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "tech-hunter-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 56184-rebirth.mod Tech Hunter Shop is a shop which sells travel supplies and some light/medium armour pieces. It is controlled by the Tech Hunters. The shop inventory is similar to the Travel Gear vendor, additionally selling some clothes, long bolts, and more blueprints. Locations Black Scratch Mourn Spring Depending on World States, this vendor might spawn in these locations: Stoat (Tech Hunters) The Free City Residents Tech Hunter Shopkeeper Tech Hunter Guard (3) Possible Stock",
+      "organization": "Reviewed 2 headings and 2 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/tech-hunter-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "3f71078e434b9e586fbe7c7d48f9da642c197bf8e581b98a2a266ea5891bcb45"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "temple",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 17087-Dialogue.mod Let the Divine Flame’s light protect our holy people! Bless the Lord Okran.Holy Priest Temple is a vendor found in The Holy Nation. This building is primarily a source of lore, alongside certain valuables that can be stolen and sold for profit. Temples are one of the few places where Human Teeth can be found. Oddly enough, Book of Grace and Book of Sacrifice can be found in the temple, despite them being mentioned to be illegal inside The Holy Nation. Possible Locations Bad Teeth Blister Hill Stack Residents Holy Priest High Paladin Holy Servant (3 to 6) Possible Stock Special Items A Holy Purpose Holy Edict The Holy Crusade The Holy Flame Letter From Bad Teeth Letter To A Priest Letter To Priest Ton Can only spawn in a Stephouse, as that is the only vanilla building with Temple interior layout. Gallery",
+      "organization": "Reviewed 3 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/temple.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "ef974fe43ea97b6a57bcdfe1c8c3d37fc6f010a20653680495375a2d916eb93f"
+      },
+      "questions": [
+        "claim:shops-loot-access-and-spawning",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-trade-culture-effects",
+        "claim:shops-unassessed-media",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "the-dancing-skeleton",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 50637-rebirth.mod Welcome to the Dancing Skeleton, the best bar in the swamp! Throw a Cat to our loveable dancing mascot, Nelly, for a month of good luck and a full belly to boot!Swamper Barman The Dancing Skeleton is a unique bar in a swamp dome only found in the city Shark. Swampers run the bar and have Empire Mercenaries stationed to maintain peace among the local gangs and other unsavory characters. Players can speak to the Swamper Barman to gather information about the local gangs or trade goods. Many patrons and eager followers can be found here from Bar Thugs to Mercenary and even Skeletons (dancing not included). Possible Locations Shark Depending on World States, there may be a Independent Bar found in these locations: Shark Residents Swamper Barman Empire Mercenary (3 to 4) This location also happens to sell the entire series of the Letters From A Swamper. Possible Stock",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/the-dancing-skeleton.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "0fda3d3c8d0a45d164b6dbeded12a14a918e8b28c55fa7be555fd47343883cc5"
+      },
+      "questions": [
+        "claim:shops-override-copy-labels",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "the-great-library",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 56146-rebirth.modThe Great Library has the largest collection of Blueprints and Lore Books in all of Kenshi. Location Black Scratch Residents Bookshop Trader Mercenary Ninja Guard",
+      "organization": "Reviewed 2 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/the-great-library.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "fe371334fbc9f5cc20bd2af6ad6cfe093b42674e44006dadf2cf49e43690172e"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "the-holy-nation-trade-culture",
+      "existence": "Permanent ID, address, pinned checksum, categories and one gameplay/trading/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: The Holy Nation Trade Culture is a trade culture which removes technological items from The Holy Nation. Locations All locations controlled by The Holy Nation. Forbidden items (unspawnable items, things you won’t find) : Advanced First Aid Kit Advanced Splint Kit AI Core Ancient Science Book Authentic Skeleton Repair Kit Cactus Cactus Rum Capacitor Chewsticks Copper Copper Alloy Plates CPU Unit Dustwich Engineering Research Gohan Grind Machine Hashish Hemp Power Core Rice Bowl Riceweed Robotics Components Sake Skeleton Eye Skeleton Muscle Skeleton Repair Kit Tech Hunter’s Notes: The Holy Nation Tech Hunter’s Notes: The Black Desert WANTED: Dust King Illegal This article is a Work in Progress. It may contain out of date or incomplete information. Possible Stock Note Due to the fact that HN doesn’t have dialogues responding to seeing illegal buildings, so functionally speaking the ancient-tech buildings aren’t illegal.",
+      "organization": "Reviewed 3 headings and 2 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/the-holy-nation-trade-culture.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "2f627761684bfe9cdfe0cb909d8d1245a8c0c62b85bf0f34887e8223f742efb8"
+      },
+      "questions": [
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-trade-culture-effects"
+      ]
+    },
+    {
+      "id": "thieves-guild",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 51709-rebirth.mod Thieves Guilds are watchtowers of the Shinobi Thieves. They are found in many locations. Allying with the Shinobi Thieves gives the player access to the training equipment and beds found inside. These also contain fences who buy and sell goods for half-price, regardless of what they are or how they were obtained. Residents Thief Boss Thief (3 to 5) Ninja Guard (2 to 3) Shinobi Trader Guild Plastic Surgeon Possible Stock Blueprints Blackened Chain Shirt Blackened Chainmail Dark Leather Shirt Assassin’s Rags Black Plate Jacket Ninja Rags Ninja Mask Blackened Chain Hive Shirt Locations Towns Gallery",
+      "organization": "Reviewed 4 headings and 2 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/thieves-guild.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "1fd2881eda3296ac155495cf6e1a8f0d1b70ddec351362e1ba552425f829819b"
+      },
+      "questions": [
+        "claim:shops-repair-and-bed-services",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-unassessed-media",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "trade-goods-trader-generic",
+      "existence": "Permanent ID, address, pinned checksum, categories and one reference/trading/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: This article is a stub. You can help the Kenshi Wiki by expanding it. Trade Goods Trader found in the Holy Nation. Possible Stock Armour Plating Book Building Materials Cactus Carbon Chainmail Sheet Cotton Electrical Components Fabrics Fuel Gears Grog Hacksaw Iron Plates Leather Strawflour Steel Bars Water Wheatstraw",
+      "organization": "Reviewed 1 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/trade-goods-trader-generic.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "8988e3e64b62ee9b3f798fc7cc60c5905d46717adba9d5f5858e661dd5671ec9"
+      },
+      "questions": [
+        "claim:shops-generic-trader-identity"
+      ]
+    },
+    {
+      "id": "traders-guild-hq",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: This article is a stub. You can help the Kenshi Wiki by expanding it. The Traders Guild HQ is the home of Longen and Yamdu in Trader’s Edge. It should not be confused with another building in the same location, named Bank. The Bank is a vault or storehouse location, while the Traders Guild HQ is a Faction HQ. If the player kills or imprisons Tengu and Longen while Tinfist is alive and free, the HQ will be turned into what looks like Tengu’s Vault 2.0 and named “Prison”. If the player kills or imprisons Tengu, Longen and Tinfist, the Ancient Lab will be put for sale at c.320,000. It becomes the most expensive building in the game, as Trader’s Edge turns to the Empire Peasants override.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/traders-guild-hq.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "47ccfa21b49af934cdcdb7ad962631a19c90b42a14a02d92d684b3cdfa76d33f"
+      },
+      "questions": [
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "travel-and-repairs-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 50357-rebirth.mod Need any supplies? I got some skeleton repair beds upstairs too if you need 'em. Travel and Repairs Shop is a Tech Hunters shop which sells travel items and Robot Limbs. This location also sells many Maps. The second floor of this building will contain Skeleton Repair Beds. The shop inventory is similar to the Travel Gear vendor, additionally selling Robot Limbs, but no Bolts. Locations Flats Lagoon World’s End Depending on certain World States, this vendor might spawn in: Blister Hill Residents Tech Hunter Shopkeeper Mercenary (3) This shop is capable of spawning Artifacts, as such it may spawn items not in the list. These items, however, will not respawn when the shop restocks. Towns marked with an asterisk will have the shop spawn artifacts. Possible Stock",
+      "organization": "Reviewed 2 headings and 2 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/travel-and-repairs-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "5367dffc438a346ef58509b5139d2e1b302f2f59c584da4b42243b42da8baba4"
+      },
+      "questions": [
+        "claim:shops-artifact-restock-claims",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "travel-gear",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 64655-rebirth.mod Travel Gear is a Tech Hunters vendor found in the Shek Kingdom and some United Cities locations. It is quite similar to the Tech Hunter Shop and Travel and Repairs Shop found in other Tech Hunters locations. Possible Locations Admag Farming Village Heft Last Stand Sho-Battai Squin Depending on World States, there may be a Independent Bar found in these locations: Admag Bad Teeth Heft Okran’s Shield Sho-Battai Squin Stack Residents Tech Hunter Shopkeeper Mercenary (3) This location has an item Artifacts value of c.100,000, so it should spawn some additional items through the artifacts system. Possible Stock",
+      "organization": "Reviewed 2 headings and 2 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/travel-gear.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "adc44ac1995330b18911427c72c3877f6712e86c18734a97985365707cde989c"
+      },
+      "questions": [
+        "claim:shops-artifact-restock-claims",
+        "claim:shops-override-copy-labels",
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "used-clothing-shop",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: 54547-rebirth.mod Used Clothing Shop is a shop which sells Clothing and some Armour taken from the slaves in the slave markets of the Slave Traders. Possible Locations Eyesocket Slave Markets Residents Slaver Possible Stock Blueprints Black Cloth Shirt Blackened Chain Shirt Blackened Chainmail Cargopants [reinforced] Cargopants [sneaky chain] Cargopants [padded] Chain Shirt Chainmail Drifter’s Boots Drifter’s Leather Jacket Drifter’s Leather Pants Halfpants [reinforced] Halfpants [sneaky chain] Halfpants [padded] Leather Shirt Leather Turtleneck Leather Vest Monk Pants Monk Robe Ninja Gi Ninja Pants Rag Shirt Sandogasa Straw Hat Stout Hessian Uniform Turtleneck Wooden Sandals",
+      "organization": "Reviewed 2 headings and 1 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/used-clothing-shop.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "e9bf8df3ee0e945344c4714f1ad897e95fe1e362183662538e7d3cc2ec525725"
+      },
+      "questions": [
+        "claim:shops-stock-limits-and-restocking",
+        "claim:shops-stock-prices-and-rarity",
+        "claim:shops-world-state-residents"
+      ]
+    },
+    {
+      "id": "worker-hut",
+      "existence": "Permanent ID, address, pinned checksum, categories and one locations/establishments/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: The Worker Hut is a shack that can be found in Crab Town and Crab Village. It has workers inside that are randomly named. The player faction is allowed to use the Beds inside if they are allied to the Crab Raiders.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/worker-hut.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "6076533736123db39b6c3d032cc651d2a92ddd9549837e7fc86774403645dce2"
+      },
+      "questions": [
+        "claim:shops-repair-and-bed-services"
+      ]
+    }
+  ],
+  "editorialChanges": [
+    {
+      "id": "shop-stock-separators",
+      "change": "Remove only rule-only separators with no content or IDs; preserve inventory groups and every data cell.",
+      "evidence": "src/lib/shop-tables.mjs"
+    },
+    {
+      "id": "shop-semantic-headers",
+      "change": "Expose header scopes, item group labels and safe source-marked sorting; retain malformed and grouped rows in source order.",
+      "evidence": "src/lib/shop-tables.mjs"
+    },
+    {
+      "id": "shop-record-label",
+      "change": "Label existing record-ID paragraphs for assistive technology without changing the identifier or source order.",
+      "evidence": "src/lib/shop-tables.mjs"
+    },
+    {
+      "id": "compact-article-label",
+      "change": "Keep long article names on one line in the compact header with an ellipsis. Preserve the full accessible name, opened menu label and wrapping article heading. Verified with the vendor-list tutorial in both phone palettes.",
+      "evidence": "src/components/Header.astro; src/styles/restoration.css; tests/shops.spec.mjs"
+    }
+  ]
+}

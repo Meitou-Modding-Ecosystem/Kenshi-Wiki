@@ -1,0 +1,1026 @@
+[
+  {
+    "checkpoint": 1,
+    "combined": false,
+    "name": "01-category-pilots",
+    "sourceRevision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+    "articles": 2184,
+    "categories": 40,
+    "memberships": 4119,
+    "titleSearch": 2190,
+    "gapCounts": {
+      "kind": {
+        "availability": 2224,
+        "claim": 264,
+        "destination": 34,
+        "empty-section": 335,
+        "fragment": 11,
+        "media": 427,
+        "unlinked-label": 85
+      },
+      "classification": {
+        "incomplete import": 2,
+        "missing alias": 12,
+        "omitted article": 19,
+        "pending conversion": 2649,
+        "unresolved": 698
+      },
+      "status": {
+        "open": 765,
+        "resolved": 2615
+      }
+    },
+    "work": {
+      "transferred": 2184,
+      "formatChecked": 2184,
+      "editoriallyReviewed": 1722,
+      "awaitingReview": 462,
+      "activeArticles": 2160,
+      "openFindings": 725,
+      "resolvedFindings": 2554
+    },
+    "temporary": [
+      "/about-kenshi",
+      "/board/modding-talk",
+      "/captives-journal-series",
+      "/category-talk/candidates-for-deletion",
+      "/category/animation",
+      "/category/anti-slavers",
+      "/category/armature",
+      "/category/bandits",
+      "/category/berserkers",
+      "/category/biome",
+      "/category/biomemap",
+      "/category/blackshifters",
+      "/category/blender",
+      "/category/blunt",
+      "/category/body-armour",
+      "/category/bodyguards",
+      "/category/bosses",
+      "/category/bounty",
+      "/category/building-meshes",
+      "/category/candidates-for-deletion",
+      "/category/character",
+      "/category/character-customization",
+      "/category/character-mesh",
+      "/category/citations-needed",
+      "/category/cities",
+      "/category/clarification-needed",
+      "/category/collision",
+      "/category/copy-the-number-part",
+      "/category/crab-raiders",
+      "/category/custom-character",
+      "/category/custom-name-database",
+      "/category/custom-race",
+      "/category/custom-skin",
+      "/category/custom-towns",
+      "/category/dialogue",
+      "/category/disambiguations",
+      "/category/dust-bandits",
+      "/category/editor-data",
+      "/category/error",
+      "/category/farming",
+      "/category/fcs",
+      "/category/fcs-screenshots",
+      "/category/fishmen",
+      "/category/flotsam-ninjas",
+      "/category/fogmen",
+      "/category/footwear",
+      "/category/forgotten-construction-set",
+      "/category/free-traders",
+      "/category/furniture",
+      "/category/gang-bosses",
+      "/category/gggr",
+      "/category/give-item",
+      "/category/grayflayers",
+      "/category/hacker",
+      "/category/head",
+      "/category/headgear",
+      "/category/heavy-armour",
+      "/category/heavy-weapon",
+      "/category/help",
+      "/category/hivers",
+      "/category/holy-nation",
+      "/category/hounds",
+      "/category/how-to-change-animation-strip-name",
+      "/category/icons",
+      "/category/inquisitors",
+      "/category/interactive-maps",
+      "/category/katana",
+      "/category/kenshi-2",
+      "/category/kenshi-wiki",
+      "/category/leaders",
+      "/category/legwear",
+      "/category/light-armour",
+      "/category/lighting",
+      "/category/loot",
+      "/category/lua-based-templates",
+      "/category/making-towns",
+      "/category/manhunters",
+      "/category/map",
+      "/category/maps",
+      "/category/mask",
+      "/category/medium-armour",
+      "/category/meitou-wielders",
+      "/category/mercenaries",
+      "/category/mod",
+      "/category/mod-making",
+      "/category/modders-resource",
+      "/category/modding-guide",
+      "/category/model-making",
+      "/category/mongrel",
+      "/category/moving-mods",
+      "/category/needs-cleanup",
+      "/category/needs-grade-info",
+      "/category/ninja",
+      "/category/nobles",
+      "/category/npc",
+      "/category/nutrition",
+      "/category/old",
+      "/category/pages-that-use-a-deprecated-format-of-the-math-tags",
+      "/category/pages-using-duplicate-arguments-in-template-calls",
+      "/category/pages-with-syntax-highlighting-errors",
+      "/category/pages-with-unmapped-item-name",
+      "/category/paladins",
+      "/category/playable",
+      "/category/player-base",
+      "/category/player-bases",
+      "/category/player-town",
+      "/category/polearms",
+      "/category/portrait",
+      "/category/power",
+      "/category/preacher-cult",
+      "/category/props",
+      "/category/quest",
+      "/category/race",
+      "/category/raiders",
+      "/category/raptors",
+      "/category/reavers",
+      "/category/recruits",
+      "/category/rekenshi",
+      "/category/resource-maps",
+      "/category/riding-npc",
+      "/category/royal-valley",
+      "/category/sabre",
+      "/category/samurai",
+      "/category/sand-ninjas",
+      "/category/shek-kingdom",
+      "/category/shirts",
+      "/category/skin",
+      "/category/skin-bandits",
+      "/category/skythe",
+      "/category/slave-hunters",
+      "/category/slave-traders",
+      "/category/slavers",
+      "/category/slaves",
+      "/category/sliders",
+      "/category/southern-hive",
+      "/category/spiders",
+      "/category/stobes-garden",
+      "/category/storage",
+      "/category/stormgap-coast",
+      "/category/stumps",
+      "/category/superbosses",
+      "/category/swamp-gangs",
+      "/category/swamp-ninjas",
+      "/category/swampers",
+      "/category/swamps",
+      "/category/swamps-characters",
+      "/category/town",
+      "/category/town-making",
+      "/category/trade-cultures",
+      "/category/twinblades",
+      "/category/unique-recruits",
+      "/category/united-cities",
+      "/category/united-heroes-league",
+      "/category/updates",
+      "/category/vagrants",
+      "/category/variables",
+      "/category/villages",
+      "/category/weapon-types",
+      "/category/western-hive",
+      "/category/world-elements",
+      "/category/world-map",
+      "/category/world-state-related-characters",
+      "/contributors",
+      "/cultural-groupings-and-evolution-series",
+      "/kenshi",
+      "/kenshi-wiki/community-portal",
+      "/kenshi-wiki/editor-reference-guide",
+      "/kenshi-wiki/rules",
+      "/kenshi-wiki/sandbox",
+      "/lams-survival-series",
+      "/legend-of-luquin-series",
+      "/legends-series",
+      "/letter-to-moll",
+      "/letters-from-a-swamper",
+      "/letters-to-hash",
+      "/marils-diary-series",
+      "/mass-extinction-series",
+      "/mega-city-the-beginning-series",
+      "/memo-from-moll",
+      "/okranite-theories-in-relation-to-findings-series",
+      "/random",
+      "/scripture-of-radiance-series",
+      "/search",
+      "/tech-hunters-notes-series",
+      "/the-guiding-light-series",
+      "/the-lost-ancients-series",
+      "/the-mystery-of-skeletech-series",
+      "/united-weekly-series",
+      "/update/0.60"
+    ],
+    "changes": {
+      "resolved": [
+        "/category/article-stubs",
+        "/category/beep",
+        "/category/custom-character/race",
+        "/category/unique"
+      ],
+      "introduced": []
+    },
+    "checks": [
+      "production build",
+      "catalog",
+      "full Playwright",
+      "Cloudflare package dry run"
+    ],
+    "shots": [
+      {
+        "file": "category-unique-desktop-light.png",
+        "path": "/category/unique",
+        "device": "desktop",
+        "theme": "light"
+      },
+      {
+        "file": "category-article-stubs-desktop-light.png",
+        "path": "/category/article-stubs",
+        "device": "desktop",
+        "theme": "light"
+      },
+      {
+        "file": "category-beep-desktop-light.png",
+        "path": "/category/beep",
+        "device": "desktop",
+        "theme": "light"
+      },
+      {
+        "file": "category-custom-character-race-desktop-light.png",
+        "path": "/category/custom-character/race",
+        "device": "desktop",
+        "theme": "light"
+      },
+      {
+        "file": "category-unique-desktop-dark.png",
+        "path": "/category/unique",
+        "device": "desktop",
+        "theme": "dark"
+      },
+      {
+        "file": "category-article-stubs-desktop-dark.png",
+        "path": "/category/article-stubs",
+        "device": "desktop",
+        "theme": "dark"
+      },
+      {
+        "file": "category-beep-desktop-dark.png",
+        "path": "/category/beep",
+        "device": "desktop",
+        "theme": "dark"
+      },
+      {
+        "file": "category-custom-character-race-desktop-dark.png",
+        "path": "/category/custom-character/race",
+        "device": "desktop",
+        "theme": "dark"
+      },
+      {
+        "file": "category-unique-phone-light.png",
+        "path": "/category/unique",
+        "device": "phone",
+        "theme": "light"
+      },
+      {
+        "file": "category-article-stubs-phone-light.png",
+        "path": "/category/article-stubs",
+        "device": "phone",
+        "theme": "light"
+      },
+      {
+        "file": "category-beep-phone-light.png",
+        "path": "/category/beep",
+        "device": "phone",
+        "theme": "light"
+      },
+      {
+        "file": "category-custom-character-race-phone-light.png",
+        "path": "/category/custom-character/race",
+        "device": "phone",
+        "theme": "light"
+      },
+      {
+        "file": "category-unique-phone-dark.png",
+        "path": "/category/unique",
+        "device": "phone",
+        "theme": "dark"
+      },
+      {
+        "file": "category-article-stubs-phone-dark.png",
+        "path": "/category/article-stubs",
+        "device": "phone",
+        "theme": "dark"
+      },
+      {
+        "file": "category-beep-phone-dark.png",
+        "path": "/category/beep",
+        "device": "phone",
+        "theme": "dark"
+      },
+      {
+        "file": "category-custom-character-race-phone-dark.png",
+        "path": "/category/custom-character/race",
+        "device": "phone",
+        "theme": "dark"
+      }
+    ]
+  },
+  {
+    "checkpoint": 2,
+    "combined": false,
+    "name": "02-remaining-categories",
+    "sourceRevision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+    "articles": 2184,
+    "categories": 198,
+    "memberships": 4119,
+    "titleSearch": 2190,
+    "gapCounts": {
+      "kind": {
+        "availability": 2224,
+        "claim": 264,
+        "destination": 34,
+        "empty-section": 335,
+        "fragment": 11,
+        "media": 427,
+        "unlinked-label": 85
+      },
+      "classification": {
+        "incomplete import": 2,
+        "missing alias": 12,
+        "omitted article": 19,
+        "pending conversion": 2649,
+        "unresolved": 698
+      },
+      "status": {
+        "open": 756,
+        "resolved": 2624
+      }
+    },
+    "work": {
+      "transferred": 2184,
+      "formatChecked": 2184,
+      "editoriallyReviewed": 1722,
+      "awaitingReview": 462,
+      "activeArticles": 2160,
+      "openFindings": 719,
+      "resolvedFindings": 2560
+    },
+    "temporary": [
+      "/about-kenshi",
+      "/board/modding-talk",
+      "/captives-journal-series",
+      "/category-talk/candidates-for-deletion",
+      "/contributors",
+      "/cultural-groupings-and-evolution-series",
+      "/kenshi",
+      "/kenshi-wiki/community-portal",
+      "/kenshi-wiki/editor-reference-guide",
+      "/kenshi-wiki/rules",
+      "/kenshi-wiki/sandbox",
+      "/lams-survival-series",
+      "/legend-of-luquin-series",
+      "/legends-series",
+      "/letter-to-moll",
+      "/letters-from-a-swamper",
+      "/letters-to-hash",
+      "/marils-diary-series",
+      "/mass-extinction-series",
+      "/mega-city-the-beginning-series",
+      "/memo-from-moll",
+      "/okranite-theories-in-relation-to-findings-series",
+      "/random",
+      "/scripture-of-radiance-series",
+      "/search",
+      "/tech-hunters-notes-series",
+      "/the-guiding-light-series",
+      "/the-lost-ancients-series",
+      "/the-mystery-of-skeletech-series",
+      "/united-weekly-series",
+      "/update/0.60"
+    ],
+    "changes": {
+      "resolved": [
+        "/category/animation",
+        "/category/anti-slavers",
+        "/category/armature",
+        "/category/bandits",
+        "/category/berserkers",
+        "/category/biome",
+        "/category/biomemap",
+        "/category/blackshifters",
+        "/category/blender",
+        "/category/blunt",
+        "/category/body-armour",
+        "/category/bodyguards",
+        "/category/bosses",
+        "/category/bounty",
+        "/category/building-meshes",
+        "/category/candidates-for-deletion",
+        "/category/character",
+        "/category/character-customization",
+        "/category/character-mesh",
+        "/category/citations-needed",
+        "/category/cities",
+        "/category/clarification-needed",
+        "/category/collision",
+        "/category/copy-the-number-part",
+        "/category/crab-raiders",
+        "/category/custom-character",
+        "/category/custom-name-database",
+        "/category/custom-race",
+        "/category/custom-skin",
+        "/category/custom-towns",
+        "/category/dialogue",
+        "/category/disambiguations",
+        "/category/dust-bandits",
+        "/category/editor-data",
+        "/category/error",
+        "/category/farming",
+        "/category/fcs",
+        "/category/fcs-screenshots",
+        "/category/fishmen",
+        "/category/flotsam-ninjas",
+        "/category/fogmen",
+        "/category/footwear",
+        "/category/forgotten-construction-set",
+        "/category/free-traders",
+        "/category/furniture",
+        "/category/gang-bosses",
+        "/category/gggr",
+        "/category/give-item",
+        "/category/grayflayers",
+        "/category/hacker",
+        "/category/head",
+        "/category/headgear",
+        "/category/heavy-armour",
+        "/category/heavy-weapon",
+        "/category/help",
+        "/category/hivers",
+        "/category/holy-nation",
+        "/category/hounds",
+        "/category/how-to-change-animation-strip-name",
+        "/category/icons",
+        "/category/inquisitors",
+        "/category/interactive-maps",
+        "/category/katana",
+        "/category/kenshi-2",
+        "/category/kenshi-wiki",
+        "/category/leaders",
+        "/category/legwear",
+        "/category/light-armour",
+        "/category/lighting",
+        "/category/loot",
+        "/category/lua-based-templates",
+        "/category/making-towns",
+        "/category/manhunters",
+        "/category/map",
+        "/category/maps",
+        "/category/mask",
+        "/category/medium-armour",
+        "/category/meitou-wielders",
+        "/category/mercenaries",
+        "/category/mod",
+        "/category/mod-making",
+        "/category/modders-resource",
+        "/category/modding-guide",
+        "/category/model-making",
+        "/category/mongrel",
+        "/category/moving-mods",
+        "/category/needs-cleanup",
+        "/category/needs-grade-info",
+        "/category/ninja",
+        "/category/nobles",
+        "/category/npc",
+        "/category/nutrition",
+        "/category/old",
+        "/category/pages-that-use-a-deprecated-format-of-the-math-tags",
+        "/category/pages-using-duplicate-arguments-in-template-calls",
+        "/category/pages-with-syntax-highlighting-errors",
+        "/category/pages-with-unmapped-item-name",
+        "/category/paladins",
+        "/category/playable",
+        "/category/player-base",
+        "/category/player-bases",
+        "/category/player-town",
+        "/category/polearms",
+        "/category/portrait",
+        "/category/power",
+        "/category/preacher-cult",
+        "/category/props",
+        "/category/quest",
+        "/category/race",
+        "/category/raiders",
+        "/category/raptors",
+        "/category/reavers",
+        "/category/recruits",
+        "/category/rekenshi",
+        "/category/resource-maps",
+        "/category/riding-npc",
+        "/category/royal-valley",
+        "/category/sabre",
+        "/category/samurai",
+        "/category/sand-ninjas",
+        "/category/shek-kingdom",
+        "/category/shirts",
+        "/category/skin",
+        "/category/skin-bandits",
+        "/category/skythe",
+        "/category/slave-hunters",
+        "/category/slave-traders",
+        "/category/slavers",
+        "/category/slaves",
+        "/category/sliders",
+        "/category/southern-hive",
+        "/category/spiders",
+        "/category/stobes-garden",
+        "/category/storage",
+        "/category/stormgap-coast",
+        "/category/stumps",
+        "/category/superbosses",
+        "/category/swamp-gangs",
+        "/category/swamp-ninjas",
+        "/category/swampers",
+        "/category/swamps",
+        "/category/swamps-characters",
+        "/category/town",
+        "/category/town-making",
+        "/category/trade-cultures",
+        "/category/twinblades",
+        "/category/unique-recruits",
+        "/category/united-cities",
+        "/category/united-heroes-league",
+        "/category/updates",
+        "/category/vagrants",
+        "/category/variables",
+        "/category/villages",
+        "/category/weapon-types",
+        "/category/western-hive",
+        "/category/world-elements",
+        "/category/world-map",
+        "/category/world-state-related-characters"
+      ],
+      "introduced": []
+    },
+    "checks": [
+      "production build",
+      "catalog",
+      "full Playwright",
+      "Cloudflare package dry run"
+    ],
+    "shots": [
+      {
+        "file": "category-unique-desktop-light.png",
+        "path": "/category/unique",
+        "device": "desktop",
+        "theme": "light"
+      },
+      {
+        "file": "category-article-stubs-desktop-light.png",
+        "path": "/category/article-stubs",
+        "device": "desktop",
+        "theme": "light"
+      },
+      {
+        "file": "category-beep-desktop-light.png",
+        "path": "/category/beep",
+        "device": "desktop",
+        "theme": "light"
+      },
+      {
+        "file": "category-custom-character-race-desktop-light.png",
+        "path": "/category/custom-character/race",
+        "device": "desktop",
+        "theme": "light"
+      },
+      {
+        "file": "category-unique-desktop-dark.png",
+        "path": "/category/unique",
+        "device": "desktop",
+        "theme": "dark"
+      },
+      {
+        "file": "category-article-stubs-desktop-dark.png",
+        "path": "/category/article-stubs",
+        "device": "desktop",
+        "theme": "dark"
+      },
+      {
+        "file": "category-beep-desktop-dark.png",
+        "path": "/category/beep",
+        "device": "desktop",
+        "theme": "dark"
+      },
+      {
+        "file": "category-custom-character-race-desktop-dark.png",
+        "path": "/category/custom-character/race",
+        "device": "desktop",
+        "theme": "dark"
+      },
+      {
+        "file": "category-unique-phone-light.png",
+        "path": "/category/unique",
+        "device": "phone",
+        "theme": "light"
+      },
+      {
+        "file": "category-article-stubs-phone-light.png",
+        "path": "/category/article-stubs",
+        "device": "phone",
+        "theme": "light"
+      },
+      {
+        "file": "category-beep-phone-light.png",
+        "path": "/category/beep",
+        "device": "phone",
+        "theme": "light"
+      },
+      {
+        "file": "category-custom-character-race-phone-light.png",
+        "path": "/category/custom-character/race",
+        "device": "phone",
+        "theme": "light"
+      },
+      {
+        "file": "category-unique-phone-dark.png",
+        "path": "/category/unique",
+        "device": "phone",
+        "theme": "dark"
+      },
+      {
+        "file": "category-article-stubs-phone-dark.png",
+        "path": "/category/article-stubs",
+        "device": "phone",
+        "theme": "dark"
+      },
+      {
+        "file": "category-beep-phone-dark.png",
+        "path": "/category/beep",
+        "device": "phone",
+        "theme": "dark"
+      },
+      {
+        "file": "category-custom-character-race-phone-dark.png",
+        "path": "/category/custom-character/race",
+        "device": "phone",
+        "theme": "dark"
+      }
+    ]
+  },
+  {
+    "checkpoint": 3,
+    "combined": false,
+    "name": "03-source-pages",
+    "sourceRevision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+    "articles": 2184,
+    "categories": 198,
+    "memberships": 4119,
+    "titleSearch": 2190,
+    "gapCounts": {
+      "kind": {
+        "availability": 2224,
+        "claim": 264,
+        "destination": 34,
+        "empty-section": 335,
+        "fragment": 11,
+        "media": 427,
+        "unlinked-label": 85
+      },
+      "classification": {
+        "incomplete import": 2,
+        "missing alias": 12,
+        "omitted article": 19,
+        "pending conversion": 2649,
+        "unresolved": 698
+      },
+      "status": {
+        "open": 748,
+        "resolved": 2632
+      }
+    },
+    "work": {
+      "transferred": 2184,
+      "formatChecked": 2184,
+      "editoriallyReviewed": 1722,
+      "awaitingReview": 462,
+      "activeArticles": 2158,
+      "openFindings": 718,
+      "resolvedFindings": 2561
+    },
+    "temporary": [
+      "/board/modding-talk",
+      "/captives-journal-series",
+      "/category-talk/candidates-for-deletion",
+      "/cultural-groupings-and-evolution-series",
+      "/kenshi-wiki/community-portal",
+      "/kenshi-wiki/editor-reference-guide",
+      "/kenshi-wiki/rules",
+      "/kenshi-wiki/sandbox",
+      "/lams-survival-series",
+      "/legend-of-luquin-series",
+      "/legends-series",
+      "/letter-to-moll",
+      "/letters-from-a-swamper",
+      "/letters-to-hash",
+      "/marils-diary-series",
+      "/mass-extinction-series",
+      "/mega-city-the-beginning-series",
+      "/memo-from-moll",
+      "/okranite-theories-in-relation-to-findings-series",
+      "/random",
+      "/scripture-of-radiance-series",
+      "/search",
+      "/tech-hunters-notes-series",
+      "/the-guiding-light-series",
+      "/the-lost-ancients-series",
+      "/the-mystery-of-skeletech-series",
+      "/united-weekly-series",
+      "/update/0.60"
+    ],
+    "changes": {
+      "resolved": [
+        "/about-kenshi",
+        "/contributors",
+        "/kenshi"
+      ],
+      "introduced": []
+    },
+    "checks": [
+      "production build",
+      "catalog",
+      "full Playwright",
+      "Cloudflare package dry run"
+    ],
+    "shots": [
+      {
+        "file": "about-kenshi-desktop-light.png",
+        "path": "/about-kenshi",
+        "device": "desktop",
+        "theme": "light"
+      },
+      {
+        "file": "contributors-desktop-light.png",
+        "path": "/contributors",
+        "device": "desktop",
+        "theme": "light"
+      },
+      {
+        "file": "about-kenshi-Gallery-desktop-light.png",
+        "path": "/about-kenshi#Gallery",
+        "device": "desktop",
+        "theme": "light"
+      },
+      {
+        "file": "about-kenshi-desktop-dark.png",
+        "path": "/about-kenshi",
+        "device": "desktop",
+        "theme": "dark"
+      },
+      {
+        "file": "contributors-desktop-dark.png",
+        "path": "/contributors",
+        "device": "desktop",
+        "theme": "dark"
+      },
+      {
+        "file": "about-kenshi-Gallery-desktop-dark.png",
+        "path": "/about-kenshi#Gallery",
+        "device": "desktop",
+        "theme": "dark"
+      },
+      {
+        "file": "about-kenshi-phone-light.png",
+        "path": "/about-kenshi",
+        "device": "phone",
+        "theme": "light"
+      },
+      {
+        "file": "contributors-phone-light.png",
+        "path": "/contributors",
+        "device": "phone",
+        "theme": "light"
+      },
+      {
+        "file": "about-kenshi-Gallery-phone-light.png",
+        "path": "/about-kenshi#Gallery",
+        "device": "phone",
+        "theme": "light"
+      },
+      {
+        "file": "about-kenshi-phone-dark.png",
+        "path": "/about-kenshi",
+        "device": "phone",
+        "theme": "dark"
+      },
+      {
+        "file": "contributors-phone-dark.png",
+        "path": "/contributors",
+        "device": "phone",
+        "theme": "dark"
+      },
+      {
+        "file": "about-kenshi-Gallery-phone-dark.png",
+        "path": "/about-kenshi#Gallery",
+        "device": "phone",
+        "theme": "dark"
+      }
+    ]
+  },
+  {
+    "checkpoint": 4,
+    "combined": false,
+    "name": "04-search-random-404",
+    "sourceRevision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+    "articles": 2184,
+    "categories": 198,
+    "memberships": 4119,
+    "titleSearch": 2190,
+    "gapCounts": {
+      "kind": {
+        "availability": 2224,
+        "claim": 266,
+        "destination": 34,
+        "empty-section": 335,
+        "fragment": 11,
+        "media": 427,
+        "unlinked-label": 85
+      },
+      "classification": {
+        "incomplete import": 2,
+        "missing alias": 12,
+        "omitted article": 19,
+        "pending conversion": 2649,
+        "unresolved": 700
+      },
+      "status": {
+        "open": 747,
+        "resolved": 2635
+      }
+    },
+    "work": {
+      "transferred": 2184,
+      "formatChecked": 2184,
+      "editoriallyReviewed": 1722,
+      "awaitingReview": 462,
+      "activeArticles": 2158,
+      "openFindings": 718,
+      "resolvedFindings": 2561
+    },
+    "temporary": [],
+    "changes": {
+      "resolved": [
+        "/board/modding-talk",
+        "/captives-journal-series",
+        "/category-talk/candidates-for-deletion",
+        "/cultural-groupings-and-evolution-series",
+        "/kenshi-wiki/community-portal",
+        "/kenshi-wiki/editor-reference-guide",
+        "/kenshi-wiki/rules",
+        "/kenshi-wiki/sandbox",
+        "/lams-survival-series",
+        "/legend-of-luquin-series",
+        "/legends-series",
+        "/letter-to-moll",
+        "/letters-from-a-swamper",
+        "/letters-to-hash",
+        "/marils-diary-series",
+        "/mass-extinction-series",
+        "/mega-city-the-beginning-series",
+        "/memo-from-moll",
+        "/okranite-theories-in-relation-to-findings-series",
+        "/random",
+        "/scripture-of-radiance-series",
+        "/search",
+        "/tech-hunters-notes-series",
+        "/the-guiding-light-series",
+        "/the-lost-ancients-series",
+        "/the-mystery-of-skeletech-series",
+        "/united-weekly-series",
+        "/update/0.60"
+      ],
+      "introduced": []
+    },
+    "checks": [
+      "production build",
+      "catalog",
+      "full Playwright",
+      "Cloudflare package dry run"
+    ],
+    "shots": [
+      {
+        "file": "search-q-armour-fulltext-1-desktop-light.png",
+        "path": "/search?q=armour&fulltext=1",
+        "device": "desktop",
+        "theme": "light"
+      },
+      {
+        "file": "missing-review-example-desktop-light.png",
+        "path": "/missing-review-example",
+        "device": "desktop",
+        "theme": "light"
+      },
+      {
+        "file": "about-kenshi-desktop-light.png",
+        "path": "/about-kenshi",
+        "device": "desktop",
+        "theme": "light"
+      },
+      {
+        "file": "contributors-desktop-light.png",
+        "path": "/contributors",
+        "device": "desktop",
+        "theme": "light"
+      },
+      {
+        "file": "search-q-armour-fulltext-1-desktop-dark.png",
+        "path": "/search?q=armour&fulltext=1",
+        "device": "desktop",
+        "theme": "dark"
+      },
+      {
+        "file": "missing-review-example-desktop-dark.png",
+        "path": "/missing-review-example",
+        "device": "desktop",
+        "theme": "dark"
+      },
+      {
+        "file": "about-kenshi-desktop-dark.png",
+        "path": "/about-kenshi",
+        "device": "desktop",
+        "theme": "dark"
+      },
+      {
+        "file": "contributors-desktop-dark.png",
+        "path": "/contributors",
+        "device": "desktop",
+        "theme": "dark"
+      },
+      {
+        "file": "search-q-armour-fulltext-1-phone-light.png",
+        "path": "/search?q=armour&fulltext=1",
+        "device": "phone",
+        "theme": "light"
+      },
+      {
+        "file": "missing-review-example-phone-light.png",
+        "path": "/missing-review-example",
+        "device": "phone",
+        "theme": "light"
+      },
+      {
+        "file": "about-kenshi-phone-light.png",
+        "path": "/about-kenshi",
+        "device": "phone",
+        "theme": "light"
+      },
+      {
+        "file": "contributors-phone-light.png",
+        "path": "/contributors",
+        "device": "phone",
+        "theme": "light"
+      },
+      {
+        "file": "search-q-armour-fulltext-1-phone-dark.png",
+        "path": "/search?q=armour&fulltext=1",
+        "device": "phone",
+        "theme": "dark"
+      },
+      {
+        "file": "missing-review-example-phone-dark.png",
+        "path": "/missing-review-example",
+        "device": "phone",
+        "theme": "dark"
+      },
+      {
+        "file": "about-kenshi-phone-dark.png",
+        "path": "/about-kenshi",
+        "device": "phone",
+        "theme": "dark"
+      },
+      {
+        "file": "contributors-phone-dark.png",
+        "path": "/contributors",
+        "device": "phone",
+        "theme": "dark"
+      }
+    ]
+  }
+]

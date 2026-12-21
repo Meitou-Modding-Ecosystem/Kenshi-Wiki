@@ -1,0 +1,810 @@
+{
+  "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+  "articles": [
+    {
+      "id": "broken-cities",
+      "existence": "Permanent ID, address, pinned checksum, categories and one existing registered/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Broken Cities could possibly refer to the Reprogramming Workshop to the north of Black Desert City, which is filled with “Broken Ones” Skeletons. However, as of yet there is no concrete information on who, or what the Broken Cities actually are (though it seems likely to have something to do with the Skeletons).",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/broken-cities.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "bc193666b329a965ded5726935ad23be7a3c56617d85d0d6f7e403a10dce0a4b"
+      },
+      "questions": [
+        "claim:lore-broken-cities"
+      ]
+    },
+    {
+      "id": "letter-from-bad-teeth",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Letter From Bad Teeth is a book item relating to The Holy Nation. This item is ‘unique’ to Temples. However, it can also be found without the ‘unique’ label in the home of Holy Lord Phoenix. This letter tells a story of a Paladin killed during a Flotsam Ninjas sneak attack. It also details of HN authorities beginning to carry on the policies of discouraging defectors with greater fervor and rigidness after this incident.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/letter-from-bad-teeth.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "9bc7301407ab70482e2cfbf4a19e8d9a4ffe0ca28babd737a3412ef714d9b429"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "ludins-reports",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Ludin’s Reports are three Holy Nation patrol records about The Hub. To find them, look for the one Small Shack that is still intact among the ruins. All three reports and both priests’ notes are inside. Report I Commander Nix sends High Paladin Ludin to investigate The Hub. The patrol finds burned buildings on the verge of collapse and gaps in the town walls. There are no enemy soldiers or bodies in sight. Ludin thinks the Shek occupied the town for some time, but he cannot explain why they left. In his judgment, the Holy Nation could take possession of the ruins easily. Making the town habitable again would be the harder task. Report II At dusk, Paladin Lusac’s hound spots figures on the hill, breaks free and chases them into The Hub. By the time the patrol reaches the ruins, the figures and the hound have disappeared. Open doors and objects moved from their places convince Ludin that someone has been there. He suspects Shek scouts and recommends sending patrols farther south. He also asks that Lusac be given leave after losing his hound. Report III On a night patrol, Ludin hears voices outside the walls. They fall silent as his squad passes through the gate. While Ludin searches the bar, he hears Sentinel Amphetio scream. The patrol finds neither Amphetio nor any sign of a struggle and withdraws. Ludin now calls the figures wraiths and urges the Holy Nation to burn what remains of The Hub. Who the patrol heard and what happened to Amphetio remain open questions. The priests’ notes Priest Varloo’s Note blames Narko for the Holy Nation’s losses and argues that it cannot hold The Hub. Priest Tyluig’s Note agrees about abandoning the town but puts the blame on the Holy Nation’s own people for losing their faith. The three in-game reports can be read in the Fandom transcription of Ludin’s Reports, revision 90111.",
+      "organization": "Reviewed 4 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/ludins-reports.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "ca034683601bbd82adea2fdedbc89d756ca6fdfc8dae046905f3c358b3a686ff"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-summary-not-transcription"
+      ]
+    },
+    {
+      "id": "history-of-kenshi",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Kenshi takes place on an unnamed tidally locked moon, with a history spanning several thousand years. Much of it is shrouded in mystery, with legends, lies, and myths mixed in with the historical records. This is a vague timeline of events we know to have happened, sorted very loosely categorized to chronological order as close as possible with our limited knowledge. Much of the information on this page is speculative and should not be considered 100% accurate. SPOILER ALERT! Timeline The Ancients (Likely Many Thousands of Years Ago): The First Empire - A powerful and technologically advanced civilization, possessing automated factories, satellites, genetic engineering, giant robots, and space elevators. Unknown how long they existed, what came before them, how far their reach extended, or if they were even from Kenshi’s world or not; regardless, they were advanced to the point of godlike levels compared to the modern times. Possible rusted remains of spacecraft can be found around the continent. It is possible that the large industrial remains in Floodlands and Deadlands are the result of this civilization. The War of Behemoths - At some point, a war broke out between the First Empire and an unclear enemy either internal or external. The war used weapons so powerful that their owners began to fear the consequences of using them, such as the Behemoths, giant Skeletons that tower several times the height over usual individuals. Obedience - Due to their fear of the Behemoths, the Ancients decided to dispose of them after the war. Utilizing their unquestioning loyalty, the Ancients ordered the Behemoths down into a massive pit with molten metal that encased them permanently. The Chaos Age and the fall of First Empire - A time of many calamities, rumored to be from dangerous celestial activity, to natural disasters, to plagues, to even a skeleton rebellion. It’s unclear exactly what happened, or if this happened before or after the events of Obedience, possibly even spanning across the entirety of the event. But the First Empire had ceased to exist in a form recognizable as before and fallen. Second Empire (Approximately 1000+ Years Ago) The Second Empire is Founded. Sometime after the Chaos Age, to redeem themselves in the eyes of humanity for their actions of the past (though the humans had long since forgotten)[1], Cat-Lon and his Skeleton followers founded an empire. They attempted to rebuild civilization and study the remains of the Ancient Empire. The formation of Hydraulic Knights. At some point, and for reasons unknown (even Skeleton characters themselves claim that they do not know), the humans in the northwest developed a taste for human flesh. Cat-Lon’s empire spent a fair number of resources combating them, including the formation of a militant group known as the Hydraulic Knights. These knights would combat the external enemies of the empire, such as pirates and cannibals. The cannibal tribes have legends that speak of a skeleton warrior they know as “The Inedible One.” It is highly likely that this warrior was a member of the Hydraulic Knights, possibly their leader General Jang. The Empire starts to Crumble. While initially founded with good intentions, to keep the peace, the empire became more and more dictatorial[2]. Child prisons, crackdowns on piracy and religious cults, and the killing of many of their own innocent citizens in the process much-inflamed tensions amongst the human populace[3]. The Second Empire’s military began decapitating dissident skeletons, enthralling all traitors who sided with the humans[4]. When a great famine hit, the empire neared its breaking point[5]. (+5000 years ago) The Founding of the Holy Nation. While details from this time are sparse (and rarely trustworthy), legends say it was around this time that a great leader of humanity stepped forward and gathered his followers in rebellion. Legends call him the Phoenix, champion of the god Okran and possessor of the everlasting Holy Flame. He united the humans in a movement that eventually went on to found one of the oldest living civilizations to this day, The Holy Nation. The Fall of the Second Empire. It is unclear what actually caused the fall of the empire, although it is suggested to be a multitude of factors, ranging from famine[5], human rebellion and Skeleton treason[4]. Regardless, the empire gradually decayed and collapsed. Their leaders retreated into the dangerous Ashlands, where they reside to this day. Intermediate Period (Approximately 100-1000 Years Ago) (1000 years ago) setting of Kenshi 2 (937 years ago) Armour King founds his shop. Appearance of the Hivers. It is unclear when or how the Hivers appeared, or if they were present during the time of First or Second Empire. Whether they originated/mutated from humans or came from a land across the seas, they appeared and have been a resident of our lands ever since. The Rise and Fall of Kral. For as long as anyone can remember, the Shek were simple tribes living in the wilderness, divided and warring regularly. At one point, a great Shek warrior named Kral unified the tribes into a powerful kingdom, taught his followers a code of honor and strength, and led them into a march of conquest. Eventually, however, he was slain in battle against an enemy force that legends say outnumbered him a hundredfold. After his death, he attained near godlike levels of worship from his followers, who want nothing more than to die in a great battle like him. As such, they have continued their raiding and warlike ways with their neighbours ever since. Appearance of the Modern Shek. While it is likely the Shek existed during Cat-Lon’s empire, and possibly even back to the days of Ancients or First Empire, they did not have the appearance they currently sport. Their previous appearance was much more similar to a standard human, as they lacked the horns they are known for, and were known as Enforcers. It is unknown what role they played in the empires of old, though given the name it is possible they were a soldier or law enforcement caste, dedicated to fighting their master’s enemies. The Birth of the United Cities and the Traders Guild. It is unclear when or how United Cities and Traders Guild came into being, but it is possible they were formed in the ashes of a former empire. Whether this was the Second Empire itself or another one is unknown, but the United Cities and the Traders Guild seized power and ruled as powerful entities ever since. During the formative years of the United Cities, anti-government rebels invented Spring Bat crossbows to counter the Empire’s heavy Samurai. Recent History (0-100 Years Ago) As is Holy Nation tradition, the 62nd Phoenix was taken from his birth parents shortly after his birth and raised in isolation by the High Priest. There he was indoctrinated into the Okranite religion and taught all the skills he needed in order to rule the empire. The 62nd Phoenix is said to be one of the harshest Phoenixes in the Holy Nation’s history, having judged his own family at the age of 16, sentencing them to be purged in Holy Fire. Ever since, Holy Lord Phoenix has championed the unrelenting will of Okran. The Red Rebellion and the ascendance of Tengu. A few decades ago, the southern plains suffered a significant drought, which in turn caused a severe famine that nearly brought the United Cities to its collective knees. Due to the famine, the southern cities were forced to rely on the Traders’ Guild to bring them the supplies they needed to survive. Unfortunately, bandits and Shek raiders blockaded the routes and took these supplies for themselves. What little did get through was instantly set upon by the nobles in a bidding war, and the lower classes were driven to starvation and rebellion. The resultant fighting claimed many lives, including many nobles and even Emperor Anzai himself, but the rebels were eventually put down and survivors enslaved. This marked the selection of a new Emperor from the Noble’s Circle, Emperor Tengu, a cruel and impulsive man known for his lack of common sense. As a result, the poor and downtrodden are now even more heavily oppressed, even being arrested and sold into slavery for merely being poor as they are seen as a threat to the stability of the empire itself. The destruction of Bast. Bast was once a growing area of the United Cities, filled with many hamlets and towns for trading. However, everything changed when the Holy Nation attacked, who proceeded to burn the namesake city to the ground and haul the youngsters off to Rebirth. The land has been a warzone where both the Holy Nation and United cities fight endlessly in the region, trampling underfoot any life that may have once thrived here. Revenge of Luquin. Luquin and his family were sold into slavery at a young age, where they were subjected to beatings, starvation, and exhaustion from working in the mines. Eventually, his father would succumb to the horrid conditions, devastating both Luquin and his mother, who, with nothing left to lose, devised an escape plan to save her son. She succeeded in freeing him, but at the cost of her own life. Starving and alone in the desert at the age of 15, he was found and taken in by a clan of ninjas who trained him in the arts of stealth and assassination. Seven years later, he returned to his hometown for blood, using his skills to stalk and assassinate noble after noble. Eventually, Luquin was arrested and paraded through the streets as a criminal before being sent off to Tengu’s Vault, where he was subjected to many tortures, including being forced to write a book in tribute to Emperor Tengu. Overthrow of King Shager. Shager was the latest in the line of Kings from the Shek Kingdom. Like most Shek, he saw battle as a point of honor, with death in battle being the highest of honors. Under his rule, the Shek Kingdom was crumbling under the loss of life sustained in their wars with the Holy nation and the United Cities. King Shager proposed a desperate, suicidal last stand with whatever weakened warriors were left. To this, the warrior Bayan spoke up, protesting against throwing away their lives needlessly. Shager was furious, but one of the Invincible Five, Esata the Stone Golem, stepped between the two and shouted, “the man speaks the truth. You want Bayan silenced; you’ll have to cut me down first”. Their swords crossed, and that day marked the beginning of the Stone Golem’s rule, with Bayan at her side. She pulled her warriors off the front lines, made peace with the United Cities, and opened her borders to trade from the other races. Despite protests from some of her warriors, she is determined to ensure her people survive into the future, even if it means tearing down some of their long-held ideals and traditions. Unclear Chronological Order Stobe dies: Stobe’s Gamble and Stobe’s Garden are named after him; the latter is where he lays dead. Fogmen Infestation: For whatever reason, a cousin Hive civilization next to the Western Hive lost its mind and became roaming Fogmen inside the Fog Islands. Causing The Holy Nation to be wary of their existence[7]. Waterlevels Change: It is heavily hinted that the water levels were higher by hundreds of meters long time ago, during the time of Old Empire[8] The Eyes were large, destructive satellite-like structures that brought death and destruction whereever they went. At least one of them has become defunct and lays mostly inactive in The Eye, whereas at least one other is still running in Venge. Mass Suicide of Skeletons: The vast majority of Skeleton remains found by Tech Hunters suggest that they all died from suicide[9], exact cause unknown.",
+      "organization": "Reviewed 6 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/history-of-kenshi.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "404b50ce7d500266c493fc69dcba7ed77b72d6ef398d03de21e175e4e474b486"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-narrator-reliability",
+        "claim:lore-timeline"
+      ]
+    },
+    {
+      "id": "lore-books",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Lore Books are various books and notes found throughout the world of Kenshi. They can range from historical research to ancient legends, from military reports to suicide letters. They are there to give the player information about the world and its denizens, and even in some cases tips for how to survive in certain biomes. The Books category can be found here. Flotsam Flotsam Safehouse Note Letter To Moll Memo From Moll Moll’s Speech Holy Nation A Holy Purpose Birth Of The Phoenix Book Of Grace Book Of Sacrifice Forbidden Sympathy Holy Edict Letter From A Freedom Fighter Letter From Bad Teeth Letter Of Farewell Letter To A Priest Letter To Priest Ton Scripture of Radiance Series Suicide Note The Guiding Light Series The Holy Crusade The Holy Flame The Little Boy That Got Dismembered By Skeletons The Hub Ludin’s Reports Priest Varloo’s Note Priest Tyluig’s Note Miscellaneous Captive’s Journal Series Lam’s Survival Series Mega City: The Beginning Series Men of Dirt Mission Graeme: Status Maril’s Diary Series The Pacifier: Guidance for a Troublemaker Unknown Old Book Shek King Shager’s Reign Kral’s Last Stand Shager’s Overthrow Way Of The Warrior: The Book Of Kral Swamper Letters From A Swamper Letter To Darkbrow Letters To Hash Memo From Big Grim Note From Blue Eyes United Cities Beautiful Tengu: A Tribute Legend of Luquin Series Letter Of Parting Letter Of The Condemned Money is Freedom Puppet The Blessing Of Slavery The Red Rebellion The United Cities, A United Power United Weekly Series World’s End Library Cultural Groupings And Evolution Series Legends Series Mass Extinction Series Okranite Theories In Relation To Findings Series Tech Hunter’s Notes Series The Cannibal Plains: De-evolution Of Man? The Lost Ancients Series The Mystery Of Skeletech Series",
+      "organization": "Reviewed 8 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/lore-books.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "c97a9c4cbb5051750991d7bce30c373a1a05b356c21e410162b9db6e8229d393"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-book-coverage",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "wanted-posters",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: In many towns, shops will have Wanted Posters for certain ‘criminals.’ Characters do not require the wanted poster in order to collect the associated Bounty. Recruitable Criminals Ells Big Bo Minor Outlaws Blue Eyes Jaegar The Mad Old Grey Razor Faction Leaders Dust King, leader of the Dust Bandits The Black Dragon Duo Buzan and Dimak, leaders of the Black Dragon Ninjas Cannibal Leaders Cannibal Grand Wizard and Unknown, leaders of the Cannibals Flying Bull, leader of Kral’s Chosen Ghost, leader of the Berserkers Giant King Gurgler, leader of the Fishmen Gorrillo, leader of The Gorrillo Bandits Gutterhead, leader of the Scavengers Moll, leader of the Flotsam Ninjas Sand Ninja Oni, leader of the Sand Ninjas Savant the Skin Eater, leader of the Skin Bandits Shade, leader of the Swamp Ninjas Simion, leader of the Rebel Farmers The Preacher, leader of the Preacher Cult The Red Bandit, leader of the Red Sabres The Voodoo Brothers Screamer and Ponk, leaders of the Thrall Masters Tinfist, leader of the Anti Slavers Tora ‘The Gutless’, leader of Band of Bones Valamon, leader of the Reavers White Eyebrow, leader of the White Eyebrow Clan Infamous Criminals Bugmaster Non-Posted Bounties Crab Queen, leader of the Crab Raiders Esata the Stone Golem, Mukai the Mountain, and Seto of the Shek Kingdom Espher, Hex, Luquin, Psycho, Screamy, Sinklyde, and Yabuta of the Sands, imprisoned High Inquisitors Seta, Valtena, and Holy Lord Phoenix of The Holy Nation Mighty Canhead of the Cannibals No-Face Yayoi of the Flotsam Ninjas Unknown Criminals These posters refer to bounties that are not found in game.",
+      "organization": "Reviewed 12 headings and 9 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/wanted-posters.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "cccf4d2af0b520e0003e488b7416eedf1de9fc734ddf8e371ca4ccb90346a47b"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-narrator-reliability",
+        "claim:lore-posters"
+      ]
+    },
+    {
+      "id": "history-of-kenshi/tr",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Kenshi ismi verilmeyen ve kütleçekim kilidine sahip bir uyduda geçer ve birkaç bin yıllık bir tarihe sahiptir. Bu tarihin büyük bir kısmı gizemle örtülüdür; efsaneler, yalanlar ve mitler tarihi kayıtlarla birbirine karışmıştır. Aşağıdaki liste, yaşandığını bildiğimiz olayların, kısıtlı bilgimizle olabildiğince kronolojik sıraya göre çok gevşek bir şekilde kategorize edilmiş belirsiz bir zaman çizelgesidir. Bu sayfadaki bilgilerin çoğu spekülatiftir ve %100 doğru olarak kabul edilmemelidir. SPOILER UYARISI! Zaman Çizelgesi Kadimler (Muhtemelen Binlerce Yıl Önce): İlk İmparatorluk (The First Empire) - Otomatik fabrikalara, uydulara, genetik mühendisliğe, dev robotlara ve uzay asansörlerine sahip, güçlü ve teknolojik açıdan gelişmiş bir medeniyet. Ne kadar süre var oldukları, onlardan önce ne olduğu, ne kadar geniş bir alana yayıldıkları ya da Kenshi dünyasından olup olmadıkları bilinmiyor; ne olursa olsun, modern zamanlara kıyasla tanrısal seviyelere kadar gelişmişlerdi. Kıtanın etrafında uzay araçlarına ait olabilecek paslanmış kalıntılar bulunabilir. Floodlands ve Deadlands’teki devasa sanayi kalıntılarının bu medeniyetin eseri olması muhtemeldir. Behemoth Savaşı - Geçmişte bir noktada, İlk İmparatorluk ile iç veya dış olduğu belirsiz bir düşman arasında bir savaş patlak verdi. Bu savaşta o kadar güçlü silahlar kullanıldı ki, sahipleri dahi onları kullanmanın sonuçlarından korkmaya başladı. Standart bireylerin birkaç katı uzunluğunda devasa İskeletler (Skeleton) olan Behemoth’lar da bu silahlardan biriydi. Obedience (İtaat) - Kadimler, Behemoth’lara duydukları korku nedeniyle, savaş bittikten sonra onlardan kurtulmaya karar verdiler. Onların sorgusuz sualsiz sadakatlerini kullanan Kadimler, Behemoth’lara erimiş metalle dolu devasa bir çukura inmelerini emretti ve onları oraya sonsuza dek hapsetti. Kaos Çağı ve İlk İmparatorluğun Çöküşü - Tehlikeli göksel aktivitelerden doğal afetlere, salgın hastalıklardan bir iskelet isyanına kadar pek çok felaketin yaşandığı söylenen bir dönem. Tam olarak ne olduğu veya bunun Obedience olayından önce mi yoksa sonra mı yaşandığı (hatta olayın tamamına yayılıp yayılmadığı) belirsizdir. Ancak İlk İmparatorluk, eskiden bilinen haliyle var olmayı bırakmış ve çökmüştür. İkinci İmparatorluk (Yaklaşık 1000+ Yıl Önce) İkinci İmparatorluğun Kurulması. Kaos Çağı’ndan bir süre sonra, (insanlar çoktan unutmuş olsa da) geçmişteki eylemlerinden dolayı insanlığın gözünde kendilerini aklamak için“Eski İmparatorluğun kurucu iskeletlerinden biri olarak, İskelet ırkının suçlarını ve hatalarını geri almayı ve insanlık çoktan unutmuş olsa da kendilerini onlara affettirmeyi amaçlıyorlardı.” - CPU of Cat-Lon, Cat-Lon ve onun İskelet takipçileri bir imparatorluk kurdu. Medeniyeti yeniden inşa etmeye ve Kadim İmparatorluğun kalıntılarını incelemeye çalıştılar. Hidrolik Şövalyelerin Kurulması. Bilinmeyen bir zamanda ve bilinmeyen nedenlerle (İskelet karakterlerin kendileri bile bilmediklerini iddia ederler), kuzeybatıdaki insanlar insan etine tat duymaya başladı. Cat-Lon’un imparatorluğu, korsanlar ve yamyamlar gibi dış düşmanlarla savaşacak olan ve Hidrolik Şövalyeler (Hydraulic Knights) olarak bilinen militan bir grubun kurulması da dahil olmak üzere, onlarla savaşmak için oldukça fazla kaynak harcadı. Yamyam kabilelerin, “Yenilemez Olan” olarak bildikleri bir iskelet savaşçısından bahseden efsaneleri vardır. Bu savaşçının Hidrolik Şövalyelerin bir üyesi, muhtemelen liderleri General Jang olması kuvvetle muhtemeldir. İmparatorluk Çökmeye Başlıyor. Başlangıçta barışı korumak için iyi niyetlerle kurulmuş olsa da, imparatorluk giderek daha diktatörleşti“Sonunda bir diktatör oldu, imparatorluk parçalanmaya başladıkça onu zorla bir arada tutmaya çalıştı.” - CPU of Cat-Lon. Çocuk hapishaneleri, korsanlara ve dini tarikatlara yönelik baskılar ve bu süreçte kendi masum vatandaşlarının birçoğunun öldürülmesi, insan halkı arasındaki gerilimi büyük ölçüde körükledi“Zaman geçtikçe ‘korsan’ yaftası daha da yersiz bir şekilde kullanılmaya başlandı ve gerçek korsanlardan çok kendi insanlarını öldürdüklerini fark ettiler.” - CPU of General Jang. İkinci İmparatorluğun ordusu muhalif iskeletlerin kafalarını kesmeye ve insanlardan yana olan tüm hainleri köleleştirmeye başladı“Hepsini köleleştirmek zorundaydım! İnsanların tarafını tutan hainler! İhanet!” - Mad Cat-Lon. Büyük bir kıtlık vurduğunda, imparatorluk kırılma noktasına geldi“Olanları asla öngöremezdi ama yine de kıtlık ve imparatorluğun müteakip çöküşü için kendini suçladı” - CPU of the Head of Agriculture. (+5000 yıl önce) Kutsal Ulus’un (The Holy Nation) Kurulması. Bu döneme ait detaylar seyrek (ve nadiren güvenilir) olsa da, efsaneler bu sıralarda insanlığın büyük bir liderinin öne çıkıp takipçilerini bir isyanda topladığını söyler. Efsaneler onu Okran tanrısının şampiyonu ve sönmez Kutsal Ateş’in sahibi Phoenix“En karanlık anlarımızda en parlak ışık, Phoenix geldi. Okran bize inancımızı geri getirecek ve Gölgeyi defedecek şampiyonunu göndermişti. Phoenix, İnsanın bir kez daha özgür yaşayacağının vaadi olan sonsuz Kutsal Ateş ile geldi. Bizi hem prangalardan hem de canavarlıktan kurtardı ve Kutsal Bağlar ile birleştirdi.” - Scripture of Radiance II olarak adlandırır. İnsanları, bugüne kadar yaşayan en eski uygarlıklardan biri olan The Holy Nation’ı (Kutsal Ulus) kuracak bir harekette birleştirdi. İkinci İmparatorluğun Yıkılışı. Kıtlık, insan isyanı ve İskelet ihaneti gibi çok sayıda faktörün olduğu öne sürülse de, imparatorluğun çöküşüne neyin sebep olduğu belirsizdir. Ne olursa olsun, imparatorluk yavaş yavaş çürüdü ve çöktü. Liderleri, bugüne kadar ikamet ettikleri tehlikeli Ashlands’e (Kül Diyarı) çekildiler. Ara Dönem (Yaklaşık 100-1000 Yıl Önce) (1000 yıl önce) Kenshi 2’nin geçtiği zaman (937 yıl önce) Armour King dükkanını kurdu. Hiver’ların (Kovan Irkı) Ortaya Çıkışı. Hiver’ların ne zaman ve nasıl ortaya çıktıkları veya İlk veya İkinci İmparatorluk zamanında var olup olmadıkları belirsizdir. İster insanlardan türemiş/mutasyona uğramış olsunlar, ister denizlerin ötesindeki bir diyardan gelmiş olsunlar, ortaya çıktılar ve o zamandan beri topraklarımızın bir sakini oldular. Kral’ın Yükselişi ve Düşüşü. Shekler, bilindiği kadarıyla vahşi doğada yaşayan, bölünmüş ve düzenli olarak savaşan basit kabilelerdi. Bir noktada, Kral adında büyük bir Shek savaşçısı kabileleri güçlü bir krallıkta birleştirdi, takipçilerine bir onur ve güç kodu öğretti ve onları bir fetih yürüyüşüne çıkardı. Ancak sonunda, efsanelere göre kendisinden yüz kat daha kalabalık bir düşman kuvvetine karşı girdiği bir savaşta katledildi. Ölümünden sonra, onun gibi büyük bir savaşta ölmekten başka bir şey istemeyen takipçilerinden neredeyse tanrısal düzeyde bir tapınma gördü. Bu nedenle, o zamandan beri komşularıyla baskın ve savaşçı yollarına devam ediyorlar. Modern Shek’in Ortaya Çıkışı. Shek’lerin Cat-Lon’un imparatorluğu sırasında, hatta Kadimler veya İlk İmparatorluk dönemine kadar var oldukları muhtemel olsa da, şu anki görünümlerine sahip değillerdi. Sahip oldukları boynuzlardan yoksun oldukları için önceki görünümleri çok daha standart bir insana benziyordu ve Enforcer (İnfazcı) olarak biliniyorlardı. Eski imparatorluklarda nasıl bir rol oynadıkları bilinmemekle birlikte, isimleri göz önüne alındığında, ustalarının düşmanlarıyla savaşmaya adanmış bir asker veya kolluk kuvveti kastı olmaları muhtemeldir. Birleşik Şehirlerin (United Cities) ve Tüccarlar Loncasının (Traders Guild) Doğuşu. United Cities ve Traders Guild’in ne zaman ve nasıl ortaya çıktığı belirsizdir, ancak eski bir imparatorluğun küllerinden kurulmuş olmaları muhtemeldir. Bunun İkinci İmparatorluğun kendisi mi yoksa başka bir imparatorluk mu olduğu bilinmiyor, ancak Birleşik Şehirler ve Tüccarlar Loncası iktidarı ele geçirdi ve o zamandan beri güçlü varlıklar olarak hüküm sürüyorlar. Birleşik Şehirlerin kuruluş yıllarında, hükümet karşıtı isyancılar, İmparatorluğun ağır Samurai’larına karşı koymak için Spring Bat arbaletlerini icat etti. Yakın Tarih (0-100 Yıl Önce) Kutsal Ulus geleneği olduğu üzere, 62. Phoenix doğumundan kısa bir süre sonra öz anne babasından alınmış ve Başrahip tarafından tecrit altında yetiştirilmiştir. Orada Okran dininin doktrinleri aşılandı ve imparatorluğu yönetmek için ihtiyaç duyduğu tüm beceriler öğretildi. 16 yaşındayken kendi ailesini yargılayıp Kutsal Ateş’te arınmalarına (yakılmalarına) hükmeden 62. Phoenix’in, Kutsal Ulus tarihinin en acımasız Phoenix’lerinden biri olduğu söylenir. O zamandan beri Kutsal Lord Phoenix, Okran’ın amansız iradesinin şampiyonluğunu yapmaktadır. Kızıl İsyan (Red Rebellion) ve Tengu’nun Yükselişi. Birkaç on yıl önce, güney düzlükleri önemli bir kuraklık yaşadı ve bu da Birleşik Şehirleri (United Cities) neredeyse dizlerinin üzerine çöktüren şiddetli bir kıtlığa neden oldu. Kıtlık nedeniyle güneydeki şehirler hayatta kalmak için ihtiyaç duydukları malzemeleri getirmesi için Tüccarlar Loncası’na (Traders Guild) güvenmek zorunda kaldı. Ne yazık ki haydutlar ve Shek akıncıları yolları kapattı ve bu malzemeleri kendilerine aldılar. Ulaşabilen çok az şey, bir ihale savaşında soylular tarafından anında kapışıldı ve alt sınıflar açlığa ve isyana sürüklendi. Sonuçta ortaya çıkan çatışmalar, birçok soylu ve hatta Emperor Anzai’nin (İmparator Anzai) kendisi de dahil olmak üzere birçok can aldı, ancak isyancılar sonunda bastırıldı ve hayatta kalanlar köleleştirildi. Bu durum, Soylu Halkasından sağduyu eksikliğiyle bilinen, zalim ve fevri bir adam olan Emperor Tengu’nun (İmparator Tengu) yeni bir İmparator olarak seçilmesine işaret ediyordu. Sonuç olarak, fakirler ve ezilenler artık daha da ağır bir şekilde ezilmekte, imparatorluğun istikrarına bir tehdit olarak görüldükleri için sadece fakir oldukları için bile tutuklanıp köleliğe satılmaktadır. Bast’ın Yıkımı. Bast, bir zamanlar Birleşik Şehirlerin (United Cities) ticaret için birçok mezra ve kasabayla dolu, büyüyen bir bölgesiydi. Ancak, Kutsal Ulus’un (Holy Nation) saldırıp aynı adı taşıyan şehri yerle bir etmesi ve gençleri Rebirth’e sürüklemesiyle her şey değişti. Bu topraklar, hem Kutsal Ulus’un hem de Birleşik Şehirlerin bölgede durmaksızın savaştığı, bir zamanlar burada gelişmiş olabilecek her türlü yaşamı ayaklar altına aldığı bir savaş alanına dönüştü. Luquin’in İntikamı. Luquin ve ailesi genç yaşta köleliğe satılmış ve burada madenlerde çalışmaktan dolayı dayak, açlık ve bitkinliğe maruz kalmışlardır. Sonunda babası bu korkunç koşullara yenik düşmüş ve hiçbir kaybedecek şeyi kalmayan annesiyle Luquin yıkılmıştır. Annesi oğlunu kurtarmak için bir kaçış planı tasarlamış, onu kurtarmayı başarmış ancak kendi hayatını kaybetmiştir. 15 yaşında çölde aç ve yalnız kalan Luquin, onu bulup gizlilik ve suikast sanatlarında eğiten bir ninja klanı tarafından yanlarına alındı. Yedi yıl sonra kan dökmek için memleketine döndü ve yeteneklerini soylu üstüne soyluyu takip edip suikast düzenlemek için kullandı. Sonunda Luquin tutuklandı ve Tengu’nun Mahzenine (Tengu’s Vault) gönderilmeden önce bir suçlu olarak sokaklarda teşhir edildi; burada İmparator Tengu’ya atfen bir kitap yazmaya zorlanmak da dahil olmak üzere pek çok işkenceye maruz kaldı. Kral Shager’in Devrilmesi. Shager, Shek Krallığı krallarının sonuncusuydu. Çoğu Shek gibi o da savaşı bir onur meselesi olarak görüyor, savaşta ölmeyi en büyük onur olarak kabul ediyordu. Onun yönetimi altında Shek Krallığı, Kutsal Ulus ve Birleşik Şehirler ile yaptıkları savaşlarda yaşanan can kayıpları altında eziliyordu. Kral Shager, zayıflamış savaşçılardan geriye kalanlarla umutsuz, intihar niteliğinde bir son direniş önerdi. Buna karşı savaşçı Bayan söz alarak hayatlarını gereksiz yere çöpe atmaya karşı çıktı. Shager çok öfkelendi, ancak Yenilmez Beşli’den (Invincible Five) biri olan Esata the Stone Golem (Taş Golem Esata) ikisinin arasına girdi ve şöyle bağırdı: “Adam doğruyu söylüyor. Bayan’ın susturulmasını istiyorsan önce beni kesmen gerekecek”. Kılıçları çarpıştı ve o gün Bayan’ın da yanında olduğu Taş Golem’in yönetiminin başlangıcı oldu. Savaşçılarını ön saflardan çekti, Birleşik Şehirler ile barış yaptı ve sınırlarını diğer ırkların ticaretine açtı. Bazı savaşçılarının protestolarına rağmen, uzun zamandır sahip oldukları bazı ideal ve gelenekleri yıkmak anlamına gelse bile, halkının gelecekte hayatta kalmasını sağlamaya kararlıdır. Belirsiz Kronolojik Sıra Stobe’nin Ölümü: Stobe’s Gamble ve Stobe’s Garden onun adını taşır; ikincisi onun ölü olarak yattığı yerdir. Fogmen (Sisadamı) İstilası: Her nedense, Batı Kovanı’nın (Western Hive) yanındaki kuzen bir Kovan (Hive) uygarlığı aklını yitirdi ve Sis Adaları (Fog Islands) içinde dolaşan Fogmen’lere dönüştü. Kutsal Ulus’un onların varlığından sakınmasına neden oldularHoly Military Base. Su Seviyesi Değişimleri: Çok uzun zaman önce, Eski İmparatorluk döneminde su seviyelerinin yüzlerce metre daha yüksek olduğu güçlü bir şekilde ima edilmektedirBataklık (Swamp) Diyalog Girişi, İskelet Gözler (The Eyes), gittikleri her yere ölüm ve yıkım getiren devasa, yıkıcı uydu benzeri yapılardı. En azından biri işlevini yitirmiş ve büyük ölçüde inaktif olarak The Eye’da yatmaktadır, diğer yandan en azından bir diğeri Venge’de hala çalışmaktadır. İskeletlerin Toplu İntiharı: Tech Hunters tarafından bulunan İskelet kalıntılarının büyük çoğunluğu, hepsinin intihar ederek öldüğünü göstermektedir**“Bununla birlikte, kurtarılan iskelet kalıntılarının büyük bir kısmı ölüm nedeninin intihar olduğunu gösteriyor, ancak bu trajik kitlesel intiharın ardındaki mantık neydi? “ - The Mystery Of Skeletech Series**, kesin nedeni bilinmemektedir.",
+      "organization": "Reviewed 6 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/history-of-kenshi/tr.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "91d993f553e196282ef9e197636d07388a57f15795c994f427728b60e0109918"
+      },
+      "questions": [
+        "claim:lore-timeline",
+        "claim:lore-turkish-citations"
+      ]
+    },
+    {
+      "id": "a-holy-purpose",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: A Holy Purpose is a book item found in The Holy Nation. This item is ‘unique’ to Temples in The Holy Nation. However, it can also be found without the ‘unique’ label in other Holy Nation vendors. Additional places which might stock this item: Holy Boot Shop Holy Mechanical Shop Holy Nation Bar The Great Library Barracks of both High Inquisitors The home of the Holy Lord Phoenix Barracks at Narko’s Trap Boss’ building at Holy Mines Holy General Shop (“holy Shop trade adv”)",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/a-holy-purpose.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "f91ea1a322b869fe8b612f5d4672c90b4eb2f8dddf9c8e8292b4071231daacbd"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "beautiful-tengu-a-tribute",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Beautiful Tengu: A Tribute is a book item found in United Cities. This item can be found in many empire vendors. From this item, players can learn of the imprisonment of anti-slaver icon Luquin in Tengu’s Vault. Places which might stock this item: The Great Library residential buildings malnourished mechanical shops Traders Guild HQ in Trader’s Edge malnourished Traders Guild HQ Fort Mirage",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/beautiful-tengu-a-tribute.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "4afe225f2c2408edc3e8c44ef4994e12880bbf2811af3b62a102389d2eb18d3c"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "book-of-grace",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Book Of Grace is a book item found in The Holy Nation. This is one of the few books which is worth some money. Despite the book itself claiming that it is forbidden, this book can be found inside of Temples in The Holy Nation. This book can also be found inside of Flotsam Village.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/book-of-grace.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "ddd1d8249711bbb092f4a5a9172d6d31ad0b0e4da46355efb0a66ccf84fbb366"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-forbidden-stock",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "book-of-sacrifice",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Book Of Sacrifice is a book item found in The Holy Nation. This is one of the few books which is worth some money. Despite the book itself claiming that it is forbidden, this book can be found inside of Temples in The Holy Nation, possibly for study by the Priests. This book can also be found inside of Flotsam Village. This book details the origins of Okran and Narko. Players have speculated that the story of Chitrin bears resemblance to another lore figure in the game, Stobe.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/book-of-sacrifice.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "31374c033b3188763a9870b553577be08ab8070483d9a5d18f37876b8c606632"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-forbidden-stock",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "chitrin",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Chitrin was a deity in the world of Kenshi whose story is described by the Book Of Sacrifice. He is a lesser-known deity with only a single book describing his existence, and the Holy Nation seemingly has banned his worship (although they have the Book of Sacrifice in their Temples). Outside of Holy Nation Temples, the book can also be found in the Flotsam Village which makes sense considering Moll’s open ideas on religion. History of Chitrin The book describes Chitrin as a benevolent god whose people lost faith in him one day. As the faith in Chitrin diminished, his power decreased and the lands were plagued by calamities. The people begged Chitrin to save them. In an act of forgiveness, Chitrin sacrificed himself to end the calamities and was reborn as Okran, the god of day, warmth, and renewal, and Narko, the god of night, cold, and destruction. From then on, the two deities lived on in balance. Trivia Some players believe Chitrin may have some connection to another lore character, Stobe.",
+      "organization": "Reviewed 2 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/chitrin.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "c0c10abd20c518d767813dcd6a64ab3228e237a08deffa296e6a67abae2a117c"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "cross",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: There was at some point in history a legendary master smith, of whom nothing is known except his (...her?) name from the blade inscriptions: \"Cross\". The blades never rust or need sharpening, and are said to be unbreakable. There are only a handful in existence.In-game description Cross was once a legendary smith from history. Overview They are the only person known to create weapons of Meitou quality. There is not much else known about this person. There only seems to be one or two of each weapon made by Cross that have been found by modern (or still-living ancient) people. Weapons of this quality are the strongest of their kind. Mods Price: 2x Blunt Damage: 1x Cut Damage: 1.1x Min Cut Damage: 1x Weight: 1x Model Meitou Trivia The name Cross may be a reference to a generous donor in the very early days of the game.[1]",
+      "organization": "Reviewed 4 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/cross.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "b2ea96dba880f7b0b846beff29b9e4845f313ae952bc32f3d459b22c4e09d006"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "flatskins",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Because they Shek are arrogant boneheads, I tell you. Ain't no sword that can kill their egos... But call me flatskin one more time, I dare 'em...Human player characters, Esata dead or imprisoned Flatskin is a derogatory term used by characters in the Shek Kingdom to describe Humans. It is used to describe the lack of horns that play a significant part in Shek culture and/or the lack of rough boneplates that cover most of Shek’s skin. Flatskin is a Word Swap used in Kenshi dialogue. As a result, different words would be used in place of flatskin depending on certain conditions. Trivia As this word is a word swap in Kenshi dialogue, it may cause some odd instances (if the player isn’t allied with the Shek Kingdom) where Shek Warriors will belittle the player character while using rather glorious titles such as the “slayer of the Bugmaster/Phoenix”.",
+      "organization": "Reviewed 1 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/flatskins.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "0b2b0859ab40bdc851dce68d34137240d493223ad74176fbc3eef46b3aa0bb9d"
+      },
+      "questions": []
+    },
+    {
+      "id": "forbidden-sympathy",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Forbidden Sympathy is a book item related to The Holy Nation. This item is ‘unique’ to Flotsam HQ in Flotsam Village. However, it can also be found without the ‘unique’ label in the inventories of Holy Citizens. This item itself is also considered an illegal item by The Holy Nation. If held in the player’s inventory during a bag search at a Holy Nation town, that character will receive a bounty for holding illegal goods and subsequently attacked and/or arrested.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/forbidden-sympathy.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "513522dead10eaaefdbb5c601fe1b24b65a784041e53b4377ea39b49cd90b966"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-contraband",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "holy-edict",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Holy Edict is a book item relating to The Holy Nation. This item is ‘unique’ to Temples. However, it can also be found without the ‘unique’ label in the home of Holy Lord Phoenix. Given the arrogant and luxurious life as described by the 62nd Phoenix of those women, it’s highly likely that these ‘foreign women’ came predominantly from United Cities.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/holy-edict.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "d35a257462d35e161cb857206353e998a363b11b67a2083b9e2155d9b798e91b"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "king-shagers-reign",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: King Shager’s Reign is a book item related to the Shek Kingdom. This item is ‘unique’ to Shek HQ in Admag, as well as a few Shek HQ overrides. However, it can also be found without the ‘unique’ label in a couple locations. This book details how Shek Kingdom’s raiders[1] - after invading the territory of The Holy Nation[2] - were defeated since the latter launched their military campaign. Shager, rather than choosing to withhold his forces to himself after this pushback, decided to double down on their futile assaults instead. Places which might stock this item: The Great Library Shek residential Shek storage There’s another book on King Shager called “Shager’s Overthrow”.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/king-shagers-reign.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "126f8eb96852a9ec0c58d7abc37a7cdbacaae82e9059bd5198823d41c0db8e53"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "krals-last-stand",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Kral’s Last Stand is a book item related to the Shek Kingdom. This item is ‘unique’ to Shek HQ in Admag, as well as a few Shek HQ overrides. However, it can also be found without the ‘unique’ label in a couple locations, most of which are inside SK. Places which might stock this item: The Great Library Shek residential Shek storage Another book on Kral is called “Way Of The Warrior: The Book Of Kral”.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/krals-last-stand.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "6c898405d9d4e24365db09d76513f036ab14fac9f123e7d952c1ff958eeb57ff"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "letter-from-a-freedom-fighter",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Letter From A Freedom Fighter is a book item related to The Holy Nation. This item can be found in the inventories of Holy Citizens. While this letter is about a female resistance against the Holy Nation, it is unclear whether it is related to the Flotsam Ninjas. It is possible that this note comes as a result of increased investigations and crackdowns on rebel activities from The Holy Nation after the events of Letter From Bad Teeth. From this item, players can learn that the punishment is death for being a woman without an escort at night in The Holy Nation. The Holy Nation likely has many other laws in order to discourage secret ‘meetings’.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/letter-from-a-freedom-fighter.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "38ae11b88e7408ab3e9e3961f3a82932410580c15b6ad39277de6b29ceb8ca82"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "letter-of-farewell",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Letter Of Farewell is a book item related to The Holy Nation. This item is ‘unique’ to Flotsam HQ in Flotsam Village. However, it can also be found without the ‘unique’ label in the inventories of Holy Citizens. This item is ostensibly a last note from a woman to her husband before she is put to death for rebelling against the state of women in The Holy Nation. As there are multiple copies of this note, it is possible that the woman who wrote this made it in preparation in the future scenario where she happens to be found and executed, or to give an impression of such. It is possible that she herself may still be alive and joined the Flotsam Ninjas, given that the copy of the note is present in Flotsam Village.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/letter-of-farewell.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "f3af54c5358a2eafeb9aa33ebb18d1173a24f3f3ad5c8ae8954c6a6fd947dfe6"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "letter-of-parting",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Letter Of Parting is a book item found in the United Cities. This item can only be found in residential buildings inside of United Cities locations. This letter was written by a member of the Noble Circle to a peasant. It has an interesting mention of a willow tree; something not typically found in the desert regions which the United Cities control.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/letter-of-parting.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "f6058a8d3533f9ebbfbe1a20f47517d22de13359462664ccee62d743e5317cf8"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "letter-of-the-condemned",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Letter Of The Condemned is a book item found in the United Cities. This item can only be found in residential buildings inside of United Cities locations.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/letter-of-the-condemned.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "502e2af86ecda6f7c0a5b0a79e6c6429b23c91db03ff4b64840950a6d25fd730"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "letter-to-a-priest",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Letter To A Priest is a book item relating to The Holy Nation. This item is ‘unique’ to Holy Nation Temples. However, it can also be found without the ‘unique’ label in the home of Holy Lord Phoenix. This letter hints at the existence of a tomb.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/letter-to-a-priest.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "c879f06648a808b7a7d90b989a6845996be0e9d365854ead0b31a7c76b2168d9"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "letter-to-darkbrow",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Letter To Darkbrow is a book item found in The Swamp. This item is ‘unique’ to Blackshifter Casino Bars. However, it can also be found without the ‘unique’ label in Big Darkbrow’s Hideout. This letter gives information on how the Hounds came to be the gang in charge of the swamp.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/letter-to-darkbrow.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "03b00138be9bd31600070bd0bc00cc59abe508575d6abcaae778877f6371ecd6"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "letter-to-priest-ton",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Letter To Priest Ton is a book item relating to The Holy Nation. This item is ‘unique’ to Temples. However, it can also be found without the ‘unique’ label in the home of Holy Lord Phoenix. It reveals that members of the Holy Army are responsible for buying their own gear.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/letter-to-priest-ton.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "a0d54cd0ef827bb269d8b80239235e052223fd6b722cb033f1e341772b3442d0"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "lineage-of-phoenixes",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: This Page details the various notable events related to the Phoenixes of different generations. Phoenix the First Founder of The Holy Nation. Author of Scripture of Radiance Series. Claimed that his soul will be reincarnated into the next first born male, therefore creating the lineage of Phoenixes. Declared Phoenix to be the champion sent by Okran, “one that would restore our faith and banish the Shadow” in his own words. Holy Lord Phoenix IV Author of Birth Of The Phoenix, declared Phoenix’s soul as an extension of Okran and therefore divinely pure and incorruptible, as well as proclaiming that only the Phoenix can be the one to guide their faith. Holy Lord Phoenix XLVII Alleged manufacturer of Chalice Of Fire. Holy Lord Phoenix LXII The current Phoenix where the players story takes place. Sentenced his own family to be executed at the age of 16. Author of Holy Edict and The Holy Crusade. Said to be one of the harshest in the line of Phoenixes. Likely to be the leader that successfully managed to soundly defeat the Shek Kingdom and declare war on United Cities. Smells of vegetables. Trivia The average lifespan (or the time until next reincarnation, if you will) of a Phoenix is around 80.6 years. This takes into account that the Holy Nation has a history of around 5000 years divided by 62. This is way above the average lifespan for people living in a post-apocalypse world. There is a possibility that the reason of why Phoenixes can manage to live that long is because of the HN’s advanced medicinal technology (in contrast to the otherwise low-tech nature of nearly all other aspects of their country). The evidence that supports the theory that HN has advanced medicinal technology is given that HN has doctors and surgeons in their country while other countries don’t and also that Lord Phoenix LXII’s inventory includes Advanced First Aid Kit and Advanced Splint Kit.",
+      "organization": "Reviewed 5 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/lineage-of-phoenixes.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "0a9d5f362d2285e6f802c685d1ffddd883a512c38e2cd67ee5f82f9133b7605a"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-narrator-reliability",
+        "claim:lore-phoenix-lifespan"
+      ]
+    },
+    {
+      "id": "memo-from-big-grim",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Memo From Big Grim is a book item found in The Swamp. Unique if found in: Blackshifter HQ in overwritten Shark Blackshifter Casino Bar Greyflayer HQ in overwritten Shark Hounds HQ in Shark Big Darkbrow’s Hideout in Shark Not ‘unique’ if found in: Hideout in Rot Big Al’s Hideout in Stone Rat Village",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/memo-from-big-grim.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "2da9d65e31a4cc261cafed4319adf94f79bcdfa89272b91172fd8d7cfa709d50"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "men-of-dirt",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Men of Dirt is a book item which can only be found in Boss Simion’s inventory. This item presumably contains Simion’s personal history.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/men-of-dirt.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "43e043f2ee4db5bda5317aa83d8f24bc1af87c0ca7feabef8f73677937983d5a"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "mission-graeme-status",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Mission Graeme: Status is a book item which can only be found in the Mongrel faction HQ. This item is related to the history of Mongrel. The rest of Mongrel’s early history is told in Maril’s Diary Series. Players have speculated that Greycloud is being imprisoned by The Holy Nation in nearby Rebirth.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/mission-graeme-status.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "84bba834cfec130568ccd3ae40f6f9ec973612684de830bfbbd5cf6b1d247e4a"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "molls-speech",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Moll’s Speech is a book item which can only be found in the Flotsam HQ in Flotsam Village. This item is a draft speech written by the leader of the Flotsam Ninjas, Moll. This item itself is also considered an illegal item by The Holy Nation. If held in the player’s inventory during a bag search at a Holy Nation town, that character will receive a bounty for holding illegal goods and subsequently attacked and/or arrested. This item is not unique though, as Flotsam HQ can also spawn in an overwritten version of Blister Hill.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/molls-speech.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "d819debafbc37eec75d590976e5d7a9f829d082387afbb9a72c24bd7fd389519"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-contraband",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "money-is-freedom",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Money is Freedom is a book item found in the United Cities. This item is ‘unique’ to the Bank in Trader’s Edge. However, it can also be found without the ‘unique’ label in other empire vendors. Places which might stock this item: The Great Library residential buildings malnourished mechanical shops Traders Guild HQ in Trader’s Edge malnourished Traders Guild HQ Fort Mirage",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/money-is-freedom.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "b0d3653fdb7026572e8f3d917ba3a52d00c8a5f8715511afe342b7e4e67c3f8d"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "narko",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: This article is a stub. You can help the Kenshi Wiki by expanding it. Born out of the darkest depths of the world came Narko, the Shadow.She sought to erase all that is good, if not for our saviour Okran. Both battled for millenia in the skies until light overcame dark. Narko was restrained, absorbed into the Lord Okran's being. But, alas, Narko The Deceiver's defeat was not the end. While both fought their war in the skies, split in two once again, Narko's spawns were ravaging our world, created out of hate and malice. Against mankind, her Dark Agents were hurled.Scripture of Radiance Vol. I, Holy Lord Phoenix I History of Narko Narko, a deity described as the demoness of darkness. She is the dark counterpart to Okran said to be cast out into the underworld. It is written within the holy scriptures that Narko exists in a place without light, and that she uses her darkness to corrupt and bribe the souls of mortals into sin and heresy. This ancient doctrine of belief is one of the primary reasons women are oppressed within Holy Nation society, as Narko was regarded as female and evil. Man was created in the human image of Okran, Lord Of Light;Woman was created in the image of Narko, Demoness of Darkness. Seek caution, children of Okran! An impure race is an unholy one; They must be rebirthed to serve the cause of Okran, lest they join the cause of darkness. An unrestrained woman is an idle one; She must be subdued, lest she seduce and tempt the purity of man into the darkness with her.Scripture of Radiance Vol. III, Holy Lord Phoenix I Other non-human races are treated with disdain and usually enslaved or slain in the name of Okran. The Holy Nation particularly hates the skeleton race, they regard them as dark agents of Narko. The most notable point of their teachings is that of the enemy: The demon 'Narko' and her skeletons. Was Narko in fact the leader of the skeletons and Okran an ancient human who managed to save the few remaining survivors from destruction in a battle between the two sides?Okranite Theories In Relation To Findings I Trivia “Narko” is simply “Okran” spelled backwards.",
+      "organization": "Reviewed 2 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/narko.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "c16ee3d5ad33d89fda915ad6002b7bcf0de0c272a285b7d619c30730ec71c17f"
+      },
+      "questions": [
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "noble-circle",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Slavery is attacked and branded immoral by outside criticizers, by rebel ninjas. We're accused of cruelty, accused of stealing people's freedom. Yet the accusers continue to buy the products and labours of slavery: Iron, cotton, chainmail... ninja rags. The accusers reek of hypocrisy. But, even if slavery is immoral, it is ours alone to shoulder, not the business of others to interfere.Lord Inaba of the Noble Circle, excerpt from The Blessing Of Slavery The Noble Circle (previously known as the Imperial Lords) are the handpicked cabal of ruthless nobles chosen by Emperor Tengu. Each one is equally regarded as cruel, narcissistic, and incompetent. Each noble is followed by an elite samurai bodyguard. They can be seen harassing peasants in cities and hinterland if one is unlucky enough to mistakenly block their path. For players attempting to stand up to a noble in any way, note that by choosing any hostile or insulting dialogue options, the nobles will send their guards after you and a bounty will be put on your head. Each noble in the United Cities has diplomatic status, and choosing to attack or kidnap a noble will land you with a high bounty for committing terrorism in addition to a great relation penalty. The Noble Circle is mentioned in the Legend of Luquin Series. The lore books Letter Of Parting, The Blessing Of Slavery, and The Red Rebellion are written by Nobles. The letter Puppet includes some opinions on Tengu’s status as Emperor. Members Of The Noble Circle United Cities: (Northern Area) Emperor Tengu - (Heft) Lord Inaba - (Stoat) Lord Yoshinaga - (Heng) Lord Nagata - (Sho-Battai) Lady Sanda - (Bark) Lady Tsugi - (Brink) Lord Ohta - (Heft) Noble Hunters (Southern Area) Lady Merin - (Drifter’s Last) Lord Shiro - (Catun) Noble Hunters Traders Guild: (Northern Area) Longen - (Trader’s Edge) Lady Kana - (Port North) Slave Mistress Ren - (Slave Farm) Slave Master Haga - (Stone Camp) Slave Master Wada - (Port South) Slave Master Ruben - (South Stone Camp) Slave Master Grande - (Eyesocket) (Southern Area) Slave Mistress Grace - (Slave Farm South) Slave Market Master - (Slave Markets) Removed: Empire Nobles - Randomly named Nobles who led heavily guarded processions. Trivia Character data for randomly named “Empire Noble”(s) exists in the Forgotten Construction Set, along with data for a large “Noble Procession” that would presumably have been led by them through various settlements. A mod has been released that adds this back into the game. The Imperial Lords faction once included Samurai Lords, powerful nobles who led the faction’s Samurai patrols. A mod has been released that re-implements them into the game. A member of the Noble Circle seems to have written the Letter Of Parting.",
+      "organization": "Reviewed 9 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/noble-circle.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "577c569d98ab26425416d1b2f5e8dc62db63a27bbfd26f1fbd12190e407f780e"
+      },
+      "questions": [
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "note-from-blue-eyes",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Note From Blue Eyes is a book item found in The Swamp. This item can only be found in a Hideout in Rot and Big Al’s Hideout in Stone Rat Village. This note is written by notorious con artist Blue Eyes. Despite the content of the note, Blue Eyes cannot be found in The Swamp.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/note-from-blue-eyes.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "47f6687e1b4dd69346473d8d2d9d07aeaad7e863a9f464d5e2f8014dc410a5fc"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "okran",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Man was created in the human image of Okran, Lord Of Light;Woman was created in the image of Narko, Demoness of Darkness. Seek caution, children of Okran! An impure race is an unholy one, they must be rebirthed to serve the cause of Okran, lest they join the cause of darkness. An unrestrained woman is an idle one, she must be subdued, lest she seduce and tempt the purity of man into the darkness with her.Volume I, Scripture of Radiance, Holy Lord Phoenix I History of Okran Serving as the undeniable, rightful and most important figure of the Holy Nation and its religious practices, Okran is the deity that every man, woman and child worship and give their life to. He is regarded as the flame, the light, the shining radiance in a world of evil and heresy. Okran was said to be originated from Chitrin, a deity who was said to be a great being who sacrificed himself in order to save the planet (according to Book of Sacrifice), in doing so he split his very being into two forms, one of light (Okran) and one of darkness (Narko). After that, according to HN scriptures and priests, Okran then cast his dark counterpart - who had once resided within his own being - down into the underworld, whilst he himself remained the protector and guardian of the topside of the land. It is written within the holy scriptures that Narko exists in a place without light, and that she uses her darkness to corrupt and bribe the souls of mortals into sin and heresy. This ancient doctrine of belief is one of the primary reasons women are shunned within Holy Nation society, as Okran is seen as a male figure, whilst Narko (who he ripped from the dark recesses of himself) was regarded as female and evil. It also gives insight into where the primary values of the Holy Nation originated, those of fighting the darkness both within oneself and out in the world, as well as the belief that through enslavement and hard labor an individual can begin to seek redemption in the eyes of Okran. Religious Texts Scriptures of Radiance Trivia Okran’s dark counterpart, Narko, is simply “Okran” spelled backwards. Outside of the Holy Nation, even non-humans can be seen swearing to or invoking Okran. The idea (Out of Kenshi) for the name Okran came from Okra. (Vegetable)",
+      "organization": "Reviewed 3 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/okran.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "7f59c1518a6b404c0161a403de4ef1f3557351a04a3ba5561becde45e50b1d62"
+      },
+      "questions": []
+    },
+    {
+      "id": "old-empire",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: The Old Empire are the remains of the ancient civilization that once controlled the entire world. Their written language is now unrecognizable to modern eyes. What is left of their civilization are the scattered Lost Libraries and Armories around the world, where the player may find Ancient Science books, AI cores, robotic spiders and skeletons. How this mighty empire was destroyed is unknown, but it is speculated that it was their own weapon systems or possibly Skeletons that destroyed them. A successor empire simply known as the “Second Empire” sprang from the Old Empire’s ashes, notably being much smaller in scale and controlled by Skeletons. Trivia While this page refers to the “Old Empire” exclusively as the “First Empire”, There are several locations in Kenshi that have “Old Empire” in their name (i.e Old Empire Watchtower, Old Empire Supply Outpost) but have Second Empire as their faction label instead of The Old Empire (which is a cut-content faction). They could be named eponymously so because both civilizations are considered to be “Old” by modern standards, be it the “First Empire” or the “Second Empire”. Cat-Lon’s CPU description is an example of referring to “The Old Empire” as “Second Empire” and not the “First Empire”.",
+      "organization": "Reviewed 1 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/old-empire.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "50fc1b31ccaa46df07a603288db7607528f3884e9bd76709508c45ab03d74f5d"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-narrator-reliability",
+        "claim:lore-old-empire-names"
+      ]
+    },
+    {
+      "id": "priest-tyluigs-note",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Priest Tyluig’s Note is a book item which can only be found in The Hub. This item is unique to an abandoned residential building found in The Hub. In that same residence, there are also four other unique items which combine to give a history of The Hub and why The Holy Nation has abandoned it. Related Books Ludin’s Reports Priest Varloo’s Note",
+      "organization": "Reviewed 1 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/priest-tyluigs-note.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "da8c69b878d32118da31d48ba56eda0d7323a2921540642c4a64252850e12d2d"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "priest-varloos-note",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Priest Varloo’s Note is a book item which can only be found in The Hub. This item is unique to an abandoned residential building found in The Hub. In that same residence, there are also four other unique items which combine to give a history of The Hub and why The Holy Nation has abandoned it. Players have speculated that the ‘wraiths’ mentioned in this note could easily be members of the Shinobi Thieves, especially since The Hub is home to a Thieves Guild. Related Books Ludin’s Reports Priest Tyluig’s Note",
+      "organization": "Reviewed 1 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/priest-varloos-note.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "4e0cab3f26b1eb0271f115f49305227349a8029ce70cb4403cbe5b6c34d1743c"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "puppet",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Puppet is a book item found in the United Cities. This item can only be found in residential buildings inside of United Cities locations. This letter was likely written soon after Emperor Tengu came to power and references the previous Emperor of the UC - Emperor Anzai.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/puppet.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "7f157327988f8e23041228f4d16ff87f61e0c61dff1778bbd452d2e08fe63b19"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "shagers-overthrow",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Shager’s Overthrow is a book item related to the Shek Kingdom. This item can be found in a couple locations alongside other books about Shek. This book tells the story of Esata the Stone Golem defending Bayan and overthrowing her predecessor, thereby preventing Sheks continuing the path of Kamikazing themselves into extinction as proposed by Shager. Places which might stock this item: The Great Library Shek residential Shek storage There’s another book on King Shager called “King Shager’s Reign”.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/shagers-overthrow.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "3fa5823cc1ee324b6f568784212028896954d62e10ad79aeeb92ba36e6424651"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "shek/lore",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Though it would seem they are uncultured, the Shek are deeply rooted in ancestral worship and respect. Despite their racist attitude towards non-Shek (except Skeletons, who come the closest to earning their respect as warriors), they are willing to accept and even worship you so long as you prove your worth in battle. This is confirmed by fighting and beating the Bugmaster or Lord Phoenix, which regardless of your race will make them praise your name and defend it to the death. The Shek revere a legendary warrior by the name of Kral, who supposedly fought against impossible odds (100 to 1 or so) in the field of battle. He was slain, but not before taking dozens of enemies with him, earning him entry to an afterlife known as the Gateway. It is here that warriors are said to reside alongside the legendary warrior, likely feasting to their hearts content and fighting for sport. Those that reject this way of life have their horns sawed off/filed down as a sign of dishonor, branding them a coward. This may be done on the field of battle or once they return from a great battle and survive without defeating their enemy. Oftentimes the Shek in question becomes a servant to the Empire, undertaking more menial tasks deemed unfit for a warrior. Bayan, who served as Esata’s right-hand man, is one such Shek that was stripped of his honor yet was pardoned by the Golem and allowed to live within the court. Though she rarely acknowledges his existence, she secretly admires his spirit, and he continues to work similarly to a steward or scribe. Though one can easily disregard the Shek as a species native to Kenshi, or the product of radioactive exposure, they are more likely closely related to humans; so close, one might be able to call them brothers and sisters. Some skeletons, whose exposure to the outside world has been limited since the Chaos Age, will react to the Shek with confusion, referring to them as “Enforcers”. This happens in multiple instances, with some even commenting that their character was always the same, but that their bone plates and spikes were more recent changes. This evidence that the Shek had been within ancient society and their bone plates and spikes being recent changes is also further reinforced in The Guiding Light IV, where Okranite theologians claimed that Sheks were created as a brother of Okran, however, due to their aggressive nature and rejection of Okran’s light they devolved and sprouted the horns similar to a wild beast. For this reason, it is reasonable to assume that in Ancient society, Shek were ‘evolved’ humans (either through genetic modification, which the Ancients surely possessed, or selective breeding) and served as the central authority of law and order. While the most prominent example of a Shek society would be the Shek Kingdom, it should also be noted that significant amount of Sheks live outside their influence (and may have never ever came into contact with them) forming communities/diasporas in cities or regions with different values. The most notable example of this would be the United Cities, where many Sheks can be found inside their culture, the most priveleged among them even obtaining the rank of Nobility. In these places, the Sheks are generally assimilated among the wider populace, making the culture of the Shek diluted. While Sheks are often seen as barbaric brutes, whether or not the Sheks actually have a greater warmongering tendency (as compared to other races) appears to be complex and nuanced, while the vast majority of Sheks who live in the Shek Kingdom clearly favor warrior culture, the ones who live outside their culture don’t exhibit any or as much aggressive tendencies. At the same time, even inside the United Cities, who unlike The Holy Nation, don’t have any ingrained racial policies, still come to see Sheks as contributors to increased violence in their cities as seen in United Weeklies, suggesting that the stereotype of Sheks being aggressive originates on some grounds of truth. Additionally, some traces of bloodlust[1] can still be found in Sheks who have no connection with SK, which would imply that the aggression isn’t cultural but innate or biological, this could make sense if they are genetically engineered specifically to be more warlike. It is therefore likely that while Sheks are capable of being productive and peaceful citizens like other races, they still generally - more or less - have greater aggressive tendencies compared to others, the tendency of which becomes especially pronounced when they are grouped together, the result of which - such as in the case of Shek Kingdom - results in a society that’s largely focused on martial prowess, fighting, and personal bravery.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/shek/lore.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "18d114dc25dbe0fb5c3e3e3cf751c48c0770d95d16065bebc8b64bc3bf64cac1"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-narrator-reliability",
+        "claim:lore-shek-interpretation"
+      ]
+    },
+    {
+      "id": "suicide-note",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Suicide Note is a book item related to The Holy Nation. This item is ‘unique’ to Flotsam HQ in Flotsam Village. However, it can also be found without the ‘unique’ label in the inventories of Holy Citizens. This letter was written by a Holy Sentinel. The crimes written about in this letter are similar to those referenced in Letter From A Freedom Fighter.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/suicide-note.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "699b060951abf93c098b6533cbd5f802dfa10b7d929f06ba5953fd2c60c9a3dc"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "the-blessing-of-slavery",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: The Blessing Of Slavery is a book item found in United Cities. This item can be found in many empire vendors as well as in the inventory of the UC Pacifier. This book was written by Lord Inaba. Places which might stock this item: The Great Library residential buildings malnourished mechanical shops Traders Guild HQ in Trader’s Edge malnourished Traders Guild HQ Fort Mirage",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/the-blessing-of-slavery.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "92dbaee2ee14c8b23a5439d3e85e6b54aa755efee16cd0430400fbed7495c46e"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "the-cannibal-plains-de-evolution-of-man",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: The Cannibal Plains: De-evolution Of Man? is a book item. This item is ‘unique’ to Science HQ in World’s End. However, it can also be found without the ‘unique’ label in The Great Library in Black Scratch. This book was written by the current leader of the Machinists, Finch. This book speculates about Cannibals in the nearby Cannibal Plains.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/the-cannibal-plains-de-evolution-of-man.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "0dabb8731995fc3c2379767bbe746a8d5690c0dff532aaba3a88d3bea0b13d55"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "the-holy-crusade",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: The Holy Crusade is a book item found in The Holy Nation. This item is ‘unique’ to Temples in The Holy Nation. However, it can also be found without the ‘unique’ label in other Holy Nation vendors. It is a text with verses from the Phoenix calling upon the nation to brace for the upcoming campaign against Shek Kingdom who have been raiding and plaguing their nation[1][2] for centuries[3][4] — in order to completely eradicate their raids and threats and bring peace to their lands[5][6]. A closely related book item, King Shager’s Reign, is likely a continuation or development of the conflict from the Shek perspective. Additional places which might stock this item: Holy Boot Shop Holy Mechanical Shop Holy Nation Bar The Great Library Barracks of both High Inquisitors The home of the Holy Lord Phoenix Barracks at Narko’s Trap Boss’ building at Holy Mines Holy General Shop (“holy Shop trade adv”)",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/the-holy-crusade.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "cca4773ccaa418414ae22e7df7af0a0377ded9ac637f1bc7a26b0d77f2857513"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "the-pacifier-guidance-for-a-troublemaker",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: The Pacifier: Guidance for a Troublemaker is a book item. This item can only be found in The Great Library and in Black Market Bars.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/the-pacifier-guidance-for-a-troublemaker.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "0bc0eb787268709bcbacf5f2a4693e3c6525da222e19e966c4c3ebd47b940037"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability",
+        "claim:lore-pacifier-directory"
+      ]
+    },
+    {
+      "id": "the-red-rebellion",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: The Red Rebellion is a book item found in United Cities. This item can be found in many empire vendors as well as in the inventory of Lord Shiro. Places which might stock this item: The Great Library residential buildings malnourished mechanical shops Traders Guild HQ in Trader’s Edge malnourished Traders Guild HQ Fort Mirage",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/the-red-rebellion.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "321fb07b78185b7de36db9f0bd581407934637d75ca08e47ed4b94237b672fb2"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "the-united-cities-a-united-power",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: The United Cities, A United Power is a book item found in United Cities. This item can be found in many empire vendors. Places which might stock this item: The Great Library residential buildings malnourished mechanical shops Traders Guild HQ in Trader’s Edge malnourished Traders Guild HQ Fort Mirage",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/the-united-cities-a-united-power.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "12b022a9847ce8f9eec55d4846ffa86c9556f3a0f195a85e094cf3f22f7faef3"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "unknown-old-book",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Unknown Old Book is a book item. This item is only found in The Great Library in Black Scratch. It has the same appearance as the Damaged Book, making it a prime candidate to be thrown away by careless players.",
+      "organization": "Reviewed 0 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/unknown-old-book.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "dc0e6c4b3b7a5027a2854486c550e312e833bb46b273cb0f2e8666c08d1370e1"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    },
+    {
+      "id": "way-of-the-warrior-the-book-of-kral",
+      "existence": "Permanent ID, address, pinned checksum, categories and one lore/books/ editable home checked.",
+      "content": "Narrative and qualifications reviewed: Way Of The Warrior: The Book Of Kral is a book item related to the Shek Kingdom. This item is ‘unique’ to Shek HQ in Admag, as well as a few Shek HQ overrides. However, it can also be found without the ‘unique’ label in a couple locations. Places which might stock this item: The Great Library Shek residential Shek storage Another book on Kral is called “Kral’s Last Stand”. Trivia The name Kral translates to “King” in Turkish and various West Slavic languages. Representing his unification of the Shek tribes, and his status as the first King of the Shek Kingdom.",
+      "organization": "Reviewed 1 headings and 0 tables. Existing order and bookmarks retained; source qualifications, numerical fields and gameplay interpretations remain distinct. Missing context remains in the gap register.",
+      "sourceEvidence": {
+        "file": "src/content/wiki/way-of-the-warrior-the-book-of-kral.md",
+        "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+        "sha256": "1d464fc9c71edcf78587b1c70ee4619ef6046858d6644bc4ee1721d9a36301e1"
+      },
+      "questions": [
+        "claim:lore-availability",
+        "claim:lore-item-properties",
+        "claim:lore-narrator-reliability"
+      ]
+    }
+  ],
+  "editorialChanges": [
+    {
+      "id": "recorded-item-text",
+      "change": "Relocate literal captions once into the reading column, retaining paragraph breaks, signatures and compact icon/facts. Four existing Books pages keep their bodies and homes.",
+      "evidence": "conversion/lore/reused-presentation.json"
+    },
+    {
+      "id": "original-summary-credit",
+      "change": "Retain Prd authorship, CC BY-SA 4.0, original revision and transcription link for Ludin’s Reports; it remains an original summary.",
+      "evidence": "src/components/ImportedHistory.astro"
+    },
+    {
+      "id": "turkish-language",
+      "change": "Mark translated article content as Turkish; preserve original words, bookmarks and inherited citation defects. Site controls stay English.",
+      "evidence": "src/pages/[...article].astro"
+    }
+  ]
+}

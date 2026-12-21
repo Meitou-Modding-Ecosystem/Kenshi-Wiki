@@ -1,0 +1,301 @@
+[
+  [
+    "gameplay-training-formulas",
+    null,
+    "XP|experience|train|formula",
+    "Training rates, thresholds and formulas are imported claims; some formula passages contain broken TeX and duplicate visual text.",
+    "Compare precise versioned experiments and record inputs before changing formulas. Preserve imported wording meanwhile.",
+    "A readable formula is not evidence of correct game behavior."
+  ],
+  [
+    "gameplay-racial-modifiers",
+    null,
+    "multiplier|racial|Soldierbot",
+    "Blank racial multiplier cells and narrative exceptions must remain distinct from verified defaults.",
+    "Trace versioned records and observed experience gains; assess missing race links separately.",
+    "Blank values do not establish 1x, and Soldierbot martial-arts qualifications remain."
+  ],
+  [
+    "gameplay-movement-units",
+    null,
+    "mph|metre|meter|speed|encumbrance",
+    "Movement, combat speed and encumbrance conversions require units, conditions and version evidence.",
+    "Verify per-unit quantities, age/race/equipment inputs and rounding independently.",
+    "Imported values and formulas have not been re-tested."
+  ],
+  [
+    "gameplay-damage-healing",
+    null,
+    "heal|wound|bleed|damage|hunger",
+    "Damage, healing, knockout and hunger claims contain conditional thresholds and potential conflicts.",
+    "Test exact injury, hunger and treatment conditions; compare profile tables with prose.",
+    "Preserve source caveats; no automatic gameplay correction."
+  ],
+  [
+    "gameplay-jobs-version",
+    [
+      "jobs"
+    ],
+    "Medic|Robotics|1.0.68|priority|slave",
+    "Jobs includes narrow Kenshi 1.0.68 evidence for Skeleton self-repair; broader priority and persistence claims need separate validation.",
+    "Retain teppuM evidence and contributor links, test other job types and outpost distances independently.",
+    "The cited case does not verify every job-priority or reload rule."
+  ],
+  [
+    "gameplay-shopping-budgets",
+    [
+      "npc-shopping-behavior"
+    ],
+    "Money|Wages|purchase|buy|budget",
+    "Shopping budget, daily wages and purchase behavior require timing and transaction conditions.",
+    "Validate relative budgets, replenishment and shopping restrictions on a pinned version.",
+    "Imported currency columns are not verified actual spending."
+  ],
+  [
+    "gameplay-farming-calculation",
+    [
+      "wheatstraw-60-or-cactus-100"
+    ],
+    "formula|minute|second|harvest|growth|60%|100%",
+    "Food-production comparison is a WIP calculation with damaged formula passages and qualified harvest timings.",
+    "Reproduce crop fertility, workers, growth/harvest time and nutrition assumptions before correcting expressions.",
+    "Tables and formula text may be inconsistent; preserve both until investigated."
+  ],
+  [
+    "gameplay-save-import",
+    null,
+    "reload|save|import|reset",
+    "Save/import/reset behavior and strategy claims retain their original qualifications.",
+    "Separate observed save reload behavior from imports, engine bugs and modded behavior in versioned tests.",
+    "No runtime validation performed during conversion."
+  ],
+  [
+    "gameplay-ui-missing-media",
+    [
+      "controls",
+      "guide-to-ui-and-controls",
+      "character-customization",
+      "main-menu",
+      "options-menu",
+      "prospecting",
+      "town-size-vs-map-icon-town-level-icons",
+      "loading-screen"
+    ],
+    "icon|screen|menu|camera|map|image|portrait",
+    "UI illustrations and map-icon cells are missing or unassessed independently of verified item icons.",
+    "Compare original source revisions and recover permitted images with provenance and useful alternatives.",
+    "Item icon checksums do not establish UI screenshot or map-marker coverage."
+  ],
+  [
+    "gameplay-hunger-conflict",
+    [
+      "guide-to-health"
+    ],
+    "faint|hunger|starv",
+    "Hunger guidance gives potentially conflicting fainting thresholds and healing claims.",
+    "Verify precise thresholds and bed/bandaging behavior without removing the imported distinctions prematurely.",
+    "Narrative statements are retained, not selected as a corrected truth."
+  ],
+  [
+    "gameplay-relation-thresholds",
+    [
+      "guide-to-faction-relations",
+      "hostile-factions",
+      "pacifiers",
+      "town-overrides"
+    ],
+    "relation|bounty|imprison|dead|kill|pacif|Cats|override",
+    "Reused faction/override guides retain conditional relationships, costs and world-state claims needing versioned validation.",
+    "Check faction-specific gates, prisoner status and override priorities against recorded game observations.",
+    "Conversion and availability restoration do not verify thresholds or world-state mechanics."
+  ],
+  [
+    "gameplay-incomplete-recoil",
+    [
+      "martial-arts"
+    ],
+    "Cut =|Stun =",
+    "The blocked-opponent recoil formula leaves Cut and Stun values blank.",
+    "Inspect original revision and obtain versioned formula evidence before completing it.",
+    "Blank expressions are incomplete content, not zero damage."
+  ],
+  [
+    "gameplay-dexterity-example",
+    [
+      "dexterity"
+    ],
+    "55%|Skeleton Arms|1.875",
+    "The imported two-Skeleton-Arm +55% example does not match the stated multiplicative 25% bonuses or later 1.875x example.",
+    "Verify quality, rounding and base bonuses before correcting either expression.",
+    "Arithmetic discrepancy identified; game interpretation remains unverified."
+  ],
+  [
+    "gameplay-wheatstraw-water-example",
+    [
+      "wheatstraw-60-or-cactus-100"
+    ],
+    "21.03|0.25",
+    "The Chewsticks worked water expression uses 0.25 yet totals 21.03; the earlier recipe states one Water.",
+    "Reconcile recipe quantity and example arithmetic using a pinned game version; preserve source values until verified.",
+    "The conversion does not choose which input was intended."
+  ],
+  [
+    "gameplay-bounty-truncated",
+    [
+      "bounty"
+    ],
+    "same Besides|same$",
+    "The opening slavery explanation ends abruptly after same, before the next paragraph.",
+    "Compare the Fandom revision and recover omitted text with attribution if available.",
+    "Do not infer which owner or faction the missing clause described."
+  ],
+  [
+    "gameplay-shopping-inactive-fields",
+    [
+      "npc-shopping-behavior"
+    ],
+    "no effect|bugged|wages",
+    "Shopping tables expose money and wages fields which the article says are ineffective or only granted once.",
+    "Keep caveat with comparison and validate the wage bug on a pinned version.",
+    "Sorting values does not imply they govern current spending."
+  ],
+  [
+    "gameplay-town-override-property",
+    [
+      "town-overrides",
+      "guide-to-faction-relations",
+      "player-owned-buildings-in-town"
+    ],
+    "owned|construct|stored|building",
+    "Town Overrides says owned buildings are retained; two guides say constructed or stored contents disappear after an override.",
+    "Test exact override/building IDs and distinguish ownership, interiors, demolition and imported saves on a pinned game version.",
+    "These statements may describe different overrides; preserve them without promising retention or loss."
+  ],
+  [
+    "gameplay-martial-strength-conflict",
+    [
+      "combat-speed",
+      "strength",
+      "martial-arts"
+    ],
+    "strength requirement|80%|requirement",
+    "Combat Speed says Martial Arts has no strength requirement while Strength/Martial Arts describe an 80% threshold.",
+    "Compare source history and reproduce attack animations, encumbrance and skill/stat ratios.",
+    "No gameplay correction selected."
+  ],
+  [
+    "gameplay-encumbrance-speed-conflict",
+    [
+      "combat-speed",
+      "encumbrance",
+      "guide-to-equipment"
+    ],
+    "50%|72.5|0.235|encumbrance",
+    "Combat-speed guidance gives different onset and rate claims for encumbrance penalties across articles.",
+    "Separate movement, attack and dodge penalties and verify each threshold and formula.",
+    "Imported descriptions may refer to different speed measures."
+  ],
+  [
+    "gameplay-duststorm-perception",
+    [
+      "perception",
+      "weather-effects"
+    ],
+    "20%|33.5|dust",
+    "Perception and Weather Effects quote different duststorm penalty magnitudes.",
+    "Check each affected stat and environmental/equipment modifiers on a pinned version.",
+    "Preserve both numbers until their scopes are established."
+  ],
+  [
+    "gameplay-recruitability-conflict",
+    [
+      "slavery",
+      "playable-characters"
+    ],
+    "75|Toughness|stat pairs",
+    "Slavery uses Strength, Dexterity and Toughness for its 75-point limit; Playable Characters uses maxima from three different stat pairs.",
+    "Compare DC_IS_RECRUITABLE and dialogue-specific exceptions with exact records and tests.",
+    "Threshold wording is contradictory; do not infer that every recruitment route uses one rule."
+  ],
+  [
+    "gameplay-customization-legacy",
+    [
+      "character-customization"
+    ],
+    "OLD PAGE CONTENT|X main|Xmain|features",
+    "Character Customization retains an unfinished legacy-content block alongside its newer explanation.",
+    "Review the original revision and consolidate only after checking all described controls.",
+    "No legacy material removed during mechanical conversion."
+  ],
+  [
+    "gameplay-main-menu-redundancy",
+    [
+      "main-menu"
+    ],
+    "New Game|Import Research|research",
+    "Main Menu repeats new-game and import instructions in its imported structure.",
+    "Review the duplicated passages against versioned UI and preserve any qualifications during a future consolidation.",
+    "Repeated text remains present; conversion does not imply independent confirmation."
+  ],
+  [
+    "gameplay-environment-media",
+    [
+      "environment"
+    ],
+    "Fertility Maps|Other Maps|EXPAND|map",
+    "Environment has empty map sections and expansion instructions whose intended illustrations are absent.",
+    "Investigate source media and permitted image restoration separately from item-icon checks.",
+    "Missing maps are incomplete content; no maps synthesized from claims."
+  ],
+  [
+    "gameplay-guide-scope",
+    [
+      "glitchmakers-general-guide"
+    ],
+    "mod|vanilla|Guide|bug",
+    "Glitchmakers General Guide mixes vanilla and mod-related observations and ends with incomplete guide structure.",
+    "Retain author scope notes and investigate each observation against its stated mod/version before generalizing.",
+    "Exploit and bug descriptions are not verified vanilla behavior."
+  ],
+  [
+    "gameplay-prospecting-placeholder",
+    [
+      "prospecting"
+    ],
+    "Standardized format|1080|ALT",
+    "Prospecting retains an unfinished base-location placeholder and speculative UI-resolution explanation.",
+    "Check source history and versioned UI before completing the section or endorsing a workaround.",
+    "Imported speculation and workaround claims remain qualified."
+  ],
+  [
+    "gameplay-personality-odds",
+    [
+      "personality",
+      "playable-characters"
+    ],
+    "41%|week|chance|Honorable|Honourable",
+    "Personality-specific recruitment odds, cooldowns and honourable-trait behavior are imported and depend on dialogue paths.",
+    "Trace exact dialogue package/condition records and test each path without treating broad odds as universal.",
+    "The Playable Characters 1.0.68 note has a narrow scope."
+  ],
+  [
+    "gameplay-season-calendar",
+    [
+      "seasons-and-weather"
+    ],
+    "100 days|season|year",
+    "Season durations and the 100-day calendar claim need versioned field and timing evidence.",
+    "Compare duration units and zone season schedules before deriving calendar behavior.",
+    "Preserve source season labels, zone lists and timing claims."
+  ],
+  [
+    "catun-king-gurgler",
+    [
+      "guide-to-building-an-outpost"
+    ],
+    "King Gurgler|Fishmen|Fishman|Crabs",
+    "King Gurgler may affect the takeover population; the source is speculative.",
+    "Compare the outpost guide's Fishman Island spawning claim with Catun/Fishmen and exact world-state records and observations.",
+    "The outpost guide also claims Fishmen cease spawning and Crabs appear; these are separate locations and cannot substantiate the Catun claim."
+  ]
+]

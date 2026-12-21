@@ -1,0 +1,296 @@
+[
+  {
+    "number": 1,
+    "name": "catun-pilot",
+    "folder": "01-catun-pilot",
+    "articles": 3,
+    "pages": 14,
+    "verified": 3,
+    "icons": 0,
+    "links": {
+      "resolved": 3,
+      "introduced": 33,
+      "remaining": 804
+    }
+  },
+  {
+    "number": 2,
+    "name": "bad-teeth",
+    "folder": "02-bad-teeth",
+    "articles": 6,
+    "pages": 20,
+    "verified": 9,
+    "icons": 0,
+    "links": {
+      "resolved": 6,
+      "introduced": 11,
+      "remaining": 809
+    }
+  },
+  {
+    "number": 3,
+    "name": "spawns-loot-and-citations",
+    "folder": "03-spawns-loot-and-citations",
+    "articles": 3,
+    "pages": 23,
+    "verified": 12,
+    "icons": 3,
+    "links": {
+      "resolved": 3,
+      "introduced": 83,
+      "remaining": 889
+    }
+  },
+  {
+    "number": 4,
+    "name": "bark-overrides",
+    "folder": "04-bark-overrides",
+    "articles": 4,
+    "pages": 27,
+    "verified": 16,
+    "icons": 3,
+    "links": {
+      "resolved": 4,
+      "introduced": 16,
+      "remaining": 901
+    }
+  },
+  {
+    "number": 5,
+    "name": "geography-indexes",
+    "folder": "05-geography-indexes",
+    "articles": 3,
+    "pages": 30,
+    "verified": 19,
+    "icons": 3,
+    "links": {
+      "resolved": 3,
+      "introduced": 16,
+      "remaining": 914
+    }
+  },
+  {
+    "number": 6,
+    "name": "settlements-and-sites-1",
+    "folder": "06-settlements-and-sites-1",
+    "articles": 26,
+    "pages": 56,
+    "verified": 45,
+    "icons": 3,
+    "links": {
+      "resolved": 26,
+      "introduced": 145,
+      "remaining": 1033
+    }
+  },
+  {
+    "number": 7,
+    "name": "settlements-and-sites-2",
+    "folder": "07-settlements-and-sites-2",
+    "articles": 27,
+    "pages": 83,
+    "verified": 72,
+    "icons": 3,
+    "links": {
+      "resolved": 27,
+      "introduced": 66,
+      "remaining": 1072
+    }
+  },
+  {
+    "number": 8,
+    "name": "settlements-and-sites-3",
+    "folder": "08-settlements-and-sites-3",
+    "articles": 27,
+    "pages": 110,
+    "verified": 99,
+    "icons": 3,
+    "links": {
+      "resolved": 27,
+      "introduced": 45,
+      "remaining": 1090
+    }
+  },
+  {
+    "number": 9,
+    "name": "settlements-and-sites-4",
+    "folder": "09-settlements-and-sites-4",
+    "articles": 28,
+    "pages": 138,
+    "verified": 127,
+    "icons": 3,
+    "links": {
+      "resolved": 29,
+      "introduced": 53,
+      "remaining": 1114
+    }
+  },
+  {
+    "number": 10,
+    "name": "settlements-and-sites-5",
+    "folder": "10-settlements-and-sites-5",
+    "articles": 27,
+    "pages": 165,
+    "verified": 154,
+    "icons": 3,
+    "links": {
+      "resolved": 27,
+      "introduced": 77,
+      "remaining": 1164
+    }
+  },
+  {
+    "number": 11,
+    "name": "settlements-and-sites-6",
+    "folder": "11-settlements-and-sites-6",
+    "articles": 27,
+    "pages": 192,
+    "verified": 181,
+    "icons": 3,
+    "links": {
+      "resolved": 26,
+      "introduced": 20,
+      "remaining": 1158
+    }
+  },
+  {
+    "number": 12,
+    "name": "settlements-and-sites-7",
+    "folder": "12-settlements-and-sites-7",
+    "articles": 28,
+    "pages": 220,
+    "verified": 209,
+    "icons": 34,
+    "links": {
+      "resolved": 28,
+      "introduced": 41,
+      "remaining": 1171
+    }
+  },
+  {
+    "number": 13,
+    "name": "settlements-and-sites-8",
+    "folder": "13-settlements-and-sites-8",
+    "articles": 25,
+    "pages": 245,
+    "verified": 234,
+    "icons": 34,
+    "links": {
+      "resolved": 25,
+      "introduced": 10,
+      "remaining": 1156
+    }
+  },
+  {
+    "number": 14,
+    "name": "settlements-and-sites-9",
+    "folder": "14-settlements-and-sites-9",
+    "articles": 27,
+    "pages": 272,
+    "verified": 261,
+    "icons": 35,
+    "links": {
+      "resolved": 27,
+      "introduced": 23,
+      "remaining": 1152
+    }
+  },
+  {
+    "number": 15,
+    "name": "settlements-and-sites-10",
+    "folder": "15-settlements-and-sites-10",
+    "articles": 15,
+    "pages": 287,
+    "verified": 276,
+    "icons": 35,
+    "links": {
+      "resolved": 15,
+      "introduced": 14,
+      "remaining": 1151
+    }
+  },
+  {
+    "number": 16,
+    "name": "zones-1",
+    "folder": "16-zones-1",
+    "articles": 28,
+    "pages": 315,
+    "verified": 304,
+    "icons": 35,
+    "links": {
+      "resolved": 27,
+      "introduced": 72,
+      "remaining": 1196
+    }
+  },
+  {
+    "number": 17,
+    "name": "zones-2",
+    "folder": "17-zones-2",
+    "articles": 28,
+    "pages": 343,
+    "verified": 332,
+    "icons": 35,
+    "links": {
+      "resolved": 28,
+      "introduced": 20,
+      "remaining": 1188
+    }
+  },
+  {
+    "number": 18,
+    "name": "zones-3",
+    "folder": "18-zones-3",
+    "articles": 15,
+    "pages": 358,
+    "verified": 347,
+    "icons": 35,
+    "links": {
+      "resolved": 15,
+      "introduced": 9,
+      "remaining": 1182
+    }
+  },
+  {
+    "number": 19,
+    "name": "historical-1",
+    "folder": "19-historical-1",
+    "articles": 14,
+    "pages": 372,
+    "verified": 361,
+    "icons": 35,
+    "links": {
+      "resolved": 12,
+      "introduced": 3,
+      "remaining": 1173
+    }
+  },
+  {
+    "number": 20,
+    "name": "camps-and-nests-1",
+    "folder": "20-camps-and-nests-1",
+    "articles": 18,
+    "pages": 390,
+    "verified": 379,
+    "icons": 35,
+    "links": {
+      "resolved": 17,
+      "introduced": 4,
+      "remaining": 1160
+    }
+  },
+  {
+    "number": 21,
+    "name": "reference-1",
+    "folder": "21-reference-1",
+    "articles": 2,
+    "pages": 394,
+    "verified": 381,
+    "icons": 35,
+    "links": {
+      "resolved": 3,
+      "introduced": 15,
+      "remaining": 1172
+    }
+  }
+]

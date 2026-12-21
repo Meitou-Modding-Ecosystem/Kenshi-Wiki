@@ -1,0 +1,87 @@
+[
+  {
+    "name": "lore-pilots",
+    "resolved": [
+      "/category/books",
+      "/category/lore",
+      "/history-of-kenshi",
+      "/letter-from-bad-teeth",
+      "/ludins-reports"
+    ],
+    "introduced": [
+      "/history-of-kenshi/tr",
+      "/letter-of-parting",
+      "/letter-of-the-condemned",
+      "/the-pacifier-guidance-for-a-troublemaker",
+      "/unknown-old-book"
+    ]
+  },
+  {
+    "name": "lore-structures",
+    "resolved": [
+      "/history-of-kenshi/tr",
+      "/lore-books",
+      "/wanted-posters"
+    ],
+    "introduced": [
+      "/letters-to-hash"
+    ]
+  },
+  {
+    "name": "lore-siblings-1",
+    "resolved": [
+      "/a-holy-purpose",
+      "/beautiful-tengu-a-tribute",
+      "/book-of-grace",
+      "/book-of-sacrifice",
+      "/chitrin",
+      "/cross",
+      "/flatskins",
+      "/forbidden-sympathy",
+      "/holy-edict",
+      "/king-shagers-reign",
+      "/krals-last-stand",
+      "/letter-from-a-freedom-fighter",
+      "/letter-of-farewell",
+      "/letter-of-parting",
+      "/letter-of-the-condemned",
+      "/letter-to-a-priest",
+      "/letter-to-darkbrow",
+      "/letter-to-priest-ton",
+      "/lineage-of-phoenixes",
+      "/memo-from-big-grim",
+      "/men-of-dirt",
+      "/mission-graeme-status"
+    ],
+    "introduced": [
+      "/category/manufacturers"
+    ]
+  },
+  {
+    "name": "lore-siblings-2",
+    "resolved": [
+      "/molls-speech",
+      "/money-is-freedom",
+      "/narko",
+      "/noble-circle",
+      "/note-from-blue-eyes",
+      "/okran",
+      "/old-empire",
+      "/priest-tyluigs-note",
+      "/priest-varloos-note",
+      "/puppet",
+      "/shagers-overthrow",
+      "/shek/lore",
+      "/suicide-note",
+      "/the-blessing-of-slavery",
+      "/the-cannibal-plains-de-evolution-of-man",
+      "/the-holy-crusade",
+      "/the-pacifier-guidance-for-a-troublemaker",
+      "/the-red-rebellion",
+      "/the-united-cities-a-united-power",
+      "/unknown-old-book",
+      "/way-of-the-warrior-the-book-of-kral"
+    ],
+    "introduced": []
+  }
+]

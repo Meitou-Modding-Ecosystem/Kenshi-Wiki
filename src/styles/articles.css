@@ -1,0 +1,375 @@
+/* Shared article frame and the four selected navigation glyphs. */
+.ui-glyph, .meitou-icon { flex: none; vertical-align: -.15em }
+.ui-glyph { margin-inline-end: .32em }
+.meitou-icon { margin-inline-end: 5px; object-fit: contain }
+:root[data-theme=light] .glyph-moon, :root[data-theme=dark] .glyph-sun { display: none }
+.context-row { position: relative }
+.category-bookmark { position: absolute; inset-block-start: 0; inset-inline-start: 0; width: 1px; height: 1px; pointer-events: none }
+.context-cats { display: flex; align-self: stretch; align-items: center; gap: 2px; padding: 0 5px; border-right: 1px solid var(--edge) }
+.context-cats a { padding: 5px 6px; text-decoration: none }
+.context-more { display: none }
+.context-more summary { display: flex; align-items: center; justify-content: center; height: var(--bar); padding: 0 9px; color: var(--link); border-right: 1px solid var(--edge); box-shadow: inset 0 -2px var(--brass) }
+.page-outline { margin: 17px 0 }
+.page-outline > details > summary { padding: 2px 0 5px; font-weight: 700; font-size: 11px; color: var(--quiet); letter-spacing: .05em; text-transform: uppercase; border-bottom: 1px solid var(--edge) }
+.page-outline ul { list-style: none; margin: 4px 0 0; padding: 0 }
+.page-outline li { margin: 0; border-bottom: 1px solid var(--soft) }
+.page-outline a, .sub-outline summary { display: block; padding: 4px 4px; color: var(--link); text-decoration: none; overflow-wrap: anywhere; font-size: 13px }
+.page-outline a:hover, .page-outline a:focus-visible { text-decoration: underline }
+.sub-outline summary { display: list-item; padding: 0 4px 4px 9px; color: var(--quiet); font-size: 11px }
+.sub-outline ul { border-left: 1px solid var(--edge); margin: 0 0 4px 9px; padding-left: 4px }
+.sub-outline li { border: 0 }
+.article-reading { scroll-behavior: auto }
+.article-sheet { min-width: 0; margin: 0; font-size: 16px; line-height: 1.55; overflow-wrap: break-word }
+.article-head h1 { margin: 0 0 14px; padding-bottom: 6px; border-bottom: 1px solid var(--edge); font: 600 clamp(28px,2.5vw,37px)/1.16 "STIX Two Text",Cambria,Georgia,serif; letter-spacing: -.025em }
+.article-sheet h2, .article-sheet h3 { color: var(--text); line-height: 1.25 }
+.article-sheet h2 { margin: 26px 0 9px; padding-bottom: 5px; border-bottom: 1px solid var(--edge); font-size: 22px; font-weight: 650 }
+.article-sheet h3 { margin: 20px 0 7px; font-size: 18px }
+.article-sheet :is(h1,h2,h3):focus-visible { outline: 2px solid var(--focus); outline-offset: 2px }
+.article-sheet [id] { scroll-margin-top: 12px }
+.bookmark { display: block; height: 0 }
+.article-sheet p { max-width: 79ch; margin: 0 0 11px }
+.article-sheet .lede { max-width: 74ch; font-size: 1.08em }
+.article-sheet a { text-decoration-thickness: 1px }
+.article-sheet a:hover { color: var(--heading-link) }
+.factbox { background: var(--cell); border: 1px solid var(--edge); padding: 10px 13px }
+.factbox h2 { margin: 0 0 5px; padding-bottom: 5px; color: var(--heading-link); font-size: 16px }
+.factbox dl { display: grid; grid-template-columns: auto minmax(0,1fr); gap: 3px 14px; margin: 0; font-size: 14px }
+.article-sheet dt { color: var(--quiet); font-weight: 600 }
+.article-sheet dd { margin: 0 }
+.article-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 14px; font-size: 14px }
+.article-actions { margin: 9px 0 12px }
+.facility-list { display: grid; gap: 3px 24px; grid-template-columns: repeat(3,minmax(0,1fr)); max-width: 78ch; margin: 8px 0 15px; padding-left: 21px }
+.facility-list li::marker, .article-sheet ol li::marker { color: var(--heading-link) }
+.article-sheet table { border-collapse: collapse; width: min(100%,72ch); font-size: 15px; line-height: 1.35; margin: 6px 0 12px; font-variant-numeric: tabular-nums }
+.article-sheet caption { text-align: left; font-size: 13px; font-weight: 600; color: var(--quiet); padding: 0 0 5px }
+.article-sheet th, .article-sheet td { padding: 5px 9px; border: 1px solid var(--edge); text-align: left }
+.article-sheet thead { background: var(--chrome) }
+.article-sheet tbody th { font-weight: 500 }
+.article-sheet tbody tr:nth-child(even) { background: var(--cell) }
+.sale-list :is(th,td):nth-child(n+3), .records :is(th,td):nth-child(n+2) { text-align: right }
+.override-facts { display: flex; flex-wrap: wrap; margin: 8px 0 12px; gap: 8px 28px; font-size: 15px }
+.record-identifiers { display: grid; grid-template-columns: max-content minmax(0,1fr); gap: 3px 14px; margin: 8px 0 12px }
+.tested-versions { display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 9px; margin-bottom: 12px; color: var(--quiet); font-size: 14px }
+.tested-versions > span:first-child { font-weight: 650 }
+.article-sheet ol { max-width: 79ch; padding-left: 26px; margin: 6px 0 13px }
+.article-sheet ol li { margin-bottom: 7px; padding-inline-start: 2px }
+.article-sheet code { font: .87em/1.48 "Cascadia Mono",Consolas,monospace; overflow-wrap: anywhere }
+.article-sheet :not(pre) > code { background: var(--cell); padding: 0 3px; border: 1px solid var(--soft); border-radius: 2px }
+.article-sheet pre { max-width: min(100%,79ch); white-space: pre-wrap; overflow-wrap: anywhere; border: 1px solid var(--edge); border-inline-start: 3px solid var(--brass); background: var(--cell); padding: 9px 13px; margin-block: 8px 12px; font-size: 15px; line-height: 1.46; tab-size: 2 }
+.article-sheet pre code { font-size: .94em }
+.source-box, .evidence { border: 1px solid var(--edge); background: var(--cell); padding: 12px 15px; max-width: 82ch }
+.source-box p:last-child, .evidence p:last-child { margin-bottom: 0 }
+.evidence { border-inline-start: 3px solid var(--brass); margin-top: 13px }
+.evidence h3 { margin-top: 0 }
+.article-sheet figure { margin: 12px 0; max-width: 640px }
+.article-sheet figure a { display: block; width: fit-content; max-width: 100% }
+.article-sheet figure img { display: block; max-width: 100%; height: auto; border: 1px solid var(--edge) }
+.article-sheet figcaption { font-size: 14px; margin-top: 5px; color: var(--quiet) }
+.end-categories { display: none }
+.end-categories > span { font-weight: 650; color: var(--quiet) }
+@media (max-width:1150px) { .context-cats { display: none } }
+@media (max-width:760px) {
+  .context-row > .article-context { display: none }
+  .context-more { display: block }
+  .context-more .menu-list { min-width: 205px; max-width: calc(100vw - 110px) }
+  .context-more .menu-list a { white-space: normal }
+  .article-sheet { font-size: 16px; line-height: 1.48 }
+  .article-sheet [id] { scroll-margin-top: calc(2 * var(--bar) + 9px) }
+  .article-head h1 { font-size: 29px; margin-bottom: 10px }
+  .article-sheet h2 { margin-top: 21px; font-size: 21px }
+  .factbox { max-width: 30rem; padding: 8px 12px }
+  .factbox h2 { margin: 0 0 4px; font-size: 16px }
+  .facility-list { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 4px 23px }
+  .page-outline a { min-height: 32px; padding-block: 5px }
+  .sub-outline summary { padding-block: 4px }
+  .article-sheet th, .article-sheet td { padding: 5px 6px }
+  .article-sheet table { font-size: 14px }
+  .article-sheet pre { padding: 8px; font-size: 14px }
+  .record-identifiers { display: block }
+  .record-identifiers dd { margin-bottom: 5px }
+  .tested-versions { align-items: flex-start; flex-direction: column; gap: 2px }
+  .tested-versions span[aria-hidden] { display: none }
+}
+@media print {
+  .top,.rail,.scrim,.skip-to,.article-actions { display: none }
+  .frame,.reading,.article-sheet { display: block; height: auto; overflow: visible; padding: 0 }
+  .foot { margin-top: 14px }
+  .end-categories { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 14px; font-size: 14px; margin: 18px 0 0; padding-block: 9px; border-block: 1px solid var(--edge) }
+  .article-sheet :is(figure,pre,tr) { break-inside: avoid }
+}
+
+.article-sheet h4 { margin: 14px 0 5px; font-size: 1.04em; color: var(--heading-link) }
+.article-sheet :is(h4,h5,h6):focus-visible, .article-sheet .references li:focus-visible, .reference sup:focus-visible {
+  outline: 2px solid var(--focus); outline-offset: 2px;
+}
+.article-sheet.reference .quote { margin: 15px 0 20px; max-width: 76ch; padding: 9px 14px; border-inline-start: 3px solid var(--brass); background: var(--cell) }
+.reference .quote blockquote { margin: 0 }
+.reference .quote figcaption { margin-top: 6px; color: var(--quiet) }
+.imported .historical-notice, .imported .source-qualification, .imported figure.quote {
+  margin: 0 0 12px; max-width: 80ch; padding: 8px 13px;
+  border-inline-start: 3px solid var(--brass); background: var(--cell);
+}
+.imported .historical-notice { font-size: .94em }
+.imported figure.quote blockquote { margin: 0 }
+.imported figure.quote figcaption { color: var(--quiet) }
+.imported .factbox dd { min-width: 0; overflow-wrap: anywhere }
+.imported .article-body ul { padding-inline-start: 1.55em; max-width: 90ch }
+.imported .table-scroll { margin-block: 8px; max-width: 100% }
+.imported .table-scroll table { width: max-content; min-width: min(100%, 28em); max-width: 80ch }
+.imported .table-scroll th { font-weight: 650 }
+.imported .item-icon { width: 32px; height: 32px; object-fit: contain; vertical-align: middle }
+.imported .references { max-width: 90ch; overflow-wrap: anywhere }
+.imported .import-history { margin-top: 20px }
+.imported .end-categories:has(span:only-child:empty) { display: none }
+@media print {
+  .imported .table-scroll table { width: 100%; max-width: 100%; min-width: 0 }
+}
+.reference .references { max-width: 91ch }
+.reference .references li { overflow-wrap: anywhere; margin-block-end: 4px }
+.reference :is(sup, .references li):target { background: var(--hover) }
+.article-sheet .loading-tip {
+  min-height: 50px;
+  align-content: center;
+  margin-block: 10px;
+  padding: 8px 13px 8px 72px;
+  border: 1px solid var(--edge);
+  border-inline-start: 3px solid var(--brass);
+  background: var(--cell) url("/icons/talk.png") 12px center / 48px 32px no-repeat;
+}
+.reference .collapsible { max-width: 83ch; margin: 9px 0 }
+.reference :is(.collapsible,.comparison) > summary { width: fit-content; cursor: pointer; color: var(--link); padding-block: 4px }
+.portal ul { list-style: none; padding: 0; max-width: 74ch }
+.portal li { padding-block: 6px; border-bottom: 1px solid var(--soft) }
+.portal li > a { font-weight: 650 }
+.portal li p { margin: 1px 0 0 }
+.comparison { min-width: 0 }
+.table-scroll { width: 100%; max-width: 88rem; overflow-x: auto; overscroll-behavior-x: contain }
+.table-scroll:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px }
+.article-sheet table.equipment-comparison { width: 100%; min-width: 61rem; margin: 1px 0 4px; font-variant-numeric: tabular-nums }
+.equipment-comparison thead th { vertical-align: bottom }
+.equipment-comparison :is(th,td):not(:first-child) { text-align: right }
+.equipment-comparison thead th:first-child { min-width: 11rem }
+.equipment-comparison img { width: 32px; height: 32px; object-fit: contain; vertical-align: middle; margin-right: 3px }
+.equipment-comparison button, .gameplay-comparison button {
+  border: 0; padding: 2px; font: inherit; color: inherit; background: transparent; cursor: pointer; text-align: inherit;
+}
+.equipment-comparison button:focus-visible, .gameplay-comparison button:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px }
+.sort-mark::after { content: '\2195'; color: var(--quiet); margin-inline-start: 2px; font-size: .82em }
+[aria-sort=ascending] .sort-mark::after { content: '\2191'; color: var(--link) }
+[aria-sort=descending] .sort-mark::after { content: '\2193'; color: var(--link) }
+@media (max-width: 760px) {
+  .table-scroll { container-type: inline-size }
+  .article-sheet table.equipment-comparison {
+    --name-width: clamp(6.75rem, 36cqi, 9.5rem);
+    --visible-stats: 3;
+    --stat-width: calc((100cqi - var(--name-width)) / var(--visible-stats));
+    table-layout: fixed; min-width: 0; width: calc(var(--name-width) + 11 * var(--stat-width));
+    border-spacing: 0; border-collapse: separate;
+  }
+  @container (max-width: 20rem) { .article-sheet table.equipment-comparison { --visible-stats: 2 } }
+  @container (min-width: 30rem) { .article-sheet table.equipment-comparison { --visible-stats: 5 } }
+  @container (min-width: 40rem) { .article-sheet table.equipment-comparison { --visible-stats: 7 } }
+  .equipment-comparison tr > * { border-width: 0 1px 1px 0; overflow-wrap: anywhere }
+  .equipment-comparison thead th { border-block-start-width: 1px }
+  .equipment-comparison thead th:first-child { min-width: 0 }
+  .equipment-comparison tr > :first-child {
+    position: sticky; inset-inline-start: 0; width: var(--name-width); min-width: 0; max-width: none; border-inline-start-width: 1px;
+    background: var(--page); box-shadow: 1px 0 0 var(--edge);
+  }
+  .equipment-comparison thead tr > :first-child { background: var(--chrome) }
+  .equipment-comparison tbody tr:nth-child(even) > :first-child { background: var(--cell) }
+  .equipment-comparison img { width: 23px; height: 23px }
+}
+@media print {
+  .table-scroll { overflow: visible; max-width: 100% }
+  .article-sheet table.equipment-comparison { min-width: 0; table-layout: fixed; font-size: 8pt }
+  .equipment-comparison :is(td,th) { padding: 2pt }
+  .equipment-comparison .sort-mark, .equipment-comparison img { display: none }
+}
+
+.article-sheet :is(h5,h6) { margin:12px 0 5px; font-size:1em; color:var(--heading-link) }
+.imported .collapsible { max-width:83ch; margin:9px 0 }
+.imported .collapsible > summary { width:fit-content; cursor:pointer; color:var(--link); padding-block:4px }
+.faction-prose { margin-block:8px 12px }
+.faction-prose :is(dt,dd) { margin-block:4px }
+.faction .faction-locations { columns:2; margin-block:9px; padding-left:22px }
+.faction-locations li { break-inside:avoid }
+.faction .relations-table { min-width:0; width:100% }
+.faction .references { max-width:90ch }
+.faction .references li { overflow-wrap:anywhere; margin-bottom:4px }
+.faction :is(sup,.references li):target { background:var(--hover) }
+@media(max-width:760px) { .faction .faction-locations { columns:1 } }
+
+.race .imported-item-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr)); gap:10px; max-width:65rem }
+.race .imported-item-grid .table-scroll { margin:0 }
+.race .imported-item-grid table { min-width:0; width:100%; max-width:none; font-size:.9em }
+.race .imported-property-table caption { padding:5px 8px; font-weight:650; text-align:left; background:var(--cell); border:1px solid var(--edge); border-bottom:0 }
+.race .race-index { display:flex; flex-wrap:wrap; gap:0 28px; max-width:90ch }
+.race .race-index > ul { margin-block:6px; min-width:12rem }
+.race .table-scroll:has(.race-comparison) { max-width:100% }
+.race .table-scroll .race-comparison { min-width:64rem; max-width:none; width:100%; font-variant-numeric:tabular-nums }
+.race-comparison thead th { text-align:center }
+.race-comparison tbody th[scope=rowgroup] { text-align:left; color:var(--heading-link); background:var(--cell) }
+.race-comparison tbody th[scope=row] { min-width:10rem }
+.race .references li { margin-bottom:4px }
+.race :is(sup,.references li):target { background:var(--hover) }
+@media print { .race .table-scroll .race-comparison { min-width:0; width:100%; font-size:7pt } }
+
+.race .table-scroll { scroll-margin-top:calc(2 * var(--bar) + 12px) }
+
+/* Animal profiles: the original values and age qualifications stay together. */
+.animal .creature-stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr)); gap:14px; max-width:58rem; clear:both }
+.animal .creature-stats > * { min-width:0 }
+.animal .creature-stats table, .animal .creature-drops table { width:100%; min-width:0; margin-top:0 }
+.animal .creature-drops { max-width:42rem }
+.animal .creature-table caption { padding:6px 9px; border:1px solid var(--edge); border-bottom:0; background:var(--cell); font-size:1em }
+.animal .creature-table-note { font-size:.9em; color:var(--quiet); max-width:88ch }
+.animal .table-scroll { scroll-margin-top:calc(2 * var(--bar) + 12px) }
+.animal .fauna-comparison { width:100%; min-width:48rem; max-width:none }
+.animal .fauna-comparison th:first-child { min-width:9rem }
+.animal .fauna-comparison img { width:48px; height:48px; object-fit:contain }
+.animal .fauna-comparison td:last-child { min-width:20rem }
+.animal .historical-notice { max-width:88ch }
+@media print { .animal .fauna-comparison { min-width:0; font-size:8pt } .animal .fauna-comparison td:last-child { min-width:0 } }
+
+.animal .animal-care-note { max-width:80ch; margin-block:12px; border-inline-start:3px solid var(--brass) }
+.animal .animal-care-note table.animal-note { min-width:0; width:100%; max-width:100%; margin:0 }
+.animal .animal-care-note td { white-space:normal; overflow-wrap:anywhere }
+
+/* Character panels retain source groups and qualifications. */
+.character-stat-group { max-width:65rem; clear:both; margin-block:14px }
+.character-stat-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr)); gap:10px }
+.character-stat-grid > * { min-width:0 }
+.character .character-stat-grid .table-scroll { margin:0 }
+.character .character-stat-grid table { width:100%; min-width:0; max-width:none; font-size:.94em }
+.character .character-stat-grid th:first-child { width:70% }
+.character .character-stat-grid td { text-align:right; white-space:nowrap }
+.character .character-stat-label { padding:5px 9px; margin:0 0 8px; border:0; border-bottom:2px solid var(--brass); font-weight:650 }
+.character .character-statistics-warning { max-width:85ch }
+.character .recruit-comparison { min-width:60rem; width:100%; max-width:none }
+.character .recruit-comparison th:first-child { min-width:9rem }
+.character .recruit-comparison th:last-child, .character .recruit-comparison td:last-child { min-width:22rem }
+.character .creature-stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr)); gap:12px; max-width:58rem }
+.character .creature-stats > * { min-width:0 }
+.character .creature-stats table { min-width:0; width:100%; max-width:none }
+.character .table-scroll { scroll-margin-top:calc(2 * var(--bar) + 12px) }
+@media(max-width:600px) { .character-stat-grid { grid-template-columns:1fr } }
+@media print { .character .recruit-comparison { min-width:0; font-size:8pt } }
+
+/* Item images and quality panels retain the imported values and captions. */
+.factbox .fact-image { display:block; width:128px; height:128px; max-width:100%; object-fit:contain; margin:10px auto }
+.factbox p.fact-caption { white-space:pre-line; margin:8px 12px 12px; font-size:13px; line-height:1.45; color:var(--quiet) }
+.item-grade-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr)); gap:12px; margin-block:12px; max-width:100% }
+.item-grade-grid > * { min-width:0 }
+.item .item-grade-grid .table-scroll { margin:0 }
+.item .item-grade-table { width:100%; min-width:0; max-width:none; margin:0 }
+.item-grade-table tbody tr:nth-child(-n+2) { background:var(--chrome); font-weight:650 }
+.item .item-comparison { min-width:58rem; width:100%; max-width:none }
+.item .crafting-table { max-width:100%; width:auto }
+.item .table-scroll { scroll-margin-top:calc(2 * var(--bar) + 12px) }
+.item .item-source-warning { max-width:80ch }
+@media(max-width:600px){ .item-grade-grid { grid-template-columns:1fr } }
+@media print { .item .item-comparison { min-width:0; font-size:8pt } .factbox .fact-image { width:64px; height:64px } }
+
+/* Keep item text and its first sections beside long facts panels. */
+@media(min-width:761px){
+ :is(.item,.building,.technology,.shop,.event,.lore).with-facts > article{display:grid;grid-template-columns:minmax(0,1fr) clamp(255px,19vw,302px);gap:0 18px;align-items:start}
+ :is(.item,.building,.technology,.shop,.event,.lore).with-facts .opening{display:contents}
+ :is(.item,.building,.technology,.shop,.event,.lore).with-facts .article-head{grid-column:1;grid-row:1}
+ :is(.item,.building,.technology,.shop,.event,.lore).with-facts .opening-copy{grid-column:1;grid-row:2}
+ :is(.item,.building,.technology,.shop,.event,.lore).with-facts :is(.factbox,.building-facts,.building-facts-stack){grid-column:2;grid-row:1 / 4}
+ :is(.item,.building,.technology,.shop,.event,.lore).with-facts .article-body{grid-column:1;grid-row:3;min-width:0}
+ :is(.item,.building,.technology,.shop,.event,.lore).with-facts > article > :not(.opening):not(.article-body){grid-column:1 / -1}
+}
+
+/* Building summaries retain their source data; their wrappers are independently authored. */
+.building-facts {min-width:0;margin:0;background:var(--cell)}
+.building .building-property {width:100%;max-width:29rem;min-width:0;margin:0 0 12px;font-size:14px}
+.building .building-property caption {text-align:center;padding:6px 9px;background:var(--heading-link);color:var(--page);font-size:17px}
+.building .building-property tbody th {font-weight:600;color:var(--quiet)}
+.building .building-property tfoot {font-size:13px;line-height:1.45}
+.building .table-scroll .building-property {width:100%;min-width:0;max-width:29rem}
+.building .building-comparison {min-width:53rem;max-width:none;width:100%}
+.building .building-products {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:7px 15px;margin:0;padding-left:20px;max-width:none}
+.building .building-products li {min-width:0;break-inside:avoid}
+.building .building-products img {vertical-align:middle}
+.building .table-scroll {scroll-margin-top:calc(2 * var(--bar) + 12px)}
+.building .building-power-note {border:1px solid var(--edge);padding:10px;max-width:80ch}
+@media(max-width:760px){.building-facts {margin:11px 0 16px}.building .building-products {grid-template-columns:1fr}}
+@media print {.building .building-comparison {min-width:0;font-size:8pt}.building-facts {max-width:29rem}}
+
+.building-facts-stack {min-width:0}
+.building-facts-stack .factbox {margin:0 0 12px}
+
+/* Research retains source order and separate unlock lists. */
+.factbox dd ul{padding-left:1.2em;margin:4px 0}
+.technology .historical-notice table{width:100%;min-width:0;max-width:100%;margin:0}
+.technology .historical-notice{max-width:80ch}
+.technology .article-body>h3{font-size:1rem;margin-block:14px 4px}
+.technology .article-body>h3+p{margin-top:4px}
+.technology .research-properties{min-width:0;width:100%;max-width:48rem}
+.technology .research-properties th[scope=row]{text-align:left;width:11rem}
+.technology .research-properties .research-band{background:var(--cell);font-weight:650}
+.crafting .article-body,.crafting .lead-text{max-width:90ch}
+
+.technology figure.quote figcaption a{display:inline}
+.technology .table-scroll .research-properties{width:100%;min-width:0;max-width:48rem}
+.technology .research-properties :is(th,td){white-space:normal;overflow-wrap:anywhere}
+
+.shop figure.quote figcaption a{display:inline}
+.shop .shop-record-id{font:12px/1.5 ui-monospace,monospace;color:var(--quiet);overflow-wrap:anywhere}
+.shop .table-scroll .shop-stock{min-width:34rem;width:100%;max-width:none}
+.shop .shop-stock :is(th,td){white-space:normal}
+.shop .shop-stock th[scope=row]{font-weight:400;text-align:left}
+.shop .shop-stock th[scope=colgroup]{text-align:left}
+.shop .shop-stock tbody tr:has(th[scope=col]){border-top:2px solid var(--edge)}
+.shop details{min-width:0}
+
+.shop .table-scroll{scroll-margin-top:calc(2 * var(--bar) + 12px)}
+@media print{.shop .table-scroll .shop-stock{min-width:0;font-size:9pt}}
+
+/* Recognized imported skill summaries: retain source wording in labeled fields. */
+.skill-summary{border:1px solid var(--edge);background:var(--cell);margin:1rem 0;max-width:70rem;display:grid;grid-template-columns:minmax(14rem,1fr) minmax(0,2fr)}
+.skill-summary dl{margin:0;padding:.8rem;border-right:1px solid var(--edge)}
+.skill-summary dt{font-weight:700}.skill-summary dd{margin:0 0 .8rem}.skill-description{padding:.8rem}.skill-group{grid-column:1/-1;border-top:1px solid var(--edge);padding:.5rem .8rem}
+.skill-summary p:first-child{margin-top:0}.skill-summary p:last-child{margin-bottom:0}
+.gameplay-wide{min-width:48rem}.gameplay-comparison th[scope=row]{text-align:left;font-weight:500}.gameplay-comparison thead th{vertical-align:bottom}
+.imported-formula{overflow-wrap:anywhere;word-break:normal;min-width:0;max-width:100%}.imported-formula *{overflow-wrap:anywhere;white-space:normal}
+@media(max-width:700px){.skill-summary{display:block}.skill-summary dl{border-right:0;border-bottom:1px solid var(--edge)}}
+
+.portal-indexes{display:flex;flex-wrap:wrap;gap:.5rem 1rem;margin:1rem 0}
+
+/* Event stock rows are fixed; their final rarity column remains reachable on phones. */
+.event .table-scroll .shop-stock{min-width:34rem;width:100%;max-width:none}
+.event .shop-stock :is(th,td){white-space:normal}
+.event .shop-stock th[scope=row]{font-weight:400}
+.event .shop-stock tbody tr:has(th[scope=col]){border-top:2px solid var(--edge)}
+@media print{.event .table-scroll .shop-stock{min-width:0;font-size:9pt}}
+
+/* Recorded book passages remain literal source text, separate from compact item properties. */
+.article-sheet .recorded-item-text {max-width:79ch;min-width:0;margin:10px 0 18px;padding:12px 16px;border:1px solid var(--edge);border-inline-start:3px solid var(--brass);background:var(--cell)}
+.recorded-item-text figcaption {margin:0 0 8px;font-weight:650;color:var(--ink)}
+.recorded-item-content {margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+.lore figure.quote figcaption a {display:inline}
+.lore .table-scroll table {min-width:0;width:auto;max-width:79ch}
+.lore .table-scroll caption {text-align:center}
+@media(min-width:761px){
+ .article-sheet.with-recorded-text.with-facts > article > .recorded-item-text {grid-column:1;grid-row:3}
+ .with-recorded-text.with-facts .article-body {grid-column:1;grid-row:4}
+ .with-recorded-text.with-facts .factbox {grid-row:1 / 5}
+}
+
+/* Modding examples retain their literal lines and scroll within the reading pane. */
+.modding pre { overflow-x:auto; white-space:pre; overflow-wrap:normal }
+.modding pre code { white-space:inherit; overflow-wrap:normal }
+.modding pre:focus-visible { outline:2px solid var(--brass); outline-offset:2px }
+
+/* Legacy item descriptions read as prose; their empty illustration cells remain recorded. */
+.item .table-scroll .item-description-table { min-width:0; width:100%; max-width:48rem }
+.item-description-table :is(td,th) { white-space:normal; overflow-wrap:anywhere }
+/* Versioned hook tables need room for names as well as contract qualifications. */
+[data-article-id="modding/meitou/code-mod-hooks"] .table-scroll table { width:100%; min-width:56rem; max-width:none; table-layout:fixed }
+[data-article-id="modding/meitou/code-mod-hooks"] .table-scroll :is(th,td):first-child { width:24% }
+[data-article-id="modding/meitou/code-mod-hooks"] .table-scroll :is(th,td):nth-child(2),
+[data-article-id="modding/meitou/code-mod-hooks"] .table-scroll :is(th,td):nth-child(3) { width:38% }
+@media print { [data-article-id="modding/meitou/code-mod-hooks"] .table-scroll table { min-width:0; font-size:9pt } }

@@ -1,0 +1,151 @@
+[
+  {
+    "name": "gameplay-pilots",
+    "resolved": [
+      "/category/combat",
+      "/category/guides",
+      "/category/statistics",
+      "/category/world-data",
+      "/controls",
+      "/gameplay",
+      "/jobs",
+      "/skills",
+      "/statistics",
+      "/strength"
+    ],
+    "introduced": [
+      "/cooking-skill",
+      "/custom-character-model-and-rigging-to-kenshi-armature",
+      "/damage/limb-data",
+      "/fcs-new-abilities-on-version-1.0.65-onwards",
+      "/free-camera-mode",
+      "/getting-started",
+      "/glitchmakers-general-guide",
+      "/global-game-settings",
+      "/loading-screen",
+      "/money-making-strategies-crafting-guide",
+      "/shopkeepers-backpack",
+      "/town-size-vs-map-icon-town-level-icons"
+    ]
+  },
+  {
+    "name": "technical-structures",
+    "resolved": [
+      "/damage",
+      "/damage/limb-data",
+      "/science",
+      "/stun-damage"
+    ],
+    "introduced": []
+  },
+  {
+    "name": "player-walkthroughs",
+    "resolved": [
+      "/getting-started",
+      "/guide-to-health",
+      "/guide-to-training-statistics",
+      "/guides"
+    ],
+    "introduced": []
+  },
+  {
+    "name": "complex-comparisons",
+    "resolved": [
+      "/game-starts",
+      "/npc-shopping-behavior",
+      "/wheatstraw-60-or-cactus-100"
+    ],
+    "introduced": [
+      "/category/pages-that-use-a-deprecated-format-of-the-math-tags"
+    ]
+  },
+  {
+    "name": "skill-siblings",
+    "resolved": [
+      "/armour-smith",
+      "/assassination",
+      "/athletics",
+      "/cooking",
+      "/cooking-skill",
+      "/crossbow-smith",
+      "/dexterity",
+      "/dodge",
+      "/engineer",
+      "/farming",
+      "/field-medic",
+      "/laboring",
+      "/labouring",
+      "/lockpicking",
+      "/martial-arts",
+      "/melee-attack",
+      "/melee-defence",
+      "/melee-defense",
+      "/perception",
+      "/precision-shooting",
+      "/robotics",
+      "/robotics-skill",
+      "/stealth",
+      "/stronger-opponent-logic",
+      "/swimming",
+      "/thievery",
+      "/toughness",
+      "/weapon-smith",
+      "/weapon-smith-skill"
+    ],
+    "introduced": [
+      "/category/needs-cleanup"
+    ]
+  },
+  {
+    "name": "mechanics-and-guides-1",
+    "resolved": [
+      "/acid-ground",
+      "/artifacts",
+      "/bounty",
+      "/character-customization",
+      "/combat-speed",
+      "/combat-strategies",
+      "/diplomatic-status",
+      "/disguise",
+      "/encumbrance",
+      "/environment",
+      "/faction-uniform",
+      "/free-camera-mode",
+      "/glitchmakers-general-guide",
+      "/guide-to-building-an-outpost",
+      "/guide-to-equipment",
+      "/guide-to-ui-and-controls"
+    ],
+    "introduced": [
+      "/category/updates"
+    ]
+  },
+  {
+    "name": "mechanics-and-guides-2",
+    "resolved": [
+      "/acid-rain",
+      "/industry-buildings",
+      "/loading-screen",
+      "/main-menu",
+      "/money-making-strategies",
+      "/money-making-strategies-crafting-guide",
+      "/options-menu",
+      "/personality",
+      "/playable-characters",
+      "/player-owned-buildings-in-town",
+      "/prospecting",
+      "/random-names-list",
+      "/resistances",
+      "/seasons-and-weather",
+      "/slavery",
+      "/town-size-vs-map-icon-town-level-icons",
+      "/weather-effects"
+    ],
+    "introduced": [
+      "/category/player-base",
+      "/category/player-bases",
+      "/category/player-town",
+      "/category/town"
+    ]
+  }
+]

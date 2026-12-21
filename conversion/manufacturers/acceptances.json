@@ -1,0 +1,58 @@
+[
+  {
+    "number": 1,
+    "name": "manufacturer-pilots",
+    "folder": "01-manufacturer-pilots",
+    "articles": 3,
+    "pages": 2181,
+    "verified": 3,
+    "icons": 0,
+    "links": {
+      "resolved": 7,
+      "introduced": 3,
+      "remaining": 221
+    }
+  },
+  {
+    "number": 2,
+    "name": "historical-structures",
+    "folder": "02-historical-structures",
+    "articles": 3,
+    "pages": 2184,
+    "verified": 6,
+    "icons": 0,
+    "links": {
+      "resolved": 3,
+      "introduced": 0,
+      "remaining": 218
+    }
+  },
+  {
+    "number": 3,
+    "name": "historical-qualifications",
+    "folder": "03-historical-qualifications",
+    "articles": 3,
+    "pages": 2187,
+    "verified": 9,
+    "icons": 1,
+    "links": {
+      "resolved": 3,
+      "introduced": 0,
+      "remaining": 215
+    }
+  },
+  {
+    "number": 4,
+    "name": "remaining-manufacturers-and-history",
+    "folder": "04-remaining-manufacturers-and-history",
+    "articles": 21,
+    "pages": 2208,
+    "verified": 30,
+    "icons": 3,
+    "links": {
+      "resolved": 23,
+      "introduced": 1,
+      "remaining": 193
+    }
+  }
+]

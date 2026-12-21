@@ -1,0 +1,2577 @@
+{
+  "articles": {
+    "bonedog": {
+      "headings": [
+        [
+          "h2",
+          "stats",
+          "Stats"
+        ],
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "damage-calculations",
+          "Damage Calculations"
+        ],
+        [
+          "h2",
+          "spawns",
+          "Spawns"
+        ],
+        [
+          "h3",
+          "regions",
+          "Regions"
+        ],
+        [
+          "h3",
+          "spawn-groups",
+          "Spawn Groups"
+        ],
+        [
+          "h3",
+          "other-locations",
+          "Other Locations"
+        ],
+        [
+          "h2",
+          "trivia",
+          "Trivia"
+        ]
+      ],
+      "ids": [
+        "stats",
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "damage-calculations",
+        "spawns",
+        "regions",
+        "spawn-groups",
+        "other-locations",
+        "trivia"
+      ],
+      "text": "109ea89056a65b0dd4118e6f711053eb3514de63472940281b5b1e43a46209a9",
+      "links": "48ef3f211a1903dde93811d361cadaca70e2734270945f8315c3fcb965256097",
+      "tables": "3cff0e59a3a5f61edbaf8b3f36ae0230f9d02c531c0b0a31afc06946d1a4c951",
+      "facts": "38463b1020cd16822b7f968f2e0cc39b2b6eb733cb252f5320ae10305923650d",
+      "images": [],
+      "emptyGallery": false
+    },
+    "pack-bull": {
+      "headings": [
+        [
+          "h2",
+          "stats",
+          "Stats"
+        ],
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "damage-calculations",
+          "Damage Calculations"
+        ],
+        [
+          "h2",
+          "spawns",
+          "Spawns"
+        ],
+        [
+          "h3",
+          "regions",
+          "Regions"
+        ],
+        [
+          "h3",
+          "spawn-groups",
+          "Spawn Groups"
+        ],
+        [
+          "h3",
+          "other-locations",
+          "Other Locations"
+        ]
+      ],
+      "ids": [
+        "stats",
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "damage-calculations",
+        "spawns",
+        "regions",
+        "spawn-groups",
+        "other-locations"
+      ],
+      "text": "ccb19bd37fe0b99d6b374f22821b99ae7d12c3bcc0b7c45deec5409d80c36111",
+      "links": "46b43620fcd850a7958788ee5f90cce57a53dacc3c6cb195d0b6f47afb8593b1",
+      "tables": "5d0a01937559c1592b055d13aa89b1a4efba352c3608434fc8e43c4b9132fa8d",
+      "facts": "5e9223a1f589b1a788f6795c8a8c1badd973970a344be680ecef411d13069629",
+      "images": [],
+      "emptyGallery": false
+    },
+    "beak-thing": {
+      "headings": [
+        [
+          "h2",
+          "dealing-with-beak-things",
+          "Dealing with Beak Things"
+        ],
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "damage-calculations",
+          "Damage Calculations"
+        ],
+        [
+          "h2",
+          "spawns",
+          "Spawns"
+        ],
+        [
+          "h3",
+          "regions",
+          "Regions"
+        ],
+        [
+          "h3",
+          "spawn-groups",
+          "Spawn Groups"
+        ],
+        [
+          "h3",
+          "other-locations",
+          "Other Locations"
+        ],
+        [
+          "h2",
+          "trivia",
+          "Trivia"
+        ]
+      ],
+      "ids": [
+        "dealing-with-beak-things",
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "damage-calculations",
+        "spawns",
+        "regions",
+        "spawn-groups",
+        "other-locations",
+        "trivia"
+      ],
+      "text": "17f9c33c78b9fb217f8c70916552e424953b6a30ed9ff7e99c6e85601ef0b111",
+      "links": "1cafe0c05cf263ddb75e4f3ca4ef29d7e9f377ac070aa54fd697705455ab9f13",
+      "tables": "5aec7b50108c518048711950066a6bfd927485e1d9d4a3c827a0a88c8352d006",
+      "facts": "6df085feb6fbaf11a38ddf07e7bbe49b6630346d8ca500e415ffbfebe0c1772f",
+      "images": [],
+      "emptyGallery": false
+    },
+    "elder-beak-thing": {
+      "headings": [
+        [
+          "h2",
+          "statistics",
+          "Statistics"
+        ],
+        [
+          "h3",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h4",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h4",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "spawns",
+          "Spawns"
+        ],
+        [
+          "h3",
+          "regions",
+          "Regions"
+        ],
+        [
+          "h3",
+          "spawn-groups",
+          "Spawn Groups"
+        ]
+      ],
+      "ids": [
+        "statistics",
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "spawns",
+        "regions",
+        "spawn-groups"
+      ],
+      "text": "361ab3908605a358519d196597fab7190895e8ef44f994c883b03712e7d97f77",
+      "links": "49269a3bf86bc4c3ba30f23f92e3e4c83850a44a5b1a6d66402aa2092b1c94bd",
+      "tables": "233622a8e4fa367840b085d6e6721ff42c2f15bf0e20330934aed095a237d318",
+      "facts": "8c6a5078a55174dceab67c17e4fafe21880c6da355740e9c04b14dfd110355c9",
+      "images": [],
+      "emptyGallery": false
+    },
+    "cleanser-unit": {
+      "headings": [
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "damage-calculations",
+          "Damage Calculations"
+        ],
+        [
+          "h2",
+          "spawns",
+          "Spawns"
+        ],
+        [
+          "h3",
+          "regions",
+          "Regions"
+        ],
+        [
+          "h3",
+          "spawn-groups",
+          "Spawn Groups"
+        ],
+        [
+          "h2",
+          "trivia",
+          "Trivia"
+        ]
+      ],
+      "ids": [
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "damage-calculations",
+        "spawns",
+        "regions",
+        "spawn-groups",
+        "trivia"
+      ],
+      "text": "adb59c70c1930f5beee3200e1214211f919de36b3a42bd02a056ee5a4bbcf4e4",
+      "links": "4c90f73817ab025877bd245654fb09a5e21b5b84855b119e51143e1d8b6178a1",
+      "tables": "2d48fab2f69acdd92591d59abd5dfaf9ed6db95641e711a9521fea6ef3a4abe6",
+      "facts": "3abd2647bd4fa36375638e994460ff390930de04b1fffa0f48e304e041501437",
+      "images": [],
+      "emptyGallery": false
+    },
+    "cage-beast": {
+      "headings": [],
+      "ids": [],
+      "text": "5b8f46ce6e81d63571fd131679b38389400dff1450380b39fb6b456a9a0516d4",
+      "links": "61b1d38035d39567fc3bbceb9ba8b824da48e3f328632cecc4c2d9c2532756fc",
+      "tables": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "facts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "images": [],
+      "emptyGallery": false
+    },
+    "fauna": {
+      "headings": [
+        [
+          "h2",
+          "aggressive",
+          "Aggressive"
+        ],
+        [
+          "h2",
+          "passive",
+          "Passive"
+        ],
+        [
+          "h2",
+          "domesticated",
+          "Domesticated"
+        ]
+      ],
+      "ids": [
+        "aggressive",
+        "passive",
+        "domesticated"
+      ],
+      "text": "9017159d5d55a96f98f65a05ef0e7bde41ea90f23b882b3a8c1314cc6125f1c1",
+      "links": "071cccd58caf83afbccb32527467b70f0bcad8d27d1bc9beffdd0b8b62b01e29",
+      "tables": "62208ad55997270e4e08d7a75c4b5fbc6ff97a1e8bb33ef705ae30ddad16b097",
+      "facts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "images": [
+        [
+          "/icons/items/42241-rebirth.mod.png",
+          ""
+        ],
+        [
+          "/icons/items/42241-rebirth.mod.png",
+          ""
+        ],
+        [
+          "/icons/items/42241-rebirth.mod.png",
+          ""
+        ],
+        [
+          "/icons/items/42241-rebirth.mod.png",
+          ""
+        ],
+        [
+          "/icons/items/42338-changes_otto.mod.png",
+          ""
+        ],
+        [
+          "/icons/items/42241-rebirth.mod.png",
+          ""
+        ],
+        [
+          "/icons/items/42241-rebirth.mod.png",
+          ""
+        ],
+        [
+          "/icons/items/42241-rebirth.mod.png",
+          ""
+        ],
+        [
+          "/icons/items/42315-changes_otto.mod.png",
+          ""
+        ],
+        [
+          "/icons/items/42313-changes_otto.mod.png",
+          ""
+        ],
+        [
+          "/icons/items/50567-rebirth.mod.png",
+          ""
+        ],
+        [
+          "/icons/items/42313-changes_otto.mod.png",
+          ""
+        ],
+        [
+          "/icons/items/42241-rebirth.mod.png",
+          ""
+        ],
+        [
+          "/icons/items/42243-rebirth.mod.png",
+          ""
+        ],
+        [
+          "/icons/items/42241-rebirth.mod.png",
+          ""
+        ],
+        [
+          "/icons/items/42241-rebirth.mod.png",
+          ""
+        ],
+        [
+          "/icons/items/42338-changes_otto.mod.png",
+          ""
+        ],
+        [
+          "/icons/items/42243-rebirth.mod.png",
+          ""
+        ],
+        [
+          "/icons/items/50567-rebirth.mod.png",
+          ""
+        ],
+        [
+          "/icons/items/42241-rebirth.mod.png",
+          ""
+        ],
+        [
+          "/icons/items/42241-rebirth.mod.png",
+          ""
+        ],
+        [
+          "/icons/items/42243-rebirth.mod.png",
+          ""
+        ],
+        [
+          "/icons/items/42241-rebirth.mod.png",
+          ""
+        ],
+        [
+          "/icons/items/42243-rebirth.mod.png",
+          ""
+        ],
+        [
+          "/icons/items/42241-rebirth.mod.png",
+          ""
+        ]
+      ],
+      "emptyGallery": false
+    },
+    "guide-to-animals": {
+      "headings": [
+        [
+          "h2",
+          "wild-animals",
+          "Wild Animals"
+        ],
+        [
+          "h3",
+          "carnivorous-animals",
+          "Carnivorous Animals"
+        ],
+        [
+          "h3",
+          "scavenger-animals",
+          "Scavenger Animals"
+        ],
+        [
+          "h3",
+          "territorial-animals",
+          "Territorial Animals"
+        ],
+        [
+          "h3",
+          "hungry-animals",
+          "Hungry Animals"
+        ],
+        [
+          "h3",
+          "neutral-animals",
+          "Neutral Animals"
+        ],
+        [
+          "h3",
+          "defensive-animals",
+          "Defensive Animals"
+        ],
+        [
+          "h3",
+          "relics-and-robots",
+          "Relics and Robots"
+        ],
+        [
+          "h3",
+          "mega-animal-variations",
+          "Mega Animal Variations"
+        ],
+        [
+          "h2",
+          "purchasable-animals",
+          "Purchasable Animals"
+        ],
+        [
+          "h3",
+          "vendors",
+          "Vendors"
+        ],
+        [
+          "h3",
+          "health",
+          "Health"
+        ],
+        [
+          "h3",
+          "abilities",
+          "Abilities"
+        ],
+        [
+          "h3",
+          "racial-animal-weapons",
+          "Racial Animal Weapons"
+        ],
+        [
+          "h3",
+          "trivia",
+          "Trivia"
+        ]
+      ],
+      "ids": [
+        "wild-animals",
+        "carnivorous-animals",
+        "scavenger-animals",
+        "territorial-animals",
+        "hungry-animals",
+        "neutral-animals",
+        "defensive-animals",
+        "relics-and-robots",
+        "mega-animal-variations",
+        "purchasable-animals",
+        "vendors",
+        "health",
+        "abilities",
+        "racial-animal-weapons",
+        "trivia"
+      ],
+      "text": "c3abcdff2a25fc0bcad1004501e03ef66b30ca47f4cd71705ad1b131b21086ef",
+      "links": "f6abeae8d68974f0846f6ae09e92f9525bcb976d2b4ddbe2dc15c3311a040791",
+      "tables": "628807d614b67129cd8e9a0569bb67303900e7500133d9e3b4849ab9cee9d55f",
+      "facts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "images": [],
+      "emptyGallery": false
+    },
+    "barnabus": {
+      "headings": [
+        [
+          "h2",
+          "stats",
+          "Stats"
+        ],
+        [
+          "h2",
+          "strategy",
+          "Strategy"
+        ],
+        [
+          "h2",
+          "death-items",
+          "Death Items"
+        ],
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ]
+      ],
+      "ids": [
+        "stats",
+        "strategy",
+        "death-items",
+        "health-statistics",
+        "movement",
+        "anatomy"
+      ],
+      "text": "c604662e21b0b9093217d633156c00e3dd26a5a623738c28de270cb9c83ec8a8",
+      "links": "3cbc426b00b7957723ca8b5304a99d9cd30c65544018b6d762c268b74a67884f",
+      "tables": "c92cbc0817ace25159efb035d27175bd0a8bec6d368fd8c5fb1fad90d72b099f",
+      "facts": "121f90a6be439d254fee80e079576d45324d6518694502765b505a7b23faaab9",
+      "images": [],
+      "emptyGallery": false
+    },
+    "beloved-goat": {
+      "headings": [
+        [
+          "h2",
+          "stats",
+          "Stats"
+        ],
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ]
+      ],
+      "ids": [
+        "stats",
+        "health-statistics",
+        "movement",
+        "anatomy"
+      ],
+      "text": "17226f7ff59f3d30ddf4bcb7dd8318dade447abadc64e510944da69fbf55878e",
+      "links": "112a6fbf58d33b79e275965a830a01f0f1f3b3e8398138d47f8e6a932b034e6c",
+      "tables": "1998accba1edac3c2e43cc88292a72dd8be34292f9e1b98727bff0119acecc7d",
+      "facts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "images": [],
+      "emptyGallery": false
+    },
+    "black-gorillo": {
+      "headings": [
+        [
+          "h2",
+          "stats",
+          "Stats"
+        ],
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "damage-calculations",
+          "Damage Calculations"
+        ],
+        [
+          "h2",
+          "spawns",
+          "Spawns"
+        ],
+        [
+          "h3",
+          "regions",
+          "Regions"
+        ],
+        [
+          "h3",
+          "spawn-groups",
+          "Spawn Groups"
+        ],
+        [
+          "h2",
+          "trivia",
+          "Trivia"
+        ]
+      ],
+      "ids": [
+        "stats",
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "damage-calculations",
+        "spawns",
+        "regions",
+        "spawn-groups",
+        "trivia"
+      ],
+      "text": "3b3428bc9323ef441869635da0908dec0cd45b79d5f6934934822a0d4b941614",
+      "links": "93cc07f905b6590aadee35262df2451492ad253c35deeaa636989765919a398e",
+      "tables": "ec40c44233cd3c6d0711f9ecda72b607009b57fac15434a16c69223f97cd76bb",
+      "facts": "118146e64dfb2b5d21622cf5e2aafe69a4bb6733e8afdf438f968aef62141771",
+      "images": [],
+      "emptyGallery": false
+    },
+    "blood-spider": {
+      "headings": [
+        [
+          "h2",
+          "stats",
+          "Stats"
+        ],
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "damage-calculations",
+          "Damage Calculations"
+        ],
+        [
+          "h2",
+          "spawns",
+          "Spawns"
+        ],
+        [
+          "h3",
+          "regions",
+          "Regions"
+        ],
+        [
+          "h3",
+          "spawn-groups",
+          "Spawn Groups"
+        ],
+        [
+          "h3",
+          "other-locations",
+          "Other Locations"
+        ],
+        [
+          "h2",
+          "world-states",
+          "World States"
+        ],
+        [
+          "h2",
+          "gallery",
+          "Gallery"
+        ]
+      ],
+      "ids": [
+        "stats",
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "damage-calculations",
+        "spawns",
+        "regions",
+        "spawn-groups",
+        "other-locations",
+        "world-states",
+        "gallery"
+      ],
+      "text": "03774f9e779bfffd208dd702d95e9b6779169e1137c7f43a928aba700fb6e2e4",
+      "links": "50106806f6806c3f11d1aa4bdc8d516e2759940039d65947f12ba5600c3c9fab",
+      "tables": "b33dda2edf84b32d68e9037c48eddeec694bd03ba9a3b0f33d70d1d2ffd9d006",
+      "facts": "460c6a953bac90480f199f3dc1bbdece322a2fca411827e9214ff94e18c8fe07",
+      "images": [],
+      "emptyGallery": true
+    },
+    "boneyard-wolf": {
+      "headings": [
+        [
+          "h2",
+          "stats",
+          "Stats"
+        ],
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "damage-calculations",
+          "Damage Calculations"
+        ],
+        [
+          "h2",
+          "spawns",
+          "Spawns"
+        ],
+        [
+          "h3",
+          "regions",
+          "Regions"
+        ],
+        [
+          "h3",
+          "spawn-groups",
+          "Spawn Groups"
+        ],
+        [
+          "h3",
+          "other-locations",
+          "Other Locations"
+        ]
+      ],
+      "ids": [
+        "stats",
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "damage-calculations",
+        "spawns",
+        "regions",
+        "spawn-groups",
+        "other-locations"
+      ],
+      "text": "9ef41044ce5db0ee9aa77bd819f4f1a6193e3a5f49ed296e3a38c87bbbdce3d4",
+      "links": "14e8a49b0881782f3322cffb8b5462b631f11f7157a69ae7959c9ba4d8ac0d16",
+      "tables": "274088a79881bcd3ba860d79aecd86fcda3068d475b1348087949e402ae67858",
+      "facts": "6f6ea35db431dc737de150aeaf247adc2ab06ee1943c2b6783a2429428277831",
+      "images": [],
+      "emptyGallery": false
+    },
+    "cornelius": {
+      "headings": [
+        [
+          "h2",
+          "stats",
+          "Stats"
+        ],
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "damage-calculations",
+          "Damage Calculations"
+        ],
+        [
+          "h2",
+          "warning",
+          "Warning!"
+        ],
+        [
+          "h2",
+          "trivia",
+          "Trivia"
+        ]
+      ],
+      "ids": [
+        "stats",
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "damage-calculations",
+        "warning",
+        "trivia"
+      ],
+      "text": "652c6aa59e5ead9c201bd5eedacab5db8a944376163f6ec567987ffb2cf63fe5",
+      "links": "5a6e381e749c7d6c2aa619b01cc17cd90afd42fc635237f9ff8f99111a76b13f",
+      "tables": "ad175e9c6c4a23110e84d65e30bc61c5c91118218a6187418758ab137fb9e007",
+      "facts": "40c5623c17936fca55dee49c5f2cabfbb903a335b911727dc594779ec54f043a",
+      "images": [],
+      "emptyGallery": false
+    },
+    "crab": {
+      "headings": [
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "damage-calculations",
+          "Damage Calculations"
+        ],
+        [
+          "h2",
+          "play-style",
+          "Play Style"
+        ],
+        [
+          "h2",
+          "spawns",
+          "Spawns"
+        ],
+        [
+          "h3",
+          "regions",
+          "Regions"
+        ],
+        [
+          "h3",
+          "spawn-groups",
+          "Spawn Groups"
+        ],
+        [
+          "h3",
+          "other-locations",
+          "Other Locations"
+        ],
+        [
+          "h2",
+          "trivia",
+          "Trivia"
+        ]
+      ],
+      "ids": [
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "damage-calculations",
+        "play-style",
+        "spawns",
+        "regions",
+        "spawn-groups",
+        "other-locations",
+        "trivia"
+      ],
+      "text": "c9c4b6db7203a4f77f3fb91fa9faf722134fd46b2fb3f46739e173f0fc92916a",
+      "links": "bca0818fb5221073200e62552530cf91ffa6b494f36d5b562456e9844827030d",
+      "tables": "910a1e8560cd6e27f5f933f741b00477633770913c495c40b1bc91f14edc5e83",
+      "facts": "8c5735914f8304d0e86ec706ff2a53baba6e3242ac7d82d4a4579d2f452aa0f2",
+      "images": [],
+      "emptyGallery": false
+    },
+    "crimper": {
+      "headings": [
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "trivia",
+          "Trivia"
+        ]
+      ],
+      "ids": [
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "trivia"
+      ],
+      "text": "d0e448a3050596cea923b22b56249ebb1af20bb4503a9b18826bcabd13d7f6cf",
+      "links": "1134400c84d759e9d6daae45c87d2001a9aff21f93b70db5df3818b20e57a3ac",
+      "tables": "82e0d45d6d5087c61ade0da3c90f1b901c40ed45ee06d00d270d22063b3be715",
+      "facts": "067c684c22dd7a430a914c4a230e889e6daa3d05a0a58972bbb0243b91b66596",
+      "images": [],
+      "emptyGallery": false
+    },
+    "domesticated-bull": {
+      "headings": [
+        [
+          "h2",
+          "stats",
+          "Stats"
+        ],
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "damage-calculations",
+          "Damage Calculations"
+        ],
+        [
+          "h2",
+          "spawns",
+          "Spawns"
+        ],
+        [
+          "h3",
+          "regions",
+          "Regions"
+        ],
+        [
+          "h3",
+          "spawn-groups",
+          "Spawn Groups"
+        ],
+        [
+          "h3",
+          "other-locations",
+          "Other Locations"
+        ]
+      ],
+      "ids": [
+        "stats",
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "damage-calculations",
+        "spawns",
+        "regions",
+        "spawn-groups",
+        "other-locations"
+      ],
+      "text": "e33321925152072ac41c88c8ca8cf081f62d3071c5eec7dfc61c18ee2bc47c5f",
+      "links": "bc11376045be231a21b321745dcf5039afa2da40e6aafec8d261e4c00096f908",
+      "tables": "e14b210f7bf4e02219c74edb7670caaca1baded84c62172e63fdb82663b0e12c",
+      "facts": "9e5872c03b99059f570f6d5c73b1dd6dd63b18e93ceb94bab60f2dab33167f90",
+      "images": [],
+      "emptyGallery": false
+    },
+    "elder-blood-spider": {
+      "headings": [
+        [
+          "h2",
+          "stats",
+          "Stats"
+        ],
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "damage-calculations",
+          "Damage Calculations"
+        ]
+      ],
+      "ids": [
+        "stats",
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "damage-calculations"
+      ],
+      "text": "0c973ed2f99510baf6c23da93a13589a70fe30a3ea37510ef9e8bd8bf3a2396b",
+      "links": "2a1770260c05539b0700864825a9c4f3d07533efc08c5b9758aefd311ee47a31",
+      "tables": "bf8ade63600e6ad69f5db89448a790d427f03d3b98ea9efd7f0361f3f48d14e2",
+      "facts": "35ff7c89bd17345203797c7afef5a40c0dcbfbaa4b52a6ac15a9eed83c79872c",
+      "images": [],
+      "emptyGallery": false
+    },
+    "elder-crab": {
+      "headings": [
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "see-also",
+          "See also"
+        ]
+      ],
+      "ids": [
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "see-also"
+      ],
+      "text": "50c458151dc506afd28cfef3bbf277305bb69ae6f0fb33257c11054380f3863b",
+      "links": "3e2482465ddbabda93eb8b9e365b2d626ba8a3fe62c45289cedfef32ceeaa20b",
+      "tables": "299b22d66b07cfd542300b2274021adfc72add4c4740e7769ff84dd06d9581fd",
+      "facts": "bc4c6968cf57f56f6e81709cd45604d49f5a136de2027cd70b217e13d6c9ca9d",
+      "images": [],
+      "emptyGallery": false
+    },
+    "garru": {
+      "headings": [
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "damage-calculations",
+          "Damage Calculations"
+        ],
+        [
+          "h2",
+          "spawns",
+          "Spawns"
+        ],
+        [
+          "h3",
+          "regions",
+          "Regions"
+        ],
+        [
+          "h3",
+          "spawn-groups",
+          "Spawn Groups"
+        ],
+        [
+          "h3",
+          "other-locations",
+          "Other Locations"
+        ]
+      ],
+      "ids": [
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "damage-calculations",
+        "spawns",
+        "regions",
+        "spawn-groups",
+        "other-locations"
+      ],
+      "text": "356766d7443384c88cd300090b9f402f87e8280725684083d3508202aa2f554f",
+      "links": "c1e38a061ef10b51c4fd47d924f9bdbad38aa8bc0c84d9d006d886a073269bad",
+      "tables": "54c10c1ae55f1fd9d966ae8333c6af3bb42f4f8310b05fe3444ad35b72c47d7a",
+      "facts": "796c3ca35187873f0f71a0b4c018a7a4493a9933a6242b3f6cbc4ddbf800d0fa",
+      "images": [],
+      "emptyGallery": false
+    },
+    "goat": {
+      "headings": [
+        [
+          "h2",
+          "stats",
+          "Stats"
+        ],
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "damage-calculations",
+          "Damage Calculations"
+        ],
+        [
+          "h2",
+          "spawns",
+          "Spawns"
+        ],
+        [
+          "h3",
+          "regions",
+          "Regions"
+        ],
+        [
+          "h3",
+          "spawn-groups",
+          "Spawn Groups"
+        ],
+        [
+          "h3",
+          "other-locations",
+          "Other Locations"
+        ],
+        [
+          "h2",
+          "trivia",
+          "Trivia"
+        ]
+      ],
+      "ids": [
+        "stats",
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "damage-calculations",
+        "spawns",
+        "regions",
+        "spawn-groups",
+        "other-locations",
+        "trivia"
+      ],
+      "text": "27d2b478775de2883bce2f76436f3058057b936b4b4a7e892e98a89b10ecbeda",
+      "links": "05a4c3c70bca89eeb58fc440c0c928499ed8fcade4276be8baaf9acfa185f305",
+      "tables": "31daf72f3a5ffc255aa7dbf7fa14d12cfc4f86d94d8cf3d4ccea9fd58ce76201",
+      "facts": "a8c3feaf9ae3e7e43c2ae777c44d75f4d52dee1095375ecc6cb9a2eee9367278",
+      "images": [],
+      "emptyGallery": false
+    },
+    "gorillo": {
+      "headings": [
+        [
+          "h2",
+          "stats",
+          "Stats"
+        ],
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "damage-calculations",
+          "Damage Calculations"
+        ],
+        [
+          "h2",
+          "spawns",
+          "Spawns"
+        ],
+        [
+          "h3",
+          "regions",
+          "Regions"
+        ],
+        [
+          "h3",
+          "spawn-groups",
+          "Spawn Groups"
+        ],
+        [
+          "h2",
+          "trivia",
+          "Trivia"
+        ]
+      ],
+      "ids": [
+        "stats",
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "damage-calculations",
+        "spawns",
+        "regions",
+        "spawn-groups",
+        "trivia"
+      ],
+      "text": "a435709d3081fd7ff36e5c03d795a7ba7c6004254e7561cebd2fc2a377e45420",
+      "links": "df9d52767e100985491d604abe7120c731efd3dbd24879c0b02bf6aeab7bcd93",
+      "tables": "6e0083fcf851e0904b013831abcee67931521371c75ad9f5df2e1529edf9df4f",
+      "facts": "f496f6ee53e8de264946b68038457022ff634e68b126d33eceb41be1b457abbe",
+      "images": [],
+      "emptyGallery": false
+    },
+    "great-white-gorillo": {
+      "headings": [
+        [
+          "h2",
+          "stats",
+          "Stats"
+        ],
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "damage-calculations",
+          "Damage Calculations"
+        ],
+        [
+          "h2",
+          "spawns",
+          "Spawns"
+        ],
+        [
+          "h3",
+          "regions",
+          "Regions"
+        ],
+        [
+          "h3",
+          "spawn-groups",
+          "Spawn Groups"
+        ],
+        [
+          "h3",
+          "other-locations",
+          "Other Locations"
+        ]
+      ],
+      "ids": [
+        "stats",
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "damage-calculations",
+        "spawns",
+        "regions",
+        "spawn-groups",
+        "other-locations"
+      ],
+      "text": "ba4c9050864ea7b7ea40f7c21c11de974036cd018c8c849afb38f87e6044454f",
+      "links": "4683d730c04d97cadeb65bbdb1ebb54cdcb2ec4d369b6f12324b42ad956482d7",
+      "tables": "325b7447e9d7d217ccc44f09a919f7dcbc5e95a639e81ae16abe0016f3294720",
+      "facts": "134c6ff7cb8ec00632d1a54b9880cd7a4039d998ddb1bb918d94a098621c4d03",
+      "images": [],
+      "emptyGallery": false
+    },
+    "iron-spider": {
+      "headings": [
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "damage-calculations",
+          "Damage Calculations"
+        ]
+      ],
+      "ids": [
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "damage-calculations"
+      ],
+      "text": "7a664e5e4806b056459fee1cc70085d95b1ac60e0db6fdc833f5570a79676f9a",
+      "links": "3d69cdfbd4bd9820589204759dd1226b49a11c1d26142fa9b7db3e591669cd6f",
+      "tables": "b9099bd5d5f9df6d4f065015b2e34745a0c1ac1c0ed37a7c5935398e7daa725f",
+      "facts": "812a27daec769294cd9b184123683e91367bf970c05e585414ae317d86ae7c32",
+      "images": [],
+      "emptyGallery": false
+    },
+    "king": {
+      "headings": [
+        [
+          "h2",
+          "stats",
+          "Stats"
+        ],
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "damage-calculations",
+          "Damage Calculations"
+        ]
+      ],
+      "ids": [
+        "stats",
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "damage-calculations"
+      ],
+      "text": "c5ca0039924dff7a33d79369937ee966675997e8289ad5086b550f2834562e53",
+      "links": "6a57e2a104671b647c47db2827680c6cd9f4615c634a273c43e3b030ca91c79d",
+      "tables": "32ffc9d97b6437020e48966f275769c6652cd293cd70d0e261ed021d0004fe97",
+      "facts": "699638d082317dc331cd3bda95e4952702775e420ab0166bf45166babfc638e3",
+      "images": [],
+      "emptyGallery": false
+    },
+    "king-gorillo": {
+      "headings": [
+        [
+          "h2",
+          "stats",
+          "Stats"
+        ],
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "damage-calculations",
+          "Damage Calculations"
+        ],
+        [
+          "h2",
+          "spawns",
+          "Spawns"
+        ],
+        [
+          "h2",
+          "trivia",
+          "Trivia"
+        ]
+      ],
+      "ids": [
+        "stats",
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "damage-calculations",
+        "spawns",
+        "trivia"
+      ],
+      "text": "396f8e829aff4ac281de312081b2bccf0c8782520790ac95d2a1c8366bdc808f",
+      "links": "37260f69efe02a54726ab44927ce0ebc3bc3b2b83a6c9a4603b4b03fce74cf31",
+      "tables": "214f374e96f060eb14bc67dd70fa244ce40a439a668b58613b1a82f73a5927ce",
+      "facts": "5ebb0fab739d56f7a6e349e593030362ef73a9d379b2811452bb23e634d6ca9a",
+      "images": [],
+      "emptyGallery": false
+    },
+    "landbat": {
+      "headings": [
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "damage-calculations",
+          "Damage Calculations"
+        ],
+        [
+          "h2",
+          "spawns",
+          "Spawns"
+        ],
+        [
+          "h3",
+          "regions",
+          "Regions"
+        ],
+        [
+          "h3",
+          "spawn-groups",
+          "Spawn Groups"
+        ]
+      ],
+      "ids": [
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "damage-calculations",
+        "spawns",
+        "regions",
+        "spawn-groups"
+      ],
+      "text": "552e0d9415d3286cf02739ca74e5103567031d645dd8dadd6b2921ceb6e40000",
+      "links": "adf6ab1462a5014295e6c7147cb5d2c4a7561a281c4dbafa7094213e36eac859",
+      "tables": "2420baa7ec6cf243f10ae034bfca74b4ea964728eed74c8d5dc076fe572f4c71",
+      "facts": "688941d19428df90f93b84b541129862aacfb102a3a5d1b351cec6d12882bf76",
+      "images": [],
+      "emptyGallery": false
+    },
+    "leviathan": {
+      "headings": [
+        [
+          "h2",
+          "statistics",
+          "Statistics"
+        ],
+        [
+          "h3",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h4",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h4",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "killing-leviathans",
+          "Killing Leviathans"
+        ],
+        [
+          "h2",
+          "damage-calculations",
+          "Damage Calculations"
+        ],
+        [
+          "h2",
+          "spawns",
+          "Spawns"
+        ],
+        [
+          "h3",
+          "regions",
+          "Regions"
+        ],
+        [
+          "h3",
+          "spawn-groups",
+          "Spawn Groups"
+        ],
+        [
+          "h3",
+          "other-locations",
+          "Other Locations"
+        ],
+        [
+          "h2",
+          "gallery",
+          "Gallery"
+        ],
+        [
+          "h2",
+          "trivia",
+          "Trivia"
+        ]
+      ],
+      "ids": [
+        "statistics",
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "killing-leviathans",
+        "damage-calculations",
+        "spawns",
+        "regions",
+        "spawn-groups",
+        "other-locations",
+        "gallery",
+        "trivia"
+      ],
+      "text": "03a231ba749a1777a7f81a2ce2e0efe5a5dbacc81fd7259430e73684477bc271",
+      "links": "79e3a70d3af270db0e67fbe5a50621c51573d40897798fb0a2b0b72a1924daa1",
+      "tables": "aabad830b25652b13739c78a3929bd9a612e859e7e8ce9aaba0c5fff5c9c1b60",
+      "facts": "b641d65f94fa3ab78dbf8bdb06ba18e7bd1a00aaa99b14c0a59ef5c48964dd86",
+      "images": [],
+      "emptyGallery": true
+    },
+    "megacrab": {
+      "headings": [
+        [
+          "h2",
+          "stats",
+          "Stats"
+        ],
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "damage-calculations",
+          "Damage Calculations"
+        ],
+        [
+          "h2",
+          "spawns",
+          "Spawns"
+        ]
+      ],
+      "ids": [
+        "stats",
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "damage-calculations",
+        "spawns"
+      ],
+      "text": "99905fdcd7149f0eeccba6a213ba591454999ae3384ca2ae014d7c07b5e374bf",
+      "links": "99da3b3652d69bc3ed48b7fcceffc57b5845eb724de108229965db790904865f",
+      "tables": "64778c94506044409f62ca17ccf343317625569bab112d9e37bc656e66292593",
+      "facts": "bba169a4c208d2d6973351731b7f17719a55bc9d642a709198f0d837775a1452",
+      "images": [],
+      "emptyGallery": false
+    },
+    "megaraptor": {
+      "headings": [
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "damage-calculations",
+          "Damage Calculations"
+        ],
+        [
+          "h2",
+          "trivia",
+          "Trivia"
+        ]
+      ],
+      "ids": [
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "damage-calculations",
+        "trivia"
+      ],
+      "text": "b97acb311ece3ef6fe10342cad789f8934be0aaaa90034fb1f581539124c037f",
+      "links": "3484d0b3e0858e368b1f5bc962942ad8e011874e5eb7d8b6a2271025aa7e7cb8",
+      "tables": "18a9cf74b201843c41522721a75c57b7b5ce65807e079d6915ea89f0aac2c89f",
+      "facts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "images": [],
+      "emptyGallery": false
+    },
+    "mountain-dog": {
+      "headings": [
+        [
+          "h2",
+          "stats",
+          "Stats"
+        ],
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "damage-calculations",
+          "Damage Calculations"
+        ],
+        [
+          "h2",
+          "spawns",
+          "Spawns"
+        ],
+        [
+          "h3",
+          "regions",
+          "Regions"
+        ],
+        [
+          "h3",
+          "spawn-groups",
+          "Spawn Groups"
+        ],
+        [
+          "h3",
+          "other-locations",
+          "Other Locations"
+        ],
+        [
+          "h2",
+          "trivia",
+          "Trivia"
+        ]
+      ],
+      "ids": [
+        "stats",
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "damage-calculations",
+        "spawns",
+        "regions",
+        "spawn-groups",
+        "other-locations",
+        "trivia"
+      ],
+      "text": "5780f4d1cd2d2377d3f24983b5ec6933e47b370b74c56143ba69677506e3ae07",
+      "links": "f51c3b372f6ba4425b52472cb8d9c3b08433ef6a0ecf4378bd20482cf714605d",
+      "tables": "6e4225ae1069777df6e3e7d0f84abab7cbc9a4068f7883ee3108aee591ecb0c3",
+      "facts": "d92266b30c5a7bbe60a9b63b9b3ed021682cf7d9405d36d2dfe6c6b628b62ae2",
+      "images": [],
+      "emptyGallery": false
+    },
+    "mr-gigantus": {
+      "headings": [
+        [
+          "h2",
+          "stats",
+          "Stats"
+        ],
+        [
+          "h2",
+          "strategy",
+          "Strategy"
+        ],
+        [
+          "h2",
+          "death-items",
+          "Death Items"
+        ],
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ]
+      ],
+      "ids": [
+        "stats",
+        "strategy",
+        "death-items",
+        "health-statistics",
+        "movement",
+        "anatomy"
+      ],
+      "text": "0a67266472229df197dd282299cd0bdba8b6f5c9bf8f71d20b86f5a2d1a9a8ac",
+      "links": "00cf31cb6b5678ac1ffbae9e194d7d20ce66b028fad9841eace8bf3d6fa30613",
+      "tables": "c92cbc0817ace25159efb035d27175bd0a8bec6d368fd8c5fb1fad90d72b099f",
+      "facts": "50afb11a3088ed07872d721dbe30d2a17c8d56820a40ff5964813aef8e250726",
+      "images": [],
+      "emptyGallery": false
+    },
+    "pack-beast": {
+      "headings": [
+        [
+          "h2",
+          "stats",
+          "Stats"
+        ],
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "damage-calculations",
+          "Damage Calculations"
+        ]
+      ],
+      "ids": [
+        "stats",
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "damage-calculations"
+      ],
+      "text": "ad900c420167f82fd7ba78f6c7ba4f757499277bcd694dc558c432b8179b2153",
+      "links": "fcaf0f864d5317e5d05feefa72e292476a500dc4130526d9d4714a502371e242",
+      "tables": "8d2b335833f23d3359b023ad66a04934cc1e24f9b6e014193202e58865e801ac",
+      "facts": "7154f4d216ec529c71279a4243c170b166dccdb4ec20a3184176c5765d701c2d",
+      "images": [],
+      "emptyGallery": false
+    },
+    "river-raptor": {
+      "headings": [
+        [
+          "h2",
+          "stats",
+          "Stats"
+        ],
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "damage-calculations",
+          "Damage Calculations"
+        ],
+        [
+          "h2",
+          "spawns",
+          "Spawns"
+        ],
+        [
+          "h3",
+          "regions",
+          "Regions"
+        ],
+        [
+          "h3",
+          "spawn-groups",
+          "Spawn Groups"
+        ],
+        [
+          "h3",
+          "other-locations",
+          "Other Locations"
+        ]
+      ],
+      "ids": [
+        "stats",
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "damage-calculations",
+        "spawns",
+        "regions",
+        "spawn-groups",
+        "other-locations"
+      ],
+      "text": "0f1780327b9ed0799bf1da4b94fc1c3ce1a67631130e87b7d8a7fb31d4d95fbc",
+      "links": "7d0dcc2d26f1fe7cd9c6b218589aad7e668dcf1706715bceb3b2de4c81923028",
+      "tables": "caea5b5128f0125f784c7e3217c5308c36ae7f9b594c910eec65393ac1ce5046",
+      "facts": "6ca3bf078c80fdad7ea2b6927067185417f43f4486566be60dd6daa00eee03ca",
+      "images": [],
+      "emptyGallery": false
+    },
+    "security-spider": {
+      "headings": [
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "damage-calculations",
+          "Damage Calculations"
+        ]
+      ],
+      "ids": [
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "damage-calculations"
+      ],
+      "text": "de5134f270edaf2f60ea078ab24670a934f02b55dc85f02f34ff7279a9af542a",
+      "links": "7d4ad657e42a249338e4e019d63f2e3089d9d519a099a3374ec2ce25b2833d4a",
+      "tables": "1567334002ce466bfa88cead10062b0abbae64f40402ded75c4d9f63919c802a",
+      "facts": "1bdd093aecdd93986326fa9c824d8c4098c40238135d865a67c159c8cd6f8c5e",
+      "images": [],
+      "emptyGallery": false
+    },
+    "security-spider-ii": {
+      "headings": [
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "damage-calculations",
+          "Damage Calculations"
+        ]
+      ],
+      "ids": [
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "damage-calculations"
+      ],
+      "text": "e2d868b4e48a6ebb99bbe1c45531f839dff2eeb20ae68dded983991f97223ace",
+      "links": "60de085b861428659fc2a9c62d1803e0f8dbf9e33ba37cf32d306eb692c63666",
+      "tables": "9b15f9ab41cac129c34621172d70ab8a2251c2c0a1c42170b8565799479a60ee",
+      "facts": "16b755aa567eb7ee8acdef05a22c72b2996af1307b32fbb0ce6e9ccd38198c53",
+      "images": [],
+      "emptyGallery": false
+    },
+    "settlers-pup": {
+      "headings": [
+        [
+          "h2",
+          "stats",
+          "Stats"
+        ],
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "trivia",
+          "Trivia"
+        ]
+      ],
+      "ids": [
+        "stats",
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "trivia"
+      ],
+      "text": "c9ab5e104505f131ba0cc7faac5c0b4439c4d64b94de7abc00416b78c78b1bda",
+      "links": "0630ebcd576ba20d541ff70532c893c8e80b41fc347cc6f9841c8baeca01a6da",
+      "tables": "b58cdbf76ef0382213d5b11c423b08753a9eae20b9eb937071f85c86b96c1755",
+      "facts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "images": [],
+      "emptyGallery": false
+    },
+    "skimmer": {
+      "headings": [
+        [
+          "h2",
+          "stats",
+          "Stats"
+        ],
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "damage-calculations",
+          "Damage Calculations"
+        ],
+        [
+          "h2",
+          "spawns",
+          "Spawns"
+        ],
+        [
+          "h3",
+          "regions",
+          "Regions"
+        ],
+        [
+          "h3",
+          "spawn-groups",
+          "Spawn Groups"
+        ],
+        [
+          "h3",
+          "other-locations",
+          "Other Locations"
+        ],
+        [
+          "h2",
+          "trivia",
+          "Trivia"
+        ]
+      ],
+      "ids": [
+        "stats",
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "damage-calculations",
+        "spawns",
+        "regions",
+        "spawn-groups",
+        "other-locations",
+        "trivia"
+      ],
+      "text": "95512051bc487804d7baf3a7d8176789585c1171a97c129fb9fc152f06b7a265",
+      "links": "6a6f16c9b6c5fb44375c432cae85d1fa96c24c7ed7a8a0a2ae87529463daa4b6",
+      "tables": "eb87f107dc1c3ab4e00daeb7adacba8bd8a5c38ebe9929ed98f3b7b9e398e3ef",
+      "facts": "7e1ce35f2733f3ed1ea543c45f24338c803ab73a8d8cf4edc5bf1d5a42048775",
+      "images": [],
+      "emptyGallery": false
+    },
+    "skin-spider": {
+      "headings": [
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "damage-calculations",
+          "Damage Calculations"
+        ],
+        [
+          "h2",
+          "spawns",
+          "Spawns"
+        ],
+        [
+          "h3",
+          "regions",
+          "Regions"
+        ],
+        [
+          "h3",
+          "spawn-groups",
+          "Spawn Groups"
+        ],
+        [
+          "h3",
+          "other-locations",
+          "Other Locations"
+        ]
+      ],
+      "ids": [
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "damage-calculations",
+        "spawns",
+        "regions",
+        "spawn-groups",
+        "other-locations"
+      ],
+      "text": "9a1dfbb379f8356480da0858fd92e7cb9104aa2dfc1e53d2c54c5286cafde09f",
+      "links": "a5788640e9a876ee17f07dc328136a15c6412cde0bd6fe6e42843b43cb370b45",
+      "tables": "41071273e0d12982eef89e56008646c7132021fb11319617ae335e2517b6df65",
+      "facts": "fa541d753326b17d451f9835b6fc0ca7b2c80d9f3da387594eeb47966fad23d3",
+      "images": [],
+      "emptyGallery": false
+    },
+    "swamp-raptor": {
+      "headings": [
+        [
+          "h2",
+          "stats",
+          "Stats"
+        ],
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "damage-calculations",
+          "Damage Calculations"
+        ]
+      ],
+      "ids": [
+        "stats",
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "damage-calculations"
+      ],
+      "text": "b563b094f1d8852d848c450ac2a4dd83e952cda728dd5d529ca4efbfa7a8c57a",
+      "links": "eb27cf6068aceec07d8ac39befd056164795b928e39c64d2b93f425bf4f4af30",
+      "tables": "18d08bd56d1a43150ebeb826e6a201076411716765e927c9cc5741fa68352db1",
+      "facts": "a0f1f15c489355ba49287e43b6b302d18dd1da2367decaa119761925f9ae11b6",
+      "images": [],
+      "emptyGallery": false
+    },
+    "swamp-turtle": {
+      "headings": [
+        [
+          "h2",
+          "stats",
+          "Stats"
+        ],
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "spawns",
+          "Spawns"
+        ],
+        [
+          "h3",
+          "regions",
+          "Regions"
+        ],
+        [
+          "h3",
+          "spawn-groups",
+          "Spawn Groups"
+        ],
+        [
+          "h2",
+          "trivia",
+          "Trivia"
+        ],
+        [
+          "h2",
+          "gallery",
+          "Gallery"
+        ]
+      ],
+      "ids": [
+        "stats",
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "spawns",
+        "regions",
+        "spawn-groups",
+        "trivia",
+        "gallery"
+      ],
+      "text": "04cbd8798ab125cf490ad64b5e8bbf8d11d6659fca2e0db66f2129550dd5293a",
+      "links": "39c169ae23e53fe387eb422a3f080de9e58d9bc1b0777aedc9cd32931fe59df4",
+      "tables": "f960f9a8a1f70658dacb4d92080e6436150f53bf5a6794c0bf7dfcc209407f9a",
+      "facts": "cb633ae8f0c1dfd8d8e3a15d53e4a6985b33e6d39f11a705196d0b5dd4bf47ed",
+      "images": [],
+      "emptyGallery": true
+    },
+    "the-crabinator": {
+      "headings": [
+        [
+          "h2",
+          "stats",
+          "Stats"
+        ],
+        [
+          "h2",
+          "strategy",
+          "Strategy"
+        ],
+        [
+          "h2",
+          "death-items",
+          "Death Items"
+        ],
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ]
+      ],
+      "ids": [
+        "stats",
+        "strategy",
+        "death-items",
+        "health-statistics",
+        "movement",
+        "anatomy"
+      ],
+      "text": "4115f7bc64f75d86fb829ec2b0ff4432f7b59bdc0b30812c599ef1cd62f08545",
+      "links": "00cf31cb6b5678ac1ffbae9e194d7d20ce66b028fad9841eace8bf3d6fa30613",
+      "tables": "780d81b9af2fa91e2fad49517fa2f04ee7f7e001da1b5550b62d313768b56bce",
+      "facts": "7b08717fc77193875f2cc38fa104ccc6b6dd5e94b7eb5d3a4a949c4af0a26b90",
+      "images": [],
+      "emptyGallery": false
+    },
+    "titus": {
+      "headings": [
+        [
+          "h2",
+          "stats",
+          "Stats"
+        ],
+        [
+          "h2",
+          "strategy",
+          "Strategy"
+        ],
+        [
+          "h2",
+          "death-items",
+          "Death Items"
+        ],
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ]
+      ],
+      "ids": [
+        "stats",
+        "strategy",
+        "death-items",
+        "health-statistics",
+        "movement",
+        "anatomy"
+      ],
+      "text": "bbb95c9878860a64d0154ac9c2ff2f329cf41c58354c3f3c8de3febb188a0008",
+      "links": "04793bd643ecee9c1a0bb975a2258298cdbc7a1a631516c8ecc96affe39a6ee9",
+      "tables": "56685b183a9897dea8c02263f422ad872104a12046c4494ad7343ab4b1ea6ddb",
+      "facts": "886d7c5140c7c1939f0eae6a0b2ff9972ce36158a902f1b16b5bb14ce198e809",
+      "images": [],
+      "emptyGallery": false
+    },
+    "war-gorillo": {
+      "headings": [
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "damage-calculations",
+          "Damage Calculations"
+        ]
+      ],
+      "ids": [
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "damage-calculations"
+      ],
+      "text": "7d0dd504c28cce9eb49e61811558365fe17888641a79c0569f36662021854a90",
+      "links": "668b3897ebcfadf2f92e0783deaf1afe264dc2def87bae7d6daddb0aafebe22e",
+      "tables": "ec40c44233cd3c6d0711f9ecda72b607009b57fac15434a16c69223f97cd76bb",
+      "facts": "0891d5a48fb887e86cc9a9b5d5becb4c79731510e74723b2eb1081cfe37bbdaf",
+      "images": [],
+      "emptyGallery": false
+    },
+    "wild-bull": {
+      "headings": [
+        [
+          "h2",
+          "health-statistics",
+          "Health Statistics"
+        ],
+        [
+          "h3",
+          "movement",
+          "Movement"
+        ],
+        [
+          "h3",
+          "anatomy",
+          "Anatomy"
+        ],
+        [
+          "h2",
+          "damage-calculations",
+          "Damage Calculations"
+        ],
+        [
+          "h2",
+          "spawns",
+          "Spawns"
+        ],
+        [
+          "h3",
+          "regions",
+          "Regions"
+        ],
+        [
+          "h3",
+          "spawn-groups",
+          "Spawn Groups"
+        ],
+        [
+          "h3",
+          "other-locations",
+          "Other Locations"
+        ]
+      ],
+      "ids": [
+        "health-statistics",
+        "movement",
+        "anatomy",
+        "damage-calculations",
+        "spawns",
+        "regions",
+        "spawn-groups",
+        "other-locations"
+      ],
+      "text": "5858dbbc6c7137d3c4f2021392cee3d2b2452a1f63d341063a671f8ed3c0b1a7",
+      "links": "ca8a13a8aed84325220e0d4156967bba31e4e459147b2fa6a77d239a23e5885a",
+      "tables": "f31b29e05d6d7ce6c4a353bdac7ce06b568cd72e4564c559ea7d24903002406b",
+      "facts": "0e2cbf326e4c8b779347143811809608e6d744aa1d64b66f81dff2242d2a1548",
+      "images": [],
+      "emptyGallery": false
+    }
+  },
+  "assets": {
+    "/icons/items/42241-rebirth.mod.png": "29a4b31034c7cedff4354a6024d5998303e69f463c5ce2f815ff3dcfbc153451",
+    "/icons/items/42338-changes_otto.mod.png": "6c4f0efe512335f73a422555dc658d91a8b65746d84ffd12b5efac59f29a9d97",
+    "/icons/items/42315-changes_otto.mod.png": "d5e3ff29b29bd8372d4c6b54445908c484f08d852430d890a16bde45c394b258",
+    "/icons/items/42313-changes_otto.mod.png": "5b713f24628e2ac3ab2e55662cc3fbef9c2e998106067a4b419b3ab11da93fbb",
+    "/icons/items/50567-rebirth.mod.png": "7518783b655a1b4d71620effed157550ae4bd923c379737646715a9b2fd7f477",
+    "/icons/items/42243-rebirth.mod.png": "e3a4905325d4be6fb2b2f2cbcbb1ced63c392b58b7ec076cae3e621ba0f0672e"
+  }
+}

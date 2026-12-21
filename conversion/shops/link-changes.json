@@ -1,0 +1,223 @@
+[
+  {
+    "name": "shop-pilots",
+    "resolved": [
+      "/adventurer-bar",
+      "/armour-kings-shop",
+      "/bakery",
+      "/category/town-residents",
+      "/category/traders",
+      "/category/vendors"
+    ],
+    "introduced": [
+      "/shark-big-shop",
+      "/shek-police-station",
+      "/skeletons-trade-culture",
+      "/southeast-trade-culture",
+      "/trade-goods-trader-generic"
+    ]
+  },
+  {
+    "name": "shop-structures",
+    "resolved": [
+      "/empire-trade-culture",
+      "/hiver-merchant-caravan",
+      "/holy-nation-bar"
+    ],
+    "introduced": [
+      "/category/trade-cultures"
+    ]
+  },
+  {
+    "name": "historical-vendors",
+    "resolved": [
+      "/flophouse",
+      "/wandering-trader"
+    ],
+    "introduced": []
+  },
+  {
+    "name": "vendor-tutorials",
+    "resolved": [
+      "/how-to-make-a-npc-bed-available-for-the-player-to-sleep-on",
+      "/how-vendor-lists-work-and-how-to-set-one-up-a-modding-guide"
+    ],
+    "introduced": [
+      "/category/loot",
+      "/category/town-making"
+    ]
+  },
+  {
+    "name": "trading-directories",
+    "resolved": [
+      "/armour-clothing-shops",
+      "/armour-trader",
+      "/bar",
+      "/barman",
+      "/bars",
+      "/clothing-trader",
+      "/equipment-shops",
+      "/item-trader",
+      "/trade-goods-trader",
+      "/traders",
+      "/travel-supplies-shops",
+      "/weapons-shops",
+      "/weapons-trader"
+    ],
+    "introduced": []
+  },
+  {
+    "name": "shop-siblings-1",
+    "resolved": [
+      "/adventurer-mechanical-shop",
+      "/adventurer-ranger-shop",
+      "/anti-slaver-hq",
+      "/ashland-trade-culture",
+      "/bank",
+      "/bar-of-mourn",
+      "/battery-station",
+      "/black-market-bar",
+      "/blackshifter-casino-bar",
+      "/boot-shop",
+      "/catun-scrapmasters",
+      "/clothes-shop",
+      "/clothing-shop",
+      "/crab-bar",
+      "/crab-shop",
+      "/crab-smithy",
+      "/deadcat-bar",
+      "/deadcat-big-shop",
+      "/drifters-last-general-shop",
+      "/empire-armor-shop",
+      "/empire-armory",
+      "/empire-armour-shop",
+      "/empire-bakery",
+      "/trade-ninjas-bar"
+    ],
+    "introduced": [
+      "/memo-from-big-grim",
+      "/money-is-freedom"
+    ]
+  },
+  {
+    "name": "shop-siblings-2",
+    "resolved": [
+      "/empire-bar",
+      "/empire-big-bar",
+      "/empire-general-shop",
+      "/empire-general-storage",
+      "/empire-lawless-trade-culture",
+      "/empire-mechanical-shop",
+      "/empire-ranger-shop",
+      "/empire-southwest-trade-culture",
+      "/empire-weapon-shop",
+      "/farm-shop",
+      "/fish-shop",
+      "/flats-lagoon-bar",
+      "/flotsam-armory",
+      "/flotsam-bar",
+      "/free-traders-trade-culture",
+      "/general-shop",
+      "/headgear-shop",
+      "/heft-armor-shop",
+      "/heft-armory",
+      "/hive-robotics-shop",
+      "/hive-trader",
+      "/hive-trader-caravan",
+      "/hiver-trader-caravan",
+      "/holy-armor-shop",
+      "/holy-armour-shop"
+    ],
+    "introduced": []
+  },
+  {
+    "name": "shop-siblings-3",
+    "resolved": [
+      "/holy-armory",
+      "/holy-bakery",
+      "/holy-boot-shop",
+      "/holy-general-shop",
+      "/holy-general-storage",
+      "/holy-headgear-shop",
+      "/holy-hospital",
+      "/holy-mechanical-shop",
+      "/holy-nation-barracks",
+      "/holy-nation-police-station",
+      "/holy-nation-power-station",
+      "/holy-throne",
+      "/holy-weapon-shop",
+      "/hospital",
+      "/independent-bar",
+      "/mercenary-smithy",
+      "/mercenary-travel-gear",
+      "/mongrel-armor-shop",
+      "/mongrel-bar",
+      "/mongrel-clothes-shop",
+      "/mongrel-hq",
+      "/mongrel-robotics-workshop",
+      "/mongrel-tech-workshop"
+    ],
+    "introduced": [
+      "/character-customization"
+    ]
+  },
+  {
+    "name": "shop-siblings-4",
+    "resolved": [
+      "/mongrel-weapon-shop",
+      "/narkos-evil-tower",
+      "/noble-house",
+      "/palace-of-the-crab-queen",
+      "/police-station",
+      "/ranger-shop",
+      "/robotic-workshop",
+      "/robotics-shop",
+      "/robotics-workshop",
+      "/ronin-armor-shop",
+      "/ronin-mechanical-shop",
+      "/ronin-weapon-shop",
+      "/rot-big-shop",
+      "/shark-big-shop",
+      "/shark-smithy",
+      "/shark-travel-shop",
+      "/shek-armor-shop",
+      "/shek-bar",
+      "/shek-kingdom-trade-culture",
+      "/shek-police-station",
+      "/shek-weapon-shop",
+      "/sho-battai-headgear-shop",
+      "/skeleton-bar"
+    ],
+    "introduced": []
+  },
+  {
+    "name": "shop-siblings-5",
+    "resolved": [
+      "/bookshop",
+      "/skeletons-trade-culture",
+      "/slave-shop",
+      "/slaver-bar",
+      "/slaver-barracks",
+      "/slavers-trade-culture",
+      "/small-empire-bar",
+      "/small-empire-weapon-shop",
+      "/southeast-trade-culture",
+      "/swamp-general-shop",
+      "/swamper-trade-culture",
+      "/tech-hunter-bar",
+      "/tech-hunter-shop",
+      "/temple",
+      "/the-dancing-skeleton",
+      "/the-great-library",
+      "/the-holy-nation-trade-culture",
+      "/thieves-guild",
+      "/trade-goods-trader-generic",
+      "/traders-guild-hq",
+      "/travel-and-repairs-shop",
+      "/travel-gear",
+      "/used-clothing-shop",
+      "/worker-hut"
+    ],
+    "introduced": []
+  }
+]

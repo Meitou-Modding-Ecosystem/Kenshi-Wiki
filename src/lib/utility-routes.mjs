@@ -1,0 +1,15 @@
+import checkpoint from '../../conversion/utilities/checkpoint.json' with {type:'json'};
+import snapshot from '../../conversion/reference.json' with {type:'json'};
+import {recordedSource} from './page-source.mjs';
+export const utilityStage=checkpoint.included;
+// New guidance is registered separately from the immutable prototype inventory.
+export const originalUtilities=[{id:'copyright-and-permissions',path:'/copyright-and-permissions',title:'Copyright and permissions',provenance:'original'}, {id:'contact',path:'/contact',title:'Contact Kenshi Wiki',provenance:'original',renderer:'contact'}, {id:'contact-copyright',path:'/contact/copyright',title:'Copyright, permission or removal concern',provenance:'original',renderer:'contact'}];
+export const proseUtilities=[{id:'about-kenshi',path:'/about-kenshi',title:'About Kenshi',sourceFile:'src/pages/about-kenshi.astro'},{id:'contributors',path:'/contributors',title:'Contributors',sourceFile:'src/pages/contributors.astro'},...originalUtilities];
+export const contactEndpoints=['/api/contact'];
+export const activeUtilityPaths=[...(utilityStage>=3?['/about-kenshi','/contributors',...(utilityStage>=4?['/search','/random']:[])]:[]),...originalUtilities.map(p=>p.path)];
+export function utilitySource(definition, editableFile, branch='main') {
+  return definition.provenance==='original' ? recordedSource(editableFile,branch) : recordedSource(definition.sourceFile,snapshot.revision);
+}
+export const historicalSourceRedirects=[{from:'/sources/outland.css.txt',to:'https://github.com/mattresspad/kenshi-wiki/blob/'+snapshot.revision+'/src/styles/global.css',status:301},{from:'/sources/wiki-header.css.txt',to:'https://github.com/mattresspad/kenshi-wiki/blob/'+snapshot.revision+'/src/styles/wiki-header.css',status:301}];
+export function isIndexablePath(path){return !['/search','/random','/404','/404.html'].includes(path)&&!path.startsWith('/pages-needing-work/');}
+export function isGeneratedUtilityPath(path){return path.startsWith('/api/')||path==='/404'||path==='/404.html'||path==='/pagefind'||path.startsWith('/pagefind/');}

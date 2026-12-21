@@ -1,0 +1,231 @@
+[
+  [
+    "character-slavery-methods",
+    [
+      "slave-recruits",
+      "generic-recruits"
+    ],
+    "cages by the player|buying their freedom|save|reload|import",
+    "Slavery recruitment describes different purchase and liberation rules, while free recruits may retain hostile AI until reload.",
+    "Test purchase and liberation separately with exact dialogue packages, personalities and prior player hostility; preserve method distinctions.",
+    "The buying-freedom workaround must not be generalized to liberation, and reload/import claims need version-specific tests."
+  ],
+  [
+    "character-agnu-interpretation",
+    [
+      "agnu"
+    ],
+    "Gender Debate|gender|officially|50%|Venge",
+    "Agnu’s article mixes quoted dialogue, exported character-data claims, interpretation of gender and developer intent.",
+    "Verify the referenced dialogue entries and exact character record; distinguish the field value, narrative identity, player interpretations and unsupported claims about developer intent.",
+    "The text is retained for provenance review; a data field or ambiguous scream does not by itself settle narrative interpretation."
+  ],
+  [
+    "character-prisoner-import",
+    [
+      "agnu",
+      "cat"
+    ],
+    "bug|Dead NPCs|import",
+    "Agnu presents a prisoner-import problem as current, while Cat qualifies a similar problem as pre-1.0.",
+    "Compare original revision dates and reproduce unique-prisoner imports on a recorded game version before aligning the instructions.",
+    "These may describe different bugs or an outdated version qualification."
+  ],
+  [
+    "character-bo-world-state",
+    [
+      "bo"
+    ],
+    "not okay|dead|hard lock|Masterwork",
+    "Bo contains claims about Tinfist being treated as dead after a KO, a solo capture lock and equipment dependent on squad size.",
+    "Test the named state predicates, squad AI and equipment roll with controlled settings and save/reload evidence.",
+    "KO, imprisonment and death predicates must not be treated as interchangeable."
+  ],
+  [
+    "character-holy-robot-recruitment",
+    [
+      "holy-nation-robot"
+    ],
+    "25|75|48|once per game",
+    "Holy Nation Robot combines stat predicates, a 48-hour cooldown and a once-per-game/import limit.",
+    "Trace DC_IS_RECRUITABLE, dialogue event memory and cooldown fields; test each branch with a pinned version and isolated saves.",
+    "AND/OR grouping and the distinction between cooldown and one-time event availability remain unverified."
+  ],
+  [
+    "character-sensory-dialogue",
+    [
+      "miu",
+      "pia"
+    ],
+    "radar|before the spiders|Paladin",
+    "Miu and Pia are described as early-warning detectors based on dialogue.",
+    "Check dialogue conditions, perception/range and cooldowns; retain the behavioral description without claiming reliable detection coverage.",
+    "Off-screen dialogue is not proof of continuous or exhaustive threat detection."
+  ],
+  [
+    "character-miu-dialogue-structure",
+    [
+      "miu"
+    ],
+    "editors note|Dialogue A|Dialouge|opions",
+    "Miu’s dialogue walkthrough contains inconsistent labels, branching references and an explicit request for formatting help.",
+    "Map the original dialogue nodes and verify each target before restructuring the transcript.",
+    "Preserve the existing instructions and bookmarks; typographical cleanup alone would not establish correct branch mapping."
+  ],
+  [
+    "character-hamut-spring",
+    [
+      "hamut"
+    ],
+    "Anti-Slavery Guild|Spring|wife",
+    "Hamut’s prose calls Spring an Anti-Slavery Guild and gives differing outcomes for his wife.",
+    "Check the underlying dialogue and distinguish the settlement, faction and alternative dialogue branches.",
+    "Keep the source qualification; neither alternative establishes a single confirmed outcome."
+  ],
+  [
+    "character-yamdu-respawn",
+    [
+      "yamdu"
+    ],
+    "respawn|army of Yamdus",
+    "Yamdu’s repeated recruitment claim depends on non-unique respawn behavior.",
+    "Test recruitment, leaving/reentering the zone and save/reload with exact squad and character IDs.",
+    "A non-unique flag alone does not establish infinite recruitment in every version."
+  ],
+  [
+    "character-profile-comparison",
+    [
+      "agnu",
+      "unique-recruits",
+      "infinite-wingwang"
+    ],
+    "50|strength|Strength|strongest",
+    "Recruit overview and narrative strength comparisons need reconciliation with profile statistics and their qualifications.",
+    "Compare unmodified records, racial multipliers and generated starting values across the referenced profiles.",
+    "A tabulated base value, observed value and narrative superlative may use different contexts."
+  ],
+  [
+    "character-patrol-interpretation",
+    [
+      "high-inquisitor-seta",
+      "high-inquisitor-valtena",
+      "holy-lord-phoenix",
+      "esata-the-stone-golem",
+      "flying-bull",
+      "mukai-the-mountain",
+      "mad-cat-lon",
+      "holy-chosen",
+      "hundred-guardian",
+      "kamikaze",
+      "starving-vagrant",
+      "strayed-paladin"
+    ],
+    "patrol|military|population|frequency|berserk|hunt down",
+    "Patrol changes are used to infer military losses, strategic intent or population changes.",
+    "Trace spawn weights, squad sizes and override predicates independently; separate authored dialogue, derived estimates and observed population or behavior.",
+    "Relative spawn frequency is not a census; changes alone do not establish faction motives."
+  ],
+  [
+    "character-faction-overrides",
+    [
+      "lady-kana",
+      "esata-the-stone-golem",
+      "eyegore"
+    ],
+    "faction|squad|override",
+    "Character records and spawned squads can give different faction affiliations.",
+    "Identify the character record, squad template and override that produce the live allegiance.",
+    "A base FCS faction alone may not describe the spawned character."
+  ],
+  [
+    "character-boss-state-exceptions",
+    [
+      "dust-king",
+      "boss-simion",
+      "lord-yoshinaga",
+      "mad-cat-lon",
+      "tinfist"
+    ],
+    "death|killed|imprisoned|despawn|load|Assassination|level",
+    "Boss pages include death-only state exceptions, despawning, dialogue/save exploits and unusually high skill claims.",
+    "Preserve each stated condition and test its named record, event memory and save state on a pinned version before revising.",
+    "Death, imprisonment, knockout and unload are not interchangeable; exploit and leveling descriptions remain unverified."
+  ],
+  [
+    "character-captivity-hunger",
+    [
+      "queen-of-the-south"
+    ],
+    "Hunger|starve|visual bug",
+    "Queen of the South describes hunger behavior that conflicts with the interface message.",
+    "Check race hunger fields and an observed captivity trial with version and elapsed game time.",
+    "An interface tooltip and exported hunger rate are different evidence; neither alone verifies starvation."
+  ],
+  [
+    "character-errorcode-hex",
+    [
+      "error-code-0xffffff"
+    ],
+    "64-bit|binary notation|overflow",
+    "The imported trivia incorrectly calls 0xFFFFFF the maximum unsigned 64-bit integer and calls hexadecimal binary notation.",
+    "Correct the mathematical statement in a separate editorial change: 0xFFFFFF = 2^24 - 1 = 16777215; the unsigned 64-bit maximum is 2^64 - 1. Keep fictional cause and developer-intent speculation separate.",
+    "The arithmetic discrepancy is established; the lore explanation remains speculation."
+  ],
+  [
+    "character-rebirth-slave-context",
+    [
+      "rebirth-slave"
+    ],
+    "colour armour|Statistics",
+    "Rebirth Slave lacks an explanatory introduction or location, behavior and recruitment context beyond profile tables.",
+    "Restore context from its pinned source revision and character/squad records; compare Lower Servant and Slave without assuming an alias.",
+    "A statistics profile alone does not explain when this distinct record appears."
+  ],
+  [
+    "character-npc-ai-workarounds",
+    [
+      "error-code-0xffffff",
+      "errorcode-0x000000",
+      "guild-plastic-surgeon",
+      "no-face",
+      "reaver-slave",
+      "protector-of-the-flame"
+    ],
+    "save|load|cage|bug|repeat|spawn|unloaded|retreat",
+    "NPC pages describe reload workarounds, unloaded pursuit, repeated enslavement, cage behavior and respawning.",
+    "Reproduce each named instruction using pinned character/squad/dialogue records and fresh plus saved games.",
+    "AI jobs, personality restrictions and persistence can change the outcome; retained advice is not newly verified."
+  ],
+  [
+    "character-incomplete-instructions",
+    [
+      "swamper-casino-dealer",
+      "skeleton-resident"
+    ],
+    "Fill out|16.78|incomplete|out of date",
+    "Casino instructions include an editorial placeholder and an unexplained 16.78% jackpot probability; Skeleton Resident is explicitly incomplete.",
+    "Recover the dialogue outcomes and weight denominator for the casino; complete the resident profile from its source records.",
+    "Do not infer equal outcome probabilities from the displayed choice list."
+  ],
+  [
+    "character-name-intent",
+    [
+      "sandas-noble-guard",
+      "slavemonger"
+    ],
+    "dashes|cut content|intended",
+    "Record-name dashes are treated as evidence of intended removal despite the NPCs appearing in game.",
+    "Separate the observed spawn and naming-fix mod from unverified claims about developer intent.",
+    "Punctuation in a record name is not proof of intended availability."
+  ],
+  [
+    "character-world-state-overview",
+    [
+      "world-states"
+    ],
+    "Generally|Okay|Prosperous|imprison|released",
+    "The overview generalizes death/imprisonment, Okay predicates, release reversals and the meaning of Prosperous override names.",
+    "Check the exact state predicates, override priority and reentry behavior against the sixteen retained notes; preserve explicit Dust King and Hive Queen exceptions.",
+    "A label such as Prosperous is not a measured welfare value, and the overview must not erase character-specific exceptions."
+  ]
+]

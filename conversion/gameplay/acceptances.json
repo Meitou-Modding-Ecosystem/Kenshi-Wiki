@@ -1,0 +1,100 @@
+[
+  {
+    "number": 1,
+    "name": "gameplay-pilots",
+    "folder": "01-gameplay-pilots",
+    "articles": 4,
+    "pages": 1875,
+    "verified": 4,
+    "icons": 0,
+    "links": {
+      "resolved": 10,
+      "introduced": 12,
+      "remaining": 442
+    }
+  },
+  {
+    "number": 2,
+    "name": "technical-structures",
+    "folder": "02-technical-structures",
+    "articles": 3,
+    "pages": 1878,
+    "verified": 7,
+    "icons": 0,
+    "links": {
+      "resolved": 4,
+      "introduced": 0,
+      "remaining": 438
+    }
+  },
+  {
+    "number": 3,
+    "name": "player-walkthroughs",
+    "folder": "03-player-walkthroughs",
+    "articles": 3,
+    "pages": 1882,
+    "verified": 10,
+    "icons": 0,
+    "links": {
+      "resolved": 4,
+      "introduced": 0,
+      "remaining": 434
+    }
+  },
+  {
+    "number": 4,
+    "name": "complex-comparisons",
+    "folder": "04-complex-comparisons",
+    "articles": 3,
+    "pages": 1885,
+    "verified": 13,
+    "icons": 0,
+    "links": {
+      "resolved": 3,
+      "introduced": 1,
+      "remaining": 432
+    }
+  },
+  {
+    "number": 5,
+    "name": "skill-siblings",
+    "folder": "05-skill-siblings",
+    "articles": 24,
+    "pages": 1909,
+    "verified": 37,
+    "icons": 21,
+    "links": {
+      "resolved": 29,
+      "introduced": 1,
+      "remaining": 404
+    }
+  },
+  {
+    "number": 6,
+    "name": "mechanics-and-guides-1",
+    "folder": "06-mechanics-and-guides-1",
+    "articles": 16,
+    "pages": 1925,
+    "verified": 53,
+    "icons": 25,
+    "links": {
+      "resolved": 16,
+      "introduced": 1,
+      "remaining": 389
+    }
+  },
+  {
+    "number": 7,
+    "name": "mechanics-and-guides-2",
+    "folder": "07-mechanics-and-guides-2",
+    "articles": 16,
+    "pages": 1941,
+    "verified": 69,
+    "icons": 41,
+    "links": {
+      "resolved": 17,
+      "introduced": 4,
+      "remaining": 376
+    }
+  }
+]

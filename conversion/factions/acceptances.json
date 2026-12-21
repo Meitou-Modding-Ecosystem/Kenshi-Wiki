@@ -1,0 +1,114 @@
+[
+  {
+    "number": 1,
+    "name": "major-factions",
+    "folder": "01-major-factions",
+    "articles": 4,
+    "pages": 399,
+    "verified": 4,
+    "icons": 0,
+    "links": {
+      "resolved": 5,
+      "introduced": 51,
+      "remaining": 1218
+    }
+  },
+  {
+    "number": 2,
+    "name": "infobox-variants",
+    "folder": "02-infobox-variants",
+    "articles": 2,
+    "pages": 401,
+    "verified": 6,
+    "icons": 0,
+    "links": {
+      "resolved": 2,
+      "introduced": 9,
+      "remaining": 1225
+    }
+  },
+  {
+    "number": 3,
+    "name": "historical-factions",
+    "folder": "03-historical-factions",
+    "articles": 2,
+    "pages": 403,
+    "verified": 8,
+    "icons": 0,
+    "links": {
+      "resolved": 2,
+      "introduced": 2,
+      "remaining": 1225
+    }
+  },
+  {
+    "number": 4,
+    "name": "overview-and-guides",
+    "folder": "04-overview-and-guides",
+    "articles": 3,
+    "pages": 406,
+    "verified": 11,
+    "icons": 0,
+    "links": {
+      "resolved": 2,
+      "introduced": 3,
+      "remaining": 1226
+    }
+  },
+  {
+    "number": 5,
+    "name": "regional-and-smaller-1",
+    "folder": "05-regional-and-smaller-1",
+    "articles": 22,
+    "pages": 428,
+    "verified": 33,
+    "icons": 0,
+    "links": {
+      "resolved": 22,
+      "introduced": 29,
+      "remaining": 1233
+    }
+  },
+  {
+    "number": 6,
+    "name": "regional-and-smaller-2",
+    "folder": "06-regional-and-smaller-2",
+    "articles": 21,
+    "pages": 449,
+    "verified": 54,
+    "icons": 0,
+    "links": {
+      "resolved": 21,
+      "introduced": 23,
+      "remaining": 1235
+    }
+  },
+  {
+    "number": 7,
+    "name": "regional-and-smaller-3",
+    "folder": "07-regional-and-smaller-3",
+    "articles": 21,
+    "pages": 470,
+    "verified": 75,
+    "icons": 0,
+    "links": {
+      "resolved": 21,
+      "introduced": 18,
+      "remaining": 1232
+    }
+  },
+  {
+    "number": 8,
+    "name": "regional-and-smaller-4",
+    "folder": "08-regional-and-smaller-4",
+    "articles": 21,
+    "pages": 491,
+    "verified": 96,
+    "icons": 0,
+    "links": {
+      "resolved": 21,
+      "introduced": 27,
+      "remaining": 1238
+    }
+  }
+]

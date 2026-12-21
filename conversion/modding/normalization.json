@@ -1,0 +1,20 @@
+{
+  "revision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+  "changes": [
+    "Shared imported article framing and native table scrolling; all instructional cells and source order retained.",
+    "Typed fact panels retain source labels and field values without inventing character statistics.",
+    "Code preservation compares the full text of all 67 blocks, normalizing only existing trailing-newline treatment.",
+    "Code examples retain literal line breaks in independently scrolling, keyboard-focusable regions. Home and End reach both horizontal edges; no code text changed."
+  ],
+  "editorial": "No substantive rewrite of imported tutorials; uncertainties remain in the register.",
+  "attributionNesting": {
+    "articleIds": [
+      "dialogue-text-formatting-colors-italics-etc",
+      "translating-mods"
+    ],
+    "sourceRevision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+    "cause": "Unclosed literal i/code examples in inherited tutorials nest the prototype attribution notice instead of keeping it as a direct body child.",
+    "change": "Exclude only the named .fandom-notice from body text/link fingerprints at any depth; original credit, Fandom revision and license are checked independently on every rendered page.",
+    "articleBodyChanged": false
+  }
+}

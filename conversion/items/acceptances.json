@@ -1,0 +1,310 @@
+[
+  {
+    "number": 1,
+    "name": "item-pilots",
+    "folder": "01-item-pilots",
+    "articles": 5,
+    "pages": 1047,
+    "verified": 5,
+    "icons": 4,
+    "links": {
+      "resolved": 7,
+      "introduced": 90,
+      "remaining": 1056
+    }
+  },
+  {
+    "number": 2,
+    "name": "item-structures",
+    "folder": "02-item-structures",
+    "articles": 3,
+    "pages": 1050,
+    "verified": 8,
+    "icons": 7,
+    "links": {
+      "resolved": 3,
+      "introduced": 1,
+      "remaining": 1054
+    }
+  },
+  {
+    "number": 3,
+    "name": "item-comparisons",
+    "folder": "03-item-comparisons",
+    "articles": 3,
+    "pages": 1053,
+    "verified": 11,
+    "icons": 41,
+    "links": {
+      "resolved": 4,
+      "introduced": 7,
+      "remaining": 1057
+    }
+  },
+  {
+    "number": 4,
+    "name": "item-qualifications",
+    "folder": "04-item-qualifications",
+    "articles": 3,
+    "pages": 1056,
+    "verified": 14,
+    "icons": 44,
+    "links": {
+      "resolved": 3,
+      "introduced": 2,
+      "remaining": 1056
+    }
+  },
+  {
+    "number": 5,
+    "name": "weapons-1",
+    "folder": "05-weapons-1",
+    "articles": 22,
+    "pages": 1078,
+    "verified": 36,
+    "icons": 72,
+    "links": {
+      "resolved": 23,
+      "introduced": 10,
+      "remaining": 1043
+    }
+  },
+  {
+    "number": 6,
+    "name": "weapons-2",
+    "folder": "06-weapons-2",
+    "articles": 21,
+    "pages": 1099,
+    "verified": 57,
+    "icons": 77,
+    "links": {
+      "resolved": 22,
+      "introduced": 2,
+      "remaining": 1023
+    }
+  },
+  {
+    "number": 7,
+    "name": "crossbows-1",
+    "folder": "07-crossbows-1",
+    "articles": 10,
+    "pages": 1109,
+    "verified": 67,
+    "icons": 77,
+    "links": {
+      "resolved": 10,
+      "introduced": 4,
+      "remaining": 1017
+    }
+  },
+  {
+    "number": 8,
+    "name": "armour-1",
+    "folder": "08-armour-1",
+    "articles": 24,
+    "pages": 1133,
+    "verified": 91,
+    "icons": 119,
+    "links": {
+      "resolved": 26,
+      "introduced": 9,
+      "remaining": 1000
+    }
+  },
+  {
+    "number": 9,
+    "name": "armour-2",
+    "folder": "09-armour-2",
+    "articles": 23,
+    "pages": 1156,
+    "verified": 114,
+    "icons": 148,
+    "links": {
+      "resolved": 23,
+      "introduced": 1,
+      "remaining": 978
+    }
+  },
+  {
+    "number": 10,
+    "name": "armour-3",
+    "folder": "10-armour-3",
+    "articles": 23,
+    "pages": 1179,
+    "verified": 137,
+    "icons": 175,
+    "links": {
+      "resolved": 25,
+      "introduced": 1,
+      "remaining": 954
+    }
+  },
+  {
+    "number": 11,
+    "name": "armour-4",
+    "folder": "11-armour-4",
+    "articles": 23,
+    "pages": 1202,
+    "verified": 160,
+    "icons": 180,
+    "links": {
+      "resolved": 23,
+      "introduced": 2,
+      "remaining": 933
+    }
+  },
+  {
+    "number": 12,
+    "name": "armour-5",
+    "folder": "12-armour-5",
+    "articles": 23,
+    "pages": 1225,
+    "verified": 183,
+    "icons": 183,
+    "links": {
+      "resolved": 24,
+      "introduced": 0,
+      "remaining": 909
+    }
+  },
+  {
+    "number": 13,
+    "name": "armour-6",
+    "folder": "13-armour-6",
+    "articles": 23,
+    "pages": 1248,
+    "verified": 206,
+    "icons": 183,
+    "links": {
+      "resolved": 23,
+      "introduced": 2,
+      "remaining": 888
+    }
+  },
+  {
+    "number": 14,
+    "name": "limbs-1",
+    "folder": "14-limbs-1",
+    "articles": 19,
+    "pages": 1267,
+    "verified": 225,
+    "icons": 202,
+    "links": {
+      "resolved": 19,
+      "introduced": 2,
+      "remaining": 871
+    }
+  },
+  {
+    "number": 15,
+    "name": "backpacks-1",
+    "folder": "15-backpacks-1",
+    "articles": 12,
+    "pages": 1279,
+    "verified": 237,
+    "icons": 214,
+    "links": {
+      "resolved": 13,
+      "introduced": 0,
+      "remaining": 858
+    }
+  },
+  {
+    "number": 16,
+    "name": "items-1",
+    "folder": "16-items-1",
+    "articles": 23,
+    "pages": 1302,
+    "verified": 260,
+    "icons": 237,
+    "links": {
+      "resolved": 24,
+      "introduced": 20,
+      "remaining": 854
+    }
+  },
+  {
+    "number": 17,
+    "name": "items-2",
+    "folder": "17-items-2",
+    "articles": 23,
+    "pages": 1325,
+    "verified": 283,
+    "icons": 260,
+    "links": {
+      "resolved": 24,
+      "introduced": 14,
+      "remaining": 844
+    }
+  },
+  {
+    "number": 18,
+    "name": "items-3",
+    "folder": "18-items-3",
+    "articles": 23,
+    "pages": 1348,
+    "verified": 306,
+    "icons": 281,
+    "links": {
+      "resolved": 23,
+      "introduced": 13,
+      "remaining": 834
+    }
+  },
+  {
+    "number": 19,
+    "name": "items-4",
+    "folder": "19-items-4",
+    "articles": 23,
+    "pages": 1371,
+    "verified": 329,
+    "icons": 299,
+    "links": {
+      "resolved": 25,
+      "introduced": 33,
+      "remaining": 842
+    }
+  },
+  {
+    "number": 20,
+    "name": "items-5",
+    "folder": "20-items-5",
+    "articles": 23,
+    "pages": 1394,
+    "verified": 352,
+    "icons": 319,
+    "links": {
+      "resolved": 25,
+      "introduced": 2,
+      "remaining": 819
+    }
+  },
+  {
+    "number": 21,
+    "name": "items-6",
+    "folder": "21-items-6",
+    "articles": 22,
+    "pages": 1416,
+    "verified": 374,
+    "icons": 338,
+    "links": {
+      "resolved": 22,
+      "introduced": 4,
+      "remaining": 801
+    }
+  },
+  {
+    "number": 22,
+    "name": "maps-1",
+    "folder": "22-maps-1",
+    "articles": 16,
+    "pages": 1432,
+    "verified": 390,
+    "icons": 354,
+    "links": {
+      "resolved": 16,
+      "introduced": 0,
+      "remaining": 785
+    }
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "number": 1,
+    "name": "representative-structures",
+    "folder": "01-representative-structures",
+    "articles": 3,
+    "pages": 2298,
+    "verified": 3,
+    "icons": 0,
+    "links": {
+      "resolved": 3,
+      "introduced": 3,
+      "remaining": 193
+    }
+  },
+  {
+    "number": 2,
+    "name": "long-reference-material",
+    "folder": "02-long-reference-material",
+    "articles": 4,
+    "pages": 2302,
+    "verified": 7,
+    "icons": 0,
+    "links": {
+      "resolved": 3,
+      "introduced": 0,
+      "remaining": 190
+    }
+  },
+  {
+    "number": 3,
+    "name": "world-and-history",
+    "folder": "03-world-and-history",
+    "articles": 5,
+    "pages": 2307,
+    "verified": 12,
+    "icons": 0,
+    "links": {
+      "resolved": 2,
+      "introduced": 1,
+      "remaining": 189
+    }
+  },
+  {
+    "number": 4,
+    "name": "historical-wiki",
+    "folder": "04-historical-wiki",
+    "articles": 4,
+    "pages": 2311,
+    "verified": 16,
+    "icons": 0,
+    "links": {
+      "resolved": 1,
+      "introduced": 5,
+      "remaining": 193
+    }
+  }
+]

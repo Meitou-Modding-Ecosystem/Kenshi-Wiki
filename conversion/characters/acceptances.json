@@ -1,0 +1,324 @@
+[
+  {
+    "number": 1,
+    "name": "character-pilots",
+    "folder": "01-character-pilots",
+    "articles": 4,
+    "pages": 576,
+    "verified": 4,
+    "icons": 0,
+    "links": {
+      "resolved": 6,
+      "introduced": 71,
+      "remaining": 1288
+    }
+  },
+  {
+    "number": 2,
+    "name": "recruit-indexes",
+    "folder": "02-recruit-indexes",
+    "articles": 3,
+    "pages": 579,
+    "verified": 7,
+    "icons": 0,
+    "links": {
+      "resolved": 3,
+      "introduced": 2,
+      "remaining": 1287
+    }
+  },
+  {
+    "number": 3,
+    "name": "varied-statistics-and-stock",
+    "folder": "03-varied-statistics-and-stock",
+    "articles": 3,
+    "pages": 582,
+    "verified": 10,
+    "icons": 33,
+    "links": {
+      "resolved": 3,
+      "introduced": 18,
+      "remaining": 1302
+    }
+  },
+  {
+    "number": 4,
+    "name": "removed-characters",
+    "folder": "04-removed-characters",
+    "articles": 1,
+    "pages": 583,
+    "verified": 11,
+    "icons": 33,
+    "links": {
+      "resolved": 1,
+      "introduced": 1,
+      "remaining": 1302
+    }
+  },
+  {
+    "number": 5,
+    "name": "recruits-1",
+    "folder": "05-recruits-1",
+    "articles": 24,
+    "pages": 607,
+    "verified": 35,
+    "icons": 36,
+    "links": {
+      "resolved": 24,
+      "introduced": 13,
+      "remaining": 1291
+    }
+  },
+  {
+    "number": 6,
+    "name": "recruits-2",
+    "folder": "06-recruits-2",
+    "articles": 23,
+    "pages": 630,
+    "verified": 58,
+    "icons": 36,
+    "links": {
+      "resolved": 23,
+      "introduced": 6,
+      "remaining": 1274
+    }
+  },
+  {
+    "number": 7,
+    "name": "recruits-3",
+    "folder": "07-recruits-3",
+    "articles": 23,
+    "pages": 653,
+    "verified": 81,
+    "icons": 36,
+    "links": {
+      "resolved": 23,
+      "introduced": 3,
+      "remaining": 1254
+    }
+  },
+  {
+    "number": 8,
+    "name": "recruits-4",
+    "folder": "08-recruits-4",
+    "articles": 23,
+    "pages": 676,
+    "verified": 104,
+    "icons": 36,
+    "links": {
+      "resolved": 23,
+      "introduced": 2,
+      "remaining": 1233
+    }
+  },
+  {
+    "number": 9,
+    "name": "traders-1",
+    "folder": "09-traders-1",
+    "articles": 24,
+    "pages": 700,
+    "verified": 128,
+    "icons": 36,
+    "links": {
+      "resolved": 24,
+      "introduced": 4,
+      "remaining": 1213
+    }
+  },
+  {
+    "number": 10,
+    "name": "bosses-1",
+    "folder": "10-bosses-1",
+    "articles": 20,
+    "pages": 720,
+    "verified": 148,
+    "icons": 36,
+    "links": {
+      "resolved": 22,
+      "introduced": 21,
+      "remaining": 1212
+    }
+  },
+  {
+    "number": 11,
+    "name": "bosses-2",
+    "folder": "11-bosses-2",
+    "articles": 20,
+    "pages": 740,
+    "verified": 168,
+    "icons": 36,
+    "links": {
+      "resolved": 20,
+      "introduced": 15,
+      "remaining": 1207
+    }
+  },
+  {
+    "number": 12,
+    "name": "bosses-3",
+    "folder": "12-bosses-3",
+    "articles": 20,
+    "pages": 760,
+    "verified": 188,
+    "icons": 36,
+    "links": {
+      "resolved": 20,
+      "introduced": 24,
+      "remaining": 1211
+    }
+  },
+  {
+    "number": 13,
+    "name": "npcs-1",
+    "folder": "13-npcs-1",
+    "articles": 25,
+    "pages": 785,
+    "verified": 213,
+    "icons": 74,
+    "links": {
+      "resolved": 25,
+      "introduced": 4,
+      "remaining": 1190
+    }
+  },
+  {
+    "number": 14,
+    "name": "npcs-2",
+    "folder": "14-npcs-2",
+    "articles": 25,
+    "pages": 810,
+    "verified": 238,
+    "icons": 81,
+    "links": {
+      "resolved": 25,
+      "introduced": 5,
+      "remaining": 1170
+    }
+  },
+  {
+    "number": 15,
+    "name": "npcs-3",
+    "folder": "15-npcs-3",
+    "articles": 25,
+    "pages": 835,
+    "verified": 263,
+    "icons": 81,
+    "links": {
+      "resolved": 25,
+      "introduced": 4,
+      "remaining": 1149
+    }
+  },
+  {
+    "number": 16,
+    "name": "npcs-4",
+    "folder": "16-npcs-4",
+    "articles": 25,
+    "pages": 860,
+    "verified": 288,
+    "icons": 81,
+    "links": {
+      "resolved": 26,
+      "introduced": 5,
+      "remaining": 1128
+    }
+  },
+  {
+    "number": 17,
+    "name": "npcs-5",
+    "folder": "17-npcs-5",
+    "articles": 25,
+    "pages": 885,
+    "verified": 313,
+    "icons": 81,
+    "links": {
+      "resolved": 25,
+      "introduced": 6,
+      "remaining": 1109
+    }
+  },
+  {
+    "number": 18,
+    "name": "npcs-6",
+    "folder": "18-npcs-6",
+    "articles": 25,
+    "pages": 910,
+    "verified": 338,
+    "icons": 81,
+    "links": {
+      "resolved": 25,
+      "introduced": 3,
+      "remaining": 1087
+    }
+  },
+  {
+    "number": 19,
+    "name": "npcs-7",
+    "folder": "19-npcs-7",
+    "articles": 25,
+    "pages": 935,
+    "verified": 363,
+    "icons": 81,
+    "links": {
+      "resolved": 25,
+      "introduced": 4,
+      "remaining": 1066
+    }
+  },
+  {
+    "number": 20,
+    "name": "npcs-8",
+    "folder": "20-npcs-8",
+    "articles": 25,
+    "pages": 960,
+    "verified": 388,
+    "icons": 81,
+    "links": {
+      "resolved": 25,
+      "introduced": 0,
+      "remaining": 1041
+    }
+  },
+  {
+    "number": 21,
+    "name": "npcs-9",
+    "folder": "21-npcs-9",
+    "articles": 25,
+    "pages": 985,
+    "verified": 413,
+    "icons": 83,
+    "links": {
+      "resolved": 25,
+      "introduced": 2,
+      "remaining": 1018
+    }
+  },
+  {
+    "number": 22,
+    "name": "npcs-10",
+    "folder": "22-npcs-10",
+    "articles": 24,
+    "pages": 1009,
+    "verified": 437,
+    "icons": 83,
+    "links": {
+      "resolved": 24,
+      "introduced": 3,
+      "remaining": 997
+    }
+  },
+  {
+    "number": 23,
+    "name": "npcs-11",
+    "folder": "23-npcs-11",
+    "articles": 24,
+    "pages": 1033,
+    "verified": 461,
+    "icons": 83,
+    "links": {
+      "resolved": 24,
+      "introduced": 0,
+      "remaining": 973
+    }
+  }
+]

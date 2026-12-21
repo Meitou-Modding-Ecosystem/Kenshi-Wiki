@@ -1,0 +1,142 @@
+[
+  {
+    "number": 1,
+    "name": "shop-pilots",
+    "folder": "01-shop-pilots",
+    "articles": 3,
+    "pages": 1742,
+    "verified": 3,
+    "icons": 34,
+    "links": {
+      "resolved": 6,
+      "introduced": 5,
+      "remaining": 573
+    }
+  },
+  {
+    "number": 2,
+    "name": "shop-structures",
+    "folder": "02-shop-structures",
+    "articles": 3,
+    "pages": 1745,
+    "verified": 6,
+    "icons": 39,
+    "links": {
+      "resolved": 3,
+      "introduced": 1,
+      "remaining": 571
+    }
+  },
+  {
+    "number": 3,
+    "name": "historical-vendors",
+    "folder": "03-historical-vendors",
+    "articles": 2,
+    "pages": 1747,
+    "verified": 8,
+    "icons": 39,
+    "links": {
+      "resolved": 2,
+      "introduced": 0,
+      "remaining": 569
+    }
+  },
+  {
+    "number": 4,
+    "name": "vendor-tutorials",
+    "folder": "04-vendor-tutorials",
+    "articles": 2,
+    "pages": 1749,
+    "verified": 10,
+    "icons": 39,
+    "links": {
+      "resolved": 2,
+      "introduced": 2,
+      "remaining": 569
+    }
+  },
+  {
+    "number": 5,
+    "name": "trading-directories",
+    "folder": "05-trading-directories",
+    "articles": 5,
+    "pages": 1754,
+    "verified": 15,
+    "icons": 39,
+    "links": {
+      "resolved": 13,
+      "introduced": 0,
+      "remaining": 556
+    }
+  },
+  {
+    "number": 6,
+    "name": "shop-siblings-1",
+    "folder": "06-shop-siblings-1",
+    "articles": 22,
+    "pages": 1776,
+    "verified": 37,
+    "icons": 119,
+    "links": {
+      "resolved": 24,
+      "introduced": 2,
+      "remaining": 534
+    }
+  },
+  {
+    "number": 7,
+    "name": "shop-siblings-2",
+    "folder": "07-shop-siblings-2",
+    "articles": 22,
+    "pages": 1798,
+    "verified": 59,
+    "icons": 124,
+    "links": {
+      "resolved": 25,
+      "introduced": 0,
+      "remaining": 509
+    }
+  },
+  {
+    "number": 8,
+    "name": "shop-siblings-3",
+    "folder": "08-shop-siblings-3",
+    "articles": 22,
+    "pages": 1820,
+    "verified": 81,
+    "icons": 134,
+    "links": {
+      "resolved": 23,
+      "introduced": 1,
+      "remaining": 487
+    }
+  },
+  {
+    "number": 9,
+    "name": "shop-siblings-4",
+    "folder": "09-shop-siblings-4",
+    "articles": 22,
+    "pages": 1842,
+    "verified": 103,
+    "icons": 139,
+    "links": {
+      "resolved": 23,
+      "introduced": 0,
+      "remaining": 464
+    }
+  },
+  {
+    "number": 10,
+    "name": "shop-siblings-5",
+    "folder": "10-shop-siblings-5",
+    "articles": 22,
+    "pages": 1864,
+    "verified": 125,
+    "icons": 139,
+    "links": {
+      "resolved": 24,
+      "introduced": 0,
+      "remaining": 440
+    }
+  }
+]

@@ -1,0 +1,104 @@
+[
+  [
+    "modding-missing-media",
+    null,
+    "File:|screenshot|image|picture|diagram|attachment",
+    "Instructional screenshots, diagrams and attachment references were flattened or omitted by the import; retained text is not complete media coverage.",
+    "Preserve the imported instructions and qualifications. Verify against the named software/game version and an independently reproducible example before correcting.",
+    "Source descriptions and examples are not a new execution test; missing media may omit essential context."
+  ],
+  [
+    "modding-versions",
+    null,
+    "Blender|version|outdated|WIP|unfinished|deprecated",
+    "Tutorial versions, WIP statements and project compatibility remain as documented; do not imply validation against newer tools.",
+    "Preserve the imported instructions and qualifications. Verify against the named software/game version and an independently reproducible example before correcting.",
+    "Source descriptions and examples are not a new execution test; missing media may omit essential context."
+  ],
+  [
+    "modding-record-editing",
+    null,
+    "override|duplicat|delete|reference|save|import",
+    "FCS editing, shared records and save/import behavior require versioned record and runtime validation; retain field names and warnings.",
+    "Preserve the imported instructions and qualifications. Verify against the named software/game version and an independently reproducible example before correcting.",
+    "Source descriptions and examples are not a new execution test; missing media may omit essential context."
+  ],
+  [
+    "modding-dialogue",
+    null,
+    "condition|effect|trigger|chance|dialogue",
+    "Dialogue condition, probability, ownership and effect interpretations remain imported claims pending targeted tests.",
+    "Preserve the imported instructions and qualifications. Verify against the named software/game version and an independently reproducible example before correcting.",
+    "Source descriptions and examples are not a new execution test; missing media may omit essential context."
+  ],
+  [
+    "modding-assets",
+    null,
+    "skeleton|rig|bone|quaternion|rotation|mesh|material",
+    "Asset transforms, skeleton conventions and format constraints need preserved tool versions, sample assets and reproduction evidence.",
+    "Preserve the imported instructions and qualifications. Verify against the named software/game version and an independently reproducible example before correcting.",
+    "Source descriptions and examples are not a new execution test; missing media may omit essential context."
+  ],
+  [
+    "modding-scripts",
+    null,
+    "script|shader|mask|particle|code",
+    "Technical examples retain their exact source text; execution, rendering and failure behavior have not been newly tested.",
+    "Preserve the imported instructions and qualifications. Verify against the named software/game version and an independently reproducible example before correcting.",
+    "Source descriptions and examples are not a new execution test; missing media may omit essential context."
+  ],
+  [
+    "modding-project-status",
+    [
+      "modding/meitou",
+      "modding/meitou/porting-re-kenshi-mods",
+      "kenshi-unofficial-multiplayer-mod"
+    ],
+    "test|version|release|experimental|compatib",
+    "Project descriptions and compatibility observations are pinned historical evidence; availability is not current compatibility verification.",
+    "Preserve the imported instructions and qualifications. Verify against the named software/game version and an independently reproducible example before correcting.",
+    "Source descriptions and examples are not a new execution test; missing media may omit essential context."
+  ],
+  [
+    "modding-multiplayer-claims",
+    [
+      "kenshi-unofficial-multiplayer-mod"
+    ],
+    "2–6|dedicated|synchron|host-only|Nexus|praised|recommend",
+    "The imported multiplayer overview makes specific player-count, synchronization, installation and hosting claims without a pinned release or test record. Its linked project needs an independent comparison before endorsing those claims.",
+    "Compare the cited The404Studios/Kenshi-Online implementation, release notes and reproducible sessions; retain original wording and citation until editorial correction is supported.",
+    "Project identity, feature coverage, server-provider claims and reception are not established by this conversion."
+  ],
+  [
+    "modding-quaternion-explanation",
+    [
+      "user-node-rotations-quarternions"
+    ],
+    "four rotation axes|plane 6|plane 1|default rotation",
+    "The quaternion explanation uses an informal axes/planes analogy and depends on omitted charts. Preserve all 64 numeric blocks while flagging the mathematical explanation and context.",
+    "Restore the credited companion diagrams and check the coordinate convention with a reproducible asset before rewriting.",
+    "The copied numeric examples are not verified rotations."
+  ],
+  [
+    "modding-journal-contradictions",
+    [
+      "creating-a-rideable-animal/vehicle",
+      "making-custom-ragdoll"
+    ],
+    "not true|false|Scrap|Edit|test|journal",
+    "These guides contain dated journal entries and later reversals. Retain chronology, explicit corrections and the PR43 additions; a cohesive tested recipe is separate editorial work.",
+    "Reproduce the named Blender/plugin/game versions, then reconcile the author’s dated claims with credit and evidence.",
+    "No fresh rigging or ragdoll test was performed."
+  ],
+  [
+    "modding-literal-markup",
+    [
+      "dialogue-text-formatting-colors-italics-etc",
+      "translating-mods"
+    ],
+    "<i>|<code>|italic|colour|color",
+    "Literal formatting examples contain unclosed inline markup in the pinned import. It also nests the prototype attribution notice in the body; the preservation comparison now isolates that named notice while retaining all instructional words.",
+    "Compare the original Fandom formatting examples with the pinned Markdown before changing escaping or presentation. Keep attribution separately verified.",
+    "Source example rendering has not been established as a faithful representation of the author’s intended syntax."
+  ]
+]

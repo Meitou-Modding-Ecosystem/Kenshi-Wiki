@@ -1,0 +1,68 @@
+[
+  {
+    "name": "manufacturer-pilots",
+    "resolved": [
+      "/ancient",
+      "/ancient-manufacturer",
+      "/category/manufacturers",
+      "/category/removed-content",
+      "/catun-scrapmaster",
+      "/catun-scrapmaster-manufacturer",
+      "/edgewalkers"
+    ],
+    "introduced": [
+      "/old-eye-blades",
+      "/ore-mine",
+      "/ore-mining"
+    ]
+  },
+  {
+    "name": "historical-structures",
+    "resolved": [
+      "/adventurers-guild-alpha",
+      "/blackened-chain-headwrap",
+      "/ore-mine"
+    ],
+    "introduced": []
+  },
+  {
+    "name": "historical-qualifications",
+    "resolved": [
+      "/old-eye-blades",
+      "/samurai-lord",
+      "/shopkeepers-backpack"
+    ],
+    "introduced": []
+  },
+  {
+    "name": "remaining-manufacturers-and-history",
+    "resolved": [
+      "/bandits",
+      "/carbon",
+      "/chain-headwrap",
+      "/dead-cat",
+      "/dried-gristle-flaps",
+      "/flat-topper",
+      "/heavy-iron-club",
+      "/homemade",
+      "/imperial-lords",
+      "/jacket",
+      "/metal-purity",
+      "/narcotics",
+      "/ore-mining",
+      "/potatoes",
+      "/raider-armour",
+      "/sand-ninjas-alpha",
+      "/skeleton-smiths",
+      "/skeleton-smiths-manufacturer",
+      "/the-holy-empire",
+      "/the-old-empire",
+      "/truth-two",
+      "/unknown",
+      "/unknown-manufacturer"
+    ],
+    "introduced": [
+      "/category/pages-with-unmapped-item-name"
+    ]
+  }
+]

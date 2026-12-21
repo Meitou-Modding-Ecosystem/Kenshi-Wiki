@@ -1,0 +1,114 @@
+[
+  {
+    "name": "race-pilots",
+    "resolved": [
+      "/greenlander",
+      "/hive-worker-drone",
+      "/skeleton-race"
+    ],
+    "introduced": [
+      "/alpha-fishman",
+      "/blackened-chain-hive-shirt",
+      "/cannibal-skav",
+      "/deadhive-prince",
+      "/deadhive-soldier",
+      "/deadhive-worker",
+      "/engineer",
+      "/fishman",
+      "/flared-helmet",
+      "/hachigane",
+      "/heavy-weapons",
+      "/hiver-chain-shirt",
+      "/karuta-zukin",
+      "/kusari-zukin",
+      "/labouring",
+      "/leather-hive-vest",
+      "/masked-helmet",
+      "/robots",
+      "/rusted-hive-shirt",
+      "/science",
+      "/shek/health",
+      "/side-angle-hachigane",
+      "/skeleton-log-head-mkii",
+      "/skeleton-mkii-screamer",
+      "/skeleton-p4mkii",
+      "/southern-hive-prince",
+      "/southern-hive-soldier-drone",
+      "/visored-helmet",
+      "/whistler"
+    ]
+  },
+  {
+    "name": "race-structures",
+    "resolved": [
+      "/how-to-make-a-new-race",
+      "/races",
+      "/whistler"
+    ],
+    "introduced": [
+      "/armour-smith",
+      "/blunt",
+      "/category/character",
+      "/category/race",
+      "/crossbow-smith",
+      "/hackers",
+      "/hats",
+      "/katanas",
+      "/melee-attack",
+      "/melee-defence",
+      "/perception",
+      "/polearms-class",
+      "/precision-shooting",
+      "/sabres",
+      "/weapon-smith-skill"
+    ]
+  },
+  {
+    "name": "race-siblings-1",
+    "resolved": [
+      "/alpha-fishman",
+      "/cannibal-race",
+      "/cannibal-skav",
+      "/deadhive-prince",
+      "/deadhive-soldier",
+      "/deadhive-worker",
+      "/fishman",
+      "/hive",
+      "/hive-prince",
+      "/hive-queen",
+      "/hive-soldier-drone",
+      "/human",
+      "/p4-unit",
+      "/robots"
+    ],
+    "introduced": [
+      "/bookshop-trader",
+      "/hive-prisoner-shackles",
+      "/pearl-vase",
+      "/weapon-smith"
+    ]
+  },
+  {
+    "name": "race-siblings-2",
+    "resolved": [
+      "/scorchlander",
+      "/screamer-mki",
+      "/shek",
+      "/shek/health",
+      "/skeleton",
+      "/skeleton-log-head-mkii",
+      "/skeleton-mkii-screamer",
+      "/skeleton-no-head-mkii",
+      "/skeleton-p4mkii",
+      "/soldierbot",
+      "/southern-hive-prince",
+      "/southern-hive-soldier-drone",
+      "/southern-hive-worker-drone"
+    ],
+    "introduced": [
+      "/blunt-weapons",
+      "/shek/lore",
+      "/stronger-opponent-logic"
+    ]
+  }
+]

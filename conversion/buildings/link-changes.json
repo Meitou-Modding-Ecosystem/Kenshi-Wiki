@@ -1,0 +1,329 @@
+[
+  {
+    "name": "building-pilots",
+    "resolved": [
+      "/category/buildings",
+      "/small-shack",
+      "/stone-processor",
+      "/weapon-smithing-bench"
+    ],
+    "introduced": [
+      "/advanced-weapon-smithing-tech",
+      "/defensive-structures",
+      "/flat-shelter",
+      "/hydroponic-riceweed",
+      "/hydroponic-wheatstraw",
+      "/mounted-crossbow-mkii",
+      "/oil-drill",
+      "/oil-refinery",
+      "/outpost-s-ii",
+      "/outpost-s-v",
+      "/powered-stone-refinery-tech",
+      "/smithing-tech",
+      "/stone-refinery-upgrade-tech"
+    ]
+  },
+  {
+    "name": "building-variants",
+    "resolved": [
+      "/fabric-loom-cotton",
+      "/medical-workbench",
+      "/wind-generator"
+    ],
+    "introduced": [
+      "/advanced-wind-generator-theory-tech",
+      "/automatic-loom-cotton-tech",
+      "/category/power",
+      "/fabric-manufacture-tech",
+      "/wind-generator-theory-tech"
+    ]
+  },
+  {
+    "name": "building-conditions",
+    "resolved": [
+      "/cactus-farm",
+      "/food-store",
+      "/oil-drill"
+    ],
+    "introduced": [
+      "/buildings",
+      "/cactus-farming-tech",
+      "/category/storage",
+      "/item-storage-tech",
+      "/jobs"
+    ]
+  },
+  {
+    "name": "building-overviews",
+    "resolved": [
+      "/buildings-list",
+      "/clothing-bench",
+      "/storage"
+    ],
+    "introduced": [
+      "/baking-tech",
+      "/cotton-farming-tech",
+      "/gear-storage-tech",
+      "/grog-distillation-tech",
+      "/hemp-based-fabric-tech",
+      "/hemp-farming-tech",
+      "/public-sales-tech",
+      "/rum-brewing-tech",
+      "/storage-boxes-crafting-tech",
+      "/storage-boxes-farming-tech",
+      "/storage-boxes-ore-tech",
+      "/storage-boxes-tech"
+    ]
+  },
+  {
+    "name": "building-siblings-1",
+    "resolved": [
+      "/animal-feeder",
+      "/armour-storage",
+      "/arrow-making-bench",
+      "/assassination-dummy",
+      "/battery-bank",
+      "/bed",
+      "/biofuel-distillery",
+      "/biofuel-distillery-greenfruit",
+      "/biofuel-distillery-hemp",
+      "/biofuel-distillery-wheatstraw",
+      "/boltbox",
+      "/bread-basket",
+      "/bread-oven",
+      "/bughouse",
+      "/camp-bed",
+      "/campfire",
+      "/camping",
+      "/ceiling-fan-lamp",
+      "/ceiling-lamp",
+      "/chain-armour-crafting-bench",
+      "/chainmail-sheet-fabrication-bench",
+      "/cooking-pit",
+      "/tents"
+    ],
+    "introduced": [
+      "/assassin-training-tech",
+      "/batteries-tech",
+      "/battery-capacity-tech",
+      "/battery-power-tech",
+      "/beds-tech",
+      "/category/pages-using-duplicate-arguments-in-template-calls",
+      "/chain-armour-crafting-tech",
+      "/hemp-oil-biofuel-tech",
+      "/indoor-lighting-tech"
+    ]
+  },
+  {
+    "name": "building-siblings-2",
+    "resolved": [
+      "/cooking-stove",
+      "/copper-alloy-bench",
+      "/corpse-furnace",
+      "/cotton-farm",
+      "/crossbow-crafting-bench",
+      "/crossbow-locker",
+      "/defensive-gates",
+      "/defensive-structures",
+      "/defensive-walls",
+      "/display-stand",
+      "/double-barrel-harpoon-turret",
+      "/electrical-torch-post",
+      "/electrical-workbench",
+      "/fabric-chest",
+      "/fabric-loom-hemp",
+      "/fabric-looms",
+      "/flat-shelter",
+      "/flour-storage",
+      "/general-storage-boxes",
+      "/general-storage-chest",
+      "/generator-ii",
+      "/grain-silo"
+    ],
+    "introduced": [
+      "/amplified-generators-tech",
+      "/automatic-flour-grinding-tech",
+      "/automatic-loom-hemp-tech",
+      "/corpse-disposal",
+      "/defensive-walls-tech",
+      "/double-barrel-turret-spotlight-fitting-tech",
+      "/heavy-generator-theory-tech",
+      "/large-defensive-walls",
+      "/large-defensive-walls-tech",
+      "/makeshift-walls-tech",
+      "/mounted-crossbows-tech",
+      "/strong-defensive-walls"
+    ]
+  },
+  {
+    "name": "building-siblings-3",
+    "resolved": [
+      "/grog-barrels",
+      "/grog-machine",
+      "/harpoon-turret",
+      "/heavy-armour-smithy",
+      "/hemp-farm",
+      "/hemp-processor",
+      "/hydroponic-hemp",
+      "/hydroponic-riceweed",
+      "/hydroponic-vegetables",
+      "/hydroponic-wheatstraw",
+      "/hydroponics",
+      "/iron-refinery",
+      "/item-furnace",
+      "/l-house",
+      "/leather-armour-crafting-bench",
+      "/leather-tanning-bench",
+      "/light-post",
+      "/lighting",
+      "/locksmith-training-box",
+      "/longhouse",
+      "/makeshift-gate",
+      "/manual-iron-refinery"
+    ],
+    "introduced": [
+      "/biofuel",
+      "/farming-tech",
+      "/iron-plates-iv",
+      "/iron-plates-tech",
+      "/leather-armour-crafting",
+      "/light-post-tech",
+      "/lockpick-training-tech",
+      "/weapon-melting"
+    ]
+  },
+  {
+    "name": "building-siblings-4",
+    "resolved": [
+      "/manual-oil-drill",
+      "/medicrate",
+      "/mercenary-tent",
+      "/metal-chest",
+      "/metal-wallhouse",
+      "/mounted-crossbow",
+      "/mounted-crossbow-mkii",
+      "/multi-barrel-harpoon-turret",
+      "/oil-refinery",
+      "/oil-silo",
+      "/ore-drill",
+      "/outhouse",
+      "/outpost-s-i",
+      "/outpost-s-ii",
+      "/outpost-s-iii",
+      "/outpost-s-iv",
+      "/outpost-s-v",
+      "/peeler-machine",
+      "/plate-beating-station",
+      "/power",
+      "/prisoner-cage",
+      "/prisoner-pole"
+    ],
+    "introduced": [
+      "/composite-runners",
+      "/crossbow-turret-spotlight-fitting-tech",
+      "/crossbow-turret-strings-tech",
+      "/imprisonment-tech"
+    ]
+  },
+  {
+    "name": "building-siblings-5",
+    "resolved": [
+      "/rain-collector",
+      "/ramps",
+      "/research-bench",
+      "/riceweed-farm",
+      "/robotics-bench",
+      "/rum-barrels",
+      "/rum-still",
+      "/sake-barrels",
+      "/sake-still",
+      "/scrap-tent",
+      "/searchlight",
+      "/shop-counter",
+      "/skeleton-limb-bench",
+      "/skeleton-repair-bed",
+      "/small-generator",
+      "/small-research-bench",
+      "/small-wind-generator",
+      "/snailhouse",
+      "/spotlight",
+      "/stationhouse",
+      "/steel-refinery",
+      "/stephouse"
+    ],
+    "introduced": [
+      "/basic-exterior-lighting-tech",
+      "/rain-collector-tech",
+      "/search-lights-tech",
+      "/skeleton-repair-beds-tech",
+      "/upgraded-small-generators-tech"
+    ]
+  },
+  {
+    "name": "building-siblings-6",
+    "resolved": [
+      "/stone-mine",
+      "/storage-armour-plate",
+      "/storage-building-materials",
+      "/storage-cactus",
+      "/storage-chainmail",
+      "/storage-copper",
+      "/storage-copper-alloys",
+      "/storage-cotton",
+      "/storage-crossbow-parts",
+      "/storage-electricals",
+      "/storage-fuel",
+      "/storage-greenfruit",
+      "/storage-hashish",
+      "/storage-hemp",
+      "/storage-iron-plates",
+      "/storage-leather",
+      "/storage-meat",
+      "/storage-ore",
+      "/storage-riceweed",
+      "/storage-robotics",
+      "/storage-skins",
+      "/storage-steel-bars"
+    ],
+    "introduced": [
+      "/advanced-stone-mining-tech",
+      "/improved-stone-mining-tech",
+      "/storage-boxes-crafting"
+    ]
+  },
+  {
+    "name": "building-siblings-7",
+    "resolved": [
+      "/storage-stones",
+      "/storage-wheatstraw",
+      "/storm-house",
+      "/swamp-dome",
+      "/swamp-house",
+      "/swamp-shack",
+      "/swamp-store",
+      "/thief-training-boxes",
+      "/torch-post",
+      "/training",
+      "/training-dummy",
+      "/training-turret",
+      "/turrets",
+      "/vegetable-farm",
+      "/watchtower",
+      "/water-tank",
+      "/water-tower",
+      "/weapon-cabinet",
+      "/weapon-stand",
+      "/well",
+      "/wheat-farm",
+      "/y-house"
+    ],
+    "introduced": [
+      "/simple-training-dummies-tech",
+      "/small-house-tech",
+      "/thievery-training-tech",
+      "/training-tech",
+      "/turret-training-tech",
+      "/wells-tech"
+    ]
+  }
+]
