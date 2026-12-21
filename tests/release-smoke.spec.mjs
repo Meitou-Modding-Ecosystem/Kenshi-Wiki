@@ -15,9 +15,9 @@ for(const phone of [false,true])for(const theme of ['light','dark'])test('deploy
  await page.locator('[data-member="/catun"]').click();await page.waitForLoadState('load');
  await expect(page.locator('h1')).toHaveText('Catun');
  await expect(page.locator('html')).toHaveAttribute('data-theme',theme);
- await expect(page.locator('link[rel=canonical]')).toHaveAttribute('href','https://kenshi.wiki/catun');
+ await expect(page.locator('link[rel=canonical]')).toHaveAttribute('href','https://kenshiwiki.com/catun');
  await expect(page.locator('.factbox')).toContainText('Bonefields');
- await expect(page.getByRole('link',{name:'Recorded Markdown'})).toHaveAttribute('href',/github\.com\/mattresspad\/kenshi-wiki\/blob\/[a-f0-9]{40}\//);
+ await expect(page.getByRole('link',{name:'Recorded Markdown'})).toHaveAttribute('href',/github\.com\/Meitou-Modding-Ecosystem\/Kenshi-Wiki\/blob\/[a-f0-9]{40}\//);
  if(process.env.WIKI_EDIT_BRANCH){if(phone){await page.locator('#tools > summary').click();await expect(page.locator('.small-tools').getByRole('link',{name:'Edit on GitHub',exact:true})).toHaveAttribute('href',/\/edit\/main\/src\/content\/articles\/locations\/towns\/catun\.md$/);await page.keyboard.press('Escape');}
  else await expect(page.locator('.wide-tools').getByRole('link',{name:'Edit on GitHub',exact:true})).toHaveAttribute('href',/\/edit\/main\/src\/content\/articles\/locations\/towns\/catun\.md$/);}
  if(phone){await page.locator('#toggle-navigation').click();await page.keyboard.press('Escape');await expect(page.locator('#toggle-navigation')).toBeFocused();}
@@ -44,18 +44,17 @@ test('deployed title search, full-text index and random navigation',async({page,
  expect(pool).toContain(new URL(page.url()).pathname);
 });
 
-// Preview versions must never accept contact submissions or require real CAPTCHA
-// solving in automated checks. The reviewed version becomes usable only at the apex.
-test('contact preview has the production configuration and keeps sending unavailable',async({page,request})=>{
+// Previews must never accept contact submissions or need a real CAPTCHA.
+test('contact pages carry the live address and keep sending unavailable in previews',async({page,request})=>{
  for(const route of ['/contact','/contact/copyright']){
   await page.goto(route);
-  await expect(page.locator('#contact-form')).toHaveAttribute('data-origin','https://kenshi.wiki');
-  if(process.env.WIKI_RELEASE_TARGET==='production'||process.env.WIKI_RELEASE_VERIFY){
+  await expect(page.locator('#contact-form')).toHaveAttribute('data-origin','https://kenshiwiki.com');
+  if(process.env.WIKI_CONTACT_ENABLED==='true'){
    await expect(page.locator('#contact-form')).toHaveAttribute('data-sitekey',/^0x/);
    await expect(page.locator('#contact-availability')).toContainText('This preview does not send messages');
   }else await expect(page.locator('#contact-availability')).toContainText('not accepting messages yet');
   await expect(page.locator('#contact-send')).toBeDisabled();
  }
- const response=await request.post('/api/contact',{headers:{Origin:'https://kenshi.wiki'},data:{}});
+ const response=await request.post('/api/contact',{headers:{Origin:'https://kenshiwiki.com'},data:{}});
  expect(response.status()).toBe(403);
 });

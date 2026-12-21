@@ -23,9 +23,9 @@ const source=utilitySource(definition,entry.filePath,import.meta.env.WIKI_EDIT_B
   <slot/>
   <section class="import-history" data-pagefind-ignore>
    <h2 id="source-history" tabindex="-1">Sources and history</h2>
-   {original ? <p>Original FreshWiki guidance maintained by Prd and the contributors recorded in this file’s repository history. This page is maintained separately from the imported article corpus.</p> : <p>Independent FreshWiki adaptation of the prototype page. Original writing and revisions by VlcekM, Prd and the recorded contributors remain available in its history. This utility is maintained separately from the imported article corpus.</p>}
+   {original ? <p>Original FreshWiki guidance written by Prd and the contributors recorded in this file’s repository history. This page is maintained separately from the imported article corpus.</p> : <p>Independent FreshWiki adaptation of the prototype page. Original writing and revisions by VlcekM, Prd and the recorded contributors remain available in its history. This utility is maintained separately from the imported article corpus.</p>}
    <p>Original wiki text: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Artwork has separate notices.</p>
-   <nav class="source-links"><a href={source.markdown}>{original?'Current Markdown':'Recorded prototype page'}</a><a href={source.history}>{original?'Page history':'Original revision history'}</a><a href={correctionLink('https://kenshi.wiki'+definition.path)}>Suggest a correction</a></nav>
+   <nav class="source-links"><a href={source.markdown}>{original?'Current Markdown':'Recorded prototype page'}</a><a href={source.history}>{original?'Page history':'Original revision history'}</a><a href={correctionLink('https://kenshiwiki.com'+definition.path)}>Suggest a correction</a></nav>
   </section>
  </article>
 </Frame>

@@ -36,7 +36,7 @@ test('reviewed destinations, aliases and fragments work as the batch grows',()=>
   const cat=snapshot.articles.find(a=>a.path==='/catun');
   const atlas=buildCatalog([{filePath:'src/content/articles/locations/towns/catun.md',data:{articleId:cat.id,title:cat.title,categories:cat.categories}}]);
   assert.equal(atlas.href('/catun#town-override'),'/catun#town-override');
-  assert.equal(atlas.href('/admag#history'),utilityStage>=4?'/admag#history':'https://kenshi.wiki/admag#history');
+  assert.equal(atlas.href('/admag#history'),utilityStage>=4?'/admag#history':'https://kenshiwiki.com/admag#history');
   assert.deepEqual(displayCategories(['WIP','Wip',"Trader's Guild",'Traders guild','Traders Guild']),['WIP','Traders Guild']);
   assert.equal(categoryPath('Traders Guild'),'/category/traders-guild');
   assert.deepEqual(letterGroups([{title:'7 towns',path:'/7'}])[0].entries,[{title:'7 towns',path:'/7'}]);
@@ -71,7 +71,7 @@ test('an editable file can move and its public address can change independently'
   assert.ok(catalog.searchTitles.some(([title,path])=>title==='Catun' && path===renamed.path));
   assert.equal(editableSource(renamed.filePath).url,null);
   assert.equal(editableSource(renamed.filePath,'rebuild/restoration').url,
-    'https://github.com/mattresspad/kenshi-wiki/edit/rebuild/restoration/'+moved.filePath);
+    'https://github.com/Meitou-Modding-Ecosystem/Kenshi-Wiki/edit/rebuild/restoration/'+moved.filePath);
 });
 
 test('unregistered files, duplicate identities and route collisions fail the catalog',()=>{

@@ -1,21 +1,21 @@
 # Kenshi Wiki
 
-A community wiki for [Kenshi](https://lofigames.com/), built with static Astro and Cloudflare Workers Static Assets. FreshWiki is the independently written application on `main`. The original prototype is preserved, with its full history, under [archive/initial-prototype](https://github.com/mattresspad/kenshi-wiki/tree/archive/initial-prototype).
+A community wiki for [Kenshi](https://lofigames.com/), built with static Astro and Cloudflare Workers Static Assets. FreshWiki is the independently written application on `main`. Prd founded the wiki at kenshi.wiki; this repository continues it with its full history. The original prototype is preserved under [archive/initial-prototype](https://github.com/Meitou-Modding-Ecosystem/Kenshi-Wiki/tree/archive/initial-prototype).
 
 ## Contributors and licenses
 
 <!-- Add up to four contributors per table row, then start another row. -->
 <table>
   <tr>
-    <td align="center"><a href="https://github.com/mattresspad"><img src="https://avatars.githubusercontent.com/u/138346001?s=72" width="36" height="36" alt=""><br><strong>Prd</strong></a><br><sub>Project lead · Design · Deployment</sub></td>
+    <td align="center"><a href="https://github.com/mattresspad"><img src="https://avatars.githubusercontent.com/u/138346001?s=72" width="36" height="36" alt=""><br><strong>Prd</strong></a><br><sub>Founder · Design · Original deployment</sub></td>
     <td align="center"><a href="https://github.com/teppuM"><img src="https://avatars.githubusercontent.com/u/74569890?s=72" width="36" height="36" alt=""><br><strong>teppuM</strong></a><br><sub>Editing · Game testing · Guides</sub></td>
     <td align="center"><a href="https://github.com/VlcekM"><img src="https://avatars.githubusercontent.com/u/84700611?s=72" width="36" height="36" alt=""><br><strong>VlcekM</strong></a><br><sub>Prototype architecture · Editing</sub></td>
   </tr>
 </table>
 
-Fandom contributors and other authors retain the credit recorded on each article. [Contributors](https://kenshi.wiki/contributors) · [FreshWiki history](https://github.com/mattresspad/kenshi-wiki/commits/main/) · [Prototype history](https://github.com/mattresspad/kenshi-wiki/commits/archive/initial-prototype/) · [teppuM’s testing evidence](https://github.com/mattresspad/kenshi-wiki/pull/8) · [Code-mod hooks contribution](https://github.com/mattresspad/kenshi-wiki/pull/44).
+Fandom contributors and other authors retain the credit recorded on each article. [Contributors](https://kenshiwiki.com/contributors) · [FreshWiki history](https://github.com/Meitou-Modding-Ecosystem/Kenshi-Wiki/commits/main/) · [Prototype history](https://github.com/Meitou-Modding-Ecosystem/Kenshi-Wiki/commits/archive/initial-prototype/) · [teppuM’s testing evidence](https://github.com/mattresspad/kenshi-wiki/pull/8) · [Code-mod hooks contribution](https://github.com/mattresspad/kenshi-wiki/pull/44).
 
-Independent application code, styling, scripts, tests and configuration use [MIT](LICENSE). Original article text uses [CC BY-SA 4.0](public/notices/CC-BY-SA-4.0.txt); Fandom adaptations retain [CC BY-SA 3.0](public/notices/CC-BY-SA-3.0.txt). Read [licensing boundaries](LICENSING.md), [artwork notices](public/notices/artwork.txt) and [Copyright and permissions](https://kenshi.wiki/copyright-and-permissions). Permission information and private copyright concerns can be sent to [admin@kenshi.wiki](mailto:admin@kenshi.wiki). Fonts and dependencies keep their own terms. The archived prototype's Vector, MediaWiki and RimWorld credits remain historical and are not relicensed as MIT.
+Independent application code, styling, scripts, tests and configuration use [MIT](LICENSE). Original article text uses [CC BY-SA 4.0](public/notices/CC-BY-SA-4.0.txt); Fandom adaptations retain [CC BY-SA 3.0](public/notices/CC-BY-SA-3.0.txt). Read [licensing boundaries](LICENSING.md), [artwork notices](public/notices/artwork.txt) and [Copyright and permissions](https://kenshiwiki.com/copyright-and-permissions). Permission information and private copyright concerns can be sent to [admin@kenshiwiki.com](mailto:admin@kenshiwiki.com). Fonts and dependencies keep their own terms. The archived prototype's Vector, MediaWiki and RimWorld credits remain historical and are not relicensed as MIT.
 
 ## Acknowledgements
 
@@ -23,7 +23,7 @@ Independent application code, styling, scripts, tests and configuration use [MIT
 
 ## Contribute
 
-[Suggest an article correction](https://github.com/mattresspad/kenshi-wiki/issues/new?template=article-correction.yml), [report a website issue](https://github.com/mattresspad/kenshi-wiki/issues/new?template=website.yml), or choose a task from [Pages needing work](https://kenshi.wiki/pages-needing-work). [CONTRIBUTING.md](CONTRIBUTING.md) walks through browser edits and local contributions. Follow the [code of conduct](CODE_OF_CONDUCT.md); use [private security reporting](SECURITY.md) for sensitive issues. Bring bulk imports and architectural proposals to Prd before implementation.
+[Suggest an article correction](https://github.com/Meitou-Modding-Ecosystem/Kenshi-Wiki/issues/new?template=article-correction.yml), [report a website issue](https://github.com/Meitou-Modding-Ecosystem/Kenshi-Wiki/issues/new?template=website.yml), or choose a task from [Pages needing work](https://kenshiwiki.com/pages-needing-work). [CONTRIBUTING.md](CONTRIBUTING.md) walks through browser edits and local contributions. Follow the [code of conduct](CODE_OF_CONDUCT.md); use [private security reporting](SECURITY.md) for sensitive issues. Bring bulk imports and architectural proposals to the maintainers before implementation.
 
 ## Run locally
 
@@ -46,16 +46,15 @@ Builds use checked-in evidence and need neither the comparison checkout nor prev
 
 ## Restoration readiness
 
-Report transfer, format acceptance, editorial coverage and findings separately. Faithfully transferred and preservation-checked pages may be published while substantive review continues. [Pages needing work](https://kenshi.wiki/pages-needing-work) exposes the backlog without replacing imported categories.
+Report transfer, format acceptance, editorial coverage and findings separately. Faithfully transferred and preservation-checked pages may be published while substantive review continues. [Pages needing work](https://kenshiwiki.com/pages-needing-work) exposes the backlog without replacing imported categories.
 
-Documented inherited gaps may remain for later work. Introduced conversion errors, unsupported resolutions, unaccounted routes and temporary prototype dependencies block readiness. MIT licensing, public candidate integration and the branch swap are complete. Production promotion still requires Prd's approval of the exact tested version.
+Documented inherited gaps may remain for later work. Introduced conversion errors, unsupported resolutions, unaccounted routes and temporary prototype dependencies block readiness. MIT licensing, public candidate integration and the branch swap are complete. 
 
-## Releases
+## Branches and publishing
 
-**PR checks → staging preview → Prd’s approval → publish the tested version**, all in GitHub Actions. After merge, **Preview and publish** builds once, uploads an inactive version, tests its immutable preview and waits for the protected production-environment approval. Publication uses that exact version without rebuilding; live smoke checks follow.
+| Branch | Publishes | Address |
+| --- | --- | --- |
+| `beta` | Every merge, for testing. Hidden from search engines. | The `kenshi-wiki-beta` address on workers.dev, shown in the Deploy run |
+| `main` | The live wiki | [kenshiwiki.com](https://kenshiwiki.com) |
 
-Routine checks select appropriate coverage from the PR diff. Exhaustive conversion audits and full reproducibility rehearsals remain available in the separate **Exhaustive audits** workflow; they are not an offscreen step after every preview. Start with the [short workflow guide](.github/workflows/README.md). See [CI policy](docs/ci-policy.md) and [release and recovery](conversion/release/README.md) for detail. Production approval always remains with Prd.
-
-## Temporary maintenance
-
-[Maintenance mode](docs/maintenance.md) provides an explicit GitHub On/Off control with production approval. It preserves the live sitemap and records the exact wiki version to restore. Adding this workflow does not place the site into maintenance.
+Open pull requests into `beta`. **PR checks** builds and tests each one. The **Deploy** workflow then builds, publishes and checks the site after a merge. Merge `beta` into `main` to publish live. See the [workflow guide](.github/workflows/README.md) for setup and recovery.

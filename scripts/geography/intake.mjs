@@ -99,7 +99,7 @@ function freeze() {
     document(id);
     const page = html(id);
     const $ = load(page);
-    assert.equal($('link[rel=canonical]').attr('href'),'https://kenshi.wiki'+record.path);
+    assert.equal($('link[rel=canonical]').attr('href'),'https://kenshiwiki.com'+record.path);
     const proof = articleEvidence(page,true);
     for (const [url] of proof.images) {
       assert.ok(url.startsWith('/icons/items/'),url);

@@ -16,7 +16,7 @@ for(const phone of [false,true])for(const theme of ['light','dark']) {
   await page.waitForLoadState('load');
   await expect(page.locator('html')).toHaveAttribute('data-theme',theme);
   await expect(page.getByRole('heading',{level:1})).toHaveText('Copyright and permissions');
-  const email=page.locator('main a[href="mailto:admin@kenshi.wiki"]').first();
+  const email=page.locator('main a[href="mailto:admin@kenshiwiki.com"]').first();
   await email.focus();await expect(email).toBeFocused();await expect(email).toBeInViewport();
   const section=page.getByRole('heading',{name:'How concerns are reviewed',exact:true});
   if(phone)await page.locator('#toggle-navigation').press('Enter');
@@ -38,7 +38,7 @@ test('permissions guidance and contact remain available at 320 pixels without Ja
  try{
   const page=await context.newPage();await page.goto(path);
   await expect(page.getByRole('heading',{level:1})).toBeVisible();
-  const email=page.locator('main a[href="mailto:admin@kenshi.wiki"]').first();
+  const email=page.locator('main a[href="mailto:admin@kenshiwiki.com"]').first();
   await email.focus();await expect(email).toBeFocused();await expect(email).toBeInViewport();
   await page.locator('#tools > summary').click();
   if(editBranch)await expect(page.locator('.small-tools').getByRole('link',{name:'Edit on GitHub',exact:true})).toHaveAttribute('href',editableSource(file,editBranch).url);

@@ -1,6 +1,6 @@
 # Licenses and attribution
 
-The [Copyright and permissions guide](https://kenshi.wiki/copyright-and-permissions) explains these boundaries and how to raise a specific concern. Contact [admin@kenshi.wiki](mailto:admin@kenshi.wiki) for permission information or private correspondence. This guidance does not grant new permissions or resolve the open questions in the recorded notices.
+The [Copyright and permissions guide](https://kenshiwiki.com/copyright-and-permissions) explains these boundaries and how to raise a specific concern. Contact [admin@kenshiwiki.com](mailto:admin@kenshiwiki.com) for permission information or private correspondence. This guidance does not grant new permissions or resolve the open questions in the recorded notices.
 
 Prd selected MIT for the independently written FreshWiki application, layouts, styling, scripts, tests and configuration on 20 November 2026. The grant is in LICENSE; the public copy is public/notices/FreshWiki-MIT.txt.
 

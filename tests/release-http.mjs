@@ -12,7 +12,7 @@ export async function verifyHttpResponses(request,mode){
   if(method==='GET'){const body=await response.text();expect(body).toContain('Page not found');expect(body).not.toContain('rel="canonical"');}
  }
  const alias=await request.get('/armor-king?release=1',{maxRedirects:0});
- expect(alias.status()).toBe(301);expect(new URL(alias.headers().location,'https://kenshi.wiki').pathname).toBe('/armour-king');
- expect(new URL(alias.headers().location,'https://kenshi.wiki').search).toBe('?release=1');
+ expect(alias.status()).toBe(301);expect(new URL(alias.headers().location,'https://kenshiwiki.com').pathname).toBe('/armour-king');
+ expect(new URL(alias.headers().location,'https://kenshiwiki.com').search).toBe('?release=1');
  expect((await request.get('/catun#nonexistent-fragment')).status()).toBe(200);
 }

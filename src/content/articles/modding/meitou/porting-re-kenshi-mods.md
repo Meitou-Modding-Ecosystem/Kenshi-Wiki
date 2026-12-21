@@ -43,4 +43,4 @@ Jame’s **Execution** is a Meitou-native mod. Start with its menu choice and fo
 
 ## Share a tested port
 
-If you bring a feature across, [send the wiki a before-and-after example](https://github.com/mattresspad/kenshi-wiki/issues/new?template=article-correction.yml&article=https%3A%2F%2Fkenshi.wiki%2Fmodding%2Fmeitou%2Fporting-re-kenshi-mods). Include the original mod and creator’s credit, both setups, one action another player can repeat, and what they should see. A partial result is welcome. Naming the one step that still needs an equivalent gives the next author somewhere to start.
+If you bring a feature across, [send the wiki a before-and-after example](https://github.com/Meitou-Modding-Ecosystem/Kenshi-Wiki/issues/new?template=article-correction.yml&article=https%3A%2F%2Fkenshiwiki.com%2Fmodding%2Fmeitou%2Fporting-re-kenshi-mods). Include the original mod and creator’s credit, both setups, one action another player can repeat, and what they should see. A partial result is welcome. Naming the one step that still needs an equivalent gives the next author somewhere to start.

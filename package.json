@@ -1,5 +1,5 @@
 {
-  "name": "kenshi-wiki-restoration",
+  "name": "kenshi-wiki",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -32,18 +32,14 @@
     "remainder:accept": "node scripts/conversion/accept.mjs remainder",
     "utilities:accept": "node scripts/utilities/accept.mjs",
     "release:check": "node scripts/release/check.mjs",
-    "release:stage": "node scripts/release/stage.mjs",
-    "release:verify": "node scripts/release/verify-remote.mjs",
     "pr44:accept": "node scripts/conversion/accept.mjs pr44",
     "ci:check": "node scripts/ci/check.mjs",
     "ci:plan": "node scripts/ci/plan.mjs",
     "audit:check": "node scripts/ci/check.mjs --audit",
     "release:prepare": "node scripts/release/prepare.mjs",
-    "release:publish": "node scripts/release/promote.mjs",
-    "release:recheck": "node scripts/release/recheck-live.mjs",
-    "maintenance:prepare": "node scripts/maintenance/prepare.mjs",
-    "maintenance:apply": "node scripts/maintenance/apply.mjs",
-    "preview:contact": "node scripts/preview.mjs --contact"
+    "preview:contact": "node scripts/preview.mjs --contact",
+    "release:deploy": "node scripts/release/deploy.mjs",
+    "release:smoke": "node scripts/release/smoke.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "3.7.5",

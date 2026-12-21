@@ -20,8 +20,8 @@ if(form){
   function resetVerification(){token='';send.disabled=true;if(widget!==null)window.turnstile?.reset(widget);}
   function initialize(){
     if(widget!==null)return true;
-    if(!form.dataset.sitekey){availability.textContent='The form is not accepting messages yet. Please email admin@kenshi.wiki using the link below.';return true;}
-    if(form.dataset.origin&&location.origin!==form.dataset.origin){availability.textContent='This preview does not send messages. Use the contact form on kenshi.wiki or email admin@kenshi.wiki.';return true;}
+    if(!form.dataset.sitekey){availability.textContent='The form is not accepting messages yet. Please email admin@kenshiwiki.com using the link below.';return true;}
+    if(form.dataset.origin&&location.origin!==form.dataset.origin){availability.textContent='This preview does not send messages. Use the contact form on kenshiwiki.com or email admin@kenshiwiki.com.';return true;}
     if(!window.turnstile)return false;
     widget=window.turnstile.render('#contact-verification',{
       sitekey:form.dataset.sitekey,action:form.dataset.action,'response-field':false,
@@ -65,7 +65,7 @@ if(form){
         form.dataset.accepted='true';for(const el of form.elements)el.disabled=true;
         send.textContent='Accepted for forwarding';availability.textContent='No acknowledgment email is sent.';
       }else show((body.error||'The submission could not be confirmed.')+(body.reference?' Reference: '+body.reference:''),body.errors||{});
-    }catch{show('No confirmation reached this browser. The message may have been accepted. Your text is still here; use admin@kenshi.wiki if needed. No automatic retry was made. Reference: '+reference);}
+    }catch{show('No confirmation reached this browser. The message may have been accepted. Your text is still here; use admin@kenshiwiki.com if needed. No automatic retry was made. Reference: '+reference);}
     finally{busy=false;if(form.dataset.accepted!=='true'){send.textContent='Send privately';resetVerification();}}
   });
 }

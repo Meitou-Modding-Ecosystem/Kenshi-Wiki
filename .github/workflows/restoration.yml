@@ -1,7 +1,7 @@
 name: PR checks
 on:
   pull_request:
-    branches: [main]
+    branches: [main, beta]
 permissions:
   contents: read
 jobs:

@@ -7,7 +7,7 @@ body:
     attributes:
       label: Article URL
       description: The page and, where useful, its heading bookmark.
-      placeholder: https://kenshi.wiki/catun
+      placeholder: https://kenshiwiki.com/catun
     validations:
       required: true
   - type: textarea

@@ -36,7 +36,7 @@ async function run(name){
   }
   if(name==='browser')result.stats=await browser(plan.browser,published,'reports/ci/published');
   if(name==='package'){
-   await gate('reports/ci/published','cloudflare',[cf,'workers','versions','create','--prebuilt','--dry-run'],published);
+   await gate('reports/ci/published','cloudflare',[cf,'deploy','--prebuilt','--dry-run'],published);
    save('reports/ci/package-checksums.json',{sourceSha:plan.sourceSha,scope:'PR validation only',files:hashes(resolve('.cloudflare/output'))});
   }
   if(name==='editing'){
@@ -56,7 +56,7 @@ function summary(){
   durationMs:Object.values(state.phases).reduce((sum,p)=>sum+p.durationMs,0),productionTrafficChanged:false};
  save('reports/ci/acceptance.json',acceptance);
  const rows=required.map(name=>{const p=state.phases[name];return '| '+name+' | '+(p?.status??'not run')+' | '+(p?(p.durationMs/1000).toFixed(1)+'s':'—')+' |';});
- const text='## PR checks '+(complete?'passed':'incomplete or failed')+'\n\nCommit: `'+plan.sourceSha+'`\n\n| Check | Result | Time |\n| --- | --- | --- |\n'+rows.join('\n')+'\n\nNo preview upload or production deployment occurs in this workflow. After merge, **Preview and publish** creates the review URL and waits for Prd.\n';
+ const text='## PR checks '+(complete?'passed':'incomplete or failed')+'\n\nCommit: `'+plan.sourceSha+'`\n\n| Check | Result | Time |\n| --- | --- | --- |\n'+rows.join('\n')+'\n\nNo preview upload or production deployment occurs in this workflow. Merging to beta updates the beta site; merging to main updates kenshiwiki.com.\n';
  console.log(text);if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,text);
  assert.ok(complete,'Selected checks did not all pass; see phase logs');
 }

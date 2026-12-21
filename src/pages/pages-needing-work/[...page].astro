@@ -42,7 +42,7 @@ const history=ledger?recordedSource(editableFile,ledger).history:undefined;
    {entries.map(entry=><WorkEntry {entry} {index} history={route.history}/>)}
   </div>
   <p>Curated investigation notes, every source occurrence and accepted resolution records remain in the Git-backed conversion ledger.</p>
-  {ledger?<a href={'https://github.com/mattresspad/kenshi-wiki/tree/'+ledger.split('/').map(encodeURIComponent).join('/')+'/conversion/gaps'}>Full investigation ledger</a>:<p>Local ledger: <code>conversion/gaps/register.json</code> · <code>conversion/gaps/resolutions.json</code> · <code>conversion/reviews.json</code></p>}
+  {ledger?<a href={'https://github.com/Meitou-Modding-Ecosystem/Kenshi-Wiki/tree/'+ledger.split('/').map(encodeURIComponent).join('/')+'/conversion/gaps'}>Full investigation ledger</a>:<p>Local ledger: <code>conversion/gaps/register.json</code> · <code>conversion/gaps/resolutions.json</code> · <code>conversion/reviews.json</code></p>}
  </section>
  <script>import '../../scripts/work.js';</script>
 </Frame>

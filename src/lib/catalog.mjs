@@ -10,7 +10,8 @@ export function composeRegistry(base, added) {
   return {...base,articles:[...base.articles,...added.articles]};
 }
 export const effectiveSnapshot=composeRegistry(snapshot,additions);
-export const origin = 'https://kenshi.wiki';
+export const origin = 'https://kenshiwiki.com';
+import {legacyOrigin} from './page-source.mjs';
 export {repo} from './page-source.mjs';
 
 export function categoryPath(name) {
@@ -107,6 +108,7 @@ export function buildCatalog(entries = [], reference = effectiveSnapshot, deploy
     ...reference.portals.map(path => [path.slice(1,2).toUpperCase() + path.slice(2), path])
   ];
   function href(path) {
+    if(path.startsWith(legacyOrigin+'/'))path=path.slice(legacyOrigin.length);
     if(utilityStage>=4 && path.startsWith(origin+'/'))path=path.slice(origin.length);
     if (!path.startsWith('/') || path.startsWith('//')) return path;
     const plain = path.split(/[?#]/,1)[0];

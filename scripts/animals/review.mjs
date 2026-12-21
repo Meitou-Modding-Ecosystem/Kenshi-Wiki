@@ -30,7 +30,7 @@ for(const id of ids){const original=sources.get(id);let text=readFileSync('repor
 for(const [key,only,pattern,finding,resolution,uncertainty] of definitions){
  const occurrences=[],evidence=[];
  for(const id of only??ids){const lines=texts.get(id);if(!lines)continue;const hits=lines.flatMap((line,i)=>pattern.test(line)?[{line:i+1,literal:line}]:[]);if(!hits.length)continue;
-  const source=sources.get(id);evidence.push({articleId:id,sourceFile:source.sourceFile,revision:source.sourceRevision,sha256:source.sourceSha256,url:'https://github.com/mattresspad/kenshi-wiki/blob/'+source.sourceRevision+'/'+source.sourceFile});
+  const source=sources.get(id);evidence.push({articleId:id,sourceFile:source.sourceFile,revision:source.sourceRevision,sha256:source.sourceSha256,url:'https://github.com/Meitou-Modding-Ecosystem/Kenshi-Wiki/blob/'+source.sourceRevision+'/'+source.sourceFile});
   for(const hit of hits)occurrences.push({pageId:id,label:hit.literal,literal:hit.literal,line:hit.line,sourceFile:source.sourceFile,revision:source.sourceRevision});
  }
  if(!occurrences.length)continue;
