@@ -43,11 +43,11 @@ The Blunt skill determines damage with weapons classified as Blunt. The skill is
 
 ## Meitou locations
 
-_Main article: [Meitou](/meitou)_
+_Main article: [Meitou](/meitou-weapons)_
 
 -   The [Cross](/cross)\-version of the [Jitte](/jitte) can be found on [The Vault Warden](/the-vault-warden) in [Tengu's Vault](/tengus-vault).
 -   The [Cross](/cross)\-version of the [Heavy Jitte](/heavy-jitte) can be found on [General Hat-12](/general-hat-12) in [Ashland Dome IV](/ashland-dome-iv), who used to be the Chief of the [Second Empire](/second-empire)'s police force.
--   [Iron Stick](/iron-stick), [Iron Club](/iron-club), [Mercenary Club](/mercenary-club) and [Spiked Club](/spiked-club) have no [Meitou](/meitou) version.
+-   [Iron Stick](/iron-stick), [Iron Club](/iron-club), [Mercenary Club](/mercenary-club) and [Spiked Club](/spiked-club) have no [Meitou](/meitou-weapons) version.
 
 ## Trivia
 

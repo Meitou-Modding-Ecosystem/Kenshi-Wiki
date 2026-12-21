@@ -53,7 +53,7 @@ The **Ringed Sabre** is another common weapon, often used by bandit leaders and 
 
 This weapon has inventory dimensions of **2x8**, meaning it can only be used as a primary weapon.
 
-The [Meitou](/meitou)\-version of this weapon can be found on [Elder](/elder), the leader of the [Skeleton Bandits](/skeleton-bandits).
+The [Meitou](/meitou-weapons)\-version of this weapon can be found on [Elder](/elder), the leader of the [Skeleton Bandits](/skeleton-bandits).
 
 ## Crafting
 

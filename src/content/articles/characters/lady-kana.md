@@ -69,7 +69,7 @@ As with the other TG Nobles, Kana lives in a [Noble House](/noble-house) and is 
 
 In many [United Cities](/united-cities) Bars, characters will talk about being jealous of her skin.
 
-She is the only NPC to wear a [Mask Type III](/mask-type-iii) - Important to note that the blueprint for this item is possible to obtain so you may craft your own. She also wields a [Meitou](/meitou)\-grade [Wakizashi](/wakizashi).
+She is the only NPC to wear a [Mask Type III](/mask-type-iii) - Important to note that the blueprint for this item is possible to obtain so you may craft your own. She also wields a [Meitou](/meitou-weapons)\-grade [Wakizashi](/wakizashi).
 
 She has a Maniacal [Personality](/personality).
 
@@ -131,6 +131,6 @@ If Kana is alive and free while [Tinfist](/tinfist) is killed/imprisoned, [Dista
 
 ## Trivia
 
--   Lady Kana, [Slave Mistress Ren](/slave-mistress-ren) and [Slave Mistress Grace](/slave-mistress-grace) all use [Meitou](/meitou)\-grade [Wakizashi](/wakizashi).
+-   Lady Kana, [Slave Mistress Ren](/slave-mistress-ren) and [Slave Mistress Grace](/slave-mistress-grace) all use [Meitou](/meitou-weapons)\-grade [Wakizashi](/wakizashi).
 -   Lady Kana is the only Traders Guild noble to use a UC Noble-style title in lieu of Slave Mistress.
 -   Lady Kana, by herself, is listed in the FCS as part of the Slave Traders faction. Her noble squad, however, ultimately designates her as a Traders Guild member in game.

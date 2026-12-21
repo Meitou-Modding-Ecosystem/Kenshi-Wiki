@@ -71,7 +71,7 @@ This weapon has inventory dimensions of **2x10**, meaning it can only be used as
 
 High-quality versions of this weapon are commonly found in the [Scraphouse](/scraphouse). Low to Medium quality versions of this weapon are sometimes found in [Shek](/shek-kingdom), [Mongrel](/mongrel), [Flotsam](/flotsam-ninjas), and [Tech Hunter](/tech-hunters) weapon shops. [Cross](/cross)\-manufactured Falling Sun is found on one [ancient leader](/mad-cat-lon). A Rusted Junk quality version may be found extremely rarely in bars in [The Hub](/the-hub) or [Mourn](/mourn), in shops in the Shek Kingdom, or crafted.
 
-The [Meitou](/meitou)\-version of this weapon can be found on [Mad Cat-Lon](/mad-cat-lon), the leader of the [Second Empire Exile](/second-empire-exile).
+The [Meitou](/meitou-weapons)\-version of this weapon can be found on [Mad Cat-Lon](/mad-cat-lon), the leader of the [Second Empire Exile](/second-empire-exile).
 
 ## Crafting
 

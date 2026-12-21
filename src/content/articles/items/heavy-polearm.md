@@ -59,7 +59,7 @@ The **Heavy Polearm** is an armour piercing [Polearm](/polearm) focused on cut d
 
 This weapon has inventory dimensions of **1x10**, meaning it can only be equipped as a primary weapon.
 
-A [Meitou](/meitou) version of this weapon can be found on [Screamer the False](/screamer-the-false) in the [Tower of Abuse](/tower-of-abuse).
+A [Meitou](/meitou-weapons) version of this weapon can be found on [Screamer the False](/screamer-the-false) in the [Tower of Abuse](/tower-of-abuse).
 
 Curiously, the Heavy Polearm is not wielded by any NPC besides Screamer. Non-Meitou variants can only be found in animal nests, as artifact spawns or purchased from stores.
 

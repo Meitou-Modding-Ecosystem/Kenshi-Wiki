@@ -78,6 +78,14 @@ Source: https://pindrop.gg/apple-touch-icon.png
 Recorded permission: https://github.com/mattresspad/kenshi-wiki/blob/83abc179fafa63b826d7f2662c4a18a134a9e6c1/public/notices/artwork.txt
 SHA-256: d5ef4e2c0c33d79716880d2af4f81ec237405904e4b67ee1cc26936d120053ac
 
+MeitouClient multiplayer guide screenshots
+
+public/images/meitouclient/clans-factions.jpg, clans-invites.jpg, clans-coalitions.jpg,
+clans-boss-loot.jpg, clans-trade.jpg, clans-market.jpg, clans-chat-voice.jpg, and
+clans-unstuck.jpg are copied from MeitouClient's Clans onboarding guide
+(VlcekM/MeitouClient, assets/clans-guide/clans-slide-*.jpg, GPL-3.0-or-later).
+They depict in-game Kenshi scenes rendered in MeitouClient. Kenshi is a Lo-Fi Games mark.
+
 Home artwork and wiki branding restoration — 25 November 2026
 
 The fourteen Home topic images, sidebar logo, Home wordmark and favicon are

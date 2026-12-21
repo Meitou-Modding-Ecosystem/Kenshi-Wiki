@@ -3,7 +3,7 @@ import {isIndexablePath} from './src/lib/utility-routes.mjs';
 import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
-  site: 'https://kenshi.wiki',
+  site: 'https://kenshiwiki.com',
   output: 'static',
   prerenderConflictBehavior: 'error',
   markdown: { syntaxHighlight: false },

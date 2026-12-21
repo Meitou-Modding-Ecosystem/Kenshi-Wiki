@@ -10,7 +10,7 @@ const source=recordedSource(entry.sourceFile,entry.sourceRevision);
  <h2><a href={entry.path}>{entry.title}</a></h2>
  <p class="work-marks">{history?<span>Resolved work history</span>:entry.markings.map(key=><span data-work-mark={key}>{workMarkings[key]}</span>)}</p>
  <nav aria-label={'Contribute to '+entry.title} class="work-actions">
-  <a href={entry.path}>Read article</a><a href={correctionLink('https://kenshi.wiki'+entry.path)}>Suggest a correction</a>
+  <a href={entry.path}>Read article</a><a href={correctionLink('https://kenshiwiki.com'+entry.path)}>Suggest a correction</a>
   {edit.url?<a href={edit.url}>Edit on GitHub</a>:<details><summary>Copy file path</summary><code class="work-file">{edit.file}</code><button type="button" data-copy-work={edit.file} hidden>Copy</button><span role="status"></span></details>}
   <a href={source.markdown}>Pinned article source</a>
   {!history&&entry.historyHref&&<a href={entry.historyHref}>Resolved task history</a>}
@@ -24,7 +24,7 @@ const source=recordedSource(entry.sourceFile,entry.sourceRevision);
   <p><strong>Uncertainty:</strong> {task.uncertainty}</p>
   <p><strong>Destination or subject:</strong> <code>{task.target}</code></p>
   <p><strong>Origin:</strong> {task.origin} · {task.classification}</p>
-  <ul>{occurrences.slice(0,4).map(o=>{const p=index.sourcePages.get(o.pageId);return <li><a href={'https://github.com/mattresspad/kenshi-wiki/blob/'+p.sourceRevision+'/'+p.sourceFile+(o.line?'#L'+o.line:'')}>{o.line?'Source line '+o.line:'Pinned source'}{o.section?' · '+o.section:''}</a>{o.element?' · element '+o.element:''}<span class="work-literal">{String(o.literal??o.href??o.label??o.url??'').slice(0,320)}{String(o.literal??o.href??o.label??o.url??'').length>320?'…':''}</span></li>})}</ul>
+  <ul>{occurrences.slice(0,4).map(o=>{const p=index.sourcePages.get(o.pageId);return <li><a href={'https://github.com/Meitou-Modding-Ecosystem/Kenshi-Wiki/blob/'+p.sourceRevision+'/'+p.sourceFile+(o.line?'#L'+o.line:'')}>{o.line?'Source line '+o.line:'Pinned source'}{o.section?' · '+o.section:''}</a>{o.element?' · element '+o.element:''}<span class="work-literal">{String(o.literal??o.href??o.label??o.url??'').slice(0,320)}{String(o.literal??o.href??o.label??o.url??'').length>320?'…':''}</span></li>})}</ul>
   <p>{occurrences.length} recorded {occurrences.length===1?'occurrence':'occurrences'} on this article; {(task.affectedPages??[]).length} affected pages overall. The full ledger retains every occurrence.</p>
   {evidence.map(e=><p><a href={e.url}>Recorded investigation source</a>{e.sha256&&<small class="work-checksum">SHA-256 {e.sha256}</small>}</p>)}
   {history&&<><p><strong>Resolution:</strong> {task.resolution?.method??'Recorded investigation outcome'}</p>{task.resolution?.scope&&<p>{task.resolution.scope}</p>}{task.resolution?.evidence&&<p><strong>Closure evidence:</strong> <code>{typeof task.resolution.evidence==='string'?task.resolution.evidence:JSON.stringify(task.resolution.evidence)}</code></p>}{task.resolution?.verifiedBy&&<p><strong>Checked by:</strong> <code>{task.resolution.verifiedBy}</code></p>}{closures.map(c=><p><strong>Accepted evidence:</strong> <code>{c.acceptedIn}</code>{c.resolution?.sha256&&<small class="work-checksum">SHA-256 {c.resolution.sha256}</small>}</p>)}</>}

@@ -57,18 +57,18 @@ export async function handleContact(request,env,services={}){
   const log=services.log??(record=>console.log(JSON.stringify(record)));
   const finish=(status,code,body={})=>{log({event:'contact',reference,status,code});return reply(status,{reference,...body});};
   if(request.method!=='POST')return new Response(JSON.stringify({error:'Use the contact form to send a message.'}),{status:405,headers:{...headers,Allow:'POST'}});
-  const origin=env.CONTACT_ORIGIN||'https://kenshi.wiki';
+  const origin=env.CONTACT_ORIGIN||'https://kenshiwiki.com';
   if(new URL(request.url).origin!==origin||request.headers.get('origin')!==origin)return finish(403,'origin',{error:'Open the form on Kenshi Wiki before sending.'});
-  if(env.CONTACT_ENABLED!=='true')return finish(503,'disabled',{error:'The form is not accepting messages yet. Please email admin@kenshi.wiki.'});
+  if(env.CONTACT_ENABLED!=='true')return finish(503,'disabled',{error:'The form is not accepting messages yet. Please email admin@kenshiwiki.com.'});
   if(request.headers.get('content-type')?.split(';')[0].trim().toLowerCase()!=='application/json')return finish(415,'content_type',{error:'Send plain text through the contact form; attachments are not supported.'});
   let input;try{input=await readBounded(request);}catch(error){return finish(error instanceof RangeError?413:400,'invalid_body',{error:error instanceof RangeError?'The message exceeds the 64 KiB limit.':'The form data could not be read.'});}
   const {data,errors}=validateSubmission(input);
   if(Object.keys(errors).length)return finish(422,'validation',{error:'Please check the highlighted fields.',errors});
   let verified;
   try{verified=await (services.verify??verifyTurnstile)({token:data.token,action:forms[data.kind].action,hostname:new URL(origin).hostname},env);}
-  catch{return finish(503,'verification_unavailable',{error:'Verification is unavailable. Your text is still here; try again or email admin@kenshi.wiki.'});}
+  catch{return finish(503,'verification_unavailable',{error:'Verification is unavailable. Your text is still here; try again or email admin@kenshiwiki.com.'});}
   if(!verified)return finish(403,'verification',{error:'Verification expired or did not pass. Please complete it again.',errors:{token:'Complete a fresh verification.'}});
   try{await (services.deliver??(message=>env.CONTACT_MAIL.send(message)))(emailFor(data,reference));}
-  catch{return finish(503,'delivery_unconfirmed',{error:'We could not confirm acceptance for forwarding. The message may have been forwarded. Keep this reference and use admin@kenshi.wiki if needed; no automatic retry was made.'});}
+  catch{return finish(503,'delivery_unconfirmed',{error:'We could not confirm acceptance for forwarding. The message may have been forwarded. Keep this reference and use admin@kenshiwiki.com if needed; no automatic retry was made.'});}
   return finish(202,'accepted',{accepted:true,message:'Accepted for forwarding to the wiki maintainer. This does not confirm inbox delivery or completed review. No acknowledgment email will be sent, and there is no guaranteed response deadline.'});
 }

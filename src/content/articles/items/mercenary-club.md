@@ -139,4 +139,4 @@ All possible variations in an un-modded game, as of 1.0.68. Please note that the
 
 ## Trivia
 
--   Even though there is a [Meitou](/meitou) texture, it does not spawn in game, making it impossible to get your hands on without mods.
+-   Even though there is a [Meitou](/meitou-weapons) texture, it does not spawn in game, making it impossible to get your hands on without mods.

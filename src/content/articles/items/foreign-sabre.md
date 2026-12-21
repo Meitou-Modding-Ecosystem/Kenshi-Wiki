@@ -51,7 +51,7 @@ factCaption: A pretty exotic weapon, thought to have originated from the Black D
 
 The **Foreign Sabre** is an excellent weapon, despite the apparent social stigma against it. It provides a huge bonus to [Melee Defense](/melee-defence) with only moderate penalties.
 
-The [Meitou](/meitou) version of this weapon can be found on [Bugmaster](/bugmaster).
+The [Meitou](/meitou-weapons) version of this weapon can be found on [Bugmaster](/bugmaster).
 
 This weapon has inventory dimensions of **2x8**, meaning it can only be used as a primary weapon.
 

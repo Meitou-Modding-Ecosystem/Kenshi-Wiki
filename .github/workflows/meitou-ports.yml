@@ -1,0 +1,46 @@
+name: Update ported mods
+# Copies the community port sheet into the wiki once a day. GitHub runs the
+# schedule from main; both branches are updated so they never disagree.
+on:
+  schedule:
+    - cron: '17 9 * * *'
+  workflow_dispatch:
+  push:
+    branches: [beta]
+    paths: [scripts/meitou/ports.mjs, .github/workflows/meitou-ports.yml]
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: meitou-ports
+  cancel-in-progress: false
+jobs:
+  update:
+    name: Update ${{ matrix.branch }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        branch: ${{ fromJSON(github.event_name == 'push' && '["beta"]' || '["main","beta"]') }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ matrix.branch }}
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version-file: .node-version
+      - name: Read the sheet
+        run: node scripts/meitou/ports.mjs
+      - name: Save changes and publish them
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ matrix.branch }}
+        run: |
+          if git diff --quiet -- src/data/meitou-ports.json; then echo "No change."; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update the list of ported mods' -- src/data/meitou-ports.json
+          git push origin "HEAD:$BRANCH"
+          # A push made with this token does not start other workflows.
+          gh workflow run release.yml --ref "$BRANCH"

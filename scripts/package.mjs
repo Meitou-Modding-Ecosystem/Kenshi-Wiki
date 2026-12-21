@@ -17,6 +17,7 @@ await writeWorkerConfig({
   root,
   config: {
     name: release.worker,
+    ...release.addresses,
     env: contactEnv,
     compatibilityDate: '2026-11-07',
     assets: { runWorkerFirst:['/api/contact'], htmlHandling: 'drop-trailing-slash', notFoundHandling: utilityStage>=4?'404-page':'none' },

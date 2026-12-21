@@ -14,7 +14,7 @@ const branch = import.meta.env.WIKI_EDIT_BRANCH?.trim();
 const edit = editableSource(editableFile, branch);
 const recent = repo + '/commits/' + (branch || 'main') + '/';
 const path=Astro.props.publicPath ?? '/';
-const siteData={'@context':'https://schema.org','@type':'WebSite',name:'Kenshi Wiki',alternateName:'kenshi.wiki',url:origin+'/'};
+const siteData={'@context':'https://schema.org','@type':'WebSite',name:'Kenshi Wiki',alternateName:'kenshiwiki.com',url:origin+'/'};
 ---
 <!doctype html><html lang="en"><head>
   <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>

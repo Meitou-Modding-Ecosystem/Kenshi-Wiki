@@ -59,7 +59,7 @@ The **Naginata** is a long and fast weapon, often used by the armies of the [Uni
 
 This weapon has inventory dimensions of **1x10**, meaning it can only be equipped as a primary weapon.
 
-The [Meitou](/meitou)\-version of this weapon can be found on [Crab Queen](/crab-queen), the leader of the [Crab Raiders](/crab-raiders).
+The [Meitou](/meitou-weapons)\-version of this weapon can be found on [Crab Queen](/crab-queen), the leader of the [Crab Raiders](/crab-raiders).
 
 ## Crafting
 

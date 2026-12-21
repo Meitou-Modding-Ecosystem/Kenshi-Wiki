@@ -114,4 +114,4 @@ If **Slave Mistress Ren**, [Longen](/longen) and [Slave Master Ruben](/slave-mas
 
 ## Trivia
 
--   **Slave Mistress Ren**, [Lady Kana](/lady-kana) and [Slave Mistress Grace](/slave-mistress-grace) all use [Meitou](/meitou)\-grade [Wakizashi](/wakizashi).
+-   **Slave Mistress Ren**, [Lady Kana](/lady-kana) and [Slave Mistress Grace](/slave-mistress-grace) all use [Meitou](/meitou-weapons)\-grade [Wakizashi](/wakizashi).

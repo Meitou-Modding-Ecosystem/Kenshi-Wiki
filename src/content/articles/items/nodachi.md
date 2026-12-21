@@ -59,7 +59,7 @@ factCaption: An extended katana variant with increased reach and damage.
 
 A **Nodachi** is a [Katana Class](/katanas) weapon. Heavier, with increased range and damage compared to most katanas at the expense of indoor penalties. It is very widely used, including by many of the more elite samurai of the [United Cities](/united-cities). It has the second lowest Armour Penetration penalty of the Katanas (Ninja blade has -20% as well but it is Ninja blade so...) making it decent (Katana wise) for taking on armoured foes. Due to the reduced Defense and indoor penalty, a Rusted Junk version can be used to level Defense up extremely fast inside of a building.
 
-The [Meitou](/meitou) version of this weapon can be found on the leader of Skin Bandits, [Savant](/savant).
+The [Meitou](/meitou-weapons) version of this weapon can be found on the leader of Skin Bandits, [Savant](/savant).
 
 This weapon has inventory dimensions of **1x10**, meaning it cannot be stored in the inventory and must be equipped as a primary or stored in a backpack.
 

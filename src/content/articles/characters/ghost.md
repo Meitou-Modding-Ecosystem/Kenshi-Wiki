@@ -100,4 +100,4 @@ If **Ghost** is alive and free while [Esata the Stone Golem](/esata-the-stone-go
 ## Trivia
 
 -   Ghost appears to be named Suchon, or at least, before he "died" and "became a Ghost", as implied by Hundred Guardian's lines when turning him in.
--   There is a possibility that Ghost fought with Gorrillo Bandits and lost, given that their leader holds an [Meitou](/meitou) [Exile Plank](/exile-plank) that could be part of a former significant disgraced warrior. This is especially likely considering the items description of "The shamed ones walk the land forever as lost ghosts."
+-   There is a possibility that Ghost fought with Gorrillo Bandits and lost, given that their leader holds an [Meitou](/meitou-weapons) [Exile Plank](/exile-plank) that could be part of a former significant disgraced warrior. This is especially likely considering the items description of "The shamed ones walk the land forever as lost ghosts."

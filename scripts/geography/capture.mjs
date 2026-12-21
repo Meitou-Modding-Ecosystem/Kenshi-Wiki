@@ -89,7 +89,7 @@ export async function captureBatch(base, batch, output, family='geography') {
             canonical:document.querySelector('link[rel="canonical"]').href};
         });
         if(article)assert.equal(geometry.id,id);
-        assert.equal(geometry.canonical,'https://kenshi.wiki'+route);assert.equal(geometry.theme,theme);
+        assert.equal(geometry.canonical,'https://kenshiwiki.com'+route);assert.equal(geometry.theme,theme);
         assert.ok(geometry.screen<=1 && geometry.body<=1,route+' '+device+' overflow '+JSON.stringify(geometry));
         if(samples.includes(sample)){
           if(family==='factions' && id==='united-cities' && anchor) {

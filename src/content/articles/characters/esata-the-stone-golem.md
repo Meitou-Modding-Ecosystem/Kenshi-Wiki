@@ -50,7 +50,7 @@ factGroups:
 
 She can be found in the Faction HQ in [Admag](/admag) along with her daughter [Seto](/seto), [Bayan](/bayan), and 4 of [The Five Invincibles](/the-five-invincibles), unless [World States](/world-states) have moved the Shek HQ.
 
-Esata wields a legendary [Meitou](/meitou) [Fragment Axe](/fragment-axe) but lacks enough Strength (It needs 144) to use it at normal speed. Although her combat speed is very low, she is still a force to be reckoned with. She has a hefty c.50,000 [Bounty](/bounty) from [The Holy Nation](/the-holy-nation) and [United Cities](/united-cities).
+Esata wields a legendary [Meitou](/meitou-weapons) [Fragment Axe](/fragment-axe) but lacks enough Strength (It needs 144) to use it at normal speed. Although her combat speed is very low, she is still a force to be reckoned with. She has a hefty c.50,000 [Bounty](/bounty) from [The Holy Nation](/the-holy-nation) and [United Cities](/united-cities).
 
 Players can "join" the [Shek Kingdom](/shek-kingdom) by reaching +75 relations with it, which can be achieved by returning in diverse bounties or instantly by capturing the [Bugmaster](/bugmaster) or any of the Holy Nation's leaders ([Phoenix](/holy-lord-phoenix), [Valtena](/high-inquisitor-valtena) or [Seta](/high-inquisitor-seta)) and bringing them to Esata. If players manage to kill or kidnap Esata, the [Shek Kingdom](/shek-kingdom) leader will become [Mukai The Mountain](/mukai-the-mountain).
 

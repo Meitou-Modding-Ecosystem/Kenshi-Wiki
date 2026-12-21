@@ -46,7 +46,7 @@ function freeze() {
   for (const id of batches.flatMap(batch=>batch.ids)) {
     source.document(id);
     const html=source.html(id);
-    assert.equal(load(html)('link[rel=canonical]').attr('href'),'https://kenshi.wiki'+records.get(id).path);
+    assert.equal(load(html)('link[rel=canonical]').attr('href'),'https://kenshiwiki.com'+records.get(id).path);
     evidence[id]=articleEvidence(html,true,true);
     assert.deepEqual(evidence[id].images,[],id+' has new assets to assess');
   }

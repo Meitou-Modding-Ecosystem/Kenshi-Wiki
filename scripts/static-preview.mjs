@@ -17,7 +17,7 @@ export async function openPreview(host,port,{contact=false}={}) {
     modules['preview-widget.js']={type:'text',contents:readFileSync(join(root,'scripts/contact/preview-widget.js'),'utf8')};
   }
   // No remote email or secret bindings in either local mode.
-  const localEnv={ASSETS:{type:'assets'},CONTACT_ENABLED:{type:'text',value:'false'},CONTACT_ORIGIN:{type:'text',value:'https://kenshi.wiki'}};
+  const localEnv={ASSETS:{type:'assets'},CONTACT_ENABLED:{type:'text',value:'false'},CONTACT_ORIGIN:{type:'text',value:'https://kenshiwiki.com'}};
   return new Miniflare({
     host,port,cf:false,enableDevRegistry:false,logRequests:false,
     workers:[{config:{...config,env:localEnv,

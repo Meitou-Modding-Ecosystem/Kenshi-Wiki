@@ -61,7 +61,7 @@ Ordinary Kenshi mods can change game records in the [Forgotten Construction Set]
 2. [Choose what it changes][extensions]. The guide shows how to add a dialogue condition, react to a combat hit, or extend the interface.
 3. [Check it in game][check]. Enable the mod in the launcher and try the feature. To check that simulation results repeat, run `meitou-tools mod-check` on a save. It compares three runs and reports the first tick that differs. See [troubleshooting][troubleshooting] if the mod fails to load.
 
-[suggest]: https://github.com/mattresspad/kenshi-wiki/issues/new?template=article-correction.yml&article=https%3A%2F%2Fkenshi.wiki%2Fmodding%2Fmeitou
+[suggest]: https://github.com/Meitou-Modding-Ecosystem/Kenshi-Wiki/issues/new?template=article-correction.yml&article=https%3A%2F%2Fkenshiwiki.com%2Fmodding%2Fmeitou
 [execution]: https://steamcommunity.com/sharedfiles/filedetails/?id=3838346946
 [guild]: https://steamcommunity.com/sharedfiles/filedetails/?id=3834435274
 [overhaul]: https://steamcommunity.com/sharedfiles/filedetails/?id=3837593428

@@ -24,7 +24,7 @@ test('the faction index keeps every registered member and activates incoming ali
     const res=await request.get(rule.from,{maxRedirects:0});
     expect(res.status()).toBe(rule.status);expect(new URL(res.headers().location,origin).pathname).toBe(rule.to);
   }
-  if(checkpoint.included===roster.batches.length)expect($('[data-member][href^="https://kenshi.wiki"]').length).toBe(0);
+  if(checkpoint.included===roster.batches.length)expect($('[data-member][href^="https://kenshiwiki.com"]').length).toBe(0);
 });
 
 for(const phone of [false,true])for(const theme of ['light','dark'])test.describe((phone?'phone':'desktop')+' factions '+theme,()=>{

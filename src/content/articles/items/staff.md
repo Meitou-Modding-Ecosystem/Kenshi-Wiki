@@ -53,7 +53,7 @@ factCaption: Popular with poor farmers, pacifists and drifters.  It's usually se
 
 The **Staff** is a long, relatively fast weapon with a short reach (For a Polearm). Please note that the "fast" part has to do with the animations assigned to all Polearms. Its moderate blunt damage and low cut damage means that it is the worst weapon to train Dexterity with. (Not including Jitte/Heavy Jitte which give 0 Dex for training with) It is often found as a weapon on farmers and various civilians.
 
-This weapon can primarily be found in shops in [The Swamp](/the-swamp). It is often the weapon of choice of [Rebel Farmers](/rebel-farmers). A [Meitou](/meitou) grade staff is in the hands of [Spider Foreman](/spider-foreman) in [Spider Factory](/spider-factory).
+This weapon can primarily be found in shops in [The Swamp](/the-swamp). It is often the weapon of choice of [Rebel Farmers](/rebel-farmers). A [Meitou](/meitou-weapons) grade staff is in the hands of [Spider Foreman](/spider-foreman) in [Spider Factory](/spider-factory).
 
 The staff is unique among the [Polearms](/polearms) for not having a damage bonus against animals.
 

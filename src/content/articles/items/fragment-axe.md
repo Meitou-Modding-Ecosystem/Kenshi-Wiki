@@ -61,7 +61,7 @@ This weapon has inventory dimensions of **2x10,** meaning it can only be used as
 
 This weapon is primarily found in [shops](/shek-weapon-shop) in the [Shek Kingdom](/shek-kingdom). A unique version of the [Fragment Axe](/bull-horn-axe) (Which has Indoors -4 instead of -6) is wielded by the leader of Kral's Chosen.
 
-A [Meitou](/meitou) quality of this weapon can be found on [Esata the Stone Golem](/esata-the-stone-golem) in [Admag](/admag) or on [Mukai the Mountain](/mukai-the-mountain) in [Squin](/squin) after she has been killed.
+A [Meitou](/meitou-weapons) quality of this weapon can be found on [Esata the Stone Golem](/esata-the-stone-golem) in [Admag](/admag) or on [Mukai the Mountain](/mukai-the-mountain) in [Squin](/squin) after she has been killed.
 
 ## Crafting
 
