@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {handleContact,verifyTurnstile,emailFor} from '../src/worker/contact.mjs';
+import {handleContact,verifyTurnstile,emailFor,providerCode} from '../src/worker/contact.mjs';
 import {contactConfiguration,packageContact} from '../scripts/contact/package.mjs';
 import {mkdtempSync,mkdirSync,copyFileSync,readFileSync,writeFileSync,rmSync} from 'node:fs';
 import {basename,dirname,join,resolve} from 'node:path';
@@ -63,6 +63,13 @@ test('failure and unavailable verification are distinguished and private',async(
  const s=services({deliver:async()=>{throw Error('private recipient detail');}});
  const r=await handleContact(req(),env,s.options);assert.equal(r.status,503);const text=await r.text();
  assert.match(text,/may have been forwarded/);assert.doesNotMatch(text+JSON.stringify(s.logs),/private recipient/);
+});
+test('a failed delivery reports only Cloudflare\'s fixed error code',async()=>{
+ const s=services({deliver:async()=>{const e=Error('sender forms@example.invalid not allowed: E_SENDER_NOT_VERIFIED');e.code='E_SENDER_NOT_VERIFIED';throw e;}});
+ const r=await handleContact(req(),env,s.options);assert.equal(r.status,503);const text=await r.text();
+ assert.match(text,/Cloudflare code E_SENDER_NOT_VERIFIED/);assert.equal(s.logs.at(-1).provider,'E_SENDER_NOT_VERIFIED');
+ assert.doesNotMatch(text+JSON.stringify(s.logs),/example\.invalid/);
+ assert.equal(providerCode(Error('no code here')),null);assert.equal(providerCode({code:'E_RECIPIENT_NOT_ALLOWED'}),'E_RECIPIENT_NOT_ALLOWED');
 });
 test('missing configuration fails safely',async()=>{
  const s=services();assert.equal((await handleContact(req(),{},s.options)).status,503);assert.equal(s.mail.length,0);
