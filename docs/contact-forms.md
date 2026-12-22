@@ -40,7 +40,7 @@ Astro stays static. Cloudflare runs the Worker first only for `/api/contact`; ev
 - Recipient and sender are fixed; the submitter's validated address is only the Reply-To. Messages are plain text, with no acknowledgment email.
 - The handler returns 202 once Cloudflare accepts the message for delivery. That does not prove arrival or a reply. If acceptance can't be confirmed, the page says the message may have been sent; nothing is retried automatically.
 - The browser makes an opaque reference (a UUID) so it can show one even if the response is lost. It is a correspondence reference, not an idempotency key.
-- Nothing is stored: no submission copy, draft or issue. Logs hold only the reference, outcome and a fixed error code.
+- Nothing is stored: no submission copy, draft or issue. Logs hold only the reference, outcome and a fixed error code. When a send fails, Cloudflare's own error code (such as `E_SENDER_NOT_VERIFIED`) is logged and shown on the page; the error's text never is.
 
 ## Local preview
 
