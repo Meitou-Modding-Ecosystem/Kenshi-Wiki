@@ -8,6 +8,8 @@ import {readWiki} from '../lib/wiki';
 import {categoryPath, displayCategories, origin, snapshot} from '../lib/catalog.mjs';
 import {recordedSource, correctionLink} from '../lib/page-source.mjs';
 import {prepareArticle} from '../lib/article.mjs';
+import {eventGroups,eventsHtml} from '../lib/outpost-events.mjs';
+import outpostEvents from '../data/outpost-events.json';
 import {factionSquads,squadsHtml} from '../lib/faction-squads.mjs';
 export async function getStaticPaths() {
   const {entries, byId} = await readWiki();
@@ -25,6 +27,9 @@ const squads=data.categories.includes('Factions') ? factionSquads(data.title) : 
 const titled=new Map(wiki.entries.map(e=>[e.data.title.toLowerCase(),wiki.byId.get(e.data.articleId).path]));
 const squadTable=squads && squadsHtml(squads,href,name=>titled.get(name.toLowerCase()));
 if (squadTable) outline.push({id:'squad-templates', label:'Squad templates', children:[]});
+// The events' addresses are their article ids; their titles are the articles' own.
+const eventTable=article.id==='events' && eventsHtml(outpostEvents,href,{title:id=>wiki.entries.find(e=>e.data.articleId===id).data.title,path:id=>wiki.byId.get(id).path,faction:name=>titled.get(name.toLowerCase())});
+if (eventTable) outline.unshift({id:'outpost-events', label:'What can come to your outpost', children:eventGroups.map(g=>({...g,children:[]}))});
 if (importedGeography) outline.push({id:'source-history', label:'Sources and history', children:[]});
 const categories=displayCategories(data.categories);
 const source=recordedSource(article.sourceFile, article.sourceRevision, article.historyRevision??snapshot.revision);
@@ -53,6 +58,12 @@ const correction=correctionLink(origin+article.path);
       </aside>}
     </div>
     {data.recordedItemText && <figure class="recorded-item-text" aria-labelledby="recorded-item-label"><figcaption id="recorded-item-label">Recorded item text</figcaption><blockquote class="recorded-item-content">{data.recordedItemText}</blockquote></figure>}
+    {eventTable && <section lang="en" class="article-body game-data-events" aria-labelledby="outpost-events"><h2 id="outpost-events" tabindex="-1">What can come to your outpost</h2>
+      <p>Everything the base game can send to an outpost you own, read from its own data files. Wandering squads can also attack an outpost they find: see <a href="#types-of-outpost-visitsassaults-base-attacks">base attacks</a>.</p>
+      <ul><li>Each faction checks for an event every 6 in-game hours, with a quarter of the daily chance shown here. Distances are to the faction's nearest town or camp.</li>
+      <li>Size is in characters at the default raid size. Whole squads are added until the number is passed, so more can arrive.</li>
+      <li>An event fails when you beat them or refuse them, and succeeds when they get what they came for.</li></ul>
+      <Fragment set:html={eventTable}/></section>}
     <div id="mw-content-text" class="article-body" set:html={body}/>
     {squadTable && <section lang="en" class="game-data-squads" aria-labelledby="squad-templates"><h2 id="squad-templates">Squad templates</h2><Fragment set:html={squadTable}/></section>}
     {importedGeography && <ImportedHistory {article}/>}

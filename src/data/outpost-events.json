@@ -1,0 +1,3327 @@
+[
+ {
+  "article": "holy-nation-assault-minor",
+  "name": "Holy Nation Assault",
+  "from": [
+   "The Holy Nation"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [],
+  "sizes": [
+   10
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [
+   "Failing Prayer Day, having no men at the outpost, or housing non-humans"
+  ],
+  "after": [
+   "prayer-day"
+  ],
+  "failed": [
+   {
+    "article": "holy-nation-assault-major",
+    "hours": [
+     72,
+     110
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "succeeded": [],
+  "against": [],
+  "holds": [],
+  "sometimes": []
+ },
+ {
+  "article": "crab-tournament",
+  "name": "Crab Tournament!",
+  "from": [
+   "Crab Raiders"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [],
+  "sizes": [
+   2,
+   6,
+   8,
+   10
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [
+   "Crab Raiders spotting your outpost"
+  ],
+  "after": [],
+  "failed": [
+   {
+    "article": "crab-tournament",
+    "hours": [
+     1,
+     140
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "succeeded": [
+   {
+    "article": "crab-tournament",
+    "hours": [
+     70,
+     120
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "against": [],
+  "holds": [],
+  "sometimes": []
+ },
+ {
+  "article": "retribution-of-god",
+  "name": "Retribution Of God",
+  "from": [
+   "The Holy Nation"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 4000,
+    "far": 7000,
+    "chance": 0.5,
+    "days": 9999,
+    "ignoresOption": false,
+    "deeds": [
+     "High Inquisitor Valtena is dead or captured"
+    ]
+   },
+   {
+    "near": 4000,
+    "far": 7000,
+    "chance": 0.5,
+    "days": 9999,
+    "ignoresOption": false,
+    "deeds": [
+     "High Inquisitor Seta is dead or captured",
+     "High Inquisitor Valtena is dead or captured"
+    ]
+   },
+   {
+    "near": 4000,
+    "far": 7000,
+    "chance": 0.5,
+    "days": 9999,
+    "ignoresOption": false,
+    "deeds": [
+     "High Inquisitor Seta is dead or captured"
+    ]
+   }
+  ],
+  "sizes": [
+   30
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [
+   {
+    "article": "wrath-of-god",
+    "hours": [
+     36,
+     80
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "succeeded": [],
+  "against": [],
+  "holds": [
+   "the Holy Lord Phoenix is alive and free"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "wrath-of-god",
+  "name": "Wrath Of God",
+  "from": [
+   "The Holy Nation"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 50000,
+    "far": 80000,
+    "chance": 1,
+    "days": 9999,
+    "ignoresOption": false,
+    "deeds": [
+     "High Inquisitor Seta is dead or captured",
+     "you have killed the Holy Lord Phoenix"
+    ]
+   },
+   {
+    "near": 50000,
+    "far": 80000,
+    "chance": 1,
+    "days": 9999,
+    "ignoresOption": false,
+    "deeds": [
+     "you have killed the Holy Lord Phoenix"
+    ]
+   },
+   {
+    "near": 50000,
+    "far": 90000,
+    "chance": 1,
+    "days": 999999,
+    "ignoresOption": false,
+    "deeds": [
+     "High Inquisitor Valtena is dead or captured",
+     "you have captured the Holy Lord Phoenix"
+    ]
+   },
+   {
+    "near": 50000,
+    "far": 90000,
+    "chance": 1,
+    "days": 999999,
+    "ignoresOption": false,
+    "deeds": [
+     "High Inquisitor Seta is dead or captured",
+     "you have captured the Holy Lord Phoenix"
+    ]
+   },
+   {
+    "near": 50000,
+    "far": 90000,
+    "chance": 1,
+    "days": 999999,
+    "ignoresOption": false,
+    "deeds": [
+     "you have captured the Holy Lord Phoenix"
+    ]
+   },
+   {
+    "near": 50000,
+    "far": 80000,
+    "chance": 1,
+    "days": 9999,
+    "ignoresOption": false,
+    "deeds": [
+     "High Inquisitor Valtena is dead or captured",
+     "you have killed the Holy Lord Phoenix"
+    ]
+   }
+  ],
+  "sizes": [
+   60,
+   75,
+   80
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [
+   "retribution-of-god"
+  ],
+  "failed": [
+   {
+    "article": "wrath-of-god",
+    "hours": [
+     24,
+     672
+    ],
+    "percent": [
+     95,
+     100
+    ]
+   }
+  ],
+  "succeeded": [],
+  "against": [],
+  "holds": [],
+  "sometimes": []
+ },
+ {
+  "article": "the-big-skin-harvest",
+  "name": "The Big Skin Harvest",
+  "from": [
+   "Skin Bandits"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 3000,
+    "far": 7000,
+    "chance": 0.05,
+    "days": 12,
+    "ignoresOption": false,
+    "deeds": []
+   }
+  ],
+  "sizes": [
+   32
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [
+   "skin-harvest"
+  ],
+  "failed": [],
+  "succeeded": [],
+  "against": [],
+  "holds": [
+   "you have not killed or captured Savant",
+   "you are not allied with the Skin Bandits"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "bandit-demands",
+  "name": "Bandit Demands",
+  "from": [
+   "Dust Bandits"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 2000,
+    "far": 4500,
+    "chance": 0.2,
+    "days": 15,
+    "ignoresOption": false,
+    "deeds": []
+   }
+  ],
+  "sizes": [
+   10
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [
+   "Paying: they come back for more"
+  ],
+  "after": [
+   "bandit-rage"
+  ],
+  "failed": [
+   {
+    "article": "bandit-demands",
+    "hours": [
+     50,
+     80
+    ],
+    "percent": [
+     50,
+     50
+    ]
+   }
+  ],
+  "succeeded": [
+   {
+    "article": "bandit-demands",
+    "hours": [
+     40,
+     50
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "against": [],
+  "holds": [
+   "the Dust King is not dead"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "bandit-rage",
+  "name": "Bandit Rage",
+  "from": [
+   "Dust Bandits"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [],
+  "sizes": [
+   30
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [
+   "Stabbing the Dust Boss when they come with demands"
+  ],
+  "after": [],
+  "failed": [],
+  "succeeded": [
+   {
+    "article": "bandit-demands",
+    "hours": [
+     40,
+     50
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "against": [],
+  "holds": [],
+  "sometimes": []
+ },
+ {
+  "article": "cannibal-raid",
+  "name": "Cannibal Raid",
+  "from": [
+   "Cannibals"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 2200,
+    "far": 4000,
+    "chance": 0.15,
+    "days": 5,
+    "ignoresOption": false,
+    "deeds": []
+   }
+  ],
+  "sizes": [
+   30
+  ],
+  "needs": {
+   "characters": 5,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [
+   {
+    "article": "cannibal-swarm",
+    "hours": [
+     24,
+     96
+    ],
+    "percent": [
+     50,
+     50
+    ]
+   }
+  ],
+  "succeeded": [],
+  "against": [],
+  "holds": [],
+  "sometimes": []
+ },
+ {
+  "article": "tribute-round",
+  "name": "Tribute Round",
+  "from": [
+   "Shek Kingdom"
+  ],
+  "kind": 0,
+  "hostile": false,
+  "rolls": [
+   {
+    "near": 1000,
+    "far": 1500,
+    "chance": 0.15,
+    "days": 9999,
+    "ignoresOption": false,
+    "deeds": []
+   }
+  ],
+  "sizes": [
+   5
+  ],
+  "needs": {
+   "characters": 5,
+   "level": 1
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [
+   {
+    "article": "shek-challengers-shek-kingdom",
+    "hours": [
+     6,
+     12
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "succeeded": [],
+  "against": [],
+  "holds": [
+   "you are not allied with the Shek Kingdom",
+   "the Holy Lord Phoenix and the Bugmaster are alive and free",
+   "you have not killed or captured Bayan",
+   "you have not killed or captured Seto",
+   "you have not killed or captured Esata the Stone Golem",
+   "you are not at war with the Shek Kingdom"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "return-for-blood",
+  "name": "Return For Blood",
+  "from": [
+   "Shek Kingdom"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [],
+  "sizes": [
+   8
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [
+   "Refusing the Shek tribute"
+  ],
+  "after": [],
+  "failed": [
+   {
+    "article": "shek-challengers-shek-kingdom",
+    "hours": [
+     120,
+     180
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "succeeded": [
+   {
+    "article": "return-for-tribute",
+    "hours": [
+     72,
+     150
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "against": [],
+  "holds": [
+   "you have not killed or captured Bayan",
+   "you have not killed or captured Esata the Stone Golem",
+   "you have not killed or captured Seto",
+   "the Holy Lord Phoenix and the Bugmaster are alive and free",
+   "you are not allied with the Shek Kingdom"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "enemy-hunt",
+  "name": "Enemy Hunt",
+  "from": [
+   "Shek Kingdom"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 3000,
+    "far": 9000,
+    "chance": 0.5,
+    "days": 15,
+    "ignoresOption": false,
+    "deeds": [
+     "you are at war with the Shek Kingdom"
+    ]
+   }
+  ],
+  "sizes": [
+   5
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [
+   "invincible-vengeance"
+  ],
+  "failed": [
+   {
+    "article": "shek-challengers-shek-kingdom",
+    "hours": [
+     72,
+     150
+    ],
+    "percent": [
+     30,
+     30
+    ]
+   },
+   {
+    "article": "shek-revenge",
+    "hours": [
+     72,
+     150
+    ],
+    "percent": [
+     50,
+     50
+    ]
+   },
+   {
+    "article": "enemy-hunt",
+    "hours": [
+     72,
+     150
+    ],
+    "percent": [
+     90,
+     90
+    ]
+   }
+  ],
+  "succeeded": [],
+  "against": [],
+  "holds": [],
+  "sometimes": []
+ },
+ {
+  "article": "invincible-vengeance",
+  "name": "Invincible Vengeance",
+  "from": [
+   "Shek Kingdom"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 2500,
+    "far": 9000,
+    "chance": 0.5,
+    "days": 15,
+    "ignoresOption": false,
+    "deeds": [
+     "you have killed or captured Esata the Stone Golem"
+    ]
+   }
+  ],
+  "sizes": [
+   20
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [
+   {
+    "article": "enemy-hunt",
+    "hours": [
+     72,
+     150
+    ],
+    "percent": [
+     80,
+     80
+    ]
+   },
+   {
+    "article": "shek-revenge",
+    "hours": [
+     72,
+     150
+    ],
+    "percent": [
+     60,
+     60
+    ]
+   }
+  ],
+  "succeeded": [],
+  "against": [],
+  "holds": [],
+  "sometimes": []
+ },
+ {
+  "article": "stone-golems-revenge",
+  "name": "Stone Golem's Revenge",
+  "from": [
+   "Shek Kingdom"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 3000,
+    "far": 11000,
+    "chance": 0.8,
+    "days": 10,
+    "ignoresOption": false,
+    "deeds": [
+     "you have killed or captured Bayan"
+    ]
+   },
+   {
+    "near": 3000,
+    "far": 11000,
+    "chance": 0.8,
+    "days": 10,
+    "ignoresOption": false,
+    "deeds": [
+     "you have killed or captured Seto"
+    ]
+   }
+  ],
+  "sizes": [
+   20
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [
+   {
+    "article": "shek-revenge",
+    "hours": [
+     72,
+     150
+    ],
+    "percent": [
+     30,
+     30
+    ]
+   }
+  ],
+  "succeeded": [],
+  "against": [],
+  "holds": [
+   "you have not killed or captured Esata the Stone Golem",
+   "you are not allied with the Shek Kingdom"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "eyegores-assault",
+  "name": "Eyegore Assault",
+  "from": [
+   "United Cities",
+   "Traders Guild"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 99999,
+    "far": 99999,
+    "chance": 2,
+    "days": 10,
+    "ignoresOption": false,
+    "deeds": [
+     "you have killed or captured Emperor Tengu"
+    ]
+   },
+   {
+    "near": 5000,
+    "far": 11000,
+    "chance": 0.5,
+    "days": 10,
+    "ignoresOption": false,
+    "deeds": [
+     "Longen is dead or captured"
+    ]
+   }
+  ],
+  "sizes": [
+   20,
+   35,
+   80
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [
+   "elite-hunter-assault"
+  ],
+  "failed": [
+   {
+    "article": "elite-hunter-assault",
+    "hours": [
+     24,
+     72
+    ],
+    "percent": [
+     40,
+     40
+    ]
+   }
+  ],
+  "succeeded": [],
+  "against": [],
+  "holds": [
+   "you have not killed or captured Eyegore",
+   "Emperor Tengu, Lord Inaba, Lord Nagata, Lord Yoshinaga, Lady Sanda or Lady Tsugi is still alive and free"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "tax-man-visit",
+  "name": "Tax Man Visit",
+  "from": [
+   "United Cities"
+  ],
+  "kind": 0,
+  "hostile": false,
+  "rolls": [
+   {
+    "near": 2200,
+    "far": 3500,
+    "chance": 0.5,
+    "days": 99999,
+    "ignoresOption": false,
+    "deeds": []
+   }
+  ],
+  "sizes": [
+   3
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [
+   {
+    "article": "tax-evasion-enforcement",
+    "hours": [
+     24,
+     72
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "succeeded": [
+   {
+    "article": "tax-collector",
+    "hours": [
+     96,
+     120
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "against": [],
+  "holds": [
+   "you are not allied with the Anti-Slavers",
+   "you are not at war with the United Cities",
+   "you are not allied with the United Cities",
+   "Emperor Tengu is alive and free"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "tax-collector",
+  "name": "Tax Collector",
+  "from": [
+   "United Cities"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [],
+  "sizes": [
+   3,
+   4
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [
+   "Paying the tax"
+  ],
+  "after": [
+   "tax-man-visit",
+   "tax-evasion-enforcement",
+   "united-cities-assault"
+  ],
+  "failed": [
+   {
+    "article": "tax-evasion-enforcement",
+    "hours": [
+     12,
+     48
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "succeeded": [
+   {
+    "article": "tax-collector",
+    "hours": [
+     96,
+     120
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "against": [],
+  "holds": [
+   "you are not allied with the Anti-Slavers",
+   "you are not allied with the United Cities",
+   "you are not at war with the United Cities",
+   "Emperor Tengu is alive and free"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "tax-evasion-enforcement",
+  "name": "Tax Evasion Enforcement",
+  "from": [
+   "United Cities"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [],
+  "sizes": [
+   30
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [
+   "Refusing to pay tax"
+  ],
+  "after": [
+   "tax-man-visit",
+   "tax-collector"
+  ],
+  "failed": [
+   {
+    "article": "united-cities-assault",
+    "hours": [
+     72,
+     144
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "succeeded": [
+   {
+    "article": "tax-collector",
+    "hours": [
+     12,
+     48
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "against": [],
+  "holds": [
+   "Emperor Tengu is alive and free"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "return-for-tribute",
+  "name": "Return For Tribute",
+  "from": [
+   "Shek Kingdom"
+  ],
+  "kind": 0,
+  "hostile": false,
+  "rolls": [],
+  "sizes": [
+   4,
+   5
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [
+   "Paying the Shek tribute"
+  ],
+  "after": [
+   "return-for-blood",
+   "shek-challengers-shek-kingdom"
+  ],
+  "failed": [
+   {
+    "article": "shek-challengers-shek-kingdom",
+    "hours": [
+     48,
+     72
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "succeeded": [
+   {
+    "article": "return-for-tribute",
+    "hours": [
+     96,
+     120
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "against": [],
+  "holds": [
+   "you are not allied with the Shek Kingdom",
+   "the Holy Lord Phoenix and the Bugmaster are alive and free",
+   "you have not killed or captured Bayan",
+   "you have not killed or captured Seto",
+   "you have not killed or captured Esata the Stone Golem"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "challenger-of-the-undefeated",
+  "name": "Challenger Of The Undefeated",
+  "from": [
+   "Berserkers"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 3000,
+    "far": 26000,
+    "chance": 0.1,
+    "days": 20,
+    "ignoresOption": false,
+    "deeds": [
+     "you have killed or captured the Bugmaster"
+    ]
+   }
+  ],
+  "sizes": [
+   14
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [],
+  "succeeded": [],
+  "against": [],
+  "holds": [],
+  "sometimes": []
+ },
+ {
+  "article": "nobles-wrath",
+  "name": "Noble's Wrath",
+  "from": [
+   "United Cities"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [],
+  "sizes": [
+   3
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [
+   "Harming, robbing or insulting a noble"
+  ],
+  "after": [],
+  "failed": [
+   {
+    "article": "elite-hunter-assault",
+    "hours": [
+     72,
+     100
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "succeeded": [],
+  "against": [],
+  "holds": [],
+  "sometimes": []
+ },
+ {
+  "article": "nobles-wrath-assault",
+  "name": "Noble's Wrath Assault",
+  "from": [
+   "United Cities",
+   "Traders Guild"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 2500,
+    "far": 9000,
+    "chance": 0.5,
+    "days": 9999,
+    "ignoresOption": false,
+    "deeds": [
+     "you have killed or captured Lady Sanda"
+    ]
+   },
+   {
+    "near": 2500,
+    "far": 9000,
+    "chance": 0.5,
+    "days": 9999,
+    "ignoresOption": false,
+    "deeds": [
+     "you have killed or captured Lord Inaba"
+    ]
+   },
+   {
+    "near": 2500,
+    "far": 9000,
+    "chance": 0.5,
+    "days": 9999,
+    "ignoresOption": false,
+    "deeds": [
+     "you have killed or captured Lord Yoshinaga"
+    ]
+   },
+   {
+    "near": 2500,
+    "far": 9000,
+    "chance": 0.5,
+    "days": 9999,
+    "ignoresOption": false,
+    "deeds": [
+     "you have killed or captured Lord Ohta"
+    ]
+   },
+   {
+    "near": 2500,
+    "far": 9000,
+    "chance": 0.5,
+    "days": 9999,
+    "ignoresOption": false,
+    "deeds": [
+     "you have killed or captured Lady Tsugi"
+    ]
+   },
+   {
+    "near": 2500,
+    "far": 9000,
+    "chance": 0.5,
+    "days": 9999,
+    "ignoresOption": false,
+    "deeds": [
+     "you have killed or captured Lord Nagata"
+    ]
+   },
+   {
+    "near": 2500,
+    "far": 9000,
+    "chance": 0.5,
+    "days": 9999,
+    "ignoresOption": false,
+    "deeds": [
+     "you have killed or captured Lady Kana"
+    ]
+   }
+  ],
+  "sizes": [
+   20
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [
+   {
+    "article": "elite-hunter-assault",
+    "hours": [
+     24,
+     72
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "succeeded": [],
+  "against": [],
+  "holds": [
+   "Emperor Tengu, Lord Inaba, Lord Nagata, Lord Yoshinaga, Lady Sanda or Lady Tsugi is still alive and free"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "traders-guild-visit",
+  "name": "Traders Guild Visit",
+  "from": [
+   "Traders Guild"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 3000,
+    "far": 5000,
+    "chance": 0.5,
+    "days": 99999,
+    "ignoresOption": false,
+    "deeds": []
+   }
+  ],
+  "sizes": [
+   5
+  ],
+  "needs": {
+   "characters": 3,
+   "level": 0
+  },
+  "spoken": [
+   "Paying the fee: they come back for more"
+  ],
+  "after": [],
+  "failed": [],
+  "succeeded": [],
+  "against": [],
+  "holds": [
+   "you are not allied with the Anti-Slavers",
+   "you are not at war with the Hounds",
+   "you are not allied with the Traders Guild",
+   "Longen is alive and free",
+   "you have not killed or captured Lady Kana"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "hounds-welcome",
+  "name": "Hound's Welcome",
+  "from": [
+   "Hounds"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 1200,
+    "far": 2500,
+    "chance": 0.25,
+    "days": 9999,
+    "ignoresOption": false,
+    "deeds": []
+   }
+  ],
+  "sizes": [
+   5
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [],
+  "succeeded": [],
+  "against": [],
+  "holds": [
+   "you are not allied with the Hounds",
+   "you are not at war with the Hounds",
+   "you are not allied with the Holy Nation, the Traders Guild, the United Cities or the Slave Traders",
+   "Big Grim is alive and free"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "stone-rat-visit",
+  "name": "Stone Rat Visit",
+  "from": [
+   "Stone Rats"
+  ],
+  "kind": 0,
+  "hostile": false,
+  "rolls": [
+   {
+    "near": 3500,
+    "far": 3800,
+    "chance": 0.3,
+    "days": 99999,
+    "ignoresOption": false,
+    "deeds": []
+   }
+  ],
+  "sizes": [
+   10
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [
+   "Paying the Stone Rats: they come back for more"
+  ],
+  "after": [
+   "hound-check-in",
+   "stone-rat-assault"
+  ],
+  "failed": [
+   {
+    "article": "stone-rat-assault",
+    "hours": [
+     48,
+     100
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "succeeded": [
+   {
+    "article": "stone-rat-visit",
+    "hours": [
+     90,
+     150
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "against": [],
+  "holds": [
+   "you are not allied with the Hounds",
+   "Big Al is alive and free"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "revenge-of-the-hounds",
+  "name": "Revenge Of The Hounds",
+  "from": [
+   "Hounds"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 1000,
+    "far": 6000,
+    "chance": 1,
+    "days": 4,
+    "ignoresOption": false,
+    "deeds": [
+     "you have killed or captured Big Grim"
+    ]
+   },
+   {
+    "near": 0,
+    "far": 0,
+    "chance": 0.25,
+    "days": 4,
+    "ignoresOption": false,
+    "deeds": [
+     "you are at war with the Hounds"
+    ]
+   }
+  ],
+  "sizes": [
+   30
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [
+   "hound-check-in"
+  ],
+  "failed": [],
+  "succeeded": [],
+  "against": [],
+  "holds": [],
+  "sometimes": []
+ },
+ {
+  "article": "thug-attack",
+  "name": "Thug Attack",
+  "from": [
+   "United Heroes League"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [],
+  "sizes": [
+   20,
+   25
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [
+   "Refusing the Traders Guild's fee"
+  ],
+  "after": [],
+  "failed": [
+   {
+    "article": "thug-attack",
+    "hours": [
+     50,
+     120
+    ],
+    "percent": [
+     75,
+     90
+    ]
+   }
+  ],
+  "succeeded": [
+   {
+    "article": "thug-attack",
+    "hours": [
+     0,
+     150
+    ],
+    "percent": [
+     80,
+     80
+    ]
+   }
+  ],
+  "against": [],
+  "holds": [
+   "you are not allied with the Traders Guild"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "jonin-assault",
+  "name": "Jonin Assault",
+  "from": [
+   "Anti-Slavers"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 8000,
+    "far": 20000,
+    "chance": 1,
+    "days": 10,
+    "ignoresOption": false,
+    "deeds": [
+     "you have killed or captured Tinfist"
+    ]
+   },
+   {
+    "near": 7000,
+    "far": 15000,
+    "chance": 0.25,
+    "days": 15,
+    "ignoresOption": false,
+    "deeds": [
+     "you are at war with the Anti-Slavers",
+     "you have killed or captured Bo, Jaegar and Grey while Tinfist is alive and free"
+    ]
+   }
+  ],
+  "sizes": [
+   20
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [
+   {
+    "article": "jonin-assault",
+    "hours": [
+     24,
+     100
+    ],
+    "percent": [
+     20,
+     40
+    ]
+   }
+  ],
+  "succeeded": [],
+  "against": [],
+  "holds": [],
+  "sometimes": []
+ },
+ {
+  "article": "caravan-visit",
+  "name": "Caravan Visit",
+  "from": [
+   "Traders Guild"
+  ],
+  "kind": 3,
+  "hostile": false,
+  "rolls": [
+   {
+    "near": 6000,
+    "far": 11000,
+    "chance": 0.2,
+    "days": 4,
+    "ignoresOption": true,
+    "deeds": []
+   }
+  ],
+  "sizes": [
+   4
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [],
+  "succeeded": [],
+  "against": [],
+  "holds": [
+   "you are not at war with the Traders Guild"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "scrawny-raid",
+  "name": "Scrawny Raid",
+  "from": [
+   "Cannibals"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 2200,
+    "far": 4000,
+    "chance": 0.15,
+    "days": 4,
+    "ignoresOption": false,
+    "deeds": []
+   }
+  ],
+  "sizes": [
+   50
+  ],
+  "needs": {
+   "characters": 5,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [
+   {
+    "article": "cannibal-swarm",
+    "hours": [
+     24,
+     96
+    ],
+    "percent": [
+     15,
+     15
+    ]
+   }
+  ],
+  "succeeded": [],
+  "against": [],
+  "holds": [],
+  "sometimes": []
+ },
+ {
+  "article": "mighty-canhead-event",
+  "name": "Mighty Canhead",
+  "from": [
+   "Cannibals"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 2500,
+    "far": 4500,
+    "chance": 0.2,
+    "days": 5,
+    "ignoresOption": false,
+    "deeds": []
+   }
+  ],
+  "sizes": [
+   50
+  ],
+  "needs": {
+   "characters": 6,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [
+   {
+    "article": "mighty-canhead-event",
+    "hours": [
+     24,
+     96
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "succeeded": [
+   {
+    "article": "mighty-canhead-event",
+    "hours": [
+     24,
+     96
+    ],
+    "percent": [
+     90,
+     90
+    ]
+   }
+  ],
+  "against": [],
+  "holds": [],
+  "sometimes": []
+ },
+ {
+  "article": "farm-trader",
+  "name": "Farm Trader",
+  "from": [
+   "Western Hive"
+  ],
+  "kind": 3,
+  "hostile": false,
+  "rolls": [
+   {
+    "near": 6000,
+    "far": 11000,
+    "chance": 0.1,
+    "days": 4,
+    "ignoresOption": true,
+    "deeds": []
+   }
+  ],
+  "sizes": [
+   4
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [],
+  "succeeded": [],
+  "against": [],
+  "holds": [
+   "you are not at war with the Western Hive",
+   "the Queen of the Western Hive is alive and free"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "materials-trader",
+  "name": "Materials Trader",
+  "from": [
+   "Western Hive"
+  ],
+  "kind": 3,
+  "hostile": false,
+  "rolls": [
+   {
+    "near": 6000,
+    "far": 11000,
+    "chance": 0.1,
+    "days": 4,
+    "ignoresOption": true,
+    "deeds": []
+   }
+  ],
+  "sizes": [
+   4
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [],
+  "succeeded": [],
+  "against": [],
+  "holds": [
+   "you are not at war with the Western Hive",
+   "the Queen of the Western Hive is alive and free"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "beast-trader",
+  "name": "Beast Trader",
+  "from": [
+   "Nomads"
+  ],
+  "kind": 3,
+  "hostile": false,
+  "rolls": [
+   {
+    "near": 6000,
+    "far": 11000,
+    "chance": 0.05,
+    "days": 5,
+    "ignoresOption": true,
+    "deeds": []
+   }
+  ],
+  "sizes": [
+   4
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [],
+  "succeeded": [],
+  "against": [],
+  "holds": [],
+  "sometimes": []
+ },
+ {
+  "article": "southern-hive-visit",
+  "name": "Southern Hive Visit",
+  "from": [
+   "Southern Hive"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 1300,
+    "far": 1500,
+    "chance": 0.4,
+    "days": 7,
+    "ignoresOption": false,
+    "deeds": []
+   }
+  ],
+  "sizes": [
+   15
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [
+   {
+    "article": "hive-eviction",
+    "hours": [
+     24,
+     48
+    ],
+    "percent": [
+     70,
+     70
+    ]
+   }
+  ],
+  "succeeded": [],
+  "against": [],
+  "holds": [
+   "the Queen of the South is alive and free"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "red-sabre-raid",
+  "name": "Red Sabre Raid",
+  "from": [
+   "Red Sabres"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 3700,
+    "far": 4200,
+    "chance": 0.4,
+    "days": 6,
+    "ignoresOption": false,
+    "deeds": []
+   }
+  ],
+  "sizes": [
+   12
+  ],
+  "needs": {
+   "characters": 3,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [],
+  "succeeded": [],
+  "against": [],
+  "holds": [
+   "the Red Sabre Boss is alive and free"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "slave-capture",
+  "name": "",
+  "from": [
+   "Slave Traders"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [],
+  "sizes": [
+   15
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [
+   "Harbouring escaped slaves"
+  ],
+  "after": [],
+  "failed": [],
+  "succeeded": [],
+  "against": [],
+  "holds": [],
+  "sometimes": []
+ },
+ {
+  "article": "elite-hunter-assault",
+  "name": "Elite Hunter Assault",
+  "from": [
+   "United Cities"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 2000,
+    "far": 9000,
+    "chance": 0.15,
+    "days": 15,
+    "ignoresOption": false,
+    "deeds": [
+     "you are at war with the United Cities"
+    ]
+   }
+  ],
+  "sizes": [
+   3
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [
+   "eyegores-assault",
+   "nobles-wrath",
+   "nobles-wrath-assault"
+  ],
+  "failed": [
+   {
+    "article": "eyegores-assault",
+    "hours": [
+     72,
+     144
+    ],
+    "percent": [
+     20,
+     40
+    ]
+   },
+   {
+    "article": "elite-hunter-assault",
+    "hours": [
+     72,
+     144
+    ],
+    "percent": [
+     20,
+     60
+    ]
+   }
+  ],
+  "succeeded": [],
+  "against": [],
+  "holds": [
+   "Emperor Tengu, Lord Inaba, Lord Nagata, Lord Yoshinaga, Lady Sanda or Lady Tsugi is still alive and free"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "holy-assault",
+  "name": "Holy Assault",
+  "from": [
+   "The Holy Nation"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 5000,
+    "far": 9000,
+    "chance": 0.15,
+    "days": 10,
+    "ignoresOption": false,
+    "deeds": [
+     "you are at war with the Holy Nation"
+    ]
+   }
+  ],
+  "sizes": [
+   20
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [
+   {
+    "article": "holy-nation-assault-major",
+    "hours": [
+     100,
+     250
+    ],
+    "percent": [
+     80,
+     80
+    ]
+   }
+  ],
+  "succeeded": [],
+  "against": [],
+  "holds": [
+   "the Holy Lord Phoenix is alive and free",
+   "High Inquisitor Seta and High Inquisitor Valtena are alive and free"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "slave-raid",
+  "name": "Slave Raid",
+  "from": [
+   "Slave Traders"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 2500,
+    "far": 4000,
+    "chance": 0.15,
+    "days": 10,
+    "ignoresOption": false,
+    "deeds": []
+   }
+  ],
+  "sizes": [
+   20
+  ],
+  "needs": {
+   "characters": 5,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [],
+  "succeeded": [],
+  "against": [],
+  "holds": [
+   "you are not allied with the Slave Traders",
+   "you are not allied with the Traders Guild",
+   "you are not allied with the United Cities"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "hive-attack-western-hive",
+  "name": "Hive Attack",
+  "from": [
+   "Western Hive"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 50000,
+    "far": 90000,
+    "chance": 1,
+    "days": 999999,
+    "ignoresOption": false,
+    "deeds": [
+     "you have captured the Queen of the Western Hive"
+    ]
+   }
+  ],
+  "sizes": [
+   80
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [
+   {
+    "article": "hive-attack-western-hive",
+    "hours": [
+     24,
+     48
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "succeeded": [],
+  "against": [],
+  "holds": [],
+  "sometimes": []
+ },
+ {
+  "article": "the-fog",
+  "name": "The Fog",
+  "from": [
+   "Fogmen"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 1200,
+    "far": 1600,
+    "chance": 0.2,
+    "days": 6,
+    "ignoresOption": false,
+    "deeds": []
+   }
+  ],
+  "sizes": [
+   40
+  ],
+  "needs": {
+   "characters": 5,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [],
+  "succeeded": [],
+  "against": [],
+  "holds": [],
+  "sometimes": []
+ },
+ {
+  "article": "shek-proving",
+  "name": "Shek Proving",
+  "from": [
+   "Kral's Chosen"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 1800,
+    "far": 4000,
+    "chance": 0.2,
+    "days": 9999,
+    "ignoresOption": false,
+    "deeds": []
+   }
+  ],
+  "sizes": [
+   15
+  ],
+  "needs": {
+   "characters": 1,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [],
+  "succeeded": [
+   {
+    "article": "shek-proving",
+    "hours": [
+     60,
+     130
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "against": [],
+  "holds": [
+   "the Holy Lord Phoenix and the Bugmaster are alive and free",
+   "you have not killed or captured Esata the Stone Golem",
+   "Flying Bull is alive and free"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "shek-challenge",
+  "name": "Shek Challenge",
+  "from": [
+   "Kral's Chosen"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 3000,
+    "far": 7000,
+    "chance": 0.1,
+    "days": 15,
+    "ignoresOption": false,
+    "deeds": [
+     "the Holy Lord Phoenix, the Bugmaster or Esata the Stone Golem is dead or captured"
+    ]
+   }
+  ],
+  "sizes": [
+   30
+  ],
+  "needs": {
+   "characters": 1,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [],
+  "succeeded": [],
+  "against": [],
+  "holds": [],
+  "sometimes": []
+ },
+ {
+  "article": "raid",
+  "name": "Raid",
+  "from": [
+   "Band of Bones"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 2500,
+    "far": 5000,
+    "chance": 0.2,
+    "days": 99999,
+    "ignoresOption": false,
+    "deeds": []
+   }
+  ],
+  "sizes": [
+   15
+  ],
+  "needs": {
+   "characters": 1,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [
+   "shek-challengers-band-of-bones"
+  ],
+  "failed": [
+   {
+    "article": "shek-challengers-band-of-bones",
+    "hours": [
+     80,
+     120
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "succeeded": [
+   {
+    "article": "raid",
+    "hours": [
+     200,
+     300
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "against": [],
+  "holds": [
+   "the Holy Lord Phoenix and the Bugmaster are alive and free",
+   "you have not killed or captured Esata the Stone Golem",
+   "Tora The Fearless is alive and free"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "blooded-raid",
+  "name": "Blooded Raid",
+  "from": [
+   "Reavers"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 2500,
+    "far": 8000,
+    "chance": 0.15,
+    "days": 6,
+    "ignoresOption": false,
+    "deeds": []
+   }
+  ],
+  "sizes": [
+   20
+  ],
+  "needs": {
+   "characters": 4,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [],
+  "succeeded": [],
+  "against": [],
+  "holds": [
+   "Valamon is alive and free",
+   "you are not allied with the Reavers"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "coast-raid",
+  "name": "Coast Raid",
+  "from": [
+   "Fishmen"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 3500,
+    "far": 5000,
+    "chance": 0.15,
+    "days": 4,
+    "ignoresOption": false,
+    "deeds": []
+   }
+  ],
+  "sizes": [
+   70
+  ],
+  "needs": {
+   "characters": 2,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [],
+  "succeeded": [],
+  "against": [],
+  "holds": [
+   "King Gurgler is alive and free"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "bandit-raid",
+  "name": "Bandit Raid",
+  "from": [
+   "Black Dragon Ninjas"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 3800,
+    "far": 4500,
+    "chance": 0.2,
+    "days": 12,
+    "ignoresOption": false,
+    "deeds": []
+   }
+  ],
+  "sizes": [
+   15
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [],
+  "succeeded": [],
+  "against": [],
+  "holds": [
+   "Dimak is alive and free"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "crabbed-ones",
+  "name": "Crabbed Ones",
+  "from": [
+   "Crab Raiders"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 2000,
+    "far": 7000,
+    "chance": 0.1,
+    "days": 15,
+    "ignoresOption": false,
+    "deeds": []
+   }
+  ],
+  "sizes": [
+   16
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [],
+  "succeeded": [],
+  "against": [],
+  "holds": [
+   "you are not allied with the Crab Raiders",
+   "the Crab Queen is alive and free"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "ninja-raid",
+  "name": "Ninja Raid",
+  "from": [
+   "Sand ninjas"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 3500,
+    "far": 5000,
+    "chance": 0.15,
+    "days": 15,
+    "ignoresOption": false,
+    "deeds": []
+   }
+  ],
+  "sizes": [
+   12
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [],
+  "succeeded": [],
+  "against": [],
+  "holds": [
+   "you are not allied with the Traders Guild",
+   "you are not allied with the United Cities",
+   "the Sand Ninja Oni is alive and free"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "drug-bust",
+  "name": "Drug Bust",
+  "from": [
+   "United Cities"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [],
+  "sizes": [
+   20
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [
+   "Being caught growing or processing hemp"
+  ],
+  "after": [],
+  "failed": [
+   {
+    "article": "united-cities-assault",
+    "hours": [
+     72,
+     100
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "succeeded": [],
+  "against": [],
+  "holds": [
+   "Emperor Tengu is alive and free"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "skin-harvest",
+  "name": "Skin Harvest",
+  "from": [
+   "Skin Bandits"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 3000,
+    "far": 7000,
+    "chance": 0.1,
+    "days": 8,
+    "ignoresOption": false,
+    "deeds": []
+   }
+  ],
+  "sizes": [
+   18
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [
+   {
+    "article": "the-big-skin-harvest",
+    "hours": [
+     100,
+     160
+    ],
+    "percent": [
+     25,
+     25
+    ]
+   }
+  ],
+  "succeeded": [],
+  "against": [],
+  "holds": [
+   "you have not killed or captured Savant",
+   "you are not allied with the Skin Bandits"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "hound-check-in",
+  "name": "Hound Check In",
+  "from": [
+   "Hounds"
+  ],
+  "kind": 0,
+  "hostile": false,
+  "rolls": [
+   {
+    "near": 3000,
+    "far": 4500,
+    "chance": 0.2,
+    "days": 99999,
+    "ignoresOption": false,
+    "deeds": []
+   }
+  ],
+  "sizes": [
+   8
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [
+   {
+    "article": "revenge-of-the-hounds",
+    "hours": [
+     12,
+     36
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "succeeded": [
+   {
+    "article": "stone-rat-visit",
+    "hours": [
+     95,
+     110
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "against": [],
+  "holds": [
+   "you are allied with the Hounds",
+   "Big Grim is alive and free"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "prayer-day",
+  "name": "Prayer Day",
+  "from": [
+   "The Holy Nation"
+  ],
+  "kind": 0,
+  "hostile": false,
+  "rolls": [
+   {
+    "near": 1500,
+    "far": 2000,
+    "chance": 0.5,
+    "days": 99999,
+    "ignoresOption": false,
+    "deeds": []
+   }
+  ],
+  "sizes": [
+   8
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [
+   {
+    "article": "holy-nation-assault-minor",
+    "hours": [
+     24,
+     72
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "succeeded": [],
+  "against": [],
+  "holds": [
+   "the Holy Lord Phoenix is alive and free",
+   "you are not at war with the Holy Nation",
+   "you are not allied with the Flotsam Ninjas",
+   "you are not allied with the Shek Kingdom"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "hive-attack-southern-hive",
+  "name": "Hive Attack",
+  "from": [
+   "Southern Hive"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [
+   {
+    "near": 50000,
+    "far": 90000,
+    "chance": 1,
+    "days": 999999,
+    "ignoresOption": false,
+    "deeds": [
+     "you have captured the Queen of the South"
+    ]
+   }
+  ],
+  "sizes": [
+   60
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [
+   {
+    "article": "hive-attack-southern-hive",
+    "hours": [
+     12,
+     32
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "succeeded": [],
+  "against": [],
+  "holds": [],
+  "sometimes": []
+ },
+ {
+  "article": "holy-nation-assault-major",
+  "name": "Holy Nation Assault",
+  "from": [
+   "The Holy Nation"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [],
+  "sizes": [
+   15
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [
+   "holy-nation-assault-minor",
+   "holy-assault"
+  ],
+  "failed": [
+   {
+    "article": "holy-nation-assault-major",
+    "hours": [
+     72,
+     200
+    ],
+    "percent": [
+     30,
+     30
+    ]
+   },
+   {
+    "article": "holy-nation-assault-inquisitor",
+    "hours": [
+     72,
+     200
+    ],
+    "percent": [
+     20,
+     40
+    ]
+   }
+  ],
+  "succeeded": [],
+  "against": [],
+  "holds": [
+   "you have not killed or captured all of High Inquisitor Seta, High Inquisitor Valtena and the Holy Lord Phoenix"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "flotsam-ninja-reinforcements",
+  "name": "Allied Reinforcements",
+  "from": [
+   "Flotsam Ninjas"
+  ],
+  "kind": 2,
+  "hostile": false,
+  "rolls": [],
+  "sizes": [
+   10
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [],
+  "succeeded": [],
+  "against": [
+   "retribution-of-god",
+   "wrath-of-god",
+   "holy-assault",
+   "holy-nation-assault-inquisitor"
+  ],
+  "holds": [
+   "you are allied with the Flotsam Ninjas while you are not allied with the Shek Kingdom",
+   "you have not killed or captured Moll"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "shek-kingdom-reinforcements",
+  "name": "Allied Reinforcements",
+  "from": [
+   "Shek Kingdom"
+  ],
+  "kind": 2,
+  "hostile": false,
+  "rolls": [],
+  "sizes": [
+   4
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [],
+  "succeeded": [],
+  "against": [
+   "retribution-of-god",
+   "wrath-of-god",
+   "eyegores-assault",
+   "nobles-wrath",
+   "nobles-wrath-assault",
+   "holy-assault",
+   "holy-nation-assault-inquisitor"
+  ],
+  "holds": [
+   "you have not killed Esata the Stone Golem"
+  ],
+  "sometimes": [
+   "you are allied with the Shek Kingdom while you are not allied with the Flotsam Ninjas",
+   "you are allied with the Shek Kingdom and the Flotsam Ninjas",
+   "you are allied with the Shek Kingdom"
+  ]
+ },
+ {
+  "article": "united-cities-reinforcements",
+  "name": "Allied Reinforcements",
+  "from": [
+   "United Cities"
+  ],
+  "kind": 2,
+  "hostile": false,
+  "rolls": [],
+  "sizes": [
+   12
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [],
+  "succeeded": [],
+  "against": [
+   "retribution-of-god",
+   "wrath-of-god",
+   "jonin-assault",
+   "holy-assault",
+   "holy-nation-assault-inquisitor"
+  ],
+  "holds": [
+   "you are allied with the United Cities",
+   "Emperor Tengu is alive and free",
+   "you are not allied with the Holy Nation, the Anti-Slavers or the Shek Kingdom"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "cannibal-swarm",
+  "name": "Cannibal Swarm",
+  "from": [
+   "Cannibals"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [],
+  "sizes": [
+   60
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [
+   "cannibal-raid",
+   "scrawny-raid"
+  ],
+  "failed": [],
+  "succeeded": [],
+  "against": [],
+  "holds": [],
+  "sometimes": []
+ },
+ {
+  "article": "shek-challengers-shek-kingdom",
+  "name": "Shek Challengers",
+  "from": [
+   "Shek Kingdom"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [],
+  "sizes": [
+   20
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [
+   "tribute-round",
+   "return-for-blood",
+   "enemy-hunt",
+   "return-for-tribute",
+   "shek-revenge"
+  ],
+  "failed": [
+   {
+    "article": "shek-revenge",
+    "hours": [
+     72,
+     150
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "succeeded": [
+   {
+    "article": "return-for-tribute",
+    "hours": [
+     0,
+     0
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "against": [],
+  "holds": [
+   "you are not allied with the Shek Kingdom",
+   "the Holy Lord Phoenix and the Bugmaster are alive and free",
+   "you have not killed or captured Bayan",
+   "you have not killed or captured Seto",
+   "you have not killed or captured Esata the Stone Golem"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "shek-revenge",
+  "name": "Shek Revenge",
+  "from": [
+   "Shek Kingdom"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [],
+  "sizes": [
+   40
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [
+   "enemy-hunt",
+   "invincible-vengeance",
+   "stone-golems-revenge",
+   "shek-challengers-shek-kingdom"
+  ],
+  "failed": [
+   {
+    "article": "shek-challengers-shek-kingdom",
+    "hours": [
+     72,
+     200
+    ],
+    "percent": [
+     60,
+     60
+    ]
+   },
+   {
+    "article": "shek-revenge",
+    "hours": [
+     72,
+     200
+    ],
+    "percent": [
+     60,
+     60
+    ]
+   }
+  ],
+  "succeeded": [],
+  "against": [],
+  "holds": [
+   "you are not allied with the Shek Kingdom"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "holy-nation-reinforcements",
+  "name": "Allied Reinforcements",
+  "from": [
+   "The Holy Nation"
+  ],
+  "kind": 2,
+  "hostile": false,
+  "rolls": [],
+  "sizes": [
+   10
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [],
+  "succeeded": [],
+  "against": [
+   "enemy-hunt",
+   "invincible-vengeance",
+   "stone-golems-revenge"
+  ],
+  "holds": [
+   "you are allied with the Holy Nation",
+   "the Holy Lord Phoenix is alive and free"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "anti-slaver-reinforcements",
+  "name": "Allied Reinforcements",
+  "from": [
+   "Anti-Slavers"
+  ],
+  "kind": 2,
+  "hostile": false,
+  "rolls": [],
+  "sizes": [
+   5
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [],
+  "succeeded": [],
+  "against": [
+   "eyegores-assault",
+   "nobles-wrath",
+   "nobles-wrath-assault"
+  ],
+  "holds": [
+   "you have not killed or captured Tinfist"
+  ],
+  "sometimes": [
+   "you are allied with the Anti-Slavers while you are not allied with the Rebel Farmers",
+   "you are allied with the Anti-Slavers and the Rebel Farmers"
+  ]
+ },
+ {
+  "article": "rebel-farmers-reinforcements",
+  "name": "Allied Reinforcements",
+  "from": [
+   "Rebel Farmers"
+  ],
+  "kind": 2,
+  "hostile": false,
+  "rolls": [],
+  "sizes": [
+   6
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [],
+  "succeeded": [],
+  "against": [
+   "eyegores-assault",
+   "nobles-wrath",
+   "nobles-wrath-assault"
+  ],
+  "holds": [
+   "you are allied with the Rebel Farmers",
+   "you have not killed or captured Boss Simion",
+   "Yabuta of the Sands is dead or captured"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "united-cities-assault",
+  "name": "United Cities Assault",
+  "from": [
+   "United Cities"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [],
+  "sizes": [
+   30,
+   45
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [
+   "tax-evasion-enforcement",
+   "drug-bust"
+  ],
+  "failed": [
+   {
+    "article": "united-cities-assault",
+    "hours": [
+     72,
+     100
+    ],
+    "percent": [
+     50,
+     100
+    ]
+   }
+  ],
+  "succeeded": [
+   {
+    "article": "tax-collector",
+    "hours": [
+     12,
+     48
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "against": [],
+  "holds": [],
+  "sometimes": []
+ },
+ {
+  "article": "stone-rat-assault",
+  "name": "Stone Rat Assault",
+  "from": [
+   "Stone Rats"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [],
+  "sizes": [
+   10,
+   20
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [
+   "stone-rat-visit"
+  ],
+  "failed": [
+   {
+    "article": "stone-rat-assault",
+    "hours": [
+     48,
+     100
+    ],
+    "percent": [
+     30,
+     55
+    ]
+   }
+  ],
+  "succeeded": [
+   {
+    "article": "stone-rat-visit",
+    "hours": [
+     90,
+     110
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "against": [],
+  "holds": [
+   "you are not allied with the Hounds",
+   "Big Al is alive and free"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "hive-eviction",
+  "name": "Hive Eviction",
+  "from": [
+   "Southern Hive"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [],
+  "sizes": [
+   24
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [
+   "southern-hive-visit"
+  ],
+  "failed": [],
+  "succeeded": [],
+  "against": [],
+  "holds": [
+   "the Queen of the South is alive and free"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "hound-reinforcements",
+  "name": "Hound Reinforcements",
+  "from": [
+   "Hounds"
+  ],
+  "kind": 2,
+  "hostile": false,
+  "rolls": [],
+  "sizes": [
+   6
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [],
+  "failed": [],
+  "succeeded": [],
+  "against": [
+   "red-sabre-raid",
+   "bandit-raid"
+  ],
+  "holds": [
+   "you are allied with the Hounds",
+   "you have not killed or captured Big Grim"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "shek-challengers-band-of-bones",
+  "name": "Shek Challengers",
+  "from": [
+   "Band of Bones"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [],
+  "sizes": [
+   22
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [
+   "raid"
+  ],
+  "failed": [
+   {
+    "article": "shek-challengers-band-of-bones",
+    "hours": [
+     90,
+     120
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "succeeded": [
+   {
+    "article": "raid",
+    "hours": [
+     200,
+     300
+    ],
+    "percent": [
+     100,
+     100
+    ]
+   }
+  ],
+  "against": [],
+  "holds": [
+   "the Holy Lord Phoenix and the Bugmaster are alive and free",
+   "you have not killed or captured Esata the Stone Golem",
+   "Tora The Fearless is alive and free"
+  ],
+  "sometimes": []
+ },
+ {
+  "article": "holy-nation-assault-inquisitor",
+  "name": "Holy Nation Assault",
+  "from": [
+   "The Holy Nation"
+  ],
+  "kind": 0,
+  "hostile": true,
+  "rolls": [],
+  "sizes": [
+   25
+  ],
+  "needs": {
+   "characters": 0,
+   "level": 0
+  },
+  "spoken": [],
+  "after": [
+   "holy-nation-assault-major"
+  ],
+  "failed": [],
+  "succeeded": [],
+  "against": [],
+  "holds": [],
+  "sometimes": []
+ }
+]

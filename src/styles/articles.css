@@ -373,3 +373,11 @@
 [data-article-id="modding/meitou/code-mod-hooks"] .table-scroll :is(th,td):nth-child(2),
 [data-article-id="modding/meitou/code-mod-hooks"] .table-scroll :is(th,td):nth-child(3) { width:38% }
 @media print { [data-article-id="modding/meitou/code-mod-hooks"] .table-scroll table { min-width:0; font-size:9pt } }
+
+/* The Events article's tables of what can come to an outpost */
+.game-data-events { margin-bottom: 2rem }
+.game-data-events .table-scroll table { width: 100%; max-width: none }
+.game-data-events td, .game-data-events tbody th { vertical-align: top; text-align: left }
+.game-data-events td p, .game-data-events th p { margin: 0 0 .35em }
+.game-data-events .event-from { font-weight: 400; font-size: .9em }
+@media (max-width: 760px) { .game-data-events .table-scroll table { min-width: 54rem } }
