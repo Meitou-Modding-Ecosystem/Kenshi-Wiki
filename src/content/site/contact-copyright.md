@@ -4,9 +4,9 @@ title: Copyright, permission or removal concern
 description: Privately report a copyright concern, provide permission information or request removal from Kenshi Wiki.
 ---
 
-Anyone may raise an informal copyright, permission or removal concern with **Prd, the Kenshi Wiki maintainer**. You do not need a formal legal notice to ask a question.
+Anyone may raise an informal copyright, permission or removal concern with **the Kenshi Wiki maintainers**. You do not need a formal legal notice to ask a question.
 
-Use [general contact](/contact) for other questions or contributions. Direct email remains available at [admin@kenshi.wiki](mailto:admin@kenshi.wiki).
+Use [general contact](/contact) for other questions or contributions. Direct email remains available at [admin@kenshiwiki.com](mailto:admin@kenshiwiki.com).
 
 ## Information that helps
 

@@ -59,7 +59,7 @@ The **Katana** is probably the most basic and recognizable weapon in Kenshi. The
 
 This weapon has inventory dimensions of **1x7**. It can be equipped in both the primary and secondary weapon slots.
 
-The [Meitou](/meitou)\-version of this weapon can be found on [Emperor Tengu](/emperor-tengu), the leader of [United Cities](/united-cities).
+The [Meitou](/meitou-weapons)\-version of this weapon can be found on [Emperor Tengu](/emperor-tengu), the leader of [United Cities](/united-cities).
 
 Katana crafting (71.43val/material) is decent for earning [Money](/money-making-strategies) through crafting [weapons](/weapon-smith), although it is outclassed by Desert (100 val/material) and Foreign (83.3 val/material) Sabre.
 

@@ -30,7 +30,7 @@ factGroups:
 
 <figure class="quote"><blockquote>One of the sharpest minds I've ever had the pleasure to meet, Emperor Tengu's wit never ceases to amaze me during his visits...</blockquote><figcaption><a href="/luquin">Luquin</a>'s forced message during his stay in <a href="/tengus-vault">Tengu's Vault</a></figcaption></figure>
 
-**Emperor Tengu** is the current leader of the [United Cities](/united-cities). He is carrying the strongest [Katana](/katana) ([Meitou](/meitou) grade) in the game.
+**Emperor Tengu** is the current leader of the [United Cities](/united-cities). He is carrying the strongest [Katana](/katana) ([Meitou](/meitou-weapons) grade) in the game.
 
 Emperor Tengu resides in [United Cities](/united-cities) faction HQ in [Heft](/heft), where he often spends time in his throne room. He is usually flanked by his diplomat, [Koin](/koin). The building is dotted by his ever-vigilant personal Scorchlander retinue, composed of 5 [Samurai Elites](/samurai-elite), 8 [Samurai Captains](/samurai-captain), 2 [Samurai Heavies](/samurai-heavy), and 5 [Jonin Elites](/jonin-elite) if **Heft** is _not_ malnourished (the numbers will decrease if it is).
 

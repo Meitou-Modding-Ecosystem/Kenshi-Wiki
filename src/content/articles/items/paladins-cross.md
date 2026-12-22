@@ -65,7 +65,7 @@ factCaption: The Cross is the revered holy weapon and symbol of the Paladins.  W
 
 The **Paladin's Cross** is a holy weapon commonly used by the paladins of [The Holy Nation](/the-holy-nation). With increased damage against [Robots](/robots), it is a very effective weapon for removing the technological taint across the world.
 
-The [Meitou](/meitou) quality **Paladin's Cross** can be found on [Holy Lord Phoenix](/holy-lord-phoenix) in [Blister Hill](/blister-hill).
+The [Meitou](/meitou-weapons) quality **Paladin's Cross** can be found on [Holy Lord Phoenix](/holy-lord-phoenix) in [Blister Hill](/blister-hill).
 
 This weapon has inventory dimensions of **2x10**, meaning it can only be equipped as a primary weapon.
 

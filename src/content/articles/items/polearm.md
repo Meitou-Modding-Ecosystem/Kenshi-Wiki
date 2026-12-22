@@ -59,7 +59,7 @@ The **Polearm** is an excellent weapon for killing animals. Its long reach allow
 
 This weapon has inventory dimensions of **1x10**, meaning it can only be equipped as a primary weapon.
 
-A [Meitou](/meitou) version of this weapon can be found on [Queen of the South](/queen-of-the-south) in [Southern Hive](/southern-hive).
+A [Meitou](/meitou-weapons) version of this weapon can be found on [Queen of the South](/queen-of-the-south) in [Southern Hive](/southern-hive).
 
 ## Crafting
 

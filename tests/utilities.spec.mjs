@@ -16,7 +16,7 @@ for(const phone of [false,true])for(const theme of ['light','dark'])test.describ
  test('utility bookmarks, gallery and historical source destinations',async({page,request})=>{
   test.skip(utilityStage<3);
   await page.goto('/about-kenshi?theme='+theme+'#Gallery');await expect(page.locator('#Gallery')).toBeInViewport();await expect(page.locator('article img')).toHaveCount(7);for(const img of await page.locator('article img').all()){await img.scrollIntoViewIfNeeded();await expect.poll(()=>img.evaluate(e=>e.complete&&e.naturalWidth>0)).toBe(true)}
-  await page.goto('/contributors?theme='+theme+'#outland');await expect(page.locator('#outland')).toBeInViewport();await expect(page.locator('article')).toContainText('project lead and maintainer');expect(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)).toBeLessThanOrEqual(1);
+  await page.goto('/contributors?theme='+theme+'#outland');await expect(page.locator('#outland')).toBeInViewport();await expect(page.locator('article')).toContainText('founded Kenshi Wiki');expect(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)).toBeLessThanOrEqual(1);
   for(const r of historicalSourceRedirects){const response=await request.get(r.from+'?source=review',{maxRedirects:0});expect(response.status()).toBe(301);expect(response.headers().location).toBe(r.to+'?source=review');}
   if(phone){await page.locator('#toggle-navigation').click();await page.keyboard.press('Escape');await expect(page.locator('#toggle-navigation')).toBeFocused()}
  });

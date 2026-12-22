@@ -1,7 +1,10 @@
 ---
 import {getCollection} from 'astro:content';
+import {load} from 'cheerio';
 import Frame from '../layouts/Frame.astro';
 import {readWiki} from '../lib/wiki';
+import ports from '../data/meitou-ports.json';
+import {portsHtml} from '../lib/meitou-ports.mjs';
 import {prepareArticle} from '../lib/article.mjs';
 import {proseUtilities,utilitySource} from '../lib/utility-routes.mjs';
 import {correctionLink} from '../lib/page-source.mjs';
@@ -10,22 +13,35 @@ const definition=proseUtilities.find(p=>p.id===Astro.props.pageId);
 const entry=(await getCollection('site')).find(e=>e.data.pageId===definition.id);
 if(!entry)throw Error('Missing utility prose '+definition.id);
 const {href}=await readWiki();
-const {intro,body,outline}=prepareArticle(entry.rendered.html,{...entry.data,layout:'reference',headingIds:{},bookmarks:{}},href);
+const prepared=prepareArticle(entry.rendered.html,{...entry.data,layout:'reference',headingIds:{},bookmarks:{}},href);
+const $body=load(prepared.body,{},false);
+for(const slot of $body('[data-meitou-ports]').toArray())$body(slot).replaceWith(portsHtml(ports));
+for(const table of $body('table').toArray()){
+ const el=$body(table);
+ if(el.parent('.table-scroll').length)continue;
+ const label=el.find('caption').first().text() || el.prevAll('h2,h3,h4,h5,h6').first().text() || entry.data.title;
+ el.wrap($body('<div class="table-scroll" role="region" tabindex="0"></div>').attr('aria-label',label+' table'));
+}
+const {intro,outline}=prepared;
+const body=$body.root().html();
 outline.push({id:'source-history',label:'Sources and history',children:[]});
 const original=definition.provenance==='original';
+const meitouSection=definition.renderer==='meitouclient';
+const meitouLinks=[['/meitou','Start here'],['/meitouclient','Overview'],['/meitouclient/multiplayer','Multiplayer and Clans'],['/meitouclient/obsolete-mods','Obsolete Workshop mods'],['/modding/meitou','Community mods']];
 const source=utilitySource(definition,entry.filePath,import.meta.env.WIKI_EDIT_BRANCH?.trim() || 'main');
 ---
 <Frame kind="article" publicPath={definition.path} title={entry.data.title} description={entry.data.description} {href} {outline} editableFile={entry.filePath} history={source.history}>
  <article class="utility-article" data-utility-id={definition.id}>
   <h1 id="firstHeading" tabindex="-1">{entry.data.title}</h1>
+  {meitouSection && <nav class="utility-subnav" aria-label="MeitouClient section">{meitouLinks.map(([path,label])=><a href={href(path)} aria-current={definition.path===path?'page':undefined}>{label}</a>)}</nav>}
   <div class="utility-lead" set:html={intro}/>
   <div class="utility-prose" set:html={body}/>
   <slot/>
   <section class="import-history" data-pagefind-ignore>
    <h2 id="source-history" tabindex="-1">Sources and history</h2>
-   {original ? <p>Original FreshWiki guidance maintained by Prd and the contributors recorded in this file’s repository history. This page is maintained separately from the imported article corpus.</p> : <p>Independent FreshWiki adaptation of the prototype page. Original writing and revisions by VlcekM, Prd and the recorded contributors remain available in its history. This utility is maintained separately from the imported article corpus.</p>}
+   {meitouSection ? <p>Original Kenshi Wiki documentation maintained by the contributors recorded in this file’s repository history. This section is maintained separately from the imported article corpus.</p> : original ? <p>Original FreshWiki guidance written by Prd and the contributors recorded in this file’s repository history. This page is maintained separately from the imported article corpus.</p> : <p>Independent FreshWiki adaptation of the prototype page. Original writing and revisions by VlcekM, Prd and the recorded contributors remain available in its history. This utility is maintained separately from the imported article corpus.</p>}
    <p>Original wiki text: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Artwork has separate notices.</p>
-   <nav class="source-links"><a href={source.markdown}>{original?'Current Markdown':'Recorded prototype page'}</a><a href={source.history}>{original?'Page history':'Original revision history'}</a><a href={correctionLink('https://kenshi.wiki'+definition.path)}>Suggest a correction</a></nav>
+   <nav class="source-links"><a href={source.markdown}>{original?'Current Markdown':'Recorded prototype page'}</a><a href={source.history}>{original?'Page history':'Original revision history'}</a><a href={correctionLink('https://kenshiwiki.com'+definition.path)}>Suggest a correction</a></nav>
   </section>
  </article>
 </Frame>

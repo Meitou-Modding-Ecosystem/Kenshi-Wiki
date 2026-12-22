@@ -1,4 +1,6 @@
-export const repo = 'https://github.com/mattresspad/kenshi-wiki';
+// Absolute links written before the move from kenshi.wiki still resolve inside the wiki.
+export const legacyOrigin = 'https://kenshi.wiki';
+export const repo = 'https://github.com/Meitou-Modding-Ecosystem/Kenshi-Wiki';
 
 export const portalFiles = {
   '/modding': {editableFile:'src/data/modding.json',sourceFile:'src/data/portals/modding.yaml'},

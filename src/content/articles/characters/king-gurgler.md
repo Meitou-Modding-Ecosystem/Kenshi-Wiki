@@ -29,7 +29,7 @@ factGroups:
 
 The **King Gurgler** commands the [Fishmen](/fishmen) on an island south of [Catun](/catun) called [Fishman Island](/fishman-island). He can be found in the [Island Lab](/island-lab) on the most south-western tip of the island.
 
-He wields a [Meitou](/meitou) grade [Combat Cleaver](/combat-cleaver) and is a deadly foe.
+He wields a [Meitou](/meitou-weapons) grade [Combat Cleaver](/combat-cleaver) and is a deadly foe.
 
 <table class="wikitable"><caption><strong>WANTED: Giant King Gurgler</strong></caption><tbody><tr><td colspan="2" align="left">WANTED for crimes of kidnapping and cannibalism of Catun residents.<p>Neither man nor animal, the Giant King Gurgler is an enormous beast with more similarity to a hiveman-crossed-crab, ten-fold in size.</p><p>Wanted dead. Thought to be dwelling south of Catun's shore. Head required as proof.</p></td></tr><tr><td>UPDATE:</td><td>The King Gurgler has been reported to be in possession of an ancient weapon of the fallen empire. Assassinate him and the weapon is yours to keep.</td></tr><tr><td>REWARD:</td><td>c.60,000</td></tr></tbody></table>
 

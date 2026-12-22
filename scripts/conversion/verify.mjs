@@ -44,8 +44,8 @@ export function verifyFamily(name, atlas, assetRedirects) {
     const proof=articleEvidence(comparableHtml,false,roster.layouts?.[id]??(name==='items'?'item':name==='buildings'?'building':name==='shops'?'shop':name==='gameplay'?'gameplay':name==='events'?'event':name==='lore'?'lore':['modding','pr44'].includes(name)?'modding':false));
     for(const key of Object.keys(expected)) assert.deepEqual(proof[key],expected[key],id+' — '+key);
     assert.deepEqual(record.categories,original.get(id).categories,id+' categories');
-    assert.equal($('link[rel=canonical]').attr('href'),'https://kenshi.wiki'+record.path);
-    if(record.source==='original'){assert.ok($('.import-history').text().includes(record.credit));assert.ok($('.import-history a').toArray().some(a=>a.attribs.href==='https://github.com/mattresspad/kenshi-wiki/blob/'+record.originalCommit+'/'+record.sourceFile));assert.ok($('.import-history a').toArray().some(a=>a.attribs.href==='https://creativecommons.org/licenses/by-sa/'+record.license+'/'));}else{
+    assert.equal($('link[rel=canonical]').attr('href'),'https://kenshiwiki.com'+record.path);
+    if(record.source==='original'){assert.ok($('.import-history').text().includes(record.credit));assert.ok($('.import-history a').toArray().some(a=>a.attribs.href==='https://github.com/Meitou-Modding-Ecosystem/Kenshi-Wiki/blob/'+record.originalCommit+'/'+record.sourceFile));assert.ok($('.import-history a').toArray().some(a=>a.attribs.href==='https://creativecommons.org/licenses/by-sa/'+record.license+'/'));}else{
     const fandom='https://kenshi.fandom.com/wiki/'+encodeURIComponent(record.source.title.replaceAll(' ','_'));
     assert.deepEqual($('.import-history a').toArray().map(a=>a.attribs.href),[
       fandom+'?oldid='+record.source.revision,fandom+'?action=history','https://creativecommons.org/licenses/by-sa/'+record.license+'/'],id+' attribution links');
@@ -54,8 +54,8 @@ export function verifyFamily(name, atlas, assetRedirects) {
     if(expected.emptyGallery)emptyGalleries.push(id);
     for(const a of $('.lead-text a,.article-body a,.factbox a,.building-facts a').toArray()) {
       const link=a.attribs.href;
-      if(!link || !(link.startsWith('/') || link.startsWith('#') || link.startsWith('https://kenshi.wiki/')))continue;
-      const target=new URL(link,'https://kenshi.wiki'+record.path);
+      if(!link || !(link.startsWith('/') || link.startsWith('#') || link.startsWith('https://kenshiwiki.com/')))continue;
+      const target=new URL(link,'https://kenshiwiki.com'+record.path);
       if(!registered.has(target.pathname) && !/^\/(images|icons|notices)\//.test(target.pathname))unknown.push({from:record.path,to:target.pathname+target.hash});
       if(!target.hash || !atlas.local.has(target.pathname))continue;
       let fragment;try{fragment=decodeURIComponent(target.hash.slice(1))}catch{fragment=target.hash.slice(1)}

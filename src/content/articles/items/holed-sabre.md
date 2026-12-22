@@ -53,7 +53,7 @@ The **Holed Sabre** is essentially a [Horse Chopper](/horse-chopper) with a hole
 
 This weapon has inventory dimensions of **2x8**, meaning it can only be used as a primary weapon.
 
-The [Meitou](/meitou) version of this weapon can be found on [Ponk](/ponk) in the [Tower of Abuse](/tower-of-abuse).
+The [Meitou](/meitou-weapons) version of this weapon can be found on [Ponk](/ponk) in the [Tower of Abuse](/tower-of-abuse).
 
 ## Crafting
 

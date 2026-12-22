@@ -7,7 +7,7 @@ const {href}=await readWiki();
 <Frame title="Kenshi Wiki" description="Browse Kenshi’s world, items and characters, or find guides and community modding projects." {href}>
   <div class="intro"><h1><img class="home-wordmark" src="/kenshi-wordmark.png" width="796" height="373" alt="Kenshi Wiki"/></h1><div class="intro-copy">
     <p><a href="https://store.steampowered.com/app/233860/Kenshi/">Kenshi</a> is an open-world, squad-based RPG by <a href="https://lofigames.com/">Lo-Fi Games</a>, the studio founded by <a href="https://en.wikipedia.org/wiki/Kenshi_(video_game)#Development">Chris Hunt</a>.</p>
-    <nav aria-label="About the game and wiki"><a href={href('/about-kenshi')}>About Kenshi</a><a href={href('/guides')}>Guides</a><a href="https://store.steampowered.com/news/app/233860">Patch notes</a><a href="https://github.com/mattresspad/kenshi-wiki#contributing">Contribute</a></nav>
+    <nav aria-label="About the game and wiki"><a href={href('/about-kenshi')}>About Kenshi</a><a href={href('/guides')}>Guides</a><a href="https://store.steampowered.com/news/app/233860">Patch notes</a><a href="https://github.com/Meitou-Modding-Ecosystem/Kenshi-Wiki#contributing">Contribute</a></nav>
   </div></div>
   <div class="directory">{directory.subjects.map(s=><section class="subject"><h2>{s.title}</h2>
     {s.groups.map(group=><section class="topic" id={group.id}><img class:list={['thumbnail', {cutout: group.cutout}]} src={group.image} width="64" height="64" alt="" loading="lazy"/>

@@ -27,7 +27,7 @@
 .factbox h3 { background:var(--chrome);border-block:1px solid var(--edge);font-size:14px }
 .factbox dl { margin:6px 11px 8px }
 .factbox code { font-size:12px }
-.article-sheet .source-links { display:flex;flex-wrap:wrap;gap:5px 16px;font-size:14px }
+.source-links { display:flex;flex-wrap:wrap;gap:5px 16px;font-size:14px }
 .recipe p,.recipe li,.recipe figcaption { text-wrap:pretty }
 .article-body > h3#recorded-playtest { border-inline-start:3px solid var(--brass);padding-inline-start:10px }
 .recipe #recorded-playtest + p { padding:9px 12px;background:var(--cell);border-inline-start:3px solid var(--brass) }

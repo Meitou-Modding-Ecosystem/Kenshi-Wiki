@@ -16,7 +16,7 @@ const started=Date.now(),sourceSha=git('rev-parse','HEAD');clean();
 if(!routine){
  assertRehearsal(process.env,sourceSha);
  if(process.env.GITHUB_ACTIONS){
-  const response=await fetch('https://api.github.com/repos/mattresspad/kenshi-wiki/git/ref/heads/main',{headers:{Authorization:'Bearer '+process.env.GITHUB_TOKEN,Accept:'application/vnd.github+json'}});
+  const response=await fetch('https://api.github.com/repos/Meitou-Modding-Ecosystem/Kenshi-Wiki/git/ref/heads/main',{headers:{Authorization:'Bearer '+process.env.GITHUB_TOKEN,Accept:'application/vnd.github+json'}});
   assert.ok(response.ok,'Cannot verify current main');assert.equal((await response.json()).object.sha,sourceSha,'Main changed; select the new candidate explicitly');
  }
 }
@@ -36,7 +36,7 @@ await build('reports/release/published',published,{report:true});
 const results=await Promise.allSettled([
  gate('reports/release/published','catalog',[npm,'run','test:catalog'],published),
  browser(published,'reports/release/published',false),
- gate('reports/release/published','cloudflare',[cf,'workers','versions','create','--prebuilt','--dry-run'],published)
+ gate('reports/release/published','cloudflare',[cf,'deploy','--prebuilt','--dry-run'],published)
 ]);
 const failures=results.filter(r=>r.status==='rejected');if(failures.length)throw Error(failures.map(r=>r.reason.message).join('\n'));
 clean();

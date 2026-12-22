@@ -47,7 +47,7 @@ Mukai takes over the Shek Kingdom, becoming the next [Invincible](/the-five-invi
 
 If he is killed, [Squin](/squin) will be taken over by [Kral's Chosen](/krals-chosen) (if [Flying Bull's](/flying-bull) alive) or [Berserkers](/berserkers) otherwise.
 
-He carries a [Meitou](/meitou)\-level [Fragment Axe](/fragment-axe).
+He carries a [Meitou](/meitou-weapons)\-level [Fragment Axe](/fragment-axe).
 
 They wear \[Masterwork\] armour and have weapons manufactured by [Cross](/cross).
 

@@ -1,12 +1,12 @@
 name: PR checks
 on:
   pull_request:
-    branches: [main]
+    branches: [main, beta]
 permissions:
   contents: read
 jobs:
   checks:
-    name: PR checks
+    name: Development readiness
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     concurrency:

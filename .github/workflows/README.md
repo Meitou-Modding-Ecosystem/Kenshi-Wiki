@@ -1,37 +1,22 @@
 # Workflow guide
 
-**PR checks → staging preview → Prd’s approval → publish the tested version**
-
-Follow the run in [GitHub Actions](https://github.com/mattresspad/kenshi-wiki/actions). Its summary shows the selected checks, preview link, exact commit and version, and results.
-
-## The normal release path
-
-1. **Open or update a PR.** [PR checks](restoration.yml) validates the proposed change. Coverage depends on what changed: documentation gets structural checks, articles get relevant content/navigation checks, and shared code gets broader coverage. Changes under `.github/` currently receive broad checks, including this guide. PR checks cannot deploy.
-
-2. **Merge after checks and review.** [Preview and publish](release.yml) builds the final package once, uploads an **inactive version**, and tests its permanent preview URL. This includes desktop and phone browser behavior. Uploading the preview leaves the live website unchanged.
-
-3. **Review and approve.** After the preview passes, **Approve and publish tested version** waits for Prd. Open the preview, then choose **Review deployments → production → Approve and deploy** in the same run. A failed preview blocks publication. If main or the active deployment changes, the publication guard stops the outdated candidate.
-
-4. **Publish the version already tested.** Approval promotes that existing version without another build or upload. Live HTTP/content checks follow. The receipt records the previous production version for recovery.
-
-Merging a PR and approving production are separate decisions. Agents do not approve the production gate.
-
-## Supporting workflows
-
-| Workflow | When to use it | Production effect |
+| Workflow | When it runs | What it does |
 | --- | --- | --- |
-| [Maintenance mode](maintenance.yml) | Explicit On/Off control for a short maintenance window. [Operator guide](../../docs/maintenance.md). | Previews first; Prd approves either switch. Off restores the recorded live version without rebuilding. |
-| [Exhaustive audits](audits.yml) | Deliberate full conversion audits, or comprehensive release rehearsals with reproducibility checks. Select the mode and exact main commit. | No upload or publication. |
-| [Recheck live deployment](recheck-live.yml) | Inspect an already deployed version after diagnosing a failed live check. Supply its version ID and recorded source commit. | No build, upload or deployment. |
+| [PR checks](restoration.yml) | Pull requests into `beta` or `main` | Builds the site and runs the checks the change needs. Its job reports as **Development readiness**, the check the org rules require on `beta` and `main`. Has no Cloudflare access. |
+| [Deploy](release.yml) | Pushes to `beta` or `main`, or by hand | Builds once, checks the package, publishes it and checks the deployed address. |
+| [Exhaustive audits](audits.yml) | By hand | Compares every article with its frozen source. Publishes nothing. |
 
-Exhaustive audits remain separate from routine PR and preview checks; they are not an additional hidden step after a green preview.
+## One-time setup
 
-## Reading a failure
+In **Settings → Secrets and variables → Actions**:
 
-A failed check **after publication** does not necessarily mean publication failed. Inspect the publication step and the actual assertion shown in the summary. Use **Recheck live deployment** to repeat verification of the existing version, rather than rerunning publication. The original failed run remains recorded.
+- Secret `CLOUDFLARE_API_TOKEN`: a token made from Cloudflare's **Edit Cloudflare Workers** template, limited to this account and kenshiwiki.com.
+- Variable `CLOUDFLARE_ACCOUNT_ID`: the account ID from the Cloudflare dashboard.
 
-Cloudflare Bot Fight Mode stays enabled. It can challenge automated browsers on the public domain, so interactive browser checks run against the exact version preview. Live checks verify delivery, redirects, statuses, and matching pages/assets. HTML comparison explicitly accounts for Cloudflare’s added security script; assets must match byte-for-byte. This does not claim automated browser acceptance on the public domain.
+Until the secret exists, Deploy builds and checks the package but publishes nothing. The first `main` deployment connects kenshiwiki.com and www.kenshiwiki.com to the Worker.
 
-PR diagnostics are retained for **14 days**; preview packages, release receipts, audits and recheck evidence for **90 days**.
+The contact form stays off until the variable `WIKI_CONTACT_ENABLED` is `true`. It also needs the variable `PUBLIC_TURNSTILE_SITE_KEY`, the secret `TURNSTILE_SECRET_KEY`, and admin@kenshiwiki.com verified in Cloudflare Email Routing.
 
-For implementation detail, see [CI policy](../../docs/ci-policy.md) and [release and recovery](../../conversion/release/README.md).
+## Undoing a bad release
+
+In the Cloudflare dashboard, open the `kenshi-wiki` Worker, then **Deployments**, and roll back to the previous version. Then revert the change in Git, so the next deployment doesn't bring it back.

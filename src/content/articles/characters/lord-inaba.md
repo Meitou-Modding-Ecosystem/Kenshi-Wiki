@@ -94,7 +94,7 @@ If **Lord Inaba** is killed or imprisoned, then town overrides can apply to diff
 
 Notably, [Stoat](/stoat) will become half destroyed or will be handed over to the [Tech Hunters](/tech-hunters) if [Emperor Tengu](/emperor-tengu) is also dead or imprisoned. If [Yabuta of the Sands](/yabuta-of-the-sands) is free and alive, Stoat can instead fall under the control of the [Yabuta Outlaws](/yabuta-outlaws) if Tengu and Inaba are both dead or imprisoned.
 
-[Cannibal](/cannibals)patrols will start appearing in [The Great Desert](/the-great-desert)region if Lord Inaba, Emperor Tengu and Yabuta of the Sands are all killed/imprisoned.
+[Cannibal](/cannibals) patrols will start appearing in [The Great Desert](/the-great-desert) region if Lord Inaba, Emperor Tengu and Yabuta of the Sands are all killed/imprisoned.
 
 If Tengu and Inaba are dead while Valtena is alive, Drin will fall under The Holy Nation or ruined otherwise.
 

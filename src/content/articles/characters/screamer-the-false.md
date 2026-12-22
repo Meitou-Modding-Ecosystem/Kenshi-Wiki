@@ -40,7 +40,7 @@ factGroups:
 
 <figure class="quote"><blockquote>Make it past a few lasers and a human thinks it's invincible...</blockquote></figure>
 
-**Screamer The False** is one of the two leaders of the [Thrall Masters](/thrall-masters) faction (the other is [Ponk](/ponk)). Both are found in the [Tower of Abuse](/tower-of-abuse). He carries the [Meitou](/meitou) grade [Heavy Polearm](/heavy-polearm).
+**Screamer The False** is one of the two leaders of the [Thrall Masters](/thrall-masters) faction (the other is [Ponk](/ponk)). Both are found in the [Tower of Abuse](/tower-of-abuse). He carries the [Meitou](/meitou-weapons) grade [Heavy Polearm](/heavy-polearm).
 
 They wear \[High\] armour (30% chance of \[Specialist\]) and have weapons manufactured by [Cross](/cross).
 

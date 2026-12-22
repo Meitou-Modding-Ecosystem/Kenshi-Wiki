@@ -55,7 +55,7 @@ for(const category of categories){
 }
 assert.deepEqual(read('dist/search-titles.json'),atlas.searchTitles);
 const xml=fs.readFileSync('dist/sitemap-0.xml','utf8');
-const sitemap=[...xml.matchAll(/<loc>https:\/\/kenshi\.wiki([^<]*)<\/loc>/g)].map(m=>m[1]||'/').sort();
+const sitemap=[...xml.matchAll(/<loc>https:\/\/kenshiwiki\.com([^<]*)<\/loc>/g)].map(m=>m[1]||'/').sort();
 assert.deepEqual(sitemap,[...atlas.local].filter(isIndexablePath).sort(),'Sitemap/registered path agreement');
 save('reports/ci/current.json',{sourceSha:plan.sourceSha,scope:'Current affected routes and inbound links; not a full frozen-source preservation sign-off',changed:[...changed],affected:[...affected],categories:categories.length,articles:atlas.byId.size,search:atlas.searchTitles.length,inherited,duplicateIds,productionTrafficChanged:false});
 console.log('Checked '+affected.size+' affected routes, '+categories.length+' category indexes and all registered search/sitemap paths.');

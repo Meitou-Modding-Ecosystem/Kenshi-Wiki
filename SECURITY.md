@@ -2,7 +2,7 @@
 
 ## Report a security problem privately
 
-If you find an exposed credential, personal information disclosed by the site, or a vulnerability in the wiki or its deployment, [send a private report to the maintainers](https://github.com/mattresspad/kenshi-wiki/security/advisories/new). Sign in to GitHub, identify the affected page, file, or workflow, and describe what you observed. Redact tokens, personal details, and private URLs from examples and screenshots. Keep sensitive details out of public issues and pull requests.
+If you find an exposed credential, personal information disclosed by the site, or a vulnerability in the wiki or its deployment, [send a private report to the maintainers](https://github.com/Meitou-Modding-Ecosystem/Kenshi-Wiki/security/advisories/new). Sign in to GitHub, identify the affected page, file, or workflow, and describe what you observed. Redact tokens, personal details, and private URLs from examples and screenshots. Keep sensitive details out of public issues and pull requests.
 
 If a credential you control was exposed, revoke or rotate it at the issuing service promptly, even if the original post or commit has been removed.
 

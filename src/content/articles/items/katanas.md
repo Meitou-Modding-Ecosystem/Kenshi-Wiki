@@ -33,7 +33,7 @@ Most Katanas can be wielded as secondary weapons.
 
 ## Meitou quality weapon locations
 
-_Main article: [Meitou](/meitou)_
+_Main article: [Meitou](/meitou-weapons)_
 
 Each Katana type has a Meitou quality version. The Wakizashi is one of the few weapon types in the game which have multiple (3, in this case) units with Meitou quality. [Dimak](/dimak)'s [Ninja Blade](/ninja-blade) is one of the most easily acquirable Meitou weapons but deals less damage than most Edgewalker Katanas.
 

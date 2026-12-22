@@ -17,7 +17,7 @@ factGroups:
           - /fort-mirage
 ---
 
-The **United Heroes League** is a faction of self-proclaimed "[city heroes](/city-hero)" that operate around [United Cities](/united-cities) territory[.](/greenlander) Made up of [Greenlanders](/human), they are hostile vigilantes of the United Cities, opposed to foreigners and nonhuman races (although not foreign humans). [Lord Mirage](/lord-mirage) and many city heroes can be found at [Fort Mirage](/fort-mirage) in [The Great Desert](/the-great-desert).
+The **United Heroes League** is a faction of self-proclaimed "[city heroes](/city-hero)" that operate around [United Cities](/united-cities) territory. Made up of [Greenlanders](/human), they are hostile vigilantes of the United Cities, opposed to foreigners and nonhuman races (although not foreign humans). [Lord Mirage](/lord-mirage) and many city heroes can be found at [Fort Mirage](/fort-mirage) in [The Great Desert](/the-great-desert).
 
 Patrols may follow and harass your non-human characters. If they still follow you and you leave the city with them, they could attack.
 

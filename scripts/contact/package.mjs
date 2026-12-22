@@ -6,10 +6,11 @@ import {CONTACT_RECIPIENT} from '../../src/contact/policy.mjs';
 export function contactConfiguration(env=process.env){
   const {enabled,origin}=contactSettings(env);
   return {
-    ASSETS:{type:'assets'},CONTACT_MAIL:{type:'send-email',destinationAddress:CONTACT_RECIPIENT},
+    ASSETS:{type:'assets'},
     CONTACT_ORIGIN:{type:'text',value:origin},
     CONTACT_ENABLED:{type:'text',value:enabled?'true':'false'},
-    ...(enabled?{TURNSTILE_SECRET_KEY:{type:'secret'}}:{})
+    // A mail binding needs a verified destination, so a disabled form does not declare one.
+    ...(enabled?{CONTACT_MAIL:{type:'send-email',destinationAddress:CONTACT_RECIPIENT},TURNSTILE_SECRET_KEY:{type:'secret'}}:{})
   };
 }
 export async function packageContact(root){

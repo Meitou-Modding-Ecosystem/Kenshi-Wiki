@@ -30,7 +30,7 @@ factGroups:
         - ", "
         - - Hive Prince
           - /hive-prince
-        - ","
+        - ", "
       - - Gender
         - 11% female chance
   - heading: Items
@@ -62,7 +62,7 @@ factGroups:
           - /basic-first-aid-kit
 ---
 
-**The Vault Warden** is a high-level character located at [Tengu's Vault](/tengus-vault) wielding a [Meitou](/meitou) grade [Jitte](/jitte). He can often be seen taunting prisoners and new arrivals with sarcastic comments.
+**The Vault Warden** is a high-level character located at [Tengu's Vault](/tengus-vault) wielding a [Meitou](/meitou-weapons) grade [Jitte](/jitte). He can often be seen taunting prisoners and new arrivals with sarcastic comments.
 
 If this character is killed a [Samurai Captain](/samurai-captain) will replace Warden's position.
 

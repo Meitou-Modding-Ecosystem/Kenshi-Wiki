@@ -1,3 +1,4 @@
+import {legacyOrigin} from './page-source.mjs';
 import {normalizeEvents} from './event-tables.mjs';
 import {normalizeGameplay} from './gameplay-tables.mjs';
 import {normalizeBuildingTables,takeLeadingBuildingPanel} from './building-tables.mjs';
@@ -17,7 +18,7 @@ export function prepareArticle(html, data, href) {
   for (const anchor of $('a[href]').toArray()) {
     const el = $(anchor);
     const target = el.attr('href');
-    if ((target.startsWith('/') || target.startsWith('https://kenshi.wiki/')) && !/^\/(?:images|notices)\//.test(target)) el.attr('href', href(target));
+    if ((target.startsWith('/') || target.startsWith('https://kenshiwiki.com/') || target.startsWith(legacyOrigin+'/')) && !/^\/(?:images|notices)\//.test(target)) el.attr('href', href(target));
   }
   let buildingPanel='';
   if(data.layout==='event')normalizeEvents($);

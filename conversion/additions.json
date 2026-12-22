@@ -1,5 +1,8 @@
 {
   "baselineRevision": "83abc179fafa63b826d7f2662c4a18a134a9e6c1",
+  "moves": [
+    {"id": "meitou", "from": "/meitou", "to": "/meitou-weapons"}
+  ],
   "articles": [
     {
       "id": "modding/meitou/code-mod-hooks",

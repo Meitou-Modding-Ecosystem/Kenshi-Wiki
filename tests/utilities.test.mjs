@@ -27,9 +27,9 @@ test('final local destinations, search scope and random exclusions use registere
  if(utilityStage<4)return;
  const atlas=buildCatalog(articleFiles()),coverage=JSON.parse(fs.readFileSync('reports/utilities/search-coverage.json'));assert.deepEqual(coverage.records.map(a=>[a.title,a.path]),searchCandidates(atlas));assert.deepEqual(coverage.random.paths,randomPaths(atlas));assert.equal(coverage.indexed,atlas.searchTitles.length);assert.equal(coverage.random.count,atlas.byId.size-71);assert.equal(coverage.version,'1.6.0');
  for(const a of atlas.byId.values())assert.equal(randomPaths(atlas).includes(a.path),!a.categories.some(c=>['Removed Content','Candidates for deletion'].includes(c)));
- assert.equal(atlas.href('/unwritten-book#chapter'),'/unwritten-book#chapter');assert.equal(atlas.href('https://kenshi.wiki/catun?q=1#town-override'),'/catun?q=1#town-override');assert.equal(normalizeTitle(' PACK_BULL '),'pack bull');assert.equal(titleSuggestions(atlas.searchTitles,'samurai').length,8);
+ assert.equal(atlas.href('/unwritten-book#chapter'),'/unwritten-book#chapter');assert.equal(atlas.href('https://kenshiwiki.com/catun?q=1#town-override'),'/catun?q=1#town-override');assert.equal(atlas.href('https://kenshi.wiki/catun?q=1#town-override'),'/catun?q=1#town-override');assert.equal(normalizeTitle(' PACK_BULL '),'pack bull');assert.equal(titleSuggestions(atlas.searchTitles,'samurai').length,8);
  for(const target of ['/pagefind','/pagefind/pagefind.js','/404']){const bad=structuredClone(snapshot);bad.articles[0].path=target;assert.throws(()=>buildCatalog([],bad),/collid|duplicate/)}
- const sitemap=fs.readFileSync('dist/sitemap-0.xml','utf8');for(const path of ['/search','/random','/404'])assert.ok(!sitemap.includes('<loc>https://kenshi.wiki'+path+'</loc>'));for(const p of atlas.local)if(p.startsWith('/category/'))assert.ok(sitemap.includes('<loc>https://kenshi.wiki'+p+'</loc>'));
+ const sitemap=fs.readFileSync('dist/sitemap-0.xml','utf8');for(const path of ['/search','/random','/404'])assert.ok(!sitemap.includes('<loc>https://kenshiwiki.com'+path+'</loc>'));for(const p of atlas.local)if(p.startsWith('/category/'))assert.ok(sitemap.includes('<loc>https://kenshiwiki.com'+p+'</loc>'));
 });
 
 test('original guidance is additive, searchable and excluded from article identities and random navigation',()=>{
@@ -56,15 +56,15 @@ test('original guidance has its own current source history and working contact a
  assert.ok(current.history.endsWith('/main/'+entry.filePath));
  assert.deepEqual($('.source-links a').slice(0,2).map((_,a)=>a.attribs.href).get(),[current.markdown,current.history]);
  assert.ok(!$('.import-history').text().includes('adaptation of the prototype'));
- assert.equal($('link[rel=canonical]').attr('href'),'https://kenshi.wiki'+definition.path);
+ assert.equal($('link[rel=canonical]').attr('href'),'https://kenshiwiki.com'+definition.path);
  expectEditable($,entry.filePath);
  assert.equal($('footer a').filter((_,a)=>$(a).text()==='Copyright').attr('href'),definition.path);
- assert.ok($('a[href="mailto:admin@kenshi.wiki"]').length>0);
+ assert.ok($('a[href="mailto:admin@kenshiwiki.com"]').length>0);
  for(const file of ['CC-BY-SA-3.0.txt','CC-BY-SA-4.0.txt','FreshWiki-MIT.txt','artwork.txt']) {
   assert.ok($('a[href="/notices/'+file+'"]').length>0);
   assert.ok(fs.existsSync('dist/notices/'+file));
  }
- assert.ok(fs.readFileSync('dist/sitemap-0.xml','utf8').includes('<loc>https://kenshi.wiki'+definition.path+'</loc>'));
+ assert.ok(fs.readFileSync('dist/sitemap-0.xml','utf8').includes('<loc>https://kenshiwiki.com'+definition.path+'</loc>'));
  const contributors=load(fs.readFileSync('dist/contributors.html'));
  for(const id of ['licensing','outland','typography','artwork'])assert.equal(contributors('[id="'+id+'"]').length,1);
  assert.ok(contributors('a[href="'+definition.path+'"]').length>0);

@@ -58,7 +58,7 @@ This weapon has inventory dimensions of **2x10**, meaning it can only be used as
 
 ## Locations
 
-The [Meitou](/meitou)\-level quality of this weapon can be found on the leader of [The Gorrillo Bandits](/the-gorrillo-bandits), [Gorrillo](/gorrillo), in [The Old Prison](/the-old-prison).
+The [Meitou](/meitou-weapons)\-level quality of this weapon can be found on the leader of [The Gorrillo Bandits](/the-gorrillo-bandits), [Gorrillo](/gorrillo), in [The Old Prison](/the-old-prison).
 
 ## Crafting
 

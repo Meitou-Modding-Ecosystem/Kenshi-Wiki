@@ -53,7 +53,7 @@ const paragraphs = Object.entries(report.editorialExceptions).map(([id,note])=>'
 const exceptionLink = row=>link(row.from,base+row.from)+' → <code>'+esc(row.to)+'</code> · '+proof(byPath.get(row.from).id);
 const emptyIds = [...new Set([...geo.emptyGalleries, ...report.mediaGaps.filter(g=>g.section==='Gallery' && geographyIds.has(g.articleId)).map(g=>g.articleId)])].sort();
 const last=accepted.at(-1);
-const reference=link(report.revision.slice(0,8),'https://github.com/mattresspad/kenshi-wiki/tree/'+report.revision);
+const reference=link(report.revision.slice(0,8),'https://github.com/Meitou-Modding-Ecosystem/Kenshi-Wiki/tree/'+report.revision);
 const baseline=read('conversion/geography/baseline-links.json');
 const remaining=read(join(root,last.folder,'links.json')).remaining;
 const netResolved=baseline.filter(url=>!remaining.includes(url)), netIntroduced=remaining.filter(url=>!baseline.includes(url));
@@ -74,7 +74,7 @@ const html='<!doctype html><html lang="en"><meta charset="utf-8"><meta name="vie
   closedList('Imported links with a missing bookmark on a local destination',geo.fragmentExceptions.map(exceptionLink))+
   closedList('Imported links whose paths are outside the frozen inventory',geo.unregisteredDestinations.map(exceptionLink))+
   heading('Changes to live-wiki links')+'<p>Since the 11-page preview, '+netResolved.length+' earlier destinations have left the fallback list, '+netIntroduced.length+' new ones appear, and '+remaining.length+' distinct destinations remain. Each checkpoint below records the intervening changes.</p>'+
-  closedList('Remaining temporary destinations',remaining.map(url=>link(url,'https://kenshi.wiki'+url)))+
+  closedList('Remaining temporary destinations',remaining.map(url=>link(url,'https://kenshiwiki.com'+url)))+
   closedList('Geography redirects',redirects.map(r=>link(r.path,base+r.path)+' → '+link(r.to,base+r.to)))+
   heading('Batch previews')+'<p>Each batch includes desktop and phone captures in both palettes. Open a capture to see it at full size.</p>'+cards.join('')+'</main></html>';
 writeFileSync(join(root,'index.html'),html);

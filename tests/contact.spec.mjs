@@ -52,7 +52,7 @@ test('duplicate clicks do not send twice; transport failure is explicit',async({
 });
 test('no JavaScript retains direct email; runtime preserves static routes and 404s',async({browser,request})=>{
  const context=await browser.newContext({javaScriptEnabled:false});const page=await context.newPage();
- await page.goto(base+'/contact/copyright');await expect(page.locator('noscript a')).toHaveAttribute('href','mailto:admin@kenshi.wiki');await expect(page.locator('noscript a')).toBeVisible();await expect(page.locator('#contact-send')).toBeDisabled();await context.close();
+ await page.goto(base+'/contact/copyright');await expect(page.locator('noscript a')).toHaveAttribute('href','mailto:admin@kenshiwiki.com');await expect(page.locator('noscript a')).toBeVisible();await expect(page.locator('#contact-send')).toBeDisabled();await context.close();
  for(const method of ['get','head'])for(const path of ['/missing-contact-review','/nested/missing-review']){
   expect((await request[method](base+path)).status()).toBe(404);
  }
@@ -73,14 +73,14 @@ test('expired verification refreshes; blocked verification retains an email fall
  await page.evaluate(()=>window.turnstile._expire());await expect(page.locator('#contact-send')).toBeEnabled();
  await page.route('**/__contact-preview/verification.js',route=>route.abort());await page.reload();
  await expect(page.locator('#contact-send')).toBeDisabled();await expect(page.locator('#contact-availability')).toContainText('could not load',{timeout:15000});
- await expect(page.locator('main a[href="mailto:admin@kenshi.wiki"]').first()).toBeVisible();
+ await expect(page.locator('main a[href="mailto:admin@kenshiwiki.com"]').first()).toBeVisible();
 });
 
 test('an ordinary preview cannot submit even when the public sitekey is present',async({page})=>{
  await page.route('**/__contact-preview/verification.js',route=>route.abort());
  await page.route('**/contact',async route=>{
   const response=await route.fetch();
-  const body=(await response.text()).replace(/data-origin="[^"]*"/,'data-origin="https://kenshi.wiki"');
+  const body=(await response.text()).replace(/data-origin="[^"]*"/,'data-origin="https://kenshiwiki.com"');
   await route.fulfill({response,body});
  });
  await page.goto(base+'/contact');

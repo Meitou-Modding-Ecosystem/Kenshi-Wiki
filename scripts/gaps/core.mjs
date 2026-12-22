@@ -1,11 +1,11 @@
 import {createHash} from 'node:crypto';
 import {load} from 'cheerio';
 export const digest=value=>createHash('sha256').update(value).digest('hex');
-export const origin='https://kenshi.wiki';
+export const origin='https://kenshiwiki.com';
 const tidy=s=>s.replace(/\s+/gu,' ').trim();
 export function targetOf(raw,from,redirects=new Map()) {
   let u;try{u=new URL(raw,origin+from)}catch{return null;}
-  if(!['kenshi.wiki','www.kenshi.wiki'].includes(u.hostname)||!['http:','https:'].includes(u.protocol))return null;
+  if(!['kenshiwiki.com','www.kenshiwiki.com','kenshi.wiki','www.kenshi.wiki'].includes(u.hostname)||!['http:','https:'].includes(u.protocol))return null;
   let path=u.pathname.replace(/\/$/,'')||'/',fragment=u.hash,seen=new Set();
   while(redirects.has(path)) {
     if(seen.has(path))throw Error('Redirect cycle '+path);seen.add(path);

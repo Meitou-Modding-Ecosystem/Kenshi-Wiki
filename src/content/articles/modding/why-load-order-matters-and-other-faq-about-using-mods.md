@@ -47,4 +47,8 @@ Patches are usually made to fix an error on someone else's mod. Or just to fuse 
 -   When evaluating whether you should sub or not, **do not be afraid to err!** Fixing it is just a disabling away. You cannot destroy your base game with mods. No, really you cannot.
 -   **If you sub to a mod, always sub to its prerequisite mods too.** Some mod makers forget to mention prerequisite mods on the Steam page. This is often due a language barrier. Be kind.
 
+### Which RE_Kenshi mods work in MeitouClient?
+
+MeitouClient can't load RE_Kenshi plugins directly, but many have a Meitou version or are already built in. [Check the list of ported mods](/meitou#ported-mods), which is updated daily.
+
 [Click here to see the community load order guide](https://steamcommunity.com/sharedfiles/filedetails/?id=1850250979)
