@@ -15,7 +15,7 @@ factGroups:
       - - Subrace
         - - Greenlander
           - /greenlander
-        - ","
+        - ", "
         - - Scorchlander
           - /scorchlander
       - - Gender

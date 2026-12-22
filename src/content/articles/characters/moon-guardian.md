@@ -14,7 +14,7 @@ factGroups:
       - - Race
         - - Human
           - /human
-        - ","
+        - ", "
         - - Hive
           - /hive
       - - Subrace
