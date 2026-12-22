@@ -40,6 +40,12 @@ export function presetLines(names,values){
 }
 const choices=row=>row.choices?row.choices.join(', '):row.range?`${row.range[0]} to ${row.range[1]}`:'—';
 
+// A link from a section or a setting to itself, so its address can be copied.
+const selfLink=($,id,inside)=>$('<a class="self-link">').attr('href','#'+id).append(inside);
+export function linkHeadings($){
+  for(const heading of $('h2[id],h3[id]').toArray()){const el=$(heading);el.append(selfLink($,el.attr('id'),el.contents()));}
+}
+
 // Returns the table placed at <div data-meitou-settings="Audio"></div>; "Controls: keys" is the bindings of a page, "Controls: options" the rest.
 export function settingsHtml({pages,presets},slot){
   const [name,part]=slot.split(': '),[menu,tab]=name.split(' / ');
@@ -56,11 +62,12 @@ export function settingsHtml({pages,presets},slot){
   if(['Advanced','Audio'].includes(menu))columns.push(['Original game',row=>[row.original??'—']]);
   for(const heading of [part==='keys'?'Action':'Setting',...columns.map(c=>c[0])])$('thead tr').append($('<th scope="col">').text(heading));
   for(const row of rows){
-    const head=$('<th scope="row">').append($('<span class="setting-name">').text(row.name));
+    const id=settingId(page,row,part==='keys');
+    const head=$('<th scope="row">').append($('<span class="setting-name">').append(selfLink($,id,row.name)));
     if(row.under)head.append($('<span class="setting-under">').text('Under '+row.under));
     head.append($('<span class="setting-about">').text(describe(row)));
     if(row.vulkanOnly)head.append($('<span class="setting-under">').text('Not on macOS (Metal)'));
-    const tr=$('<tr>').attr('id',settingId(page,row,part==='keys')).append(head);
+    const tr=$('<tr>').attr('id',id).append(head);
     for(const [heading,lines] of columns){const td=$('<td>').attr('data-label',heading);for(const line of lines(row))td.append($('<span>').text(line));tr.append(td);}
     $('tbody').append(tr);
   }

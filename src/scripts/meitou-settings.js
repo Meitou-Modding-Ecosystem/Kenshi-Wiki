@@ -16,6 +16,13 @@ if(prose){
     });
     output.value=active?(shown?`${shown} of ${rows.length} ${what}`:`No ${what} match.`):'';
   };
+  // A link to a setting or section that the filter hides clears the filter.
+  const showLinked=()=>{
+    const linked=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if(!linked?.closest('[hidden]') || !prose.contains(linked))return;
+    input.value='';filter();linked.scrollIntoView();
+  };
   form.addEventListener('submit',event=>event.preventDefault());
   input.addEventListener('input',filter);form.hidden=false;filter();
+  window.addEventListener('hashchange',showLinked);showLinked();
 }
