@@ -36,6 +36,7 @@ const source=utilitySource(definition,entry.filePath,import.meta.env.WIKI_EDIT_B
   <h1 id="firstHeading" tabindex="-1">{entry.data.title}</h1>
   {definition.renderer==='meitouclient' && <nav class="utility-subnav" aria-label="MeitouClient section">{meitouLinks.map(([path,label])=><a href={href(path)} aria-current={definition.path===path?'page':undefined}>{label}</a>)}</nav>}
   <div class="utility-lead" set:html={intro}/>
+  <slot name="before-prose"/>
   <div class="utility-prose" set:html={body}/>
   <slot/>
   <section class="import-history" data-pagefind-ignore>
