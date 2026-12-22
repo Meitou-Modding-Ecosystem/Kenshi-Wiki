@@ -1,0 +1,5509 @@
+{
+ "version": "v0.43.3",
+ "presets": [
+  "Low",
+  "Medium",
+  "High",
+  "Ultra",
+  "Extreme"
+ ],
+ "defaultPreset": "High",
+ "pages": [
+  {
+   "menu": "Display",
+   "name": "Display",
+   "rows": [
+    {
+     "name": "Full screen",
+     "about": "Fill the monitor with the game.",
+     "default": "Window",
+     "choices": [
+      "Window",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Exclusive full screen",
+     "about": "Change the monitor to the game's own resolution (Display settings in the game) instead of a borderless window. Use it if borderless does not work for you.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": true
+    },
+    {
+     "name": "Monitor",
+     "about": "The monitor the game starts and goes full screen on. Automatic: the one its window is on (on Wayland, the first monitor).",
+     "default": "Automatic",
+     "range": [
+      "Automatic",
+      "4"
+     ],
+     "vulkanOnly": true
+    },
+    {
+     "name": "VSync",
+     "about": "Match the display refresh rate to prevent tearing.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Frame limit",
+     "about": "Frames per second while vertical sync is off.",
+     "default": "150 fps",
+     "range": [
+      "Unlimited",
+      "360 fps"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Frame generation",
+     "about": "Adds a generated frame between rendered ones: nearly twice the frame rate, a little more input delay.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Frame generation by",
+     "about": "FSR 3: any GPU, needs the FidelityFX library. DLSS: Windows with an RTX 40 or later, needs Streamline's frame generation DLLs.",
+     "default": "FSR 3",
+     "choices": [
+      "FSR 3",
+      "DLSS"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "HDR output",
+     "about": "An HDR10 picture for an HDR display (turn HDR on in Windows first). Not with frame generation.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "White brightness",
+     "about": "Brightness of white, in nits. Automatic matches the Windows desktop.",
+     "default": "Automatic",
+     "range": [
+      "Automatic",
+      "500 nits"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Peak brightness",
+     "about": "Your display's brightest level, in nits.",
+     "default": "1,000 nits",
+     "range": [
+      "200 nits",
+      "4,000 nits"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "World tick alongside drawing",
+     "about": "Runs the next world tick while the frame draws: higher frame rates in big fights and crowds, up to 33 ms more input delay.",
+     "default": "Always on",
+     "choices": [
+      "Faithful (in series)",
+      "Meitou (when busy)",
+      "Always on"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Character texture quality",
+     "about": "Adjust character texture quality.",
+     "default": "Maximum",
+     "choices": [
+      "Maximum",
+      "High",
+      "Medium",
+      "Low",
+      "Fugly"
+     ],
+     "presets": [
+      "Low",
+      "High",
+      "Maximum",
+      "Maximum",
+      "Maximum"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Terrain texture quality",
+     "about": "Adjust terrain texture quality.",
+     "default": "Maximum",
+     "choices": [
+      "Maximum",
+      "High",
+      "Medium",
+      "Low",
+      "Fugly"
+     ],
+     "presets": [
+      "Low",
+      "High",
+      "Maximum",
+      "Maximum",
+      "Maximum"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Object & foliage texture quality",
+     "about": "Adjust object & foliage texture quality.",
+     "default": "Maximum",
+     "choices": [
+      "Maximum",
+      "High",
+      "Medium",
+      "Low",
+      "Fugly"
+     ],
+     "presets": [
+      "Low",
+      "High",
+      "Maximum",
+      "Maximum",
+      "Maximum"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Texture filtering",
+     "about": "Keep textures sharp when viewed at an angle.",
+     "default": "16x",
+     "choices": [
+      "1x",
+      "2x",
+      "4x",
+      "8x",
+      "16x"
+     ],
+     "presets": [
+      "1x",
+      "4x",
+      "16x",
+      "16x",
+      "16x"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Anti-aliasing/upscaling",
+     "about": "How edges are smoothed.",
+     "default": "TAA",
+     "choices": [
+      "Off",
+      "FXAA",
+      "SMAA",
+      "TAA",
+      "FSR",
+      "DLSS"
+     ],
+     "presets": [
+      "Off",
+      "TAA",
+      "TAA",
+      "TAA",
+      "TAA"
+     ],
+     "impact": "Medium impact",
+     "vulkanOnly": true
+    },
+    {
+     "name": "DLSS preset",
+     "about": "The DLSS model. Default picks by render scale; L and M ghost less than K and cost more.",
+     "default": "Default",
+     "choices": [
+      "Default",
+      "J",
+      "K",
+      "L",
+      "M"
+     ],
+     "vulkanOnly": true
+    },
+    {
+     "name": "FSR version",
+     "about": "Which FSR runs. Auto picks FSR 4 on AMD graphics cards that run it, else FSR 3.1.",
+     "default": "FSR 3.1",
+     "choices": [
+      "Auto",
+      "FSR 4",
+      "FSR 3.1"
+     ],
+     "vulkanOnly": true
+    },
+    {
+     "name": "SMAA quality",
+     "about": "Higher finds fainter and longer edges and costs more; Ultra also softens texture detail.",
+     "default": "High",
+     "choices": [
+      "Low",
+      "Medium",
+      "High",
+      "Ultra"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": true
+    },
+    {
+     "name": "Render scale",
+     "about": "Internal rendering resolution relative to the window.",
+     "default": "67%",
+     "range": [
+      "33%",
+      "100%"
+     ],
+     "presets": [
+      "83%",
+      "67%",
+      "67%",
+      "67%",
+      "67%"
+     ],
+     "impact": "High impact",
+     "vulkanOnly": true
+    },
+    {
+     "name": "Upscaler sharpness",
+     "about": "Sharpen the image after resolution reconstruction.",
+     "default": "0.50",
+     "range": [
+      "0.00",
+      "1.00"
+     ],
+     "vulkanOnly": true
+    },
+    {
+     "name": "Resolution",
+     "about": "The window's size, and the monitor's mode in exclusive full screen. Automatic: a maximized window, the monitor's own mode.",
+     "default": "Automatic",
+     "choices": [
+      "Automatic",
+      "Each size the monitor offers"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Graphics card",
+     "about": "The graphics card the game draws on. Automatic: the fastest kind there is, a dedicated card before one built into the processor, never the CPU.",
+     "default": "Automatic",
+     "choices": [
+      "Automatic",
+      "Each graphics card in the computer"
+     ],
+     "vulkanOnly": false
+    }
+   ]
+  },
+  {
+   "menu": "Graphics",
+   "name": "Lighting",
+   "rows": [
+    {
+     "name": "Contact shadows",
+     "about": "Short sharp shadows where small objects meet surfaces.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "presets": [
+      "Off",
+      "Off",
+      "Off",
+      "On",
+      "On"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Moving shadows",
+     "about": "Keep the far shadows of moving characters and objects up to date, so they don't flicker dark. Uses more video memory.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "presets": [
+      "Off",
+      "On",
+      "On",
+      "On",
+      "On"
+     ],
+     "impact": "Medium impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Light through grass",
+     "about": "Some sunlight passes through thin grass in the traced grass shadows, instead of each blade stopping it wholly.",
+     "default": "Meitou (light passes)",
+     "choices": [
+      "Faithful (solid)",
+      "Meitou (light passes)"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Lamp shadows",
+     "about": "Buildings, rocks and characters block lamp light (needs ray tracing).",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "presets": [
+      "Off",
+      "Off",
+      "Off",
+      "On",
+      "On"
+     ],
+     "impact": "High impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Traced grass shadows",
+     "about": "Grass casts ray-traced shadows on the ground: the larger part of the traced shadows' cost in grassland.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "presets": [
+      "Off",
+      "Off",
+      "Off",
+      "Off",
+      "On"
+     ],
+     "impact": "High impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Sun shadows",
+     "about": "The game's cascades, Meitou's soft cascades to the horizon, or ray-traced shadows (need ray tracing).",
+     "default": "Meitou cascades",
+     "choices": [
+      "Off",
+      "Faithful cascades",
+      "Meitou cascades",
+      "Traced (ray tracing)"
+     ],
+     "presets": [
+      "Off",
+      "Meitou cascades",
+      "Meitou cascades",
+      "Traced (ray tracing)",
+      "Traced (ray tracing)"
+     ],
+     "impact": "High impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Shadow distance",
+     "about": "Maximum shadow draw distance; zero disables shadows.",
+     "default": "10,000",
+     "range": [
+      "Off",
+      "200,000"
+     ],
+     "presets": [
+      "Off",
+      "6,000",
+      "10,000",
+      "15,000",
+      "15,000"
+     ],
+     "impact": "Medium impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Shadow map size",
+     "about": "Shadow texture resolution; higher gives sharper edges.",
+     "default": "High · 4096",
+     "choices": [
+      "Low · 1024",
+      "Medium · 2048",
+      "High · 4096"
+     ],
+     "presets": [
+      "High · 4096",
+      "Medium · 2048",
+      "High · 4096",
+      "High · 4096",
+      "High · 4096"
+     ],
+     "impact": "Medium impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Shadow filter",
+     "about": "Softens shadow edges with extra filter samples.",
+     "default": "High",
+     "choices": [
+      "Low",
+      "Medium",
+      "High"
+     ],
+     "presets": [
+      "Low",
+      "Medium",
+      "High",
+      "High",
+      "High"
+     ],
+     "impact": "Medium impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Sun size multiplier",
+     "about": "How wide the sun looks to the traced shadows, in real suns: wider softens their edges, most behind far objects.",
+     "default": "1.0x",
+     "range": [
+      "1.0x",
+      "8.0x"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Shadow cascades",
+     "about": "Number of shadow distance splits; more improves sharpness.",
+     "default": "5",
+     "range": [
+      "3",
+      "6"
+     ],
+     "presets": [
+      "4",
+      "4",
+      "5",
+      "5",
+      "6"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Soft grazing sun",
+     "about": "Softens bump lighting at low sun angles to avoid harsh patches.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "Meitou (bumps fade)"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "PBR highlights",
+     "about": "Sun and lamp highlights as bright as the game's own lighting implies: metal, wet and glossy surfaces shine more.",
+     "default": "Meitou (normalised)",
+     "choices": [
+      "Faithful (the game's)",
+      "Meitou (normalised)"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Linear lighting",
+     "about": "Lamps add to the sun, the sky and each other as light does, tuned so one lamp alone still looks as the game's.",
+     "default": "Meitou (linear)",
+     "choices": [
+      "Faithful (the game's)",
+      "Meitou (linear)"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Fires by day",
+     "about": "Campfires, cooking pits and torches light what is around them by day too, not only at night.",
+     "default": "Meitou (day and night)",
+     "choices": [
+      "Faithful (night only)",
+      "Meitou (day and night)"
+     ],
+     "impact": "Medium impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Indoor GI",
+     "about": "Bounced light indoors too.",
+     "default": "Faithful (original ambient)",
+     "choices": [
+      "Faithful (original ambient)",
+      "Meitou (bounced light)"
+     ],
+     "presets": [
+      "Faithful (original ambient)",
+      "Faithful (original ambient)",
+      "Faithful (original ambient)",
+      "Meitou (bounced light)",
+      "Meitou (bounced light)"
+     ],
+     "impact": "High impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "GI probes out of walls",
+     "about": "Move the light probes out of walls.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "GI cloud shadows",
+     "about": "Clouds shade the bounced light and the light shafts.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "GI radiance cache",
+     "about": "A traced cache adds fine indirect light near the camera.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "impact": "High impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "GI 64 probe rays",
+     "about": "Each light probe traces 64 rays instead of 32: less noise in bounced light, about twice the probe cost.",
+     "default": "32 rays",
+     "choices": [
+      "32 rays",
+      "64 rays"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "GI traced on characters",
+     "about": "Rays gather the bounced light on each character instead of the probes'.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "presets": [
+      "Off",
+      "Off",
+      "Off",
+      "On",
+      "On"
+     ],
+     "impact": "High impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Global illumination",
+     "about": "Bounced light: the game's flat ambient, ray-traced probes, or probes with a fine cache near the camera. Needs ray tracing.",
+     "default": "Off (flat ambient)",
+     "choices": [
+      "Off (flat ambient)",
+      "Probes (ray tracing)",
+      "Probes + hybrid cache"
+     ],
+     "presets": [
+      "Off (flat ambient)",
+      "Off (flat ambient)",
+      "Off (flat ambient)",
+      "Probes + hybrid cache",
+      "Probes + hybrid cache"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Ambient occlusion",
+     "about": "Darkening in creases and under objects: screen-space (SSAO) or ground-truth (GTAO, more accurate).",
+     "default": "GTAO",
+     "choices": [
+      "Off",
+      "SSAO",
+      "GTAO"
+     ],
+     "presets": [
+      "Off",
+      "SSAO",
+      "GTAO",
+      "GTAO",
+      "GTAO"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Ambient occlusion quality",
+     "about": "Samples of the shading in creases: lower is cheaper and noisier.",
+     "default": "Medium",
+     "choices": [
+      "Low",
+      "Medium",
+      "High"
+     ],
+     "presets": [
+      "Low",
+      "Medium",
+      "Medium",
+      "High",
+      "High"
+     ],
+     "impact": "Medium impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Light shafts",
+     "about": "Let shadows shape the light scattered through haze.",
+     "default": "Meitou (shadowed haze)",
+     "choices": [
+      "Faithful (flat haze)",
+      "Meitou (shadowed haze)"
+     ],
+     "presets": [
+      "Faithful (flat haze)",
+      "Meitou (shadowed haze)",
+      "Meitou (shadowed haze)",
+      "Meitou (shadowed haze)",
+      "Meitou (shadowed haze)"
+     ],
+     "impact": "Medium impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Light shafts strength",
+     "about": "Adjust the brightness of light scattered through the air.",
+     "default": "0.80",
+     "range": [
+      "0.00",
+      "1.00"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Light shafts air",
+     "about": "Air scattering density; zero removes air scattering.",
+     "default": "1.00",
+     "range": [
+      "0.00",
+      "4.00"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Light shafts air at dawn and dusk",
+     "about": "Scale air scattering around sunrise and sunset.",
+     "default": "1.0x",
+     "range": [
+      "0.0x",
+      "6.0x"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Light shafts quality",
+     "about": "Lower is cheaper and softer.",
+     "default": "High",
+     "choices": [
+      "Low",
+      "Medium",
+      "High",
+      "Ultra"
+     ],
+     "presets": [
+      "Low",
+      "Medium",
+      "High",
+      "High",
+      "Ultra"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Planetshine",
+     "about": "Light the night scene from the planet and moon.",
+     "default": "Meitou (planet light)",
+     "choices": [
+      "Faithful (flat night)",
+      "Meitou (planet light)"
+     ],
+     "impact": "High impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Planetshine strength",
+     "about": "Scale night lighting from the planet and moon.",
+     "default": "60",
+     "range": [
+      "0",
+      "200"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Ambient light strength",
+     "about": "Scale the sky's light in shade, at night and indoors.",
+     "default": "1.00",
+     "range": [
+      "0.00",
+      "3.00"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Night ambient light strength",
+     "about": "Brighten or darken nights further, on top of Ambient light strength.",
+     "default": "0.50",
+     "range": [
+      "0.00",
+      "5.00"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    }
+   ]
+  },
+  {
+   "menu": "Graphics",
+   "name": "Water & reflections",
+   "rows": [
+    {
+     "name": "Water",
+     "about": "Add animated waves and shoreline surf. WaveWorks integration by deseven.",
+     "default": "Meitou (waves and surf)",
+     "choices": [
+      "Faithful (flat)",
+      "Meitou (waves and surf)"
+     ],
+     "presets": [
+      "Faithful (flat)",
+      "Meitou (waves and surf)",
+      "Meitou (waves and surf)",
+      "Meitou (waves and surf)",
+      "Meitou (waves and surf)"
+     ],
+     "impact": "Medium impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Water reflection",
+     "about": "Choose which parts of the scene appear in reflections.",
+     "default": "Characters",
+     "choices": [
+      "Off",
+      "Landscape",
+      "Characters",
+      "Buildings",
+      "Everything"
+     ],
+     "presets": [
+      "Off",
+      "Landscape",
+      "Characters",
+      "Everything",
+      "Everything"
+     ],
+     "impact": "High impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Reflection range multiplier",
+     "about": "Scale how far away reflected objects are drawn.",
+     "default": "0.60x",
+     "range": [
+      "0.10x",
+      "50.00x"
+     ],
+     "presets": [
+      "0.60x",
+      "1.00x",
+      "0.60x",
+      "6.00x",
+      "6.00x"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Reflection samples",
+     "about": "Samples per pixel of the water's reflection: smoother edges, more video memory.",
+     "default": "4x",
+     "choices": [
+      "Off",
+      "2x",
+      "4x",
+      "8x"
+     ],
+     "presets": [
+      "2x",
+      "2x",
+      "4x",
+      "4x",
+      "4x"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Water grid segments",
+     "about": "Segments of the water mesh: fewer is cheaper, far waves lose shape.",
+     "default": "512",
+     "range": [
+      "64",
+      "1,024"
+     ],
+     "presets": [
+      "256",
+      "256",
+      "512",
+      "1,024",
+      "1,024"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Water wave resolution",
+     "about": "Detail of the wave simulation: 128 is cheaper and coarser, 256 finer.",
+     "default": "256",
+     "choices": [
+      "128",
+      "256"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Water wave scale multiplier",
+     "about": "How rough the sea is: 0 still water, 1 as the weather makes it, 10 a storm everywhere.",
+     "default": "1.0x",
+     "range": [
+      "0.0x",
+      "10.0x"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Water clarity multiplier",
+     "about": "Adjust visibility beneath the water surface.",
+     "default": "0.50x",
+     "range": [
+      "0.25x",
+      "8.00x"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Far water clarity",
+     "about": "Adjust underwater visibility at a distance.",
+     "default": "0.25",
+     "range": [
+      "0.00",
+      "1.00"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Water see-through distance",
+     "about": "Distance over which submerged scenery stays visible.",
+     "default": "10,000",
+     "range": [
+      "1,000",
+      "100,000"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Water contact foam, wakes and ripples",
+     "about": "Foam clings to rocks, posts and legs; wading characters leave ripples and wakes.",
+     "default": "Meitou (foam, waves)",
+     "choices": [
+      "Off",
+      "Meitou (foam, waves)"
+     ],
+     "presets": [
+      "Off",
+      "Meitou (foam, waves)",
+      "Meitou (foam, waves)",
+      "Meitou (foam, waves)",
+      "Meitou (foam, waves)"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Water surface shadows",
+     "about": "Cast sun and cloud shadows onto the water surface, glint and caustics.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "presets": [
+      "Off",
+      "Off",
+      "Off",
+      "On",
+      "On"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Physical water shading",
+     "about": "Physical single-scattering absorption, downward sun attenuation, GGX sun glint and smooth shoreline sheen.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Clouds in water reflections",
+     "about": "Include volumetric clouds and weather fog in the reflected sky.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Optical wave caustics",
+     "about": "Focus sunlight on the seabed optically from wave curvature instead of scrolling textures.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "presets": [
+      "Off",
+      "Off",
+      "On",
+      "On",
+      "On"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Water algae and scum",
+     "about": "Draw floating biome algae and scum on swamp and murky water, lit and shadowed.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Underwater view",
+     "about": "Shade the scene below the water plane with Snell's window, total internal reflection and light shafts.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "presets": [
+      "Off",
+      "On",
+      "On",
+      "On",
+      "On"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Reflections",
+     "about": "Glossy and wet surfaces mirror their surroundings instead of one sky picture.",
+     "default": "Meitou (traced)",
+     "choices": [
+      "Faithful (sky only)",
+      "Meitou (traced)"
+     ],
+     "presets": [
+      "Faithful (sky only)",
+      "Faithful (sky only)",
+      "Meitou (traced)",
+      "Meitou (traced)",
+      "Meitou (traced)"
+     ],
+     "impact": "High impact",
+     "vulkanOnly": false
+    }
+   ]
+  },
+  {
+   "menu": "Graphics",
+   "name": "Terrain",
+   "rows": [
+    {
+     "name": "Terrain detail",
+     "about": "How finely the terrain follows the ground.",
+     "default": "16.0 px",
+     "range": [
+      "4.0 px",
+      "32.0 px"
+     ],
+     "presets": [
+      "16.0 px",
+      "24.0 px",
+      "16.0 px",
+      "9.6 px",
+      "9.6 px"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Terrain material distance",
+     "about": "Beyond it the terrain shows flat ground colour instead of textures. Shorter is cheaper.",
+     "default": "30,000",
+     "range": [
+      "2,000",
+      "100,000"
+     ],
+     "presets": [
+      "15,000",
+      "20,000",
+      "30,000",
+      "45,000",
+      "45,000"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Ground parallax",
+     "about": "Give the ground texture depth.",
+     "default": "Meitou (relief march)",
+     "choices": [
+      "Off",
+      "Meitou (relief march)"
+     ],
+     "presets": [
+      "Off",
+      "Meitou (relief march)",
+      "Meitou (relief march)",
+      "Meitou (relief march)",
+      "Meitou (relief march)"
+     ],
+     "impact": "High impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Ground displacement",
+     "about": "Raise the nearby ground into real bumps and ridges that cast shadows.",
+     "default": "Meitou (tessellated)",
+     "choices": [
+      "Off",
+      "Meitou (tessellated)"
+     ],
+     "presets": [
+      "Off",
+      "Meitou (tessellated)",
+      "Meitou (tessellated)",
+      "Meitou (tessellated)",
+      "Meitou (tessellated)"
+     ],
+     "impact": "Medium impact",
+     "vulkanOnly": true
+    },
+    {
+     "name": "Rock smoothing",
+     "about": "Round off the flat facets of rocks and cliffs up close.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "presets": [
+      "Off",
+      "Off",
+      "Off",
+      "On",
+      "On"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": true
+    },
+    {
+     "name": "Ground relief quality",
+     "about": "Layers and steps of the ground relief; lower is cheaper.",
+     "default": "High",
+     "choices": [
+      "Low",
+      "Medium",
+      "High"
+     ],
+     "presets": [
+      "Low",
+      "Medium",
+      "High",
+      "High",
+      "High"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Ground relief depth",
+     "about": "Adjust ground relief depth.",
+     "default": "20.0 cm",
+     "range": [
+      "0.0 cm",
+      "80.0 cm"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Ground displacement distance",
+     "about": "Adjust ground displacement distance.",
+     "default": "50 m",
+     "range": [
+      "10 m",
+      "200 m"
+     ],
+     "presets": [
+      "25 m",
+      "38 m",
+      "50 m",
+      "75 m",
+      "75 m"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Ground parallax depth",
+     "about": "Adjust ground parallax depth.",
+     "default": "100%",
+     "range": [
+      "10%",
+      "200%"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Ground parallax distance",
+     "about": "Adjust ground parallax distance.",
+     "default": "50 m",
+     "range": [
+      "10 m",
+      "150 m"
+     ],
+     "presets": [
+      "25 m",
+      "38 m",
+      "50 m",
+      "75 m",
+      "75 m"
+     ],
+     "impact": "Medium impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Ground trails",
+     "about": "Footprints and drag marks in sand, mud and snow; wind and rain wear them away.",
+     "default": "Meitou (footprints)",
+     "choices": [
+      "Off",
+      "Meitou (footprints)"
+     ],
+     "presets": [
+      "Off",
+      "Meitou (footprints)",
+      "Meitou (footprints)",
+      "Meitou (footprints)",
+      "Meitou (footprints)"
+     ],
+     "impact": "Medium impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Ground normal maps",
+     "about": "Light the ground's mirrored normal maps the right way round, so sand ripples keep their shape.",
+     "default": "Meitou (mirrored maps fixed)",
+     "choices": [
+      "Faithful (as shipped)",
+      "Meitou (mirrored maps fixed)"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Ground blend",
+     "about": "Sand and soil drift up the foot of buildings, rocks and trunks instead of a hard line where they meet the ground.",
+     "default": "Meitou (blended)",
+     "choices": [
+      "Off",
+      "Meitou (blended)"
+     ],
+     "presets": [
+      "Off",
+      "Off",
+      "Meitou (blended)",
+      "Meitou (blended)",
+      "Meitou (blended)"
+     ],
+     "impact": "Medium impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Simple terrain shading",
+     "about": "Faster ground for weak graphics: one biome and two texture layers a pixel, no bump detail. Blends between biomes show harder edges.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "presets": [
+      "On",
+      "Off",
+      "Off",
+      "Off",
+      "Off"
+     ],
+     "vulkanOnly": false
+    }
+   ]
+  },
+  {
+   "menu": "Graphics",
+   "name": "Vegetation",
+   "rows": [
+    {
+     "name": "Foliage ranges",
+     "about": "Set foliage visibility by mesh size rather than layer.",
+     "default": "Meitou (by size)",
+     "choices": [
+      "Faithful (per layer)",
+      "Meitou (by size)"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Foliage levels",
+     "about": "Use generated simpler meshes for distant foliage.",
+     "default": "Meitou (generated levels)",
+     "choices": [
+      "Faithful (full detail)",
+      "Meitou (generated levels)"
+     ],
+     "impact": "Faster with Meitou",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Foliage draw distance multiplier",
+     "about": "Scale how far trees and other foliage remain visible.",
+     "default": "1.00x",
+     "range": [
+      "0.25x",
+      "80.00x"
+     ],
+     "presets": [
+      "1.00x",
+      "0.50x",
+      "1.00x",
+      "2.00x",
+      "2.00x"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Foliage LOD distance multiplier",
+     "about": "Higher values retain detailed foliage farther away.",
+     "default": "1.00x",
+     "range": [
+      "0.25x",
+      "8.00x"
+     ],
+     "presets": [
+      "1.00x",
+      "0.75x",
+      "1.00x",
+      "2.00x",
+      "2.00x"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Large foliage range",
+     "about": "Maximum visibility range for the largest foliage.",
+     "default": "20,000",
+     "range": [
+      "1,000",
+      "120,000"
+     ],
+     "presets": [
+      "2,020",
+      "10,000",
+      "20,000",
+      "30,000",
+      "30,000"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Medium foliage range",
+     "about": "Maximum visibility range for medium-sized foliage.",
+     "default": "10,000",
+     "range": [
+      "400",
+      "80,000"
+     ],
+     "presets": [
+      "1,010",
+      "5,000",
+      "10,000",
+      "15,000",
+      "15,000"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Small foliage range",
+     "about": "Maximum visibility range for small foliage.",
+     "default": "4,000",
+     "range": [
+      "200",
+      "40,000"
+     ],
+     "presets": [
+      "404",
+      "2,000",
+      "4,000",
+      "6,000",
+      "6,000"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Grass draw distance multiplier",
+     "about": "Scale the distance at which grass disappears.",
+     "default": "1.00x",
+     "range": [
+      "0.25x",
+      "80.00x"
+     ],
+     "presets": [
+      "1.00x",
+      "0.50x",
+      "1.00x",
+      "2.00x",
+      "2.00x"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Grass density multiplier",
+     "about": "Scale the number of grass instances drawn.",
+     "default": "1.00x",
+     "range": [
+      "0.10x",
+      "2.00x"
+     ],
+     "presets": [
+      "0.10x",
+      "0.50x",
+      "1.00x",
+      "1.00x",
+      "1.00x"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Far impostors",
+     "about": "Draw distant foliage using baked billboard images.",
+     "default": "Meitou (billboards)",
+     "choices": [
+      "Off",
+      "Meitou (billboards)"
+     ],
+     "impact": "Faster with Meitou",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Impostor distance",
+     "about": "Distance where foliage changes to billboard images.",
+     "default": "5,000",
+     "range": [
+      "500",
+      "40,000"
+     ],
+     "presets": [
+      "1,150",
+      "3,000",
+      "5,000",
+      "7,500",
+      "7,500"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Large impostor distance",
+     "about": "Billboard transition distance for large foliage.",
+     "default": "10,000",
+     "range": [
+      "500",
+      "40,000"
+     ],
+     "presets": [
+      "4,000",
+      "5,000",
+      "10,000",
+      "15,000",
+      "15,000"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Impostor memory budget",
+     "about": "Video memory for billboard images. Automatic follows the card's memory.",
+     "default": "Automatic",
+     "range": [
+      "Automatic",
+      "2,048 MB"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Far grass cover",
+     "about": "Thin grass stays visible far away instead of fading out. Off: as the original.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "presets": [
+      "Off",
+      "On",
+      "On",
+      "On",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Interactive grass",
+     "about": "Grass parts and bends away under nearby characters and animals, then springs back.",
+     "default": "Meitou (bends under bodies)",
+     "choices": [
+      "Off",
+      "Meitou (bends under bodies)"
+     ],
+     "presets": [
+      "Off",
+      "Meitou (bends under bodies)",
+      "Meitou (bends under bodies)",
+      "Meitou (bends under bodies)",
+      "Meitou (bends under bodies)"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Near tree fade",
+     "about": "Trees within the fade distance of the camera fade out round the middle of the view (off by default in photo mode). Off: as the original.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Near tree fade distance",
+     "about": "How far from the camera large trees fade out round the middle of the view.",
+     "default": "150 m",
+     "range": [
+      "10 m",
+      "500 m"
+     ],
+     "vulkanOnly": false
+    }
+   ]
+  },
+  {
+   "menu": "Graphics",
+   "name": "Objects",
+   "rows": [
+    {
+     "name": "GI bounce intensity",
+     "about": "Adjust gi bounce intensity.",
+     "default": "1.00",
+     "range": [
+      "0.00",
+      "4.00"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "GI bounce saturation",
+     "about": "Adjust gi bounce saturation.",
+     "default": "1.00",
+     "range": [
+      "0.00",
+      "3.00"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Draw distances",
+     "about": "Use extended object and landmark visibility ranges.",
+     "default": "Meitou (farther)",
+     "choices": [
+      "Faithful (game-like)",
+      "Meitou (farther)"
+     ],
+     "impact": "Medium impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Object draw distance",
+     "about": "Maximum distance at which objects remain visible.",
+     "default": "20,000",
+     "range": [
+      "1,000",
+      "400,000"
+     ],
+     "presets": [
+      "5,000",
+      "12,000",
+      "20,000",
+      "40,000",
+      "40,000"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Landmark distance",
+     "about": "Keep large wrecks, towers and landmarks visible farther away.",
+     "default": "150,000",
+     "range": [
+      "1,000",
+      "400,000"
+     ],
+     "presets": [
+      "37,500",
+      "90,000",
+      "150,000",
+      "225,000",
+      "225,000"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Distant towns",
+     "about": "How many surrounding zones can display distant towns.",
+     "default": "10 zones",
+     "range": [
+      "0 zones",
+      "100 zones"
+     ],
+     "presets": [
+      "10 zones",
+      "6 zones",
+      "10 zones",
+      "10 zones",
+      "10 zones"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Object LOD distance multiplier",
+     "about": "Higher values retain detailed object meshes farther away.",
+     "default": "1.00x",
+     "range": [
+      "0.25x",
+      "4.00x"
+     ],
+     "presets": [
+      "0.25x",
+      "0.60x",
+      "1.00x",
+      "2.00x",
+      "2.00x"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Mesh welding",
+     "about": "Store the game's models more compactly: about half the video memory, the same look.",
+     "default": "Meitou (welded, averaged tangents)",
+     "choices": [
+      "Faithful (per-face tangents)",
+      "Meitou (welded, averaged tangents)"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Metal on buildings",
+     "about": "Plate, tanks and machinery read as metal; rust and paint stay matte.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "impact": "Medium impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Glass bottles",
+     "about": "Sake and rum bottles look like glass: they bend and tint what is behind them, catch reflections and show the drink inside.",
+     "default": "Meitou (see-through)",
+     "choices": [
+      "Faithful (solid)",
+      "Meitou (see-through)"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Bloody footprints",
+     "about": "Leave fading tracks on the ground after walking through fresh blood.",
+     "default": "Meitou (prints)",
+     "choices": [
+      "Off",
+      "Meitou (prints)"
+     ],
+     "impact": "Medium impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Gear sway",
+     "about": "Enable gear sway.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Blood decals drawn",
+     "about": "The most blood marks on walls and objects and bloody footprints drawn in a frame, the ones that look largest first.",
+     "default": "2,048",
+     "range": [
+      "64",
+      "2,048"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    }
+   ]
+  },
+  {
+   "menu": "Graphics",
+   "name": "Characters",
+   "rows": [
+    {
+     "name": "Skin",
+     "about": "Let sunlight soften and warm under bare skin instead of ending at a hard edge.",
+     "default": "Meitou (subsurface)",
+     "choices": [
+      "Faithful (plain)",
+      "Meitou (subsurface)"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Advanced materials",
+     "about": "Finer shading of hair, cloth, skin, eyes and metal on characters. Each part has its own switch.",
+     "default": "Meitou (hair, cloth, skin, eyes, metal)",
+     "choices": [
+      "Faithful (plain)",
+      "Meitou (hair, cloth, skin, eyes, metal)"
+     ],
+     "presets": [
+      "Faithful (plain)",
+      "Meitou (hair, cloth, skin, eyes, metal)",
+      "Meitou (hair, cloth, skin, eyes, metal)",
+      "Meitou (hair, cloth, skin, eyes, metal)",
+      "Meitou (hair, cloth, skin, eyes, metal)"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Hair highlights",
+     "about": "Two highlights along the strands of hair and beards.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Cloth sheen",
+     "about": "A soft sheen on the edges of cloth, a little on leather.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Skin sheen and glow",
+     "about": "Skin's oily sheen, a soft bright edge, and light through ears and fingers.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "impact": "Medium impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Eye catchlights",
+     "about": "A small catchlight on the eyes instead of a mirror of the landscape.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "impact": "Medium impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Metal on characters",
+     "about": "Weapons, armour plates, prosthetics and robots read as metal.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "impact": "Medium impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Polished armour",
+     "about": "Armour plates shine as bare metal wherever they have any gloss. Off: dull, painted or rusty plate stays dull. An armour a mod gives its own metalness keeps it.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Water beads",
+     "about": "Drops of water stand on wet skin, leather and metal, in the rain and after a swim.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "presets": [
+      "Off",
+      "Off",
+      "On",
+      "On",
+      "On"
+     ],
+     "impact": "Medium impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Blood on weapons and gear",
+     "about": "Blades keep the blood of what they wound and dry dark; armour and clothing show the wounds under them.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "Meitou (blades, armour, clothing)"
+     ],
+     "impact": "Medium impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Blood cells",
+     "about": "Draw blood on every terrain cell within decal range, not only the 8 nearest.",
+     "default": "Meitou (up to 32)",
+     "choices": [
+      "Faithful (8 nearest)",
+      "Meitou (up to 32)"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Blood on surfaces",
+     "about": "Splash blood on walls, buildings and rocks as well as the ground; pools stay on floors.",
+     "default": "Meitou (walls, floors, objects)",
+     "choices": [
+      "Faithful (terrain only)",
+      "Meitou (walls, floors, objects)"
+     ],
+     "presets": [
+      "Faithful (terrain only)",
+      "Faithful (terrain only)",
+      "Meitou (walls, floors, objects)",
+      "Meitou (walls, floors, objects)",
+      "Meitou (walls, floors, objects)"
+     ],
+     "impact": "Medium impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Bolt tracers",
+     "about": "Draw a faint streak behind a crossbow bolt in flight.",
+     "default": "Meitou (streaks)",
+     "choices": [
+      "Off",
+      "Meitou (streaks)"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Full-body IK",
+     "about": "Adapt feet, legs, pelvis and torso procedurally to terrain slopes, stairs and floors.",
+     "default": "Meitou (terrain alignment)",
+     "choices": [
+      "Off",
+      "Meitou (terrain alignment)"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Character levels",
+     "about": "Use generated simpler meshes for distant characters.",
+     "default": "Meitou (generated levels)",
+     "choices": [
+      "Faithful (the meshes' own)",
+      "Meitou (generated levels)"
+     ],
+     "impact": "Faster with Meitou",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Character draw distance",
+     "about": "How far away characters are drawn (the game's NPC View Range).",
+     "default": "3,250",
+     "range": [
+      "1,000",
+      "8,000"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    }
+   ]
+  },
+  {
+   "menu": "Graphics",
+   "name": "Sky & weather",
+   "rows": [
+    {
+     "name": "Volumetric haze",
+     "about": "Spread the haze and a thin dust through the air, so near land is lifted and softened as through real air.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Haze strength",
+     "about": "Scale the amount of atmospheric haze.",
+     "default": "0.93",
+     "range": [
+      "0.00",
+      "3.00"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Full haze distance",
+     "about": "Where the haze is complete: farther shows more land.",
+     "default": "250,000",
+     "range": [
+      "10,000",
+      "1,000,000"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Volumetric haze day strength",
+     "about": "Scale the volumetric haze's near dust and sun glow during the day.",
+     "default": "0.20x",
+     "range": [
+      "0.00x",
+      "3.00x"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Volumetric haze night strength",
+     "about": "Scale the volumetric haze's near dust and glow at night, faded in with night lighting.",
+     "default": "1.00x",
+     "range": [
+      "0.00x",
+      "3.00x"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Clouds",
+     "about": "Render clouds with volume and depth.",
+     "default": "Meitou (volumetric)",
+     "choices": [
+      "Faithful (flat)",
+      "Meitou (volumetric)"
+     ],
+     "impact": "Medium impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Cloud shadows",
+     "about": "Let clouds cast shadows across land and water.",
+     "default": "Meitou (on the land)",
+     "choices": [
+      "Off",
+      "Meitou (on the land)"
+     ],
+     "impact": "Medium impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Cloud shadows in fog",
+     "about": "Fade cloud shadows in fog, so foggy places stay lit.",
+     "default": "Meitou (faded)",
+     "choices": [
+      "Faithful (full)",
+      "Meitou (faded)"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Cloud height",
+     "about": "How high the clouds' base sits above the ground.",
+     "default": "12,000",
+     "range": [
+      "4,000",
+      "40,000"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "High Altitude Clouds",
+     "about": "Adds high altitude clouds to the skybox. From ImpulseSpecifix's Dynamic Skies.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Altocumulus amount",
+     "about": "Controls the coverage of the thicker Altocumulus clouds.",
+     "default": "50",
+     "range": [
+      "0",
+      "100"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Altocumulus density",
+     "about": "Controls the density (thickness/visibility) of the Altocumulus clouds.",
+     "default": "100",
+     "range": [
+      "0",
+      "100"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Cirrus amount",
+     "about": "Controls the coverage of the thinner Cirrus clouds.",
+     "default": "50",
+     "range": [
+      "0",
+      "100"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Cirrus density",
+     "about": "Controls the density (thickness/visibility) of the Cirrus clouds.",
+     "default": "50",
+     "range": [
+      "0",
+      "100"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Weather particles",
+     "about": "Rendering resolution for rain, dust and other weather particles.",
+     "default": "Automatic",
+     "choices": [
+      "Off",
+      "Quarter resolution",
+      "Half resolution",
+      "Automatic",
+      "Full resolution"
+     ],
+     "presets": [
+      "Quarter resolution",
+      "Automatic",
+      "Automatic",
+      "Automatic",
+      "Automatic"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Particle density multiplier",
+     "about": "Scale the number of weather particles emitted.",
+     "default": "1.00x",
+     "range": [
+      "0.10x",
+      "1.00x"
+     ],
+     "presets": [
+      "0.10x",
+      "0.50x",
+      "1.00x",
+      "1.00x",
+      "1.00x"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Fog",
+     "about": "Soften dust and fog where they meet the ground, and light them by the sun and its shadows.",
+     "default": "Meitou (soft, lit)",
+     "choices": [
+      "Faithful (hard-edged, flat)",
+      "Meitou (soft, lit)"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Lit dust",
+     "about": "Light the dust and spray kicked up by running feet like the ground around them, instead of glowing at night.",
+     "default": "Meitou (lit)",
+     "choices": [
+      "Faithful (unlit)",
+      "Meitou (lit)"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Rain drops and puddles",
+     "about": "Rain shows on the world: water runs down walls, drops stand on metal and stone, puddles gather on the ground. Off: as the original.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "presets": [
+      "Off",
+      "Off",
+      "On",
+      "On",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Night air",
+     "about": "Add airglow to the night haze.",
+     "default": "Meitou (airglow)",
+     "choices": [
+      "Faithful (black haze)",
+      "Meitou (airglow)"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Night sky",
+     "about": "Draw individual stars instead of a starfield texture.",
+     "default": "Meitou (procedural)",
+     "choices": [
+      "Faithful (starfield texture)",
+      "Meitou (procedural)"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    }
+   ]
+  },
+  {
+   "menu": "Graphics",
+   "name": "Colour",
+   "rows": [
+    {
+     "name": "Tone map and grade",
+     "about": "Use hybrid tone mapping and scene colour grading.",
+     "default": "Meitou (hybrid, graded)",
+     "choices": [
+      "Faithful (clip)",
+      "Meitou (hybrid, graded)"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Tone map",
+     "about": "Choose how bright scene colours fit the display range.",
+     "default": "ACES",
+     "choices": [
+      "Shoulder",
+      "ACES",
+      "Hybrid",
+      "AgX"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Hybrid tone map: ACES share",
+     "about": "Blend more ACES into the hybrid tone mapping curve.",
+     "default": "0.75",
+     "range": [
+      "0.00",
+      "1.00"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Colour grading",
+     "about": "Apply the scene's colour and contrast adjustments.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Adaptive exposure",
+     "about": "Brighten the picture in deep shade by day, such as a canyon at noon; nights and sunny views stay as they are.",
+     "default": "Meitou (follows the shade)",
+     "choices": [
+      "Faithful (the game's band)",
+      "Meitou (follows the shade)"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Adaptive exposure strength",
+     "about": "The most deep shade by day is brightened, as a multiple of the game's exposure.",
+     "default": "1.20x",
+     "range": [
+      "1.00x",
+      "3.00x"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Night grading",
+     "about": "Shift dark scenes toward the blue of night vision.",
+     "default": "Meitou (scotopic blue)",
+     "choices": [
+      "Off",
+      "Meitou (scotopic blue)"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Night grading strength",
+     "about": "Adjust the blue shift of colours in low light.",
+     "default": "0.50",
+     "range": [
+      "0.00",
+      "1.00"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Dithering",
+     "about": "Reduce visible colour bands in smooth gradients.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    }
+   ]
+  },
+  {
+   "menu": "Graphics",
+   "name": "Post FX",
+   "rows": [
+    {
+     "name": "Bloom",
+     "about": "Let bright light glow softly into its surroundings, as in the eye.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Bloom strength",
+     "about": "How much of each pixel's light glows into its surroundings.",
+     "default": "0.130",
+     "range": [
+      "0.000",
+      "0.250"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Depth of field",
+     "about": "Blur what is out of focus, as a lens does, in the free and cinematic cameras.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "impact": "Medium impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Camera effects in the strategy camera",
+     "about": "Use the depth of field in the strategy camera too.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Depth of field aperture",
+     "about": "The lens's f-number: lower blurs more. A cinema key can set its own.",
+     "default": "1.00",
+     "range": [
+      "0.25",
+      "22.00"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Vignette",
+     "about": "Darken the picture towards its corners, as a camera lens does, in every camera.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Vignette strength",
+     "about": "Adjust vignette strength.",
+     "default": "0.35",
+     "range": [
+      "0.00",
+      "1.00"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Film grain",
+     "about": "Lay a fine film grain over the picture, in every camera.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Film grain strength",
+     "about": "Adjust film grain strength.",
+     "default": "0.30",
+     "range": [
+      "0.00",
+      "1.00"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Letterbox",
+     "about": "Frame the world between black bars at the chosen picture shape, as a cinema screen, in every camera.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Letterbox aspect",
+     "about": "Adjust letterbox aspect.",
+     "default": "2.39",
+     "range": [
+      "1.33",
+      "2.76"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Heat haze",
+     "about": "Use Meitou's reduced heat distortion strength.",
+     "default": "Meitou (strength 0.5)",
+     "choices": [
+      "Faithful (strength 1)",
+      "Meitou (strength 0.5)"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Heat haze strength",
+     "about": "Scale the distortion caused by hot air.",
+     "default": "0.50",
+     "range": [
+      "0.00",
+      "3.00"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    }
+   ]
+  },
+  {
+   "menu": "Graphics",
+   "name": "Interface",
+   "rows": [
+    {
+     "name": "Item icons",
+     "about": "Draw inventory item icons supersampled, without jagged edges.",
+     "default": "Meitou (supersampled)",
+     "choices": [
+      "Faithful (the game's)",
+      "Meitou (supersampled)"
+     ],
+     "impact": "Low impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Portrait and editor sun",
+     "about": "Light portraits and the character editor with a fixed warm sun and its shadows.",
+     "default": "Meitou (fixed sun)",
+     "choices": [
+      "Faithful (key light)",
+      "Meitou (fixed sun)"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Character editor bar",
+     "about": "Edit characters in a bar at night instead of on the platform.",
+     "default": "Meitou (bar)",
+     "choices": [
+      "Faithful (platform)",
+      "Meitou (bar)"
+     ],
+     "vulkanOnly": false
+    }
+   ]
+  },
+  {
+   "menu": "Interface",
+   "name": "Interface",
+   "rows": [
+    {
+     "name": "UI style",
+     "about": "Choose original Kenshi skins or Meitou materials.",
+     "default": "Meitou",
+     "choices": [
+      "Faithful",
+      "Meitou"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "HUD layout",
+     "about": "Choose a built-in dock layout preset for the native Meitou HUD.",
+     "default": "Default",
+     "choices": [
+      "Default",
+      "Compact",
+      "Ultrawide Centered"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Plate opacity",
+     "about": "Overall opacity of the Meitou HUD rust plates.",
+     "default": "100%",
+     "range": [
+      "50%",
+      "100%"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Rust grain",
+     "about": "Intensity of the weathered rust texture blended onto HUD plates.",
+     "default": "65%",
+     "range": [
+      "0%",
+      "90%"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Dark inventory slots",
+     "about": "Uses darker recessed slot tiles in inventory and container windows.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Item quality borders",
+     "about": "Colors item borders with a subtle inward glow based on weapon and armor quality.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Effective stat values",
+     "about": "Shows final modified stat totals in the character inspector (matching original Kenshi) instead of base trained levels.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Main menu style",
+     "about": "Choose the original Kenshi title screen or the Meitou main menu over a live world scene, whatever the UI style.",
+     "default": "Meitou",
+     "choices": [
+      "Faithful",
+      "Meitou"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Main menu scene",
+     "about": "Show Okran's Pride or the region where you last played in singleplayer or multiplayer. This does not change what Continue loads.",
+     "default": "Where you left off",
+     "choices": [
+      "Default",
+      "Where you left off"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Speed units",
+     "about": "The unit of the run speed in the character's information panel, and with it of weapon ranges and bolt speeds: yards and ft/s with mph, metres and m/s with km/h (the game: mph, the weapons metric).",
+     "default": "mph",
+     "choices": [
+      "mph",
+      "km/h"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Damage floaters",
+     "about": "Numbers that float over a character when a blow lands, with the damage armour stopped in brackets. Simple shows the total, Full one number per damage type and the part hit.",
+     "default": "Simple info",
+     "choices": [
+      "Off",
+      "Simple info",
+      "Full info"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Unavailable menu rows",
+     "about": "Greyed: a menu row your selection can't do now, such as First Aid without a medkit, is greyed; Shift-click it to set up the job anyway. Faithful: every row as in the game.",
+     "default": "Greyed",
+     "choices": [
+      "Faithful",
+      "Greyed"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Font size",
+     "about": "Points added to every interface font's default height (the game: 3).",
+     "default": "3",
+     "range": [
+      "-10",
+      "32"
+     ],
+     "original": "3",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Interface scale",
+     "about": "The size of the whole interface: text, buttons and windows (100%: as the window's height makes it).",
+     "default": "100%",
+     "range": [
+      "50%",
+      "200%"
+     ],
+     "original": "100%",
+     "vulkanOnly": false
+    },
+    {
+     "name": "No animations",
+     "about": "Windows, menus and the HUD open and close without sliding or fading, hover glows and bars change at once, lists scroll without easing and alert pulses hold steady.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Settings window opacity",
+     "about": "How opaque the in-game settings window is (lower to see the world behind it while adjusting settings).",
+     "default": "100%",
+     "range": [
+      "25%",
+      "100%"
+     ],
+     "original": "100%",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Show names",
+     "about": "The name over each of your characters (the game's Show names option). Off, only the stealth and light icons stay.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Player tag range",
+     "about": "How far horizontally from your characters other players' overhead name tags show in multiplayer. Off hides them.",
+     "default": "3000",
+     "range": [
+      "Off",
+      "3000"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Show mod information",
+     "about": "The mods an item or building comes from, shown at the bottom of the item tooltip and the building description.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Highlight idle portraits",
+     "about": "Highlights a squad member's portrait when the character is idle with no active task.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Show movement marker",
+     "about": "The green marker where a move order sends your characters (the game: on).",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Show rotation marker",
+     "about": "The green marker on the camera's pivot while you turn it (the game: on).",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Censorship",
+     "about": "Swaps a few strong words in the dialogue for milder ones (the game's censorship option).",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Discord Rich Presence",
+     "about": "Share your region, combat, day and squad or player count on Discord.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Feedback button",
+     "about": "The FEEDBACK button at the top right during play. Off, it still shows on the title screen and in the Esc menu.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Chat pings",
+     "about": "A multiplayer chat message with @ and your name plays a sound and flashes the chat. Off, only an admin's still does.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Low video memory warning",
+     "about": "The warning at the top left when video memory runs low. Off, the game still lowers the draw distances to fit, without telling you.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Hardware mouse",
+     "about": "Use the Windows cursor instead of the game's drawn pointer (no hover pointers unless Enhanced hardware mouse is on).",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Enhanced hardware mouse",
+     "about": "The icon of what a right click would do beside the Windows cursor (none for a walk), and the hand over buttons and targets.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "under": "Hardware mouse",
+     "vulkanOnly": false
+    }
+   ]
+  },
+  {
+   "menu": "Controls",
+   "name": "Controls",
+   "rows": [
+    {
+     "name": "Camera rotation speed",
+     "about": "How fast the rotate and tilt keys and the mouse turn the camera (the game: 6).",
+     "default": "6",
+     "range": [
+      "2",
+      "50"
+     ],
+     "original": "6",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Camera move speed",
+     "about": "How fast the arrow keys and the screen edge pan the camera (the game: 500; faster the higher the camera).",
+     "default": "500",
+     "range": [
+      "150",
+      "1000"
+     ],
+     "original": "500",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Camera zoom speed",
+     "about": "How fast the wheel and the zoom keys move the camera in and out (the game: 125).",
+     "default": "125",
+     "range": [
+      "10",
+      "200"
+     ],
+     "original": "125",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Shift pan boost",
+     "about": "Holding Shift with the camera move keys pans the camera faster (the game has no such boost).",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Shift pan speed",
+     "about": "The camera's pan speed while Shift is held, of its normal speed.",
+     "default": "200%",
+     "range": [
+      "125%",
+      "500%"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Invert mouse X",
+     "about": "Reverses the camera's turn, for the mouse and the keys (the game: off).",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Invert mouse Y",
+     "about": "Reverses the camera's tilt, for the mouse and the keys (the game: on).",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Swap mouse buttons",
+     "about": "Swap the left and right mouse buttons (the game: off; the game view follows, as in the original).",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Edge scrolling",
+     "about": "The camera moves when the pointer is at the edge of the screen.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Camera smoothing",
+     "about": "The camera's turn and tilt ease in and out (the game: always on). Off: they follow the mouse and the keys at once.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Move Forward",
+     "about": "Move the camera forward.",
+     "default": "W / Up",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Move Back",
+     "about": "Move the camera backward.",
+     "default": "S / Down",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Move Left",
+     "about": "Move the camera left.",
+     "default": "A / Left",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Move Right",
+     "about": "Move the camera right.",
+     "default": "D / Right",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Move Up",
+     "about": "Raise the camera in free camera mode.",
+     "default": "R",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Move Down",
+     "about": "Lower the camera in free camera mode.",
+     "default": "F",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Rotate Left",
+     "about": "Orbit the camera to the left round its target.",
+     "default": "Q",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Rotate Right",
+     "about": "Orbit the camera to the right round its target.",
+     "default": "E",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Pitch Up",
+     "about": "Tilt the view upward: the camera comes down.",
+     "default": ".",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Pitch Down",
+     "about": "Tilt the view downward: the camera rises.",
+     "default": ",",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Zoom In",
+     "about": "Move the view closer.",
+     "default": "Home",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Zoom Out",
+     "about": "Move the view farther away.",
+     "default": "End",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Orbit",
+     "about": "Hold and move the mouse to turn the camera.",
+     "default": "Mouse Middle / Left Ctrl",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Select",
+     "about": "Select characters and press the interface (the game's left button). Binding it elsewhere moves the other buttons along.",
+     "default": "Mouse Left",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Command",
+     "about": "Give orders and open menus (the game's right button).",
+     "default": "Mouse Right",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Toggle Free Camera",
+     "about": "Switch between orbit and free camera movement.",
+     "default": ";",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Pause",
+     "about": "Pause or resume the simulation.",
+     "default": "Space",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Time Faster",
+     "about": "Step up to the next simulation speed.",
+     "default": "Not set",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Time Slower",
+     "about": "Step down to the previous simulation speed.",
+     "default": "Not set",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Speed 1",
+     "about": "Run the simulation at normal speed.",
+     "default": "F2",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Speed 2",
+     "about": "Run the simulation at double speed.",
+     "default": "F3",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Speed 3",
+     "about": "Run the simulation at five times normal speed.",
+     "default": "F4",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Screenshot",
+     "about": "Save an image of the current view.",
+     "default": "F8 / Print Screen",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Toggle Settings",
+     "about": "Open or close this settings dialog.",
+     "default": "Not set",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Toggle Debug Menu",
+     "about": "Open or close the debug menu: teleport, spawn, items, money, heal and damage.",
+     "default": "F10",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Toggle Stats",
+     "about": "Show or hide frame statistics.",
+     "default": "F11",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Cycle Profiler",
+     "about": "Cycle GPU, CPU and hidden profiler views.",
+     "default": "F12",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Quick Save",
+     "about": "Save the game to the quicksave slot.",
+     "default": "F5",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Quick Load",
+     "about": "Load the game from the quicksave slot.",
+     "default": "F9",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Floor Up",
+     "about": "View the next higher building floor.",
+     "default": "Page Up",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Floor Down",
+     "about": "View the next lower building floor.",
+     "default": "Page Down",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Highlight",
+     "about": "Hold to highlight building signs and outline the characters about.",
+     "default": "Left Alt / Right Alt",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Toggle Interface",
+     "about": "Hide or show the whole interface.",
+     "default": "F7",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Toggle Inventory",
+     "about": "Open or close the selected character's inventory.",
+     "default": "I",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Toggle Character Stats",
+     "about": "Open or close the selected character's stats window.",
+     "default": "C",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Toggle Map",
+     "about": "Open the world map, or close it.",
+     "default": "M",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Toggle Faction",
+     "about": "Open the faction page, or close it.",
+     "default": "Not set",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Toggle Research",
+     "about": "Open the research page, or close it.",
+     "default": "T",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Toggle Crafting",
+     "about": "Open the crafting page, or close it.",
+     "default": "Y",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Toggle Help",
+     "about": "Open the Tutorials window, or close it.",
+     "default": "F1",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Change Squad",
+     "about": "Show the next squad in the squad bar.",
+     "default": "Tab",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Select All",
+     "about": "Select the whole squad (Shift adds it to the selection).",
+     "default": "`",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Next Character",
+     "about": "Select the next member of the character's squad.",
+     "default": "]",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Previous Character",
+     "about": "Select the previous member of the character's squad.",
+     "default": "[",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Focus Character",
+     "about": "Centre the camera on the selected character.",
+     "default": "F",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Select Member 1",
+     "about": "Select this member of the squad bar (Shift adds them to the selection; press twice to centre on them).",
+     "default": "1",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Select Member 2",
+     "about": "Select this member of the squad bar (Shift adds them to the selection; press twice to centre on them).",
+     "default": "2",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Select Member 3",
+     "about": "Select this member of the squad bar (Shift adds them to the selection; press twice to centre on them).",
+     "default": "3",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Select Member 4",
+     "about": "Select this member of the squad bar (Shift adds them to the selection; press twice to centre on them).",
+     "default": "4",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Select Member 5",
+     "about": "Select this member of the squad bar (Shift adds them to the selection; press twice to centre on them).",
+     "default": "5",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Select Member 6",
+     "about": "Select this member of the squad bar (Shift adds them to the selection; press twice to centre on them).",
+     "default": "6",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Select Member 7",
+     "about": "Select this member of the squad bar (Shift adds them to the selection; press twice to centre on them).",
+     "default": "7",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Select Member 8",
+     "about": "Select this member of the squad bar (Shift adds them to the selection; press twice to centre on them).",
+     "default": "8",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Select Member 9",
+     "about": "Select this member of the squad bar (Shift adds them to the selection; press twice to centre on them).",
+     "default": "9",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Select Member 10",
+     "about": "Select this member of the squad bar (Shift adds them to the selection; press twice to centre on them).",
+     "default": "0",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Stop Movement",
+     "about": "Stop the selected characters.",
+     "default": "R",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Toggle Build",
+     "about": "Open or close the build menu.",
+     "default": "B",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Build Rotate Left",
+     "about": "While building: turn the held building left. Build keys may share keys with the others.",
+     "default": ",",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Build Rotate Right",
+     "about": "While building: turn the held building right.",
+     "default": ".",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Build Move Up",
+     "about": "While building: raise the held building (Shift: slowly).",
+     "default": "=",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Build Move Down",
+     "about": "While building: lower the held building (Shift: slowly).",
+     "default": "-",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Build Tilt Increase",
+     "about": "While building: tilt the held building more to the slope of the ground.",
+     "default": "] / Num +",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Build Tilt Decrease",
+     "about": "While building: tilt the held building less, towards level.",
+     "default": "[ / Num -",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Build Undo",
+     "about": "While building: drop the wall line being laid, else the last queued building.",
+     "default": "Backspace",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Build Apply",
+     "about": "While building: queue the held building where it stands, as a left click does.",
+     "default": "Space",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Toggle Block",
+     "about": "Turn the Block order of the selection on or off.",
+     "default": "Num 0",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Toggle Hold",
+     "about": "Turn the Hold position order of the selection on or off.",
+     "default": "Num 1",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Toggle Passive",
+     "about": "Turn the Passive order of the selection on or off.",
+     "default": "Num 2",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Toggle Jobs",
+     "about": "Turn the Jobs order of the selection on or off.",
+     "default": "Not set",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Toggle Ranged",
+     "about": "Turn the Ranged order of the selection on or off.",
+     "default": "Num 3",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Toggle Sneak",
+     "about": "Turn sneaking of the selection on or off.",
+     "default": "Num 4",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Toggle Taunt",
+     "about": "Turn the Taunt order of the selection on or off.",
+     "default": "Num 5",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Cycle Run Speed",
+     "about": "Step the selection's movement speed: walk, jog, run, group.",
+     "default": "Num 6",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Medic",
+     "about": "The selection looks for someone to treat (Shift: add the medic job).",
+     "default": "Num 7 / H",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Rescue",
+     "about": "The selection looks for someone to rescue (Shift: add the rescue job).",
+     "default": "Num 8 / J",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Prospect",
+     "about": "Prospect the ground with the selected character nearest the camera.",
+     "default": "Not set",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Rest",
+     "about": "The selection sits down to rest.",
+     "default": "L",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Put Down",
+     "about": "The selected carriers put their bodies down.",
+     "default": "K",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Toggle Photo Mode",
+     "about": "Photo mode: the simulation pauses, the interface hides, and a free camera with a lens, roll, exposure, time of day and composition guides takes pictures.",
+     "default": "P",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Rotate Item",
+     "about": "Turns the inventory item on the mouse, or the one under the pointer, a quarter (needs Item rotation on the Advanced page).",
+     "default": "Mouse Middle",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Edit Hud",
+     "about": "Choose the control for edit hud.",
+     "default": "Not set",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Open Chat",
+     "about": "On a server: start typing a chat message (Enter sends it, Tab changes the channel, Esc cancels).",
+     "default": "Enter",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Toggle Players",
+     "about": "On a server: open or close the players window.",
+     "default": "O",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Attack Move",
+     "about": "Hold and right click the ground: the selected characters walk there and attack the nearest enemy to that spot.",
+     "default": "X",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Push To Talk",
+     "about": "On a server: hold to talk on proximity voice chat (Push to talk mode).",
+     "default": "V",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Toggle Voice Mute",
+     "about": "On a server: mute or unmute your microphone for proximity voice chat.",
+     "default": "Not set",
+     "vulkanOnly": false
+    }
+   ]
+  },
+  {
+   "menu": "Advanced",
+   "name": "Advanced",
+   "rows": [
+    {
+     "name": "Big head mode",
+     "about": "classic arcade big-head mode: enlarges every character's head (humans, custom races and animals), along with jaws, hair, beards, helmets and head-attached gear, around the neck-head joint (drawing only; off by default)",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Bobblehead wobble",
+     "about": "optional spring-damper wobble for Big head mode: heads bobble in response to movement, turns and combat, stepped in game time and paused cleanly with the game (drawing only; off by default)",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "under": "Big head mode",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Interior lamps",
+     "about": "Keep the lamps of building interiors lit by day too. Stealth counts their light.",
+     "default": "Meitou",
+     "choices": [
+      "Faithful",
+      "Meitou"
+     ],
+     "original": "Faithful",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Lamp warmth",
+     "about": "Draw the game's yellow-green ceiling lamps, spotlights and searchlights amber, as bright as they were.",
+     "default": "Meitou",
+     "choices": [
+      "Faithful",
+      "Meitou"
+     ],
+     "original": "Faithful",
+     "vulkanOnly": false
+    },
+    {
+     "name": "People in closed buildings",
+     "about": "Do not draw the people and items inside a building until one of your characters goes in. Faster in towns.",
+     "default": "Meitou",
+     "choices": [
+      "Faithful",
+      "Meitou"
+     ],
+     "original": "Faithful",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Attackers per target",
+     "about": "How many enemies may swing at one character at once (the game: 1, plus its race's extra slots); the others wait at reach or circle.",
+     "default": "1",
+     "range": [
+      "1",
+      "5"
+     ],
+     "original": "1",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Harpoon limit",
+     "about": "How many bolts and harpoons stay stuck in the ground and buildings, per kind of bolt; past it the one that flew longest disappears (the game: 60).",
+     "default": "60",
+     "range": [
+      "10",
+      "10000"
+     ],
+     "original": "60",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Keep group speed in combat",
+     "about": "Characters set to Group keep pace with their group when they fight back or use Attack Move. Off lets them run at their own speed.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Late dodges and blocks",
+     "about": "Balance change: a dodge or block that succeeds its roll but starts a moment late still works, instead of failing as in the game. Makes skilled fighters much harder to wear down when several enemies attack at once.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squads keep their people",
+     "about": "Roaming squads keep their characters when they leave the area around your squads, and travel on as themselves. In the game they are removed and new ones are made later.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Fights far away",
+     "about": "Hostile squads that meet far from your squads fight it out by strength; the loser is wiped out. In the game nothing happens far away.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Healing far away",
+     "about": "A squad coming back into the area around your squads has healed for the time it was away. In the game it comes back as it left.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Wild squads stay",
+     "about": "Animals, bandits and other wild squads keep their characters, wounds and places when the area around them unloads, and are there again when you come back. In the game they are removed and new ones are made.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Knocked out stay",
+     "about": "A knocked-out character left lying near your squads, such as a guard you carried off and put down, stays when his squad or town unloads far away. In the game he vanishes with them once you look away.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Towns keep their schedule",
+     "about": "Townspeople you come back to after an hour or more are where their day puts them: in bed at night, at the counter, at their posts and seats. In the game they are where they stood when you left.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Towns change far away",
+     "about": "A town far from your squads is taken over or destroyed as soon as its story calls for it, so the map and the factions show it at once. In the game it changes only when you come near.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Production far away",
+     "about": "Farms, mines, wells and generators away from your squads keep working. In the game they stop while their area is unloaded, and only farms catch up when you come back.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Decapitation",
+     "about": "A blow that destroys a character's head cuts it off, by the same rule the Dismemberment setting cuts off limbs. In the game a destroyed head only kills.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Advanced ragdolls",
+     "about": "A character knocked down or killed by a blow falls with its own momentum and is pushed away from the hit, harder the heavier the blow and most at the part that was struck, its arms and legs flung by it, and a cut-off head flies the same way. Limp bodies have joints that ease to a stop and a slight muscle tone, so they settle into natural poses. In the game a body drops where it stood, its joints stopping hard.",
+     "default": "Meitou",
+     "choices": [
+      "Faithful",
+      "Meitou"
+     ],
+     "original": "Faithful",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP",
+     "about": "How fast your characters and the rest of your faction learn: every skill and stat gain is multiplied by this (the game: 1x). 0 stops it. Click the number to type an exact value. A training dummy still stops at its level. Open it to give single skills their own multiplier.",
+     "default": "1x",
+     "range": [
+      "0x",
+      "1000x"
+     ],
+     "original": "1x",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Strength",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Dexterity",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Toughness",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Perception",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Melee attack",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Melee defence",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Dodge",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Martial arts",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Katanas",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Sabres",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Hackers",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Heavy weapons",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Blunt",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Polearms",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Crossbows",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Turrets",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Precision shooting",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Stealth",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Lockpicking",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Thievery",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Assassination",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Athletics",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Swimming",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Field medic",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Robotics",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Engineering",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Science",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Weapon smith",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Armour smith",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Bow smith",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Labouring",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Farming",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squad XP Cooking",
+     "about": "This skill's own multiplier for your faction, in place of Squad XP. At the far left (Squad XP) it follows Squad XP.",
+     "default": "Squad XP",
+     "range": [
+      "Squad XP",
+      "1000x"
+     ],
+     "original": "Squad XP",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Others' XP",
+     "about": "The same for everyone outside your faction: other factions, enemies and wild animals (the game: 1x).",
+     "default": "1x",
+     "range": [
+      "0x",
+      "1000x"
+     ],
+     "original": "1x",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Healing rate",
+     "about": "How fast every character recovers: treated wounds heal, stun wears off and lost blood comes back this many times faster (the game: 1x). Bleeding, untreated wounds and repair beds are unchanged.",
+     "default": "1x",
+     "range": [
+      "0.25x",
+      "10x"
+     ],
+     "original": "1x",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Max faction size",
+     "about": "The faction's recruitment limit: how many characters and animals your faction may hold (the game: 30). Existing members stay if you lower it. Click the number to type an exact value.",
+     "default": "30",
+     "range": [
+      "1",
+      "2048"
+     ],
+     "original": "30",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Max squad size",
+     "about": "How many members one of your squads may hold (the game: 20). Full squads put new recruits into a new squad.",
+     "default": "20",
+     "range": [
+      "1",
+      "2048"
+     ],
+     "original": "20",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Max squads",
+     "about": "How many squads your faction may create (the game: 10).",
+     "default": "10",
+     "range": [
+      "1",
+      "2048"
+     ],
+     "original": "10",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Fast speed",
+     "about": "The game speed of the second speed button (two arrows) and its key (the game: 2x).",
+     "default": "2x",
+     "range": [
+      "1.5x",
+      "4x"
+     ],
+     "original": "2x",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Fastest speed",
+     "about": "The game speed of the third speed button (three arrows) and its key (the game: 5x). High speeds need a fast processor; when it cannot keep up the game runs slower than chosen.",
+     "default": "5x",
+     "range": [
+      "5x",
+      "20x"
+     ],
+     "original": "5x",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Pause after loading",
+     "about": "A save starts paused once it has loaded, so nothing happens before you look around. In the game it runs at once.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Pause while loading",
+     "about": "Faithful, as in the game: when the camera comes to places that are not loaded yet (a jump to a squad far away), the game pauses and shows Loading... until they are. Meitou: the game runs on while they load.",
+     "default": "Meitou",
+     "choices": [
+      "Faithful",
+      "Meitou"
+     ],
+     "original": "Faithful",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Camera stays near your squads",
+     "about": "As in the game, the camera (the free camera too) cannot go farther than 2250 units from the nearest of your characters. Off, it can fly anywhere in the world.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Open bags at once",
+     "about": "A character's bag window opens with their inventory until you close it with OPEN BAG. In the game every bag stays shut after loading until OPEN BAG is pressed for it.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Split stacks",
+     "about": "A click on a stack picks up all of it, Shift+click half, Alt+click one item, and Shift+Alt+click asks how many with a slider. In the game a click picks up one item and Shift or Ctrl the whole stack.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Animals pick up items",
+     "about": "Faithful, as in the game: your pack animals pick up an item you point them at, into the bag they wear (or wear a bag they pick up). Meitou: only people pick items up, and an animal only a limb to carry in its mouth.",
+     "default": "Meitou",
+     "choices": [
+      "Faithful",
+      "Meitou"
+     ],
+     "original": "Faithful",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Animals eat severed limbs",
+     "about": "Your hungry animals eat a severed limb lying near them when there is no other food about, as they eat raw meat. In the game only bonedogs and boneyard wolves pick limbs up, and your other animals leave them where they lie.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Haulers carry full loads",
+     "about": "Faithful, as in the game: a worker takes 5 of a full farm's, mine's or machine's output to a storage per trip. Meitou: as much as the storage has room for and the worker can carry.",
+     "default": "Meitou",
+     "choices": [
+      "Faithful",
+      "Meitou"
+     ],
+     "original": "Faithful",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Workers carry what no storage takes",
+     "about": "Faithful, as in the game: a worker stops at a full farm, mine or machine when no storage takes its output. Meitou: it carries the output and keeps working until its inventory is full.",
+     "default": "Meitou",
+     "choices": [
+      "Faithful",
+      "Meitou"
+     ],
+     "original": "Faithful",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Copper drills",
+     "about": "Copper Ore Drills I, II and III, built on copper rocks as the Ore Drills are on iron, unlock with the same research and mine copper without a pickaxe. In the game copper is only mined by hand. Off, they are no longer offered; drills already built keep working.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Research town buildings",
+     "about": "Buildings and furniture of the game's own that no research unlocks, such as the swamp and Lagoon houses, the Hive Commune Hut, old storage and shop counters, cages, torches and tier V walls, unlock with the research for the player's buildings of their size or use, at prices in line with the game's own. One a mod already unlocks is left to that mod. Off, they are not offered, as in the game; ones already built stay.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Clothes keep blood stains",
+     "about": "With Blood on weapons and gear on, blood soaks into worn clothes and armour slowly, stays when the wound heals, and washes out in water and rain or fades with time. Off, the clothes show only the blood of the wound under them.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Talk across shop counters",
+     "about": "Faithful, as in the game: to talk or trade with a shopkeeper behind a counter, your character often walks round the counter to stand behind them. Meitou: shopkeepers can be reached from the customer's side of the counter.",
+     "default": "Meitou",
+     "choices": [
+      "Faithful",
+      "Meitou"
+     ],
+     "original": "Faithful",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Drop from loot",
+     "about": "An item dragged out of a knocked-out or dead character's inventory onto the ground drops there, as a take from that character: it can be seen as theft, and a body whose meat or parts are dropped is butchered. In the game it goes back to the body.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Hover outline",
+     "about": "Outline and tint the character under the cursor, in the colour of what a right click would do.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Highlight range",
+     "about": "How far from the camera's focus holding the Highlight key outlines characters, so it still helps when zoomed out. A longer range outlines more characters at once and can lower the frame rate, most in crowded towns.",
+     "default": "1000",
+     "range": [
+      "250",
+      "4000"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Building outline",
+     "about": "Outline and tint the selected building, and the building under the cursor in the colour of what a right click would do, like a character under the cursor, except while its interior is shown.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Click away deselects",
+     "about": "A left click on the ground ends the selection of the selected building and closes its panels. In the game the building stays selected.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Box select inspects",
+     "about": "A box drawn over no characters of yours but over another faction's shows that character in the panels at the bottom left, as a click on it does. In the game the box selects only your own.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Attack move",
+     "about": "Hold the Attack move key (X by default) and right click the ground: the selected characters walk there and attack the nearest enemy to that spot. The movement marker shows red. The game has no attack move.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "luckyren Mode",
+     "about": "A character that takes a fatal hit explodes, covers everything around in blood and sends bones flying everywhere. Its gear falls to the ground around the spot.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Dropped items kept",
+     "about": "How many items dropped during play (severed limbs, luckyren Mode's gear) stay on the ground; past it the oldest disappears. Items that were on the ground in the save always stay.",
+     "default": "1024",
+     "range": [
+      "16",
+      "4096"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Formation drag",
+     "about": "Hold the right mouse button on open ground with two or more characters selected and drag: they line up along the line you draw, further apart the longer you drag, and turn to face its front when they arrive. A left click before you let go cancels it. Each squad keeps that spacing while it follows its leader, also after loading. A plain right click is still a move, as in the game.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Advanced squad formations",
+     "about": "Each squad box on the Squads tab gets a Formation drop-down (line, box, circle, wedge or column) and a tick box that puts the leader alone in front, for that squad's drag and while it follows its leader, in place of the one formation the AI tab sets for all. Needs Formation drag. Off, every squad is dragged as a line.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Follow camera offset",
+     "about": "The camera following a character looks higher than the game's point 10 units above its feet, and to one side if wanted, for a view from head height or over the shoulder. The free camera and the unlocked camera are not changed. From ErasmianFolly's Camera Tweaks.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Follow camera head lock",
+     "about": "The camera's height follows the character's head as it crouches, sits or lies down. On, the height slider is not used.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "under": "Follow camera offset",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Follow camera height",
+     "about": "How far above the game's point the camera looks: 0 is the game's height, about 17 a person's head.",
+     "default": "17.0",
+     "range": [
+      "-10.0",
+      "30.0"
+     ],
+     "original": "0.0",
+     "under": "Follow camera offset",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Follow camera side",
+     "about": "Moves the point the camera looks at sideways: above 0 the character stands left of the middle (a view over the right shoulder), below 0 right of it. It shows less the farther the camera is.",
+     "default": "0.0",
+     "range": [
+      "-40.0",
+      "40.0"
+     ],
+     "original": "0.0",
+     "under": "Follow camera offset",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Loot into backpack",
+     "about": "Picked-up and looted items go into the character's backpack first, then its slots and inventory (the game: only while the bag window is open).",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Item rotation",
+     "about": "The Rotate item control (the middle mouse button by default, Controls page) turns the inventory item on the mouse a quarter, or the item under the pointer in a character's grid, so long items fit across. Worn items are never turned. In the game items cannot be turned. From ErasmianFolly's GetRotatedIdiot.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Limit building move distance",
+     "about": "Limits how far a building can be moved with the gizmo in build mode to half its size. Off, buildings can be moved freely without a distance limit.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Hide hats",
+     "about": "Leaves the hats and helmets of your characters out of the picture, so their faces and hair show; they stay worn and protect as before. Portraits only: in the interface's portraits. On: in the world too. Off: hats are drawn everywhere, as in the game.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "Portraits only",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Dye all colourable player gear",
+     "about": "Off follows the normal dye rules. Per item lets you enable dye on extra player gear with a colour map. On dyes it by default. Use the drop under the eye to override the default for everyone who sees the item.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "Per item",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Splash screens",
+     "about": "Faithful shows the game's logos at startup (Faithful UI); a key or a click skips each one. Meitou shows the menu as soon as the game has loaded.",
+     "default": "Meitou",
+     "choices": [
+      "Faithful",
+      "Meitou"
+     ],
+     "original": "Faithful",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Mod loading screens",
+     "about": "Faithful shows only the game's loading screen pictures. Meitou also shows the pictures that enabled mods add (Meitou UI).",
+     "default": "Meitou",
+     "choices": [
+      "Faithful",
+      "Meitou"
+     ],
+     "original": "Faithful",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Main menu scene transitions",
+     "about": "Sky flight to/from the main menu (Meitou main menu).",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Main menu transition speed",
+     "about": "Higher values make the camera ascend and descend faster.",
+     "default": "1.50x",
+     "range": [
+      "0.25x",
+      "4.00x"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "In-game scene transitions",
+     "about": "Sky flight for save loads/new games during play (Meitou UI).",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "In-game transition speed",
+     "about": "Higher values make the camera ascend and descend faster.",
+     "default": "1.50x",
+     "range": [
+      "0.25x",
+      "4.00x"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Character flights",
+     "about": "A double click on a squad member far from the view (or a double tap of their number) flies the camera there in an arc instead of cutting.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Keep textures at characters",
+     "about": "Keeps the meshes and textures around every squad member loaded, not only around the camera, so a flight or jump to them lands on finished detail. Costs video memory.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Keep textures at all squads",
+     "about": "Also keeps the surroundings of your other squads' members loaded, not only the squad on the squad bar. Costs more video memory.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Character flight time",
+     "about": "Seconds a character flight takes, and each hop of the squad tour (numpad /).",
+     "default": "2.0 s",
+     "range": [
+      "0.5 s",
+      "6.0 s"
+     ],
+     "vulkanOnly": false
+    }
+   ]
+  },
+  {
+   "menu": "Audio",
+   "name": "Audio",
+   "rows": [
+    {
+     "name": "Music volume",
+     "about": "Volume of the biome music and the main theme.",
+     "default": "50%",
+     "range": [
+      "0%",
+      "100%"
+     ],
+     "original": "50%",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Ambient volume",
+     "about": "Volume of the weather and the world's ambience.",
+     "default": "50%",
+     "range": [
+      "0%",
+      "100%"
+     ],
+     "original": "50%",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Footstep volume",
+     "about": "Volume of footsteps.",
+     "default": "50%",
+     "range": [
+      "0%",
+      "100%"
+     ],
+     "original": "50%",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Sfx volume",
+     "about": "Volume of combat, building and other sound effects.",
+     "default": "50%",
+     "range": [
+      "0%",
+      "100%"
+     ],
+     "original": "50%",
+     "vulkanOnly": false
+    },
+    {
+     "name": "UI volume",
+     "about": "Volume of the interface sounds.",
+     "default": "50%",
+     "range": [
+      "0%",
+      "100%"
+     ],
+     "original": "50%",
+     "vulkanOnly": false
+    },
+    {
+     "name": "VO volume",
+     "about": "Volume of the voices.",
+     "default": "50%",
+     "range": [
+      "0%",
+      "100%"
+     ],
+     "original": "50%",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Machine volume",
+     "about": "Volume of the working machines' hum and grinding: drills, wells, generators, wind generators, batteries, processors, stills, looms, benches and lamps (the game: 100%).",
+     "default": "100%",
+     "range": [
+      "0%",
+      "100%"
+     ],
+     "original": "100%",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Music frequency",
+     "about": "Average minutes of silence between pieces of biome music.",
+     "default": "5 min",
+     "range": [
+      "1 min",
+      "20 min"
+     ],
+     "original": "5 min",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Sound voices",
+     "about": "The most sounds heard at once: the loudest play, quieter ones wait silently and come back when they are loud enough. Lower it if big fights stutter; All mixes every sound.",
+     "default": "96",
+     "range": [
+      "16",
+      "All"
+     ],
+     "original": "All",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Sound range",
+     "about": "How far away sounds are heard: 1x is the original, 4x hears fights, footsteps and machines four times as far. Higher values mix more sounds at once.",
+     "default": "2x",
+     "range": [
+      "1x",
+      "4x"
+     ],
+     "original": "1x",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Hear from",
+     "about": "Camera: you hear the world where the camera is. Character: you hear it where your first selected character stands (from the camera while nobody is selected).",
+     "default": "Camera",
+     "choices": [
+      "Camera",
+      "Character"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Mute corpse flies",
+     "about": "Silences the buzzing of the flies over corpses; the flies are still shown (the game: off).",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Quiet corpse flies",
+     "about": "The flies over corpses are heard only close to them, not from across the base (the game: off).",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Corpse flies range",
+     "about": "How far the corpse flies are heard, of the game's distance: lower to hear them less, higher for more.",
+     "default": "30%",
+     "range": [
+      "10%",
+      "200%"
+     ],
+     "under": "Quiet corpse flies",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Proximity voice chat",
+     "about": "Talk to nearby players in multiplayer with 3D positional audio.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Voice mode",
+     "about": "Push to talk: transmit while the Push To Talk key is held. Voice activation: transmit automatically when you speak.",
+     "default": "Push to talk",
+     "choices": [
+      "Push to talk",
+      "Voice activation"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Voice threshold",
+     "about": "Minimum loudness needed to open the microphone in Voice activation mode.",
+     "default": "12%",
+     "range": [
+      "0%",
+      "100%"
+     ],
+     "under": "Voice mode",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Voice volume",
+     "about": "Playback volume of other players' proximity voice chat.",
+     "default": "100%",
+     "range": [
+      "0%",
+      "200%"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Microphone gain",
+     "about": "Input gain applied to your microphone before transmitting.",
+     "default": "100%",
+     "range": [
+      "0%",
+      "200%"
+     ],
+     "vulkanOnly": false
+    }
+   ]
+  },
+  {
+   "menu": "Gameplay",
+   "name": "Gameplay",
+   "rows": [
+    {
+     "name": "Squad size multiplier",
+     "about": "Size of the squads made from now on: townspeople, roaming squads and raids (the game: 1). Affects performance.",
+     "default": "1",
+     "range": [
+      "0.5",
+      "3"
+     ],
+     "original": "1",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Global population multiplier",
+     "about": "How many squads roam and live in the wild (the game: 1). Affects performance.",
+     "default": "1",
+     "range": [
+      "0.5",
+      "4"
+     ],
+     "original": "1",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Town raid events: size",
+     "about": "How many fighters a raid on your towns gathers (the game: 1).",
+     "default": "1",
+     "range": [
+      "0.25",
+      "4"
+     ],
+     "original": "1",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Town raid events: frequency",
+     "about": "How often factions start raids on your towns (the game: 1).",
+     "default": "1",
+     "range": [
+      "0.25",
+      "3"
+     ],
+     "original": "1",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Town attacks frequency",
+     "about": "How long a faction waits between attacks on your towns by squads passing by (the game: Normal). Never stops them.",
+     "default": "Normal",
+     "choices": [
+      "Bombardment",
+      "High",
+      "Normal",
+      "Fewer",
+      "Rare",
+      "Never"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Dismemberment",
+     "about": "When a destroyed limb is cut off: Rare only by a single heavy blow, Frequent also when a wound worsens (the game: Rare).",
+     "default": "Rare",
+     "choices": [
+      "Never",
+      "Rare",
+      "Frequent"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Auto save",
+     "about": "Saves the game on its own every few minutes of unpaused play, into three slots in turn (autosave0 to autosave2).",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Auto save time (minutes)",
+     "about": "Minutes of unpaused play between autosaves (the game: 10).",
+     "default": "10 min",
+     "range": [
+      "1 min",
+      "30 min"
+     ],
+     "original": "10 min",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Fast zone hopping",
+     "about": "Keeps a larger area loaded round each of your characters, so switching between distant ones skips most of the loading (the game: off; uses more memory).",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Tutorials",
+     "about": "Shows the tutorial hints as you play (the game: on).",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    }
+   ]
+  },
+  {
+   "menu": "Fixes",
+   "name": "Fixes",
+   "rows": [
+    {
+     "name": "Raids as written",
+     "about": "Raid and campaign data that builds on a base campaign counts the base's squads and follow-up campaigns once. The game counts them twice, so inherited squads come up more often and follow-up raids are about twice as likely.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Raids keep their progress",
+     "about": "A raid under way when you save goes on where it was when that save is loaded. The game starts its current stage over at every load, so its waits and time limits begin again.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Guards stop passing bodies",
+     "about": "A guard picks up a knocked-out prisoner only when a cage is free for them, and never takes one from a guard of his own faction. The game lets guards lift and grab prisoners anyway, so at a full prison they hand the same body round without end.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Guards give up lost suspects",
+     "about": "A guard who loses sight of the character he was arresting gives up and goes back to his duties. The game has him take the fight up again wherever the character is, so he can run straight to someone hiding out of sight.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Door break sound",
+     "about": "Doors and gates make their breaking sound when they are bashed or broken open. The game never picks which breaking sound to play, so it plays none.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Ambience after loading",
+     "about": "A biome whose sounds were not loaded yet starts its day or night ambience by the time of day. The game plays the opposite one (night sounds by day) until the next biome or day change.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Wind stops",
+     "about": "The wind's sound ends when the wind dies down. The game asks for a stop sound that does not exist, so once the wind has blown it never goes quiet.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Load button",
+     "about": "The load window's Load button works only once a save that can be read is selected. The game keeps it live: with nothing selected a click does nothing, and an unreadable save fails to load.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Turret gunners turn",
+     "about": "A turret's gunner turns with the gun, facing where it aims. In the game the gunner keeps facing the turret, so once the gun swings toward a target the gunner looks off to the side.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Weak punch reach",
+     "about": "Fighters with martial arts of 20 or less throw their weak punch from a normal punching distance. The game's data gives it a negative reach, so they throw it only when nearly touching their target.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Kick with an arm out",
+     "about": "Unarmed fighters whose only attacks need an arm that is out, such as a weak puncher with a broken left arm, kick instead. The game finds no attack for them, so they stand facing their enemy and never strike.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Shots into buildings",
+     "about": "Turrets and crossbowmen do not shoot at someone inside another building that they cannot see; a crossbowman walks closer instead. In the game many buildings' walls only stop shots near the floor, so turrets outside keep hitting people indoors through the walls.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Gates stop shots",
+     "about": "A closed gate stops crossbow bolts and turret harpoons, so crossbowmen and turrets do not shoot through it; a crossbowman walks closer instead. In the game shots pass through closed gates.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Swamp turtle attacks",
+     "about": "A swamp turtle butts and bites when it fights. In the game it fights with a sword or club drawn for it, whose moves its body cannot play, so its blows land without any motion.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Turret fire is a crime",
+     "about": "Shooting a turret at someone who is not an enemy and not fighting is an assault, as attacking them in person is, and guards who see it put a bounty on you. In the game turret fire is never a crime: the victim's faction only likes you less.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Bench facing",
+     "about": "A character on a bench with the table behind it sits facing away from the table. The game mirrors the bench's look point through the middle of the world map, so the sitter faces an unrelated direction.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Beds used as seats",
+     "about": "A character sleeping on furniture that works as a seat, such as Bed (job), lies along the mattress as in a real bed. The game seats it on the furniture's middle, so it lies across the foot of the bed.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Sleepers lie along mod beds",
+     "about": "A character sleeping in a bed that a mod copied from the base Bed, such as Town Furniture Variety's, lies along the mattress as in the base bed. The game lies it at the copy's middle, because the copy lost the base bed's sleeping spots, so it lies across the foot of the bed.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Carried squad mates are put down",
+     "about": "Someone carrying a member of their own squad puts them down once they have come round and can walk. In the game most squads never do, so a raid whose leader woke up on a shoulder waits outside your base without ever attacking.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Kidnappers are fought",
+     "about": "Your characters fight raiders or slavers carrying one of your knocked-out characters away, once they see them. In the game nobody reacts, so a raider can walk into your base and carry off a wounded character in front of everyone.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Followers fight back",
+     "about": "A character told to follow someone stops following and fights back when it is attacked itself. In the game it keeps following and takes the hits until the one it follows is attacked.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Prisoners hold still",
+     "about": "A wounded prisoner on a pole or in a cage keeps the pole's or cage's pose. In the game it clutches its wounds there instead.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Caged animals idle",
+     "about": "An animal in a cage or on a pole breathes, looks around and lies down when knocked out. In the game it stands frozen there, since the cage's poses are for people only.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Walls inside buildings",
+     "about": "Seen into a building your characters are in, parts of other buildings that run through it are left out, such as the Hub's town wall in the Shinobi Thieves tower. The game's world places them there and draws them inside the room.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Rain in open buildings",
+     "about": "Seen into a building with its roof hidden, no rain or ash falls over the open room. The game leaves out only what falls inside it, so with the camera pulled back the rain in front still streaks across the room.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Ground in buried ruins",
+     "about": "The ash filling a half-buried Ash Dome ruin stays drawn while your characters are in it, and they are ordered onto it. The game hides the ground inside the ruin, showing buried floors nobody can reach under characters that seem to walk on air.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Bags in the inventory",
+     "about": "Guards searching for smuggled or stolen goods and bandits after food or loot also look inside bags carried in the inventory, and guards confiscating stolen goods inside the worn backpack. The game misses those bags, so goods hidden in them are never found.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Pick-up thefts from the owner",
+     "about": "Taking someone else's item from the floor of a building is a theft from the item's owner. The game counts it as stolen from whoever owns the building you stand in, even when the item belongs to someone else.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Builders name missing materials",
+     "about": "A builder told to build something it has no materials for says which materials are missing, such as Iron Plates. The game always says it has no building materials, even when it carries Building Materials and the site wants something else.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Builders fetch all they need",
+     "about": "A builder fetching materials from a storage takes all the building still needs of them that it has room for, and hands them over in one go. The game takes two at a time, so a builder walks back and forth to the storage for every two Iron Plates or crops.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Builders keep what they fetch",
+     "about": "A builder keeps the materials it fetched while it helps build, even when someone else brought the last ones, and a hauling job puts them away once the building is done. A builder with no room for a material first takes resources to storage when Ditch items is on. Without this, a hauling job above the building job puts the materials back as soon as the builder carries them, over and over, and a builder with a full inventory does its other jobs until something makes room.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Builders finish free upgrades",
+     "about": "Builders finish an upgrade that needs no more materials than the building already has, such as Hybrid Stone Mine II. In the game such an upgrade waits for materials that never come, so it stays unfinished.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Freed slaves stay free",
+     "about": "A slave you set free from a cage stops obeying its owner and is marked an escaped slave, so it can run off. In the game it still obeys, and a farm slave walks straight back into its cage, which locks behind it.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Sleepers stay in bed",
+     "about": "Someone who went to bed sleeps through the night, also after you load a game, unless danger wakes them. In the game a town leader with a throne gets up in the middle of the night to sit on it, and right away after a load.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Repair beds for skeletons",
+     "about": "Rescuers take skeletons to a free repair bed if possible. Otherwise they use a regular bed.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Reorder research freely",
+     "about": "You can drag research in the queue to a new place even when something queued needs research you have not queued. Research still cannot move ahead of queued research it needs. In the game such a queue cannot be reordered at all.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Animal bodyguards keep following",
+     "about": "An animal you set to bodyguard someone keeps following them when you turn its jobs off, as people do. In the game it stops following until its jobs are turned back on.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Animals get out of bed to fight",
+     "about": "An animal lying in a bed gets out and fights back when it is attacked or an enemy is near, as people do. In the game an animal put in a bed never gets out on its own, so it can be beaten without fighting back.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Squads relax with their leader",
+     "about": "When a squad's leader sits down for a drink in a bar, the rest of the squad takes seats there too. In the game they stand around the seated leader until it gets up.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Talk past ambient speech",
+     "about": "You can talk to someone even while a bystander is speaking a line at them. In the game, clicking Talk does nothing until the speaker finishes talking.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Freed prisoners always thank you",
+     "about": "A prisoner you free right after talking to them thanks you, and joins you if they offer to. In the game they stay silent while their last line is still showing, and stand where they were freed.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Steady slave hunger",
+     "about": "Characters kept fed by the game, such as slaves at 100 hunger and prisoners at 200, stay at that level instead of dipping just below it and bouncing back every tick. In the game a slave's status flickers between Starving and Hungry or Wounded.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Shop restock clears all containers",
+     "about": "When a shop restocks, every stock container in the shop is cleared of non-unique items, including weapon cabinets and other containers the shop's own stock lists never fill. In the game those containers are skipped, so items you sold into them stay forever.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Slavers pay for slaves",
+     "about": "A slaver can pay for every character you offer in the Selling Slaves window. In the game the window checks the slaver's own money, and most slavers carry none, so nobody can be sold.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Failed stealth KO provokes retaliation",
+     "about": "An awake, non-friendly NPC you fail to knock out with assassination treats you as a threat and fights back or flees. In the game, neutral NPCs that do not report crimes ignore missed attempts until their speech triggers hostility.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Hive Queens can eat",
+     "about": "Robot races with a hunger rate, such as the Hive Queen, eat food and fetch it from storage. When off, robot races never eat, so a captured or recruited Hive Queen starves.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Guards spare their own",
+     "about": "Slavers and other cage guards leave their own faction's people in their cages alone instead of making them slaves. In the game they enslave them too. Arrests that end in slavery are not affected.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Head turns back",
+     "about": "A character that turned its head toward what it was talking to or watching looks ahead again once it stops looking. In the game the head stays turned until the next thing it looks at.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Armour clipping",
+     "about": "Fits male-only armour meshes worn by female characters clear of the body and tucks bulky leg armour under long coats when no overlap mesh is supplied. Applies to newly loaded or re-equipped characters.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Information panel stays open",
+     "about": "The character information panel at the bottom left stays extended or collapsed as you last left it, also after restarting the game. The game starts it collapsed every time.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Building window above the information panel",
+     "about": "A building's window opens above the information panel while the panel is extended, and moves with it, so it does not cover the building's buttons such as Upgrade. The game always places it above the collapsed panel.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "One storage window at a time",
+     "about": "Selecting a building while a storage or container is open beside a character's inventory closes them and shows the selected building's window alone. The game opens the selected building's window as well, so two storage windows show at once.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Lockpick chance on the pointer",
+     "about": "Pointing at a lock too hard to pick shows 0%, as its Pick Lock menu entry does, since the character cannot pick it. The game shows the chance before that limit there, such as 3% for a lock the menu gives 0%.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Dying only while bleeding",
+     "about": "A knocked-out character who has lost a limb and whose blood is below zero shows Dying only while still bleeding. Once the bleeding has stopped the blood comes back on its own, so the header shows the knockout time instead. The game shows Dying until the blood is back above zero.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Floating text only nearby",
+     "about": "Text that floats up over characters and things, such as a harvest's Failed, a lock pick's result or a price paid, shows only near the camera, as damage numbers do. The game shows it at any distance, even over a base across the map.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Holes and needles in the ground",
+     "about": "Small pits in the ground are filled and thin needles of ground standing above flat land are lowered, such as the pit near the Dead Workshop and some needles in the Crater. Off, the ground is exactly as the game's map file has it.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    }
+   ]
+  }
+ ]
+}
