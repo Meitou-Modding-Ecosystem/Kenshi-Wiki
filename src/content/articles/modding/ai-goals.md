@@ -9,6 +9,8 @@ layout: modding
 
 This page explains how the goals in [Forgotten Construction Set's](/forgotten-construction-set) AI system work, along with lists of relevant information, if available.
 
+Playing with Meitou? See [AI goals in MeitouClient](/meitouclient/ai-goals) for what it changes, and for every goal of the base game.
+
 ## AI Goals
 
 **AI Goals are the specific actions a character can take.**
@@ -416,6 +418,6 @@ Tip: You can quickly cycle through enums by typing the first letter of the enum 
 
 ## AI Goals and their Weights
 
-The larger the third value, the higher the importance of the task/goal. The smallest importance is 1.
+The third value is the goal's weight in percent: 100 is the normal weight, 50 is half and 200 is double. Between goals of the same classification, a larger weight makes a goal more likely to be picked.
 
-Zero has been reserved to short lasting important tasks/goals, such as medical aid. It is an urgent override, so only assign a weight of 0 if the goal has a natural end. For example, do not assign patrol tasks a weight of 0, if you do the NPC or NPCs will never move on to the next task.
+A weight of 0 counts as 100. It is not an urgent override. To put a goal above the others, set its classification to Urgent.

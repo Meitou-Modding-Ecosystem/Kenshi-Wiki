@@ -21,6 +21,8 @@ MeitouClient distributes no original game assets: a legally installed copy of Ke
 
 ## In this section
 
+- **[Settings](/meitouclient/settings):** Every setting, what it does, its default, what it can be set to and how the original game has it.
+- **[AI goals](/meitouclient/ai-goals):** How characters choose what to do, what MeitouClient changes in their behaviour, and every goal of the base game.
 - **[Multiplayer and Clans](/meitouclient/multiplayer):** How experimental Co-op and Clans multiplayer works, including faction roles, squad delegation, coalitions, N-to-N wars, Mutual War, PvP zones, boss loot claims, player shops and rentals, proximity voice chat, and dedicated servers.
 - **[Obsolete Workshop mods](/meitouclient/obsolete-mods):** A table of Steam Workshop and RE_Kenshi mods replaced by MeitouClient's built-in settings, optional fixes, and engine features.
 - **[Meitou community mods](/modding/meitou):** Browse community C# code mods built for MeitouClient, or read the [code mod hooks guide](/modding/meitou/code-mod-hooks), [porting RE_Kenshi mods](/modding/meitou/porting-re-kenshi-mods), and [Make a saddle pack](/modding/meitou/make-a-saddle-pack).

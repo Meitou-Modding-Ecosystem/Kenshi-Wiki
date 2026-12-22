@@ -5,6 +5,10 @@ import Frame from '../layouts/Frame.astro';
 import {readWiki} from '../lib/wiki';
 import ports from '../data/meitou-ports.json';
 import {portsHtml} from '../lib/meitou-ports.mjs';
+import settings from '../data/meitou-settings.json';
+import {linkHeadings,settingsHtml} from '../lib/meitou-settings.mjs';
+import goals from '../data/ai-goals.json';
+import {changesHtml,goalsHtml} from '../lib/meitou-ai-goals.mjs';
 import {prepareArticle} from '../lib/article.mjs';
 import {proseUtilities,utilitySource} from '../lib/utility-routes.mjs';
 import {correctionLink} from '../lib/page-source.mjs';
@@ -16,25 +20,30 @@ const {href}=await readWiki();
 const prepared=prepareArticle(entry.rendered.html,{...entry.data,layout:'reference',headingIds:{},bookmarks:{}},href);
 const $body=load(prepared.body,{},false);
 for(const slot of $body('[data-meitou-ports]').toArray())$body(slot).replaceWith(portsHtml(ports));
+for(const slot of $body('[data-meitou-settings]').toArray())$body(slot).replaceWith(settingsHtml(settings,$body(slot).attr('data-meitou-settings')));
+for(const slot of $body('[data-meitou-ai]').toArray()){const name=$body(slot).attr('data-meitou-ai');$body(slot).replaceWith(name==='goals'?goalsHtml(goals):changesHtml(settings,name));}
 for(const table of $body('table').toArray()){
  const el=$body(table);
  if(el.parent('.table-scroll').length)continue;
  const label=el.find('caption').first().text() || el.prevAll('h2,h3,h4,h5,h6').first().text() || entry.data.title;
  el.wrap($body('<div class="table-scroll" role="region" tabindex="0"></div>').attr('aria-label',label+' table'));
 }
+if(definition.id==='meitouclient-settings')linkHeadings($body);
 const {intro,outline}=prepared;
 const body=$body.root().html();
 outline.push({id:'source-history',label:'Sources and history',children:[]});
 const original=definition.provenance==='original';
-const meitouSection=definition.renderer==='meitouclient';
-const meitouLinks=[['/meitou','Start here'],['/meitouclient','Overview'],['/meitouclient/multiplayer','Multiplayer and Clans'],['/meitouclient/obsolete-mods','Obsolete Workshop mods'],['/modding/meitou','Community mods']];
+// Pages written for this wiki since it moved: the Meitou section and the data viewer.
+const meitouSection=['meitouclient','fcs'].includes(definition.renderer);
+const meitouLinks=[['/meitou','Start here'],['/meitouclient','Overview'],['/meitouclient/settings','Settings'],['/meitouclient/ai-goals','AI goals'],['/meitouclient/multiplayer','Multiplayer and Clans'],['/meitouclient/obsolete-mods','Obsolete Workshop mods'],['/modding/meitou','Community mods']];
 const source=utilitySource(definition,entry.filePath,import.meta.env.WIKI_EDIT_BRANCH?.trim() || 'main');
 ---
 <Frame kind="article" publicPath={definition.path} title={entry.data.title} description={entry.data.description} {href} {outline} editableFile={entry.filePath} history={source.history}>
  <article class="utility-article" data-utility-id={definition.id}>
   <h1 id="firstHeading" tabindex="-1">{entry.data.title}</h1>
-  {meitouSection && <nav class="utility-subnav" aria-label="MeitouClient section">{meitouLinks.map(([path,label])=><a href={href(path)} aria-current={definition.path===path?'page':undefined}>{label}</a>)}</nav>}
+  {definition.renderer==='meitouclient' && <nav class="utility-subnav" aria-label="MeitouClient section">{meitouLinks.map(([path,label])=><a href={href(path)} aria-current={definition.path===path?'page':undefined}>{label}</a>)}</nav>}
   <div class="utility-lead" set:html={intro}/>
+  <slot name="before-prose"/>
   <div class="utility-prose" set:html={body}/>
   <slot/>
   <section class="import-history" data-pagefind-ignore>
