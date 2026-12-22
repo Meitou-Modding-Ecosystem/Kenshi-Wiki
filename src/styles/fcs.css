@@ -1,0 +1,55 @@
+.fcs {margin:18px 0 30px}
+.utility-lead:has(+ .fcs[data-open]) {display:none}
+.fcs-search:not([hidden]) {display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 6px}
+.fcs-search label {font-weight:600}
+.fcs-search input,.fcs-search select {font:inherit;min-height:38px;padding:4px 8px;border:1px solid var(--strong);border-radius:2px;background:var(--cell);color:var(--text);min-width:0}
+.fcs-search input {flex:0 1 24rem}
+.fcs-search select {max-width:100%}
+.fcs-search select:focus-visible {outline:2px solid var(--focus);outline-offset:-2px}
+.utility-article .fcs-status {margin:6px 0;color:var(--quiet);font-size:15px}
+.fcs-status:empty {display:none}
+.fcs h2 {margin:20px 0 12px;overflow-wrap:anywhere}
+.fcs h2:focus {outline:0}
+.fcs-crumbs {margin-top:14px;font-size:15px}
+.fcs-crumbs + h2 {margin-top:4px}
+.fcs ul {list-style:none;margin:0;padding:0}
+.fcs-tiles {display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:10px}
+.fcs-tiles + .fcs-tiles {margin-top:10px}
+.fcs-tile {display:grid;align-content:start;height:100%;padding:6px 8px 8px;border:1px solid var(--edge);border-radius:2px;background:var(--cell);text-decoration:none;line-height:1.3}
+.fcs-tile:hover,.fcs a.fcs-row:hover {background:var(--hover)}
+.fcs-tile:hover .fcs-name,.fcs a.fcs-row:hover .fcs-name {text-decoration:underline}
+.fcs-tile .fcs-thumb {height:118px;margin-bottom:6px}
+.fcs-thumb {display:grid;place-items:center;min-width:0;min-height:0}
+.fcs-thumb img {display:block;max-width:100%;max-height:100%;min-height:0;object-fit:contain}
+.fcs-tile .fcs-thumb img {max-height:118px}
+.fcs-name {font-weight:600;font-size:15px;overflow-wrap:anywhere}
+.fcs-note {color:var(--quiet);font-size:13px;font-weight:400;overflow-wrap:anywhere}
+.fcs-more {margin-top:10px;min-height:38px;padding:4px 14px;border:1px solid var(--edge);border-radius:2px;background:var(--cell);color:var(--link);font-weight:600}
+.fcs-more:hover {background:var(--hover)}
+.utility-article .fcs-facts,.utility-article .fcs-article {margin:6px 0;font-size:15px}
+.fcs-section {margin-top:22px}
+.fcs-section h3 {margin:0 0 8px}
+.fcs-pictures {display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
+.fcs-pictures figure {margin:0;height:100%;border:1px solid var(--edge);background:var(--cell);display:grid;grid-template-rows:1fr auto}
+.fcs-pictures figure>a:first-child,.fcs-pictures figure>img {display:grid;place-items:center;padding:8px;height:190px;box-sizing:border-box;margin:auto}
+.fcs-pictures img {max-width:100%;max-height:174px;object-fit:contain}
+.fcs-pictures li:first-child:not(:only-child),.fcs-pictures li:only-child {grid-column:span 2;grid-row:span 2}
+.fcs-pictures li:first-child figure>a:first-child,.fcs-pictures li:only-child figure>img {height:408px}
+.fcs-pictures li:first-child img {max-height:392px}
+.fcs-pictures li:only-child {max-width:480px}
+.fcs-pictures figcaption {padding:5px 8px;border-top:1px solid var(--soft);font-size:13px;color:var(--quiet);overflow-wrap:anywhere}
+.utility-article .fcs-values {max-width:60rem;min-width:0;table-layout:fixed}
+.fcs-values th {width:38%;overflow-wrap:anywhere}
+.fcs-values td {overflow-wrap:anywhere;white-space:pre-line}
+.fcs-empty {color:var(--quiet);font-style:italic}
+.fcs-swatch {display:inline-block;width:1em;height:1em;margin-right:6px;border:1px solid var(--strong);vertical-align:-.12em}
+.fcs-links {margin-top:8px;border:1px solid var(--edge);border-radius:2px}
+.fcs-links summary {padding:6px 10px;background:var(--chrome);font-weight:600}
+.fcs-links>div {padding:8px}
+.fcs-links p {margin:2px 0 8px}
+.fcs-rows {display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:4px 10px}
+.fcs-row {display:grid;grid-template-columns:44px minmax(0,1fr);grid-template-rows:auto auto;align-content:center;column-gap:8px;min-height:48px;padding:2px 4px;text-decoration:none;line-height:1.25}
+.fcs-row .fcs-thumb {grid-row:1/3;width:44px;height:44px;align-self:center}
+.fcs-row .fcs-thumb img {max-height:44px}
+.fcs-row .fcs-name:nth-last-child(2) {align-self:end}
+@media(max-width:560px){.fcs-search input{flex:1 1 100%}.fcs-tiles{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}.fcs-pictures{grid-template-columns:repeat(2,minmax(0,1fr))}.fcs-pictures li:first-child figure>a:first-child,.fcs-pictures li:only-child figure>img{height:320px}.fcs-pictures li:first-child img{max-height:304px}.fcs-values th{width:42%}}

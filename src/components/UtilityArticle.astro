@@ -26,14 +26,15 @@ const {intro,outline}=prepared;
 const body=$body.root().html();
 outline.push({id:'source-history',label:'Sources and history',children:[]});
 const original=definition.provenance==='original';
-const meitouSection=definition.renderer==='meitouclient';
+// Pages written for this wiki since it moved: the Meitou section and the data viewer.
+const meitouSection=['meitouclient','fcs'].includes(definition.renderer);
 const meitouLinks=[['/meitou','Start here'],['/meitouclient','Overview'],['/meitouclient/multiplayer','Multiplayer and Clans'],['/meitouclient/obsolete-mods','Obsolete Workshop mods'],['/modding/meitou','Community mods']];
 const source=utilitySource(definition,entry.filePath,import.meta.env.WIKI_EDIT_BRANCH?.trim() || 'main');
 ---
 <Frame kind="article" publicPath={definition.path} title={entry.data.title} description={entry.data.description} {href} {outline} editableFile={entry.filePath} history={source.history}>
  <article class="utility-article" data-utility-id={definition.id}>
   <h1 id="firstHeading" tabindex="-1">{entry.data.title}</h1>
-  {meitouSection && <nav class="utility-subnav" aria-label="MeitouClient section">{meitouLinks.map(([path,label])=><a href={href(path)} aria-current={definition.path===path?'page':undefined}>{label}</a>)}</nav>}
+  {definition.renderer==='meitouclient' && <nav class="utility-subnav" aria-label="MeitouClient section">{meitouLinks.map(([path,label])=><a href={href(path)} aria-current={definition.path===path?'page':undefined}>{label}</a>)}</nav>}
   <div class="utility-lead" set:html={intro}/>
   <div class="utility-prose" set:html={body}/>
   <slot/>

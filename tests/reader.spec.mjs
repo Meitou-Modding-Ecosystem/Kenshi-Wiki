@@ -36,7 +36,7 @@ for (const font of ['loaded','blocked']) test('all destinations fit or move exac
   await page.goto('/catun');
   for(const width of [1920,1440,390,820,1920]){
     await page.setViewportSize({width,height:900});await settled(page);
-    expect(await page.locator('#site-band a').evaluateAll(xs=>xs.map(a=>a.href))).toEqual(ribbon.map(l=>l.href));
+    expect(await page.locator('#site-band a').evaluateAll(xs=>xs.map(a=>a.href))).toEqual(ribbon.map(l=>new URL(l.href,page.url()).href));
     if(width===1920)await expect(page.locator('#site-links a')).toHaveCount(ribbon.length);
     const overflow=page.locator('#more-links a'), inline=page.locator('#site-links a');
     if(await overflow.count())await page.locator('#site-more > summary').click();

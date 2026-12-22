@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Exports the FCS viewer's data and pictures (docs/fcs-viewer.md). Build with -p:MeitouEngine=<MeitouClient checkout>. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <!-- The name MeitouClient opens its internal renderer to (its AssemblyInfo.cs). -->
+    <AssemblyName>meitou-tools</AssemblyName>
+    <RootNamespace>KenshiWiki.FcsExport</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <ServerGarbageCollection>false</ServerGarbageCollection>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="$(MeitouEngine)/src/Meitou.Game/Meitou.Game.csproj" />
+  </ItemGroup>
+
+</Project>

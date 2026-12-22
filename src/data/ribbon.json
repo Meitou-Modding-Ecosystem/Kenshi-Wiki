@@ -15,7 +15,7 @@
   },
   {
     "label": "WebFCS",
-    "href": "https://web-fcs.kenshi.wiki/",
+    "href": "/fcs-viewer",
     "icon": "webfcs.svg",
     "groupStart": false,
     "iconOnly": false
