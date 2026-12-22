@@ -5,6 +5,8 @@ import Frame from '../layouts/Frame.astro';
 import {readWiki} from '../lib/wiki';
 import ports from '../data/meitou-ports.json';
 import {portsHtml} from '../lib/meitou-ports.mjs';
+import settings from '../data/meitou-settings.json';
+import {settingsHtml} from '../lib/meitou-settings.mjs';
 import {prepareArticle} from '../lib/article.mjs';
 import {proseUtilities,utilitySource} from '../lib/utility-routes.mjs';
 import {correctionLink} from '../lib/page-source.mjs';
@@ -16,6 +18,7 @@ const {href}=await readWiki();
 const prepared=prepareArticle(entry.rendered.html,{...entry.data,layout:'reference',headingIds:{},bookmarks:{}},href);
 const $body=load(prepared.body,{},false);
 for(const slot of $body('[data-meitou-ports]').toArray())$body(slot).replaceWith(portsHtml(ports));
+for(const slot of $body('[data-meitou-settings]').toArray())$body(slot).replaceWith(settingsHtml(settings,$body(slot).attr('data-meitou-settings')));
 for(const table of $body('table').toArray()){
  const el=$body(table);
  if(el.parent('.table-scroll').length)continue;
@@ -28,7 +31,7 @@ outline.push({id:'source-history',label:'Sources and history',children:[]});
 const original=definition.provenance==='original';
 // Pages written for this wiki since it moved: the Meitou section and the data viewer.
 const meitouSection=['meitouclient','fcs'].includes(definition.renderer);
-const meitouLinks=[['/meitou','Start here'],['/meitouclient','Overview'],['/meitouclient/multiplayer','Multiplayer and Clans'],['/meitouclient/obsolete-mods','Obsolete Workshop mods'],['/modding/meitou','Community mods']];
+const meitouLinks=[['/meitou','Start here'],['/meitouclient','Overview'],['/meitouclient/settings','Settings'],['/meitouclient/multiplayer','Multiplayer and Clans'],['/meitouclient/obsolete-mods','Obsolete Workshop mods'],['/modding/meitou','Community mods']];
 const source=utilitySource(definition,entry.filePath,import.meta.env.WIKI_EDIT_BRANCH?.trim() || 'main');
 ---
 <Frame kind="article" publicPath={definition.path} title={entry.data.title} description={entry.data.description} {href} {outline} editableFile={entry.filePath} history={source.history}>

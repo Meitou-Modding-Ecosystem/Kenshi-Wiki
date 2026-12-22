@@ -1,0 +1,7 @@
+---
+import UtilityArticle from '../../components/UtilityArticle.astro';
+---
+<UtilityArticle pageId="meitouclient-settings">
+  <form slot="before-prose" class="ports-filter settings-filter" role="search" hidden><label for="settings-search">Find a setting</label><input type="search" id="settings-search" autocomplete="off"/><output for="settings-search"></output></form>
+  <script>import '../../scripts/meitou-settings.js';</script>
+</UtilityArticle>

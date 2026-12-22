@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Exports the settings tables of the Meitou settings page (docs/meitou-settings.md). Build with -p:MeitouEngine=<MeitouClient checkout>. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <!-- The name MeitouClient opens its internal settings menu to (its AssemblyInfo.cs). -->
+    <AssemblyName>meitou-tools</AssemblyName>
+    <RootNamespace>KenshiWiki.SettingsExport</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <ServerGarbageCollection>false</ServerGarbageCollection>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="$(MeitouEngine)/src/Meitou.Game/Meitou.Game.csproj" />
+  </ItemGroup>
+
+</Project>
