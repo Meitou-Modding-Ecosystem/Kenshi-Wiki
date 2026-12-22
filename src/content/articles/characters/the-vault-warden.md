@@ -30,7 +30,7 @@ factGroups:
         - ", "
         - - Hive Prince
           - /hive-prince
-        - ","
+        - ", "
       - - Gender
         - 11% female chance
   - heading: Items

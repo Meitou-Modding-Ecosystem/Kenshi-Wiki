@@ -50,7 +50,7 @@ factGroups:
         - " 4%, "
         - - Eagle's Cross
           - /eagles-cross
-        - " 5%,"
+        - " 5%, "
         - - Ranger
           - /ranger
         - " 7%"

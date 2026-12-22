@@ -50,7 +50,7 @@ Try to make your collision as cube-like as possible. Use the cube primitive, do 
 
 To make a collision with an walk-through opening, use collision shape 'mesh'. Windows do not need to be walk-through.
 
-For floors you need **a cube that is flat**, collision shape **box, or a plane** with collision shape **mesh**. You need to position it on top of the floor mesh, so it almost touches the floor surface. The origo of the floor **collision** being slightly on the floor surface. If the origo resides any lower, the character sinks into the floor. Many use the plane shape for this reason as a collision. If you try the plane and it does not work, it may be because of you using the vanilla import/export plugin[. Use IO\_Continued](https://codeberg.org/Kindrad/Kenshi_IO_Continued) instead.
+For floors you need **a cube that is flat**, collision shape **box, or a plane** with collision shape **mesh**. You need to position it on top of the floor mesh, so it almost touches the floor surface. The origo of the floor **collision** being slightly on the floor surface. If the origo resides any lower, the character sinks into the floor. Many use the plane shape for this reason as a collision. If you try the plane and it does not work, it may be because of you using the vanilla import/export plugin. Use [IO\_Continued](https://codeberg.org/Kindrad/Kenshi_IO_Continued) instead.
 
 DO NOTE: the floor **mesh**'s origo needs to be in the foundation level, at the XYZ crosshair. If not, the alignment and placing of the mesh will be in the wrong place.
 

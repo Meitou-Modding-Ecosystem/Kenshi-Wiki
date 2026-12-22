@@ -58,7 +58,7 @@ factGroups:
         - ", "
         - - Splint Kit
           - /splint-kit
-        - ","
+        - ", "
   - heading: Technical Info
     rows:
       - - String ID

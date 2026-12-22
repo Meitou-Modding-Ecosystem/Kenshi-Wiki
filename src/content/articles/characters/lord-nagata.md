@@ -47,7 +47,7 @@ factGroups:
         - ", "
         - - Cooked Vegetables
           - /cooked-vegetables
-        - ","
+        - ", "
         - - Luxury Goods
           - /luxury-goods
 ---

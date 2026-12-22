@@ -41,7 +41,7 @@ factGroups:
       - - Legwear
         - - Drifter's Leather Pants
           - /drifters-leather-pants
-        - ","
+        - ", "
       - - Footwear
         - - Drifter's Boots
           - /drifters-boots
