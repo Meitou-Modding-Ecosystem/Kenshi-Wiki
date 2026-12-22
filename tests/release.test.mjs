@@ -21,7 +21,7 @@ test('PR checks report each phase without push runs or deployment credentials',(
  assert.equal(workflow.name,'PR checks');assert.equal(workflow.on.push,undefined);
  assert.deepEqual(workflow.on.pull_request.branches,['main','beta']);
  assert.equal(workflow.on.pull_request.paths,undefined);assert.equal(workflow.on.pull_request['paths-ignore'],undefined);
- const job=workflow.jobs.checks;assert.equal(job.name,'PR checks');assert.equal(job['runs-on'],'ubuntu-24.04');
+ const job=workflow.jobs.checks;assert.equal(job.name,'Development readiness');assert.equal(job['runs-on'],'ubuntu-24.04');
  const steps=job.steps;
  for(const phase of ['build','catalog','browser','package','editing','summary'])assert.ok(steps.some(s=>s.run==='npm run ci:check -- --phase '+phase),phase);
  assert.equal(steps.find(s=>s.name==='Summarize results').if,'always()');
