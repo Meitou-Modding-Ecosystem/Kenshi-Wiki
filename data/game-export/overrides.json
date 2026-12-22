@@ -1,5 +1,5 @@
 {
-  "source": "generated from your game data by Meitou v0.44.0 (d8c29f970)",
+  "source": "generated from your game data by Meitou untagged (4fea6d2)",
   "dataDir": "clean install (base game + official DLC files only)",
   "loadOrder": "gamedata.base, Newwworld.mod, Dialogue.mod, rebirth.mod",
   "modded": false,
@@ -15,7 +15,7 @@
     "lore and book contents (never read)",
     "character and squad flavour text (never read)"
   ],
-  "generated": "2026-12-22T07:36:24Z",
+  "generated": "2026-12-22T07:45:44Z",
   "entries": [
     {
       "id": "southern-hive-overrides",
