@@ -38,3 +38,8 @@ node scripts/fcs-export/build-data.mjs <out>/records.jsonl <out>/objects <out>/c
 
 `objects` and `characters` skip pictures that exist, so an interrupted run goes on where it stopped; `2/4` after the folder draws the third of four
 parts. Load only the base game: the exporter ignores enabled mods, and `icons` needs an empty mod list.
+
+## Outpost events
+
+The tables of [`/events`](../src/content/articles/gameplay/events/events.md) (what can come to an outpost) are made from the same records:
+`node scripts/fcs-export/outpost-events.mjs <out>/records.jsonl` writes `src/data/outpost-events.json`.
