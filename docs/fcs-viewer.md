@@ -14,6 +14,11 @@
 Addresses: `/fcs-viewer?type=Weapon`, `/fcs-viewer?q=beak`, `/fcs-viewer?id=476-gamedata.base`. The page's text is `src/content/site/fcs-viewer.md`, the viewer
 `src/components/FcsViewer.astro` and `src/scripts/fcs-viewer.js`, the types' names and groups `src/lib/fcs-types.mjs`.
 
+A head's entry holds only textures, so it is drawn on the bare body of the races that have it, one picture set for each different body model.
+
+The FCS keeps peoples and kinds of animal in one type, Races, and the animals themselves in another. The viewer keeps the two types and lists the
+races in two parts: a race that an Animals entry has is a kind of animal (`animalRaces` in `index.json`).
+
 An entry links to a wiki article when its name is an article's title and its type is one articles are about (`articleTypes`).
 
 ## Limits
@@ -24,7 +29,7 @@ An entry links to a wiki article when its name is an article's title and its typ
 
 ## Updating the data
 
-This needs a Kenshi install (`KENSHI_PATH`), the .NET SDK MeitouClient uses, a MeitouClient checkout and, for the characters, a Vulkan driver (a
+This needs a Kenshi install (`KENSHI_PATH`), the .NET SDK MeitouClient uses, a MeitouClient checkout and, for the characters and heads, a Vulkan driver (a
 software one is enough). It is not run on GitHub.
 
 ```
@@ -32,8 +37,9 @@ dotnet build scripts/fcs-export -c Release -p:MeitouEngine=<MeitouClient> -o <bu
 <build>/meitou-tools records <out>/records.jsonl
 <build>/meitou-tools objects <out>/objects
 <build>/meitou-tools characters <out>/characters
+<build>/meitou-tools heads <out>/heads
 dotnet run --project <MeitouClient>/tools/Meitou.Tools -c Release -- icons <out>/icons --enhanced
-node scripts/fcs-export/build-data.mjs <out>/records.jsonl <out>/objects <out>/characters <out>/icons
+node scripts/fcs-export/build-data.mjs <out>/records.jsonl <out>/objects <out>/characters <out>/heads <out>/icons
 ```
 
 `objects` and `characters` skip pictures that exist, so an interrupted run goes on where it stopped; `2/4` after the folder draws the third of four

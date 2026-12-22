@@ -64,8 +64,16 @@ function growing(items, draw, size, attributes = {class: 'fcs-tiles'}, tag = 'ul
 function showList(text, type) {
   const rows = search(index.records, text, type ? index.types.indexOf(type) : -1), label = type ? typeLabels[type] : 'All entries', pictured = rows.some(row => row[3]);
   status.textContent = rows.length ? count.format(rows.length) + (rows.length === 1 ? ' entry' : ' entries') + (text ? ' for “' + text + '”' : '') : 'No entry has “' + text + '” in its name or ID.';
-  view.replaceChildren(crumbs(), el('h2', {tabindex: '-1'}, label), growing(rows, row => tile(row, type ? row[0] : undefined, pictured), page));
+  const tiles = some => growing(some, row => tile(row, type ? row[0] : undefined, pictured), page);
+  view.replaceChildren(crumbs(), el('h2', {tabindex: '-1'}, label), ...(type === 'Race' ? raceLists(rows, tiles) : [tiles(rows)]));
   document.title = label + ' · ' + pageTitle;
+}
+
+/** The races in two lists: the data keeps an animal's kind in the same type as the peoples. */
+function raceLists(rows, tiles) {
+  const animals = new Set(index.animalRaces), parts = [['Peoples', rows.filter(([id]) => !animals.has(id))], ['Kinds of animal', rows.filter(([id]) => animals.has(id))]];
+  const about = el('p', {class: 'fcs-facts'}, 'The FCS keeps both in one list, Races. The animals themselves are under ', el('a', {href: '/fcs-viewer?type=AnimalCharacter'}, typeLabels.AnimalCharacter), '.');
+  return [about, ...parts.filter(([, some]) => some.length).map(([title, some]) => section(title + ' (' + count.format(some.length) + ')', tiles(some)))];
 }
 
 function crumbs(type) {

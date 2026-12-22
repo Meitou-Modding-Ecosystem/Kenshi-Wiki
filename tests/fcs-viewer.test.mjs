@@ -53,6 +53,17 @@ test('every picture an entry names is there, none is left over, and only picture
   assert.ok(files.length < 10000, 'Too close to the 20,000 files a site may have');
 });
 
+test('a head is shown as a head before its textures', () => {
+  for (const [id, head] of Object.entries(types.Head)) if (head.paths) assert.match(head.pictures[0][0], /^Head of /, id);
+});
+
+test('the races that animals have, and no others, are listed as kinds of animal', () => {
+  const kinds = new Set(Object.values(types.AnimalCharacter).flatMap(animal => (animal.references?.race ?? []).map(([id]) => id)));
+  assert.deepEqual([...index.animalRaces].sort(), [...kinds].sort());
+  for (const id of kinds) assert.ok(types.Race[id], id);
+  assert.equal(summary.animalRaces, kinds.size);
+});
+
 test('the things players know are pictured', () => {
   for (const type of ['Character', 'AnimalCharacter', 'Armour', 'Item', 'Building', 'Crossbow', 'LimbReplacement', 'Container', 'FarmPart', 'FoliageMesh']) {
     const all = Object.values(types[type]), pictured = all.filter(entry => entry.pictures).length;
