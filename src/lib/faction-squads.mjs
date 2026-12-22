@@ -1,7 +1,7 @@
 import {load} from 'cheerio';
-import squadsFile from '../../data/game-export/squads.json' with {type:'json'};
-import townsFile from '../../data/game-export/towns.json' with {type:'json'};
-import spawnsFile from '../../data/game-export/spawns.json' with {type:'json'};
+import squadsFile from '../data/game-export/squads.json' with {type:'json'};
+import townsFile from '../data/game-export/towns.json' with {type:'json'};
+import spawnsFile from '../data/game-export/spawns.json' with {type:'json'};
 
 // Faction articles whose title is not the faction's name in the game data.
 const aliases={'crimper (faction)':'crimper','mongrel (faction)':'mongrel'};
