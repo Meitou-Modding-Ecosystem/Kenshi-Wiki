@@ -1,4 +1,3 @@
-using System.Numerics;
 using Meitou.Content;
 using Meitou.Data;
 using Meitou.Data.Characters;
@@ -6,9 +5,6 @@ using Meitou.Data.Fcs;
 using Meitou.Data.Ogre;
 using Meitou.Game.Rendering.Characters;
 using Meitou.Game.Rendering.Frame;
-using Meitou.Game.Rendering.Gpu;
-using Meitou.Game.Rendering.Gpu.Core;
-using Meitou.Game.Rendering.Post;
 using Meitou.Simulation;
 using Meitou.Simulation.Population;
 
@@ -22,8 +18,6 @@ static class CharacterPictures
     /// <summary>One picture: the file's name and the look to draw.</summary>
     sealed record Job(string Id, string Record, string? Faction, string? Race, IReadOnlyList<CharacterPose> Pose);
 
-    const int Size = 640;
-
     public static void Run(GameInstall install, GameDatabase db, string output, int part, int parts, string? only)
     {
         Directory.CreateDirectory(output);
@@ -32,14 +26,7 @@ static class CharacterPictures
         var jobs = Jobs(db).Where(j => only is null || j.Id == only).Where((_, i) => i % parts == part)
             .Where(j => !File.Exists(Path.Combine(output, Names.File(j.Id)))).ToList();
 
-        using var device = VulkanDevice.Create(new VulkanDeviceOptions { Validation = false });
-        using var ctx = new GpuContext(device);
-        List<CharacterInstance> shown = [];
-        using var characters = new CharacterRenderer(ctx, install, db, assets) { LoadBudget = 0 };
-        characters.Source = list => { foreach (var c in shown) list.Add(c); };
-        characters.Look = PreviewLook.Of(new PostOptions()) with { Enhanced = true, Supersample = 2, Studio = true };
-
-        long key = 1;
+        using var stage = new CharacterStage(install, db, assets);
         foreach (var job in jobs)
         {
             CharacterAppearance? look = null;
@@ -47,9 +34,7 @@ static class CharacterPictures
             catch (Exception e) { Console.WriteLine($"no look: {job.Id} {e.Message}"); }
             if (look is null) { Console.WriteLine($"no look: {job.Id}"); continue; }
 
-            key++;
-            shown = [new CharacterInstance(key, look, Vector3.Zero, 0, job.Pose) { Hidden = true, FullRateAnimation = true, IsPlayer = true }];
-            var picture = Draw(ctx, characters, key);
+            var picture = stage.Whole(look, job.Pose);
             if (picture is null) { Console.WriteLine($"empty: {job.Id}"); continue; }
             picture.Save(Path.Combine(output, Names.File(job.Id)));
         }
@@ -104,41 +89,5 @@ static class CharacterPictures
             .FirstOrDefault(r => r is not null && r.GetBool("idle"));
         string? name = clip?.GetString("anim name");
         return string.IsNullOrEmpty(name) ? [] : [new CharacterPose(name, 0.35f, 1)];
-    }
-
-    static Picture? Draw(GpuContext ctx, CharacterRenderer characters, long key)
-    {
-        // Wide first, to find how much of the frame the body takes; then again with the camera's lens set to it.
-        float distance = 60, field = 0.9f;
-        Picture? wide = null;
-        for (int attempt = 0; attempt < 4; attempt++)
-        {
-            wide = Frame(ctx, characters, key, distance, field, 256);
-            if (wide.Bounds() is not { } b) return null;
-            if (b.X > 1 && b.Y > 1 && b.Right < 255 && b.Bottom < 255) break;
-            distance *= 2;
-        }
-        var box = wide!.Bounds()!.Value;
-        // The stage's camera looks at a fixed point: the lens takes in the box's farthest edge from the middle.
-        float half = new[] { 128 - box.X, box.Right - 128, 128 - box.Y, box.Bottom - 128 }.Max() / 128f;
-        float tight = 2 * MathF.Atan(MathF.Tan(field / 2) * MathF.Min(half * 1.06f, 1));
-        return Frame(ctx, characters, key, distance, tight, Size).Trimmed(6);
-    }
-
-    static Picture Frame(GpuContext ctx, CharacterRenderer characters, long key, float distance, float field, int size)
-    {
-        characters.StageRequest = new EditorStageRequest(key, size, size, Yaw: 0.45f, Elevation: 0.1f, distance, Head: false, field, ShiftX: 0);
-        for (int frame = 0, ready = 0; frame < 200; frame++)
-        {
-            ctx.BeginFrame();
-            characters.SetView(size, size, field);
-            characters.Update(Vector3.Zero);
-            characters.DrawStage();
-            characters.ResolveStage();
-            ctx.Finish();
-            if (!characters.ContentPending && ++ready > 1) break;
-        }
-        var texture = characters.StageTexture!.Value.Texture;
-        return Picture.FromBottomUp(ctx.ReadBack(texture, 4), size, size);
     }
 }

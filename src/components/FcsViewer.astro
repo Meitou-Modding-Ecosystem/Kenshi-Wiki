@@ -19,6 +19,6 @@ const groups=typeGroups.map(([title,types])=>[title,types.filter(([type])=>data.
   <div id="fcs-types">{groups.map(([title,types])=><section class="fcs-group"><h2>{title}</h2>
     {[types.filter(([type])=>data.samples[type]),types.filter(([type])=>!data.samples[type])].filter(part=>part.length).map(part=><ul class="fcs-tiles">{part.map(([type,label])=><li><a class="fcs-tile" href={'/fcs-viewer?type='+type}>
       {data.samples[type]&&<span class="fcs-thumb"><img src={'/fcs-viewer/pictures/'+data.samples[type]+'.webp'} alt="" loading="lazy" decoding="async"/></span>}
-      <span class="fcs-name">{label}</span><span class="fcs-note">{number.format(data.counts[type])}</span></a></li>)}</ul>)}</section>)}</div>
+      <span class="fcs-name">{label}</span><span class="fcs-note">{type==='Race'?`${data.counts.Race-data.animalRaces} peoples, ${data.animalRaces} kinds of animal`:number.format(data.counts[type])}</span></a></li>)}</ul>)}</section>)}</div>
 </section>
 <script>import '../scripts/fcs-viewer.js';</script>

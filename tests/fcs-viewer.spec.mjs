@@ -19,6 +19,14 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
   await page.goBack();await expect(page.locator('#fcs-view .fcs-crumbs')).toContainText('Animals');
   expect(await page.evaluate(()=>document.documentElement.scrollWidth-document.documentElement.clientWidth)).toBeLessThanOrEqual(0);expect(errors).toEqual([]);
  });
+ test('races are listed as peoples and kinds of animal, and heads as heads',async({page})=>{
+  await page.goto('/fcs-viewer?type=Race');
+  const part=title=>page.locator('.fcs-section',{has:page.getByRole('heading',{name:title})}).locator('.fcs-tile');
+  await expect(part(/^Peoples/)).toHaveCount(data.counts.Race-data.animalRaces);await expect(part(/^Kinds of animal/)).toHaveCount(data.animalRaces);
+  await expect(part(/^Peoples/).filter({hasText:'Greenlander'})).toHaveCount(1);await expect(part(/^Kinds of animal/).filter({hasText:'Beak Thing'})).toHaveCount(1);
+  await page.goto('/fcs-viewer?type=Head');await page.locator('#fcs-view .fcs-tile',{hasText:'BonePeopleMale00'}).click();
+  await expect(page.locator('.fcs-pictures figcaption').first()).toHaveText('Head of a Shek');
+ });
  test('an address that names nothing says so',async({page})=>{
   await page.goto('/fcs-viewer?id=no-such-entry');await expect(page.locator('#fcs-status')).toContainText('no-such-entry');
   await page.goto('/fcs-viewer?q=zzzz');await expect(page.locator('#fcs-status')).toContainText('No entry has');

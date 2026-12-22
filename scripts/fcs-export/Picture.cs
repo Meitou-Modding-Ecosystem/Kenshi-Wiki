@@ -30,6 +30,9 @@ sealed class Picture(byte[] pixels, int width, int height)
         return x1 < 0 ? null : (x0, y0, x1 + 1, y1 + 1);
     }
 
+    /// <summary>The picture's first rows.</summary>
+    public Picture Top(int rows) => new(pixels[..(rows * width * 4)], width, rows);
+
     public Picture Trimmed(int margin)
     {
         if (Bounds() is not { } b) return this;

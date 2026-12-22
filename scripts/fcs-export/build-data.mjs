@@ -1,6 +1,6 @@
 // Turns the exporter's records and pictures into what the /fcs-viewer page loads: public/fcs-viewer/data/*.json, public/fcs-viewer/pictures/*.webp and
 // src/data/fcs.json. See docs/fcs-viewer.md.
-//   node scripts/fcs-export/build-data.mjs <records.jsonl> <objects folder> <characters folder> <icons folder>
+//   node scripts/fcs-export/build-data.mjs <records.jsonl> <objects folder> <characters folder> <heads folder> <icons folder>
 import {createHash} from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -9,14 +9,15 @@ import sharp from 'sharp';
 import {typeLabels} from '../../src/lib/fcs-types.mjs';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
-const [recordsFile, objects, characters, icons] = process.argv.slice(2);
-if (!icons) throw Error('Usage: build-data.mjs <records.jsonl> <objects folder> <characters folder> <icons folder>');
+const [recordsFile, objects, characters, heads, icons] = process.argv.slice(2);
+if (!icons) throw Error('Usage: build-data.mjs <records.jsonl> <objects folder> <characters folder> <heads folder> <icons folder>');
 const pictureFolder = path.join(root, 'public/fcs-viewer/pictures'), dataFolder = path.join(root, 'public/fcs-viewer/data');
 const readJson = file => JSON.parse(fs.readFileSync(file, 'utf8'));
 
 const records = fs.readFileSync(recordsFile, 'utf8').trimEnd().split('\n').map(line => JSON.parse(line));
 const byId = new Map(records.map(record => [record.id, record]));
 const pictures = await gatherPictures();
+const animalRaces = new Set(records.filter(r => r.type === 'AnimalCharacter').flatMap(animal => links(animal, 'race').map(([race]) => race)));
 const thumbs = chooseThumbs();
 writeData();
 removeOldPictures();
@@ -31,6 +32,9 @@ async function gatherPictures() {
     const file = path.join(characters, safe(id) + '.png');
     if (fs.existsSync(file)) add(id, 'Appearance', file, 480);
   }
+
+  // A head's textures mean little by themselves: the head drawn with them comes first.
+  for (const [id, entries] of Object.entries(readJson(path.join(heads, 'heads.json')))) for (const entry of entries) add(id, entry.field, path.join(heads, entry.file), 480);
 
   const drawn = readJson(path.join(objects, 'pictures.json')), isTexture = entry => entry.file.startsWith('t');
   for (const [id, entries] of Object.entries(drawn)) for (const entry of entries.filter(e => !isTexture(e))) add(id, entry.field || 'Model', path.join(objects, entry.file), 480);
@@ -100,7 +104,7 @@ function writeData() {
   for (const record of records) if (!typeLabels[record.type]) throw Error('No label for record type ' + record.type + ' in src/lib/fcs-types.mjs');
 
   // One row a record: id, name, position of its type in the types, picture.
-  const index = {types, records: []};
+  const index = {types, animalRaces: [...animalRaces].sort(), records: []};
   for (const [position, type] of types.entries()) {
     const own = records.filter(r => r.type === type).sort((a, b) => a.name.localeCompare(b.name, 'en', {numeric: true}) || (a.id < b.id ? -1 : 1));
     for (const {id, name} of own) index.records.push([id, name, position, ...(thumbs.has(id) ? [thumbs.get(id)[0]] : [])]);
@@ -108,15 +112,16 @@ function writeData() {
   }
   fs.writeFileSync(path.join(dataFolder, 'index.json'), JSON.stringify(index));
 
-  const samples = Object.fromEntries(types.map(type => [type, sample(index.records.filter(row => index.types[row[2]] === type))]).filter(([, file]) => file));
+  const samples = Object.fromEntries(types.map(type => [type, sample(type, index.records.filter(row => index.types[row[2]] === type))]).filter(([, file]) => file));
   const summary = {records: records.length, pictures: new Set([...pictures.values()].flat().map(p => p[1])).size,
-    counts: Object.fromEntries(types.map(type => [type, records.filter(r => r.type === type).length])), samples};
+    counts: Object.fromEntries(types.map(type => [type, records.filter(r => r.type === type).length])), animalRaces: animalRaces.size, samples};
   fs.writeFileSync(path.join(root, 'src/data/fcs.json'), JSON.stringify(summary, null, 1) + '\n');
   console.log(summary.records + ' records, ' + summary.pictures + ' pictures');
 }
 
-/** The picture a type's tile shows: a well-known entry's, else the middle one of those that have one. */
-function sample(rows) {
+/** The picture a type's tile shows: a well-known entry's, else the middle one of those that have one. The races' is a people's, as Animals has its own tile. */
+function sample(type, rows) {
+  if (type === 'Race') rows = rows.filter(([id]) => !animalRaces.has(id));
   const known = new Set(['Tengu', 'Beak Thing', 'Shek', 'Bugmaster', 'Katana', 'Samurai Armour', 'Storm House', 'Leviathan']);
   const shown = rows.filter(row => row[3]);
   return (shown.find(row => known.has(row[1])) ?? shown[Math.floor(shown.length / 2)])?.[3];
