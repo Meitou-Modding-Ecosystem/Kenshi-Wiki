@@ -14,3 +14,10 @@ dotnet build scripts/settings-export -c Release -p:MeitouEngine=<MeitouClient> -
 
 Then change the version named in the page's text; `tests/meitou-settings.test.mjs` fails while they differ. A setting that shows only while another is
 on is found through `MenuRows.Parents` in the exporter: add a new one there.
+
+## AI goals page
+
+`/meitouclient/ai-goals` (`src/content/site/meitouclient/ai-goals.md`) shows the settings that change behaviour, grouped in
+`src/lib/meitou-ai-goals.mjs`, with the words and defaults of the settings data. Add a new one to a group there; a name MeitouClient no longer
+has stops the build. Its goals table is `src/data/ai-goals.json`, made from the [data viewer's records](fcs-viewer.md):
+`node scripts/fcs-export/ai-goals.mjs <out>/records.jsonl <MeitouClient>/docs/game/ai-tasks.md`.

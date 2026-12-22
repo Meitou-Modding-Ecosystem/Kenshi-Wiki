@@ -9,6 +9,8 @@ layout: modding
 
 This page explains how the goals in [Forgotten Construction Set's](/forgotten-construction-set) AI system work, along with lists of relevant information, if available.
 
+Playing with Meitou? See [AI goals in MeitouClient](/meitouclient/ai-goals) for what it changes, and for every goal of the base game.
+
 ## AI Goals
 
 **AI Goals are the specific actions a character can take.**
