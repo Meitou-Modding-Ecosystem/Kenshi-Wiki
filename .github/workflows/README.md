@@ -2,7 +2,7 @@
 
 | Workflow | When it runs | What it does |
 | --- | --- | --- |
-| [PR checks](restoration.yml) | Pull requests into `beta` or `main` | Builds the site and runs the checks the change needs. Has no Cloudflare access. |
+| [PR checks](restoration.yml) | Pull requests into `beta` or `main` | Builds the site and runs the checks the change needs. Its job reports as **Development readiness**, the check the org rules require on `beta` and `main`. Has no Cloudflare access. |
 | [Deploy](release.yml) | Pushes to `beta` or `main`, or by hand | Builds once, checks the package, publishes it and checks the deployed address. |
 | [Exhaustive audits](audits.yml) | By hand | Compares every article with its frozen source. Publishes nothing. |
 
