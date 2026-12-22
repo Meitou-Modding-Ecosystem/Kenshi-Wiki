@@ -21,13 +21,6 @@
     "iconOnly": false
   },
   {
-    "label": "KenshiDB",
-    "href": "https://kenshidb.wiki/",
-    "icon": "kenshidb.svg",
-    "groupStart": false,
-    "iconOnly": false
-  },
-  {
     "label": "Steam",
     "href": "https://store.steampowered.com/app/233860/Kenshi/",
     "icon": "steam.webp",

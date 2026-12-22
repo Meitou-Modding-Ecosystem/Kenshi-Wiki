@@ -30,14 +30,14 @@ async function heading(page,id,focused=true) {
   expect(rect.y+rect.height).toBeLessThanOrEqual(page.viewportSize().height+1);
 }
 
-for (const font of ['loaded','blocked']) test('all sixteen destinations fit or move exactly once with the font '+font,async({page})=>{
+for (const font of ['loaded','blocked']) test('all destinations fit or move exactly once with the font '+font,async({page})=>{
   let fontRequests=0;
   await page.route('**/fonts/*.woff2',route=>{fontRequests++;return font==='blocked'?route.abort():route.continue()});
   await page.goto('/catun');
   for(const width of [1920,1440,390,820,1920]){
     await page.setViewportSize({width,height:900});await settled(page);
     expect(await page.locator('#site-band a').evaluateAll(xs=>xs.map(a=>a.href))).toEqual(ribbon.map(l=>l.href));
-    if(width===1920)await expect(page.locator('#site-links a')).toHaveCount(16);
+    if(width===1920)await expect(page.locator('#site-links a')).toHaveCount(ribbon.length);
     const overflow=page.locator('#more-links a'), inline=page.locator('#site-links a');
     if(await overflow.count())await page.locator('#site-more > summary').click();
     for(const item of ribbon) await expect(page.locator('#site-band').getByRole('link',{name:item.label,exact:true})).toBeVisible();
@@ -47,7 +47,7 @@ for (const font of ['loaded','blocked']) test('all sixteen destinations fit or m
       else await expect(a.locator('.chip-caption')).toBeVisible();
     }
     if(await overflow.count())await page.keyboard.press('Escape');
-    expect(await inline.count()+await overflow.count()).toBe(16);
+    expect(await inline.count()+await overflow.count()).toBe(ribbon.length);
   }
   expect(fontRequests).toBeGreaterThan(0);
   expect(await page.evaluate(()=>document.fonts.check('13px "Exo 2"'))).toBe(font==='loaded');
@@ -127,7 +127,7 @@ test('long letters retain keyboard access, focus and a flowing phone and print l
   const ctx=await browser.newContext({javaScriptEnabled:false,baseURL});try {
     const plain=await ctx.newPage();await plain.goto('/category/locations');
     await expect(plain.locator('[data-member]')).toHaveCount(273);await expect(plain.locator('.az-board')).not.toHaveAttribute('data-fit','');
-    await plain.locator('#site-more summary').click();await expect(plain.locator('#more-links a')).toHaveCount(16);
+    await plain.locator('#site-more summary').click();await expect(plain.locator('#more-links a')).toHaveCount(ribbon.length);
   }finally{await ctx.close()}
 });
 test('all accepted canonical pages and the sitemap agree; excluded and unknown routes return 404',async({request})=>{
