@@ -8,6 +8,7 @@ import {readWiki} from '../lib/wiki';
 import {categoryPath, displayCategories, origin, snapshot} from '../lib/catalog.mjs';
 import {recordedSource, correctionLink} from '../lib/page-source.mjs';
 import {prepareArticle} from '../lib/article.mjs';
+import {factionSquads,squadsHtml} from '../lib/faction-squads.mjs';
 export async function getStaticPaths() {
   const {entries, byId} = await readWiki();
   return entries.map(entry => {
@@ -20,6 +21,10 @@ const wiki=await readWiki(),{href}=wiki;
 const data=entry.data;
 const {intro,body,outline,buildingPanel}=prepareArticle(entry.rendered?.html,data,href);
 const importedGeography = ['geography','faction','race','animal','character','item','building','crafting','technology','shop','gameplay','event','lore','modding'].includes(data.layout);
+const squads=data.categories.includes('Factions') ? factionSquads(data.title) : null;
+const titled=new Map(wiki.entries.map(e=>[e.data.title.toLowerCase(),wiki.byId.get(e.data.articleId).path]));
+const squadTable=squads && squadsHtml(squads,href,name=>titled.get(name.toLowerCase()));
+if (squadTable) outline.push({id:'squad-templates', label:'Squad templates', children:[]});
 if (importedGeography) outline.push({id:'source-history', label:'Sources and history', children:[]});
 const categories=displayCategories(data.categories);
 const source=recordedSource(article.sourceFile, article.sourceRevision, article.historyRevision??snapshot.revision);
@@ -49,6 +54,7 @@ const correction=correctionLink(origin+article.path);
     </div>
     {data.recordedItemText && <figure class="recorded-item-text" aria-labelledby="recorded-item-label"><figcaption id="recorded-item-label">Recorded item text</figcaption><blockquote class="recorded-item-content">{data.recordedItemText}</blockquote></figure>}
     <div id="mw-content-text" class="article-body" set:html={body}/>
+    {squadTable && <section lang="en" class="game-data-squads" aria-labelledby="squad-templates"><h2 id="squad-templates">Squad templates</h2><Fragment set:html={squadTable}/></section>}
     {importedGeography && <ImportedHistory {article}/>}
     <WorkNote {wiki} articleId={article.id}/>
     <div lang="en" class="source-links"><a href={source.markdown}>Recorded Markdown</a><a href={history}>Article revision history</a><a href={correction}>Suggest a correction to this article</a></div>
