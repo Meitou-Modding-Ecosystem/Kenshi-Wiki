@@ -1,0 +1,40 @@
+# FCS data viewer
+
+`/fcs-viewer` shows every record of Kenshi's base game: its values, its links both ways and pictures of its art. It only reads.
+
+## What loads
+
+| File | Holds |
+| --- | --- |
+| `src/data/fcs.json` | counts and a picture for each type; built into the page |
+| `public/fcs-viewer/data/index.json` | one row a record: ID, name, type, picture |
+| `public/fcs-viewer/data/<Type>.json` | the type's records in full, loaded when one is opened |
+| `public/fcs-viewer/pictures/<hash>.webp` | pictures, named by their content; each is stored once |
+
+Addresses: `/fcs-viewer?type=Weapon`, `/fcs-viewer?q=beak`, `/fcs-viewer?id=476-gamedata.base`. The page's text is `src/content/site/fcs-viewer.md`, the viewer
+`src/components/FcsViewer.astro` and `src/scripts/fcs-viewer.js`, the types' names and groups `src/lib/fcs-types.mjs`.
+
+An entry links to a wiki article when its name is an article's title and its type is one articles are about (`articleTypes`).
+
+## Limits
+
+- No model files: only pictures drawn from the models.
+- Dialogue lines, their conditions and effects, and word swaps are left out; a record that links to them says how many.
+- Cloudflare's free plan takes 20,000 files a site. `tests/fcs-viewer.test.mjs` fails when the pictures use more than half of that.
+
+## Updating the data
+
+This needs a Kenshi install (`KENSHI_PATH`), the .NET SDK MeitouClient uses, a MeitouClient checkout and, for the characters, a Vulkan driver (a
+software one is enough). It is not run on GitHub.
+
+```
+dotnet build scripts/fcs-export -c Release -p:MeitouEngine=<MeitouClient> -o <build>
+<build>/meitou-tools records <out>/records.jsonl
+<build>/meitou-tools objects <out>/objects
+<build>/meitou-tools characters <out>/characters
+dotnet run --project <MeitouClient>/tools/Meitou.Tools -c Release -- icons <out>/icons --enhanced
+node scripts/fcs-export/build-data.mjs <out>/records.jsonl <out>/objects <out>/characters <out>/icons
+```
+
+`objects` and `characters` skip pictures that exist, so an interrupted run goes on where it stopped; `2/4` after the folder draws the third of four
+parts. Load only the base game: the exporter ignores enabled mods, and `icons` needs an empty mod list.

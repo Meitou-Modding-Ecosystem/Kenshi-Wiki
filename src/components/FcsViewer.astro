@@ -1,0 +1,24 @@
+---
+import data from '../data/fcs.json';
+import {typeGroups} from '../lib/fcs-types.mjs';
+import '../styles/fcs.css';
+const number=new Intl.NumberFormat('en');
+const groups=typeGroups.map(([title,types])=>[title,types.filter(([type])=>data.counts[type])]);
+---
+<section class="fcs" id="fcs-viewer" aria-label="Game data">
+  <form class="fcs-search" id="fcs-search" role="search" hidden>
+    <label for="fcs-query">Find an entry</label>
+    <input type="search" id="fcs-query" name="q" autocomplete="off" placeholder="Name or ID, such as Beak Thing"/>
+    <label for="fcs-type">in</label>
+    <select id="fcs-type" name="type"><option value="">all {number.format(data.records)} entries</option>
+      {groups.map(([title,types])=><optgroup label={title}>{types.map(([type,label])=><option value={type}>{label}</option>)}</optgroup>)}</select>
+  </form>
+  <noscript><p class="utility-note">The viewer needs JavaScript to open an entry.</p></noscript>
+  <p class="fcs-status" id="fcs-status" role="status"></p>
+  <div id="fcs-view" hidden></div>
+  <div id="fcs-types">{groups.map(([title,types])=><section class="fcs-group"><h2>{title}</h2>
+    {[types.filter(([type])=>data.samples[type]),types.filter(([type])=>!data.samples[type])].filter(part=>part.length).map(part=><ul class="fcs-tiles">{part.map(([type,label])=><li><a class="fcs-tile" href={'/fcs-viewer?type='+type}>
+      {data.samples[type]&&<span class="fcs-thumb"><img src={'/fcs-viewer/pictures/'+data.samples[type]+'.webp'} alt="" loading="lazy" decoding="async"/></span>}
+      <span class="fcs-name">{label}</span><span class="fcs-note">{number.format(data.counts[type])}</span></a></li>)}</ul>)}</section>)}</div>
+</section>
+<script>import '../scripts/fcs-viewer.js';</script>
