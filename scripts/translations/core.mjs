@@ -29,7 +29,7 @@ export function eachSegment(root,visit){
     while(loose(nodes[0]))nodes=nodes.slice(1);
     while(loose(nodes.at(-1)))nodes=nodes.slice(0,-1);
     // A lone wrapper, such as a link that is the whole cell, is not part of the text.
-    if(nodes.length===1&&isTag(nodes[0]))return run([...nodes[0].children],nodes[0]);
+    if(nodes.length===1&&isTag(nodes[0]))return nodes[0].attribs?.translate==='no'?undefined:run([...nodes[0].children],nodes[0]);
     // Nor are links or labels standing side by side one text.
     if(nodes.every(node=>isTag(node)||!/[\p{L}\p{N}(),.;:]/u.test(node.data??''))){for(const node of nodes)run([node],parent);return;}
     visit({...serialize(nodes),nodes,parent});

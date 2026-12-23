@@ -1464,9 +1464,77 @@
   "Distribution": "Распространение",
   "Speed": "Скорость",
   "Crafting Table": "Верстак",
-  "For damage and resistance calculations, see <1>Damage</1> and <2>Resistances</2>": "О расчёте урона и сопротивлений читайте в статьях <1>«Урон»</1> и <2>«Сопротивления»</2>"
+  "For damage and resistance calculations, see <1>Damage</1> and <2>Resistances</2>": "О расчёте урона и сопротивлений читайте в статьях <1>«Урон»</1> и <2>«Сопротивления»</2>",
+  "(runs a shop)": "(держит магазин)",
+  "(unique, runs a shop)": "(уникальный, держит магазин)",
+  "(unique)": "(уникальный)",
+  "Society": "Общество",
+  "Disposition": "Отношения с другими",
+  "Military Units:": "Военные отряды:",
+  "Civilian Units:": "Мирные группы:",
+  "Default Residents (Priority)": "Жители по умолчанию (приоритет)",
+  "Default Gate Guards": "Стража ворот по умолчанию",
+  "Generic Characters will spawn as these Races (relative chance):": "Обычные персонажи появляются с такими расами (относительная вероятность):",
+  "Alliance Perks": "Выгоды союза",
+  "Downfall": "Падение",
+  "Talking to <1>Koin</1> about influence and having at least a level 2 <2>Outpost</2> and paying 10k will grant you +60 relations.": "Если поговорить с <1>Коином</1> о влиянии, имея <2>форпост</2> хотя бы 2-го уровня, и заплатить 10k, отношения вырастут на +60.",
+  "Joining <1>Rebel Farmers</1> by talking to <2>Simion</2> will grant -25 relations.": "Если вступить к <1>Мятежным фермерам</1>, поговорив с <2>Симионом</2>, отношения упадут на -25.",
+  "Joining <1>Anti-Slavers</1> by talking to <2>Grey</2> will grant -30 relations.": "Если вступить к <1>Противникам рабства</1>, поговорив с <2>Греем</2>, отношения упадут на -30.",
+  "<1>Cooked Vegetables</1> inside Noble’s inventories, <2>Foodcube’s</2> ingredient in <3>Empire Bars</3>, <4>Samurai’s food</4> and <5>“Tengu’s Seal”</5> are <6>Greenfruits</6> that are only farmed in large quantities in HN lands.": "<1>Варёные овощи</1> у знати, состав <2>Съедобного брикета</2> в <3>Имперских барах</3>, <4>еда самураев</4> и <5>«Печать Тэньгу»</5> — это <6>зеленофрукты</6>, а много их выращивают только на землях Святой Нации.",
+  "<1>High Inquisitor Seta</1> has a <2>Catun</2>-grade <3>Paladin’s Cross</3>": "У <1>Инквизитора Сэты</1> есть <3>Крест паладина</3> <2>катунской</2> работы",
+  "<1>Cactus Rum’s</1> description could be interpreted as either <2>grasslands</2> or <3>swamplands</3>. While the drink itself is never sold in HN vendors, the <4>Bloodrum</4> (that includes <5>Cactus Rum</5>) is.": "Описание <1>Кактусового рома</1> можно понять и как <2>луга</2>, и как <3>болота</3>. Сам напиток торговцы Святой Нации не продают, а <4>Кровором</4> (в который входит <5>Кактусовый ром</5>) — продают.",
+  "<1>Traders Guild</1> <2>pacifier</2> is located in <3>Blister Hill</3>": "<2>Усмиритель</2> <1>Гильдии Торговцев</1> находится в <3>Бугристом Холме</3>",
+  "<1>Slavers</1> inside <2>Holy Mines</2> resemble those of <3>Slave Traders</3> (underlings of TG), presumably hired as extra help.": "<1>Работорговцы</1> в <2>Святых шахтах</2> похожи на людей <3>Рабовладельцев</3> (подчинённых Гильдии Торговцев); видимо, их нанимают в помощь.",
+  "<1>Skinner’s Roam</1>, <2>Shem</2> and <3>Skimsands</3> close to or inside HN territories can have Slaver patrols once <4>Tinfist</4> is dead.": "После смерти <4>Жестькулака</4> патрули работорговцев могут появляться в зонах <1>Скорняков край</1>, <2>Сим</2> и <3>Рвущие пески</3> рядом с землями Святой Нации или внутри них.",
+  "<1>Slave Traders</1> sharing the same (-100) opinion of <2>Mongrel</2> as <3>The Holy Nation</3> does.": "<1>Рабовладельцы</1> относятся к <2>Безродному</2> так же (-100), как <3>Святая Нация</3>.",
+  "Military": "Военные силы",
+  "Loot": "Добыча",
+  "Attributes": "Характеристики",
+  "Trade Goods": "Торговые товары",
+  "Faction HQ": "Штаб фракции",
+  "Research": "Исследования"
  },
  "patterns": [
+  [
+   "Leader: <1>(.+)</1>",
+   "Лидер: <1>$1?</1>"
+  ],
+  [
+   "Slaves: <1>(.+)</1>",
+   "Рабы: <1>$1?</1>"
+  ],
+  [
+   "Slaves: (\\d+(?:–\\d+)?) × <1>(.+)</1>",
+   "Рабы: $1 × <1>$2?</1>"
+  ],
+  [
+   "Prisoners: <1>(.+)</1>",
+   "Пленные: <1>$1?</1>"
+  ],
+  [
+   "Prisoners: (\\d+(?:–\\d+)?) × <1>(.+)</1>",
+   "Пленные: $1 × <1>$2?</1>"
+  ],
+  [
+   "With: (\\d+(?:–\\d+)?) × <1>(.+)</1>",
+   "Вместе с ними: $1 × <1>$2?</1>"
+  ],
+  [
+   "(\\d+(?:–\\d+)?) × <1>(.+)</1>",
+   "$1 × <1>$2?</1>"
+  ],
+  [
+   "(\\d+(?:–\\d+)?) drawn from: (.+)",
+   "$1 из списка: $2"
+  ],
+  [
+   "<1>(.+)</1> \\(bar\\)",
+   "<1>$1?</1> (бар)"
+  ],
+  [
+   "<1>(.+)</1> \\(roaming\\)",
+   "<1>$1?</1> (бродят поблизости)"
+  ],
   [
    "[A-Z]",
    "="
@@ -1510,6 +1578,10 @@
   [
    "(\\d+)% chance of <1>(.+)</1>",
    "<1>$2</1> (вероятность $1%)"
+  ],
+  [
+   "Adapted from <1>(.+)</1> by Kenshi Wiki’s Fandom contributors under <2>(.+)</2>. <3>Fandom revision (.+)</3> · <4>Contributor history</4> · <5>Original Git import</5>",
+   "По материалу <1>$1?</1>, авторы — участники Kenshi Wiki на Fandom, лицензия <2>$2?</2>. <3>Версия $3? на Fandom</3> · <4>История правок</4> · <5>Исходный импорт в Git</5>"
   ],
   [
    "Adapted from <1>(.+)</1>, by <2>Kenshi Wiki’s Fandom contributors</2>, under <3>(.+)</3>",
@@ -1682,10 +1754,6 @@
   [
    "<1>(.+)</1>, leader of (?:the )?<2>(.+)</2>",
    "<1>$1</1>, глава фракции «<2>$2</2>»"
-  ],
-  [
-   "With: (\\d+) × <1>(.+)</1>",
-   "Вместе с ними: $1 × <1>$2</1>"
   ],
   [
    "<1>(.+)</1> ~(.+) items, (\\d+)hr refresh",
