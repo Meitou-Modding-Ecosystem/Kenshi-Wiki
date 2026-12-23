@@ -1,0 +1,9 @@
+{
+ "<1>Free Traders Trade Culture</1> (named in the <2>FCS</2> <3>empire but more worldy</3>) is a <4>trade culture</4> very similar to <5>Empire Trade Culture</5> but more food items can spawn like <6>Greenfruit</6>, <7>Gohan</7> and <8>Riceweed</8>": "<1>Торговая культура вольных купцов</1> (в <2>FCS</2> она называется <3>empire but more worldy</3>) — <4>торговая культура</4>, очень похожая на <5>торговую культуру Империи</5>, но в ней могут появляться и другие продукты, например <6>Зеленофрукт</6>, <7>Гохан</7> и <8>Рисовая трава</8>",
+ "All locations controlled by <1>Free Traders</1>, potentially <2>Drifter’s Last</2> and <3>Slave Farm South</3> depending on <4>World States</4>": "Все места, которыми владеют <1>Вольные купцы</1>; в зависимости от <4>состояний мира</4> это могут быть <2>Выдержка Скитальца</2> и <3>Южная рабская ферма</3>",
+ "Forbidden items (unspawnable items, things you won’t find):": "Недоступные предметы (не появляются, найти их нельзя):",
+ "Illegal buildings (builds that are considered illegal and will trigger the dialogue event):": "Запрещённые здания (постройки, которые считаются незаконными и вызывают разговор со стражей):",
+ "Illegal goods (contraband):": "Запрещённые товары (контрабанда):",
+ "Trade prices (multiplier for trade prices):": "Торговые цены (множитель цены):",
+ "Trade prices": "Торговые цены"
+}

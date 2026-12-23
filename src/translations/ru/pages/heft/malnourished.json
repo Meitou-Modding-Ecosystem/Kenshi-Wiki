@@ -1,0 +1,12 @@
+{
+ "If <1>Slave Master Wada</1> along with either of <2>Slave Master Ruben</2>, <3>Longen</3> or <4>Slave Mistress Ren</4> are <5>killed or imprisoned</5>, <6>Heft</6> will become malnourished.": "Если <1>Хозяин Вада</1>, а вместе с ним <2>Хозяин Рубэн</2>, <3>Лонген</3> или <4>Хозяйка Рэн</4> <5>убиты или в тюрьме</5>, <6>Груз</6> начнёт голодать.",
+ "The town is plagued by rampant famine and poverty after all the slave camps of <1>Port South</1> and the strained supply lines of <2>Heng</2> as a result of <3>Trader’s Edge</3>/<4>South Stone Camp</4>/<5>Slave Farm</5> supplying this town have been destroyed and supply lines cut off, as a result the ensuing chaos has destroyed and killed a part of the town and its inhabitants.": "Город страдает от голода и нищеты: все рабские лагеря места <1>Порт Юг</1>, которые его снабжали, уничтожены, а линии снабжения города <2>Хэн</2> (их кормили <3>Край Торговца</3>/<4>Южный каменный лагерь</4>/<5>Рабская ферма</5>) оборваны. В начавшемся хаосе часть города разрушена, а часть жителей погибла.",
+ "Technically, there are three different <1>Malnourished</1> <2>overrides</2> for Heft — depending on which specific character is killed or imprisoned along with Wada. In practice, though, every single one of these overrides produce the same result.": "Строго говоря, у Груза три разных <2>варианта</2> <1>голода</1> — смотря по тому, кто именно убит или посажен в тюрьму вместе с Вадой. Но на деле итог у всех один и тот же.",
+ "Of the 27 buildings:": "Из 27 зданий:",
+ "4x Stormhouse (c.4,800)": "4x крепкий дом (4 800 к.)",
+ "1x Watch Tower (c.21,000)": "1x дозорная башня (21 000 к.)",
+ "1x Outpost S-III (c.12,000)": "1x Застава с-III (12 000 к.)",
+ "1x Outpost S-IV (c.18,000)": "1x Застава с-IV (18 000 к.)",
+ "2x Power Stations": "2x электростанция",
+ "1x Armory Shop": "1x арсенал"
+}

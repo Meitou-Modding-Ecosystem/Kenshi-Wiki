@@ -1,0 +1,8 @@
+{
+ "The <1>Free Traders</1> is a small faction that controls <2>Farm Shops</2> in <3>United Cities</3> towns. They also have a single trade caravan that wanders from town to town. This caravan is led by <4>Harmothoe</4> and can spawn in either <5>Trader’s Edge</5> or <6>Heng</6>": "<1>Вольные купцы</1> — небольшая фракция, которой принадлежат <2>фермерские магазины</2> в городах фракции <3>Союзные Города</3>. Ещё у них есть единственный торговый караван, который бродит от города к городу. Его ведёт <4>Гармофоя</4>, а появиться он может в городе <5>Край Торговца</5> или <6>Хэн</6>",
+ "The Free Traders do not tolerate anything connected to the production of Hemp and its related goods. This means that any <1>Biofuel Distillery (Hemp)</1> or <2>Hemp Farm</2> is illegal inside their territories. <3>Bloodrum</3>, <4>Hashish</4> and <5>Hemp</5> are also illegal to possess.": "Вольные купцы не терпят ничего, что связано с выращиванием конопли и товарами из неё. Поэтому на их земле запрещены <1>Перегон биотоплива (конопля)</1> и <2>Конопляная ферма</2>. Нельзя держать при себе и <3>Кровором</3>, <4>Гашиш</4> и <5>Пенька</5>.",
+ "<1>Outpost Guard</1> - does not spawn": "<1>Стражник заставы</1> — не появляется",
+ "Shop trader UC bigger (free)": "Shop trader UC bigger (free)",
+ "Shop Weapons UC small (free)": "Shop Weapons UC small (free)",
+ "-- This faction has special relations towards these particular factions, though they may not share the same opinion. For all others, it will use this faction’s default (0).": "-- К этим фракциям у данной фракции особое отношение, хотя сами они могут относиться к ней иначе. Для всех остальных действует отношение этой фракции по умолчанию (0)."
+}

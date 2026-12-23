@@ -1,0 +1,15 @@
+{
+ "I can't go on like this... I need food...": "Я так больше не могу... Мне нужна еда...",
+ "<1>Sho-Battai</1> will become malnourished if <2>Lady Kana</2> is killed or imprisoned while still under United Cities rule.": "<1>Шо-Баттаи</1> начнёт голодать, если <2>Леди Кана</2> убита или в тюрьме, а город всё ещё принадлежит Союзным Городам.",
+ "The town is plagued by rampant famine and poverty after the sole slave camp of <1>Port North</1> supplying this town had been <2>destroyed</2> and cut off, and the ensuing chaos has destroyed and killed a part of the town and its inhabitants.": "Город страдает от голода и нищеты: единственный рабский лагерь <1>Порт Север</1>, который его снабжал, <2>уничтожен</2>, поставки прекратились, а начавшийся хаос разрушил часть города и погубил часть жителей.",
+ "If <1>Emperor Tengu</1> or <2>Lord Nagata</2> is killed/imprisoned as well, it will trigger the Half-Destroyed and malnourished version instead, causing squads of <3>Peasant Farmers</3> to spawn and fight with the <4>Samurai</4>": "Если убит или в тюрьме ещё и <1>Император Тэньгу</1> или <2>Лорд Нагата</2>, вместо этого наступит вариант «полуразрушен и голодает»: появятся отряды <3>фермеров</3>, которые сражаются с <4>самураями</4>",
+ "1x Empire Noble Nagata (malnourished) (5)": "1x Empire Noble Nagata (malnourished) (5)",
+ "1x Empire Small Weapon Shop (malnourished (4)": "1x Empire Small Weapon Shop (malnourished (4)",
+ "4x Empire Gate Guard (malnourished) (3)": "4x Empire Gate Guard (malnourished) (3)",
+ "1x Empire Barracks (malnourished) (3)": "1x Empire Barracks (malnourished) (3)",
+ "1x Police Station Tower (malnourished) (3)": "1x Police Station Tower (malnourished) (3)",
+ "1x Empire Crossbow Shop (malnourished) (3)": "1x Empire Crossbow Shop (malnourished) (3)",
+ "1x Empire Storage (malnourished) (2)": "1x Empire Storage (malnourished) (2)",
+ "1x Adventure Shop (malnourished) (2)": "1x Adventure Shop (malnourished) (2)",
+ "2x Civilian Family (malnourished) (1)": "2x Civilian Family (malnourished) (1)"
+}
