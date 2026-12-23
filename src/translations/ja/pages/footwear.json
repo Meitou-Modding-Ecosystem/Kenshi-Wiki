@@ -1,0 +1,6 @@
+{
+ "Footwear includes any piece of equipment of any armour class that is meant to cover the feet in the footwear slot. The only races which can equip them are <1>Shek</1> and <2>Humans</2>. However, if both original legs have been severed from their body, the slot for footwear will become unavailable.": "履物とは、履物のスロットで足を覆うための、あらゆる防具の分類の装備を指す。装備できる種族は<1>シェク</1>と<2>人間</2>だけである。ただし、元の脚が両方とも切断されていると、履物のスロットは使えなくなる。",
+ "The following values assume [Standard] quality if the item has different qualities.": "次の値は、アイテムに品質の違いがある場合、[普通]の品質を前提としている。",
+ "Leg Protection": "脚の保護",
+ "Effect": "効果"
+}

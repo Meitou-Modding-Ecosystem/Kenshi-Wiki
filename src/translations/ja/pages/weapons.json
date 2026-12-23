@@ -1,0 +1,16 @@
+{
+ "Equipping Weapons": "武器の装備",
+ "Melee Weapons": "近接武器",
+ "Ranged Weapons": "射撃武器",
+ "Oh if I had a penny for every rusty piece of crap sword I see sheathed on the back of a clueless wanderer...": "ああ、何も知らない放浪者の背中に収まった錆びたがらくたの剣を見るたびに 1 ペニーもらえたらなあ……",
+ "Combat is a primary part of Kenshi, and all combat except for martial arts is done with weapons. Weapons are <1>items</1> that are split into multiple categories, each dealing different types and amounts of damage. <2>Armour</2> is designed to reduce damage and can be slightly penetrated by using certain weapons. Weapons can be looted, purchased from a <3>Weapons Trader</3>, or crafted by the player.": "戦闘は Kenshi の主要な部分であり、武術を除くすべての戦闘は武器で行う。武器は、与えるダメージの種類と量が異なる複数のカテゴリに分かれた<1>アイテム</1>である。<2>防具</2>はダメージを減らすためのもので、特定の武器を使うとわずかに貫通できる。武器は、戦利品として手に入れるか、<3>武器商人</3>から購入するか、プレイヤーが製作できる。",
+ "Characters in Kenshi have two weapon slots: Weapon I (primary slot) and Weapon II (secondary slot). All weapons can be equipped in the primary slot; however, weapons may only be equipped in the secondary slot if they possess no larger than an Inventory Height of 1 and an Inventory Width of 7. Characters will typically use what is equipped in Weapon I over Weapon II unless penalties are applied, such as the left arm being unusable or using certain weapons indoors. If the right arm is unusable, the character will not use equipped weapons. Multiple weapons may be equipped within Weapon I, but the character will only use the topmost weapon in that slot in combat. The bonus stats (and debuffs) will only apply for the weapon currently being used.": "Kenshi のキャラクターには、武器 I（主なスロット）と武器 II（予備のスロット）の2つの武器スロットがある。主なスロットにはすべての武器を装備できるが、予備のスロットに装備できるのは、所持品での高さが 1、幅が 7 以下の武器だけである。左腕が使えない、屋内で特定の武器を使っているなどのペナルティがない限り、ふつうは武器 II より武器 I に装備したものを使う。右腕が使えないと、装備した武器を使わない。武器 I には複数の武器を装備できるが、戦闘ではそのスロットの一番上の武器だけを使う。ステータスのボーナス（とペナルティ）は、現在使っている武器のものだけが適用される。",
+ "These are weapons which make use and train a character’s <1>Melee Attack</1> and <2>Melee Defense</2> stats, as well as the specific melee weapon skill associated with the weapon type.": "これらの武器は、キャラクターの<1>近接攻撃</1>と<2>近接防御</2>のステータスに加え、武器の種類に対応する近接武器の技能を使い、鍛える。",
+ "Weapon Classes": "武器の種類",
+ "Weapon Damage Comparisons": "武器のダメージの比較",
+ "Weapon Modifier Comparisons": "武器の補正の比較",
+ "These are weapons which make use and train a character’s <1>Precision Shooting</1> and <2>Perception</2> stats, as well as the specific ranged weapon skill associated with the weapon type.": "これらの武器は、キャラクターの<1>高精度射撃</1>と<2>知覚</2>のステータスに加え、武器の種類に対応する射撃武器の技能を使い、鍛える。",
+ "<1>Crossbows</1> are ranged weapons which are equipped in a character’s primary weapon slot. These weapons require ammunition. Crossbow grades are more similar to <2>Armour</2> grades than to Melee Weapon grades.": "<1>クロスボウ</1>は、キャラクターの主な武器のスロットに装備する射撃武器である。弾薬が必要である。クロスボウのグレードは、近接武器のグレードより<2>防具</2>のグレードに近い。",
+ "<1>Turrets</1> are defensive buildings which have unlimited ammunition.": "<1>砲台</1>は、弾薬が無限にある防衛用の建物である。",
+ "Subsections of Ranged Weapons": "「射撃武器」の小見出し"
+}

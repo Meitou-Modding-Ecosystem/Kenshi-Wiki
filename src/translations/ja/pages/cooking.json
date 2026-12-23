@@ -1,0 +1,11 @@
+{
+ "-Work hard": "-しっかり働くこと",
+ "<1>[Negatively affects visible muscle definition]</1><2/><3>Description:</3><4/>Skill at cooking food and brewing drinks.": "<1>[見た目の筋肉の付き方に悪影響を与える]</1><2/><3>説明：</3><4/>食べ物を料理し、飲み物を醸造する技能。",
+ "<1>Cooking</1> determines how quickly a character cooks <2>food</2> while working on cooking equipment. The <3>unique</3> recruit <4>Jewel</4> comes with level 40 cooking. There are other <5>recruits</5> which come with good cooking and have randomized names.": "<1>料理</1>は、キャラクターが料理用の設備で作業するときに、<2>食べ物</2>をどれだけ速く料理するかを決める。<3>ユニーク</3>な仲間の<4>ジュエル</4>は、最初から料理のレベルが 40 ある。ほかにも、料理が得意で、名前が無作為に決まる<5>仲間</5>がいる。",
+ "Characters can train their <1>cooking skill</1> by cooking food, or by brewing alcohol.": "キャラクターは、食べ物を料理するか酒を醸造することで、<1>料理の技能</1>を鍛えられる。",
+ "The related technologies to research for cooking are: Cooking, Baking, Advanced Cooking, and Desert Cooking.": "料理に関連して研究できる技術は、料理、パン焼き技術、料理（上級）、砂漠の料理である。",
+ "<1>Cooked Vegetables</1>, <2>Rice Bowl</2>": "<1>野菜料理</1>、<2>米料理</2>",
+ "Baking": "パン焼き技術",
+ "<1>Bread Basket</1>, <2>Bread Oven</2>": "<1>パン用のバスケット</1>、<2>パン焼きオーブン</2>",
+ "Ability to Research": "研究の能力"
+}

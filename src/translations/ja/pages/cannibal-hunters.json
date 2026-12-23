@@ -1,0 +1,13 @@
+{
+ "The factions this faction has special relations towards, though they may not share the same opinion. For all others, it will use this faction’s default (0).": "この勢力が特別な関係を持つ勢力。ただし、相手も同じように思っているとは限らない。その他すべてに対しては、この勢力の初期値（0）が使われる。",
+ "(runs a shop)": "（店を営む）",
+ "The nightmares never go away. We keep killing but they never go away.": "悪夢は決して消えない。殺し続けているのに、決して消えないんだ。",
+ "<1>Cannibal Hunters</1> are a group of people who have dedicated themselves to culling the <2>Cannibal</2> threat, attempting to keep them contained in their own territory. It is presumed they do this for their own reasons, such as personal grudges and the like. Unlike many factions in the world, these people may heal any wounded strangers they see.": "<1>カニバルハンター</1>は、<2>カニバル</2>の脅威を減らし、その縄張りの中に抑え込むことに身を捧げた人々の集団である。個人的な恨みなど、それぞれの理由でそうしていると考えられる。世界の多くの勢力とは違い、負傷した見知らぬ者を見かけると治療することがある。",
+ "Their patrols can often be found in or adjacent to Cannibal-infested zones, alongside their unique <1>Mountain Dog</1>": "巡回部隊は、固有の<1>マウンテン・ドッグ</1>とともに、カニバルのはびこる地域やその隣でよく見られる",
+ "<1>Cannibal Hunter Robun</1> is the leader of the Cannibal Hunters.": "<1>カニバルハンター・ロブン</1>は、カニバルハンターの指導者である。",
+ "<1>Mani</1> is a former Cannibal Hunter.": "<1>マニ</1>は、元カニバルハンターである。",
+ "The player can hire the Cannibal Hunters to help them at the cost of c.3000 per day.": "1日 3000 キャットで、カニバルハンターを雇って手伝ってもらえる。",
+ "Cannibal Hunter Camps can potentially be found in <1>Hidden Forest</1>, <2>Northern Coast</2>, and <3>Sinkuun</3>": "カニバルハンターのキャンプは、<1>ヒドゥン・フォレスト</1>、<2>ノーザンコースト</2>、<3>シンクーン</3>で見つかることがある",
+ "Camp - Cannibal Hunters": "キャンプ - カニバルハンター",
+ "Cannibal Hunters might hang around in bars near <1>Fishing Village</1>, <2>Hidden Forest</2>, and <3>World's End</3>": "カニバルハンターは、<1>漁村</1>、<2>ヒドゥン・フォレスト</2>、<3>ワールドエンド</3>の近くのバーにたむろしていることがある"
+}

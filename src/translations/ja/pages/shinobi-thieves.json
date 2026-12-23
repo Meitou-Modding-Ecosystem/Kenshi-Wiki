@@ -1,0 +1,18 @@
+{
+ "(runs a shop)": "（店を営む）",
+ "Joining the Thieves": "盗賊団に加わる",
+ "Bar Squad": "バーの部隊",
+ "Exploits": "裏技",
+ "So, you want in on the Shinobi, eh? The guards try to lay the crackdown but they ain't fooling nobody, they're nothing. Nothing a few Cats can't handle.": "で、シノビに加わりたいってわけか？衛兵どもは取り締まろうとしてるが、誰もだませちゃいねえ。大したことない連中さ。少しばかりのキャットで片がつく。",
+ "The <1>Shinobi Thieves</1> are career criminals who act as thieves, fences and smugglers in the world of Kenshi. They are usually found in <2>bars</2> or residing inside <3>Thief watchtowers</3> within various factions (most notably <4>United Cities</4><5/>). They can also be occasionally found roaming the wilderness. Their characters are composed mostly of <6>Scorchlanders</6>, with a significant proportion of <7>Hivers</7>": "<1>シノビ盗賊</1>は、Kenshi の世界で泥棒、故買屋、密輸人として働く職業犯罪者である。ふつう、<2>バー</2>や、さまざまな勢力（とりわけ<4>都市連合</4><5/>）の中にある<3>盗賊の監視塔</3>の中で見られる。荒野を歩き回っているのを見かけることもある。メンバーの大半は<6>スコーチランド人</6>で、<7>ハイブ</7>もかなりの割合を占める",
+ "You can pay c.10,000 to join their organization by talking to a <1>Thief Boss</1> standing outside of one of their watchtowers. Joining gives you access to their towers, <2>Assassination Dummies</2>, <3>Locksmith Training Boxes</3>, <4>Beds,</4> <5>Shinobi Traders</5>. <6>Guild Plastic Surgeons</6>, and <7>Wandering Assassins</7> will heal you when nearby. <8>Thieves</8> and <9>Ninja Guards</9> will also aid you in combat.": "監視塔の外に立っている<1>盗賊のボス</1>と話し、10,000 キャットを払うと、組織に加われる。加わると、塔、<2>暗殺トレーニングダミー</2>、<3>ピッキング・トレーニング用キット</3>、<4>ベッド、</4><5>シノビ・トレーダー</5>を使えるようになる。<6>形成外科医(ギルド)</6>と<7>さすらいの暗殺者</7>は、近くにいると治療してくれる。<8>盗賊</8>と<9>ニンジャ衛兵</9>は、戦闘でも助けてくれる。",
+ "Talk to the Thief Boss standing near or inside of a <1>Thieves Tower</1> (such as the one available in <2>The Hub</2>) and pay him c.10,000. No other job or quest is required aside from gathering cats to pay the initial fee.": "（<2>ハブ</2>にあるような）<1>盗賊の塔</1>の近くか中に立っている盗賊のボスと話し、10,000 キャットを払う。最初の料金を払うためのキャットを集める以外、仕事やクエストは必要ない。",
+ "These regions of Kenshi can potentially have a Wandering Assassin roaming along paths.": "Kenshi の次の地方では、さすらいの暗殺者が道を歩き回っていることがある。",
+ "These towns contain a <1>Thieves Tower</1>": "次の町には<1>盗賊の塔</1>がある",
+ "These factions control towns that might have a Thief Group bar squad.": "次の勢力が支配する町には、盗賊団のバーの部隊がいることがある。",
+ "When you have stolen items that have a low chance to fence, go to shinobi trader, sell your items, buy them back and sell them to local dealer for higher price because items will not be considered stolen anymore.": "故買の成功率が低い盗品を持っているときは、シノビ・トレーダーのところへ行ってアイテムを売り、買い戻してから、地元の商人により高い値段で売るとよい。もう盗品とみなされないからである。",
+ "Can also buy half off items offered by shinobi trader and sell for higher price at local store.": "シノビ・トレーダーが半額で売っているアイテムを買い、地元の店でより高く売ることもできる。",
+ "In Japanese, “Shinobi” means male ninja and “Kunoichi” (in the modern era fiction) means female ninja.": "日本語で「シノビ（忍び）」は男の忍者、「くノ一」は（現代のフィクションでは）女の忍者を意味する。",
+ "There is a rare bug in Kenshi where, if you’ve managed to raise relations with the Shinobi Thieves to be considered allied without having joined them, you will not be able to later join even if the dialogue is completed. The way you can tell you are experiencing this bug is you will not lose c.10,000 upon dialogue completion. The mod, <1><2>Thieves Guild Fix</2></1>, resolves this issue.": "Kenshi にはまれなバグがあり、シノビ盗賊に加わらないまま関係を上げて同盟とみなされるようになると、会話を最後まで進めても、後から加われなくなる。このバグが起きているかどうかは、会話を終えても 10,000 キャットが減らないことでわかる。MOD の <1><2>Thieves Guild Fix</2></1> がこの問題を解決する。",
+ "A thieves guild tower is set to spawn in all UC towns in FCS": "FCS では、都市連合のすべての町に盗賊ギルドの塔が出現するよう設定されている"
+}

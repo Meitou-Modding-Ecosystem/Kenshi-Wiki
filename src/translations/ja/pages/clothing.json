@@ -1,0 +1,17 @@
+{
+ "Sandagosa": "Sandagosa",
+ "'Ey, what's with those rags, you're wearing anyway? Look like you've been chewed on by a gutter...": "おい、それにしても、その着ているボロは何だ？ガッターにかじられたみたいな格好だぞ……",
+ "<1>Catun</1> Bar Patron": "<1>カタン</1>のバーの客",
+ "<1>Clothing</1> is any <2>equipment</2> which can be equipped in an armour slot but gives no defensive bonus and does not fall into the <3>Light</3>, <4>Medium</4>, or <5>Heavy</5> armour class. Many serve no purpose beyond decreasing your “looks like a slave” rating when escaping <6>Slavery</6>. Clothing tends to be found as starting gear on new recruits. Some clothing may provide bonuses to <7>Athletics</7>, <8>Combat Speed</8>, <9>Stealth</9>, or <10>Martial Arts</10>": "<1>衣類</1>とは、防具スロットに装備できるが、防御のボーナスがなく、<3>光</3>・<4>中品質</4>・<5>重い</5>のどの分類にも入らない<2>装備</2>のことである。多くは、<6>奴隷制度</6>から逃げるときに「奴隷に見える」度合いを下げる以外に役目がない。衣類は、新しい仲間が最初から着ていることが多い。一部の衣類には、<7>運動能力</7>、<8>戦闘速度</8>、<9>隠密</9>、<10>武術</10>へのボーナスがある",
+ "While clothing items give no stats bonus depending on their quality, the player-crafted high-quality items are still identifiable by a slight change in the worded description. Such items are described as “high quality armour”, followed by a generic description that cites the creator’s name. Only the <1>smiths</1> that are able to regularly craft “Specialist” level gear make clothing with this special description.": "衣類は、品質によってステータスのボーナスが変わることはないが、プレイヤーが作った高品質のアイテムは、説明文のわずかな違いで見分けられる。こうしたアイテムは「高品質の防具」と説明され、そのあとに製作者の名前を挙げる一般的な説明が続く。この特別な説明が付く衣類を作れるのは、「熟練」レベルの装備を安定して製作できる<1>鍛冶職人</1>だけである。",
+ "There are eight Clothing <1>Headgear</1> options.": "衣類の<1>頭部装備</1>は8種類ある。",
+ "Sell Price": "販売価格",
+ "Crafting Table": "製作用の作業台",
+ "There are six Clothing <1>Shirt</1> options.": "衣類の<1>シャツ</1>は6種類ある。",
+ "There are ten Clothing <1>Legwear</1> options.": "衣類の<1>脚部装備</1>は10種類ある。",
+ "*There are colored/dyed versions of these items": "*色付き/染色の変種があるアイテム",
+ "There are five Clothing <1>Body Armour</1> options.": "衣類の<1>胴体防具</1>は5種類ある。",
+ "*It’s considered Heavy Armour by the FCS.": "*FCS では重装として扱われる。",
+ "There are two Clothing <1>Footwear</1> option.": "衣類の<1>履物</1>は2種類ある。",
+ "*It’s considered Medium Armour by the FCS.": "*FCS では中装として扱われる。"
+}

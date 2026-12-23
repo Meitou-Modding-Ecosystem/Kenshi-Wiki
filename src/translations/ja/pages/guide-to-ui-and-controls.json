@@ -1,0 +1,8 @@
+{
+ "Hopefully, this <1>Guide to User Interface and Controls</1> can answer any questions players have about default control settings and Kenshi’s extensive UI.": "この<1>UI と操作のガイド</1>が、初期の操作設定と Kenshi の幅広い UI について、プレイヤーが抱く疑問の答えになれば幸いである。",
+ "All keyboard controls can be changed in the <1>Options Menu</1>. The default keys for controls are listed <2>here</2>": "キーボードの操作はすべて<1>オプションメニュー</1>で変更できる。操作の初期キーの一覧は<2>こちら</2>",
+ "The first actionable screen which users encounter is the <1>Main Menu</1>": "プレイヤーが最初に目にする、操作できる画面は<1>メインメニュー</1>である",
+ "When starting a new game, players will be taken to <1>Character Customization</1>. After completing character customization, players will be shown the <2>Loading Screen</2>. The loading screen will also appear after loading or importing a previous save.": "新しいゲームを始めると、<1>キャラクターのカスタマイズ</1>に移る。キャラクターのカスタマイズが終わると、<2>ロード画面</2>が表示される。ロード画面は、以前のセーブデータをロードまたはインポートした後にも表示される。",
+ "During game, players can hit the C key to open the <1>Statistics</1> window. This window will display all skills and levels which the selected character has, as well as descriptions for each skill when the skill is hovered over with the mouse.": "ゲーム中に C キーを押すと、<1>ステータス</1>ウィンドウが開く。このウィンドウには、選択中のキャラクターのすべての技能とレベルが表示され、技能にマウスを重ねるとその説明も表示される。",
+ "In order to find out about what resources are nearby, players can make use of their selected character’s <1>Science</1> stat and <2>Prospect</2> the area. This opens a screen with statistics, wind speeds, and a heat map, the scale of which is determined by skill level.": "近くにどんな資源があるかを知るには、選択中のキャラクターの<1>科学</1>のステータスを使って、その地域の<2>資源調査</2>を行う。統計、風速、ヒートマップを示す画面が開き、その範囲は技能レベルで決まる。"
+}

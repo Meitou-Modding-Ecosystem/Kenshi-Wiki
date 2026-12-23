@@ -1,0 +1,6 @@
+{
+ "Generator II": "発電機II",
+ "Small Generator": "小型発電機",
+ "<1>Power</1> is the amount of electricity required to run and operate many buildings. It is necessary for most if not all automated production buildings as well as most research benches. Various <2>Technologies</2> can be researched to improve the production and <3>Storage</3> capacity of this resource.": "<1>電力</1>は、多くの建物を動かし、使うのに必要な電気の量である。すべてではないにしても、ほとんどの自動化された生産用の建物と、ほとんどの研究台に必要である。さまざまな<2>技術</2>を研究すると、この資源の生産量と<3>収納容器</3>の容量を増やせる。",
+ "<1>Power:</1> generating / required. <2>Battery charge:</2> current charge / maximum charge.": "<1>電力：</1>発電 / 必要。<2>バッテリーの充電：</2>現在の充電量 / 最大の充電量。"
+}

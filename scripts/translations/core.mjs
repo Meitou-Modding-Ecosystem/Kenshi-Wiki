@@ -80,6 +80,16 @@ export function replaceSegment($,{nodes,tags},translation){
   });
   put(parent,[...parent.children.slice(0,start),...built([before,...root.children,after].filter(c=>c!=='')),...parent.children.slice(start+nodes.length)]);
 }
+// The full stop, comma or colon that stood after a translated text, past any footnote mark, in the language's own form.
+export function replaceStop({nodes},translation,stops){
+  let last=nodes.at(-1);
+  while(!last.next&&inline.has(last.parent?.name))last=last.parent;
+  let next=last.next;while(next&&isTag(next)&&inline.has(next.name)&&!hasWords(next))next=next.next;
+  const mark=next&&isText(next)&&next.data.match(/^([.,:])(?=\s|$)/)?.[1];
+  if(!mark||!stops[mark])return;
+  const ended=/[。！？]$/.test(translation.replace(/<[^>]*>/g,''));
+  next.data=(ended?'':stops[mark])+next.data.slice(1).trimStart();
+}
 // The text with its numbers taken out: "3 open tasks" and "4 open tasks" are both "{#} open tasks".
 export function withoutNumbers(key){
   const values=[],masked=key.replace(/<\/?\d+\/?>|\d+(?:[.,]\d+)*/g,m=>m[0]==='<'?m:(values.push(m),'{#}'));
