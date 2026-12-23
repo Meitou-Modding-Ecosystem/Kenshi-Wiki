@@ -1,0 +1,12 @@
+{
+ "Need a merc?": "傭兵はいらないか？",
+ "Merc shop": "傭兵の店",
+ "<1>Mercenary Captains</1> are commanders within the <2>Mercenary Guild</2>. They can be found inside the bars in towns and waystations or wandering from town to town.": "<1>傭兵隊長</1>は、<2>傭兵ギルド</2>の指揮官である。町やウェイステーションのバーの中にいるか、町から町へ渡り歩いている。",
+ "<1>Mercenary Captains</1> are the representatives of their mercenary squad. Speaking to them allows you to hire them and whoever is following them as bodyguards (c.2,000 per day, max 2 days) or outpost protectors (c.1,000 per day, max 8 days).": "<1>傭兵隊長</1>は、自分の傭兵部隊の代表である。話しかけると、彼らと、付き従う者たちを、ボディガード（1日 2,000 キャット、最長2日）またはアウトポストの護衛（1日 1,000 キャット、最長8日）として雇うことができる。",
+ "Job's finished, time to go.": "仕事は終わりだ、もう行く。",
+ "Uhhh... guess you're not conscious... heh.": "えーっと……意識がないみたいだな……へっ。",
+ "...can't just leave you in the dirt...": "……地べたに転がしておくわけにもいかんか……",
+ "Fine, I'll guard you a little longer...": "わかったよ、もう少しだけ守ってやる……",
+ "Mercenary Captain guarding downed client": "倒れた依頼人を守る傭兵隊長",
+ "<1>Mercenary Captains</1>, depending on <2>Personality</2>, may continue bodyguarding the lone (one person in squad) player for an additional 6 hours if the player is down when the contract expires. Honorable and Dumb personalities will always do this regardless of squad size, but Traitorous personalities never will.": "<1>傭兵隊長</1>は、<2>性格</2>によっては、契約が切れたときにプレイヤーが倒れていると、1人きり（部隊に1人）のプレイヤーをさらに6時間守り続けることがある。「高潔」と「愚か」の性格は、部隊の人数にかかわらず必ずそうするが、「裏切り」の性格は決してしない。"
+}

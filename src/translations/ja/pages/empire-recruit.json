@@ -1,0 +1,6 @@
+{
+ "Hire me Empire 1": "Hire me Empire 1",
+ "I'm in trouble. The nobles will be coming for me soon, they'll probably send me off to the Vault and torture me... cut out my tongue...": "困ってるんだ。貴族どもがもうすぐ俺を捕まえに来る。たぶん収監所に送られて、拷問されて……舌を切り取られる……",
+ "<1>Empire Recruit is</1> a randomly named <2>Generic Recruit</2> available in the <3>United Cities</3>. They are citizens who seem to be in trouble with the nobles and will be indebted to you if you give them bribe money of c.3,000 to escape the guards.": "<1>帝国の志願者</1>は、<3>都市連合</3>にいる、無作為な名前の<2>一般の志願者</2>である。貴族と揉め事を起こしたらしい市民で、衛兵から逃れるための賄賂として 3,000 キャットを渡すと、恩に着る。",
+ "They have a Random <1>Personality</1> and after recruited will have the ‘Npc TOUGH Merc Aggro 2’ and ‘Npc TOUGH Merc Basic 1’ Dialogue Package. They can spawn as any race.": "無作為な<1>性格</1>を持ち、仲間にすると「Npc TOUGH Merc Aggro 2」と「Npc TOUGH Merc Basic 1」の会話パッケージを持つ。どの種族としても出現することがある。"
+}

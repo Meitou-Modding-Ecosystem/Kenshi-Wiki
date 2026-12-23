@@ -1,0 +1,13 @@
+{
+ "Hrm. Think yourself a warrior, flatskin?": "ふむ。自分を戦士だとでも思っているのか、フラットスキン？",
+ "Or is that sword just for decoration?": "それとも、その剣はただの飾りか？",
+ "Humorous.": "笑わせる。",
+ "Warrior mocking a <1>flatskin</1>": "<1>フラットスキン</1>をあざける戦士",
+ "<1>Shek Warriors</1> are warriors of the <2>Shek Kingdom</2>. They are the most numerous members of the Kingdom, being found as guards and residents of shops and towns, as well as being led by their stronger brethren - the <3>Hundred Guardians</3> - into battle.": "<1>シェクの戦士</1>は、<2>シェク王国</2>の戦士である。王国のメンバーの中で最も数が多く、店や町の衛兵や住人としているほか、より強い同胞である<3>シェク百人衆</3>に率いられて戦に赴く。",
+ "If a player’s base encroaches on Shek territory, these warriors will lead raids demanding tribute in the form of food.": "プレイヤーの拠点がシェクの領土に食い込んでいると、この戦士たちは襲撃を率いてきて、食料の貢ぎ物を要求する。",
+ "If <1>Esata the Stone Golem</1> is <2>killed or imprisoned</2> then the Shek Warriors will swear allegiance to <3>Flying Bull</3> and will start to spawn as members of the <4>Kral’s Chosen</4>": "<1>ストーンゴレムのエサタ</1>が<2>殺害または投獄</2>されると、シェクの戦士は<3>フライング・ブル</3>に忠誠を誓い、<4>クラル戦士団</4>のメンバーとして出現し始める",
+ "If the player is allied to <1>The Holy Nation</1>, they will randomly harrass the player and attack them at the gates.": "プレイヤーが<1>ホーリーネーション</1>と同盟していると、無作為にプレイヤーに嫌がらせをし、門で攻撃してくる。",
+ "An outsider. How... exotic. I'm curious, outsider, do you know much of the Shek custom?": "よそ者か。なんと……珍しい。よそ者よ、シェクの習わしについてはよく知っているのか？",
+ "Upon first time talking to a <1>Shek Warrior</1>, one may initiate dialogue to learn more about Shek customs and traditions.": "<1>シェクの戦士</1>に初めて話しかけたとき、会話をしてシェクの習わしや伝統について詳しく知ることができる。",
+ "Shek Warriors can lead the less important Shek Kingdom assaults against a <1>player’s outpost</1> such as <2>Tribute Round</2>, <3>Return For Tribute</3>, <4>Return for Blood</4> and <5>Shek Challengers</5>": "シェクの戦士は、<2>貢物の回収</2>、<3>貢物の逆襲</3>、<4>血の逆襲</4>、<5>シェクの挑戦者</5>など、<1>プレイヤーのアウトポスト</1>に対する、シェク王国のあまり重要でない襲撃を率いることがある"
+}

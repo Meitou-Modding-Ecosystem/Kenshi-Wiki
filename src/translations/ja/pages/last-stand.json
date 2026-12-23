@@ -1,0 +1,14 @@
+{
+ "1x Bar Last Stand (3)": "1x Bar Last Stand (3)",
+ "2x Shek Gate Guards (2)": "2x Shek Gate Guards (2)",
+ "6x Shek Fortress (1)": "6x Shek Fortress (1)",
+ "6x Shek Town Guard (0)": "6x Shek Town Guard (0)",
+ "5x Storage Shek (0)": "5x Storage Shek (0)",
+ "<1>Last Stand</1> is a <2>Shek</2> Fortress split up into 2 walled areas. The first area has two <3>Faction HQ</3> buildings, a <4>Bar</4>, a <5>Police Station</5> and a couple of ruined buildings. Its location can be revealed by reading the <6><7>Map</7> of the Shek Kingdom</6>": "<1>ラストスタンド</1>は、2つの壁に囲まれた区画に分かれた<2>シェク</2>の要塞である。1つ目の区画には、2つの<3>勢力の本部</3>の建物、<4>バー</4>、<5>憲兵駐在所</5>、いくつかの廃墟の建物がある。<6>シェク王国の<7>地図</7></6>を読むと場所がわかる",
+ "The other walled area has 4 <1>Police Stations</1>, a <2>Shek Weapon Shop</2>, a <3>Shek Armoury</3>, a <4>Faction HQ</4> and a couple of ruined buildings.": "もう1つの壁に囲まれた区画には、4つの<1>憲兵駐在所</1>、<2>シェクの武器屋</2>、<3>シェクの武具店</3>、<4>勢力の本部</4>、いくつかの廃墟の建物がある。",
+ "It is a place where older <1>Shek</1> go to prepare themselves for an honorable death against the <2>Bugmaster</2> (in the neighboring region <3>Arach</3>), this offers some unique dialog options with shek NPC’s inside the bar. If the Player returns to the bar after having defeated the Bugmaster the bartender will give the player a celebratory statement and a free grog.": "ここは、年老いた<1>シェク</1>が、（隣の<3>アラック</3>地方にいる）<2>バグマスター</2>と戦って名誉ある死を遂げる準備をしに行く場所である。そのため、バーの中のシェクの NPC との固有の会話の選択肢がある。バグマスターを倒した後にバーに戻ると、バーテンダーがプレイヤーを称え、グロッグを1杯ただでくれる。",
+ "There is also a chance for a player to encounter some <1>unique recruits</1> inside the bar here such as <2>Oron</2>, <3>Ruka</3>, <4>Rane the Giant</4> and <5>Kang</5>": "ここのバーでは、<2>オロン</2>、<3>ルカ</3>、<4>巨躯のレーン</4>、<5>カン</5>などの<1>ユニークな仲間</1>に出会えることもある",
+ "Last Stand and <1>Narko’s Trap</1> are the only two settlements with multiple walled areas.": "壁に囲まれた区画が複数ある集落は、ラストスタンドと<1>ナルコの罠</1>だけである。",
+ "Be careful if you are allied with opposing factions as entering the walled in area that contains the armoury will have guards that attack you unprovoked due to your affiliation with factions such as the Holy Nation. Going passive and blocking only will still give you a bounty as if you attacked. If you still intend to buy from the armoury you should prepare a disguise.": "対立する勢力と同盟している場合は注意すること。武具店のある壁に囲まれた区画に入ると、ホーリーネーションなどの勢力との関係を理由に、衛兵がいわれなく攻撃してくる。受動戦闘にして防御だけをしていても、攻撃したのと同じように懸賞金がかけられる。それでも武具店で買い物をするつもりなら、変装を用意した方がよい。",
+ "Despite this entire area being for the sole purpose of defeating <1>Bugmaster</1>, this place doesn’t cease to exist or change in scale if he is defeated.": "この場所全体が<1>バグマスター</1>を倒すことだけを目的としているのに、彼が倒されても、なくなったり規模が変わったりすることはない。"
+}

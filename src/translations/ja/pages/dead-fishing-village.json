@@ -1,0 +1,11 @@
+{
+ "Skeleton Repair Kit": "スケルトン修理キット",
+ "The <1>Dead Fishing Village</1> is a location inhabited by over 30 <2>ErrorCode 0x000000</2> skeletons. These skeletons are of the <3>Old Machines</3> faction and will attempt to “arrest” any characters which enter this location. The village consists of two Watchtowers and four Old Storm Houses filled with these robots. An attack on any of these houses will prompt reinforcements to arrive from all the others.": "<1>デッド漁村</1>は、30体を超える<2>ErrorCode 0x000000</2>のスケルトンが棲みついている場所である。このスケルトンは<3>古い機械</3>の勢力に属し、ここに入ったキャラクターを「逮捕」しようとする。村は、これらのロボットでいっぱいの2つの監視塔と4つの古いストームハウスから成る。どれか1軒を攻撃すると、他のすべての家から援軍が駆けつける。",
+ "These items are less likely to spawn in this location:": "次のアイテムは、この場所に出現する可能性が低い：",
+ "<1>Dried Meat</1>, <2>Greenfruit</2>, <3>Leather</3>, <4>Hacksaw</4>, <5>Cactus Rum</5>": "<1>ドライミート</1>、<2>グリーンフルーツ</2>、<3>なめし革</3>、<4>弓鋸</4>、<5>サボテンラム</5>",
+ "<1>Bread</1>, <2>Rice Bowl</2>, <3>Chewsticks</3>, <4>Cooked Vegetables</4>": "<1>パン</1>、<2>米料理</2>、<3>噛み棒</3>、<4>野菜料理</4>",
+ "Beware that the acid rain can occur in this area. Bring acid protection or materials to construct <1>tents</1> to wait out the rain.": "この地域では酸性雨が降ることがあるので注意すること。酸を防ぐ装備か、雨がやむのを待つ<1>テント</1>を建てる材料を持って行くこと。",
+ "<1>Iron Spiders</1> that belong to the same faction often roam these parts in large groups. Look out for enemy reinforcements in this area because groups of enemies can rush in one after another and overwhelm an unprepared group.": "同じ勢力に属する<1>アイアンスパイダー</1>が、大きな集団でこのあたりをよくうろついている。敵の集団が次々に押し寄せ、準備のできていない集団を圧倒することがあるため、この地域では敵の援軍に注意すること。",
+ "Once the reinforcements are called, the “Police” can be seen on the map with red dots.": "援軍が呼ばれると、「Police」が赤い点で地図に表示される。",
+ "Although the town is owned by the Fisher faction, no character in game exists who is a member of it.": "町は漁師の勢力のものだが、その勢力に属するキャラクターはゲーム内に存在しない。"
+}

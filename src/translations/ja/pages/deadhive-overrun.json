@@ -1,0 +1,12 @@
+{
+ "Mercenary Club": "傭兵の棍棒",
+ "Iron Stick": "鉄の棒",
+ "<1>Deadhive Overrun</1> is a ruin of a town which has been overtaken by <2>Fogmen</2>. This location is at the edge of <3>Okran’s Gulf</3> zone, to the north near the <4>Fog Islands</4>. Aside from potentially a <5>Fog Prince Head</5>, there is no major loot here.": "<1>デッドハイブオーバーラン</1>は、<2>フォグマン</2>に占拠された町の廃墟である。<4>フォグ・アイランド</4>に近い北部、<3>オクラン・ガルフ</3>の地域の端に位置する。<5>フォグプリンスの首</5>があるかもしれないことを除けば、大した戦利品はない。",
+ "Deadhive Overrun likely used to be a town controlled by <1>The Holy Nation</1>. It is unclear if this area was attacked and occupied by Fogmen, or was abandoned for other reasons, although the evidence available would suggest latter to be the case": "デッドハイブの侵攻跡は、おそらくかつて<1>ホーリーネーション</1>が支配していた町である。この場所がフォグマンに襲われて占拠されたのか、別の理由で放棄されたのかは明らかではないが、手がかりは後者を示している",
+ "Considering the distance from other areas, this place may have been a minor frontier outpost that was abandoned for serving little purpose.": "他の地域からの距離を考えると、ここは、ほとんど役に立たないために放棄された、辺境の小さなアウトポストだったのかもしれない。",
+ "Hive villages can be turned into something similar to this if the faction’s Hive Queen is harmed.": "勢力のハイブクイーンに危害が加えられると、ハイブの村がこれに似た状態になることがある。",
+ "This location can also spawn low grade weapons. These weapons have a chance of being made by <1>Unknown</1> and <2>Ancient</2>": "この場所には、グレードの低い武器も出現することがある。<1>無銘</1>や<2>古代</2>が作ったものである可能性がある",
+ "<1>Holy Military Bases</1> only get occupied by Fogmen if HN's military evacuates the area as a result of <2>Phoenix</2> taken out": "<1>ホーリーネーション軍基地</1>がフォグマンに占拠されるのは、<2>フェニックス</2>が倒された結果、ホーリーネーションの軍がその地域から撤退した場合だけである",
+ "<1>Hive Queen's</1> death causes <2>Fog Deathyards</2> to spawn in <3>Okran's Gulf</3>, but it doesn't switch any of the settlements such as <4>Stack</4>, <5>Holy Mines</5>, <6>Holy Military Base</6> to be occupied by Fogmen.": "<1>ハイブクイーン</1>の死により、<3>オクラン・ガルフ</3>に<2>フォグ・デスヤード</2>が出現するようになるが、<4>スタック</4>、<5>ホーリーネーション採掘場</5>、<6>ホーリーネーション軍基地</6>などの集落がフォグマンの占拠に変わることはない。",
+ "<1>Fog Deathyard</1> spawns only start infiltrating from <2>Fog Islands</2> if <3>Phoenix</3> is dead": "<1>フォグ・デスヤード</1>は、<3>フェニックス</3>が死亡している場合にだけ、<2>フォグ・アイランド</2>から入り込んで出現し始める"
+}

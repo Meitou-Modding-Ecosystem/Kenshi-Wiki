@@ -1,0 +1,12 @@
+{
+ "I'm surrounded by psychopaths... Oh god I'm surrounded by psychopaths...": "狂人どもに囲まれてる……ああ神様、狂人どもに囲まれてる……",
+ "Meatshield": "肉の盾",
+ "<1>Reaver Slaves</1> are the unreliable <2>whelps</2> of the <3>Reavers</3>. Reaver Slaves are members of the <4>Vagrants</4> faction. They can be found in small groups accompanying squads of <5>Blooded</5> and <6>Ironclads</6>, serving as their meat shields during fights, or locked in cages within <7>Reaver Camps</7> or <8>Ark</8>": "<1>奴隷のリーバー</1>は、<3>リーバー</3>の当てにならない<2>「犬コロ」</2>である。奴隷のリーバーは<4>放浪者</4>の勢力のメンバーである。小さな集団で<5>鮮血のリーバー</5>や<6>甲鉄のリーバー</6>の部隊に付き従い、戦闘中は肉の盾となっているほか、<7>リーバーキャンプ</7>や<8>アーク</8>の檻に閉じ込められている",
+ "Like other slaves, Reaver Slaves can become <1>Slave Recruits</1> if they are freed from their <2>Prisoner Shackles</2> and/or <3>Prisoner Cage</3>. During a fight, if one is able to defeat their masters before killing the slaves, they will also have a chance to join the player, just take care not to accidentally attack them after the fight.": "他の奴隷と同様、奴隷のリーバーは、<2>囚人の枷</2>や<3>囚人の檻</3>から解放すると<1>奴隷の仲間</1>になることがある。戦闘中、奴隷を殺す前に主人を倒せば、やはりプレイヤーに加わる可能性がある。ただし、戦闘の後に誤って攻撃しないよう注意すること。",
+ "Short Cleaver": "ショートクリーヴァー",
+ "They are referred to as “whelps” by the Reavers, though this is also <1>another rank</1> entirely.": "リーバーからは「犬コロ」と呼ばれるが、これはまったく<1>別の階級</1>の名前でもある。",
+ "Due to a bug(?) it is much harder to recruit this slave type (though not unique to this slave) when attempting to free them from their cages.": "バグ（？）のため、この種の奴隷は（この奴隷に限ったことではないが）、檻から解放して仲間にするのがはるかに難しい。",
+ "The bug causes slaves of Maniacal personality to be stuck in their cages without attempting to join. As such, only Honorable or Smart personality slaves can join the player.": "このバグにより、「狂気」の性格の奴隷は、加わろうとせずに檻の中に留まったままになる。そのため、プレイヤーに加わることができるのは「高潔」か「賢い」の性格の奴隷だけである。",
+ "The ‘bandit types’ personality these slaves possess never allows them to be Honorable, and only be rarely Smart, with every other personality having an equal chance of appearing. Because of this, it is very hard to recruit them from the reaver camps.": "この奴隷が持つ「bandit types」の性格の設定では、「高潔」になることは決してなく、「賢い」もまれで、その他の性格はどれも等しい確率で現れる。このため、リーバーキャンプから仲間にするのは非常に難しい。",
+ "Slaves freed by killing their patrolling reaver masters are unaffected.": "巡回中のリーバーの主人を殺して解放した奴隷には影響しない。"
+}

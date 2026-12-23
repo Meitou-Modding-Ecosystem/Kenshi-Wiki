@@ -1,0 +1,14 @@
+{
+ "Deadcat Civilian": "Deadcat Civilian",
+ "Deadcat Fish Shop": "Deadcat Fish Shop",
+ "Outlands Fishing Village": "アウトランドの漁村",
+ "Northern Coast Fishing Village": "ノーザンコーストの漁村",
+ "There are two locations called <1>Fishing Village</1> in Kenshi.": "Kenshi には<1>漁村</1>と呼ばれる場所が2つある。",
+ "There is one Fishing Village North of <1>World’s End</1> in <2>Northern Coast</2> which is a quaint town with piers and shacks by the sea side. The town is owned by the <3>Deadcat</3> faction. Small herds of <4>goats</4> can usually be found nearby. Residents complain of nearby <5>Cannibals</5>. <6>Tech Hunters</6> and <7>Flotsam Ninjas</7> can often be found in the nearby area. The town contains a bar as well as a general item trader shop and a fish salesmen.": "1つは、<2>ノーザンコースト</2>の<1>ワールドエンド</1>の北にある漁村で、海辺に桟橋と小屋が並ぶ趣のある町である。町は<3>デッドキャット</3>の勢力のものである。普通は近くに<4>Goats</4>の小さな群れがいる。住民は、近くの<5>カニバル</5>について不平を言う。周辺には<6>テックハンター</6>や<7>浮浪ニンジャ</7>もよくいる。町にはバーのほか、雑貨の店と魚の売人がいる。",
+ "The other Fishing Village is walled village in <1>The Outlands</1> East of <2>Black Scratch</2>. It is also owned by the <3>Deadcat</3> faction. This town is threatened by <4>Grass Pirates</4> and <5>Reavers</5>. The only service this town contains is a <6>bar</6> and two fish shops.": "もう1つの漁村は、<2>ブラックスクラッチ</2>の東、<1>アウトランド</1>にある壁に囲まれた村である。これも<3>デッドキャット</3>の勢力のものである。この町は<4>グラス・パイレーツ</4>と<5>リーバー</5>に脅かされている。町にある店は、<6>バー</6>と2軒の魚屋だけである。",
+ "<1>Green Finger</1>, <2>Hobbs</2>, <3>Horse</3> and <4>Soman</4> could be recruited in a fishing village.": "<1>グリーンフィンガー</1>、<2>ホッブズ</2>、<3>ホース</3>、<4>ソマン</4>は、漁村で仲間にできることがある。",
+ "Both towns will be <1>taken over</1> by the <2>Slave Traders</2> if <3>Tinfist</3> is killed (<4>Fishing Village, Slave Traders</4>": "<3>ティンフィスト</3>が殺されると、両方の町が<2>奴隷トレーダー</2>に<1>占領される</1>（<4>漁村、奴隷トレーダー</4>",
+ "There appears to be an override bug with the The Outlands Fishing Village, as technically it is supposed to belong to the <1>United Cities</1> faction according to its FCS data. The mod, <2><3>Fixed Fishing Village</3></2>, resolves this issue.": "アウトランドの漁村にはオーバーライドの不具合があるようで、FCS のデータによれば、本来は<1>都市連合</1>の勢力に属するはずである。MOD の <2><3>Fixed Fishing Village</3></2> がこの問題を解決する。",
+ "Subsections of Outlands Fishing Village": "「アウトランドの漁村」の小見出し",
+ "Northern Coast Fishing Village facts": "ノーザンコーストの漁村の情報"
+}

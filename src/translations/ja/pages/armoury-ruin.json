@@ -1,0 +1,9 @@
+{
+ "Skeleton Repair Kit": "スケルトン修理キット",
+ "Greyshelf (Northern Armoury Ruin)": "グレイシェルフ（北部の武器庫の遺跡）",
+ "Greyshelf (Eastern Armoury Ruin)": "グレイシェルフ（東部の武器庫の遺跡）",
+ "<1>Armoury Ruins</1> are <2>Lost Armouries</2> which have been damaged and are no longer securely locked. They may still have some of the loot which Lost Armouries contain. They are not guarded by <3>Security Spiders</3> in the way which Lost Armouries are.": "<1>武器庫の遺跡</1>は、損傷し、もはや厳重に閉ざされていない<2>失われた武器庫</2>である。失われた武器庫にある戦利品の一部がまだ残っていることがある。失われた武器庫とは違い、<3>警備スパイダー</3>に守られてはいない。",
+ "<1>Greyshelf</1> (Northern Armoury Ruin)": "<1>グレイシェルフ</1>（北部の武器庫の遺跡）",
+ "<1>Greyshelf</1> (Eastern Armoury Ruin)": "<1>グレイシェルフ</1>（東部の武器庫の遺跡）",
+ "Sometimes the items may not load in correctly which may lead to double the spawns (Double the items listed here) or nothing at all.": "アイテムが正しく読み込まれず、出現数が2倍（ここに挙げたアイテムの2倍）になったり、何も出現しなかったりすることがある。"
+}

@@ -1,0 +1,6 @@
+{
+ "Ah, to hell with it, I've got nothing left to lose apart from the rags on my back! And there's something about you, you seem like my kinda guy. Let's go, you and me, we stick together!": "ああ、もうどうにでもなれだ。背中のぼろ着のほかに失うものなんて何もないんだから！それに、あんたには何かあるね。気が合いそうだ。行こう、あんたと私、一緒にやっていくのさ！",
+ "<1>Red</1> is a <2>Unique Recruit</2>. She can be found in <3>Bark</3>, wandering around the city. She has a Brave personality. Beneath her face-obscuring hat and rags, she has bright red hair, quite possibly the source of her nickname.": "<1>レッド</1>は、<2>ユニークな仲間</2>である。<3>バーク</3>の街をうろついている。「勇敢」の性格を持つ。顔を隠す帽子とぼろ着の下には鮮やかな赤い髪があり、それがあだ名の由来である可能性が高い。",
+ "If the player has more than c.200, and is in a squad smaller than 5, Red has a chance to pickpocket them when in talking range. The player can immediately talk to Red to demand their money back. Choosing non-aggressive dialogue will eventually lead to asking Red to join the player. [She gives the money back after joining the player.]": "プレイヤーが 200 キャットを超える金を持ち、部隊が5人未満だと、レッドは話せる距離に来たときに金をすり取ることがある。プレイヤーはすぐにレッドに話しかけて、金を返すよう求められる。攻撃的でない会話を選ぶと、やがてレッドを仲間に誘うことになる。[仲間になった後、金を返してくれる。]",
+ "Red will not join if the player has more than c.100,000 and more than one backpack, instead running away.": "プレイヤーが 100,000 キャットを超える金と、2つ以上のバックパックを持っていると、レッドは加わらずに逃げ出す。"
+}

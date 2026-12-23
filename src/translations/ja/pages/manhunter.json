@@ -1,0 +1,7 @@
+{
+ "They will not target the player if the player is allied with either <1>United Cities</1> or <2>Traders Guild</2>, if there are any police nearby, if they are inside an NPC town, or if they are lesser in number than the player’s squad. Although if the character in question IS indeed an escaped slave, they will still try to recapture them, nonetheless.": "<1>都市連合</1>か<2>トレーダーズギルド</2>と同盟している場合、近くに憲兵がいる場合、NPC の町の中にいる場合、またはプレイヤーの部隊より人数が少ない場合は、プレイヤーを狙わない。ただし、そのキャラクターが本当に逃亡奴隷であれば、それでも連れ戻そうとする。",
+ "These ones kinda look like escaped slaves, don't you think?": "こいつら、なんだか逃亡奴隷みたいに見えないか？",
+ "Manhunter considering an attack": "攻撃を考えている人狩り",
+ "<1>Manhunters</1> are the sole members of the <2>Manhunters</2> faction. They roam and patrol around <3>United Cities</3> territories in groups of 5-14, hoping to capture any slave they find.": "<1>人狩り</1>は、<2>人狩り</2>の勢力の唯一のメンバーである。5～14人の集団で<3>都市連合</3>の領土をうろつき、巡回して、見つけた奴隷を捕らえようとしている。",
+ "Occasionally, if there are no witnesses, they will attempt to attack and capture freemen to pass them off as escaped slaves even if doing so is clearly a very bad idea. In these situations, fighting back in self-defense will not incur a <1>bounty</1>, however losing may result in some or all of your involved characters being captured as <2>slaves</2>": "目撃者がいないと、明らかに無謀な場合でも、自由民を襲って捕らえ、逃亡奴隷だと偽ろうとすることがある。このような場合、正当防衛で反撃しても<1>懸賞金</1>はかけられないが、負けると、関わったキャラクターの一部または全員が<2>奴隷</2>として捕らえられることがある"
+}

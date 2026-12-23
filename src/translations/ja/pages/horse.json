@@ -1,0 +1,6 @@
+{
+ "Here's the deal, drifter, I'm a treasure hunter and I got a real juicy tip on a valuable looting spot. Thing is, my squad got killed off by those blasted cannibals, so here I am recuperating in this dusty old snore fest of a village...": "いいか、放浪者、俺は宝探しをしていて、値打ちものを漁れる場所の、とびきりの情報をつかんだんだ。ところが、あの忌々しいカニバルどもに部隊を皆殺しにされて、こうして、このほこりまみれの退屈な村で傷を癒してるってわけさ……",
+ "<1>Horse</1> is a <2>Unique Recruit</2> treasure hunter. He can be found in the Bar in <3>Fishing Village</3> in the <4>Northern Coast</4>. He needs 4,500 Cats to pay off his bill at the <5>Deadcat Bar</5>. He can be easily recognized with his facial red “war paint”, unseen on other Shek warriors and a legacy of the <6>region</6> he presumably travelled.": "<1>ホース</1>は、宝探しをする<2>ユニークな仲間</2>である。<4>ノーザンコースト</4>の<3>漁村</3>のバーにいる。<5>デッドキャットのバー</5>のツケを払うのに 4,500 キャットを必要としている。顔の赤い「戦化粧」で簡単に見分けられる。これは他のシェクの戦士には見られないもので、彼が旅したと思われる<6>地方</6>の名残である。",
+ "He has a Traitorous <1>Personality</1> and his own unique player dialogue package, as well as 9 unique dialogue lines.": "「裏切り」の<1>性格</1>を持ち、独自のプレイヤー用会話パッケージと、9行の固有の台詞を持つ。",
+ "Horse has a .bod assigned to him which is for a Greenlander. As he is set to spawn as a Shek this causes him to retain the facial hair of the Greenlander while still being a Shek.": "ホースには、グリーンランド人用の .bod が割り当てられている。シェクとして出現するよう設定されているため、シェクでありながらグリーンランド人のひげを残している。"
+}

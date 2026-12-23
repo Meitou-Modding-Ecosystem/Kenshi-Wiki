@@ -1,0 +1,14 @@
+{
+ "I just want to live... I... need... food!": "ただ生きたい……俺……には……食べ物が！",
+ "desperate Servant attacks": "必死の召使の攻撃",
+ "<1>Escaped Servants</1> are members of the <2>Holy Nation Outlaws</2>. As their name and faction implies, they are escaped criminals such as <3>Lower Servants</3> and <4>Rebirth Slaves</4> who originated from the <5>Holy Nation</5>": "<1>逃亡した召使</1>は、<2>ホーリーネーションの追放者</2>のメンバーである。名前と勢力が示すとおり、<5>ホーリーネーション</5>から逃げてきた、<3>召使(低級)</3>や<4>リバースの奴隷</4>などの犯罪者である",
+ "They spawn in groups of 1 to 8. They can infrequently to rarely spawn in the <1>Border Zone</1>, <2>Cannibal Plains</2>, <3>Dreg</3>, <4>Fog Islands</4>, <5>Okran’s Gulf</5>, <6>Okran’s Pride</6>, <7>Okran’s Valley</7>, <8>Skinner’s Roam</8>, and <9>Vain</9> as homeless spawns. The Hub’s is controlled by the <10>Holy Nation Outlaws</10>, so they may also spawn as a patrol squad from <11>The Hub</11> and patrol near it.": "1～8人の集団で出現する。拠点を持たない部隊として、<1>ボーダーゾーン</1>、<2>カニバル・プレーン</2>、<3>ドレッグ</3>、<4>フォグ・アイランド</4>、<5>オクラン・ガルフ</5>、<6>オクラン・プライド</6>、<7>オクラン・バレー</7>、<8>スキナーズ・ローム</8>、<9>ヴェイン</9>に、時おり、あるいはまれに出現する。ハブは<10>ホーリーネーションの追放者</10>が支配しているため、<11>ハブ</11>からの巡回部隊として出現し、その近くを巡回することもある。",
+ "An Escaped Servant will likely attack any nearby squad, although less likely compared to a <1>Hungry Bandit</1>. If they find unconscious characters, they search them and loot any <2>food</2> items. As well as butcher any animal.": "逃亡した召使は近くのどの部隊も攻撃しがちだが、<1>餓えた野盗</1>ほどではない。気絶したキャラクターを見つけると、調べて<2>食料</2>を漁る。また、動物がいれば解体する。",
+ "Help! Help me, please!": "助けて！助けてください！",
+ "I'm hurt, I need aid...": "怪我をしたんだ、手当てを……",
+ "I can barely walk... The dogs will eat me alive if you leave me out here!": "もう歩くのもやっとだ……ここに置いて行かれたら、犬に生きたまま食われちまう！",
+ "Take me with you, please... don't leave me like this...": "頼む、一緒に連れて行ってくれ……こんなまま置いて行かないで……",
+ "I've been through too much to die alone like this...": "こんなふうに一人で死ぬには、つらい目に遭いすぎた……",
+ "An <1>Escaped Servant</1>, if alone in the squad and is wounded, can initiate dialogue with the player nearby. Selecting the right choices will allow the player to recruit them.": "<1>逃亡した召使</1>が部隊に一人きりで負傷していると、近くにいるプレイヤーに話しかけてくることがある。正しい選択肢を選べば、仲間にできる。",
+ "Holy Nation Outlaws were introduced in the v0.90 beta update.": "ホーリーネーションの追放者は、ベータ版 v0.90 の更新で追加された。"
+}

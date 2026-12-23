@@ -1,0 +1,11 @@
+{
+ "Didn't think we'd let you face the Holy Nation without us, did you?": "私たち抜きで、あんたたちをホーリーネーションに立ち向かわせると思った？",
+ "We fight together, or we die together...": "共に戦うか、共に死ぬかだ……",
+ "Good luck, my friends.": "幸運を、友よ。",
+ "<1>Yayoi</1> is a member of the <2>Flotsam Ninjas</2>": "<1>ヤヨイ</1>は、<2>浮浪ニンジャ</2>のメンバーである",
+ "She is intended to be the leader of an Ally Reinforcements <1>Event</1>, arriving at the player’s Outpost with 4-10 <2>Flotsam Ninja</2> characters to protect the player from base assaults by <3>The Holy Nation</3>, including <4>Wrath of God</4>. However, she does not actually spawn in game.": "彼女は味方の増援<1>イベント</1>のリーダーになる予定で、4～10人の<2>浮浪ニンジャ</2>とともにプレイヤーのアウトポストに到着し、<4>神の怒り</4>を含む<3>ホーリーネーション</3>の拠点への襲撃からプレイヤーを守るはずだった。しかし、実際にはゲームに出現しない。",
+ "Her event is set to not trigger if <1>Moll</1> is <2>killed or imprisoned</2> or if the player is allied with the <3>Shek Kingdom</3>": "彼女のイベントは、<1>モール</1>が<2>殺害または投獄</2>されているか、プレイヤーが<3>シェク王国</3>と同盟していると発生しないように設定されている",
+ "She has a c.30,000 Bounty from <1>The Holy Nation</1>. They wear [Specialist] armour (5% chance of [Masterwork]) and have weapons manufactured by <2>Skeleton Smiths</2>. She has a Brave <3>Personality</3> and no unique dialogue aside from announcement dialogue when she arrives at the player’s Outpost.": "<1>ホーリーネーション</1>から 30,000 キャットの懸賞金をかけられている。[Specialist]（熟練）の防具を着け（5% の確率で [Masterwork]（傑作））、<2>スケルトン鍛冶師</2>の武器を持つ。「勇敢」の<3>性格</3>を持ち、プレイヤーのアウトポストに到着したときの告知の台詞のほかに、固有の会話はない。",
+ "The issue regarding Yayoi not spawning appears to be due to a missing squad template. The mod, <1>Yayoi Appears</1>, was made to fix this issue.": "ヤヨイが出現しない問題は、部隊テンプレートの欠落が原因のようである。この問題を直すために、<1>Yayoi Appears</1> という MOD が作られた。",
+ "This character shares the same name as someone listed in the <1>Credits</1> under Additional Translators.": "このキャラクターは、<1>クレジット</1>の「追加の翻訳者」に載っている人物と同じ名前である。"
+}

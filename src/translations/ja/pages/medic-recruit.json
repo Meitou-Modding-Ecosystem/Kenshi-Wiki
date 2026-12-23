@@ -1,0 +1,11 @@
+{
+ "hire medic": "hire medic",
+ "Dumb Personality": "「愚か」の性格",
+ "Maniacal Personality": "「狂気」の性格",
+ "Need to hire a good medic? I've got plenty of experience.": "腕のいい医者を雇わないか？経験は豊富だぞ。",
+ "<1>Medic Recruit</1> is a randomly named <2>Generic Recruit</2>. They are a medic looking for work. They can be hired for c.6,000.": "<1>医療士の志願者</1>は、無作為な名前の<2>一般の志願者</2>である。仕事を探している医者で、6,000 キャットで雇える。",
+ "They can be found in <1>Eyesocket</1>, <2>Slave Markets</2>, <3>Black Scratch</3>, <4>Flats Lagoon</4>, <5>Smugglers Bar</5>, any <6>Waystation</6>, and <7>World’s End</7>. They can also be found in locations controlled by <8>Deadcat</8> or <9>Empire Peasants</9>. They have a chance of spawning in any town controlled by the <10>United Cities</10>, including when the location is “malnourished”.": "<1>アイソケット</1>、<2>奴隷マーケット</2>、<3>ブラックスクラッチ</3>、<4>フラットラグーン</4>、<5>密売人のバー</5>、どの<6>ウェイステーション</6>にも、<7>ワールドエンド</7>にもいる。<8>デッドキャット</8>や<9>帝国の百姓</9>が支配する場所にもいる。<10>都市連合</10>が支配するどの町にも、「食料不足」のときを含めて出現することがある。",
+ "Their race is determined by their faction (<1>Drifters</1>). They commonly have a Smart <2>Personality</2> and after recruited have the “Player CIVILIAN” Dialogue Package.": "種族は勢力（<1>放浪者</1>）によって決まる。多くの場合「賢い」の<2>性格</2>を持ち、仲間にすると「Player CIVILIAN」の会話パッケージを持つ。",
+ "*Grumbling*... Unfit for medicine, how stupid can they be... Not a one of 'em has seen what goes on in the field.": "*ぶつぶつ*……医者に向いていないだと、どこまで馬鹿なんだ……現場で何が起きてるか、誰一人見たこともないくせに。",
+ "The secret to fighting infection?... rub sand in the wound. That's our little secret okay, traveller? Need to hire a doctor?": "感染と戦う秘訣か？……傷に砂をすり込むのさ。俺たちだけの秘密だぞ、旅人さん？医者を雇うかい？"
+}

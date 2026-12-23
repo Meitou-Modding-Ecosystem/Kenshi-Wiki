@@ -1,0 +1,10 @@
+{
+ "Civilian": "Civilian",
+ "Warrior": "Warrior",
+ "Tough": "Tough",
+ "There are 6 separate <1>Slave</1> characters in Kenshi. All of them have randomized names and the same stats. They all belong to the <2>Outlaw</2> Faction and are typically enslaved by the <3>Slave Traders</3>": "Kenshi には6種類の<1>奴隷</1>のキャラクターがいる。全員が無作為な名前と同じステータスを持つ。すべて<2>アウトロー</2>の勢力に属し、普通は<3>奴隷トレーダー</3>の奴隷にされている",
+ "They can also spawn with the <1>Noble Hunter</1>. In that instance they will be slaves of the <2>United Cities</2>": "<1>貴族のハンター</1>とともに出現することもある。その場合は<2>都市連合</2>の奴隷である",
+ "There are many different Dialogue Packages which slaves can have which are assigned to them by their respective character.": "奴隷が持ちうる会話パッケージは数多くあり、それぞれのキャラクターによって割り当てられている。",
+ "The respective character of the slave determines the relative chance for the slave to spawn as a particular race, and the relative chance for the slave to spawn as a particular personality. Whether or not a slave joins the player faction is more determined by their <1>Personality</1> rather than by their race, but in some cases both race and personality affects the chance of joining.": "奴隷がどのキャラクターかによって、特定の種族として出現する相対確率と、特定の性格で出現する相対確率が決まる。奴隷がプレイヤーの勢力に加わるかどうかは、種族よりも<1>性格</1>によって決まるが、場合によっては種族と性格の両方が加わる確率に影響する。",
+ "Tough (not Hiver)": "タフ（ハイブ以外）"
+}

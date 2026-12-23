@@ -1,0 +1,8 @@
+{
+ "<1>Katana</1>, <2>Horse Chopper</2>, <3>Topper</3>, <4>Guardless Katana</4>, <5>Ringed Sabre</5>, <6>Nodachi</6>, <7>Ninja Blade</7>, <8>Plank</8>, <9>Wakizashi</9>": "<1>刀</1>、<2>斬馬刀</2>、<3>長巻</3>、<4>鍔無刀</4>、<5>九環刀</5>、<6>野太刀</6>、<7>ニンジャ刀</7>、<8>板剣</8>、<9>脇差</9>",
+ "Sword for hire": "雇われ剣士",
+ "Need a sword? I can be your sword... or whatever else you want me to be...": "剣が必要かい？俺があんたの剣になろう……何でも、あんたの望むものになるぜ……",
+ "<1>Recruit</1> is a randomly named <2>Generic Recruit</2>. They are a person looking for work. They can be hired for c.3,000.": "<1>志願者</1>は、無作為な名前の<2>一般の志願者</2>である。仕事を探している人物で、3,000 キャットで雇える。",
+ "They have a chance of spawning in any town controlled by the <1>United Cities</1>, including when the location is “malnourished”. They can be found in <2>Black Scratch</2>, <3>Eyesocket</3>, <4>Flats Lagoon</4>, <5>Slave Markets</5>, <6>Smugglers Bar</6>, any <7>Waystation</7>, <8>World’s End</8>, and, depending on certain <9>World States</9>, in <10>Bark</10>, <11>Blister Hill</11>, <12>Clownsteady</12>, or <13>Sho-Battai</13>. They can also be found in locations controlled by <14>Deadcat</14> or <15>Empire Peasants</15>": "<1>都市連合</1>が支配するどの町にも、「食料不足」のときを含めて出現することがある。<2>ブラックスクラッチ</2>、<3>アイソケット</3>、<4>フラットラグーン</4>、<5>奴隷マーケット</5>、<6>密売人のバー</6>、すべての<7>ウェイステーション</7>、<8>ワールドエンド</8>にいるほか、特定の<9>ワールドステート</9>によっては<10>バーク</10>、<11>ブリスターヒル</11>、<12>クラウンステディ</12>、<13>ショーバタイ</13>にもいる。<14>デッドキャット</14>や<15>帝国の百姓</15>が支配する場所にもいる",
+ "Their race is randomly determined by the weighted race chances of their faction (<1>Drifters</1>). They have a random <2>Personality</2> and after recruited have the “Player TOUGH Merc” Dialogue Package.": "種族は、所属する勢力（<1>放浪者</1>）の重み付きの種族の確率によって無作為に決まる。無作為な<2>性格</2>を持ち、仲間にすると「Player TOUGH Merc」の会話パッケージを持つ。"
+}

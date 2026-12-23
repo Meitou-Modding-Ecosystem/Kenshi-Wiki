@@ -1,0 +1,6 @@
+{
+ "<1>Weak Thralls</1> are the weakest members of the faction <2>Thrall Masters</2>. There are ten Weak Thralls in the <3>Tower of Abuse</3>. They can also be found in squads roaming <4>The Eye</4>, <5>Venge</5> and the <6>Grey Desert</6>. These squads can contain 2 to 22 Weak Thralls.": "<1>小型スラル</1>は、<2>スラルマスター</2>の勢力で最も弱いメンバーである。<3>虐待の塔</3>には10体の小型スラルがいる。<4>ジ・アイ</4>、<5>ヴェンジ</5>、<6>グレイ・デザート</6>をうろつく部隊にもいる。この部隊には、2～22体の小型スラルが含まれることがある。",
+ "<1>Rag Loincloth</1> or none": "<1>ボロの腰巻</1>、またはなし",
+ "if recruited with a mod, or if they are in a situation that requires use of certain skills, their lack of a head counts as an injury.": "MOD で仲間にした場合や、特定の技能を使う必要がある状況では、頭がないことが負傷として扱われる。",
+ "While most of Skeletons possess the sturdy 200 HP body model, Weak Thralls are among the few models that have 120HPs. Since all of the Weak Thralls use the 120 HP model and <1>very</1> <2>few</2> other models that use the 150HP model body, it can be assumed that the weaker, perhaps service-oriented or creative-minded, skeleton models where enthralled en-masse by their stronger 200HP cousins after the fall of the ancient empires.": "ほとんどのスケルトンは頑丈な HP 200 の体型だが、小型スラルは HP 120 の数少ない型の1つである。すべての小型スラルが HP 120 の型で、HP 150 の体型を使う型も<1>ごく</1><2>わずか</2>しかないことから、古代の帝国が滅んだ後、より弱い、おそらくサービス向けか創造的な型のスケルトンが、HP 200 のより強い同族によって大量にスラル化されたと推測できる。"
+}

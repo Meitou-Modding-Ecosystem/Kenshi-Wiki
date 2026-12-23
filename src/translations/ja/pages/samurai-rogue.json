@@ -1,0 +1,14 @@
+{
+ "Surrender your food!": "食料をよこせ！",
+ "For the Empire!": "帝国のために！",
+ "-Samurai Rogue attacking": "- 襲いかかる悪徒サムライ",
+ "<1>Samurai Rogues</1> are members of the <2>United Cities</2>. They appear to be ex-<3>Samurai Sergeants</3> turned to banditry after the <4>Noble Circle</4> that employed them was incapacitated.": "<1>悪徒サムライ</1>は、<2>都市連合</2>のメンバーである。雇い主の<4>貴族会</4>が無力化された後に盗賊に転じた、元<3>サムライ軍曹</3>のようである。",
+ "Alternatively, they may be bandits employed by the government to rob wanderers for emergency provisions needed by the government after the loss of food supplies from now-destroyed slave camps.": "あるいは、奴隷キャンプが破壊されて食料の供給を失った政府が、必要な非常食を確保するため、旅人から奪うよう雇った盗賊なのかもしれない。",
+ "They spawn in groups of 4 ~ 13.": "4～13人の集団で出現する。",
+ "Only when specific nobles with the <1>Noble Circle</1> perishes will they start to spawn at specific location:": "<1>貴族会</1>の特定の貴族が死んで初めて、特定の場所に出現し始める：",
+ "The deaths of <1>Sanda</1>, <2>Inaba</2>, <3>Nagata</3>, <4>Yoshinaga</4> and <5>Tengu</5> cause them to start spawning in the <6>Northern Coast</6>, <7>Sinkuun</7>, <8>Skimsands</8>, <9>Stormgap Coast</9>, <10>The Eye</10>, <11>The Great Desert</11>, and <12>The Outlands</12>": "<1>サンダ</1>、<2>イナバ</2>、<3>ナガタ</3>、<4>ヨシナガ</4>、<5>テング</5>が死亡すると、<6>ノーザンコースト</6>、<7>シンクーン</7>、<8>スキムサンド</8>、<9>ストームギャップ・コースト</9>、<10>ジ・アイ</10>、<11>グレート・デザート</11>、<12>アウトランド</12>に出現し始める",
+ "The following will trigger if <1>Tengu</1> is still alive:": "<1>テング</1>がまだ生きていれば、次のことが起こる：",
+ "The deaths of <1>Ren</1> and <2>Haga</2> cause them to start spawning malnourished in <3>Bast</3> and <4>The Great Desert</4>": "<1>レン</1>と<2>ハガ</2>が死亡すると、<3>バスト</3>と<4>グレート・デザート</4>に食料不足の状態で出現し始める",
+ "The deaths of <1>Ren</1> and <2>Ruben</2> cause them to start spawning malnourished in <3>Heng</3>, <4>Skimsands</4> and <5>The Eye</5>": "<1>レン</1>と<2>ルーベン</2>が死亡すると、<3>ヘング</3>、<4>スキムサンド</4>、<5>ジ・アイ</5>に食料不足の状態で出現し始める",
+ "They are likely to have a Maniacal, Brave, or Traitorous <1>Personality</1>": "「狂気」、「勇敢」、「裏切り」のいずれかの<1>性格</1>を持つことが多い"
+}
