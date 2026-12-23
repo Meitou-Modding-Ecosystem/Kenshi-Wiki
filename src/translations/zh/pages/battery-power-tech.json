@@ -1,0 +1,5 @@
+{
+ "+10 Power to <1>Battery Bank</1>": "<1>蓄电池</1>电力 +10",
+ "<1>Battery Power</1> is <2>Electrics Tech</2> which allows the player to upgrade their <3>Battery Bank</3> buildings. This research does not require the buildings to be rebuilt and will be implemented instantaneously.": "<1>电力</1>是一项<2>电路科技</2>，允许玩家升级自己的<3>蓄电池</3>建筑。这项研究不需要重建建筑，会立即生效。",
+ "This research is good for players who have large bases or simply want to use more <1>power</1> without more generators.": "对于拥有大型基地，或只是想在不增加发电机的情况下使用更多<1>电力</1>的玩家，这项研究很不错。"
+}

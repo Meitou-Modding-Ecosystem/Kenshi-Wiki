@@ -1,0 +1,17 @@
+{
+ "It's begun. With the devil child purged, the nest has been riled and the Golem's forces have already started warring in the holy plains. I pray for the southern cities... but the capital's defences are down at least. Our forces are on their way to Stenn. We can destroy the horned barbarians once and for all. The devil war will finally come to an end and we'll see peace again after hundreds of years...": "开始了。恶魔之子被清除后，巢穴已被激怒，石魔的军队已经开始在神圣平原上作战。我为南方的城市祈祷……但至少首都的防御已经瓦解。我们的军队正在前往斯坦。我们可以一劳永逸地消灭长角的野蛮人。恶魔战争终将结束，数百年之后我们将再次看到和平……",
+ "x2 Shek Gate Guards {2}": "x2 Shek Gate Guards {2}",
+ "x2 Shek Bar {2}": "x2 Shek Bar {2}",
+ "x1 General Shop {2}": "x1 General Shop {2}",
+ "x1 Shek Weapon Shop {1}": "x1 Shek Weapon Shop {1}",
+ "x1 Shek Armor Shop {1}": "x1 Shek Armor Shop {1}",
+ "x1 Travel Gear {1}": "x1 Travel Gear {1}",
+ "x1 Shek Storage {1}": "x1 Shek Storage {1}",
+ "x1 Thieves Guild {1}": "x1 Thieves Guild {1}",
+ "x1 Adventurer Mechanical Shop {0}": "x1 Adventurer Mechanical Shop {0}",
+ "If <1>Seto</1> is killed, <2>Admag</2> will have a notable lack of military population to reflect the increased <3>Shek Kingdom</3>’s patrols around <4>Okran’s Gulf</4> and <5>Okran’s Pride</5>. Indicating that they’ve weakened themselves after throwing out most of their warriors against HN forces.": "如果<1>濑户</1>被杀死，<2>阿德马克</2>会明显缺少军事人口，以反映<3>沙克王国</3>在<4>奥克兰之湾</4>和<5>奥克兰之傲</5>周围增加的巡逻队。这表明他们把大部分战士投入与圣国军队作战后削弱了自己。",
+ "Notably, these are the most significant changes": "值得注意的是，以下是最显著的变化",
+ "Shek HQ will only have 1 <1>Five Invincible</1> now instead of 4 (decrease of 75%).": "沙克族总部现在只有 1 名<1>无敌五人组</1>，而不是 4 名（减少 75%）。",
+ "<1>Police Stations</1> will only have 2 ~ 3 <2>Hundred Guardians</2> instead of 5 ~ 7 (decrease of ~60%).": "<1>派出所</1>现在只有 2 ~ 3 名<2>百团守卫</2>，而不是 5 ~ 7 名（减少约 60%）。",
+ "<1>Note</1>: Some bugs may cause the town’s overall population to <2>increase</2> in the town interface icon, contrary to the lore.": "<1>注意</1>：一些漏洞可能导致城镇界面图标中的总人口<2>增加</2>，与传说相反。"
+}

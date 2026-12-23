@@ -1,0 +1,9 @@
+{
+ "Characters of this race gain experience in these Statistics at a slightly faster rate than normal.": "该种族的角色获得这些能力值经验的速度略快于正常。",
+ "Characters of this race gain experience in these Statistics at a slightly slower rate than normal.": "该种族的角色获得这些能力值经验的速度略慢于正常。",
+ "These <1>Unique Recruits</1> spawn as a member of this race.": "这些<1>特殊可招募角色</1>以该种族的成员刷新。",
+ "<1>Soldierbots</1>, not to be confused with <2>Log-heads</2>, are a <3>Race</3> in Kenshi. They’re a specific model of <4>Skeleton</4>. The Soldierbot is the only guaranteed Skeleton <5>subrace</5> you can recruit (only <6>one character</6>). They have superior hit chances, (2) vision range multiplier as well as (3) heal rate when compared to a <7>Skeleton</7> who has a lower (1.25) vision range multiplier and (2) heal rate.": "<1>骨人战士</1>（不要与<2>圆头骨人</2>混淆）是 Kenshi 中的一个<3>种族</3>。他们是<4>骨人</4>的一个特定型号。骨人战士是唯一保证可以招募到的骨人<5>亚种</5>（只有<6>一名角色</6>）。与视野范围倍率较低 (1.25)、治疗速度为 (2) 的<7>骨人</7>相比，他们拥有更优的命中几率、(2) 视野范围倍率以及 (3) 治疗速度。",
+ "<1>Martial Arts</1> (-20%) <2>(Does not actually work as of 1.0.68, will only impact the stats that they spawn with originally)</2>": "<1>武术</1> (-20%) <2>（截至 1.0.68 实际上不起作用，只会影响他们最初刷新时的属性）</2>",
+ "The Soldierbot uses the Log-Head MKII head model, but with a body matching most MKI Skeleton sub-races.": "骨人战士使用圆头骨人Mk2 的头部模型，但身体与大多数 Mk1 骨人亚种族相同。",
+ "It is possible that the <1>Second Empire</1> was unable to produce Soldierbots, as the <2>Hydraulic Knights</2>, <3>Police</3>, and <4>Skeleton Legion</4> are all made up of the lower-quality <5>Log-Head MKII</5> units - the ‘II’ may indicate a Second Empire design.": "<1>第二帝国</1>可能无法生产骨人战士，因为<2>水力骑士</2>、<3>警察</3>和<4>骨人军团</4>全都由较低质量的<5>圆头骨人Mk2</5>组成；“II”可能表示第二帝国的设计。"
+}

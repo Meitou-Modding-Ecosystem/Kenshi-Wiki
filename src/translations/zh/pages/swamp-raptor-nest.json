@@ -1,0 +1,6 @@
+{
+ "<1>Swamp Raptor Nests</1> are randomly spawning animal <2>Nests</2>. They can spawn in the <3>Burning Forest</3>, <4>Leviathan Coast</4>, <5>Raptor Island</5>, <6>South Wetlands</6>, <7>The Swamp</7>, and <8>The Unwanted Zone</8>": "<1>沼泽速龙巢穴</1>是随机刷新的动物<2>巢穴</2>。它们可以在<3>燃烧森林</3>、<4>利维坦海岸</4>、<5>沼泽速龙岛</5>、<6>南方湿地</6>、<7>沼泽地</7>和<8>厌恶区域</8>刷新",
+ "This squad can contain 3 to 12 <1>Swamp Raptors</1>. They spawn with an age multiplier between 0.7x to 0.9x. These are the standard squads which have a chance to spawn at this nest. More information about these squads can be found in <2>FCS</2>": "该小队可包含 3 到 12 只<1>沼泽速龙</1>。它们刷新时的年龄倍率在 0.7x 到 0.9x 之间。以下是有几率在该巢穴刷新的标准小队。关于这些小队的更多信息可以在 <2>FCS</2> 中找到",
+ "No items spawn in Swamp Raptor Nests.": "沼泽速龙巢穴不会刷新物品。",
+ "Unlike the similar <1>River Nest</1>, the Swamp Raptor Nest’s faction is the <2>Swamp Creatures</2> faction.": "与类似的<1>河边巢穴</1>不同，沼泽速龙巢穴所属的派系是<2>沼泽生物</2>派系。"
+}

@@ -1,0 +1,11 @@
+{
+ "Characters of this race are immune to these types of <1>Weather Effects</1>. It is recommended that characters wear protection when entering <2>Zones</2> in which this weather they are not immune to can occur.": "该种族的角色免疫以下类型的<1>天气效果</1>。进入会出现他们不免疫的天气的<2>区域</2>时，建议让角色穿戴防护。",
+ "Y'know they got [<1>Eyegore</1>] from the southern hives. Whole new breed of stick man, those southerners...": "你知道吗，他们是从南部蜂巢弄来 [<1>目之血</1>] 的。那些南方佬，完全是另一种竹竿人……",
+ "Bar Patron, <1>United Cities</1>": "酒吧顾客，<1>联合城</1>",
+ "<1>Southern Hive Soldier Drones</1> are a <2>Race</2> in Kenshi. They are a subrace of the Southern <3>Hive</3>": "<1>南部蜂巢族兵蜂</1>是 Kenshi 中的一个<2>种族</2>。他们是南部<3>蜂巢族</3>的亚种族",
+ "When compared to their <1>Western Cousins</1>, Southern Hive Soldier Drones don’t have a -20% XP penalty on <2>perception</2> skill.": "与<1>西部同类</1>相比，南部蜂巢族兵蜂在<2>知觉</2>技能上没有 -20% 的经验惩罚。",
+ "Characters of this race can become <1>Playable Characters</1> when bought or freed from <2>Slavery</2> provided they are not from the Southern Hive faction. This is because the Southern Hive Faction Solder Drones are either <3>Droneguard</3> or <4>Elite Droneguard</4> or <5>Armoury Droneguards</5> all of which are tagged as military characters meaning they cannot pass the ‘<6>is recruitable</6>’ check. Further the Dialogue package ‘npc HIVER Southern’ does not contain any dialogue that allows recruitment when bought or freed from slavery or prison.": "只要不属于南部蜂巢族派系，该种族的角色在被买下或从<2>奴隶制</2>中释放时可以成为<1>可玩角色</1>。这是因为南部蜂巢族派系的兵蜂不是<3>工蜂警卫</3>、<4>精英工蜂警卫</4>就是<5>军械厂工蜂警卫</5>，他们都被标记为军事角色，因此无法通过“<6>可招募</6>”检查。此外，对话包“npc HIVER Southern”不包含任何允许在从奴役或监禁中买下或释放时进行招募的对话。",
+ "<1>United Cities</1> (<2>Eyegore</2>": "<1>联合城</1>（<2>目之血</2>",
+ "<1>Slaves</1> have a very low chance of spawning as a member of this race, which can be recruited if it decides to join you.": "<1>奴隶</1>有极低的几率以该种族的成员刷新，如果其决定加入你，就可以招募。",
+ "It is not possible to recruit Soldiers of the Southern Hive faction in vanilla due to the fact that they will always spawn with stats too high and are tagged as military characters. The southern hive dialogue package also contains no chances for recruitment, and they do not use or inherit any other dialogue package if they came from the southern hive.": "在原版中无法招募南部蜂巢族派系的士兵，因为他们刷新时的属性总是过高，并且被标记为军事角色。南部蜂巢族的对话包也没有任何招募机会，而且如果他们来自南部蜂巢，就不会使用或继承任何其他对话包。"
+}

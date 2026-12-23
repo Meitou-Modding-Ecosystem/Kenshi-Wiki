@@ -1,0 +1,6 @@
+{
+ "Bandit Raiders": "Bandit Raiders",
+ "This location spawns <1>Camp Beds</1> which the player can use for free. Looting items from the camp after its occupants have been defeated will wipe it off the map.": "该地点会刷新<1>露营床</1>，玩家可以免费使用。在击败占据者之后搜刮营地里的物品，会使营地从地图上消失。",
+ "These items will spawn randomly with a min of 2 and a max of 7 total in each bandit camp, with the following relative chance. Data is from FCS.": "这些物品会在每个强盗营地中随机刷新，总数最少 2 个，最多 7 个，相对几率如下。数据来自 FCS。",
+ "<1>Dust Bandit Camps</1> are randomly spawning camps. They can spawn in the <2>Border Zone</2>, <3>Shem</3>, and <4>Skinner’s Roam</4>": "<1>砂之土匪帮营地</1>是随机刷新的营地。它们可以在<2>边境之地</2>、<3>闪</3>和<4>剥皮人的漫游</4>刷新"
+}

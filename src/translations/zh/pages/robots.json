@@ -1,0 +1,11 @@
+{
+ "There are <1>Playable Characters</1> which can spawn as a member of these races.": "有些<1>可玩角色</1>可能以这些种族的成员刷新。",
+ "Humanoids": "类人",
+ "<1>Robots</1> are forms of mechanical or synthetic life found in Kenshi. They are often relics of the <2>Old Empire</2> and the Second Empire. A majority of humanoid robots are <3>Skeleton</3> subraces, but not all.": "<1>机器人</1>是 Kenshi 中的机械或合成生命形式。它们往往是<2>旧帝国</2>和第二帝国的遗物。大多数类人机器人是<3>骨人</3>的亚种族，但并非全部。",
+ "There are specific weapons which have damage modifiers which cause that weapon to do extra damage towards robots. Robotic Humanoids (Robotic Animals are unaffected by this) and Robotic limbs on any race take <1>wear damage</1> equal to 4% of damage taken. As an example, if a Skeleton is struck for 100 damage, their new max health is 196. Wear damage taken needs to be healed using a <2>Skeleton Repair bed</2> in order to reach max 200 health again.": "有些特定武器具有伤害修正，会对机器人造成额外伤害。类人机器人（机械动物不受此影响）以及任何种族的机械义肢都会受到相当于所受伤害 4% 的<1>磨损损伤</1>。例如，如果一名骨人受到 100 点伤害，其新的最大生命值为 196。要再次达到最大 200 生命值，需要使用<2>骨人修理床</2>修复所受的磨损损伤。",
+ "There are no playable robotic <1>animal</1> characters in Kenshi.": "Kenshi 中没有可玩的机械<1>动物</1>角色。",
+ "<1>King</1> (<2>Crimper</2>": "<1>国王</1>（<2>卷缩者</2>",
+ "<1>Skeleton (Race)</1> - Random <2>drifter</2> recruits, <3>Holy Nation Robots</3>, <4>Burn</4> and <5>Sadneil</5>": "<1>骨人（种族）</1> - 随机的<2>漂流者</2>可招募者、<3>圣国机器人</3>、<4>伯恩</4>和<5>萨德尼尔</5>",
+ "<1>P4 Unit</1> - Random <2>drifter</2> recruits.": "<1>P4单体</1> - 随机的<2>漂流者</2>可招募者。",
+ "These races require <1>modding</1> to be used as a player character.": "这些种族需要<1>模组制作</1>才能作为玩家角色使用。"
+}

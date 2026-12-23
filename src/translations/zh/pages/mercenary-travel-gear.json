@@ -1,0 +1,10 @@
+{
+ "Adventure shop (swamp store)": "Adventure shop (swamp store)",
+ "Depending on certain <1>World States</1>, this vendor may be found in these locations:": "根据某些<1>世界状态</1>，可能在以下地点找到该商贩：",
+ "<1>Mercenary Travel Gear</1> is a <2>Tech Hunters</2> vendor unique to the Mercenary Base.": "<1>雇佣兵旅行装备</1>是雇佣兵基地独有的<2>科技猎人</2>商贩。",
+ "It is quite similar to the standard <1>Travel Gear</1> found in other <2>Tech Hunters</2> locations. With the difference being that they sell more variety of food items.": "它与其他<2>科技猎人</2>地点的标准<1>旅行装备</1>相当类似。区别在于他们出售的食物种类更多。",
+ "This location has an item <1>Artifacts</1> value of c.100,000, so it should spawn some additional items through the artifacts system.": "该地点的物品<1>文物</1>值为 100,000 开币，因此应会通过文物系统刷新一些额外物品。",
+ "like all of em": "差不多全部",
+ "Tech Hunters Notes Series": "《科技猎人笔记》系列",
+ "Lam's Survival Series": "《兰的生存》系列"
+}

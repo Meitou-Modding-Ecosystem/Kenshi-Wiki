@@ -1,0 +1,15 @@
+{
+ "Minor Factions": "次要派系",
+ "Starving Vagrants": "饥饿流浪者",
+ "Semi-Aggressive Factions": "半敌对派系",
+ "Weak Factions": "弱小派系",
+ "Dangerous Factions": "危险派系",
+ "<1>Hostile Factions</1> are factions which will attack the player character on sight. Some factions will be neutral towards the player at first and later become hostile. Some factions may wait to attack the player faction until the player is a worthy opponent.": "<1>敌对派系</1>是看到玩家角色就会攻击的派系。有些派系起初对玩家中立，之后变得敌对。有些派系可能会等到玩家成为值得一战的对手后才攻击玩家派系。",
+ "All factions can become hostile towards the player if the player attacks unprovoked. The most consistent way to make an enemy out of a faction is by attacking or imprisoning their leader.": "如果玩家无故攻击，所有派系都可能对玩家敌对。与某个派系为敌最可靠的方法是攻击或囚禁其领袖。",
+ "These factions may only become hostile towards the player if the player fails to pacify them during dialogue options.": "只有当玩家在对话选项中未能安抚这些派系时，它们才可能对玩家敌对。",
+ "These factions are hostile factions; however they are only found in very specific locations and conflict with them can easily be avoided.": "这些派系是敌对派系，但只在非常特定的地点出现，很容易避免与它们发生冲突。",
+ "These factions make for less stressful battles in the early game and 10 second fights in the late game.": "这些派系在游戏前期让战斗压力较小，在游戏后期则 10 秒就能解决。",
+ "These factions contain either high-level characters or are roaming in groups with overwhelming numbers. They will kick your shins in at low levels.": "这些派系要么拥有高等级角色，要么成群结队、以压倒性的人数游荡。在低等级时，他们会把你打得落花流水。",
+ "<1>Noble Hunter</1>’s roaming group": "<1>贵族猎人</1>的游荡队伍",
+ "<1>Drifters</1> (<2>The Pits</2> and <3>The Crags</3>": "<1>漂流者</1>（<2>极恶之地</2>和<3>环形山</3>"
+}

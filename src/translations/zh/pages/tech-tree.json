@@ -1,0 +1,11 @@
+{
+ "Note": "注意",
+ "The research-tree diagram described in this article is missing from the imported copy. The authors’ notes and qualified totals are preserved below.": "本文所述的研究树示意图在导入的副本中缺失。作者的说明和附带条件的总数保留在下方。",
+ "User:Skelliboi: I made up a quick tech tree based off of the wiki information as of 02/16/2020 I think it is accurate for 1.0.40 build if it is not I can try to edit it at a later date since I have been unable to find a tech tree myself in the 7 years I’ve played I got frustrated and did it myself. I don’t care if you spread it I’m not here for recognition I’m here as a lover of the game.": "User:Skelliboi：我根据截至 2020 年 2 月 16 日的维基信息做了一份快速科技树。我认为它对 1.0.40 版本是准确的，如果不是，我可以日后再修改。我玩了 7 年，一直没能找到科技树，一气之下就自己做了。你们传播它我不介意，我不是来求名的，我只是热爱这款游戏。",
+ "User:FrankieWuzTaken: Removed a few research which no longer exist. Fixed some typos… Quite shoddily to be honest but hey it gets the job done. Also moved Lockpicking 3 to Technology 4 section as well as listed all materials needed for each research. Lone researches with “,” after an item means it uses the two items listed. The lines show which research uses those materials. The Red lines just split up some materials to make it less confusing. Research with multiple “levels” like Advanced Battery Capacity show the materials in order. So the first one is for the first level shown and so on.": "User:FrankieWuzTaken：移除了几项已不存在的研究。修正了一些错别字……说实话相当粗糙，不过能用就行。还把撬锁 3 移到科技 4 部分，并列出了每项研究所需的所有材料。单独的研究如果物品后面有“，”，表示它使用所列的两种物品。线条表示哪项研究使用这些材料。红线只是把一些材料分开，以免混淆。有多个“等级”的研究（例如进阶的电池容量）按顺序显示材料，即第一个对应所示的第一级，依此类推。",
+ "Major props to Skelliboi for making this in the first place.": "特别感谢 Skelliboi 最初制作了它。",
+ "Counting the amount of books, ancient science books, engineering research and AI cores showed in the tech tree (Not sure if i counted right) are:": "科技树中显示的书、古代科学书、工程学研究和人工智能核心的数量（不确定数得对不对）为：",
+ "Engineering Researches": "工程学研究",
+ "For adding you need these extra items:": "此外还需要以下额外物品：",
+ "2x RiceWeed": "2x 水稻"
+}

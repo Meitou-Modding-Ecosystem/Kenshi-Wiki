@@ -1,0 +1,5 @@
+{
+ "Shop clothes": "Shop clothes",
+ "<1>Mongrel Clothes Shop</1> is a shop which sells <2>Clothing</2> and some <3>Armour</3> in <4>Mongrel</4>, it is also possible to buy some blueprints from this area.": "<1>蒙格勒衣物商店</1>是<4>蒙格勒</4>中出售<2>服装</2>和一些<3>铠甲</3>的商店，也可以在这里买到一些蓝图。",
+ "This shop is capable of spawning <1>Artifacts</1>, as such it may spawn items not in the list. These items, however, will not respawn when the shop restocks provided that they are purchased.": "这家商店能刷新<1>文物</1>，因此可能刷新列表之外的物品。不过，这些物品一旦被买走，在商店补货时不会再次刷新。"
+}

@@ -1,0 +1,12 @@
+{
+ "Artifacts spawned": "刷新的文物",
+ "Vendor List": "商贩列表",
+ "<1>Armour King’s Shop</1> is a hidden unique <2>armour shop</2> found in <3>Drowned Ruins</3> in the river <4>Wend</4>. It carries some of the highest quality <5>armour</5> in the game, for those that can afford it.": "<1>铠甲之王的商店</1>是一家隐藏的独特<2>铠甲商店</2>，位于<4>温德河</4>中的<3>淹没的废墟</3>。它为买得起的人提供游戏中品质最高的一些<5>铠甲</5>。",
+ "This shop also rents out beds upstairs for free if the player is in need of healing.": "如果玩家需要疗伤，这家商店还免费提供楼上的床。",
+ "This location has a gear <1>Artifacts</1> value of c.150,000, meaning it will spawn armour and weapons from the Artifacts system.": "该地点的装备<1>文物</1>值为 150,000 开币，也就是说它会从文物系统中刷新铠甲和武器。",
+ "Relative Armour Quality chances :": "铠甲品质的相对几率：",
+ "Standard = 2": "标准 = 2",
+ "High = 80": "高 = 80",
+ "Specialist = 110": "专家 = 110",
+ "Masterwork = 50": "杰作 = 50"
+}

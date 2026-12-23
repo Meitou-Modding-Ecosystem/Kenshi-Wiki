@@ -1,0 +1,10 @@
+{
+ "-Sciences-": "-科学类-",
+ "-First aid skills": "-急救技能",
+ "-Healing people<1/>-Crafting medkits": "-治疗他人<1/>-制作医疗包",
+ "<1>Description:</1><2/>This skill saves lives and allows you to stop bleeding wounds and jury-rig critical injuries, allowing characters to continue fighting when they shouldn't. In the long-term however, major injuries require bed rest. A beginner will not only heal wounds more slowly, but will use up all their medkits really quickly.": "<1>描述：</1><2/>这项技能能拯救生命，让你为伤口止血并草草处理危重伤势，使角色在本不该继续战斗时仍能战斗。不过从长远来看，重伤需要卧床休息。新手不仅治疗伤口更慢，还会很快用光所有医疗包。",
+ "<1>Field Medic</1> is a very important <2>stat</2> that directly influences a characters effectiveness at <3>healing</3> and the use of <4>First Aid Kits and Splint Kits</4>. It also determines how effective you are using the advanced types of these items.": "<1>战地医生</1>是一项非常重要的<2>属性</2>，直接影响角色<3>治疗</3>以及使用<4>急救包和夹板包</4>的效果。它还决定你使用这些物品的高级类型时的效果。",
+ "Performing first aid or operating the <1>Medical Workbench</1> will level up a character’s Field Medic stat.": "进行急救或操作<1>医疗工作台</1>会提升角色的战地医生属性。",
+ "It is possible to heal any downed enemy or friend. Healing hurt but conscious enemies is not always possible. Installing an <1>artificial limb</1> on a downed enemy will later open up an option to heal that enemy if they were to get hurt again. This option is normally not available when the enemy is still conscious.": "可以治疗任何倒下的敌人或朋友。受伤但清醒的敌人并不总能治疗。为倒下的敌人安装<1>义肢</1>后，如果他们再次受伤，就会出现治疗该敌人的选项。当敌人仍然清醒时，通常没有这个选项。",
+ "<1>Loading screen tip:</1> Pressing the MEDIC button will order the selected characters to automatically heal all of their squad. If you shift-click the button he will be assigned to a permanent medic role.": "<1>加载画面提示：</1>按下医疗按钮会命令选中的角色自动治疗整支小队。如果按住 Shift 点击该按钮，他会被指派为永久的医疗兵。"
+}

@@ -1,0 +1,6 @@
+{
+ "weapon vendor UC big": "weapon vendor UC big",
+ "<1>Empire Weapon Shops</1> are <2>weapon shops</2> owned by the <3>Traders Guild</3> found in <4>United Cities</4>": "<1>帝国武器商店</1>是<3>商人行会</3>拥有的<2>武器商店</2>，位于<4>联合城</4>",
+ "This shop is the larger version of <1>Small Empire Weapon Shop</1>, and therefore also contains a larger variety and quantities than it’s counterpart.": "这家商店是<1>小型帝国武器商店</1>的较大版本，因此种类和数量也比后者更多。",
+ "In <1>Heng</1>, this shop is capable of spawning <2>Artifacts</2>, as such it may spawn items not in the list. These items, however, will not respawn when the shop restocks.": "在<1>恒城</1>，这家商店能刷新<2>文物</2>，因此可能刷新列表之外的物品。不过，这些物品在商店补货时不会再次刷新。"
+}

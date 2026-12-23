@@ -1,0 +1,10 @@
+{
+ "-Attributes-": "- 属性 -",
+ "-Accuracy<1/>-Range": "-精度<1/>-射程",
+ "-Using turrets and ranged weapons": "-使用炮塔和远程武器",
+ "<1>Description:</1><2/>Your perception affects your general accuracy with all ranged weapons, including your ability to hit far away or moving targets.": "<1>描述：</1><2/>你的知觉影响使用所有远程武器的总体精度，包括击中远处或移动目标的能力。",
+ "<1>Perception</1> is the <2>Statistic</2> that determines how well a character will perceive things in their environment.": "<1>知觉</1>是决定角色感知周围环境能力的<2>属性</2>。",
+ "Perception governs the characters accuracy with ranged weapons. It’s especially important for hitting far away or moving targets.": "知觉决定角色使用远程武器的精度，对于击中远处或移动的目标尤其重要。",
+ "Perception is reduced by up to -20% during <1>dust storms</1>, depending on the severity of the storm.": "在<1>沙尘暴</1>期间，知觉最多降低 -20%，取决于沙尘暴的强度。",
+ "There are a few <1>Headgear</1> items which boost a character’s Perception stat.": "有几种<1>头饰</1>物品可以提升角色的知觉属性。"
+}

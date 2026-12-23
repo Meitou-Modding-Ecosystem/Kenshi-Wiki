@@ -1,0 +1,23 @@
+{
+ "Calculating Encumbrance": "计算负重",
+ "States of Encumbrance": "负重状态",
+ "Penalties": "惩罚",
+ "<1>Encumbrance</1> is the term used to define the amount of weight you can carry, and at what speed you can do so. Every <2>item</2> in the game has a weight value which contributes to your encumbrance. Encumbrance is defined by multiple factors, such as <3>Strength</3> and location of the items in your inventory. Penalties for exceeding your carry weight include loss of movement speed, combat speed, martial arts, dodge and increased Hunger Rate.": "<1>负重</1>这一术语用来定义你能携带的重量，以及携带时的速度。游戏中的每件<2>物品</2>都有重量值，计入你的负重。负重由多种因素决定，例如<3>力量</3>和物品在物品栏中的位置。超出携带重量的惩罚包括损失移动速度、战斗速度、武术、躲闪，以及饥饿速率增加。",
+ "There are a few factors to consider when calculating encumbrance, but the main things to consider are:": "计算负重时有几个因素需要考虑，主要的有：",
+ "Strength directly affects your carry weight at a ratio of 1:1.": "力量以 1:1 的比例直接影响你的携带重量。",
+ "When worn, items in your <1>backpack</1> weigh less depending on the backpack. However, for a majority of them this comes at a reduction in combat skills and combat speed.": "穿戴时，<1>背包</1>中的物品会减轻重量，具体取决于背包。不过，大多数背包会以降低战斗技能和战斗速度为代价。",
+ "<1>Equipment</1> counts against your carry weight.": "<1>装备</1>会计入你的携带重量。",
+ "Carrying a body adds 30 weight to a character.": "背负一具身体会使角色增加 30 重量。",
+ "To calculate base carry weight use this formula.": "用以下公式计算基础携带重量。",
+ "There are multiple different states of encumbrance, each which affect your character’s performance.": "负重有多种不同的状态，每种都会影响角色的表现。",
+ "Weightless - Anything less than 120% of your maximum carry weight is considered Weightless.": "无负重 - 低于最大携带重量 120% 的视为无负重。",
+ "Lightweight - Anything between 120% and 150% of your maximum carry weight is considered Lightweight.": "轻度 - 介于最大携带重量 120% 和 150% 之间的视为轻度。",
+ "Moderate - Anything between 150% and 200% of your maximum carry weight is considered Moderate.": "中度 - 介于最大携带重量 150% 和 200% 之间的视为中度。",
+ "Heavy -": "重度 -",
+ "Overloaded - 90%+ encumbrance": "超载 - 90%+ 负重",
+ "Dodge = Reduced by 1% per 1% Encumbrance. Max Penalty achieved once at 60% Encumbrance for a total of -60% Dodge.": "躲闪 = 每 1% 负重降低 1%。负重 60% 时达到最大惩罚，共 -60% 躲闪。",
+ "Movement Speed = Reduced by 1% per 1% Encumbrance. Max Penalty achieved once at 100% Encumbrance for a total of -100% movement speed (Shown speed is 2mph at this point)": "移动速度 = 每 1% 负重降低 1%。负重 100% 时达到最大惩罚，共 -100% 移动速度（此时显示的速度为 2mph）",
+ "Hunger Rate = Increased by 0.007 per 1% Encumbrance. Max Penalty achieved once at 100% Encumbrance for a total of +0.7x Hunger Rate.": "饥饿速率 = 每 1% 负重增加 0.007。负重 100% 时达到最大惩罚，共 +0.7 倍饥饿速率。",
+ "Martial Arts = Reduced by 0.8% per 1% Encumbrance. Max Penalty achieved once at 100% Encumbrance for a total of -80% Martial Arts.": "武术 = 每 1% 负重降低 0.8%。负重 100% 时达到最大惩罚，共 -80% 武术。",
+ "Combat Speed = Reduced by 0.235% per 1% Encumbrance. Max Penalty achieved once at 100% Encumbrance for a total of -23.5% Combat Speed. (In other words, 0.765x Combat speed)": "战斗速度 = 每 1% 负重降低 0.235%。负重 100% 时达到最大惩罚，共 -23.5% 战斗速度。（换句话说，0.765 倍战斗速度）"
+}
