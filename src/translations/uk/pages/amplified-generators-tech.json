@@ -1,0 +1,6 @@
+{
+ "+15 Power to <1>Generator II</1>": "+15 до енергії <1>Генератора II</1>",
+ "A further 15kw upgrade to all generators.": "Ще одне покращення всіх генераторів на 15 кВт.",
+ "<1>Amplified Generators</1> are <2>Electrics Tech</2> which instantly upgrades <3>Power</3> generators for all of the player’s outposts.": "<1>Посилені генератори</1> — <2>технологія електрики</2>, що одразу покращує генератори <3>енергії</3> в усіх форпостах гравця.",
+ "Contrary to the description, this upgrade only applies towards the 2nd version of fuel generator.": "Всупереч опису, це покращення стосується лише другої версії паливного генератора."
+}
