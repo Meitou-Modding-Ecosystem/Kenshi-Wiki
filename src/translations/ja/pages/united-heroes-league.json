@@ -1,0 +1,17 @@
+{
+ "United Heroes League": "連合英雄連盟",
+ "City Hero": "シティヒーロー",
+ "<1>Article:</1> United Heroes League": "<1>記事：</1>都市連合英雄連盟",
+ "Article: United Heroes League": "記事：都市連合英雄連盟",
+ "The <1>United Heroes League</1> is a faction of self-proclaimed “<2>city heroes</2>” that operate around <3>United Cities</3> territory. Made up of <4>Greenlanders</4>, they are hostile vigilantes of the United Cities, opposed to foreigners and nonhuman races (although not foreign humans). <5>Lord Mirage</5> and many city heroes can be found at <6>Fort Mirage</6> in <7>The Great Desert</7>": "<1>連合英雄連盟</1>は、<3>都市連合</3>の領土の周辺で活動する、自称「<2>シティヒーロー</2>」の勢力である。<4>グリーンランド人</4>からなる敵対的な都市連合の自警団で、外国人や人間以外の種族に反対している（ただし、外国の人間には反対しない）。<5>ロード・ミラージュ</5>と多くのシティヒーローは、<7>グレート・デザート</7>の<6>ミラージュ砦</6>で見られる",
+ "Patrols may follow and harass your non-human characters. If they still follow you and you leave the city with them, they could attack.": "巡回部隊が、人間以外のキャラクターに付きまとって嫌がらせをすることがある。付きまとわれたまま都市を出ると、攻撃されることがある。",
+ "They are a guaranteed spawn in <1>Sho-Battai</1> at either of the bars or food stores and can easily be lured to guards in town.": "<1>ショーバタイ</1>の2つのバーか食料品店のいずれかに必ず出現し、町の衛兵のところへ簡単におびき寄せられる。",
+ "They accuse foreign races of committing rape, stealing their jobs, making slaves, sexually harassing and assaulting women, damaging farms, technology, businesses, etc.": "外国の種族が、強姦、仕事の横取り、奴隷化、女性への性的な嫌がらせや暴行、農場や技術、商売への被害などを働いていると非難する。",
+ "They spawn in a squad composed of 1 <1>Hero Boss</1> carrying an <2>Unknown</2> quality <3>Nodachi</3>, and a few <4>City Heroes</4>. The Nodachi as well as the armour they wear can be sold in any town for some easy early game cash without fear of getting into trouble.": "<2>無銘</2>品質の<3>野太刀</3>を持った<1>ヒーローボス</1> 1人と、数人の<4>シティヒーロー</4>からなる部隊で出現する。野太刀と、彼らが着ている防具は、面倒に巻き込まれる心配なくどの町でも売れるため、序盤の手軽な金になる。",
+ "<1>The Traders Guild</1> will hire them as expendable troops for their <2>Base Assault</2>": "<1>トレーダーズギルド</1>は、<2>拠点への襲撃</2>のための使い捨ての兵として彼らを雇う",
+ "Their NPC class is set to OT_BANDIT, meaning you can attack members of this faction in towns and the guards will come to your defense.": "NPC の分類が OT_BANDIT に設定されているため、町でこの勢力のメンバーを攻撃しても、衛兵がこちらに加勢してくれる。",
+ "The United Heroes League does not patrol any zones as Homeless Spawns.": "都市連合英雄連盟は、拠点を持たない部隊としてどの地域も巡回しない。",
+ "The United Heroes League can be found patrolling <1>Bark</1>, <2>Heft</2>, <3>Heng</3>, <4>Sho-Battai</4>, and <5>Stoat</5>": "都市連合英雄連盟は、<1>バーク</1>、<2>ヘフト</2>、<3>ヘング</3>、<4>ショーバタイ</4>、<5>ストート</5>を巡回しているのが見られる",
+ "United Heroes League can be found patrolling overridden versions of <1>Bark</1>, <2>Blister Hill</2>, <3>Heng</3>, <4>Sho-Battai</4>, and <5>Stoat</5>": "都市連合英雄連盟は、オーバーライドされた<1>バーク</1>、<2>ブリスターヒル</2>、<3>ヘング</3>、<4>ショーバタイ</4>、<5>ストート</5>を巡回しているのが見られる",
+ "United Heroes League facts": "都市連合英雄連盟の情報"
+}

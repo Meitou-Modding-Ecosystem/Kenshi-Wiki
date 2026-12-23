@@ -1,0 +1,17 @@
+{
+ "x2 Shek Gate Guards {2}": "x2 Shek Gate Guards {2}",
+ "x2 Shek Bar {2}": "x2 Shek Bar {2}",
+ "x1 General Shop {2}": "x1 General Shop {2}",
+ "x1 Shek Weapon Shop {1}": "x1 Shek Weapon Shop {1}",
+ "x1 Shek Armor Shop {1}": "x1 Shek Armor Shop {1}",
+ "x1 Travel Gear {1}": "x1 Travel Gear {1}",
+ "x1 Shek Storage {1}": "x1 Shek Storage {1}",
+ "x1 Thieves Guild {1}": "x1 Thieves Guild {1}",
+ "x1 Adventurer Mechanical Shop {0}": "x1 Adventurer Mechanical Shop {0}",
+ "It's begun. With the devil child purged, the nest has been riled and the Golem's forces have already started warring in the holy plains. I pray for the southern cities... but the capital's defences are down at least. Our forces are on their way to Stenn. We can destroy the horned barbarians once and for all. The devil war will finally come to an end and we'll see peace again after hundreds of years...": "Почалося. Коли дияволеня вичищено, гніздо розворушене, і сили Голема вже почали воювати на святих рівнинах. Я молюся за південні міста... зате оборона столиці принаймні впала. Наші сили йдуть до Стенна. Ми можемо раз і назавжди знищити рогатих варварів. Війна з дияволами нарешті скінчиться, і ми знову побачимо мир після сотень років...",
+ "If <1>Seto</1> is killed, <2>Admag</2> will have a notable lack of military population to reflect the increased <3>Shek Kingdom</3>’s patrols around <4>Okran’s Gulf</4> and <5>Okran’s Pride</5>. Indicating that they’ve weakened themselves after throwing out most of their warriors against HN forces.": "Якщо <1>Сето</1> вбито, в <2>Адмагу</2> помітно бракуватиме війська, що відбиває посилені патрулі <3>Королівства Шеків</3> навколо <4>Затоки Окрана</4> і <5>Гордості Окрана</5>. Це вказує, що вони послабили себе, кинувши більшість воїнів проти сил СН.",
+ "Notably, these are the most significant changes": "Найпомітніші зміни такі",
+ "Shek HQ will only have 1 <1>Five Invincible</1> now instead of 4 (decrease of 75%).": "У штабі шеків тепер лише 1 <1>Непереможний п'ятірки</1> замість 4 (на 75% менше).",
+ "<1>Police Stations</1> will only have 2 ~ 3 <2>Hundred Guardians</2> instead of 5 ~ 7 (decrease of ~60%).": "У <1>поліційних відділках</1> лише 2 ~ 3 <2>Сотні Вартових</2> замість 5 ~ 7 (приблизно на 60% менше).",
+ "<1>Note</1>: Some bugs may cause the town’s overall population to <2>increase</2> in the town interface icon, contrary to the lore.": "<1>Примітка</1>: через деякі вади загальне населення міста на значку в інтерфейсі може <2>зрости</2>, усупереч лору."
+}

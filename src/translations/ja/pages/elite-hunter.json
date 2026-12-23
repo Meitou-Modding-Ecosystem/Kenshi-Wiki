@@ -1,0 +1,15 @@
+{
+ "[Mk I]": "[Mk I]",
+ "[Mk II]": "[Mk II]",
+ "[Edge Type 2]": "[Edge Type 2]",
+ "[Edge Type 3]": "[Edge Type 3]",
+ "Guardless Katana": "鍔無刀",
+ "Allow me to introduce myself. I am one of the Empire's Elite Hunters... And I've been sent for your head.": "自己紹介させてもらおう。私は帝国のエリートハンターの一人だ……そして、お前の首を取りに遣わされた。",
+ "The Elite Hunters of the United Cities.": "都市連合のエリートハンター。",
+ "<1>Elite Hunters</1> are the <2>United Cities</2> special forces. They are usually sent out to take down high value targets - these include anyone with sufficiently poor enough relations with the Empire or the Trader’s Guild.": "<1>エリートハンター</1>は、<2>都市連合</2>の特殊部隊である。普通は重要な標的を倒すために送り出される。標的には、帝国やトレーダーズギルドとの関係が十分に悪い者なら誰でも含まれる。",
+ "Unlike other Empire units, they are identified by their unique names rather than their rank. They will, however, identify themselves as Elite Hunters before attacking their targets.": "帝国の他のユニットと違い、階級ではなく固有の名前で表示される。ただし、標的を攻撃する前にエリートハンターだと名乗る。",
+ "In addition to their excellent gear, they have superb combat stats and can generally wipe the floor with lesser foes.": "優れた装備に加え、戦闘のステータスも抜群で、格下の敵ならたいてい一掃できる。",
+ "It is advised not to draw their attention until you are ready for them.": "準備ができるまでは、彼らの注意を引かないほうがよい。",
+ "Luckily, they only assault the player in small groups, and wield katanas with poor armour penetration.": "幸い、プレイヤーを襲うのは少人数だけで、防具貫通の低い刀を使う。",
+ "A group of Elite Hunters are called to launch an <1>Elite Hunter Assault</1> or <2>Noble’s Wrath</2> events against a <3>player’s outpost</3>": "エリートハンターの一団は、<3>プレイヤーのアウトポスト</3>に対する<1>エリートハンターの襲撃</1>や<2>貴族の怒り</2>のイベントを起こすために呼び出される"
+}

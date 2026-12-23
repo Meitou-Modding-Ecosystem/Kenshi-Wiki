@@ -1,0 +1,17 @@
+{
+ "Trade Goods": "交易品",
+ "Crafting Materials": "製作の材料",
+ "Raw Copper": "銅鉱石",
+ "Iron Plate": "鉄板",
+ "Skeleton Repair Kit": "スケルトン修理キット",
+ "L-House": "Lハウス",
+ "Y-House": "Yハウス",
+ "The <1>Lost Town</1> is a large ruin located within the <2>Howler Maze</2>. It is currently home to multiple <3>crab</3> nests and a <4>Megacrab</4>": "<1>失われた町</1>は、<2>ハウラー・メーズ</2>にある大きな廃墟である。現在は、複数の<3>クラブ</3>の巣と1匹の<4>メガクラブ</4>の住みかになっている",
+ "The ruined town consists of multiple buildings with one containing a library for higher end loot as well as multiple areas where you might find mid-low level loot.": "廃墟の町は複数の建物から成り、1つには、より上質な戦利品のある図書館がある。ほかにも、低～中レベルの戦利品が見つかる場所がいくつかある。",
+ "<1>L-House</1> x2": "<1>L型ハウス</1> x2",
+ "<1>Stephouse</1> x2": "<1>ステップハウス</1> x2",
+ "The Megacrab isn’t very good at detecting characters in stealth mode and sticks to a very small patrol area, making it very easy to sneak past.": "メガクラブは、隠密状態のキャラクターを見つけるのがあまり得意でなく、ごく狭い範囲しか巡回しないため、忍んで通り抜けるのはとても簡単である。",
+ "Nests of crabs spawn within the buildings. When these buildings are opened, the crabs will swarm into the middle area, making it more difficult to fight the <1>Megacrab</1>": "建物の中にはクラブの巣が出現する。建物を開けるとクラブが中央に群がってくるため、<1>メガクラブ</1>と戦うのが難しくなる",
+ "If you wait long enough in-game, it is possible for the baby crabs nesting in the buildings to age to “Elder”. These are much more dangerous than the adult crabs that patrol the maze.": "ゲーム内で十分長く待つと、建物に巣くうクラブの子どもが「長老」まで成長することがある。迷宮を巡回する成体のクラブよりはるかに危険である。",
+ "<1>Acid rain</1> and continuous crab patrols can make this area difficult.": "<1>酸性雨</1>と、絶えず巡回するクラブのため、この地域は難しい場合がある。"
+}

@@ -1,0 +1,16 @@
+{
+ "Work: this includes all jobs where a character is using a machine or farm.": "作業：機械や農地を使う仕事のすべて。",
+ "Types of Jobs": "仕事の種類",
+ "Mechanics": "仕組み",
+ "<1>Jobs</1> are an ordered set of commands that are given by holding Shift and Right-clicking on a task. Characters with the Jobs button enabled will attempt to do the jobs starting from the top of the list. If one job cannot be completed, the character will move to the next one. If a higher-priority job becomes available again, they will usually abandon their current job to address it.": "<1>仕事</1>は、作業を Shift を押しながら右クリックして与える、順序のある命令の一覧である。「仕事」ボタンがオンのキャラクターは、一覧の一番上から順に仕事をしようとする。ある仕事ができなければ、次の仕事に移る。優先順位の高い仕事が再びできるようになると、たいてい今の仕事を中断してそちらに取りかかる。",
+ "These are the categories which jobs fall under:": "仕事は次の種類に分けられる：",
+ "First Aid: this includes the Medic and Robotics jobs. They can be added through the medic button or when clicking to heal a character. These jobs remain active even when Jobs has been deselected for that character.": "応急手当：医療とロボット工学の仕事が含まれる。医療ボタンを使うか、キャラクターを治療するためにクリックしたときに追加できる。これらの仕事は、そのキャラクターの「仕事」をオフにしていても有効なままである。",
+ "Auto-Haul: when characters have these jobs active, they will carry items to the related <1>Storage</1> building. Characters take these items from either their inventory or the building which generates it.": "自動運搬：この仕事が有効なキャラクターは、関連する<1>収納</1>の建物へアイテムを運ぶ。アイテムは、自分の所持品か、それを生産する建物から取る。",
+ "Collection: players can give characters the job of finding dead bodies in order to bring them to a <1>Corpse Furnace</1> as well as the job of looting the bodies of fallen Animals.": "回収：死体を見つけて<1>火葬炉</1>に運ぶ仕事や、倒れた動物の死体を漁る仕事を与えられる。",
+ "Jobs can be re-ordered by dragging and dropping. The job you drag onto and everything below it will be pushed down.": "仕事はドラッグ＆ドロップで並べ替えられる。ドロップした位置の仕事と、それより下のすべてが押し下げられる。",
+ "The Jobs list will be cleared upon becoming a <1>slave</1> and you will be given the Obedient Slave job instead.": "<1>奴隷</1>になると仕事の一覧は消去され、代わりに「従順な奴隷」の仕事が与えられる。",
+ "Some jobs, like Medic and <1>Turret</1> jobs, will be given priority whenever a viable target is found, regardless of their position on the list. These jobs will only stop after being removed from the character’s list entirely.": "医療や<1>砲台</1>などの一部の仕事は、一覧での位置に関係なく、対象が見つかるたびに優先される。これらの仕事は、キャラクターの一覧から完全に取り除かない限り止まらない。",
+ "Jobs for outpost-related things like mining and machinery will be ignored once the character gets too far from the outpost the job was issued for. Eventually the description of the job in the window will become simplified and it might not be restored when the character returns.": "採掘や機械などアウトポストに関する仕事は、仕事が出されたアウトポストからキャラクターが離れすぎると無視される。やがて、ウィンドウの仕事の説明は簡略化され、キャラクターが戻ってきても元に戻らないことがある。",
+ "A <1>skeleton</1> with the Medic job but not the Robotics job does not repair itself, even when carrying <2>Skeleton Repair Kits</2>; once given the Robotics job, it does.": "医療の仕事があってもロボット工学の仕事がない<1>スケルトン</1>は、<2>スケルトン修理キット</2>を持っていても自分を修理しない。ロボット工学の仕事を与えると修理する。",
+ "A damaged skeleton carrying two Skeleton Repair Kits, given only the Medic job, then the Robotics job (Kenshi 1.0.68). <1>MeitouClient pull request 465</1>; saves and test mod: <2>kenshi-test-data</2>. Retrieved November 9, 2026.": "スケルトン修理キットを2個持った損傷したスケルトンに、医療の仕事だけを与え、次にロボット工学の仕事を与えて確認（Kenshi 1.0.68）。<1>MeitouClient プルリクエスト 465</1>。セーブデータとテスト用 MOD：<2>kenshi-test-data</2>。2026年11月9日閲覧。"
+}

@@ -1,0 +1,17 @@
+{
+ "Suchon died long ago...": "スチョンは、とうの昔に死んだ……",
+ "An exile is lost, forever a ghost searching for the other side...": "追放された者は道に迷い、あの世を探し求める亡霊に永遠になり果てる……",
+ "Shek Warriors seeing player carrying Ghost": "ゴーストを担いだプレイヤーを見たシェクの戦士",
+ "<1>Suchon</1>, or <2>‘Ghost</2>’ as he is more commonly known, is the leader of the <3>Berserkers</3>. He can be found in the <4>Berserker village</4> east of <5>Last Stand</5> camping with many other <6>Berserkers</6>": "<1>スチョン</1>、より一般には<2>「ゴースト</2>」として知られる彼は、<3>バーサーカー</3>の指導者である。<5>ラストスタンド</5>の東にある<4>バーサーカーの村</4>で、他の多くの<6>バーサーカー</6>と野営しているのが見つかる",
+ "When turning Ghost in to the police in the <1>Shek Kingdom</1>, <2>Shek Warriors</2> will talk about his past.": "ゴーストを<1>シェク王国</1>の憲兵に引き渡すと、<2>シェクの戦士</2>が彼の過去について語る。",
+ "Before his exile, Ghost was a warrior of the Shek Kingdom, but after he presumably lost a battle, he was expelled from the Kingdom in disgrace. Subsequently, he became the leader of the Berserkers - Sheks who did not accept civilization and led a barbaric lifestyle. Now Suchon wanders the world as a Ghost of himself, searching for the peace of an afterlife that he will never achieve.": "追放される前、ゴーストはシェク王国の戦士だったが、おそらく戦いに敗れた後、恥辱のうちに王国を追われた。その後、文明を受け入れず、野蛮な暮らしを送るシェクであるバーサーカーの指導者となった。今やスチョンは、決して得られない死後の安らぎを求め、自分自身の亡霊として世界をさまよっている。",
+ "The <1>Berserker Village</1> is at times attacked by <2>Skin Spiders</2> which sometimes leads to Ghost being killed and subsequently eaten.": "<1>バーサーカーの村</1>は時々<2>スキンスパイダー</2>に襲われ、その結果、ゴーストが殺されて食べられてしまうことがある。",
+ "Warmongerer known to be camped in the Spider Plains as leader of the Berserkers.": "バーサーカーの首領として、スパイダープレーンに野営していることが知られている戦争狂。",
+ "(Requires Ghost to be imprisoned/dead)": "（ゴーストが投獄/死亡している必要がある）",
+ "If <1>Ghost</1> is killed or kidnapped, roaming <2>Berserker</2> squads in <3>Berserker Country</3>, <4>Cannibal Plains</4>, <5>Spider Plains</5>, and <6>Stenn Desert</6> have their frequency halved and become broken, having their patrols reduced from 2 ~ 8 members to 2 ~ 5.": "<1>ゴースト</1>が殺害または誘拐されると、<3>バーサーカー・カントリー</3>、<4>カニバル・プレーン</4>、<5>スパイダープレーン</5>、<6>ステンデザート</6>をうろつく<2>バーサーカー</2>の部隊は、頻度が半減して散り散りになり、巡回の人数が 2～8 人から 2～5 人に減る。",
+ "If <1>Ghost</1> is alive and free while <2>High Inquisitor Seta</2> is killed/imprisoned, Berserker patrols will patrol in <3>Okran’s Gulf</3> region.": "<2>高位審問官セタ</2>が殺害/投獄されていて<1>ゴースト</1>が生きていて自由だと、バーサーカーの巡回部隊が<3>オクラン・ガルフ</3>の地域を巡回する。",
+ "(Relocation)": "（移転）",
+ "If <1>Ghost</1> is alive and free while <2>Esata the Stone Golem</2> is killed/imprisoned, he will relocate his position to <3>Admag</3> or <4>Squin</4> if both <5>Flying Bull</5> and <6>Mukai The Mountain</6> are killed/imprisoned.": "<2>ストーンゴレムのエサタ</2>が殺害/投獄されていて<1>ゴースト</1>が生きていて自由だと、彼は<3>アドマグ</3>に移る。<5>フライング・ブル</5>と<6>ムカイ・マウンテン</6>が 2人とも殺害/投獄されていれば、<4>スクイン</4>に移ることもある。",
+ "Ghost appears to be named Suchon, or at least, before he “died” and “became a Ghost”, as implied by Hundred Guardian’s lines when turning him in.": "シェク百人衆に引き渡すときの台詞がほのめかしているように、ゴーストの名前はスチョンで、少なくとも「死んで」「亡霊になる」前はそうだったようである。",
+ "There is a possibility that Ghost fought with Gorrillo Bandits and lost, given that their leader holds an <1>Meitou</1> <2>Exile Plank</2> that could be part of a former significant disgraced warrior. This is especially likely considering the items description of “The shamed ones walk the land forever as lost ghosts.”": "ゴーストは、ゴリロ盗賊団と戦って敗れた可能性がある。その指導者が、かつては名のある戦士だったが恥辱を受けた者のものだったかもしれない、<1>Meitou</1>の<2>亡命者の板刀</2>を持っているためである。このアイテムの「恥を負う者は、迷える亡霊として永遠に大地をさまよう。」という説明を考えると、その可能性は特に高い。"
+}

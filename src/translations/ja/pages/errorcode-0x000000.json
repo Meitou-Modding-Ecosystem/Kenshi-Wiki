@@ -1,0 +1,8 @@
+{
+ "|| ErrorCode 0x000000 ||": "|| ErrorCode 0x000000 ||",
+ "POLICE!": "憲兵だ！",
+ "<1>ErrorCode 0x000000</1> are defective Skeletons. They can be found in <2>Dead Fishing Village</2> and <3>Police Barracks</3>. Upon seeing the player, they will attack the player whilst simultaneously shouting “police!”. They are members of the <4>Old Machines</4> faction.": "<1>ErrorCode 0x000000</1>は、欠陥のあるスケルトンである。<2>デッド漁村</2>と<3>憲兵兵舎</3>にいる。プレイヤーを見ると、「憲兵だ！」と叫びながら攻撃してくる。<4>古い機械</4>の勢力のメンバーである。",
+ "000000 (Six Zeros) is the Hex Code for the color black.": "000000（ゼロ6つ）は、黒色の16進コードである。",
+ "They appear to prioritize attacking the players faction over other squads.": "他の部隊より、プレイヤーの勢力を優先して攻撃するようである。",
+ "They have an AI_Package which contains an Unloaded Func (regulating AI behavior when they are unloaded, aka <1>not loaded</1>) of upjob_travel_target_fast, which allows the ErrorCodes to chase after you when far away faster than they can actually move. Humorously, even if all ErrorCodes in a squad are crippled or even unconscious they can still rush across the map (watch them by keeping your map open and zoomed in a bit until their blip appears) at extremely fast speeds and once you get close enough for the units to load in, they will just be there still crippled/conscious in front of you.": "彼らの AI_Package には、upjob_travel_target_fast という Unloaded Func（ロードされていない、つまり<1>読み込まれていない</1>ときの AI の行動を制御する）が含まれており、遠く離れているときは、ErrorCode が実際に動ける速度より速くプレイヤーを追いかけることができる。面白いことに、部隊の全員が手足を損なっていたり気絶していたりしても、極めて速く地図を横断してくる（地図を開いて少し拡大したままにしておくと、点が現れるのが見える）。そして、ユニットが読み込まれるほど近づくと、相変わらず損なわれた/意識のある状態で目の前にいるだけである。"
+}

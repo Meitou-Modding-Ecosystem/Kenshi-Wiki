@@ -1,0 +1,16 @@
+{
+ "Tips and Tricks": "ヒントとコツ",
+ "<1>Fort Simion</1> is a location in <2>Sinkuun</2> controlled by the faction <3>Rebel Farmers</3>. Rebel Farmers leader, <4>Boss Simion</4>, can be found in the Faction HQ.": "<1>シミオン砦</1>は、<3>反乱分子農民</3>の勢力が支配する、<2>シンクーン</2>にある場所である。反乱分子農民のリーダーである<4>ボス・シミオン</4>が、勢力の本部にいる。",
+ "This town defaults to “Red” icon even if the player isn’t hostile towards the Rebel Farmers.": "この町は、プレイヤーが反乱分子農民に敵対されていなくても、初めから「赤」のアイコンになっている。",
+ "Some of the roaming squads here may attack the player if they come too close and the player isn’t allied to them. The town guards will not attack unprovoked, but they will join the fight if they are in the vicinity of the roaming squads.": "ここの遊撃部隊の一部は、同盟していないプレイヤーが近づきすぎると攻撃してくることがある。町の衛兵は、挑発されない限り攻撃してこないが、遊撃部隊の近くにいると戦いに加わる。",
+ "This settlement is defended by 3 <1>Outlaw Farmers</1> acting as gate guards, alongside a number of garrisons inside the town.": "この集落は、門衛を務める3人の<1>農民アウトロー</1>と、町の中のいくつかの守備隊が守っている。",
+ "<1>Swamp Dome</1> (Faction HQ) (1 <2>Boss Simion</2>, 8 <3>Outlaw Swordsman Captains</3>, 4 ~ 6 <4>Outlaw Heavies</4>, 0 ~ 2 <5>Outlaw Swordsmen</5>": "<1>スワンプドーム</1>（勢力の本部）（<2>ボス・シミオン</2> 1人、<3>アウトロー剣士隊長</3> 8人、<4>重装アウトロー</4> 4～6人、<5>剣士アウトロー</5> 0～2人",
+ "Swamp Dome (Barracks) (5 ~ 6 <1>Outlaw Heavies</1>, 4 ~ 6 <2>Outlaw Swordsman</2>": "スワンプドーム（兵舎）（<1>重装アウトロー</1> 5～6人、<2>アウトロー剣士</2> 4～6人",
+ "Swamp Shack x3 (Hideout) (4 ~ 7 <1>Outlaw Farmers</1>": "スワンプ小屋 x3（隠れ家）（<1>農民アウトロー</1> 4～7人",
+ "<1>Fort Simion</1> can be <2>affected</2> by two <3>World States</3>": "<1>シミオン砦</1>は、2つの<3>ワールドステート</3>の<2>影響を受ける</2>",
+ "When raiding, doing so at night is often better, as many rebels are inside the barracks sleeping and will not be aggroed outside of the buildings (except for the swamp huts).": "襲撃するなら夜の方が良いことが多い。多くの反乱分子が兵舎の中で眠っており、（沼の小屋を除いて）建物の外にいる限り気付かれないからである。",
+ "Make sure that you have a decent number of men and weaponry before attacking, as what the rebels lack in skill and gear they make up with numbers.": "反乱分子は技能と装備の不足を数で補っているため、攻撃する前に十分な人数と武器を用意すること。",
+ "Bring enough first aids kits for both your men, and any prisoners you chose to capture, as <1>Boss Simion</1> has a c.20,000 bounty, and each of his captains are worth around c.3,000 3k.": "<1>ボス・シミオン</1>には 20,000 キャットの懸賞金がかけられ、隊長たちにもそれぞれ 3,000 キャットほどの価値があるため、味方と、捕らえることにした囚人の両方に足りるだけの応急医療キットを持って行くこと。",
+ "You are able to steal from the Barracks (Not the Faction HQ) without getting in trouble. You can constantly steal from the containers by putting stuff inside and taking it out (Stacking items work best along with shift-clicking to try to steal the entire stack back) and putting it back in. Rinse and repeat.": "兵舎（勢力の本部ではない）からは、問題にならずに盗むことができる。容器に物を入れて取り出し（重ねられるアイテムで、Shift キーを押しながらクリックして山ごと盗み返そうとするのが最も効果的）、また入れることで、際限なく盗み続けられる。これを繰り返すだけである。",
+ "There used to be a town called <1>Fort Simion</1> in the <2>Alpha</2> version of the game. It was on par with the other major towns and it used to be controlled by the <3>Holy Empire</3>": "ゲームの<2>アルファ</2>版には、<1>シミオン砦</1>という町があった。他の主要な町と肩を並べ、<3>Holy Empire</3> が支配していた"
+}

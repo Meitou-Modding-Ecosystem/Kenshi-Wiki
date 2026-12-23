@@ -1,0 +1,9 @@
+{
+ "You can make a dialogue between three persons, including a player character.": "Можна зробити діалог між трьома особами, зокрема з персонажем гравця.",
+ "For this to function, you need a host character, that does not take part in the conversation, but the player clicks on. They have the first line(s), but the moment you change the speaker they cannot talk again. They cannot be added as an interjector.": "Щоб це працювало, потрібен персонаж-господар, який не бере участі в розмові, але на якого клацає гравець. Йому належать перші репліки, але щойно ви зміните мовця, він уже не може говорити. Його не можна додати як співрозмовника.",
+ "You can then alternate between interjectors and the player. You cannot have interjectors to talk each other; you need a player input after each interjector line. You could put something like [continue listening] for the player line. I would also recommend an option to exit the conversation.": "Потім можна чергувати співрозмовників і гравця. Співрозмовники не можуть говорити між собою; після кожної репліки співрозмовника потрібна відповідь гравця. Для репліки гравця можна поставити щось на кшталт [слухати далі]. Я також радила б варіант вийти з розмови.",
+ "All affects (like da join squad fast) apply to the host.": "Усі ефекти (як-от da join squad fast) застосовуються до господаря.",
+ "I noticed this works best if you have the interjectors as specific characters, because if you do not use ‘is character’ it is possible someone else to be triggered instead.": "Я помітила, що це найкраще працює, коли співрозмовники — конкретні персонажі, бо без «is character» може спрацювати хтось інший.",
+ "And, of course, the entire chain breaks if there is no NPC to interject.": "І, звісно, весь ланцюжок ламається, якщо немає NPC, щоб утрутитися.",
+ "This article is part of the <1>Dialogue Structure Overlook</1> guide.": "Ця стаття — частина посібника <1>Огляд структури діалогів</1>."
+}

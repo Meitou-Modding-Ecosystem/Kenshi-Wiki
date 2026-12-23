@@ -1,0 +1,12 @@
+{
+ "As with other Traders Guild nobles, she is guarded by 4 <1>Empire Noble Guard Hooded</1> and 4 <2>Samurai Heavy</2> characters.": "他のトレーダーズギルドの貴族と同じく、4人の<1>帝国の近衛兵(フード）</1>と 4人の<2>サムライ重装兵</2>に守られている。",
+ "<1>Wakizashi</1> (<2>Meitou</2>": "<1>脇差</1>（<2>Meitou</2>",
+ "<1>Slave Mistress Grace</1> is a noble member of the <2>Traders Guild</2>. She can be found at <3>Slave Farm South</3> in <4>The Hook</4>": "<1>奴隷ミストレス・グレース</1>は、<2>トレーダーズギルド</2>の貴族のメンバーである。<4>フック</4>の<3>南の奴隷農場</3>にいる",
+ "She has a 90% chance of carrying money items and can be holding between c.1,000 and c.5,000. They wear [Specialist] armour (10% chance of [Masterwork]) and have weapons manufactured by <1>Cross</1>.She also has a Brave <2>Personality</2>": "90% の確率で現金のアイテムを持ち、1,000～5,000 キャットを所持していることがある。[Specialist]（熟練）の防具を着け（10% の確率で [Masterwork]（傑作））、<1>クロス</1>の武器を持つ。「勇敢」の<2>性格</2>も持つ",
+ "If Grace is killed, it will cause Slave Farm South to become destroyed, or to be handed over to <1>Free Traders</1> if the <2>Slave Market Master</2> is also dead or imprisoned.": "グレースが殺されると、南の奴隷農場は破壊される。<2>奴隷マーケットのマスター</2>も死亡または投獄されていれば、<1>フリートレーダー</1>の手に渡る。",
+ "Death of Grace will also cause <1>Clownsteady</1> to become malnourished. But if the Slave Market Master is also dead or imprisoned then <2>Clownsteady</2> instead becomes controlled by <3>Empire Peasants</3>": "グレースの死は、<1>クラウンステディ</1>を食料不足にもする。しかし、奴隷マーケットのマスターも死亡または投獄されていれば、<2>クラウンステディ</2>は代わりに<3>帝国の百姓</3>に支配される",
+ "<1>Slave Mistress Grace</1> being dead or imprisoned is also a condition for <2>Drifter’s Last</2> to be handed over to <3>Empire Peasants</3> if <4>Lady Merin</4> has also been killed or imprisoned.": "<1>奴隷ミストレス・グレース</1>の死亡または投獄は、<4>レディー・メリン</4>も殺害または投獄されている場合に、<2>ドリフターズラスト</2>が<3>帝国の百姓</3>の手に渡る条件でもある。",
+ "If <1>Slave Mistress Grace</1> and <2>Slave Market Master</2> are both killed/imprisoned, <3>Manhunter Base</3> will fall under the control of <4>Mercenary Guild</4>": "<1>奴隷ミストレス・グレース</1>と<2>奴隷マーケットのマスター</2>の両方が殺害/投獄されると、<3>人狩りの拠点</3>は<4>傭兵ギルド</4>の支配下に入る",
+ "If <1>Slave Mistress Grace</1> and <2>Slave Market Master</2> are both killed/imprisoned, <3>Slave Traders</3>, <4>Manhunters</4> and <5>Slave Hunters</5> patrols will cease to spawn in <6>The Hook</6>": "<1>奴隷ミストレス・グレース</1>と<2>奴隷マーケットのマスター</2>の両方が殺害/投獄されると、<6>フック</6>に<3>奴隷トレーダー</3>、<4>人狩り</4>、<5>奴隷狩り</5>の巡回部隊が出現しなくなる",
+ "<1>Slave Mistress Grace</1>, <2>Lady Kana</2> and <3>Slave Mistress Ren</3> all use <4>Meitou</4>-grade <5>Wakizashi</5>": "<1>奴隷ミストレス・グレース</1>、<2>レディー・カナ</2>、<3>奴隷ミストレス・レン</3>は全員、<4>Meitou</4>グレードの<5>脇差</5>を使う"
+}

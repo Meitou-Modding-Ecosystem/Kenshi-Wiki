@@ -1,0 +1,20 @@
+{
+ "Skeleton Repair Kit": "スケルトン修理キット",
+ "We are superior!": "我らは優れている！",
+ "We are free from flesh pleasures!": "我らは肉の快楽から自由だ！",
+ "We are free from bodily filth!": "我らは肉体の汚れから自由だ！",
+ "We are free from the grasping mind!": "我らは執着する心から自由だ！",
+ "We. Are. Skeletons.": "我らは。スケルトン。なり。",
+ "Elder's propaganda": "長老の宣伝",
+ "<1>The Elder</1> is the leader of the <2>Skeleton Bandits</2> faction. Talking to him at <3>Iron HQ</3> allows you to join his faction regardless of race with the right dialogue choices.": "<1>長老</1>は、<2>スケルトン盗賊</2>の勢力の指導者である。<3>アイアン本部</3>で話しかけ、正しい会話の選択肢を選ぶと、種族を問わずこの勢力に加われる。",
+ "He is also notable for his <1>Meitou</1>-grade <2>Ringed Sabre</2> as well as a valuable <3>AI Core</3>, however, removing this core causes him to die.": "<1>Meitou</1>グレードの<2>九環刀</2>と、貴重な<3>AIコア</3>を持っていることでも特筆される。ただし、このコアを取り除くと死んでしまう。",
+ "The Elder": "長老",
+ "If <1>The Elder</1> is killed or imprisoned, it will cause the Iron HQ to be taken over by the <2>Southern Hive</2>. Furthermore, the patrols of Skeleton Bandits in the areas surrounding <3>The Crags</3> that once consisted of an <4>Upgraded Skeleton Bandit</4> and 10-15 <5>Skeleton Bandits</5> become broken, turning to a small squad of 1-5 <6>Broken Skeleton Bandits</6>": "<1>長老</1>が殺害または投獄されると、アイアン本部は<2>サザンハイブ</2>に乗っ取られる。さらに、<3>クラッグ</3>の周辺の地域で、<4>アップグレードされたスケルトン盗賊</4> 1人と<5>スケルトン盗賊</5> 10～15 人からなっていたスケルトン盗賊の巡回部隊は散り散りになり、<6>壊れたスケルトン盗賊</6> 1～5 人の小さな部隊に変わる",
+ "If <1>Savant</1> is alive and free while <2>The Elder</2> is killed/imprisoned, it will cause <3>Skin Bandits</3> patrols of 8-20 individuals to start patrolling in <4>The Pits</4> and <5>The Crags</5>": "<2>長老</2>が殺害/投獄されていて、<1>サヴァン</1>が生きていて自由だと、8～20 人からなる<3>皮剥ぎ盗賊</3>の巡回部隊が<4>ザ・ピット</4>と<5>クラッグ</5>を巡回し始める",
+ "The smaller Skeleton Bandit presence in the area also causes patrols of Southern Hive consisting of a <1>Prince</1> and 8 <2>Droneguards</2> to start appearing in <3>Stobe’s Garden</3> and <4>The Crags</4>": "この地域のスケルトン盗賊が少なくなることで、<1>プリンス</1> 1人と<2>ドローンガード</2> 8人からなるサザンハイブの巡回部隊も<3>ストーブガーデン</3>と<4>クラッグ</4>に出現し始める",
+ "Looting the <1>AI Core</1> from Elder’s inventory will immediately kill him.": "長老の所持品から<1>AIコア</1>を奪うと、長老は即死する。",
+ "Elder is the only NPC who has an AI Core as a death item that is counted as “stolen” when looted.": "長老は、奪うと「盗品」とみなされる AIコアを死亡時のアイテムとして持つ、唯一の NPC である。",
+ "You can place the AI Core into a Crossbow Locker to remove the “stolen” tag.": "AIコアをクロスボウ用ロッカーに入れると、「盗品」のタグを消せる。",
+ "As Elder has his stealth category level set to 10, his Dexterity is only 10 as well. If he had no stealth stat set, his Dexterity would be 75.": "長老は隠密の分類のレベルが 10 に設定されているため、器用さも 10 しかない。隠密のステータスが設定されていなければ、器用さは 75 になるはずである。",
+ "The Elder facts": "長老の情報"
+}

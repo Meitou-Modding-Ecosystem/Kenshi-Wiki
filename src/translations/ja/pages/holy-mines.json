@@ -1,0 +1,11 @@
+{
+ "<1>Holy Mines</1> are a series of similar <2>minor outposts</2> located in territory owned by <3>The Holy Nation</3>. They are mining operations that utilize <4>slave</4> labor, managed by <5>High Overseers</5> of the Holy Nation. Player can discover their location by reading the <6>Glorious Holy <7>Map</7></6>": "<1>ホーリーネーション採掘場</1>は、<3>ホーリーネーション</3>の領土にある、よく似た一連の<2>小さなアウトポスト</2>である。ホーリーネーションの<5>高位監督官</5>が管理し、<4>奴隷</4>の労働力を使って採掘を行っている。<6>栄光のホーリーネーションの<7>地図</7></6>を読むと場所がわかる",
+ "There are in total 5 Holy Mines, 3 are located in <1>Skinner’s Roam</1> while the other 2 are located in <2>Okran’s Gulf</2>": "ホーリーネーション採掘場は合計5か所あり、3つは<1>スキナーズ・ローム</1>に、残り2つは<2>オクラン・ガルフ</2>にある",
+ "<1>Lower Servants</1>, as well as any enemies captured from the surrounding area like bandits, are kept caged in <2>Slave Shops</2> during the night and are made to go to work during the day. However, it should be noted that the player is not able to buy or sell slaves in this location.": "<1>召使(低級)</1>と、野盗など周辺で捕らえられた敵は、夜は<2>奴隷店</2>の檻に入れられ、昼は働かされる。ただし、この場所ではプレイヤーは奴隷を売買できないことに注意。",
+ "Holy Mines are protected by <1>Holy Sentinels</1> and <2>Paladins</2>, who serve as guards and slave drivers. <3>Slavers</3> aligned with the Holy Nation can be found at the Holy Mines as well, presumably hired as extra help.": "ホーリーネーション採掘場は、護衛と奴隷の監督を務める<1>ホーリーネーションの歩哨</1>と<2>パラディン</2>に守られている。ホーリーネーションに味方する<3>奴隷屋</3>もおり、おそらく追加の人手として雇われている。",
+ "x1 Holy Mines Boss (1 <1>High Overseer</1>, 6 <2>Paladins</2>": "x1 Holy Mines Boss（<1>高位監督官</1> 1人、<2>パラディン</2> 6人",
+ "x2 Holy Farm Cage Guards (1 <1>Slaver</1>, 3 <2>Holy Sentinels</2>, 3 ~ 6 <3>Lower Servants</3>": "x2 Holy Farm Cage Guards（<1>奴隷屋</1> 1人、<2>ホーリーネーションの歩哨</2> 3人、<3>召使(低級)</3> 3～6人",
+ "x1 Holy Gate Guards Small (2 ~ 3 <1>Holy Sentinels</1>": "x1 Holy Gate Guards Small（<1>ホーリーネーションの歩哨</1> 2～3人",
+ "With stealth and <1>assassination</1> of around 50, holy mines can be cleared by knocking out and kidnapping those within one by one.": "隠密と<1>暗殺</1>が 50 前後あれば、中の者を1人ずつ気絶させて連れ去ることで、採掘場を制圧できる。",
+ "Players should be careful, as characters that end up knocked out near the gates may be enslaved by the resident overseer.": "門の近くで気絶したキャラクターは、常駐の監督官に奴隷にされることがあるので注意すること。"
+}

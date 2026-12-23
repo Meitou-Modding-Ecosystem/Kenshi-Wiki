@@ -1,0 +1,10 @@
+{
+ "Can I help you, sir?": "何かご用でございますか？",
+ "At your service for all membership enquiries!": "会員に関するお問い合わせは、何なりとお申し付けください！",
+ "<1>Yamdu</1> is Noble Squire Supreme under his master <2>Longen</2>. He has a Fearful <3>Personality</3>": "<1>ヤムドゥ</1>は、主人<2>ロンゲン</2>に仕える貴族直属の最高従者である。「臆病」の<3>性格</3>を持つ",
+ "If you talk to him he will give an offer to make an alliance with the <1>Traders Guild</1> for c.100,000. If you have an outpost the price will be at a discount for c. 75,000. Players can also talk to Yamdu about which war will best profit the Traders Guild.": "話しかけると、100,000 キャットで<1>トレーダーズギルド</1>と同盟を結ばないかと持ちかけてくる。アウトポストを持っていると、75,000 キャットに割り引かれる。プレイヤーはヤムドゥと、どの戦争がトレーダーズギルドに最も利益をもたらすかについて話すこともできる。",
+ "If the player is enemies with <1>Slave Traders</1>, or allies with <2>Anti-Slavers</2>, or killed either <3>Tengu</3> or <4>Longen</4>, the dialogue with <5>Yamdu</5> will be locked.": "プレイヤーが<1>奴隷トレーダー</1>と敵対しているか、<2>反奴隷主義者</2>と同盟しているか、<3>テング</3>か<4>ロンゲン</4>を殺していると、<5>ヤムドゥ</5>との会話はできなくなる。",
+ "After defeating <1>Tinfist</1>, players can talk to Longen. Longen will then tell Yamdu to “take good care” of the player character, after which Yamdu will join the player faction.": "<1>ティンフィスト</1>を倒した後、プレイヤーはロンゲンと話すことができる。するとロンゲンは、プレイヤーのキャラクターを「丁重にもてなす」ようヤムドゥに言い、その後ヤムドゥはプレイヤーの勢力に加わる。",
+ "Because Yamdu is not marked as a Unique character, Yamdu will respawn if the player leaves <1>Trader’s Edge</1> and returns. This results in the possibility of controlling an army of Yamdus.": "ヤムドゥはユニークキャラクターに設定されていないため、プレイヤーが<1>トレイダーズエッジ</1>を離れて戻ってくると再出現する。そのため、ヤムドゥの軍団を操ることも可能である。",
+ "Yamdu does not have any special dialogue as a player character. They wear [Shoddy] armour (5% chance of [Standard]).": "ヤムドゥには、プレイヤーキャラクターとしての特別な会話はない。[Shoddy]（見掛け倒し）の防具を着ける（5% の確率で [Standard]（普通））。"
+}

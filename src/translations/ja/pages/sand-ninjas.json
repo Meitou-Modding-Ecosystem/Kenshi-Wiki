@@ -1,0 +1,11 @@
+{
+ "Wandered far from home, ain'tcha?!": "故郷からずいぶん遠くまで来ちまったなあ、ええ？！",
+ "<1>Sand Ninja</1>'s reaction to a character trespassing in the <2>Cactus Den</2>": "<2>カクタス・デン</2>に不法侵入したキャラクターに対する<1>砂ニンジャ</1>の反応",
+ "The <1>Sand Ninjas</1> are a <2>Faction</2> of bandits led by <3>Sand Ninja Oni</3>": "<1>砂ニンジャ</1>は、<3>砂ニンジャ・オニ</3>が率いる盗賊の<2>勢力</2>である",
+ "They are based mostly in and around <1>Spine Canyon</1>, as well as <2>The Great Desert</2> and <3>The Eye</3> that are adjacent to them.": "主に<1>スパインキャニオン</1>とその周辺、そして隣接する<2>グレート・デザート</2>と<3>ジ・アイ</3>を拠点としている。",
+ "The Sand Ninjas are a cult of highly skilled highwaymen, who attack any passersby they deem weak. Some ninjas must go through cult challenges to prove their worthiness as lieutenants: such as surviving the badlands alone. These challenges might involve getting limbs broken as Sand Ninja Jounins are among the few characters in game which carry <1>splint kits</1>. However, they lack the AI goal to actually use the kits.": "砂ニンジャは、弱いとみなした通行人を誰でも襲う、高い技能を持った追いはぎのカルト集団である。一部のニンジャは、副官にふさわしいことを証明するため、荒れ地を1人で生き延びるなど、カルトの試練を乗り越えなければならない。砂ニンジャ上忍は、ゲーム内で<1>添え木キット</1>を持っている数少ないキャラクターの1人なので、こうした試練では手足を折ることもあるのかもしれない。ただし、実際にキットを使う AI の目標は持っていない。",
+ "Sand Ninjas will no longer <1>raid</1> the player’s <2>outpost</2> if their <3>leader</3> is <4>kidnapped or killed</4>, or if the player is allied with the <5>United Cities</5> or the <6>Traders Guild</6>": "<3>指導者</3>が<4>さらわれるか殺される</4>と、またはプレイヤーが<5>都市連合</5>か<6>トレーダーズギルド</6>と同盟していると、砂ニンジャはプレイヤーの<2>アウトポスト</2>を<1>襲撃</1>しなくなる",
+ "Killing/imprisoning the Sand Ninja Oni will upset the Sand Ninjas": "砂ニンジャ・オニを殺害/投獄すると、砂ニンジャは怒る",
+ "Entering the Cactus Den will also upset the Sand Ninjas": "カクタス・デンに入っても、砂ニンジャは怒る",
+ "<1>Sand Ninjas</1> are among the rarest of all bandit types across the northern United Cities, smaller than <2>Starving Vagrants</2>, <3>Bloodraiders</3> and <4>Grass Pirates</4>": "<1>砂ニンジャ</1>は、都市連合の北部のあらゆる盗賊の中でも最も数が少ない部類で、<2>飢えた放浪者</2>、<3>ブラッドレイダー</3>、<4>グラス・パイレーツ</4>より少ない"
+}

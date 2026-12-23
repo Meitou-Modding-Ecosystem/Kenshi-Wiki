@@ -1,0 +1,8 @@
+{
+ "<1>Copper</1> is a material found across the land used to make anything electrical and much more. Presently it can only be mined from copper outcrops by using the <2>Labouring</2> skill. Large deposits are also found <3>underground</3>, but it is impossible to reach them.": "<1>銅</1>は、電気製品をはじめ多くのものを作るのに使われる、各地で見つかる素材である。現在は、<2>労働</2>の技能を使って銅の露頭から採掘するしかない。<3>地下</3>にも大きな鉱床があるが、到達することはできない。",
+ "<1>Arrow Making Bench</1> - to make <2>Spring Steel</2> (by combining it with <3>Raw Iron</3>": "<1>ボルト製作作業台</1> - <2>ばね鋼</2>を作る（<3>鉄鉱石</3>と組み合わせる",
+ "<1>Construction</1> - used to construct <2>Small Generator</2>, <3>Skeleton Repair Bed</3>, <4>Wind Generator</4>": "<1>建築</1> - <2>小型発電機</2>、<3>スケルトン修理ベッド</3>、<4>風力発電機</4>の建設に使う",
+ "<1>Copper Alloy Bench</1> - to make <2>Copper Alloy Plates</2> (by combining it with <3>Iron Plates</3>": "<1>銅合金の作業台</1> - <2>銅合金板</2>を作る（<3>鉄板</3>と組み合わせる",
+ "<1>Electrical Workbench</1> - to make <2>Electrical Components</2>": "<1>電子部品の製作用作業台</1> - <2>電子部品</2>を作る",
+ "This item was previously named “Raw Copper” in the same way as <1>Raw Iron</1> is.": "このアイテムは以前、<1>鉄鉱石</1>と同じように「Raw Copper」という名前だった。"
+}

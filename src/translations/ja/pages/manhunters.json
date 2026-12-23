@@ -1,0 +1,13 @@
+{
+ "Manhunter Base": "人狩りの拠点",
+ "This faction has no Unique Characters.": "この勢力にユニークキャラクターはいない。",
+ "This one kinda looks like an escaped slave, don't you think?": "こいつ、逃亡奴隷みたいに見えないか？",
+ "<1>Manhunter</1> considering to enslave passerbys": "通りすがりの者を奴隷にしようかと考える<1>人狩り</1>",
+ "<1>Manhunters</1> are a <2>Faction</2> of people who hunt people who escaped <3>Slavery</3> for a living, similar to the <4>Slave Hunters</4>, albeit stronger, better-equipped, more frequent, and more numerous.": "<1>人狩り</1>は、<3>奴隷制度</3>から逃げた者を狩ることを生業とする人々の<2>勢力</2>である。<4>奴隷狩り</4>に似ているが、より強く、装備がよく、出現が多く、人数も多い。",
+ "They can often be found in areas where lots of escaped slaves and bandits are around, usually capturing the likes of <1>Starving Vagrants</1> and <2>Rebel Farmers</2>. Although they will sometimes attack innocents (such as the player) and sell them to the slavers as “escaped slaves”.": "逃亡奴隷や野盗が多くいる地域でよく見られ、ふつう<1>飢えた放浪者</1>や<2>反乱分子農民</2>のような者を捕らえる。ただし、時には無実の者（プレイヤーなど）を襲い、「逃亡奴隷」として奴隷屋に売ることもある。",
+ "They will not target the player if the player is allied with either <1>United Cities</1> or <2>Traders Guild</2>, if there are any police nearby, if they are inside an NPC town, or if they are lesser in number than the player’s squad. Although if the character in question IS indeed an escaped slave, they will still try to recapture them, nonetheless.": "<1>都市連合</1>か<2>トレーダーズギルド</2>と同盟している場合、近くに憲兵がいる場合、NPC の町の中にいる場合、またはプレイヤーの部隊より人数が少ない場合は、プレイヤーを狙わない。ただし、そのキャラクターが本当に逃亡奴隷であれば、それでも連れ戻そうとする。",
+ "Escaped slaves, ex-slaves, lone groups": "逃亡奴隷、元奴隷、孤立した集団",
+ "There are no special actions which have an impact on this faction.": "この勢力に影響する特別な行動はない。",
+ "Players can decrease the likelihood of patrolling squads by <1>killing or imprisoning</1> these characters:": "次のキャラクターを<1>殺害または投獄する</1>と、部隊が巡回してくる可能性を下げられる：",
+ "Players can also remove the presence of Manhunters in The Hook (including <1>affecting</1> Manhunter Base) if both of these characters have been killed or imprisoned:": "次の2人のキャラクターが両方とも殺害または投獄されると、フックから人狩りをなくすこともできる（人狩りの拠点にも<1>影響する</1>）："
+}

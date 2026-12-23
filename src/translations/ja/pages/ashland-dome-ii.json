@@ -1,0 +1,11 @@
+{
+ "Skeleton Repair Kit": "スケルトン修理キット",
+ "<1>Ashland Dome II</1> is a large, multi-floored, dome-like structure located in the <2>Ashlands</2>. The dome has two entrances and one winding staircase in the middle, leading to the higher floors. It is located south of <3>Ashland Dome I</3> and can be marked by reading the <4><5>Map</5> of the Ashlands</4>": "<1>アッシュランド・ドームII</1>は、<2>アッシュランド</2>にある、複数の階から成る大きなドーム状の建造物である。入り口が2つあり、中央の1本の螺旋階段が上の階へ続いている。<3>アッシュランド・ドームI</3>の南に位置し、<4>アッシュランドの<5>地図</5></4>を読むと、地図に場所が記される",
+ "It houses <1>Rhinobot</1> and several <2>Screamer Units</2>": "<1>ライノボット</1>と数体の<2>スクリーマーユニット</2>がいる",
+ "[Masterwork] - <1>Eagle’s Cross</1>": "[Masterwork]（傑作） - <1>イーグルクロス</1>",
+ "[Specialist] - <1>KLR Series Leg (right)</1>": "[Specialist]（熟練） - <1>KLRシリーズの脚(右)</1>",
+ "[Masterwork] - <1>Samurai Helmet</1>": "[Masterwork]（傑作） - <1>サムライの兜</1>",
+ "[Specialist] - <1>Armoured Face Plates</1>": "[Specialist]（熟練） - <1>装甲付きフェイスプレート</1>",
+ "[Specialist] - <1>Chainmail</1>": "[Specialist]（熟練） - <1>鎖帷子</1>",
+ "This location has a gear artifacts value of c.900,000 and an item artifact value of c.90,000, meaning it will spawn additional items through the <1>Artifact</1> system.": "この場所の装備品のアーティファクトの値は 900,000 キャット、アイテムのアーティファクトの値は 90,000 キャットで、<1>アーティファクト</1>の仕組みによって追加のアイテムが出現する。"
+}

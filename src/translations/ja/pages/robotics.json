@@ -1,0 +1,10 @@
+{
+ "Crafting robot parts": "ロボットの部品の製作",
+ "This article is about Robotics skill. For the Robotics technology research, see <1>Robotics (Tech)</1>": "この記事はロボット工学の技能についてのものである。ロボット工学の技術の研究については、<1>ロボット工学（技術）</1>を参照",
+ "<1>Description:</1><2/>The equivalent of a medical skill for anything or anyone robotic. Used for repairs.": "<1>説明：</1><2/>ロボットであるあらゆる物や人のための、医療の技能に相当するもの。修理に使う。",
+ "Robotics is the ability to restore the damage which <1>Skeletons</1> or <2>Robot Limbs</2> suffer during combat by using <3>repair kits</3>. As such, the ability is comparable to <4>Field Medic</4>, but that skill only heals the wounds of organic creatures and limbs with first aid kits.": "ロボット工学は、<1>スケルトン</1>や<2>義肢</2>が戦闘で受けたダメージを、<3>修理キット</3>を使って回復する能力である。その点で<4>医療</4>に似ているが、そちらの技能は、応急医療キットで有機体の生き物と手足の傷を治すだけである。",
+ "This ability also allows characters to craft robotic parts, but that will become available when the following technologies have been researched:": "この能力があると、ロボットの部品も製作できるが、それには次の技術の研究が必要である：",
+ "The following robot parts can be crafted when a <1>Robotics Bench</1> has been built:": "<1>ロボット工学作業台</1>を建てると、次のロボットの部品を製作できる：",
+ "Inputs": "材料",
+ "Iron Plate": "鉄板"
+}

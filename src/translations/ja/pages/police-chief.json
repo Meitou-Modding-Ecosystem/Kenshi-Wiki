@@ -1,0 +1,10 @@
+{
+ "Looks like you've caught a bounty. Is he dead? You only get paid half for that.": "賞金首を捕まえたようだな。死んでるのか？それだと半額しか払えんぞ。",
+ "Police Chief, seeing the player carry a dead bounty": "プレイヤーが賞金首の死体を運んでいるのを見た憲兵隊長",
+ "<1>Police Chiefs</1> are the security chiefs of the <2>United Cities</2>, <3>Empire Peasants</3>, and the <4>Free Traders</4>. They can be easily found inside of <5>Police Stations</5>, and can be asked about bounty notices, offering bails, and reselling confiscated items.": "<1>憲兵隊長</1>は、<2>都市連合</2>、<3>帝国の百姓</3>、<4>フリートレーダー</4>の警備の責任者である。<5>憲兵駐在所</5>の中で簡単に見つかり、手配書を見せてもらったり、保釈金を払ったり、押収品を買い戻したりできる。",
+ "Despite the loosening of the United Cities’ grip on the southern territories after certain <1>World States</1> are achieved, they still seem to assume the role of law enforcement in the cities. This may be due to the lack of <2>Rebel Swordsmen</2> presence in the south, leaving security to be handled by the Police and <3>adventurers</3>": "特定の<1>ワールドステート</1>が達成されて、南部の領土に対する都市連合の支配が緩んでも、彼らは引き続き都市で法を執行しているようだ。これは、南部には<2>反乱分子剣士</2>があまりおらず、治安を憲兵と<3>冒険者</3>が担っているためかもしれない。",
+ "If you show bounties such as <1>Tinfist</1>, <2>Bo</2>, <3>Jaegar</3>, <4>Grey</4>, <5>Phoenix</5>, <6>Seta</6>, <7>Valtena</7> and <8>Esata</8> to them, the Police Chief will not allow you to take them away without a fight. This is not the case with other, less-substantial, bounties.": "<1>ティンフィスト</1>、<2>ボー</2>、<3>イェーガー</3>、<4>グレイ</4>、<5>フェニックス</5>、<6>セタ</6>、<7>ヴァルテナ</7>、<8>エサタ</8>のような賞金首を見せると、憲兵隊長は、戦わずに連れ去ることを許さない。それほど重要でない他の賞金首では、そうはならない。",
+ "Most of their dialogue is locked once the player has allied with the <1>Anti-Slavers</1> (with the exception of the <2>King Gurgler</2> bounty).": "プレイヤーが<1>反奴隷主義者</1>と同盟すると、会話のほとんどができなくなる（<2>ガーグラーの王</2>の懸賞金は例外）。",
+ "<1>Standard First Aid Kit</1>, <2>Skeleton Repair Kit</2>": "<1>応急医療キット(中級)</1>、<2>スケルトン修理キット</2>",
+ "Police Chiefs head the Samurai Police, which have replaced the <1>Police</1> faction that existed in the <2>Old World</2>": "憲兵隊長は、<2>旧世界</2>にあった<1>憲兵</1>の勢力に取って代わったサムライ憲兵を率いている"
+}

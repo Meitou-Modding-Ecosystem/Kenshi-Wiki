@@ -1,0 +1,17 @@
+{
+ "<1>Longsword</1> (<2>Meitou</2>": "<1>ロングソード</1>（<2>Meitou</2>",
+ "What's this?!.. A new conscript? Well, my sister, today is your lucky day!": "何だこれは！？……新しい徴集兵か？さあ、姉妹よ、今日はお前の幸運の日だ！",
+ "<1>Valamon</1> is the leader of the <2>Reavers</2>. He can be found in the capital of Reavers, <3>Ark</3>": "<1>バラモン</1>は、<2>リーバー</2>のリーダーである。リーバーの首都<3>アーク</3>にいる",
+ "He is only wanted by the <1>United Cities</1>": "彼は<1>都市連合</1>からのみ指名手配されている",
+ "Description: Tall, muscular, grey-skinned": "特徴：長身、筋肉質、灰色の肌",
+ "Warlord and leader of the Reaver bandits notorious from the Forbidden Zone. Wanted for robbery, murder, kidnapping and indoctrination of United Cities patrols and travelling citizens.": "禁じられた地で悪名高い盗賊リーバーの軍閥の長にして指導者。都市連合の巡回部隊と旅する市民に対する強盗、殺人、誘拐、洗脳の罪で指名手配中。",
+ "WARNING: Organised, armed and dangerous.": "警告：組織的、武装しており、危険。",
+ "If <1>Valamon</1> is killed or kidnapped, some of the locations controlled by the Reavers will be <2>overtaken</2> by other factions:": "<1>バラモン</1>が殺されるか誘拐されると、リーバーが支配する場所の一部が他の勢力に<2>占領される</2>：",
+ "<1>Ark</1> becomes overtaken by the <2>Crab Raiders</2> if the <3>Crab Queen</3> is alive. If she is also killed or kidnapped, it becomes inhabited by a bunch of <4>squatters</4>": "<3>クラブクイーン</3>が生きていれば、<1>アーク</1>は<2>クラブレイダー</2>に占領される。彼女も殺されるか誘拐されていれば、<4>無断居住者</4>の群れが住み着く",
+ "<1>Reaver Camps</1> will be overtaken by the <2>Southern Hive</2> if the <3>Queen of the South</3> is alive and free, if she is also killed or kidnapped, all Reaver Camps will become <4>ruins</4>": "<3>南の女王</3>が生きていて自由であれば、<1>リーバーキャンプ</1>は<2>サザンハイブ</2>に占領される。彼女も殺されるか誘拐されていれば、すべてのリーバーキャンプは<4>遺跡</4>になる",
+ "If <1>Valamon</1> is killed or kidnapped, The <2>Blooded Raid</2> event will also cease to trigger.": "<1>バラモン</1>が殺されるか誘拐されると、<2>血に飢えた者達の襲撃</2>のイベントも発生しなくなる。",
+ "<1>The Eye</1> and <2>Heng</2> if the world states for them to spawn there were already achieved beforehand. Crab Raider patrols will start spawning in Stormgap Coast and Heng if the Crab Queen is alive.": "<1>ジ・アイ</1>と<2>ヘング</2>（そこに出現するためのワールドステートが事前に達成されていた場合）。クラブクイーンが生きていれば、クラブレイダーの巡回部隊がストームギャップ・コーストとヘングに出現し始める。",
+ "If <1>Tsugi</1> is dead, <2>Reavers</2> will take over <3>Brink</3> and start patrolling <4>Stormgap Coast</4> and <5>The Eye</5>. If <6>Yoshinaga</6> is also killed, they will start patrolling <7>Heng</7>": "<1>ツギ</1>が死亡していれば、<2>リーバー</2>は<3>ブリンク</3>を占領し、<4>ストームギャップ・コースト</4>と<5>ジ・アイ</5>を巡回し始める。<6>ヨシナガ</6>も殺されていれば、<7>ヘング</7>も巡回し始める",
+ "If <1>Crab Queen</1> is dead, Reavers will take over <2>Crab Village</2>": "<1>クラブクイーン</1>が死亡していれば、リーバーは<2>クラブの村</2>を占領する",
+ "If <1>Tsugi</1>, <2>Tengu</2> and <3>Valtena</3> are all dead, Reavers <4>will take over Okran’s Shield</4>": "<1>ツギ</1>、<2>テング</2>、<3>ヴァルテナ</3>の全員が死亡していれば、リーバーは<4>オクラン・シールドを占領する</4>"
+}

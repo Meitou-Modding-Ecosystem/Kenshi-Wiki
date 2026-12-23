@@ -1,0 +1,10 @@
+{
+ "Wild Bull": "野生のブル",
+ "<1>Herbivore</1> is an animal faction. This faction will not appear on the factions list as it is “not real”.": "<1>草食動物</1>は動物の勢力である。この勢力は「実在しない」ため、勢力の一覧には表示されない。",
+ "Wild Bulls can spawn in <1>Berserker Country</1>, <2>Okran's Gulf</2>, <3>Skinner's Roam</3>, and <4>Vain</4>. Larger herds of bulls can spawn specifically in Skinner's Roam.": "野生のブルは、<1>バーサーカー・カントリー</1>、<2>オクラン・ガルフ</2>、<3>スキナーズ・ローム</3>、<4>ヴェイン</4>に出現することがある。スキナーズ・ロームには、より大きなブルの群れも出現することがある。",
+ "Wild Goats can spawn in <1>Border Zone</1>, <2>Darkfinger</2>, <3>Greyshelf</3>, <4>Hidden Forest</4>, <5>Northern Coast</5>, <6>Royal Valley</6>, <7>Shun</7>, <8>Sinkuun</8>, <9>Sniper Valley</9>, <10>Stobe's Gamble</10>, <11>The Hook</11>, and <12>The Unwanted Zone</12>": "野生のヤギは、<1>ボーダーゾーン</1>、<2>ダークフィンガー</2>、<3>グレイシェルフ</3>、<4>ヒドゥン・フォレスト</4>、<5>ノーザンコースト</5>、<6>ロイヤルバレー</6>、<7>シュン</7>、<8>シンクーン</8>、<9>スナイパーバレー</9>、<10>ストーブギャンブル</10>、<11>フック</11>、<12>アンウォンテッド・ゾーン</12>に出現することがある",
+ "Wild Garrus can spawn in <1>Border Zone</1>, <2>Flats Lagoon</2>, <3>Heng</3>, <4>Leviathan Coast</4>, <5>Purple Sands</5>, <6>Shem</6>, <7>The Great Desert</7>, <8>The Hook</8>, <9>The Unwanted Zone</9>, and <10>Vain</10>. Larger herds of wild garru can spawn in <11>Bonefields</11>, <12>Heng</12>, <13>High Bonefields</13>, <14>Leviathan Coast</14>, <15>Shun</15>, <16>The Great Desert</16>, and <17>The Unwanted Zone</17>": "野生のガルは、<1>ボーダーゾーン</1>、<2>フラットラグーン</2>、<3>ヘング</3>、<4>リバイアサン・コースト</4>、<5>パープルサンド</5>、<6>シェム</6>、<7>グレート・デザート</7>、<8>フック</8>、<9>アンウォンテッド・ゾーン</9>、<10>ヴェイン</10>に出現することがある。より大きな野生のガルの群れは、<11>ボーンフィールド</11>、<12>ヘング</12>、<13>ハイ・ボーンフィールド</13>、<14>リバイアサン・コースト</14>、<15>シュン</15>、<16>グレート・デザート</16>、<17>アンウォンテッド・ゾーン</17>に出現することがある",
+ "There are no locations which this faction controls.": "この勢力が支配する場所はない。",
+ "If certain <1>World States</1> are achieved, this faction can be found patrolling <2>Forbidden Isle</2>": "特定の<1>ワールドステート</1>になると、この勢力は<2>フォアビドン・アイル</2>を巡回していることがある",
+ "There are no locations which can be controlled by this faction due to changes in World States.": "ワールドステートの変化によりこの勢力が支配できる場所はない。"
+}

@@ -1,0 +1,23 @@
+{
+ "<1>Heavy Armour</1> offers a lot of protection in exchange for maneuverability. Using heavy armour can slow your traveling speed but will also serve as good protection for tank characters which have Taunt mode on and anticipate heavy damage. While using heavy armour and heavy weapons, a character’s strength may increase, making it easier for that character to use these items.": "<1>重装</1>は、機動力と引き換えに高い守りを与える。重装を使うと移動が遅くなることがあるが、挑発モードをオンにして大きなダメージを引き受ける盾役には、優れた守りになる。重装や重武器を使っているうちにキャラクターの筋力が上がり、これらのアイテムを扱いやすくなる。",
+ "There are six Heavy Armour Headgear options. The Bucket Zukin and the Paladins Heavy Hachigane are commonly worn by members of <1>The Holy Nation</1>’s military. The Samurai Helmet is worn by <2>United Cities</2>’ high level Samurai. Spiked Helmets are worn by <3>Dust Bandits</3> and other types of bandits. Finally, the Tin Can is associated with various groups native to the United Cities.": "重装の頭部装備品は6種類ある。バケツ頭巾とパラディンの重鉢金は、主に<1>ホーリーネーション</1>の軍人が着けている。サムライの兜は、<2>都市連合</2>の高位のサムライが着けている。スパイク付きの兜は、<3>ダスト盗賊</3>や他の種類の野盗が着けている。最後にブリキ缶は、都市連合の土地に住むさまざまな集団に関わりがある。",
+ "View Headgear List▾▾": "頭部装備品の一覧を表示▾▾",
+ "Blunt Res.": "打撃耐性",
+ "Cut Res.": "斬撃耐性",
+ "Harpoon Res.": "ハープーン耐性",
+ "Paladins Heavy Hachigane": "パラディンの重鉢金",
+ "[1]: It’s not possible to find in-game nor craft your own.": "[1]：ゲーム内で見つけることも、自分で作ることもできない。",
+ "There are seven Heavy Body Armour options. Ancient Samurai Armour is worn by characters in some way related to the <1>Second Empire</1> (<2>Exile</2>). Crab Armour is worn by the <3>Crab Raiders</3>. Empire Samurai Armour is worn by some military characters of the Empire. The Holy Plate Chest is commonly worn by members of <4>The Holy Nation</4>’s military. Samurai Armour is worn by <5>United Cities</5>’ Samurai and by the <6>Mercenary Guild</6>. Mercenary Plates are worn commonly by <7>Manhunters</7> and the <8>Slave Traders</8>’ Guards and other types of guards. Unholy Chest Plate is a version of Holy Chest plate for people who don’t want to be connected with the Holy Nation.": "重装の胴体防具は7種類ある。古代のサムライの防具は、<1>第二帝国</1>に何らかの関わりを持つキャラクター（<2>亡命者</2>）が着けている。クラブアーマーは<3>クラブレイダー</3>が着けている。帝国サムライの防具は、帝国の一部の軍人が着けている。聖なるチェストプレートは、主に<4>ホーリーネーション</4>の軍人が着けている。サムライの防具は、<5>都市連合</5>のサムライと<6>傭兵ギルド</6>が着けている。傭兵のプレート鎧は、主に<7>人狩り</7>、<8>奴隷トレーダー</8>の衛兵、その他の種類の衛兵が着けている。非ホーリーネーションのチェストプレートは、ホーリーネーションと関わりがあると思われたくない人向けの、聖なるチェストプレートである。",
+ "All Heavy Body Armours except Crab Armour are worth the same amount of <1>cats</1> for corresponding quality types. This is due to Crab Armour having a 0.8x relative price modifier.": "クラブアーマーを除くすべての重装の胴体防具は、同じ品質なら同じ額の<1>キャット</1>の価値がある。クラブアーマーだけは、価格に 0.8倍の補正があるためである。",
+ "View Body Armour List▾▾": "胴体防具の一覧を表示▾▾",
+ "Arms: 70%": "腕：70%",
+ "Arms: 90%": "腕：90%",
+ "Arms: 25%": "腕：25%",
+ "Arms: 85%": "腕：85%",
+ "There are three Heavy Legwear options. Ancient Samurai Legplates can be found on a few characters in some way related to the <1>Second Empire</1> (<2>Exile</2>). Crab Trousers are worn by the <3>Crab Raiders</3>. Samurai Legplates can be found on <4>United Cities</4> Samurai, Shek warriors and many other characters.": "重装の脚装備品は3種類ある。古代のサムライの脛当は、<1>第二帝国</1>に何らかの関わりを持つ少数のキャラクター（<2>亡命者</2>）が着けている。クラブズボンは<3>クラブレイダー</3>がはいている。サムライの脛当は、<4>都市連合</4>のサムライ、シェクの戦士、その他多くのキャラクターが着けている。",
+ "View Legwear List▾▾": "脚装備品の一覧を表示▾▾",
+ "Legs 100%": "脚 100%",
+ "Stomach 50%": "腹部 50%",
+ "There are two Heavy Legwear options. Crab Shoes can be found on the <1>Crab Raiders</1>. Samurai Boots can be found on <2>United Cities</2> Samurai guards and many other characters.": "重装の履物は2種類ある。クラブシューズは<1>クラブレイダー</1>がはいている。サムライの長靴は、<2>都市連合</2>のサムライ衛兵と、その他多くのキャラクターがはいている。",
+ "View Footwear List▾▾": "履物の一覧を表示▾▾"
+}

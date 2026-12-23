@@ -1,0 +1,16 @@
+{
+ "Need yourself a sharp shooter? I've got the experience if you've got the Cats.": "腕利きの射手が要るか？キャットさえあるなら、経験は積んでるぜ。",
+ "<1>Gunner Recruit</1> is a randomly named <2>Generic Recruit</2>. They are a ranged combat specialist. They can be hired for c.6,000, unless they are <3>Hive</3>, then they can be hired for c.4,000.": "<1>射手の志願者</1>は、名前が無作為に決まる<2>一般の志願者</2>である。遠距離戦闘の専門家で、6,000 キャットで雇える。<3>ハイブ</3>の場合は 4,000 キャットで雇える。",
+ "They can be found in <1>Eyesocket</1> and <2>Slave Markets</2>. They have a chance of spawning in any town controlled by the <3>United Cities</3>, including when the location is “malnourished”. They can be found in <4>Crab Town</4>, <5>Mourn</5>, <6>The Hub</6>, Waystation and Waystation Four, and, depending on certain <7>World States</7>, in <8>Bark</8>, <9>Blister Hill</9>, <10>Clownsteady</10>, <11>Heft</11>, <12>Heng</12>, <13>Sho-Battai</13>, or <14>Stoat</14>. They can also be found in locations controlled by <15>Deadcat</15> or <16>Empire Peasants</16>. They can be found in <17>Shark</17>, no matter which faction is in control of The Swamps.": "<1>アイソケット</1>と<2>奴隷マーケット</2>で見つかる。<3>都市連合</3>が支配するどの町にも、その場所が「食料不足」の場合も含めて出現する可能性がある。<4>クラブの町</4>、<5>モウン</5>、<6>ハブ</6>、ウェイステーション、第四ウェイステーションでも見つかり、特定の<7>ワールドステート</7>によっては、<8>バーク</8>、<9>ブリスターヒル</9>、<10>クラウンステディ</10>、<11>ヘフト</11>、<12>ヘング</12>、<13>ショーバタイ</13>、<14>ストート</14>でも見つかる。<15>デッドキャット</15>や<16>帝国の百姓</16>が支配する場所でも見つかる。スワンプをどの勢力が支配しているかにかかわらず、<17>シャーク</17>でも見つかる。",
+ "Their race is determined by their faction (<1>Drifters</1>). They have a random <2>Personality</2> and after recruited have the “Player TOUGH Merc” Dialogue Package. Although this character can potentially spawn as a <3>Hive Soldier Drone</3>, <4>Hive Worker Drone</4>, or <5>P4 Unit</5>, due to conditions on recruitment dialogue, they can only be recruited if they are of those races if they also have a Smart Personality.": "種族は勢力（<1>放浪者</1>）によって決まる。<2>性格</2>は無作為で、仲間にすると「Player TOUGH Merc」の会話パッケージを持つ。このキャラクターは<3>ハイブドローン兵</3>、<4>ハイブワーカードローン</4>、<5>P4ユニット</5>として出現する可能性があるが、仲間になる会話の条件により、これらの種族の場合は「賢い」の性格も持っていないと仲間にできない。",
+ "Any": "どれでも",
+ "hire gunner": "射手を雇う",
+ "Sitting behind the barrel of a turret, clean of blood, free from noise... It's the best job you can have on the battlefield...": "砲台の後ろに座って、血にも汚れず、騒音からも離れて……戦場でこんなにいい仕事はないぜ……",
+ "Honorable Personality": "「高潔」の性格",
+ "Gramps always said I got eyes for shooting but arms for tooting... whatever that means. Basically he was too polite to tell me straight out that a child could beat me in an arm wrestle.": "じいちゃんがいつも言ってたよ、お前は撃つための目を持ってるが、腕はラッパ向きだって……どういう意味か知らないけど。要するに、腕相撲なら子供にも負けるって、はっきり言えなかったんだな。",
+ "Dumb Personality": "「愚か」の性格",
+ "Taking lives from the barrel of a turret is easy. You're clean of bloodied hands and guilt, you become numb to death...": "砲台の銃身の向こうから命を奪うのはたやすい。手を血に染めることも、罪悪感もなく、死に対して無感覚になっていく……",
+ "Smart Personality": "「賢い」の性格",
+ "Need yourself a gunner? I promise you I've got good eyes, eyes of a hawk. Been manning turrets since before I sprouted a beard on my face.": "射手が要るか？目のよさは保証する、鷹の目だ。顔にひげが生える前から砲台に就いてきたんだ。",
+ "Male Human": "人間の男性"
+}

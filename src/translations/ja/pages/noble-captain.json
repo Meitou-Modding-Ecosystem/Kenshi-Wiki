@@ -1,0 +1,9 @@
+{
+ "COME NO CLOSER!": "それ以上近づくな！",
+ "APPROACH NOT THE NOBLE LORD!": "貴族様に近寄るな！",
+ "Noble Captain leading procession": "行列を率いる貴族の隊長",
+ "<1>Noble Captains</1> are elite members of the <2>United Cities</2>. Due to their title, it is unknown if they are in fact low-ranking nobles themselves, or simply veteran <3>Noble Guards</3>": "<1>貴族の隊長</1>は、<2>都市連合</2>の精鋭メンバーである。その称号から、実は下級の貴族なのか、単にベテランの<3>近衛兵</3>なのかは不明である",
+ "Regardless, they can be found in <1>Stormgap Coast</1>, <2>The Great Desert</2>, and <3>The Hook</3>, leading the entourage of <4>Noble Hunters</4>, shooting down any in their path.": "いずれにせよ、<1>ストームギャップ・コースト</1>、<2>グレート・デザート</2>、<3>フック</3>で<4>貴族のハンター</4>の一行を率い、行く手にいる者を撃ち倒している。",
+ "If a character gets too close and stops moving, the captains will consider them as terrorists and attack, if the Noble Hunter hasn’t already attacked them first.": "キャラクターが近づきすぎて立ち止まると、貴族のハンターが先に攻撃していなければ、隊長たちはテロリストとみなして攻撃してくる。",
+ "Despite holding an arguably more important position within the UC’s hierarchy, Noble Captains are not as well equipped as <1>Samurai Captains</1> (with a 5% less chance of being equipped with better gear), though they are equally skilled in combat.": "都市連合の序列では、おそらくより重要な地位にあるのに、貴族の隊長の装備は<1>サムライ隊長</1>ほど良くない（より良い装備を着けている確率が 5% 低い）。ただし、戦闘技能は同等である。"
+}

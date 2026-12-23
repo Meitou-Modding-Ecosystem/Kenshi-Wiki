@@ -1,0 +1,21 @@
+{
+ "Harpoon": "ハープーン",
+ "Fog Mask": "フォグマスク",
+ "Duststorm": "砂嵐",
+ "Mask Type III": "防護マスクlll",
+ "Swamp Ninja Mask": "スワンプニンジャのマスク",
+ "Ninja Mask": "ニンジャマスク",
+ "¹ Dyeable.": "¹ 染色できる。",
+ "² Has a dyeable variant marked by (coloured) name.": "² 名前に（染色）と付く、染色できる変種がある。",
+ "Headgear includes any piece of <1>equipment</1> of any armour class that is meant to cover the head in the helmet slot.": "頭部装備品とは、兜のスロットで頭部を覆うための、あらゆる防具の分類の<1>装備</1>を指す。",
+ "Robots and Hive Soldier Drone variants are unable to equip anything in the HEAD slot. The other <1>Hive</1> races which allow headgear typically also have additional restrictions on which headgear can be worn, with Hive Worker Drones having the most restrictions. Sheks also have a few helmets they are not able to wear.": "ロボットと、ハイブドローン兵の亜種族は、HEAD のスロットに何も装備できない。頭部装備品を着けられる他の<1>ハイブ</1>の種族にも、たいてい着けられるものに制限があり、ハイブワーカードローンの制限が最も多い。シェクにも着けられない兜がいくつかある。",
+ "For damage and resistance calculations, see <1>Damage</1> and <2>Resistances</2>. For Headgear category see <3>Category:Headgear</3>": "ダメージと耐性の計算については、<1>ダメージ</1>と<2>耐性</2>を参照。頭部装備品のカテゴリは<3>Category:Headgear</3>を参照",
+ "These armors provide no protection.": "これらの防具はまったく身を守らない。",
+ "These armours offer very little protection.": "これらの防具は、ほとんど身を守らない。",
+ "These armours offer a small amount of protection but make up for it by weighing little and having no stat penalties.": "これらの防具は、守りは控えめだが、軽く、ステータスのペナルティがないことで補っている。",
+ "These armours have decent protection but have small penalties to some skills, although some may still provide bonuses.": "これらの防具は、守りはまずまずだが、一部の技能に小さなペナルティがある。ただし、ボーナスのあるものもある。",
+ "Melee defense": "近接防御",
+ "These armours provide the most protection, although they severely hamper some stats.": "これらの防具は最も守りが固いが、一部のステータスを大きく下げる。",
+ "Melee attack -2": "近接攻撃 -2",
+ "³ Values improve with higher grade.": "³ 値はグレードが高いほど良くなる。"
+}

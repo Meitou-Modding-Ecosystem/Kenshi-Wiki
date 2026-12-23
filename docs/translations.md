@@ -12,6 +12,7 @@ text (tables, pictures, links, ids) comes from the English page, so a correction
 
 - Languages are listed in `src/lib/languages.mjs`. A language appears in the header's menu once it has `pages/index.json`.
 - `marks` in that file gives a language's own punctuation for lists the build joins itself (Chinese `、` and `：`).
+- `stops` gives its form of a full stop, comma or colon that follows a translated text, so a translation leaves out a mark its source does not have.
 - A text is one paragraph, heading, table cell or label. Links and bold text are numbered: `<1>Beak Things</1> are fast.` A translation
   may move the numbered marks but must keep all of them; the build stops on one that does not. `{#}` stands for any number.
 - A text is looked up in the page's file, then `interface.json`, then `names.json`, then the patterns. The first one found is used.
@@ -35,5 +36,6 @@ node scripts/translations/work.mjs status ru
 
 ## File limit
 
-Cloudflare's free plan allows 20,000 files. Each translated page adds one. `scripts/search.mjs` bundles a language's search entries into
-at most 200 files; one file per page would not leave room for three complete languages.
+Cloudflare's free plan allows 20,000 files a site; `scripts/package.mjs` prints the count and fails above it. A complete language is about 2,650
+files: a page each, and its search entries bundled into at most 200 files (`scripts/search.mjs`). English and the shared files are about 6,500, with
+the data viewer's pictures in packs ([data viewer](fcs-viewer.md#what-loads)), so five languages besides English fit.

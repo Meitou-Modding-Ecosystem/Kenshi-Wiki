@@ -80,6 +80,17 @@ export function replaceSegment($,{nodes,tags},translation){
   });
   put(parent,[...parent.children.slice(0,start),...built([before,...root.children,after].filter(c=>c!=='')),...parent.children.slice(start+nodes.length)]);
 }
+// The marks that stood after a translated text, past any footnote mark, in the language's own form: "." is "。", ")" is "）" where the text opened "（".
+export function replaceStop({nodes},translation,stops){
+  let last=nodes.at(-1);
+  while(!last.next&&inline.has(last.parent?.name))last=last.parent;
+  let next=last.next;while(next&&isTag(next)&&inline.has(next.name)&&!hasWords(next))next=next.next;
+  const marks=next&&isText(next)&&next.data.match(/^[).,:]+(?=\s|$)/)?.[0];
+  if(!marks)return;
+  const plain=translation.replace(/<[^>]*>/g,''),open=plain.split('（').length>plain.split('）').length;
+  const own=[...marks].map(mark=>mark===')'&&!open?mark:/[。！？]$/.test(plain)&&mark==='.'?'':stops[mark]??mark).join('');
+  next.data=own+next.data.slice(marks.length).trimStart();
+}
 // The text with its numbers taken out: "3 open tasks" and "4 open tasks" are both "{#} open tasks".
 export function withoutNumbers(key){
   const values=[],masked=key.replace(/<\/?\d+\/?>|\d+(?:[.,]\d+)*/g,m=>m[0]==='<'?m:(values.push(m),'{#}'));

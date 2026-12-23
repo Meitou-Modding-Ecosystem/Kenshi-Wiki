@@ -1,0 +1,14 @@
+{
+ "Deadhive Prince": "デッドハイブ・プリンス",
+ "Speed": "速さ",
+ "-Max run speed": "-走る最高速度",
+ "-Running fast, with a light inventory": "-軽い所持品で速く走ること",
+ "<1>[Slightly affects muscle definition]</1><2/><3>Description:</3><4/>This is your ability to run faster. Very useful for thieves, scouts, and assassins. It is improved by doing lots of running, at full speed, without encumbrance from a heavy inventory.": "<1>[筋肉の付き方にわずかに影響する]</1><2/><3>説明：</3><4/>より速く走る能力。盗賊、斥候、暗殺者にとても役立つ。重い所持品による負荷のない状態で、全速力でたくさん走ることで上達する。",
+ "-Athletics-": "-運動能力-",
+ "Athletics is one of Kenshi’s in-game <1>stats</1>, that in combination with <2>encumbrance</2>, affects your movement speed.": "運動能力は Kenshi の<1>ステータス</1>の1つで、<2>負荷</2>と合わせて移動速度に影響する。",
+ "Experience is gained for Athletics when moving on land. The amount of experience is multiplied by your racial XP multiplier for the skill as well as your Athletics XP % shown at the bottom left. The Athletics XP % is reduced by encumbrance, however in-return for being encumbered you will gain a strength percentage bonus as you move, for more information see the <1>strength</1> page. Important to add that changing your characters movement icon at the bottom right to anything but the running icon will reduce athletics XP. Your movement speed of your character does not factor in for XP.": "運動能力の経験値は、陸上を移動すると得られる。経験値の量には、この技能に対する種族ごとの経験値の倍率と、左下に表示される運動能力の経験値 % が掛けられる。運動能力の経験値 % は負荷によって減るが、その代わり、負荷がかかった状態で移動すると、筋力の割合ボーナスが得られる。詳しくは<1>筋力</1>のページを参照。右下にあるキャラクターの移動アイコンを走る以外に変えると、運動能力の経験値が減ることも付け加えておきたい。キャラクターの移動速度は、経験値には影響しない。",
+ "It is generally a good idea to train Athletics as much as possible early on, since running away from danger could prove to be difficult without a few levels.": "少しでもレベルがないと危険から逃げるのが難しいことがあるため、序盤にできるだけ運動能力を鍛えておくのは、たいてい良い考えである。",
+ "The following table shows the maximum run speed for an unencumbered character of a certain race at milestone levels. These numbers are in Kenshi units per second. 1 Kenshi unit is 0.1 meters. To get the meters per second value, divide the Kenshi unit speed by 10. Then multiply that by 2.237 to get mph (or 3.6 for km/h). Round to nearest whole number to get the value shown in-game.": "次の表は、負荷のない特定の種族のキャラクターが、節目となるレベルで出せる最高速度を示す。数値は Kenshi の単位/秒である。Kenshi の 1 単位は 0.1 メートルである。メートル/秒の値を得るには、Kenshi の単位での速度を 10 で割る。それに 2.237 を掛けると mph になる（km/h なら 3.6）。最も近い整数に丸めると、ゲーム内に表示される値になる。",
+ "The ranges of these values for humans when compared to our world’s running speeds, start from around 15+ mph - a speed that an average human can run with extensive training to nearly 27 mph - a current speed world record for a 100m sprint. Needless to say, people in Kenshi run very fast compared to Earth’s standards.": "人間の値の範囲を現実の世界の走る速さと比べると、およそ 15 mph 以上（普通の人が十分に訓練して出せる速さ）から、ほぼ 27 mph（100m 走の現在の世界記録の速さ）に及ぶ。言うまでもなく、Kenshi の人々は地球の基準からするととても速く走る。",
+ "Speed table": "速さの表"
+}

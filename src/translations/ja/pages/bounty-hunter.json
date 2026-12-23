@@ -1,0 +1,10 @@
+{
+ "[Mk I]": "[Mk I]",
+ "[Mk II]": "[Mk II]",
+ "Fog Mask": "フォグマスク",
+ "Plate Jacket": "プレートジャケット",
+ "I'm taking you in, outlaw!": "お前を連行するぞ、無法者！",
+ "We can do this the easy way or the hard way...": "穏便に済ませるか、痛い目を見るかだ……",
+ "<1>Bounty Hunters</1> are members of the <2>Bounty Hunters</2> faction. Some can be found in a Bounty Hunter Camp in <3>Watcher’s Rim</3> hunting the <4>Bugmaster</4>. Most of these roam around <5>United Cities</5> territories between towns, while some head out into <6>Stobe’s Gamble</6> or <7>Stobe’s Garden</7>, possibly looking for the <8>Anti-Slavers</8> and their bounties.": "<1>賞金稼ぎ</1>は、<2>賞金稼ぎ</2>の勢力のメンバーである。一部は<3>ウォッチャーズリム</3>の賞金稼ぎのキャンプで<4>バグマスター</4>を狩っている。ほとんどは町と町の間の<5>都市連合</5>の領土をうろついているが、おそらく<8>反奴隷主義者</8>とその懸賞金を求めて、<6>ストーブギャンブル</6>や<7>ストーブガーデン</7>へ向かう者もいる。",
+ "From the squads that place this character in the game data of vanilla Kenshi 1.0.68. Bounty Hunter squads were saved as Bounty Hunters in the checked saves from the original game. Script, record IDs and save check: <1>kenshi-test-data</1>. Retrieved December 1, 2026.": "バニラの Kenshi 1.0.68 のゲームデータで、このキャラクターを配置している部隊より。確認した元のゲームのセーブでは、賞金稼ぎの部隊は Bounty Hunters として保存されていた。スクリプト、レコード ID、セーブの確認：<1>kenshi-test-data</1>。2026年12月1日取得。"
+}

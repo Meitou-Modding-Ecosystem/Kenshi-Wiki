@@ -1,0 +1,12 @@
+{
+ "Then you got Tsugi holding the border south at Stormgap.": "それから、ツギが南のストームギャップで国境を守っている。",
+ "<1>Lady Tsugi</1> is one of the diplomatic leaders of the <2>United Cities</2>. She can be found in the city of <3>Brink</3> with 5 <4>Hooded Empire Noble Guards</4>. She lives in a <5>Noble House</5>": "<1>レディー・ツギ</1>は、<2>都市連合</2>の外交上のリーダーの1人である。<3>ブリンク</3>の都市に、5人の<4>フードをかぶった帝国の近衛兵</4>とともにいる。<5>貴族の家</5>に住んでいる",
+ "She has a Traitorous <1>Personality</1>": "「裏切り」の<1>性格</1>を持つ",
+ "The death or Imprisonment of <1>Lady Tsugi</1> will cause town override states to be applied to <2>Brink.</2>": "<1>レディー・ツギ</1>が死亡または投獄されると、<2>ブリンク</2>に町のオーバーライドが適用される。",
+ "If <1>Lady Tsugi</1> is killed or imprisoned, then <2>Brink</2> is taken over by <3>Reavers</3>. Alternatively, if <4>Valamon</4> is also dead or imprisoned then <5>Brink</5> falls to ruins.": "<1>レディー・ツギ</1>が殺害または投獄されると、<2>ブリンク</2>は<3>リーバー</3>に占領される。<4>バラモン</4>も死亡または投獄されていれば、代わりに<5>ブリンク</5>は廃墟になる。",
+ "Her death will decrease frequency of Samurai patrols in the <1>Stormgap Coast</1>": "彼女が死ぬと、<1>ストームギャップ・コースト</1>のサムライの巡回部隊の頻度が下がる",
+ "Her death/imprisonment would cause Reavers patrols to start spawning at <1>Stormgap Coast</1> and <2>The Eye</2> if Valamon is alive and free, as well as <3>Heng</3> if Yoshinaga is also killed.": "彼女の死亡/投獄により、バラモンが生きていて自由であれば、<1>ストームギャップ・コースト</1>と<2>ジ・アイ</2>にリーバーの巡回部隊が出現し始める。ヨシナガも殺されていれば<3>ヘング</3>にも出現する。",
+ "Alternatively, if Lady Tsugi and Valamon are both either killed/imprisoned while <1>Crab Queen</1> is alive and free then <2>Crab Raiders</2> would start spawning at Stormgap Coast, as well as <3>Heng</3> if Yoshinaga is also killed.": "また、レディー・ツギとバラモンの両方が殺害/投獄され、<1>クラブクイーン</1>が生きていて自由であれば、ストームギャップ・コーストに<2>クラブレイダー</2>が出現し始める。ヨシナガも殺されていれば<3>ヘング</3>にも出現する。",
+ "<1>Lady Tsugi</1> and <2>Lady Sanda</2> both use <3>Long Cleaver</3> as their choice of weapon.": "<1>レディー・ツギ</1>と<2>レディー・サンダ</2>は、どちらも武器として<3>長包丁</3>を使う。",
+ "<1>Lady Tsugi</1> and <2>Lady Merin</2> have the exact same base stats": "<1>レディー・ツギ</1>と<2>レディー・メリン</2>の基本ステータスはまったく同じである"
+}

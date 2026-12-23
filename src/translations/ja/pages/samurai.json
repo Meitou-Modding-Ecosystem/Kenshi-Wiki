@@ -1,0 +1,11 @@
+{
+ "Look a little short on bodyguards there, outlander. Place is crawling with bandits, make sure to be careful.": "護衛が少し足りないようだな、よそ者。このあたりは盗賊だらけだ、気を付けろよ。",
+ "Patrols of Samurai have a chance of talking to the player, where they will remark on the player being short on bodyguards. They will then offer to escort the player, and if accepted will bodyguard the player for 2 hours.": "サムライの巡回部隊は、プレイヤーに話しかけて、護衛が少ないと言うことがある。続いて護衛を申し出て、受けると2時間、プレイヤーのボディガードをする。",
+ "... You look half starved, outlander... You know poverty is illegal in United City land, correct?": "……飢え死にしかけているようだな、よそ者……。都市連合の地では、貧乏は違法だと知っているな？",
+ "Then, I'll help you out. Just pay me the fine, peasant, and I'll let you off the hook...": "それなら、助けてやろう。罰金を払えば見逃してやるぞ、百姓……",
+ "A Samurai, upon arresting a wanted criminal.": "指名手配犯を逮捕するサムライ。",
+ "<1>Samurai</1> are warriors for the <2>United Cities</2>, coming from a variety of different <3>races</3>. The <4>Traders Guild</4> has also hired private Samurai to protect their headquarters in <5>Trader’s Edge</5>. Their usual patrol leaders are <6>Samurai Sergeants</6>": "<1>サムライ重戦士</1>は、さまざまな<3>種族</3>から成る、<2>都市連合</2>の戦士である。<4>トレーダーズギルド</4>も、<5>トレイダーズエッジ</5>にある本部を守るために私兵のサムライを雇っている。巡回部隊は、普通は<6>サムライ軍曹</6>が率いる",
+ "A patrolling Samurai.": "巡回中のサムライ。",
+ "A Samurai prepares to either feed or arrest a starving wanderer.": "飢えた旅人に食べ物を与えるか、逮捕しようとするサムライ。",
+ "Patrols of Samurai may talk to the player while they are starving. If they have the Honorable <1>Personality</1> they will take pity on the character by giving them 1 <2>Bread</2>, 1 <3>Meatwrap</3>, and 1 <4>Greenfruit</4>. They may also instead attempt to arrest the player unless manages to bribe them with 2000 cats. Once convinced, they may offer the player a piece of <5>Bread</5> to last them until the nearest town.": "サムライの巡回部隊は、プレイヤーが飢えていると話しかけてくることがある。「高潔」の<1>性格</1>を持つ者なら、哀れんで<2>パン</2> 1個、<3>ミートラップ</3> 1個、<4>グリーンフルーツ</4> 1個をくれる。代わりに逮捕しようとすることもあり、その場合は 2000 キャットの賄賂を渡さなければならない。説得すると、一番近い町まで持つようにと<5>パン</5>をくれることもある。"
+}

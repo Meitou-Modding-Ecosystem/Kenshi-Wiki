@@ -1,0 +1,6 @@
+{
+ "<1>Empire Weapon Shops</1> are <2>weapon shops</2> owned by the <3>Traders Guild</3> found in <4>United Cities</4>": "<1>Імперські збройові крамниці</1> — <2>збройові крамниці</2> <3>Гільдії торговців</3> в <4>Об'єднаних Містах</4>",
+ "This shop is the larger version of <1>Small Empire Weapon Shop</1>, and therefore also contains a larger variety and quantities than it’s counterpart.": "Ця крамниця — більша версія <1>Малої імперської збройової крамниці</1>, тож і вибір, і кількість товару тут більші.",
+ "weapon vendor UC big": "weapon vendor UC big",
+ "In <1>Heng</1>, this shop is capable of spawning <2>Artifacts</2>, as such it may spawn items not in the list. These items, however, will not respawn when the shop restocks.": "У <1>Хенгу</1> в цій крамниці можуть з'являтися <2>артефакти</2>, тож тут можуть бути предмети, яких немає в списку. Проте ці предмети не з'являються знову, коли крамниця поповнює запаси."
+}

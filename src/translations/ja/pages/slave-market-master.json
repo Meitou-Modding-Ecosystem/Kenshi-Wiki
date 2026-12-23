@@ -1,0 +1,11 @@
+{
+ "He has Smart <1>Personality</1>": "「賢い」の<1>性格</1>を持つ",
+ "Longsword": "ロングソード",
+ "Ugh! Rotten peasant! Shoo!": "うっ！腐った百姓め！しっしっ！",
+ "<1>Slave Market Master</1> is a noble member of the <2>Traders Guild</2>. He can be found at <3>Slave Markets</3> in <4>South Wetlands</4>": "<1>奴隷マーケットのマスター</1>は、<2>トレーダーズギルド</2>の貴族のメンバーである。<4>サウス・ウェットランド</4>の<3>奴隷マーケット</3>にいる",
+ "As with the other TG Nobles, Slave Market Master lives in a <1>Noble House</1> and is guarded by 4 <2>Empire Noble Guard Hooded</2> characters and 4 <3>Samurai Heavy</3> characters.": "他のトレーダーズギルドの貴族と同様、奴隷マーケットのマスターは<1>貴族の家</1>に住み、4人の<2>フードをかぶった帝国の近衛兵</2>と4人の<3>サムライ重装兵</3>に守られている。",
+ "If the Slave Market Master is killed, Slave Markets will be destroyed. <1>Slave Traders</1> patrols will decrease in frequency at <2>The Hook</2>": "奴隷マーケットのマスターが殺されると、奴隷マーケットは破壊される。<2>フック</2>では<1>奴隷トレーダー</1>の巡回部隊の頻度が下がる",
+ "His death will also cause <1>Clownsteady</1> to become malnourished. Furthermore, if <2>Grace</2> has also been killed or imprisoned then <3>Clownsteady is instead handed over to</3> <4>Empire Peasants</4>": "彼の死は、<1>クラウンステディ</1>を食料不足にもする。さらに、<2>グレース</2>も殺害または投獄されていれば、<3>クラウンステディは代わりに</3><4>帝国の百姓</4>の手に渡る",
+ "If <1>Grace</1> is also killed, <2>Slave Farm South</2> will fall under the control of <3>Free Traders</3>, while <4>Manhunter Base</4> will be taken over by <5>Mercenary Guild</5>. <6>Manhunters</6> and <7>Slave Hunters</7> patrol will also cease to spawn in <8>The Hook</8>": "<1>グレース</1>も殺されると、<2>南の奴隷農場</2>は<3>フリートレーダー</3>の支配下に入り、<4>人狩りの拠点</4>は<5>傭兵ギルド</5>に占領される。<8>フック</8>には<6>人狩り</6>と<7>奴隷狩り</7>の巡回部隊も出現しなくなる",
+ "If <1>Grace</1> and <2>Merin</2> are also killed, <3>Samurai</3> patrols will cease to spawn in <4>The Hook</4>": "<1>グレース</1>と<2>メリン</2>も殺されると、<4>フック</4>に<3>サムライ重戦士</3>の巡回部隊が出現しなくなる"
+}

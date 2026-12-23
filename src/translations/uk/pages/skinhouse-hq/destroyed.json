@@ -1,0 +1,4 @@
+{
+ "If <1>Savant</1> is <2>killed or imprisoned</2>, the <3>Skinhouse HQ</3> falls into <4>ruins</4>. Any valuable loot left behind will then be removed.": "Якщо <1>Вченого</1> <2>вбито чи ув'язнено</2>, <3>Штаб Дому шкур</3> перетворюється на <4>руїни</4>. Цінну здобич, що лишилася, після цього прибирають.",
+ "The “destroyed” overrides of <1>Skinhouses</1> and the <2>Skinhouse HQ</2> are the only <3>FCS</3> items of type “Town” in use which are not assigned to any faction. In practice, though, the game treats them as if they still belonged to the <4>Skin Bandits</4>": "«Зруйновані» перезаписи <1>Домів шкур</1> і <2>Штабу Дому шкур</2> — єдині використовувані предмети <3>FCS</3> типу «Місто», що не належать жодній фракції. Проте на ділі гра поводиться з ними так, ніби вони досі належать <4>Бандитам-шкуродерам</4>"
+}

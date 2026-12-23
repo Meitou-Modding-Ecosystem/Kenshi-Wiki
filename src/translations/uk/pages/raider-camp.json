@@ -1,0 +1,11 @@
+{
+ "Rebel Farmers Patrol": "Патруль Повсталих фермерів",
+ "<1>Raider Camps</1> are randomly spawning camps. They can spawn in <2>The Great Desert</2> and <3>Heng</3>": "<1>Табори рейдерів</1> з'являються випадково. Вони можуть з'являтися у <2>Великій пустелі</2> і <3>Хенгу</3>",
+ "This location spawns <1>Camp Beds</1> which the player can use for free, however since <2>Rebel Farmers</2> tend to be aggressive without allying with them it is not advised to use the beds before taking care of the threat.": "Тут з'являються <1>похідні ліжка</1>, якими гравець може користуватися безкоштовно, проте оскільки <2>Повсталі фермери</2> зазвичай агресивні, якщо не бути з ними в союзі, не варто користуватися ліжками, доки не розберетеся із загрозою.",
+ "However, due to their relatively high population, they can be an easy way to quickly level up <1>Stealth</1> if you are not allied to them.": "Утім, через досить велике населення вони можуть бути легким способом швидко прокачати <1>скритність</1>, якщо ви не їхні союзники.",
+ "As a result of the <1>Rebel Farmers</1>’ hostility towards neutral factions and their poor combat abilities, their camps are often wiped out by roaming <2>Garru</2> herds.": "Через ворожість <1>Повсталих фермерів</1> до нейтральних фракцій і їхні слабкі бойові здібності їхні табори часто винищують мандрівні стада <2>гарру</2>.",
+ "x2": "x2",
+ "These items will spawn randomly with a min of 0 and a max of 10 total in each Raider camp, with the following relative chance. Data is from FCS.": "Ці предмети з'являються випадково, від 0 до 10 загалом у кожному таборі рейдерів, з такими відносними шансами. Дані з FCS.",
+ "It can also spawn up to 1 <1>Trade Good</1>": "Також тут може з'явитися до 1 <1>торгового товару</1>",
+ "If <1>Emperor Tengu</1> is killed/imprisoned, <2>Raider Camps</2> will become under the control of <3>Rebel Swordsmen</3> instead of <4>Rebel Farmers</4>": "Якщо <1>Імператора Тенгу</1> вбито чи ув'язнено, <2>табори рейдерів</2> перейдуть під контроль <3>Повстанців-мечників</3> замість <4>Повсталих фермерів</4>"
+}

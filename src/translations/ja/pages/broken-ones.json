@@ -1,0 +1,10 @@
+{
+ "Defend the Master": "主人を守れ",
+ "The <1>Broken Ones</1> are a <2>Faction</2> of broken <3>Soldierbots</3>. They can be found in the <4>Reprogramming Workshop</4> located in the north-east section of the <5>Deadlands</5>. Currently, this faction can only be found in this workshop.": "<1>壊れたスケルトン</1>は、壊れた<3>ソルジャーボット</3>の<2>勢力</2>である。<5>デッドランド</5>の北東部にある<4>再プログラミング・ワークショップ</4>で見つかる。現在、この勢力はこのワークショップでしか見られない。",
+ "Initially, some players may assume these characters to be hostile, since most <1>Broken Skeletons</1> are. However, if a player character enters this workshop, all skeletons will automatically become allies with that character. This results in the skeletons to have the ‘Following’ goal indefinitely for that character.": "<1>壊れたスケルトン</1>のほとんどは敵対しているため、初めはこのキャラクターたちも敵だと思うプレイヤーがいるかもしれない。しかし、プレイヤーキャラクターがこのワークショップに入ると、すべてのスケルトンが自動的にそのキャラクターの味方になる。その結果、スケルトンはそのキャラクターに対して「Following」の目標をいつまでも持ち続ける。",
+ "Since they are allies, the skeletons will attempt to protect the player character during combat. However, these skeletons fail to differentiate whether foreign squads are hostile towards the player and will attack anyone they encounter, including non-player allies and shopkeepers. If attacked by the player, they will not initiate combat and will attempt to flee.": "味方なので、スケルトンは戦闘中にプレイヤーキャラクターを守ろうとする。しかし、よその部隊がプレイヤーに敵対しているかどうかを見分けられず、プレイヤー以外の味方や店主も含め、出会った者を誰でも攻撃する。プレイヤーに攻撃されても、戦いは始めず、逃げようとする。",
+ "Despite having some basic dialogue and the option to chat, the player cannot interact with this faction and any attempt at communication will result in an “Error.” response.": "基本的な会話と、おしゃべりの選択肢はあるが、プレイヤーはこの勢力とやり取りできず、話しかけようとしてもすべて「エラー。」という返答になる。",
+ "It is possible for them to be lured out of their building by iron spiders and other enemies and in this case some of them may die.": "アイアンスパイダーなどの敵によって建物の外へおびき出されることがあり、その場合、何体か死ぬことがある。",
+ "Upon discovery, the characters of this faction will become temporary allies with the discovering player character.": "発見すると、この勢力のキャラクターは、発見したプレイヤーキャラクターの一時的な味方になる。",
+ "|| Error Code 0xFFFFFF ||": "|| エラーコード 0xFFFFFF ||"
+}

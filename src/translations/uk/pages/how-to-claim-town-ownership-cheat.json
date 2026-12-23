@@ -1,0 +1,20 @@
+{
+ "Option 1: Mods": "Варіант 1: моди",
+ "Option 2: Using the in-game editor:": "Варіант 2: через ігровий редактор:",
+ "Option 3: FCS or save editing: Save Editing 101 By Shidan": "Варіант 3: FCS чи редагування збереження: Save Editing 101 від Shidan",
+ "These are the three currently known methods to claim a town for the player faction.<1/> Do note that it was never intended for the player to gain ownership of towns, so all these are cheats and may cause unforeseen problems. Also, this is a “good” way to avoid raids, as the raiders get confused where your outpost is if you build another one besides the town.": "Це три відомі наразі способи забрати місто у власність фракції гравця.<1/> Зауважте, що гравець ніколи не мав отримувати міста у власність, тож усе це чити, що можуть спричинити непередбачені проблеми. Також це «добрий» спосіб уникнути набігів, бо нападники плутаються, де ваш форпост, якщо збудувати ще один поруч із містом.",
+ "Fe. ‘Take Over the World’ allows you to fight for the ownership of a town.": "Наприклад, «Take Over the World» дає змогу битися за власність на місто.",
+ "Open in-game editor with “shift + F12”.": "Відкрийте ігровий редактор через «shift + F12».",
+ "Save and reload the save so that changes are applied.": "Збережіться й перезавантажте збереження, щоб зміни застосувалися.",
+ "Do note, that if the town marker change is not saved to a mod, it is very likely next time you import the town ownership goes back to original owner. Best used in unison with Option 3.": "Зауважте: якщо зміну маркера міста не збережено в мод, дуже ймовірно, що під час наступного імпорту власність на місто повернеться попередньому власникові. Найкраще використовувати разом із варіантом 3.",
+ "Option 3: FCS or save editing: <1>Save Editing 101 By Shidan</1>": "Варіант 3: FCS чи редагування збереження: <1>Save Editing 101 від Shidan</1>",
+ "Open FCS and create a new mod.": "Відкрийте FCS і створіть новий мод.",
+ "Find the town you wish to own (in “Towns”) and open its file.": "Знайдіть місто, яким хочете володіти (у «Towns»), і відкрийте його файл.",
+ "Change the faction ownership to the player faction (Nameless). Don’t forget to remove that previous owner.": "Змініть фракцію-власника на фракцію гравця (Безіменний). Не забудьте прибрати попереднього власника.",
+ "Save the mod and load it next time you launch the game.": "Збережіть мод і завантажте його під час наступного запуску гри.",
+ "There is talk on <1>Changing Town Ownership</1> that doing this without removing the old town marker will result to two markers in the town, which may cause more issues. So, you should do this in unison of Option 2.": "На <1>Changing Town Ownership</1> кажуть, що якщо зробити це, не прибравши старий маркер міста, у місті буде два маркери, що може спричинити ще більше проблем. Тож робіть це разом із варіантом 2.",
+ "Go to town you want to claim.": "Перейдіть у місто, яке хочете забрати.",
+ "Select Town Placement and search for the name of the town you are in.": "Виберіть Town Placement і знайдіть назву міста, де ви перебуваєте.",
+ "Click on the name of the town you are in and then the town marker statue should vanish.": "Клацніть назву міста, де ви є, і статуя-маркер міста має зникнути.",
+ "Find “Your outpost” in the town placement menu and place it where the old town marker was.": "Знайдіть «Your outpost» у меню Town Placement і поставте його там, де був старий маркер міста."
+}

@@ -1,0 +1,18 @@
+{
+ "I hope I'm not too forward speaking to you, brother. But you're from the outside, right? I'm looking for work outside of the city.": "話しかけるなんて、出すぎた真似だったらごめんなさい、兄弟。でも、外から来た方でしょう？街の外で仕事を探しているんです。",
+ "Talking to a Male character, not Maniacal, Dumb or Traitorous": "男性のキャラクターに話しかけるとき。「狂気」「愚か」「裏切り」以外",
+ "<1>Holy Nation Female Recruit</1> is a <2>Generic Recruit</2> found in <3>The Holy Nation</3>. She can spawn in all Major Towns (<4>Blister Hill</4>, <5>Stack</5>, <6>Bad Teeth</6>). She is a woman looking for work outside of The Holy Nation. She can be hired for c.3,000.": "<1>ホーリーネーションの女志願者</1>は、<3>ホーリーネーション</3>にいる<2>一般の志願者</2>である。すべての主要な町（<4>ブリスターヒル</4>、<5>スタック</5>、<6>バッドティース</6>）に出現することがある。ホーリーネーションの外で仕事を探している女性で、3,000 キャットで雇える。",
+ "Except for being female and wearing a shirt, this recruit is almost identical to <1>Holy Nation Male Recruit</1>": "女性でシャツを着ていることを除けば、この志願者は<1>ホーリーネーションの男志願者</1>とほぼ同じである",
+ "She has a random <1>Personality</1> (which determines initial recruitment dialogue) and after recruited has the “Player TOUGH Merc” Dialogue Package.": "無作為な<1>性格</1>（最初の勧誘の会話を左右する）を持ち、仲間にすると「Player TOUGH Merc」の会話パッケージを持つ。",
+ "Sword for hire Holy Nation female": "雇われ剣士、ホーリーネーションの女性",
+ "... Well... It- it's more appropriate of me if I keep my distance from you, holy brother. I wouldn't want to offend you... I guess you're from outside, huh?... I'm looking for work outside...": "……あの……その、距離を置いたほうが、私には慎みがあるのでしょうね、聖なる兄弟。お気を悪くさせたくはありませんし……外から来た方、ですよね？……外で仕事を探しているんです……",
+ "not Brave, Dumb, or Maniacal Personality, to male Player Characters": "「勇敢」「愚か」「狂気」以外の性格、男性のプレイヤーキャラクターに対して",
+ "not Maniacal, Dumb, or Traitorous, to male Player Characters": "「狂気」「愚か」「裏切り」以外、男性のプレイヤーキャラクターに対して",
+ "Can I be of assistance, holy brother?": "何かお手伝いできることはありますか、聖なる兄弟？",
+ "not Fearful, Traitorous, or Maniacal Personality, to male Player Characters": "「臆病」「裏切り」「狂気」以外の性格、男性のプレイヤーキャラクターに対して",
+ "Sister, I'm looking for work, need a hireling?": "姉妹、仕事を探しているの。人手はいらない？",
+ "not Brave, Maniacal, or Traitorous Personality, to female Player Characters": "「勇敢」「狂気」「裏切り」以外の性格、女性のプレイヤーキャラクターに対して",
+ "It's not easy being a woman in this town, huh outlander?": "この町で女でいるのは楽じゃないわよね、よそ者さん？",
+ "Sister, need a merc? We women need to stick together, stick it to those self-righteous bucket brains.": "姉妹、傭兵はいらない？女同士、助け合わなきゃ。独りよがりのバケツ頭どもに一泡吹かせてやりましょう。",
+ "not Dumb, Smart, or Fearful Personality, to female Player Characters": "「愚か」「賢い」「臆病」以外の性格、女性のプレイヤーキャラクターに対して"
+}

@@ -1,0 +1,9 @@
+{
+ "Shoplifters get broken fingers!": "万引きは指を折るぞ！",
+ "Shop Guard catching a thief": "泥棒を捕まえる店舗警備員",
+ "<1>Shop Guards</1> are guards of the faction the shop they reside in belongs to. The possible factions include the <2>Empire Peasants</2>, <3>Flotsam Ninjas</3>, <4>Free Traders</4>, <5>Mongrel</5>, <6>Shek Kingdom</6>, <7>Tech Hunters</7>, <8>The Holy Nation</8>, and <9>United Cities</9>. They are normally found residing in bars and shops in the city.": "<1>店舗警備員</1>は、担当する店が属する勢力の護衛である。<2>帝国の百姓</2>、<3>浮浪ニンジャ</3>、<4>フリートレーダー</4>、<5>モングレル</5>、<6>シェク王国</6>、<7>テックハンター</7>、<8>ホーリーネーション</8>、<9>都市連合</9>の可能性がある。普通は都市のバーや店にいる。",
+ "If a character is still inside the shop during closing hours the Guards will remind them to leave before resorting to violence. Intruders found inside the shop after closing hours are immediately assaulted.": "閉店時間になってもキャラクターが店の中にいると、護衛はまず退店を促し、その後は実力行使に出る。閉店後に店内で見つかった侵入者は、すぐに攻撃される。",
+ "There is a <1>Holy Shop Guard</1> variant that are found exclusively in the Holy Nation. Aside from equipping shoddier blunt weapons and slightly weaker stats, their main difference is that the holy variant are always greenlander males. However, some shops will still spawn normal Shop Guards, resulting in a chance for HN shop guards to be greenlander females.": "ホーリーネーションにだけいる<1>店舗警備員（ホーリーネーション）</1>という種類もある。質の低い打撃武器を持ち、ステータスがわずかに低いことのほかに、必ずグリーンランド人の男性であることが主な違いである。ただし、一部の店には普通の店舗警備員も出現するため、ホーリーネーションの店の護衛がグリーンランド人の女性になることもある。",
+ "Faction-based": "勢力による",
+ "These factions employ Shop Guards.": "次の勢力は店舗警備員を雇っている。"
+}

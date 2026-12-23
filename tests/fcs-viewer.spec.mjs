@@ -10,8 +10,8 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
   await page.getByLabel('Find an entry').fill('beak thing');await expect(page.locator('#fcs-status')).toContainText('“beak thing”');
   await page.locator('#fcs-view .fcs-tile').first().click();
   const heading=page.locator('#fcs-view h2');await expect(heading).toHaveText('Beak Thing');await expect(heading).toBeFocused();
-  await expect(page.locator('.fcs-pictures img').first()).toHaveJSProperty('complete',true);
-  expect(await page.locator('.fcs-pictures img').first().evaluate(img=>img.naturalWidth)).toBeGreaterThan(100);
+  const picture=page.locator('.fcs-pictures img').first();await expect.poll(()=>picture.evaluate(img=>img.naturalWidth)).toBeGreaterThan(100);
+  const opened=page.waitForEvent('popup');await picture.click();const popup=await opened;await expect(popup.locator('img')).toBeVisible();await popup.close();
   await expect(page.locator('.fcs-article a')).toHaveAttribute('href','/beak-thing');
   await expect(page.locator('.fcs-values')).toContainText('faction');
   await page.locator('.fcs-links').filter({has:page.locator('summary',{hasText:/^race /})}).getByRole('link').first().click();
@@ -24,6 +24,12 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
   const part=title=>page.locator('.fcs-section',{has:page.getByRole('heading',{name:title})}).locator('.fcs-tile');
   await expect(part(/^Peoples/)).toHaveCount(data.counts.Race-data.animalRaces);await expect(part(/^Kinds of animal/)).toHaveCount(data.animalRaces);
   await expect(part(/^Peoples/).filter({hasText:'Greenlander'})).toHaveCount(1);await expect(part(/^Kinds of animal/).filter({hasText:'Beak Thing'})).toHaveCount(1);
+  // A long list asks for the pictures near the view, not for all of them.
+  const packs=[];page.on('request',r=>{if(r.url().endsWith('.pack'))packs.push(r.url());});
+  await page.goto('/fcs-viewer?type=Armour');const tiles=page.locator('#fcs-view .fcs-tile img');
+  await expect.poll(()=>tiles.first().evaluate(img=>img.naturalWidth)).toBeGreaterThan(50);expect(await tiles.last().getAttribute('src')).toBeNull();
+  await tiles.last().scrollIntoViewIfNeeded();await expect.poll(()=>tiles.last().evaluate(img=>img.naturalWidth)).toBeGreaterThan(50);
+  expect(packs.length).toBeGreaterThan(0);expect(new Set(packs).size).toBe(packs.length);
   await page.goto('/fcs-viewer?type=Head');await page.locator('#fcs-view .fcs-tile',{hasText:'BonePeopleMale00'}).click();
   await expect(page.locator('.fcs-pictures figcaption').first()).toHaveText('Head of a Shek');
  });

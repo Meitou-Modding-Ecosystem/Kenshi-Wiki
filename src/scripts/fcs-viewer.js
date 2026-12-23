@@ -1,5 +1,6 @@
 import {typeLabels,articleTypes} from '../lib/fcs-types.mjs';
 import {search,articleFor,colour} from '../lib/fcs-search.mjs';
+import {placeInPack,readPack} from '../lib/fcs-packs.mjs';
 import {loadTitles} from './title-search.js';
 
 const page = 120, listed = 24;
@@ -34,7 +35,31 @@ async function loadIndex() {
 
 const typeOf = row => index.types[row[2]];
 const entryUrl = id => '/fcs-viewer?id=' + encodeURIComponent(id);
-const picture = (file, alt = '') => el('img', {src: '/fcs-viewer/pictures/' + file + '.webp', alt, loading: 'lazy', decoding: 'async'});
+
+/** A picture that loads when it comes near the view. */
+function picture(name, alt = '') {
+  const image = el('img', {alt, loading: 'lazy', decoding: 'async'}), place = placeInPack(name);
+  if (place) { packed.set(image, place); near.observe(image); } else image.src = '/fcs-viewer/pictures/' + name + '.webp';
+  return image;
+}
+const packs = new Map(), packed = new WeakMap();
+// On a wide window the article scrolls by itself, on a phone the page does: scrollMargin is for the first, rootMargin for the second.
+const near = new IntersectionObserver(seen => { for (const {isIntersecting, target} of seen) if (isIntersecting) { near.unobserve(target); unpack(target); } }, {rootMargin: '600px', scrollMargin: '600px'});
+
+/** Gives an image its picture's address, and the link around it the same. A pack is asked for once; one that failed is asked for again the next time. */
+async function unpack(image) {
+  const [pack, place] = packed.get(image);
+  if (!packs.has(pack)) packs.set(pack, getPack(pack).catch(() => { packs.delete(pack); return []; }));
+  const address = (await packs.get(pack))[place];
+  if (!address) return;
+  image.src = address;
+  image.closest('a[target]')?.setAttribute('href', address);
+}
+async function getPack(pack) {
+  const response = await fetch('/fcs-viewer/pictures/' + pack + '.pack');
+  if (!response.ok) throw Error(pack + ': ' + response.status);
+  return readPack(await response.arrayBuffer()).map(bytes => URL.createObjectURL(new Blob([bytes], {type: 'image/webp'})));
+}
 const thumb = row => el('span', {class: 'fcs-thumb'}, row?.[3] ? picture(row[3]) : null);
 
 /** One entry as a tile that opens it. */
@@ -108,7 +133,10 @@ function pictures(row, entry) {
     return section('Picture', el('ul', {class: 'fcs-pictures'}, el('li', {}, el('figure', {}, picture(entry.borrowed[0], other[1]), el('figcaption', {}, 'No art of its own. Shown: ', el('a', {href: entryUrl(other[0])}, other[1]))))));
   }
 
-  const figure = ([caption, file]) => el('li', {}, el('figure', {}, el('a', {href: '/fcs-viewer/pictures/' + file + '.webp', target: '_blank', rel: 'noopener'}, picture(file, row[1] + ', ' + caption)), el('figcaption', {}, caption)));
+  const figure = ([caption, file]) => {
+    const image = picture(file, row[1] + ', ' + caption);
+    return el('li', {}, el('figure', {}, el('a', {href: image.getAttribute('src'), target: '_blank', rel: 'noopener'}, image), el('figcaption', {}, caption)));
+  };
   return section(entry.pictures.length === 1 ? 'Picture' : 'Pictures', growing(entry.pictures, figure, 12, {class: 'fcs-pictures'}));
 }
 

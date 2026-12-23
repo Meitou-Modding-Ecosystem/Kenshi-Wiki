@@ -1,0 +1,20 @@
+{
+ "Creating a Modification": "MOD を作る",
+ "Making a new .mod file": "新しい .mod ファイルを作る",
+ "Editing your new mod": "新しい MOD を編集する",
+ "Translations": "翻訳",
+ "External links": "外部リンク",
+ "The Forgotten Construction Set, better known as “the FCS,” is a tool used to create modifications to Kenshi. The construction set is located in the Kenshi folder under the name “forgotten construction set”.": "Forgotten Construction Set（「FCS」としてよく知られる）は、Kenshi の MOD を作るためのツールである。Kenshi のフォルダの中に「forgotten construction set」という名前で入っている。",
+ "On Feb 6th, 2024, we got an update to the FCS, the new version has some new features. As of this change one is no longer able to launch the game from Steam Library if FCS is open. However, one is able to have both open at the same time, if both are launched directly from the installation folder (fe. using windows shortcuts). At this time, we do not know if in-world built or edited buildings save correctly if the mod one saves changes to in game, is open in FCS at the same time. Read about the new features here: <1>FCS new abilities on version 1.0.65 onwards</1>": "2024年2月6日に FCS のアップデートがあり、新しいバージョンにはいくつかの新機能がある。この変更以降、FCS を開いていると、Steam ライブラリからゲームを起動できなくなった。ただし、両方をインストール先のフォルダから直接（Windows のショートカットなどで）起動すれば、同時に開いておける。ゲーム内で変更を保存する先の MOD を同時に FCS で開いている場合、世界の中で建てたり編集したりした建物が正しく保存されるかどうかは、今のところわかっていない。新機能についてはこちら：<1>FCS の新機能（バージョン 1.0.65 以降）</1>",
+ "The devs have released official documentation on using the FCS, which you can read <1>here</1>": "開発者は FCS の使い方の公式文書を公開しており、<1>こちら</1>で読める",
+ "Main article: <1>Introduction to Modding</1>": "詳細記事：<1>MOD 制作入門</1>",
+ "In order to create a Kenshi mod, you must first create an empty template. You can do this by pressing “New” (the button that looks like a blank paper), this is where you select the name for your mod. Try to make it something unique and descriptive, like “LightSabers” instead of “MyMod” if you are planning on sharing the mod with others, this will make it easier for people to keep all the mods apart from each other.": "Kenshi の MOD を作るには、まず空のひな型を作らなければならない。「New」（白紙のようなボタン）を押すと作れ、ここで MOD の名前を決める。他の人と共有するつもりなら、「MyMod」ではなく「LightSabers」のように、独自でわかりやすい名前にしよう。そうすれば、他の MOD と見分けやすくなる。",
+ "To start editing data files for your mod, press the “Load” button, now make sure both “gamedata.base” and your mod file are selected. Don’t worry about accidentally changing files from gamedata.base, all changes you make are stored in the .mod file and the .base file is not overwritten at any point during modding.": "MOD のデータファイルの編集を始めるには、「Load」ボタンを押し、「gamedata.base」と自分の MOD ファイルの両方が選ばれていることを確認する。gamedata.base のファイルを誤って変更する心配はない。変更はすべて .mod ファイルに保存され、MOD 制作のどの時点でも .base ファイルが上書きされることはない。",
+ "Articles": "記事",
+ "Modding Tutorials": "MOD 制作チュートリアル",
+ "FCS Guides": "FCS ガイド",
+ "Lo-fi Games is currently working with modders in order to deploy translations for several major languages into the game. They have published a tutorial for the creation of translations in their website. As of February 2017, the Spanish and Russian translations have already received official, however incomplete, translations.": "Lo-fi Games は現在、いくつかの主要な言語の翻訳をゲームに導入するため、MOD 制作者と協力している。翻訳の作り方のチュートリアルを公式サイトで公開している。2017年2月の時点で、スペイン語とロシア語には、未完成ながら公式の翻訳がある。",
+ "<1>Guide to Translations</1> –by Zodd": "<1>Guide to Translations（翻訳ガイド）</1> – Zodd 作",
+ "<1>Complete Construction Set Tutorial and Important Links</1> – By ArcaneSaint": "<1>Complete Construction Set Tutorial and Important Links（Construction Set 完全チュートリアルと重要なリンク）</1> – ArcaneSaint 作",
+ "Subsections of Creating a Modification": "「MOD を作る」の小見出し"
+}

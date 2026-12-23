@@ -1,0 +1,22 @@
+{
+ "Base Events": "拠点のイベント",
+ "It will also allow <1>Stone Golem’s Revenge</1> to be launched provided that the player isn’t allied to <2>Shek Kingdom</2>": "また、<2>シェク王国</2>と同盟していなければ、<1>ストーンゴレムの復讐</1>が起こるようになる",
+ "I am Seto, heir to Kral's Kingdom. I will be the devil you fear.": "我が名はセト、クラルの王国の跡継ぎだ。私は、貴様らが恐れる悪魔となろう。",
+ "<1>Seto</1> is a <2>Unique Recruit</2> and the daughter of the <3>Shek Kingdom’s</3> ruler, Queen <4>Esata the Stone Golem</4>": "<1>セト</1>は<2>ユニークな仲間</2>で、<3>シェク王国</3>の支配者である女王<4>ストーンゴレムのエサタ</4>の娘である",
+ "She can be given to the player provided the player has over 35 relations <1>and</1> imprisoned/killed either the <2>Bugmaster</2> or <3>Holy Lord Phoenix</3>, or alternatively if the player has 80 relations. They can then speak to Esata, which will boost the relations by a further +60 (if the condition achieved was the former), and then:": "プレイヤーとシェク王国との関係が 35 を超えていて、<1>かつ</1><2>バグマスター</2>または<3>ホーリーロードフェニックス</3>を投獄/殺害しているか、あるいは関係が 80 あれば、プレイヤーに授けられる。その後エサタに話しかけると、（前者の条件を満たした場合は）関係がさらに +60 され、続いて：",
+ "Summons squad for cheering and gives +10 relation": "歓声を上げるために部隊が呼ばれ、関係が +10 される",
+ "Adds a further +20 relations, at a cost of -15 relations with <1>The Holy Nation</1>": "さらに関係が +20 される。ただし、<1>ホーリーネーション</1>との関係は -15 される",
+ "Once the cheering and war cries are done, Esata will grant Seto to your squad.": "歓声と鬨の声が終わると、エサタがセトを部隊に授けてくれる。",
+ "<1>Seto</1> has a c.20,000 <2>Bounty</2> from <3>The Holy Nation</3>": "<1>セト</1>には、<3>ホーリーネーション</3>から 20,000 キャットの<2>懸賞金</2>がかけられている",
+ "If the player is allied to <1>the Holy Nation</1>, <2>Slave Traders</2>, <3>Traders Guild</3>, or <4>United Cities</4>, Esata’s dialog for awarding her to the player will be locked off, making her impossible to recruit. This doesn’t apply when she is already recruited, however.": "プレイヤーが<1>ホーリーネーション</1>、<2>奴隷トレーダー</2>、<3>トレーダーズギルド</3>、<4>都市連合</4>のいずれかと同盟していると、彼女を授けるエサタの会話ができなくなり、仲間にできなくなる。ただし、すでに仲間にしている場合は関係ない。",
+ "She has an Honorable <1>Personality</1>": "「高潔」の<1>性格</1>を持つ",
+ "When Seto is turned into The Holy Nation it will grant the following effects:": "セトをホーリーネーションに引き渡すと、次の効果がある：",
+ "(Not allied to <1>Shek Kingdom</1>": "（<1>シェク王国</1>と同盟していない場合",
+ "If Seto is killed/imprisoned there are several World States that would trigger:": "セトが殺害/投獄されると、いくつかのワールドステートが起こる：",
+ "<1>Admag</1> would have a <2>Town Override</2> under Shek Kingdom rule with a notable lack of military population.": "<1>アドマグ</1>では、シェク王国の支配下で、軍の人数が著しく少ない<2>町のオーバーライド</2>が起こる。",
+ "<1>Hundred Guardian</1> and <2>Shek Warrior</2> patrols will start invading <3>Okran’s Gulf</3> and <4>Okran’s Pride</4> regions if <5>Esata</5> is alive and free.": "<5>エサタ</5>が生きていて自由なら、<1>シェク百人衆</1>と<2>シェクの戦士</2>の巡回部隊が<3>オクラン・ガルフ</3>と<4>オクラン・プライド</4>の地域に侵入し始める。",
+ "If <1>Holy Lord Phoenix</1> is alive and free, <2>The Holy Nation</2> will start spawning counter-attack patrols at the <3>Stenn Desert</3> and <4>Border Zone</4> regions.": "<1>ホーリーロードフェニックス</1>が生きていて自由なら、<2>ホーリーネーション</2>は、<3>ステンデザート</3>と<4>ボーダーゾーン</4>の地域に反撃の巡回部隊を出現させ始める。",
+ "<1>Seto’s</1> death/imprisonment prevents <2>Tribute Round</2>, <3>Return For Blood</3>, <4>Return for Tribute</4>, <5>Shek Challengers</5> from being launched.": "<1>セト</1>が死亡/投獄されると、<2>貢物の回収</2>、<3>血の逆襲</3>、<4>貢物の逆襲</4>、<5>シェクの挑戦者</5>は起こらなくなる。",
+ "Seto’s state governing Shek Kingdom assaults into The Holy Nation persist even as part of your squad, and is completely irrelevant to who caused her death/imprisonment.": "ホーリーネーションへのシェク王国の攻撃を左右するセトの状態は、プレイヤーの部隊の一員になっていても有効で、誰が彼女を死亡/投獄させたかはまったく関係ない。",
+ "This means that <1>Esata</1> will launch assaults into The Holy Nation once Seto is killed/imprisoned <2>even</2> if her demise has nothing to do with the latter (this is unlike <3>Stone Golem’s Revenge</3> assaults against the player which checks conditions and only launches if the player is not allied).": "つまり、セトが殺害/投獄されると、たとえホーリーネーションが彼女の最期に何の関わりも<2>なくても</2>、<1>エサタ</1>はホーリーネーションへの攻撃を開始する（これは、条件を確認し、プレイヤーと同盟していない場合にのみ起こる、プレイヤーに対する<3>ストーンゴレムの復讐</3>の襲撃とは異なる）。"
+}

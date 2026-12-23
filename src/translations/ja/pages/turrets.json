@@ -1,0 +1,15 @@
+{
+ "Stats Affected": "影響するステータス",
+ "<1>Description:</1><2/>Skill at shooting defensive weapon turrets. Affects accuracy, reload speed, target acquisition, and the ability to avoid friendly fire.": "<1>説明：</1><2/>防衛用の砲台を撃つ技能。精度、装填の速さ、標的の捕捉、味方への誤射を避ける能力に影響する。",
+ "-Accuracy<1/>-Rate of fire<2/>-Reload speed": "-精度<1/>-発射速度<2/>-装填の速さ",
+ "-Using harpoon and crossbow turrets": "-ハープーン砲台やクロスボウ砲台を使うこと",
+ "-Ranged-": "-射撃-",
+ "<1>Turrets</1> is a ranged weapon <2>stat</2> that affects the character’s ability to use defensive weapon turrets. The only way to train this skill is by using turrets or training turret.": "<1>砲台</1>は、防衛用の砲台を使う能力に影響する、射撃武器の<2>ステータス</2>である。この技能を鍛えるには、砲台か訓練用砲台を使うしかない。",
+ "Turrets are buildings and do not require ammunition. They, like crossbows, can deal damage to friendly units.": "砲台は建物で、弾薬を必要としない。クロスボウと同じく、味方のユニットにダメージを与えることがある。",
+ "The level of a character’s Turrets skill improves their accuracy, rate of fire and friendly fire avoidance.": "砲台の技能のレベルが上がると、精度、発射速度、誤射の回避が向上する。",
+ "Accuracy: this affects the character’s likelihood of hitting their target. The default value for a character with a skill of 0 is 25% and will max at 125%.": "精度：標的に当たる確率に影響する。技能 0 での値は 25% で、最大 125% になる。",
+ "Rate of fire: this affects the amount of time it takes for a character to reload an arrow or harpoon on a turret. The default value for a skill of 0 is 25% and will max at 125%.": "発射速度：砲台に矢やハープーンを装填し直すのにかかる時間に影響する。技能 0 での値は 25% で、最大 125% になる。",
+ "Friendly fire avoidance: this will lower the chance that a character will shoot a friendly character while operating a turret. At level 0 the character will have a 0% chance to avoid shooting friendlies but will have a 100% chance from committing friendly fire when the skill reaches level 50.": "誤射の回避：砲台を操作しているときに、味方のキャラクターを撃つ確率を下げる。レベル 0 では味方への誤射を避ける確率は 0% だが、技能がレベル 50 に達すると 100% 避けられるようになる。",
+ "<1>Loading screen tip:</1> Mounted crossbow turrets don't need any power supply, this means they can be built anywhere out in the wilds.": "<1>ロード画面のヒント：</1>クロスボウ砲台には電力がまったく要りません。つまり、荒野のどこにでも建てられます。",
+ "The following structures use and train the Turrets skill of the worker:": "次の建造物では、働く者の砲台の技能が使われ、鍛えられる："
+}

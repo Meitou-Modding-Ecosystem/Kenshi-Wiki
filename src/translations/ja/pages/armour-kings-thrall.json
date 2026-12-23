@@ -1,0 +1,12 @@
+{
+ "[Mk I]": "[Mk I]",
+ "[Mk II]": "[Mk II]",
+ "<1>Armour King’s Thralls</1> are shop guards for the <2>Armour King</2>. They can be found in the Armour King’s Shop in <3>Drowned Ruins</3>": "<1>アーマーキングのスラル</1>は、<2>アーマーキング</2>の店の護衛である。<3>水没した遺跡</3>にあるアーマーキングの店にいる",
+ "The Armour King will talk about his Thralls if the player lingers in his store long enough. The Armour King captured Thralls from the <1>Ashlands</1> and reprogrammed them. He claims that, despite their lack of heads, they are very good at detecting thievery. They have sound sensors in their hands, allegedly.": "プレイヤーが店に長居すると、アーマーキングがスラルについて語る。アーマーキングは<1>アッシュランド</1>からスラルを捕らえ、プログラムを書き換えた。頭がないにもかかわらず、盗みを見つけるのが非常に得意だと主張する。手に音のセンサーがあるのだという。",
+ "Only the Armour King can raise the alarm, the thralls will just stand there “watching” you.": "警報を鳴らせるのはアーマーキングだけで、スラルはただそこに立ってプレイヤーを「見ている」だけである。",
+ "Like their master, they belong to the <1>Skeletons</1> faction.": "主人と同様、<1>スケルトン</1>の勢力に属する。",
+ "Although the Armour King boasts about the Thralls ability to catch thieves, they will not attack characters they catch picking any locks or stealing items unless the Armour King himself notices.": "アーマーキングはスラルの泥棒を捕まえる能力を自慢するが、鍵をこじ開けたり盗んだりしているところを見つけても、アーマーキング自身が気付かない限り攻撃しない。",
+ "Although they “work” for the Armour King they are unarmored.": "アーマーキングのために「働いて」いるのに、防具を着けていない。",
+ "The Thralls are tied with Eyegore for having the highest attack level (108) of any humanoid unit in Kenshi. (Eyegore has 3 “stats randomise” so he could have lower or higher attack than the thralls)": "スラルは、アイゴアと並んで、Kenshi の人型ユニットの中で最も高い攻撃レベル（108）を持つ。（アイゴアには 3 の「stats randomise」があるため、攻撃がスラルより低いことも高いこともある）",
+ "Their attack level is so high that if they were to fight for long enough, they could actually level their attack until they reach around 550ish attack.": "攻撃レベルが非常に高いため、十分長く戦えば、実際に 550前後まで攻撃を上げることができる。"
+}

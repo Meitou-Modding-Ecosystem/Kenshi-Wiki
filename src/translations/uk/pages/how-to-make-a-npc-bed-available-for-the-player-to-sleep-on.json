@@ -1,0 +1,3 @@
+{
+ "If you want certain beds to be accessible for the player to use in game, you need to edit the squad file that owns/spawns in that building. Make public beds true and either day or a night public. If there is no day of time public the character will say ‘This is not mine’ when trying to sleep on the bed.": "Якщо хочете, щоб певні ліжка були доступні гравцеві в грі, треба відредагувати файл загону, що володіє цією будівлею чи створює її. Задайте public beds як true і зробіть день або ніч публічними. Якщо публічного часу доби немає, персонаж, намагаючись лягти на ліжко, скаже «Це не моє»."
+}

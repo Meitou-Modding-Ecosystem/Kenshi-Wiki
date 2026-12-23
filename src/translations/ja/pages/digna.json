@@ -1,0 +1,5 @@
+{
+ "She has a Brave <1>Personality</1>": "「勇敢」の<1>性格</1>を持つ",
+ "<1>Digna</1> is a <2>Unique Recruit</2>. She is a former resident of <3>Stack</3>. Her father caught her trying to escape so she killed him and fled to <4>Flotsam Village</4>": "<1>ディグナ</1>は、<2>ユニークな仲間</2>である。元<3>スタック</3>の住人で、逃げようとしたところを父親に見つかったため、父親を殺して<4>浮浪人の村</4>へ逃れた",
+ "She has the “Player FLOTSAM” dialogue package, which is shared with all recruits from the Flotsam Ninjas. She also has a one-time unique dialogue about nightmares. It triggers when entering certain biomes “away from civilization”, such as the neighboring Arm of Okran. If Griffin is in the party, Digna (or Reva) will use the one-time event to criticize him instead.": "浮浪ニンジャのすべての仲間に共通の「Player FLOTSAM」の会話パッケージを持つ。また、悪夢について語る、一度きりの固有の会話がある。隣のアーム・オブ・オクランなど、「文明から離れた」特定のバイオームに入ると発生する。グリフィンが一行にいると、ディグナ（またはレヴァ）は、この一度きりのイベントで代わりに彼を非難する。"
+}

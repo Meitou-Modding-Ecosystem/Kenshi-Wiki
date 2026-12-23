@@ -1,0 +1,19 @@
+{
+ "x2 Outlaw Barracks {5}": "x2 Outlaw Barracks {5}",
+ "x1 Outlaw Gate Guard {5}": "x1 Outlaw Gate Guard {5}",
+ "x1 Thieves Guild {4}": "x1 Thieves Guild {4}",
+ "x1 Robotics Workshop {3}": "x1 Robotics Workshop {3}",
+ "x1 Ronin Armor Shop {3}": "x1 Ronin Armor Shop {3}",
+ "x2 Independent Bars {2}": "x2 Independent Bars {2}",
+ "x2 Civilian Family {2}": "x2 Civilian Family {2}",
+ "x1 Outlaw Barracks {5}": "x1 Outlaw Barracks {5}",
+ "x1 Outlaw Gateguard {5}": "x1 Outlaw Gateguard {5}",
+ "x3 Squatters {4}": "x3 Squatters {4}",
+ "x4 Thieves Guild {3}": "x4 Thieves Guild {3}",
+ "x1 Bar Blackmarket {3}": "x1 Bar Blackmarket {3}",
+ "If <1>Longen</1> and <2>Tengu</2> are both <3>killed or imprisoned</3>, <4>Heng</4> will be <5>overtaken</5> by <6>Empire Peasants</6>, with two different overrides depending on whether <7>Tinfist</7> is alive or not. The town is set to be roughly 1/3rd destroyed": "Якщо <1>Лонгена</1> і <2>Тенгу</2> обох <3>вбито чи ув'язнено</3>, <4>Хенг</4> <5>захоплять</5> <6>селяни Імперії</6>, з двома різними перезаписами залежно від того, чи живий <7>Бляшаний Кулак</7>. Місто зруйноване приблизно на третину",
+ "There are no further possible overrides for this settlement after achieving either of the version of this override.": "Після будь-якої версії цього перезапису інших можливих перезаписів для поселення немає.",
+ "<1>Tinfist</1> alive)": "<1>Бляшаний Кулак</1> живий)",
+ "<1>Tinfist</1> dead)": "<1>Бляшаний Кулак</1> мертвий)",
+ "Of the 19 buildings set to spawn inside this town, 7 are destroyed.": "Із 19 будівель, що мають з'явитися в місті, 7 зруйновано."
+}

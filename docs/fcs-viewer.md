@@ -11,6 +11,10 @@
 | `public/fcs-viewer/data/<Type>.json` | the type's records in full, loaded when one is opened |
 | `public/fcs-viewer/pictures/<hash>.webp` | pictures, named by their content; each is stored once |
 
+`scripts/package.mjs` puts the pictures of a built site into packs of about five (`scripts/pack-pictures.mjs`, `src/lib/fcs-packs.mjs`), named
+`<hash>.pack`, and renames them in the data to `<hash>.<place in the pack>`. The viewer loads a pack when one of its pictures comes near the view. The
+pictures on the page itself stay files. `astro dev` serves every picture as its own file.
+
 Addresses: `/fcs-viewer?type=Weapon`, `/fcs-viewer?q=beak`, `/fcs-viewer?id=476-gamedata.base`. The page's text is `src/content/site/fcs-viewer.md`, the viewer
 `src/components/FcsViewer.astro` and `src/scripts/fcs-viewer.js`, the types' names and groups `src/lib/fcs-types.mjs`.
 
@@ -25,7 +29,7 @@ An entry links to a wiki article when its name is an article's title and its typ
 
 - No model files: only pictures drawn from the models.
 - Dialogue lines, their conditions and effects, and word swaps are left out; a record that links to them says how many.
-- Cloudflare's free plan takes 20,000 files a site. `tests/fcs-viewer.test.mjs` fails when the pictures use more than half of that.
+- The packs keep the site within Cloudflare's file limit ([translations](translations.md#file-limit)).
 
 ## Updating the data
 

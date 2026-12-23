@@ -1,0 +1,17 @@
+{
+ "You are now a slave.": "今日からお前は奴隷だ。",
+ "I am taking your possessions": "お前の持ち物は貰う",
+ "I am taking your name.": "お前の名も貰う。",
+ "You are property. Follow the orders of your master and you will be treated well.": "お前は所有物だ。主人の命令に従えば、悪いようにはされん。",
+ "Forget your place and you will be punished.": "身の程を忘れれば、罰を受ける。",
+ "Try to escape and you will be disposed of.": "逃げようとすれば、処分される。",
+ "Slavemonger reciting slaver mantra.": "奴隷屋の口上を唱える奴隷捕獲人。",
+ "<1>Slavemongers</1> are foot-soldiers of the <2>Slave Traders</2>, tasked with finding new slaves. They can be found roaming the <3>Border Zone</3> and many other places. If Slavemongers encounter unconscious characters, they will enslave them. If they find an escaped slave, they will attempt to capture them as well.": "<1>奴隷捕獲人</1>は、<2>奴隷トレーダー</2>の歩兵で、新しい奴隷を見つける任務を負っている。<3>ボーダーゾーン</3>をはじめ、多くの場所をうろついている。奴隷捕獲人は、気絶したキャラクターに出くわすと奴隷にする。逃亡奴隷を見つければ、やはり捕らえようとする。",
+ "In the base game (and specifically in FCS), Slavemongers have their squad named as <1>“Slave Hunters——”</1>, with the dashes indicating that they may not have been intended to appear at all and is supposed to be a cut content.": "基本ゲーム（特に FCS）では、奴隷捕獲人の部隊に<1>「Slave Hunters——」</1>という名前が付いている。ダッシュは、本来は登場する予定がなく、没コンテンツになるはずだったことを示しているのかもしれない。",
+ "Slavemongers will steal weapons from unconscious characters, including ones from the player’s squad.": "奴隷捕獲人は、プレイヤーの部隊のメンバーも含め、気絶したキャラクターから武器を盗む。",
+ "They are similar to <1>Manhunters</1> and <2>Slave Hunters</2>, but rather than being middlemen, they are directly employed by the Slavers Guild. Unlike Manhunters and Slave Hunters, Slavemongers won’t engage in opportunistic attacks on players to sell them into slavery. They will, however, still enslave them if they are knocked unconscious by a third party.": "<1>人狩り</1>や<2>奴隷狩り</2>に似ているが、仲介者ではなく、奴隷商ギルドに直接雇われている。人狩りや奴隷狩りと違い、奴隷捕獲人は、奴隷として売るためにプレイヤーを隙を見て襲うことはない。ただし、第三者に気絶させられていれば、やはり奴隷にする。",
+ "If you follow Slavemongers long enough, they will end up at <1>Rebirth</1>": "奴隷捕獲人の後を十分長くついて行くと、最後は<1>リバース</1>に着く",
+ "Often times the Slavemonger squad leader’s AI will break once they reach Rebirth, resulting in their goal changing to Aimless, allowing the player to simply run away. (Provided you do not attempt to unlock your shackles in front of them)": "リバースに着くと、奴隷捕獲人の部隊のリーダーの AI が壊れて目標が Aimless に変わることが多く、プレイヤーはそのまま逃げ出せる（目の前で枷を外そうとしなければの話だが）。",
+ "If certain town NPCs are knocked down and slavemongers pass by, they will enslave them and may result in conflict with the town guards.": "町の特定の NPC が倒れているところに奴隷捕獲人が通りかかると、その NPC を奴隷にし、町の衛兵との争いになることがある。",
+ "The dashes indicating cut content is similar to <1>Sanda’s Noble Guard</1>": "没コンテンツを示すダッシュは、<1>サンダの近衛兵</1>と同様である"
+}

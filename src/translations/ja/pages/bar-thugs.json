@@ -1,0 +1,8 @@
+{
+ "'ey, hairbrusher. Yer in my spot.": "おい、毛づくろい野郎。そこは俺の席だ。",
+ "<1>Bar Thugs</1> is a <2>faction</2> which can only be found in <3>The Swamp</3>. Despite there being many different type of bar thug characters in Kenshi, this Bar Thugs “faction” only contains one of them.": "<1>バーのチンピラ</1>は、<3>スワンプ</3>でのみ見られる<2>勢力</2>である。Kenshi にはさまざまな種類のバーのチンピラのキャラクターがいるが、この「勢力」のバーのチンピラには、そのうちの1つしかいない。",
+ "The only character which can spawn as part of this faction is the <1>Swamper Bar Thug</1>. Swamper Bar Thug is a <2>randomly named</2> character. They are not unique.": "この勢力の一員として出現するキャラクターは、<1>スワンパーのバーのチンピラ</1>だけである。スワンパーのバーのチンピラは<2>名前が無作為に決まる</2>キャラクターで、固有のキャラクターではない。",
+ "This faction cannot be allied with, nor is there any dialogue which specifically effects player relations with this faction.": "この勢力とは同盟できず、この勢力との関係に特に影響する会話もない。",
+ "Swamper Bar Thug can only be found in <1>Shark</1>": "スワンパーのバーのチンピラは、<1>シャーク</1>でのみ見られる",
+ "If Shark is overridden, the Swamper Bar Thug will still spawn.": "シャークがオーバーライドされても、スワンパーのバーのチンピラは出現する。"
+}

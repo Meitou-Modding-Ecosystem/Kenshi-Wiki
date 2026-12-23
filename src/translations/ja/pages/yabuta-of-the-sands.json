@@ -1,0 +1,13 @@
+{
+ "Psh. You know... stole a few greenfruits, picked a few pockets. Tell me, do I deserve Tengu's hell Vault, brother? Lady luck doesn't sink any lower than this....": "ちぇっ。まあ……グリーンフルーツをちょっと盗んで、ちょっとスリをしただけさ。なあ兄弟、それで俺がテングの地獄の収監所に入れられて当然だと思うか？運の女神様も、これ以上は見放しようがないな……",
+ "<1>Yabuta of the Sands</1> is a prisoner in <2>Tengu’s Vault</2>. Releasing him and letting him escape alive will cause the creation of the <3>Yabuta Outlaws</3>": "<1>砂漠のヤブタ</1>は、<2>テング収監所</2>の囚人である。解放して生きて逃がすと、<3>ヤブタ・アウトロー</3>が結成される",
+ "Yabuta has a Crazy <1>Personality</1>. They wear [Shoddy] armour (5% chance of [Standard]).": "ヤブタは「狂気」の<1>性格</1>を持つ。[Shoddy]（見掛け倒し）の防具を着ける（5% の確率で [Standard]（普通））。",
+ "If <1>Yabuta of the Sands</1> is freed from Tengu’s Vault and successfully escaped, several World States will trigger.": "<1>砂漠のヤブタ</1>がテング収監所から解放され、無事に逃げ切ると、いくつかのワールドステートが発生する。",
+ "His release will cause the <1>Yabuta Outlaws</1> faction to appear.": "彼が解放されると、<1>ヤブタ・アウトロー</1>の勢力が現れる。",
+ "If <1>Fort Simion</1> is still under <2>Rebel Farmers</2> control it will be turned into <3>Fort Yabuta</3> provided the player is not allied with <4>Rebel Farmers.</4>": "<1>シミオン砦</1>がまだ<2>反乱分子農民</2>の支配下にあれば、プレイヤーが<4>反乱分子農民</4>と同盟していない限り、<3>ヤブタ砦</3>に変わる",
+ "<1>Stoat</1> will also fall under <2>Yabuta Outlaws</2> control if it is under the control of <3>Tech Hunters</3>": "<1>ストート</1>も、<3>テックハンター</3>の支配下にあれば、<2>ヤブタ・アウトロー</2>の支配下に入る",
+ "<1>Cannibals</1> patrols in <2>The Great Desert</2> will cease to spawn after Yabuta is freed if the conditions for them to spawn there are already achieved beforehand.": "<2>グレート・デザート</2>に<1>カニバル</1>の巡回部隊が出現する条件がすでに達成されていた場合でも、ヤブタが解放されると出現しなくなる。",
+ "His release will also cause Rebel Farmers patrols in <1>Heng</1> to become less frequent.": "彼が解放されると、<1>ヘング</1>の反乱分子農民の巡回部隊も減る。",
+ "<1>Yabuta Outlaws</1> will start patrolling in <2>Bast</2>, <3>Grey Desert</3>, <4>Heng</4>, <5>Sinkuun</5>, <6>Skimsands</6>, <7>The Great Desert</7>, and <8>The Hook</8>": "<1>ヤブタ・アウトロー</1>が、<2>バスト</2>、<3>グレイ・デザート</3>、<4>ヘング</4>、<5>シンクーン</5>、<6>スキムサンド</6>、<7>グレート・デザート</7>、<8>フック</8>を巡回し始める",
+ "The name Yabuta is a derivative of Yabu (藪) and Ta (田) which means “a field of bushes” which is also has a same phrases as Yabutta (破った) which mean “broke” as in “breaking the promise”": "「ヤブタ」という名前は、ヤブ（藪）とタ（田）、つまり「藪の田」に由来する。また、「約束を破った」の「破った」とも音が似ている"
+}

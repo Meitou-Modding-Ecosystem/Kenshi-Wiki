@@ -7,7 +7,7 @@ import {load} from 'cheerio';
 import {languages,translatedPaths,localPath,pageFile,translationsRoot} from '../../src/lib/languages.mjs';
 import {isIndexablePath} from '../../src/lib/utility-routes.mjs';
 import {editableSource} from '../../src/lib/page-source.mjs';
-import {eachSegment,replaceSegment,translator,attributes,markupProblem} from './core.mjs';
+import {eachSegment,replaceSegment,replaceStop,translator,attributes,markupProblem} from './core.mjs';
 
 const letters=/\p{L}/u;
 const read=file=>fs.existsSync(file)?JSON.parse(fs.readFileSync(file,'utf8')):{};
@@ -37,7 +37,7 @@ export function translatePage(html,path,language,words,has=()=>false){
     if($(segment.parent).closest([...foreign]).length)continue;
     const translation=lookup(segment.key,segment.parent);
     if(translation===undefined){if(segment.parent.name!=='body')$(segment.parent).attr('lang','en');}
-    else replaceSegment($,segment,translation);
+    else{if(language.stops)replaceStop(segment,translation,language.stops);replaceSegment($,segment,translation);}
   }
   for(const attribute of attributes)for(const el of $('body ['+attribute+']').toArray()){
     if($(el).closest('[data-language]:not(html)').length)continue;

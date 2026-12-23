@@ -1,0 +1,8 @@
+{
+ "<1>Shek Bar</1> is a <2>bar</2> found in the <3>Shek Kingdom</3>. This variant is used in all Shek Kingdom towns which have a bar. The most distinct difference between this bar and ones found outside Shek Kingdom is that this bar’s residents are exclusively <4>Shek</4> races.": "<1>Шекський бар</1> — <2>бар</2> у <3>Королівстві Шеків</3>. Цей різновид є в усіх містах Королівства Шеків, де є бар. Найпомітніша відмінність від барів поза Королівством Шеків — тут лише представники раси <4>шеків</4>.",
+ "Bar shek": "Bar shek",
+ "Shek Barman Admag": "Shek Barman Admag",
+ "[[File:{{{item}}}.png|frameless|center|75x50px|link={{{item}}}]]": "[[File:{{{item}}}.png|frameless|center|75x50px|link={{{item}}}]]",
+ "[[{{{item}}}|<1>{{{item}}}</1>": "[[{{{item}}}|<1>{{{item}}}</1>",
+ "{{{chance}}}": "{{{chance}}}"
+}
