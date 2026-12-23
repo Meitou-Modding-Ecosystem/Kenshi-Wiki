@@ -1,0 +1,11 @@
+{
+ "There are 6 separate <1>Slave</1> characters in Kenshi. All of them have randomized names and the same stats. They all belong to the <2>Outlaw</2> Faction and are typically enslaved by the <3>Slave Traders</3>": "У Kenshi є 6 окремих персонажів-<1>рабів</1>. Усі вони мають випадкові імена й однакові характеристики. Усі належать до фракції <2>Розбійники</2> і зазвичай поневолені <3>Работорговцями</3>",
+ "They can also spawn with the <1>Noble Hunter</1>. In that instance they will be slaves of the <2>United Cities</2>": "Вони також можуть з'являтися з <1>шляхетним мисливцем</1>. У такому разі вони будуть рабами <2>Об'єднаних Міст</2>",
+ "There are many different Dialogue Packages which slaves can have which are assigned to them by their respective character.": "Раби можуть мати багато різних пакетів діалогів, які їм призначає відповідний персонаж.",
+ "The respective character of the slave determines the relative chance for the slave to spawn as a particular race, and the relative chance for the slave to spawn as a particular personality. Whether or not a slave joins the player faction is more determined by their <1>Personality</1> rather than by their race, but in some cases both race and personality affects the chance of joining.": "Відповідний персонаж раба визначає відносний шанс, що раб з'явиться певної раси, і відносний шанс, що раб матиме певну особистість. Те, чи приєднається раб до фракції гравця, більше залежить від його <1>особистості</1>, ніж від раси, але в деяких випадках на шанс приєднання впливають і раса, і особистість.",
+ "Tough (not Hiver)": "Міцний (не вуликівець)",
+ "Civilian": "Цивільний",
+ "Ronin": "Ронін",
+ "Warrior": "Воїн",
+ "Tough": "Міцний"
+}

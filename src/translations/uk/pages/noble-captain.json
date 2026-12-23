@@ -1,0 +1,9 @@
+{
+ "COME NO CLOSER!": "НЕ НАБЛИЖАЙСЯ!",
+ "APPROACH NOT THE NOBLE LORD!": "НЕ ПІДХОДЬ ДО ШЛЯХЕТНОГО ЛОРДА!",
+ "Noble Captain leading procession": "Шляхетний капітан на чолі процесії",
+ "<1>Noble Captains</1> are elite members of the <2>United Cities</2>. Due to their title, it is unknown if they are in fact low-ranking nobles themselves, or simply veteran <3>Noble Guards</3>": "<1>Шляхетні капітани</1> — елітні члени <2>Об'єднаних Міст</2>. Через їхній титул невідомо, чи вони насправді самі шляхтичі нижчого рангу, чи просто досвідчені <3>шляхетні гвардійці</3>",
+ "Regardless, they can be found in <1>Stormgap Coast</1>, <2>The Great Desert</2>, and <3>The Hook</3>, leading the entourage of <4>Noble Hunters</4>, shooting down any in their path.": "Хай там як, їх можна знайти на <1>Узбережжі Штормової ущелини</1>, у <2>Великій пустелі</2> і в <3>Гаку</3>, де вони очолюють почет <4>шляхетних мисливців</4> і розстрілюють усіх на своєму шляху.",
+ "If a character gets too close and stops moving, the captains will consider them as terrorists and attack, if the Noble Hunter hasn’t already attacked them first.": "Якщо персонаж підійде надто близько й зупиниться, капітани вважатимуть його терористом і нападуть, якщо шляхетний мисливець не напав на нього першим.",
+ "Despite holding an arguably more important position within the UC’s hierarchy, Noble Captains are not as well equipped as <1>Samurai Captains</1> (with a 5% less chance of being equipped with better gear), though they are equally skilled in combat.": "Хоча вони посідають, можливо, важливіше місце в ієрархії ОМ, шляхетні капітани споряджені не так добре, як <1>капітани самураїв</1> (на 5% менший шанс мати краще спорядження), хоча в бою так само вправні."
+}
