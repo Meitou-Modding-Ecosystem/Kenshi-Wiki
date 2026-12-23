@@ -1,0 +1,17 @@
+{
+ "'Ey, what's with those rags, you're wearing anyway? Look like you've been chewed on by a gutter...": "Эй, а что это за тряпьё на тебе? Вид такой, будто тебя пожевал клювастый...",
+ "<1>Catun</1> Bar Patron": "Посетитель бара в <1>Катуне</1>",
+ "<1>Clothing</1> is any <2>equipment</2> which can be equipped in an armour slot but gives no defensive bonus and does not fall into the <3>Light</3>, <4>Medium</4>, or <5>Heavy</5> armour class. Many serve no purpose beyond decreasing your “looks like a slave” rating when escaping <6>Slavery</6>. Clothing tends to be found as starting gear on new recruits. Some clothing may provide bonuses to <7>Athletics</7>, <8>Combat Speed</8>, <9>Stealth</9>, or <10>Martial Arts</10>": "<1>Одежда</1> — любое <2>снаряжение</2>, которое надевается на место брони, но не защищает и не относится ни к <3>лёгкой</3>, ни к <4>средней</4>, ни к <5>тяжёлой</5> броне. Многие вещи нужны только затем, чтобы меньше походить на раба при побеге из <6>рабства</6>. Одежда часто бывает на новых рекрутах. Некоторые вещи дают бонусы к <7>атлетике</7>, <8>скорости боя</8>, <9>скрытности</9> или <10>боевым искусствам</10>.",
+ "While clothing items give no stats bonus depending on their quality, the player-crafted high-quality items are still identifiable by a slight change in the worded description. Such items are described as “high quality armour”, followed by a generic description that cites the creator’s name. Only the <1>smiths</1> that are able to regularly craft “Specialist” level gear make clothing with this special description.": "Качество одежды не влияет на бонусы, но вещи высокого качества, сделанные игроком, можно узнать по описанию. Там сказано «броня высокого качества» и указано имя мастера. Одежду с таким описанием делают только <1>мастера</1>, способные стабильно создавать вещи качества «Специальный».",
+ "There are eight Clothing <1>Headgear</1> options.": "<1>Головных уборов</1> класса «Одежда» восемь.",
+ "Sell Price": "Цена продажи",
+ "Crafting Table": "Верстак",
+ "Sandagosa": "Сандогаса",
+ "There are six Clothing <1>Shirt</1> options.": "<1>Рубашек</1> класса «Одежда» шесть.",
+ "There are ten Clothing <1>Legwear</1> options.": "<1>Штанов</1> класса «Одежда» десять.",
+ "*There are colored/dyed versions of these items": "*У этих вещей есть цветные (крашеные) варианты",
+ "There are five Clothing <1>Body Armour</1> options.": "<1>Нагрудников</1> класса «Одежда» пять.",
+ "*It’s considered Heavy Armour by the FCS.": "*В FCS считается тяжёлой бронёй.",
+ "There are two Clothing <1>Footwear</1> option.": "<1>Обуви</1> класса «Одежда» два вида.",
+ "*It’s considered Medium Armour by the FCS.": "*В FCS считается средней бронёй."
+}

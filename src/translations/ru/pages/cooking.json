@@ -1,0 +1,7 @@
+{
+ "-Work hard": "-Усердная работа",
+ "<1>[Negatively affects visible muscle definition]</1><2/><3>Description:</3><4/>Skill at cooking food and brewing drinks.": "<1>[Уменьшает рельеф мышц]</1><2/><3>Описание:</3><4/>Умение готовить еду и варить напитки.",
+ "<1>Cooking</1> determines how quickly a character cooks <2>food</2> while working on cooking equipment. The <3>unique</3> recruit <4>Jewel</4> comes with level 40 cooking. There are other <5>recruits</5> which come with good cooking and have randomized names.": "<1>Готовка</1> определяет, как быстро персонаж готовит <2>еду</2> на кухонном оборудовании. <3>Уникальный</3> рекрут <4>Самоцвет</4> приходит с готовкой 40. Есть и другие <5>рекруты</5> с хорошей готовкой и случайными именами.",
+ "Characters can train their <1>cooking skill</1> by cooking food, or by brewing alcohol.": "<1>Готовка</1> растёт, когда персонаж готовит еду или варит спиртное.",
+ "The related technologies to research for cooking are: Cooking, Baking, Advanced Cooking, and Desert Cooking.": "Нужные технологии: «Готовка», «Хлебопечение», «Поварское дело» и «Готовка в пустыне»."
+}

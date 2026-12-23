@@ -1,0 +1,11 @@
+{
+ "Crafting robot parts": "Изготовление деталей для роботов",
+ "This article is about Robotics skill. For the Robotics technology research, see <1>Robotics (Tech)</1>": "Эта статья о навыке. Об исследовании читайте в статье <1>«Робототехника (технология)»</1>.",
+ "<1>Description:</1><2/>The equivalent of a medical skill for anything or anyone robotic. Used for repairs.": "<1>Описание:</1><2/>То же, что лечение, но для всего и всех, кто сделан из металла. Нужна для ремонта.",
+ "Robotics is the ability to restore the damage which <1>Skeletons</1> or <2>Robot Limbs</2> suffer during combat by using <3>repair kits</3>. As such, the ability is comparable to <4>Field Medic</4>, but that skill only heals the wounds of organic creatures and limbs with first aid kits.": "Робототехника — это умение чинить <3>ремкомплектами</3> урон, полученный <1>скелетами</1> или <2>роботизированными конечностями</2>. Этим она похожа на навык <4>«Полевой медик»</4>, но тот лечит аптечками только живых существ и живые конечности.",
+ "This ability also allows characters to craft robotic parts, but that will become available when the following technologies have been researched:": "С этим навыком можно делать и детали для роботов, но сначала нужно изучить эти технологии:",
+ "The following robot parts can be crafted when a <1>Robotics Bench</1> has been built:": "Когда построен <1>Верстак робототехники</1>, на нём можно делать такие детали:",
+ "Inputs": "Сырьё",
+ "Iron Plate": "Железный лист",
+ "Robotics Repair Kit": "Ремкомплект робототехники"
+}
