@@ -1,0 +1,14 @@
+{
+ "FCS Values (priority)": "Значения FCS (приоритет)",
+ "Gate Guards and Patrols": "Стража ворот и патрули",
+ "<1>Okran’s Fist</1> is a fortified garrison belonging to <2>The Holy Nation</2>. The garrison is set into the side of the East <3>Arm of Okran</3> where it guards the Northeastern approach into Holy Nation territory. <4>Paladins</4> and <5>Holy Sentinels</5> man the defenses.": "<1>Кулак Окрана</1> — укреплённый гарнизон <2>Святой Нации</2>. Он встроен в восточный склон <3>Руки Окрана</3> и охраняет северо-восточный подход к землям Святой Нации. Оборону держат <4>паладины</4> и <5>часовые</5>.",
+ "Given its approximation to <1>Okran’s Valley</1> and <2>Bast</2>, and the buildings status tied with the leaders of the army in those regions<3/><4/>, it is likely that this is a military garrison meant to station the patrol troops throughout the area.": "Рядом находятся <1>Окранова долина</1> и <2>Мочалка</2>, а состояние зданий связано с командирами войск в этих зонах<3/><4/>, поэтому, скорее всего, здесь размещаются солдаты, которые патрулируют округу.",
+ "x2 Holy Barracks (2)": "x2 Holy Barracks (2)",
+ "x2 Holy Gate Guards (9 <1>Holy Sentinels</1>": "x2 Holy Gate Guards (9 <1>часовых</1>",
+ "x2 Holy Army Patrol (1 <1>High Paladin</1>, 4 ~ 6 <2>Paladins</2>, 6 ~ 8 <3>Holy Servants</3>": "x2 Holy Army Patrol (1 <1>старший паладин</1>, 4 ~ 6 <2>паладинов</2>, 6 ~ 8 <3>святых слуг</3>",
+ "Power Room": "Генераторная",
+ "Storehouse": "Склад",
+ "Much like many other settlements of HN, this place has plenty of buildings set to spawn but doesn’t actually in-game.": "Как и во многих других поселениях Святой Нации, для этого места задано много зданий, которых в самой игре нет.",
+ "<1>Phoenix</1> and <2>Valtena's</2> status are tied with patrols insde <3>Bast (Zone)</3>": "От судьбы <1>Феникса</1> и <2>Валтэны</2> зависят патрули в зоне <3>Мочалка</3>",
+ "<1>Phoenix</1> and <2>Valtena</2> each govern roughly half as powerful of forces inside <3>Okran's Valley</3>": "В зоне <3>Окранова долина</3> силы <1>Феникса</1> и <2>Валтэны</2> примерно вдвое слабее"
+}

@@ -1,0 +1,19 @@
+{
+ "Building and Shops": "Здания и магазины",
+ "<1>Stoat</1> is a <2>United Cities</2> town located in the south-west of <3>The Great Desert</3> region. The economy of this town relies on the supplies from both the <4>Stone Camp</4> and the <5>Slave Farm</5>. It is the last major town when heading east through the desert. It can be discovered by travelling or by acquiring and reading the <6><7>Map</7></6> <8>of the United Cities (Central Territories)</8>": "<1>Стоат</1> — город <2>Союзных Городов</2> на юго-западе зоны <3>Великая пустыня</3>. Экономика города держится на поставках из <4>Каменного лагеря</4> и <5>Рабской фермы</5>. Если идти через пустыню на восток, это последний крупный город. Его можно открыть по пути или раздобыв и прочитав <6><7>Карту</7></6> <8>Союзных Городов (Центр)</8>",
+ "At one of the corner of the town houses wind generators and a bunch of camp beds that are most likely slums for the homeless to sleep constructed by the government or <1>peasants</1> themselves.": "В одном из углов города стоят ветрогенераторы и множество спальников. Скорее всего, это трущобы, которые построили для бездомных власти или сами <1>селяне</1>.",
+ "<1>Lord Inaba</1> governs from the Noble House in this town.": "<1>Лорд Инаба</1> правит из дворянского дома в этом городе.",
+ "The <1>Slave Traders</1> pacifier can be found in Stoat.": "В Стоате можно найти усмирителя <1>Рабовладельцев</1>.",
+ "The town contains four <1>gates</1> and thus four sets of powerful <2>Samurai Gate Guards</2>, so beware.": "В городе четверо <1>ворот</1>, а значит, и четыре отряда сильных <2>самураев-привратников</2>, так что будьте осторожны.",
+ "Barrack": "Казарма",
+ "Old <1>Storm House</1> (c.16.000)": "Старый <1>крепкий дом</1> (16.000 к.)",
+ "1x <1>Empire Clothing Shop</1>": "1x <1>Empire Clothing Shop</1>",
+ "1x Empire Trade Shop (4)": "1x Empire Trade Shop (4)",
+ "1x Slaver Shop (3)": "1x Slaver Shop (3)",
+ "1x <1>Inaba’s Noble House</1>": "1x <1>дворянский дом Инабы</1>",
+ "This location is affected by the deaths/imprisonment of <1>Emperor Tengu</1>, <2>Lord Inaba</2>, <3>Slave Master Haga</3> and <4>Slave Mistress Ren</4>": "На это место влияет смерть или заключение <1>императора Тэньгу</1>, <2>лорда Инабы</2>, <3>хозяина Хаги</3> и <4>хозяйки Рэн</4>",
+ "Out of all Northern Major Towns of UC (excluding Brink), <1>Stoat</1> is the only town without any World States that can be achieved to let <2>Empire Peasants</2> takeover.": "Из всех крупных северных городов Союзных Городов (не считая Грани) <1>Стоат</1> — единственный, который ни при каких состояниях мира не могут захватить <2>Имперские селяне</2>.",
+ "This could be as a result of it being way farther from any supply camp and <1>Rebel Farmers</1>/<2>Swordsmen</2> influence, leaving the area mostly abandoned.": "Возможно, дело в том, что он гораздо дальше от любого лагеря снабжения и от влияния <1>Мятежных фермеров</1>/<2>мечников</2>, поэтому его просто забрасывают.",
+ "<1>Stoat</1> can be considered to be the largest town besides <2>Heft</2>, as the forces it has stationed inside <3>Bast</3> tied with <4>Inaba</4><5/> has more individual values several times more than <6>Heng</6> (2.06x), <7>Sho-Battai</7> (30.9x), <8>Brink</8> (103x), <9>Bark</9> (154.4x).": "<1>Стоат</1> можно считать самым крупным городом после <2>Груза</2>: силы, которые он держит в зоне <3>Мочалка</3> и которые связаны с <4>Инабой</4><5/>, в несколько раз многочисленнее, чем у <6>Хэна</6> (2.06x), <7>Шо-Баттаи</7> (30.9x), <8>Грани</8> (103x) и <9>Барка</9> (154.4x).",
+ "When adjusting to the weight value of x10 (Bast -> The Great Desert conversion as seen in Cannibal spawns), Inaba's homeless spawn value individuals is \"3225\"": "С поправкой на вес x10 (перевод Мочалка -> Великая пустыня, как у появлений людоедов) численность бездомных отрядов Инабы — \"3225\""
+}
