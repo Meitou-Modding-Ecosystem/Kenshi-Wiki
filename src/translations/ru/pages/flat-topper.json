@@ -1,0 +1,17 @@
+{
+ "Related skill": "Связанный навык",
+ "A Flat Topper is a <1>Hacker Class</1> weapon. It has a nice balance between cutting and blunt damage. Hackers are considered a thug’s weapon due to the fact that they require brute force rather than any skill, however this does make them easy to use.": "Плоский топпер — оружие <1>класса рубачей</1>. В нём хорошо уравновешены режущий и дробящий урон. Рубачи считаются оружием головорезов: им нужна не сноровка, а грубая сила, зато и пользоваться ими легко.",
+ "Flat Toppers were removed from Kenshi when the map overhaul was released, and their niche was replaced with <1>Longswords</1>": "Плоские топперы убрали из Kenshi, когда вышла переделанная карта, а их место заняли <1>мечи</1>",
+ "Although the weapon has been removed from the game world and can no longer be found, the weapon’s model still exists in the game files and can be restored through a mod.": "Самого оружия в игровом мире больше нет, и найти его нельзя, но его модель осталась в файлах игры, и её можно вернуть модом.",
+ "Inventory Height": "Высота в инвентаре",
+ "Inventory Width": "Ширина в инвентаре",
+ "The <1>Hacker</1> skill determines damage with weapons classified as Hackers.": "Урон оружия класса «Рубачи» зависит от навыка <1>«Рубачи»</1>.",
+ "All possible variations in an un-modded <1>Old World</1> game.": "Все возможные варианты в игре <1>старого мира</1> без модов.",
+ "Manufacturer(s)": "Изготовители",
+ "Cutting<1> Damage</1>": "Режущий<1> урон</1>",
+ "Blunt<1> Damage</1>": "Дробящий<1> урон</1>",
+ "Buy Value": "Цена покупки",
+ "Totally Rusted Junk": "Полностью ржавый хлам",
+ "Edge Type 4": "Тип лезвия 4",
+ "Edge Type 5": "Тип лезвия 5"
+}

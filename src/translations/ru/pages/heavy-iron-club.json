@@ -1,0 +1,16 @@
+{
+ "Related Skill": "Связанный навык",
+ "<1>Heavy Clubs</1> were weapons which could have been created by the player’s faction. Blueprints were not required, they are craftable as soon as a <2>Weapon Smith</2> is created, just like normal <3>Iron Clubs</3>": "<1>Тяжёлые дубины</1> — оружие, которое могла делать фракция игрока. Чертежи не требовались: их можно было ковать, как только построена <2>кузня оружия</2>, как и обычные <3>железные дубины</3>",
+ "Heavy Iron Clubs were considered part of the <1>Blunt</1> class, and were the heaviest weapons available, with the heaviest weighing in at a staggering 64 kilograms. They inflict massive blunt damage, but cause little bleeding and, unless their wielder is extremely strong, will be swung very slowly.": "Тяжёлые железные дубины относились к классу <1>Дробящее</1> и были самым тяжёлым оружием: самая тяжёлая весила целых 64 килограмма. Они наносят огромный дробящий урон, но почти не вызывают кровотечения, и, если владелец не очень силён, машут ими очень медленно.",
+ "Inventory Height": "Высота в инвентаре",
+ "Inventory Width": "Ширина в инвентаре",
+ "The <1>Blunt</1> skill determines the amount of damage a Heavy Club will inflict.": "От навыка <1>Дробящее</1> зависит урон тяжёлой дубины.",
+ "All possible variations in an un-modded <1>Old World</1> game.": "Все возможные варианты в игре <1>старого мира</1> без модов.",
+ "Manufacturer(s)": "Изготовители",
+ "Buy Value": "Цена покупки",
+ "Totally Rusted Junk": "Totally Rusted Junk",
+ "Edge Type 4": "Тип лезвия 4",
+ "Edge Type 5": "Тип лезвия 5",
+ "Buy <1>Value</1>": "<1>Цена</1> покупки",
+ "When originally implemented <1>Heavy Iron Clubs</1> were classified as <2>Heavy Weapons</2>. This was fixed with version 0.90.0 when the <3>Blunt</3> class was implemented.": "Когда <1>тяжёлые железные дубины</1> появились, их относили к классу <2>Тяжелое оружие</2>. В версии 0.90.0 это исправили и ввели класс <3>Дробящее</3>."
+}

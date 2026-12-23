@@ -1,0 +1,9 @@
+{
+ "<1>Southeast Trade Culture</1> is a <2>trade culture</2> identical to <3>Empire Lawless Trade Culture</3>. It’s removes cultural items from The <4>Holy Nation</4> and several food items.": "<1>Торговая культура юго-востока</1> — <2>торговая культура</2>, одинаковая с <3>торговой культурой беззаконных земель Империи</3>. Она убирает из продажи предметы культуры фракции <4>Святая Нация</4> и некоторые продукты.",
+ "Since there is no illegal goods at locations ruled by this trade culture, <1>Hashish</1> and <2>Bloodrum</2> are sell withouth particular bonuses.": "Раз в местах с этой торговой культурой нет запрещённых товаров, <1>Гашиш</1> и <2>Кровором</2> продаются там без особых надбавок.",
+ "Factions :": "Фракции:",
+ "None.": "Нет.",
+ "Locations** :": "Места:",
+ "Illegal buildings (builds that are considered illegal and will trigger the dialogue event) :": "Запрещённые здания (постройки, которые считаются незаконными и вызывают разговор со стражей):",
+ "Illegal goods (contraband) :": "Запрещённые товары (контрабанда):"
+}

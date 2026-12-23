@@ -1,0 +1,18 @@
+{
+ "If <1>Esata</1> and <2>Seta</2> are kidnapped or killed, this location will be overtaken by <3>Kral’s Chosen</3>, assuming <4>Flying Bull</4> is alive and free.": "Если <1>Эсата</1> и <2>Сэта</2> похищены или убиты, это место захватят <3>Избранные Крала</3>, при условии что <4>Летящий Бык</4> жив и на свободе.",
+ "This town was slaughtered and conquered by the <1>Kral’s Chosen</1> after the combined pressure of <2>Kamikaze</2> and <3>Flying Bull’s</3> forces overwhelmed The Holy Nation’s southern defense after their fracture in the chain of command after Seta was defeated.": "Город вырезали и захватили <1>Избранные Крала</1>: когда Сэта был побеждён и в цепи командования возник разрыв, южная оборона Святой Нации не выдержала совместного натиска сил фракции <2>Камикадзе</2> и персонажа <3>Летящий Бык</3>.",
+ "Alternatively, the town may have also already been conquered by <1>Shek Kingdom</1> prior and merely changed its ownership to Kral’s Chosen after Esata was defeated and imprisoned/killed.": "Возможно также, что город ещё раньше захватило <1>Королевство шеков</1>, а к Избранным Крала он просто перешёл, когда Эсата была побеждена и попала в тюрьму или погибла.",
+ "Some of the squads found in this town are still affiliated with Shek Kingdom.": "Часть отрядов в этом городе всё ещё относится к Королевству шеков.",
+ "Much like the <1>Shek Kingdom override</1>, it appears to be a town where most buildings and original inhabitants are destroyed and massacred in the midst of the conflict, with a few of the buildings rebuilt and Shek’s HQ relocated in this area.": "Как и в <1>варианте Королевства шеков</1>, большинство зданий и прежних жителей погибли в разгар войны, несколько зданий отстроено, и сюда перенесён штаб шеков.",
+ "This override can switch": "Этот вариант может смениться:",
+ "To <1>Shek Kingdom</1> if <2>Seta</2> is imprisoned or dead while <3>Esata</3> is free.": "На <1>Королевство шеков</1>, если <2>Сэта</2> в тюрьме или мёртв, а <3>Эсата</3> на свободе.",
+ "To <1>Destroyed</1> if <2>Seta</2>, <3>Phoenix</3>, <4>Esata</4>, <5>Flying Bull</5> are all imprisoned/dead.": "На <1>«разрушен»</1>, если <2>Сэта</2>, <3>Феникс</3>, <4>Эсата</4>, <5>Летящий Бык</5> все в тюрьме или мертвы.",
+ "Shek HQ x1 (5)": "Shek HQ x1 (5)",
+ "Shek Gate Guards x2 (5)": "Shek Gate Guards x2 (5)",
+ "Shek Town Guard x1 (4)": "Shek Town Guard x1 (4)",
+ "Destroyed Buildings x10 (3)": "Destroyed Buildings x10 (3)",
+ "<1>Shop Trade</1> x1 (2)": "<1>Shop Trade</1> x1 (2)",
+ "Storage Shek x1 (2)": "Storage Shek x1 (2)",
+ "<1>Adventurer Shop</1> x1 (2)": "<1>Adventurer Shop</1> x1 (2)",
+ "Shek Resident x3 (2)": "Shek Resident x3 (2)"
+}

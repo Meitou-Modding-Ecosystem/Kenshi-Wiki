@@ -1,0 +1,10 @@
+{
+ "<1>Kidnapping or killing</1> <2>Longen</2> or <3>Emperor Tengu</3> results in <4>Heng</4> being <5>half-destroyed</5> and in a civil war.": "Если <1>убить или похитить</1> персонажа <2>Лонген</2> или <3>Император Тэньгу</3>, <4>Хэн</4> будет <5>полуразрушен</5> и в нём начнётся гражданская война.",
+ "3 squads of <1>Rebel Swordsmen</1> each composed of (6 ~ 10 <2>Outlaw Farmers</2>, 2 ~ 4 <3>Rebel Swordsmen</3> and 0 ~ 1 <4>Bonedog</4>) will spawn in the town and engage in combat with townsfolk.": "В городе появятся 3 отряда фракции <1>Мятежные мечники</1> и вступят в бой с горожанами. В каждом: <2>Фермер</2> (от 6 до 10), <3>Мечник</3> (от 2 до 4) и <4>Костепёс</4> (не больше 1).",
+ "x2 Power Generators": "x2 генератор",
+ "x1 Barrack": "x1 бараки",
+ "x1 Resident": "x1 жилой дом",
+ "x1 Farm Shop {3}": "x1 Farm Shop {3}",
+ "x1 Empire Barracks {3}": "x1 Empire Barracks {3}",
+ "x1 Empire Big Bar {2 if Tengu alive, 1 if Longen alive}": "x1 Empire Big Bar {2 if Tengu alive, 1 if Longen alive}"
+}
