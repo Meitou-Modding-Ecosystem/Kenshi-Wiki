@@ -1,0 +1,19 @@
+{
+ "Oh... Damn....": "Ох... Чорт....",
+ "This place is way too sad...": "Тут надто сумно...",
+ "<1>Stobe’s Garden</1> is the home of the <2>Reavers</2> with <3>Skeleton Bandits</3> and <4>Crab Raiders</4> often times having skirmishes with one another. It is also the final resting place of <5>Stobe</5>": "<1>Сад Стоуба</1> — дім <2>Спустошувачів</2>, а <3>Скелети-бандити</3> і <4>Крабові рейдери</4> часто тут сходяться в сутичках між собою. Це також місце останнього спочинку <5>Стоуба</5>",
+ "Bounty Hunters and Black Dragon Ninjas occasionally roam through this area.": "Цією місцевістю часом проходять мисливці за головами і Ніндзя Чорного Дракона.",
+ "There are no <1>Major Towns</1> in Stobe’s Garden. This zone does not spawn <2>Nests</2> or Camps.": "У Саду Стоуба немає <1>великих міст</1>. У цій зоні не з'являються <2>гнізда</2> чи табори.",
+ "Reaver Patrol (1 <1>Reaver Ironclad</1>, 4 ~ 7 <2>Reaver Bloodeds</2>, 1 ~ 6 <3>Reaver Slaves</3>) {30} (<4>Valamon</4> alive)": "Патруль Спустошувачів (1 <1>броньований спустошувач</1>, 4–7 <2>кривавих спустошувачів</2>, 1–6 <3>рабів спустошувачів</3>) {30} (<4>Валамон</4> живий)",
+ "Skeleton Bandits Patrol (1 <1>Upgraded Skeleton Bandit</1>, 10 ~ 15 <2>Skeleton Bandits</2>) {10} (<3>Elder</3> alive)": "Патруль Скелетів-бандитів (1 <1>покращений скелет-бандит</1>, 10–15 <2>скелетів-бандитів</2>) {10} (<3>Старійшина</3> живий)",
+ "Skeleton Bandits Patrol (broken) (1 ~ 5 <1>Broken Skeleton Bandits</1>) {5} (<2>Elder</2> dead)": "Патруль Скелетів-бандитів (розбитий) (1–5 <1>зламаних скелетів-бандитів</1>) {5} (<2>Старійшина</2> мертвий)",
+ "Crab Raiders Patrol (8 ~ 14 <1>Crab Raiders</1>, 4 ~ 10 <2>Crabs</2> aged 80) {5} (<3>Crab Queen</3> alive)": "Патруль Крабових рейдерів (8–14 <1>крабових рейдерів</1>, 4–10 <2>крабів</2> віком 80) {5} (<3>Крабова королева</3> жива)",
+ "Crab Raiders (broken) (1 <1>Crab Raider</1>, 3 ~ 5 <2>Crabs</2> aged 80) {1} (<3>Crab Queen</3> dead)": "Крабові рейдери (розбиті) (1 <1>крабовий рейдер</1>, 3–5 <2>крабів</2> віком 80) {1} (<3>Крабова королева</3> мертва)",
+ "Land Bats": "Земляні кажани",
+ "Land Bat Squad (1 ~ 10 <1>Land Bats</1> aged 80) {5}": "Загін земляних кажанів (1–10 <1>земляних кажанів</1> віком 80) {5}",
+ "Black Dragon Squad (9 ~ 11 <1>Black Dragon Genins</1>) {1} (<2>Dimak</2> alive)": "Загін Чорного Дракона (9–11 <1>генінів Чорного Дракона</1>) {1} (<2>Дімак</2> живий)",
+ "1 Black Gorillo aged 80 {1}": "1 чорний горило віком 80 {1}",
+ "3 ~ 20 Scavengers {1} (<1>Gutterhead</1> alive)": "3–20 збирачів {1} (<1>Риночерепий</1> живий)",
+ "<1>Southern Hive</1> - If <2>Queen of the South</2> is alive and <3>Elder</3> is dead. {5}": "<1>Південний вулик</1> — якщо <2>Королева Півдня</2> жива, а <3>Старійшина</3> мертвий. {5}",
+ "This is the only zone where <1>Black Dragon Ninjas</1> patrols can spawn in.": "Це єдина зона, де можуть з'являтися патрулі <1>Ніндзя Чорного Дракона</1>."
+}

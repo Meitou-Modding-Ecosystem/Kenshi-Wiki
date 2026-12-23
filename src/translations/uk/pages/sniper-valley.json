@@ -1,0 +1,16 @@
+{
+ "I don't like this place, feels like I'm being watched.": "Мені не подобається це місце, таке відчуття, ніби за мною стежать.",
+ "We should run.": "Треба тікати.",
+ "<1>Sniper Valley</1> is a zone in the southeastern corner of the continent, near the <2>Ashlands</2>": "<1>Снайперська долина</1> — зона в південно-східному куті континенту, біля <2>Попелястих земель</2>",
+ "It’s likely named after its frequent presence of <1>Sniperbots</1>. It’s also notable for being one of the few regions where <2>Leviathans</2> may be present.": "Ймовірно, вона названа через часту присутність <1>снайперботів</1>. Вона також примітна як один з небагатьох регіонів, де можуть бути <2>левіафани</2>.",
+ "There are no <1>Major Towns</1> or <2>Minor Outposts</2> in Sniper Valley. This zone does not spawn <3>Nests</3> or Camps.": "У Снайперській долині немає <1>великих міст</1> чи <2>малих аванпостів</2>. У цій зоні не з'являються <3>гнізда</3> чи табори.",
+ "A single <1>Sniperbot</1>": "Один <1>снайпербот</1>",
+ "A single 0.7x to 0.8x age Black Gorillo.": "Один чорний горило віком 0,7x–0,8x.",
+ "1 to 12 0.7x to 0.9x age Goats, with 0 to 2 0.0 to 0.2x age Goats.": "1–12 кіз віком 0,7x–0,9x і 0–2 кози віком 0,0x–0,2x.",
+ "3 to 20 Scavengers.": "3–20 збирачів.",
+ "A single 0.9x to 1.0x age Leviathan.": "Один левіафан віком 0,9x–1,0x.",
+ "1 to 2 Crab Raiders, with a 0.9x to 1.1x age Crab.": "1–2 крабові рейдери з крабом віком 0,9x–1,1x.",
+ "This zone has the ‘Volcano Zone’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "Ця зона має сезон «Вулканічна зона». Сезони можуть спричиняти шкідливі <1>погодні ефекти</1> або бути суто декоративними.",
+ "Player characters who run linearly or are idling may be shot by a nearby, unnoticed Sniperbot. It is recommended to either micromanage constantly, wear heavy armour to reduce damage or keep an eye out for any bots that may be nearby to prevent their characters from being severely injured.": "Персонажів гравця, що біжать по прямій чи стоять без діла, може підстрелити непомічений снайпербот поблизу. Радимо або постійно керувати персонажами вручну, або носити важку броню, щоб зменшити шкоду, або пильно стежити за ботами поблизу, щоб персонажі не зазнали тяжких поранень.",
+ "If an NPC using a ranged weapon is not on screen they reload at a fraction of their normal speed. In many cases even after their weapon is loaded, they will not fire at all. By zooming in your camera and facing it down you can avoid sniper fire with ease. If doing so be wary not to run face first into the Skin Bandits from Sonorous Dark.": "Якщо NPC зі стрілецькою зброєю не на екрані, він перезаряджається в рази повільніше. Часто навіть після перезарядки він узагалі не стріляє. Наблизивши камеру й спрямувавши її вниз, можна легко уникати снайперського вогню. Роблячи так, стережіться не наскочити просто на Бандитів-шкуродерів з Дзвінкої Темряви."
+}

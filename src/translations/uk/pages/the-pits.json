@@ -1,0 +1,16 @@
+{
+ "<1>The Pits</1> is a zone in the Southeast quarter of the map, making it within the “Forbidden Zone”. It is frequently home to fights between the <2>Skeleton Bandits</2> and the <3>Crab Raiders</3>": "<1>Ями</1> — зона в південно-східній чверті карти, тобто в «Забороненій зоні». Тут часто б'ються <2>Скелети-бандити</2> і <3>Крабові рейдери</3>",
+ "<1>Fishmen</1> from <2>Fishman Island</2> will appear in this zone and can sometimes be seen kidnaping organic characters from the frequent fighting in the area. If <3>Elder</3> is imprisoned or killed, the <4>Skin Bandits</4> will also take part in the kidnapping of organic characters.": "У цій зоні з'являються <1>риболюди</1> з <2>Острова риболюдів</2>, яких часом можна побачити, коли вони викрадають органічних персонажів з частих тут боїв. Якщо <3>Старійшину</3> ув'язнено чи вбито, у викраденні органічних персонажів братимуть участь і <4>Бандити-шкуродери</4>.",
+ "<1>Drifters</1> from <2>Stobe’s Gamble</2> will also appear here but won’t always be friendly, as some of these groups will attack strangers on sight.": "Тут також з'являються <1>мандрівники</1> з <2>Ризику Стоуба</2>, але вони не завжди дружні, бо деякі з цих груп нападають на чужинців, щойно побачать.",
+ "There are no <1>Major Towns</1> in The Pits. This zone does not spawn <2>Nests</2> or Camps.": "В Ямах немає <1>великих міст</1>. У цій зоні не з'являються <2>гнізда</2> чи табори.",
+ "Crab Raiders Patrol {20} (<1>Crab Queen</1> alive)": "Патруль Крабових рейдерів {20} (<1>Крабова королева</1> жива)",
+ "Crab Raiders Broken {10} (<1>Crab Queen</1> dead)": "Розбиті Крабові рейдери {10} (<1>Крабова королева</1> мертва)",
+ "Skeleton Bandits Patrol {15} (<1>Elder</1> alive)": "Патруль Скелетів-бандитів {15} (<1>Старійшина</1> живий)",
+ "Skeleton Bandits Patrol Broken {5} (<1>Elder</1> dead)": "Розбитий патруль Скелетів-бандитів {5} (<1>Старійшина</1> мертвий)",
+ "Fishman Patrol {5} (<1>King Gurgler</1> alive)": "Патруль риболюдей {5} (<1>Король булькотунів</1> живий)",
+ "Landbat Squad (1 ~ 10 <1>Landbats</1>": "Загін земляних кажанів (1–10 <1>земляних кажанів</1>",
+ "Treasure Hunters (3 ~ 13 <1>Drifters</1>": "Шукачі скарбів (3–13 <1>мандрівників</1>",
+ "<1>Skin Bandits</1> - If <2>Elder</2> is dead and <3>Savant</3> is alive. {5}": "<1>Бандити-шкуродери</1> — якщо <2>Старійшина</2> мертвий, а <3>Вчений</3> живий. {5}",
+ "Unlike the ones in Stobe’s Gamble, some Drifter groups will attack strangers on sight. Avoid them if you’re not strong enough": "На відміну від тих, що в Ризику Стоуба, деякі групи мандрівників нападають на чужинців, щойно побачать. Уникайте їх, якщо ви недостатньо сильні",
+ "Killing or imprisoning Elder makes this Zone even more dangerous if you’re not a Skeleton.": "Вбивство чи ув'язнення Старійшини робить цю зону ще небезпечнішою, якщо ви не скелет."
+}

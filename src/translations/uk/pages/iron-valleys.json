@@ -10,5 +10,6 @@
  "A single 50 combat stat <1>Broken Skeleton</1>": "Один <1>зламаний скелет</1> з бойовими характеристиками 50",
  "A single 70 combat stat <1>Skeleton</1> <2>Skeleton Drifter</2>": "Один <1>скелет</1> <2>Скелет-мандрівник</2> з бойовими характеристиками 70",
  "The water here is acidic so <1>Human</1>, <2>Shek</2>, and most animal characters will be harmed if they attempt to swim. The ground here is 50% acidic, meaning that characters which are not immune to acid and are not wearing shoes will be hurt, but it will not be as severe as in other locations with acidic ground.": "Вода тут кислотна, тож <1>люди</1>, <2>шеки</2> і більшість тварин зазнають шкоди, якщо спробують плисти. Ґрунт тут на 50% кислотний, тобто персонажі без імунітету до кислоти і без черевиків зазнаватимуть шкоди, але не так сильно, як в інших місцях з кислотним ґрунтом.",
- "Heavy rain deadlands": "Сильний дощ Мертвих земель"
+ "Heavy rain deadlands": "Сильний дощ Мертвих земель",
+ "This zone has the ‘deadlands’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "Ця зона має сезон «мертві землі». Сезони можуть спричиняти шкідливі <1>погодні ефекти</1> або бути суто декоративними."
 }

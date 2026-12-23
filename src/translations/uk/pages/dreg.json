@@ -1,0 +1,20 @@
+{
+ "<1>Dreg</1> is a relatively vast and sparsely populated zone to the west of <2>Okran’s Gulf</2>, north of <3>Vain</3>, southwest of <4>Fog Islands</4> and southeast of <5>Raptor Island</5>. This place is inhabited mainly by <6>Western Hive</6>, but it is also located at the frontiers of <7>The Holy Nation</7>": "<1>Дрег</1> — відносно велика й рідко заселена зона на захід від <2>Затоки Окрана</2>, на північ від <3>Вейну</3>, на південний захід від <4>Туманних островів</4> і на південний схід від <5>Острова рапторів</5>. Тут живе переважно <6>Західний вулик</6>, але зона також лежить на кордонах <7>Священної Нації</7>",
+ "<1>Prospecting</1> reveals the area to be “dead”, although it is populated by sparse trees and shrubs. Low quality <2>copper</2> can be mined here, although mid quality <3>iron</3> in the form of giant structures are also found. The “Hive Exile” <4>game start</4> can spawn here.": "<1>Розвідка надр</1> показує, що місцевість «мертва», хоча тут ростуть поодинокі дерева й кущі. Тут можна видобувати <2>мідь</2> низької якості, а також є <3>залізо</3> середньої якості у вигляді велетенських споруд. Тут може з'являтися <4>початок гри</4> «Вигнанець вулика».",
+ "This area is also inhabited by small factions such as <1>Nomads</1> and <2>Deadcat</2>": "Тут також живуть малі фракції, як-от <1>Кочівники</1> і <2>Дедкет</2>",
+ "Some groups of <1>Holy Nation Outlaws</1>, <2>Starving Bandits</2>, <3>Fogmen</3> and even <4>Cannibals</4> who drifted too far away can be occasionally found here.": "Іноді тут можна зустріти групи <1>Вигнанців Священної Нації</1>, <2>голодуючих бандитів</2>, <3>туманників</3> і навіть <4>канібалів</4>, що забрели надто далеко.",
+ "There are no <1>Major Towns</1> or Ancient Locations in Dreg.": "У Дрезі немає <1>великих міст</1> чи стародавніх локацій.",
+ "<1>Fog Deathyard</1> if <2>The Queen</2> is dead. {8}": "<1>Туманний цвинтар</1>, якщо <2>Королева</2> мертва. {8}",
+ "Holy Nation Slave Escapees (1 ~ 5 HN Slave Escapees) {3}": "Раби-втікачі Священної Нації (1–5 рабів-утікачів СН) {3}",
+ "Fog Hive Lost Man (1 ~ 5 <1>Fogmen</1>": "Загублена людина туманного вулика (1–5 <1>туманників</1>",
+ "Cannibal Scrawny (10 ~ 35 <1>Scrawny Cannibals</1>": "Худі канібали (10–35 <1>худих канібалів</1>",
+ "Goat Herder (1 <1>Goat Herder</1>, 4 ~ 14 <2>Goats</2> aged 100, 0 ~ 2 <3>Goats</3> aged 10) {4}": "Козопас (1 <1>козопас</1>, 4–14 <2>кіз</2> віком 100, 0–2 <3>кози</3> віком 10) {4}",
+ "Traveller {0.5}": "Мандрівник {0,5}",
+ "<1>These squads can potentially spawn in this zone if certain <2>World States</2> have been reached.</1> This list is in order of likelihood.": "<1>Ці загони можуть з'являтися в цій зоні, якщо досягнуто певних <2>станів світу</2>.</1> Список у порядку ймовірності.",
+ "<1>The Holy Nation</1> - <2>Phoenix</2>, <3>Seta</3>, <4>Valtena</4> all dead.": "<1>Священна Нація</1> — <2>Фенікс</2>, <3>Сета</3>, <4>Валтена</4> усі мертві.",
+ "Dreg has the lowest Lost Prince spawns relative to all other zones when <1>The Queen</1> is killed.": "Коли <1>Королеву</1> вбито, у Дрезі найменше появ загубленого принца серед усіх зон.",
+ "It is hinted that <1>Berserkers</1> may have been travelling through this zone and <2>Vain</2> until they reach <3>Berserker Country</3> and the adjacent <4>Cannibal Plains</4>": "Є натяки, що <1>берсерки</1> могли мандрувати цією зоною й <2>Вейном</2>, поки не дісталися <3>Краю Берсерків</3> і сусідніх <4>Рівнин канібалів</4>",
+ "Likewise, it is highly likely that the miniscule Cannibals presence in this region are coming from the <1>Purple Sands</1> and <2>Berserker Country</2>": "Так само дуже ймовірно, що нечисленні канібали в цьому регіоні приходять із <1>Пурпурових пісків</1> і <2>Краю Берсерків</2>",
+ "Hive Diaspora Bandits (1 <1>Hive Bandit Leader</1>, 4 ~ 8 <2>Hive Bandits</2>": "Бандити діаспори вулика (1 <1>ватажок бандитів-вуликівців</1>, 4–8 <2>бандитів-вуликівців</2>",
+ "Hive Diaspora Lost Prince {1 ~ 3 <1>Lost Prince</1>": "Загублений принц діаспори вулика {1–3 <1>загублені принци</1>"
+}
