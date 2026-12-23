@@ -1,0 +1,4 @@
+{
+ "<1>Armour Plating</1> is the primary component in producing <2>armour</2>. This item is specifically stored in <3>Storage: Armour Plate</3> and only used in crafting armour in the <4>Heavy Armour Smithy</4>. Armour Plating can be produced using a worker’s armour smithing skill at the <5>Plate Beating Station</5>": "<1>Латне покриття</1> — головний компонент для виготовлення <2>броні</2>. Цей предмет зберігають саме в <3>«Сховищі: латні пластини»</3> і використовують лише для виготовлення броні в <4>кузні важкої броні</4>. Латне покриття виготовляють на <5>станку для кування пластин</5> за допомогою навички ковальства броні робітника",
+ "This item can be looted from these locations: <1>Ancient Labs</1>, <2>Burn’s Tower</2>, <3>Lost Armouries</3>, <4>Post-Ancient Workshops</4>": "Цей предмет можна знайти в таких локаціях: <1>стародавні лабораторії</1>, <2>Вежа Опіка</2>, <3>загублені збройні</3>, <4>постстародавні майстерні</4>"
+}

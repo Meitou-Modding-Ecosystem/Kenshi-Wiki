@@ -1,0 +1,17 @@
+{
+ "Cannibal Race": "Раса канібалів",
+ "Hive Race": "Раса вулика",
+ "Human Race": "Раса людей",
+ "Shek Race": "Раса шеків",
+ "<1>Severed Limbs</1> are items which are created when a character loses a limb. Characters must be of a <2>Human</2>, <3>Shek</3>, <4>Hive</4>, or <5>Cannibal</5>/<6>Cannibal Skav</6> race in order for a limb item to be dropped for the corresponding limb. Severed limbs may be grabbed by <7>Bonedogs</7> or <8>Boneyard Wolves</8> who will eventually eat them. <9>Animals</9> never lose limbs.": "<1>Відрубані кінцівки</1> — предмети, що з'являються, коли персонаж втрачає кінцівку. Щоб випав предмет відповідної кінцівки, персонаж має бути з раси <2>людей</2>, <3>шеків</3>, <4>вулика</4> чи <5>канібалів</5>/<6>канібалів-скавів</6>. Відрубані кінцівки можуть хапати <7>кістепси</7> чи <8>вовки цвинтаря</8>, які зрештою їх з'їдають. <9>Тварини</9> ніколи не втрачають кінцівок.",
+ "Characters with lost limbs can replace said limbs with <1>Robot Limbs</1>": "Персонажі, що втратили кінцівки, можуть замінити їх <1>роботизованими кінцівками</1>",
+ "<1>Loading screen tip:</1> Amputated limbs are a favorite treat for Bonedogs. Younger dogs get overexcited and will run off with their prize.": "<1>Порада з екрана завантаження:</1> Ампутовані кінцівки — улюблені ласощі кістепсів. Молоді пси надто збуджуються й тікають зі здобиччю.",
+ "These are the limb items which are severed from <1>Cannibal (Race)</1> characters.": "Це кінцівки, які відрубують у персонажів-<1>канібалів (раса)</1>.",
+ "These are the limb items which are severed from <1>Cannibal Skav</1> characters.": "Це кінцівки, які відрубують у персонажів-<1>канібалів-скавів</1>.",
+ "These are the limb items which are severed from characters which are <1>Hive Prince</1>, <2>Hive Soldier Drone</2>, and <3>Hive Worker Drone</3>": "Це кінцівки, які відрубують у персонажів, що є <1>принцами вулика</1>, <2>трутнями-солдатами вулика</2> і <3>трутнями-робітниками вулика</3>",
+ "These are the limb items which are severed from characters which are <1>Southern Hive Prince</1>, <2>Southern Hive Soldier Drone</2>, and <3>Southern Hive Worker Drone</3>": "Це кінцівки, які відрубують у персонажів, що є <1>принцами південного вулика</1>, <2>трутнями-солдатами південного вулика</2> і <3>трутнями-робітниками південного вулика</3>",
+ "These are the limb items which are severed from characters which are <1>Deadhive Prince</1>, <2>Deadhive Soldier</2>, and <3>Deadhive Worker</3>": "Це кінцівки, які відрубують у персонажів, що є <1>принцами мертвого вулика</1>, <2>солдатами мертвого вулика</2> і <3>робітниками мертвого вулика</3>",
+ "These are the limb items which are severed from characters which are <1>Greenlander</1> and <2>Scorchlander</2>": "Це кінцівки, які відрубують у персонажів, що є <1>зеленоземцями</1> і <2>мешканцями Випалених земель</2>",
+ "These are the limb items which are severed from <1>Shek</1> characters.": "Це кінцівки, які відрубують у персонажів-<1>шеків</1>.",
+ "Severed limbs retain the original shape, size, skin colour and muscle mass as it’s ex-owner. Except in the case where a Bonedog grabs it, where they scale in size with the dog.": "Відрубані кінцівки зберігають форму, розмір, колір шкіри й м'язову масу колишнього власника. Окрім випадку, коли кінцівку хапає кістепес: тоді вона масштабується разом із псом."
+}
