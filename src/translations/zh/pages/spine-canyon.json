@@ -1,0 +1,10 @@
+{
+ "This zone has the ‘great desert small’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "该区域使用“great desert small”季节。季节可能带来有害的<1>天气效果</1>，也可能只是视觉效果。",
+ "<1>Spine Canyon</1> is a long rocky plateau range that separates <2>Skimsands</2> and <3>The Great Desert</3>. The <4>Bloodraiders</4> and <5>Sand Ninjas</5> call this place home and can be found roaming this small region.": "<1>勇气峡谷</1>是一条长长的多岩石高原山脉，分隔着<2>飞掠沙漠</2>和<3>大沙漠</3>。<4>鲜血劫掠团</4>和<5>砂之忍者团</5>以这里为家，可以在这个小地区里看到他们游荡。",
+ "There are no <1>Major Towns</1> or Ancient Locations in Spine Canyon. This zone does not spawn <2>Nests</2>": "勇气峡谷没有<1>主要城镇</1>或古代地点。该区域不会刷新<2>巢穴</2>",
+ "These are temporary locations which can spawn randomly. They usually spawn with <1>Camp Beds</1> which are free to use. This zone has a max number nest of 4.": "这些是可能随机刷新的临时地点。它们通常会刷新可以免费使用的<1>露营床</1>。该区域的营地上限为4个。",
+ "Blood Bandits Nest {4} (3 ~ 11 <1>Bloodraiders</1>": "Blood Bandits Nest {4}（3 ~ 11名<1>鲜血劫掠团</1>",
+ "Sand Ninja Cell (3 ~ 5 <1>Sand Ninjas</1>": "Sand Ninja Cell（3 ~ 5名<1>砂之忍者团</1>",
+ "Sand Ninja Jounin (1 <1>Sand Ninja Jounin</1>": "Sand Ninja Jounin（1名<1>砂之忍者团的上忍</1>",
+ "Extreme sandstorms are almost unending in this region, making wind turbines extremely useful. However, these storms also give stat debuffs to any unprotected characters.": "该地区的极端沙暴几乎没有尽头，使得风力发电机极其有用。不过，这些风暴也会使任何没有防护的角色属性降低。"
+}

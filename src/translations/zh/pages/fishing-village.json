@@ -1,0 +1,14 @@
+{
+ "Deadcat Civilian": "Deadcat Civilian",
+ "Deadcat Fish Shop": "Deadcat Fish Shop",
+ "Outlands Fishing Village": "偏远之地打渔村庄",
+ "Northern Coast Fishing Village": "北部海岸打渔村庄",
+ "There are two locations called <1>Fishing Village</1> in Kenshi.": "Kenshi 中有两处名为<1>打渔村庄</1>的地点。",
+ "There is one Fishing Village North of <1>World’s End</1> in <2>Northern Coast</2> which is a quaint town with piers and shacks by the sea side. The town is owned by the <3>Deadcat</3> faction. Small herds of <4>goats</4> can usually be found nearby. Residents complain of nearby <5>Cannibals</5>. <6>Tech Hunters</6> and <7>Flotsam Ninjas</7> can often be found in the nearby area. The town contains a bar as well as a general item trader shop and a fish salesmen.": "其中一座打渔村庄位于<2>北部海岸</2>，在<1>世界尽头</1>以北，是一座海边的古雅小镇，有码头和棚屋。城镇归<3>死猫村</3>派系所有。附近通常可以看到小群的<4>Goats</4>。居民们抱怨附近的<5>食人族</5>。在附近区域经常可以看到<6>科技猎人</6>和<7>浪忍团</7>。城镇里有一间酒吧、一家杂货商店和一名鱼贩。",
+ "The other Fishing Village is walled village in <1>The Outlands</1> East of <2>Black Scratch</2>. It is also owned by the <3>Deadcat</3> faction. This town is threatened by <4>Grass Pirates</4> and <5>Reavers</5>. The only service this town contains is a <6>bar</6> and two fish shops.": "另一座打渔村庄是位于<1>偏远之地</1>的有围墙的村庄，在<2>黑色抓痕</2>以东。它也归<3>死猫村</3>派系所有。这座城镇受到<4>草之海盗</4>和<5>掠夺者</5>的威胁。城镇中仅有的服务设施是一间<6>酒吧</6>和两家鱼店。",
+ "<1>Green Finger</1>, <2>Hobbs</2>, <3>Horse</3> and <4>Soman</4> could be recruited in a fishing village.": "<1>绿指</1>、<2>霍布斯</2>、<3>马</3>和<4>梭曼</4>可能在打渔村庄中被招募。",
+ "Both towns will be <1>taken over</1> by the <2>Slave Traders</2> if <3>Tinfist</3> is killed (<4>Fishing Village, Slave Traders</4>": "如果<3>锡拳</3>被杀，两座城镇都会被<2>奴隶商人</2><1>占领</1>（<4>打渔村庄，奴隶商人</4>",
+ "There appears to be an override bug with the The Outlands Fishing Village, as technically it is supposed to belong to the <1>United Cities</1> faction according to its FCS data. The mod, <2><3>Fixed Fishing Village</3></2>, resolves this issue.": "偏远之地打渔村庄的城镇变化似乎有漏洞，因为根据其 FCS 数据，它按理应属于<1>联合城</1>派系。模组 <2><3>Fixed Fishing Village</3></2> 解决了这个问题。",
+ "Subsections of Outlands Fishing Village": "“偏远之地打渔村庄”的子章节",
+ "Northern Coast Fishing Village facts": "北部海岸打渔村庄的事实"
+}

@@ -1,0 +1,18 @@
+{
+ "The <1>South Wetlands</1> is a swampy area easily recognized by the large lake in the middle. The most notable aspect of this zone is the <2>slave market</2> located on the eastern side.": "<1>南方湿地</1>是一片沼泽区域，因中央的大湖而很容易辨认。该区域最值得注意的是位于东侧的<2>奴隶市场</2>。",
+ "This area is also where the HQ of <1>Swamp Ninjas</1> can be found as well as their patrols, often times in skirmish with their rival <2>Red Sabres</2>": "该区域也是<1>沼泽忍者</1>总部的所在地，还能看到他们的巡逻队，常常与他们的对手<2>赤色剑客团</2>发生小规模冲突。",
+ "There are no <1>Major Towns</1> in the South Wetlands. This zone does not spawn Camps.": "南方湿地没有<1>主要城镇</1>。该区域不会刷新营地。",
+ "These are squads which spawn without being tied to a location, camp, or nest. This list is in order of likelihood. (<1>1.2x</1> multiplier}": "这些小队的刷新不与地点、营地或巢穴绑定。列表按可能性排序。（倍率 <1>1.2x</1>）",
+ "Swamp Turtle Squad (1 ~ 3 <1>Swamp Turtles</1> aged 70) {2}": "Swamp Turtle Squad（1 ~ 3只年龄 70 的<1>沼泽乌龟</1>）{2}",
+ "Swamp Turtle Herd (5 ~ 12 <1>Swamp Turtles</1> aged 80, 0 ~ 3 <2>Swamp Turtles</2> aged 35) {2}": "Swamp Turtle Herd（5 ~ 12只年龄 80 的<1>沼泽乌龟</1>，0 ~ 3只年龄 35 的<2>沼泽乌龟</2>）{2}",
+ "Swamp Ninja Genins (1 <1>Swamp Ninja Chunin</1>, 5 ~ 10 <2>Swamp Ninja Genins</2>) {2} (<3>Shade</3> alive)": "Swamp Ninja Genins（1名<1>沼泽地中忍</1>，5 ~ 10名<2>沼泽地下忍</2>）{2}（<3>影人</3>存活）",
+ "Water Clan Squad {2} (7 ~ 11 <1>Red Sabres</1>) (<2>Red Sabre Boss</2> alive)": "Water Clan Squad {2}（7 ~ 11名<1>赤色剑客团</1>）（<2>赤色剑客团老大</2>存活）",
+ "Water Clan Weakened {1} (2 ~ 6 <1>Red Sabres</1>) (<2>Red Sabre Boss</2> dead)": "Water Clan Weakened {1}（2 ~ 6名<1>赤色剑客团</1>）（<2>赤色剑客团老大</2>死亡）",
+ "Spider Squad Mini Swamp (1 ~ 10 <1>Blood Spiders</1> aged 90) {1}": "Spider Squad Mini Swamp（1 ~ 10只年龄 90 的<1>血之蜘蛛</1>）{1}",
+ "This zone has the ‘wetlands south’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "该区域使用“wetlands south”季节。季节可能带来有害的<1>天气效果</1>，也可能只是视觉效果。",
+ "Great place to practice <1>swimming</1>": "练习<1>游泳</1>的好地方",
+ "It’s advised that you practice swimming in the river going from the Wetlands to <1>Clownsteady</1> instead of inside the wetlands, as Blood Spiders are known to traverse the area.": "建议你在从湿地流向<1>科隆斯城</1>的河里练习游泳，而不是在湿地内部，因为众所周知血之蜘蛛会在该区域穿行。",
+ "Swamp Turtles can be found traveling in larger groups here than in The Swamp.": "与沼泽地相比，在这里可以看到更大群的沼泽乌龟。",
+ "Be careful setting up an outpost here unless you can handle herds of swamp raptors going after crops.": "在这里建立前哨站要小心，除非你能应付成群来吃作物的沼泽速龙。",
+ "Practical place to build a water fortress. Have some land for production/else, and a building shell with crossbows/guys indoors for a big fight.": "建造水上堡垒的实用地点。留一些土地用于生产/其他用途，再加一个配有弩炮/室内人手的建筑外壳，用于打大战。"
+}

@@ -1,0 +1,12 @@
+{
+ "This article is about the Dead Workshop. For the Deadland Workshop in Deadlands, see <1>Deadland Workshop</1>": "本文介绍荒废的车间。关于死亡之地的死亡之地车间，见<1>死亡之地车间</1>",
+ "Old ruins. You gotta look at a map, go way out into the furthest reaches of the ass end of nowhere, the more dangerous the better, and then look around for old ruins and stuff.": "古老的废墟。你得看看地图，走到最偏远的鸟不拉屎的地方，越危险越好，然后四处寻找古老的废墟之类的东西。",
+ "<1>Dead Workshop</1> is an <2>Ancient Location</2> in The Pits East. This workshop is a large, hangar-like structure.": "<1>荒废的车间</1>是东极恶之地的一处<2>古代地点</2>。这座车间是一座大型的机库状建筑。",
+ "This location is one of the few reliable places to obtain <1>Engineering Research</1>. Similar locations are the <2>Deadland Workshops</2>, <3>Post-Ancient Workshop</3>, and <4>Workshop Complex</4>. All of them can be marked by reading the <5>Engineers <6>Map</6></5>": "该地点是少数能可靠获得<1>工程研究</1>的地方之一。类似的地点有<2>死亡之地车间</2>、<3>后古代车间</3>和<4>车间综合体</4>。阅读<5>工程师<6>地图</6></5>可以标记所有这些地点",
+ "There is a deep square pool in front of the workshop. It is big enough to be visible on the map but is partially covered by the workshop’s icon.": "车间前方有一个很深的方形水池。它大到在地图上可见，但被车间的图标遮住了一部分。",
+ "This location can spawn 0 to 10 units named <1>Soldierbot</1>": "该地点可能刷新0到10个名为<1>骨人战士</1>的单位",
+ "Although their name is Soldierbot they are actually <1>Screamer MKI</1>s.": "虽然他们的名字是骨人战士，但实际上是<1>尖叫者Mk1</1>。",
+ "This location has a gear artifacts value of c.25,000 and an item artifacts value of c.10,000, meaning it will spawn additional items through the <1>Artifacts</1> system.": "该地点的装备文物值为 25,000 开币，物品文物值为 10,000 开币，这意味着它会通过<1>文物</1>系统刷新额外物品。",
+ "Empty Workshop": "空车间",
+ "Workshop with 0 to 10 Soldierbots": "有0到10名骨人战士的车间"
+}

@@ -1,0 +1,5 @@
+{
+ "The <1>Tower of Goats</1> is a tower in <2>Sinkuun</2> which is full of <3>Goats</3>. It can be discovered by reading a <4>Tech Hunters <5>Map</5></4>. The goats are aggressive by default.": "<1>山羊之塔</1>是<2>辛昆半岛</2>的一座塔，里面满是<3>Goats</3>。可以通过阅读<4>科技猎人<5>地图</5></4>发现它。这些山羊默认具有攻击性。",
+ "One of the two <1>Half-Eaten Ancient Science Books</1> can be found in this location, as well as an additional intact <2>Ancient Science Book</2>": "两本<1>被啃了一半的古代科学书</1>中的一本可以在该地点找到，此外还有一本完整的<2>古代科学书</2>",
+ "By default, entering the tower normally will trigger the goats and the NPC inside to become hostile immediately. However, it is possible to interact with him peacefully by crawling inside instead of walking. Approaching them by crawling prevents the hostile AI from triggering, allowing the player to safely initiate dialogue with the trader and purchase domestic goats.": "默认情况下，正常走进塔里会立即触发山羊和里面的 NPC 变为敌对。不过，如果匍匐进入而不是走进去，就可以与他和平互动。匍匐接近他们可以防止触发敌对 AI，让玩家能安全地与这名商人开始对话并购买家养山羊。"
+}

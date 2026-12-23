@@ -1,0 +1,16 @@
+{
+ "Tips and Tricks": "提示与技巧",
+ "<1>Fort Simion</1> is a location in <2>Sinkuun</2> controlled by the faction <3>Rebel Farmers</3>. Rebel Farmers leader, <4>Boss Simion</4>, can be found in the Faction HQ.": "<1>西蒙堡</1>是位于<2>辛昆半岛</2>的一处地点，由<3>农民反抗团</3>派系控制。农民反抗团首领<4>西蒙大人</4>可以在派系总部找到。",
+ "This town defaults to “Red” icon even if the player isn’t hostile towards the Rebel Farmers.": "即使玩家没有与农民反抗团敌对，这座城镇的图标也默认为“红色”。",
+ "Some of the roaming squads here may attack the player if they come too close and the player isn’t allied to them. The town guards will not attack unprovoked, but they will join the fight if they are in the vicinity of the roaming squads.": "如果玩家靠得太近且没有与他们结盟，这里的一些游荡小队可能会攻击玩家。城镇守卫不会无故攻击，但如果他们在游荡小队附近，就会加入战斗。",
+ "This settlement is defended by 3 <1>Outlaw Farmers</1> acting as gate guards, alongside a number of garrisons inside the town.": "这处定居点由3名充当城门守卫的<1>农民逃犯</1>以及城内的多支驻军保卫。",
+ "<1>Swamp Dome</1> (Faction HQ) (1 <2>Boss Simion</2>, 8 <3>Outlaw Swordsman Captains</3>, 4 ~ 6 <4>Outlaw Heavies</4>, 0 ~ 2 <5>Outlaw Swordsmen</5>": "<1>沼泽穹顶</1>（派系总部）（1名<2>西蒙大人</2>，8名<3>剑客长官逃犯</3>，4 ~ 6名<4>打手逃犯</4>，0 ~ 2名<5>剑客逃犯</5>",
+ "Swamp Dome (Barracks) (5 ~ 6 <1>Outlaw Heavies</1>, 4 ~ 6 <2>Outlaw Swordsman</2>": "沼泽穹顶（兵营）（5 ~ 6名<1>打手逃犯</1>，4 ~ 6名<2>剑客逃犯</2>",
+ "Swamp Shack x3 (Hideout) (4 ~ 7 <1>Outlaw Farmers</1>": "沼泽棚屋 x3（藏身处）（4 ~ 7名<1>农民逃犯</1>",
+ "<1>Fort Simion</1> can be <2>affected</2> by two <3>World States</3>": "<1>西蒙堡</1>会<2>受到</2>两种<3>世界状态</3>的影响",
+ "When raiding, doing so at night is often better, as many rebels are inside the barracks sleeping and will not be aggroed outside of the buildings (except for the swamp huts).": "袭击时，选在夜间往往更好，因为许多反抗者在兵营里睡觉，建筑外的动静不会引起他们的仇恨（沼泽小屋除外）。",
+ "Make sure that you have a decent number of men and weaponry before attacking, as what the rebels lack in skill and gear they make up with numbers.": "攻击前请确保有足够的人手和武器，因为反抗者虽然在技能和装备上欠缺，却以数量弥补。",
+ "Bring enough first aids kits for both your men, and any prisoners you chose to capture, as <1>Boss Simion</1> has a c.20,000 bounty, and each of his captains are worth around c.3,000 3k.": "为你的人手以及你选择抓获的囚犯带上足够的急救包，因为<1>西蒙大人</1>有 20,000 开币的悬赏，他的每名长官也值约 3,000 开币。",
+ "You are able to steal from the Barracks (Not the Faction HQ) without getting in trouble. You can constantly steal from the containers by putting stuff inside and taking it out (Stacking items work best along with shift-clicking to try to steal the entire stack back) and putting it back in. Rinse and repeat.": "你可以从兵营（不是派系总部）偷东西而不会惹上麻烦。你可以不断从容器中偷窃：把东西放进去，再拿出来（可堆叠的物品效果最好，配合按住 Shift 点击来尝试把整堆都偷回来），然后再放回去。如此反复即可。",
+ "There used to be a town called <1>Fort Simion</1> in the <2>Alpha</2> version of the game. It was on par with the other major towns and it used to be controlled by the <3>Holy Empire</3>": "在游戏的<2>内测</2>版本中曾有一座名为<1>西蒙堡</1>的城镇。它与其他主要城镇规模相当，曾由<3>神圣帝国</3>控制"
+}

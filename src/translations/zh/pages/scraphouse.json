@@ -1,0 +1,20 @@
+{
+ "56154-rebirth.mod The <1>Scraphouse</1> is a weapons/merchant shop located in an ancient factory, just to the east of <2>Black Desert City</2> in the <3>Deadlands</3>, be aware of the <4>Acid Rain</4> surrounding the place. It can be marked on a player’s map by reading the <5><6>Old Treasure Map</6></5>, indicating that the bulk of the shop’s stock may have come from an ancient stash of valuable items.": "56154-rebirth.mod <1>废品屋</1>是一家位于古代工厂内的武器/杂货商店，就在<3>死亡之地</3>的<2>黑色沙漠城</2>东侧，请注意周围的<4>酸雨</4>。阅读<5><6>旧宝藏之屋</6></5>可以在玩家的地图上标出它，这表明该店的大部分存货可能来自一处古代贵重物品的藏匿点。",
+ "The shopkeeper at this location is <1>Quin</1>, who often talks with their partner <2>Dack</2>": "该地点的店主是<1>奎因</1>，经常与搭档<2>达克</2>交谈",
+ "The shop is guarded by 8 <1>Soldierbot Guards</1> and 5 (0.9x to 1.0x age) <2>Security Spider II</2>": "商店由8名<1>骨人战士警卫</1>和5只（年龄0.9x到1.0x）<2>2级安全蜘蛛</2>守卫",
+ "The Merchant offers a variety of mid to endgame goods which include": "该商人提供各种中后期物品，包括",
+ "(Guaranteed one time spawns through <1>Artifact</1> system or as “special items”)": "（通过<1>文物</1>系统或作为“特殊物品”必定刷新一次）",
+ "3x <1>AI Cores</1> (c.25,000 each)": "3x <1>人工智能核心</1>（每个 25,000 开币）",
+ "3x <1>Engineering Research</1> (c.8,000 each)": "3x <1>工程研究</1>（每个 8,000 开币）",
+ "13x <1>Ancient Science Books</1> (c.5,000 each)": "13x <1>古代科学书</1>（每个 5,000 开币）",
+ "<1>Ashlander Storm Goggles</1> (c.120)": "<1>灰烬之地风暴护目镜</1>（120 开币）",
+ "Skeleton Smiths [Model # Mk I] <1>Short-Cleaver</1>": "骨人铁匠 [Model # Mk I] <1>环首直刃刀</1>",
+ "Catun Scrapmaster [Model # Catun No.3] <1>Flesh Cleaver</1>": "开顿废品大师 [Model # 开顿3型] <1>血肉砍刀</1>",
+ "Edgewalkers [Model # Edge Type 1] <1>Falling Sun</1>": "刃行者 [Model # 刃1型] <1>落日</1>",
+ "Specialist <1>Armoured Rag Skirt</1>": "专家<1>装甲裙</1>",
+ "Specialist <1>Stealth Leg (Right)</1>": "专家<1>潜行之腿（右）</1>",
+ "Although it’s possible to <1>steal</1> those things from the merchant, Dack and many of the guards patrol around the crates make it very difficult to get away with a meaningful haul. A very high level character on thievery and lock-picking is recommended. Many of the general storage containers (including barrels, which are never locked) can be reached from specific corners. These will only work if they are either completely safe (e.g. from the outside of the walls, specific corners) or mostly safe with a high enough stealth level. You can also use complete darkness (some other corners where the guards’ view is obstructed) to your advantage. Note that the security spiders can spot stealthy characters very quickly, In certain spots the guards’ strict patrol patterns can make it difficult for them to sustain eye contact with a suspected thief long enough to trigger an alarm.": "虽然可以从商人那里<1>偷走</1>这些东西，但达克和许多守卫在箱子周围巡逻，使人很难带着可观的赃物脱身。建议使用偷窃和撬锁等级非常高的角色。许多普通储存容器（包括从不上锁的桶）可以从特定角落够到。只有当这些角落完全安全（例如从墙外、特定角落），或者在潜行等级足够高时基本安全，这种方法才有效。你还可以利用完全的黑暗（守卫视线受阻的其他一些角落）。请注意，安全蜘蛛能非常快地发现潜行的角色。在某些位置，守卫严格的巡逻路线使他们难以与可疑的小偷保持足够长时间的目光接触来触发警报。",
+ "Total item count: 160-240 (Assuming all items fit)": "物品总数：160-240（假设所有物品都放得下）",
+ "Crossbows and Weapons have a 100 relative chance to spawn items from their pool per item, rare blueprints have a 7 and “Hi tech junk” (Items listed) have a 30 chance.": "十字弩和武器从各自的物品池中刷新物品的相对几率为每件100，稀有蓝图为7，“Hi tech junk”（所列物品）为30。",
+ "If a weapon spawns it has a 5 (relative) chance to be Catun Scrapmaster quality, a 30 to be Edgewalkers and 100 to be Skeleton Smiths.": "如果刷新了武器，它为开顿废品大师品质的（相对）几率为5，刃行者为30，骨人铁匠为100。"
+}
