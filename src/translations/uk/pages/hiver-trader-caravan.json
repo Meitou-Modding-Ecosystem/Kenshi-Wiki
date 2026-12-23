@@ -1,0 +1,16 @@
+{
+ "<1>Hive Trader Caravan</1> is a group of <2>Western Hive</2> exploring the world for trade. Talking to the <3>Boss</3> will allow you to purchase materials, food, and economy limbs.": "<1>Торговий караван вулика</1> — група <2>Західного вулика</2>, що мандрує світом заради торгівлі. Поговоривши з <3>Босом</3>, можна купити матеріали, їжу й економні кінцівки.",
+ "Typically, the ranking of quantity of commodities from these 3 vendors from many to little would be:": "Зазвичай кількість товарів у цих 3 продавців від найбільшої до найменшої така:",
+ "Food, First Aid & Repair Kits: Survival Items > Mats > Crops": "Їжа, аптечки й ремкомплекти: товари для виживання > матеріали > врожай",
+ "Building Materials: Mats > Survival Items > Crops": "Будівельні матеріали: матеріали > товари для виживання > врожай",
+ "Farming Materials: Crops": "Фермерські матеріали: врожай",
+ "Robotic Limbs: Survival Items > Mats": "Роботизовані кінцівки: товари для виживання > матеріали",
+ "A <1>Hive Caravan Boss</1> has three vendors list.": "<1>Бос каравану вулика</1> має три списки товарів.",
+ "Hive Trader Caravan": "Торговий караван вулика",
+ "Hiver Trader Caravan (survival items): a lot of food item, aid kit, repair kit and some <1>economy robot limbs</1>, <2>Building Materials</2> and <3>Iron Plates</3>": "Торговий караван вуликівців (товари для виживання): багато їжі, аптечок, ремкомплектів і трохи <1>економних кінцівок роботів</1>, <2>будівельних матеріалів</2> і <3>залізних пластин</3>",
+ "Hiver Trader Caravan (mats): a lot of building materials and iron plates, some food item, aid kit and repair kit and few economy robot limbs.": "Торговий караван вуликівців (матеріали): багато будівельних матеріалів і залізних пластин, трохи їжі, аптечок і ремкомплектів і кілька економних кінцівок роботів.",
+ "Hiver Trader Caravan (crops): a lot of <1>Wheatstraw</1> and <2>Cactus</2>, some <3>Hemp</3> and few <4>Cotton</4>. Few food items, a basic first aid kit a fuel barrel, few “authentic” repair kits, a couple of electrical components, a couple of research books, some building materials and iron plates.": "Торговий караван вуликівців (врожай): багато <1>пшеничної соломи</1> і <2>кактусів</2>, трохи <3>конопель</3> і небагато <4>бавовни</4>. Небагато їжі, базова аптечка, бочка пального, кілька «справжніх» ремкомплектів, кілька електричних компонентів, кілька книг досліджень, трохи будівельних матеріалів і залізних пластин.",
+ "Hiver Trader Caravan (survival items) patrols can spawn at <1>Flats Lagoon</1>, <2>Heng</2>, <3>The Great Desert</3> and <4>Vain</4>": "Патрулі торгового каравану вуликівців (товари для виживання) можуть з'являтися в <1>Лагуні рівнин</1>, <2>Хенгу</2>, <3>Великій пустелі</3> і <4>Вейні</4>",
+ "Hiver Trader Caravan (crops) & Hiver Trader Caravan (mats) patrols can spawn at <1>Flats Lagoon</1> and <2>Stenn Desert</2>": "Патрулі торгового каравану вуликівців (врожай) і торгового каравану вуликівців (матеріали) можуть з'являтися в <1>Лагуні рівнин</1> і <2>Пустелі Стенн</2>",
+ "Hive Trader Caravan facts": "Факти про торговий караван вулика"
+}

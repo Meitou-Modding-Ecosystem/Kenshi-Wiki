@@ -1,0 +1,18 @@
+{
+ "Historical wiki document: these Scribunto, Lua-module and template instructions describe the former MediaWiki/Fandom environment. The current Kenshi Wiki uses Git-backed articles and a static Astro build.": "Історичний документ вікі: ці інструкції щодо Scribunto, модулів Lua і шаблонів описують колишнє середовище MediaWiki/Fandom. Нинішня Kenshi Wiki використовує статті в Git і статичну збірку Astro.",
+ "<1>Lua</1> is a programming language that is integrated into the <2>Kenshi</2> Wiki with <3>Scribunto</3>. Lua source code is run from Modules in their own namespace, and invoked with <4/>; this should done with a wrapper template. For example, if we have a module named “foo”, then we should have a template called “Template:Foo” consisting of <5/> to call the module, and use <6/> to use the module on pages.": "<1>Lua</1> — мова програмування, вбудована у вікі <2>Kenshi</2> через <3>Scribunto</3>. Вихідний код Lua виконується з модулів у власному просторі назв і викликається через <4/>; робити це слід через шаблон-обгортку. Наприклад, якщо є модуль «foo», має бути шаблон «Template:Foo», що складається з <5/> для виклику модуля, а на сторінках слід використовувати <6/>.",
+ "For certain complex templates, Lua runs many times more efficiently than standard wikitext. It can also perform operations not available otherwise in wikitext. Unlike JavaScript, it is available to all readers, and does not need to be enabled. It is also run during parsing, rather than after.": "Для деяких складних шаблонів Lua працює в рази ефективніше за звичайний вікітекст. Він також уміє робити операції, недоступні у вікітексті. На відміну від JavaScript, він доступний усім читачам і не потребує ввімкнення. Він також виконується під час розбору, а не після.",
+ "All templates that directly invoke modules should be marked with the {{Invokes}} template.": "Усі шаблони, що напряму викликають модулі, слід позначати шаблоном {{Invokes}}.",
+ "<1>Wikipedia:Lua (programming language)</1> and <2>Wikipedia:Project:Lua</2>, for a more in-depth breakdown of the coding Language": "<1>Wikipedia:Lua (programming language)</1> і <2>Wikipedia:Project:Lua</2> — для глибшого розбору мови програмування",
+ "<1>mw:Extension:Scribunto/Lua reference manual</1>, for the documentation of Lua as used by the Scribunto extension": "<1>mw:Extension:Scribunto/Lua reference manual</1> — документація Lua в тому вигляді, як її використовує розширення Scribunto",
+ "Special:PrefixIndex/Module:, for a list of all current modules": "Special:PrefixIndex/Module: — список усіх нинішніх модулів",
+ "<1>RuneScape:Lua/Modules</1>, for a list of all modules, excluding Exchange and miscellaneous data pages": "<1>RuneScape:Lua/Modules</1> — список усіх модулів, крім сторінок Exchange і різних даних",
+ "<1>RuneScape:Lua/Helper modules</1>, for a table of modules designed to facilitate writing other modules": "<1>RuneScape:Lua/Helper modules</1> — таблиця модулів, що полегшують написання інших модулів",
+ "<1>Category:Lua-based templates</1>, for an index of templates that directly invoke Lua": "<1>Category:Lua-based templates</1> — покажчик шаблонів, що напряму викликають Lua",
+ "mw:Extension:Scribunto": "mw:Extension:Scribunto",
+ "wikipedia:Lua (programming language)": "wikipedia:Lua (programming language)",
+ "wikipedia:Project:Lua": "wikipedia:Project:Lua",
+ "mw:Extension:Scribunto/Lua reference manual": "mw:Extension:Scribunto/Lua reference manual",
+ "runescape:Lua/Modules": "runescape:Lua/Modules",
+ "runescape:Lua/Helper modules": "runescape:Lua/Helper modules"
+}
