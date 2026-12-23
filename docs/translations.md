@@ -35,4 +35,5 @@ node scripts/translations/work.mjs status ru
 
 ## File limit
 
-Cloudflare's free plan allows 20,000 files. Each translated page adds two: the page and its search entry.
+Cloudflare's free plan allows 20,000 files. Each translated page adds one. `scripts/search.mjs` bundles a language's search entries into
+at most 200 files; one file per page would not leave room for three complete languages.

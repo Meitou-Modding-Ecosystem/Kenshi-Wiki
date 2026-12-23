@@ -8,9 +8,9 @@ import {articleFiles} from './article-files.mjs';
 import {utilityStage} from '../src/lib/utility-routes.mjs';
 import {searchCandidates,randomPaths} from '../src/lib/search-policy.mjs';
 import {languages,translatedPaths,localPath} from '../src/lib/languages.mjs';
-// Indexes the pages' own text into one Pagefind index.
-async function indexPages(pages,language,outputPath){
- const records=[],{index,errors}=await pagefind.createIndex({forceLanguage:language,keepIndexUrl:true});assert.ok(!errors?.length,JSON.stringify(errors));
+// Indexes the pages' own text into one Pagefind index. maxFragments bundles the pages' search entries into that many files.
+async function indexPages(pages,language,outputPath,maxFragments){
+ const records=[],{index,errors}=await pagefind.createIndex({forceLanguage:language,keepIndexUrl:true,maxFragments});assert.ok(!errors?.length,JSON.stringify(errors));
  for(const {title,path,file}of pages){
   const $=load(fs.readFileSync(file,'utf8'));
   let content=$('article').first().clone();
@@ -26,6 +26,8 @@ async function indexPages(pages,language,outputPath){
  const written=await index.writeFiles({outputPath});assert.ok(!written.errors?.length,JSON.stringify(written.errors));
  return records;
 }
+// Keeps the translations within the hosting's file limit (docs/translations.md).
+const translatedFragments=200;
 if(utilityStage>=4){
  const atlas=buildCatalog(articleFiles()),candidates=searchCandidates(atlas);
  let records;
@@ -37,7 +39,7 @@ if(utilityStage>=4){
    const file='dist'+localPath(code,path)+'.html',title=load(fs.readFileSync(file,'utf8'))('article h1,.work-page>h1').first().text().replace(/\s+/g,' ').trim();
    return {title,path:localPath(code,path),file};
   });
-  await indexPages(pages,language,'dist/'+code+'/pagefind');console.log('Pagefind indexed '+pages.length+' pages in '+name+'.');
+  await indexPages(pages,language,'dist/'+code+'/pagefind',translatedFragments);console.log('Pagefind indexed '+pages.length+' pages in '+name+'.');
  }
  }finally{await pagefind.close();}
  assert.equal(records.length,atlas.searchTitles.length);
