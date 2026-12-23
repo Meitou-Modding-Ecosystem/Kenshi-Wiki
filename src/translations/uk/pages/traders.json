@@ -1,0 +1,14 @@
+{
+ "Types of Traders": "Типи торговців",
+ "Trading with an unconscious squad member": "Торгівля з непритомним членом загону",
+ "Madness! Everybody needs supplies, no-hive...": "Божевілля! Усім потрібні припаси, не-вулик...",
+ "<1>Hive Caravan Boss</1>, after being declined trade": "<1>Ватажок каравану вулика</1>, коли йому відмовили в торгівлі",
+ "Traders in Kenshi are NPCs who focus on the buying and selling of goods for profit. Traders can be found in <1>Major Towns</1> and most <2>Minor Outposts</2>": "Торговці в Kenshi — NPC, що купують і продають товари задля прибутку. Торговців можна знайти у <1>великих містах</1> і більшості <2>малих поселень</2>",
+ "For the Category page please <1>go here</1>": "Сторінка категорії — <1>тут</1>",
+ "General Item Trader": "Торговець загальними товарами",
+ "Farm Shops": "Фермерські крамниці",
+ "Travel Supplies Shop": "Крамниця подорожніх припасів",
+ "Trade Cultures dictate whether some items spawn in locations as well as whether an item or building is illegal or not. Trade Cultures are tied to <1>factions</1>, meaning that the same building spawned as a United Cities building can have slightly different items than if it was spawned as part of the Holy Nation.": "Торговельні культури визначають, чи з'являються певні предмети в локаціях, а також чи є предмет або будівля незаконними. Торговельні культури прив'язані до <1>фракцій</1>, тож та сама будівля, створена як будівля Об'єднаних Міст, може мати трохи інші предмети, ніж створена як частина Священної Нації.",
+ "An unconscious squad member can still trade while another member carries them. During a trade, click their portrait: their inventory takes the carrier’s place beside the trader’s, and items can be sold from it and bought back into it.": "Непритомний член загону все одно може торгувати, поки його несе інший. Під час торгівлі клацніть його портрет: його інвентар з'явиться поруч із торговцевим замість інвентарю того, хто несе, і з нього можна продавати й купувати в нього предмети.",
+ "A squad member carried the unconscious Beep into a bar and opened a trade with the barman; clicking Beep's portrait showed his inventory beside the barman's, and a Basic First Aid Kit sold from it for its listed sell value of 29 cats and was bought back into it for the same 29 (Kenshi 1.0.68). Saves: <1>kenshi-test-data</1>. Found while working on <2>MeitouClient pull request 627</2>. Retrieved November 13, 2026.": "Член загону заніс непритомного Біпа в бар і почав торгувати з барменом; клацання по портрету Біпа показало його інвентар поруч із барменовим, і базова аптечка продалася з нього за вказану ціну продажу 29 котів і була куплена назад за ті самі 29 (Kenshi 1.0.68). Збереження: <1>kenshi-test-data</1>. Знайдено під час роботи над <2>пул-реквестом MeitouClient 627</2>. Перевірено 13 листопада 2026 р."
+}

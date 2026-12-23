@@ -1,0 +1,8 @@
+{
+ "<1>Copper</1> is a material found across the land used to make anything electrical and much more. Presently it can only be mined from copper outcrops by using the <2>Labouring</2> skill. Large deposits are also found <3>underground</3>, but it is impossible to reach them.": "<1>Мідь</1> — матеріал, що трапляється по всьому краю й використовується для всього електричного та багато чого іншого. Наразі її можна добувати лише з мідних виходів навичкою <2>фізичної праці</2>. Великі поклади є й <3>під землею</3>, але дістатися до них неможливо.",
+ "<1>Arrow Making Bench</1> - to make <2>Spring Steel</2> (by combining it with <3>Raw Iron</3>": "<1>Стіл для виготовлення стріл</1> — для виготовлення <2>пружинної сталі</2> (у поєднанні з <3>сирим залізом</3>",
+ "<1>Construction</1> - used to construct <2>Small Generator</2>, <3>Skeleton Repair Bed</3>, <4>Wind Generator</4>": "<1>Будівництво</1> — для зведення <2>малого генератора</2>, <3>ремонтного ліжка для скелетів</3>, <4>вітрогенератора</4>",
+ "<1>Copper Alloy Bench</1> - to make <2>Copper Alloy Plates</2> (by combining it with <3>Iron Plates</3>": "<1>Стіл для мідного сплаву</1> — для виготовлення <2>пластин мідного сплаву</2> (у поєднанні з <3>залізними пластинами</3>",
+ "<1>Electrical Workbench</1> - to make <2>Electrical Components</2>": "<1>Електротехнічний верстат</1> — для виготовлення <2>електронних компонентів</2>",
+ "This item was previously named “Raw Copper” in the same way as <1>Raw Iron</1> is.": "Раніше цей предмет називався «Сира мідь», так само як <1>сире залізо</1>."
+}

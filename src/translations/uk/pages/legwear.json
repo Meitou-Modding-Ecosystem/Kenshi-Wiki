@@ -1,0 +1,17 @@
+{
+ "<1>Legwear</1> includes any piece of equipment of any armour class that is meant to be in the pants slot.": "<1>Штани</1> — будь-яке спорядження будь-якого класу броні для слоту штанів.",
+ "While these items also offer no armour protection, wearing them may help characters not look like slaves while escaping <1>slavery</1>. <2>Gi Pants</2> give their wearer a +2 <3>Martial Arts</3> bonus, while <4>Ninja Pants</4> grant a 1.10x bonus to <5>Stealth</5>. The rest offer no other bonuses. Most <6>Clothing</6> can be crafted at a <7>Clothing Bench</7>": "Хоч ці предмети не дають захисту, вони можуть допомогти персонажам не виглядати рабами, коли тікають із <1>рабства</1>. <2>Штани ґі</2> дають +2 до <3>бойових мистецтв</3>, а <4>штани ніндзя</4> — 1,10× до <5>скритності</5>. Решта бонусів не дає. Більшість <6>одягу</6> можна виготовити на <7>швейному верстаті</7>",
+ "These armours offer very little protection. They are commonly found being worn by citizens, slaves, or bandits.": "Ця броня дає дуже мало захисту. Її зазвичай носять городяни, раби чи бандити.",
+ "<1>Athletics </1>0.92x": "<1>Атлетика </1>0,92×",
+ "<1>Dodge </1>0.80x": "<1>Ухилення </1>0,80×",
+ "<1>Athletics </1>0.91x": "<1>Атлетика </1>0,91×",
+ "<1>Dodge </1>0.70x": "<1>Ухилення </1>0,70×",
+ "<1>Dodge </1>0.60x": "<1>Ухилення </1>0,60×",
+ "<1>Athletics </1>0.95x": "<1>Атлетика </1>0,95×",
+ "<1>Combat speed </1>0.91x": "<1>Швидкість бою </1>0,91×",
+ "<1>Athletics </1>0.85x": "<1>Атлетика </1>0,85×",
+ "<1>Combat speed </1>0.90x": "<1>Швидкість бою </1>0,90×",
+ "These armours offer a small amount of protection but make up for it by weighing little and having a number of bonuses to stats. They are commonly found being worn by adventurers, bandits, drifters, ninjas, and swampers.": "Ця броня дає трохи захисту, але надолужує малою вагою й низкою бонусів до характеристик. Її часто носять шукачі пригод, бандити, мандрівники, ніндзя й болотяни.",
+ "These armours have decent protection but have small penalties to some skills, although some may still provide bonuses. They are commonly worn by adventurers, guards, mercenaries, and richer bandits.": "Ця броня має пристойний захист, але дає невеликі штрафи до деяких навичок, хоча деяка все ж дає бонуси. Її часто носять шукачі пригод, вартові, найманці й заможніші бандити.",
+ "These armours provide the most protection, although they severely hamper some stats. Commonly worn by heavy guards, elite soldiers and elite bandits.": "Ця броня дає найбільший захист, хоча сильно заважає деяким характеристикам. Її часто носять важкоозброєні вартові, елітні солдати й елітні бандити."
+}

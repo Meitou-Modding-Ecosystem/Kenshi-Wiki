@@ -1,0 +1,4 @@
+{
+ "<1>Power</1> is the amount of electricity required to run and operate many buildings. It is necessary for most if not all automated production buildings as well as most research benches. Various <2>Technologies</2> can be researched to improve the production and <3>Storage</3> capacity of this resource.": "<1>Енергія</1> — кількість електрики, потрібна для роботи багатьох будівель. Вона потрібна більшості, якщо не всім, автоматизованим виробничим будівлям, а також більшості дослідницьких столів. Різні <2>технології</2> можна дослідити, щоб покращити виробництво й <3>зберігання</3> цього ресурсу.",
+ "<1>Power:</1> generating / required. <2>Battery charge:</2> current charge / maximum charge.": "<1>Енергія:</1> виробляється / потрібно. <2>Заряд батареї:</2> поточний заряд / максимальний заряд."
+}
