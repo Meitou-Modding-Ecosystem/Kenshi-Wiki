@@ -1,0 +1,13 @@
+{
+ "Ells isn't a thief! Ells just get's thirsty sometimes... But the bar guards beat Ells for drinking the rum. So Ells gotta go drink rum from the distillery when no one's looking... No-one else shares with Ells like you do.": "埃尔斯不是小偷！埃尔斯只是有时候会口渴……可是酒吧警卫因为埃尔斯喝了朗姆酒就打埃尔斯。所以埃尔斯只好趁没人看的时候去蒸馏室喝朗姆酒……没有别人像你这样愿意跟埃尔斯分享。",
+ "<1>Ells</1> is a <2>Unique Recruit</2>. He is a fat, alcoholic, simple-minded <3>Empire</3> citizen with a small <4>bounty</4> on his head for stealing alcohol from distilleries, which can expire like all small bounties. He wanders around town, begging for food. When recruited, he has 3 bottles of <5>cactus rum</5> in his inventory.": "<1>埃尔斯</1>是一名<2>特殊可招募角色</2>。他是个肥胖、嗜酒、头脑简单的<3>帝国</3>市民，因从蒸馏室偷酒而背着少量<4>悬赏</4>，和所有小额悬赏一样会过期。他在城里游荡，讨要食物。被招募时，他的物品栏中有 3 瓶<5>仙人掌朗姆酒</5>。",
+ "He can be found in <1>Sho-Battai</1>, no matter what <2>World States</2> are affecting it. He will join the player after they give him c.300. If you can’t find Ells, check by the <3>outhouses</3>": "无论<2>世界状态</2>如何影响<1>肖巴泰</1>，都可以在那里找到他。给他 300 开币后，他就会加入玩家。如果找不到埃尔斯，请到<3>厕所</3>旁边看看",
+ "He has a Dumb <1>Personality</1>. He doesn’t have any lines of unique dialogue in zone entries, but he does have a unique dialogue package with a large number of exclusive lines.": "他具有“愚笨”<1>性格</1>。他没有进入区域时的独特对话，但有一个包含大量专属台词的独特对话包。",
+ "Eyewitness description: 'Fat as a bughouse'": "目击者描述：“胖得像个精神病院”",
+ "Public nuisance wanted on account of multiple bar thefts.": "公害，因多起酒吧偷窃而被通缉。",
+ "He is incorrectly described as a Greenlander on his bounty description.": "他的悬赏说明中错误地把他描述为绿原之子。",
+ "He was also called both “Pickles” and “Squint” at some point in Kenshi’s development, which can be found in his dialogue package in the FCS. In rare instances, he will even incorrectly refer to himself as Squint in game.": "在 Kenshi 开发过程的某个时候，他还曾被称为“Pickles”和“Squint”，这可以在 FCS 中他的对话包里找到。在极少数情况下，他在游戏中甚至会错误地自称 Squint。",
+ "Due to the small amount of bounty that Ells is assigned with, it’s likely for the player to notice him AFTER the bounty has expired.": "由于埃尔斯被赋予的悬赏金额很少，玩家很可能在悬赏过期之后才注意到他。",
+ "If noticed by a law official he may be attacked. (Very rarely this can occur)": "如果被执法人员注意到，他可能会遭到攻击。（极少发生）",
+ "Due to how cheap he is, and the items he has in his possession, you actually turn a profit by recruiting Ells.": "由于他很便宜，加上他身上携带的物品，招募埃尔斯实际上还能赚钱。"
+}

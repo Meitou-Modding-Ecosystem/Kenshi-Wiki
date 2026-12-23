@@ -1,0 +1,19 @@
+{
+ "We are superior!": "我们更优越！",
+ "We are free from flesh pleasures!": "我们摆脱了肉体的享乐！",
+ "We are free from bodily filth!": "我们摆脱了身体的污秽！",
+ "We are free from the grasping mind!": "我们摆脱了贪婪的心！",
+ "We. Are. Skeletons.": "我们。是。骨人。",
+ "Elder's propaganda": "长者的宣传",
+ "<1>The Elder</1> is the leader of the <2>Skeleton Bandits</2> faction. Talking to him at <3>Iron HQ</3> allows you to join his faction regardless of race with the right dialogue choices.": "<1>长者</1>是<2>骨人土匪</2>派系的领袖。在<3>铁之总部</3>与他交谈，只要选择正确的对话选项，无论什么种族都可以加入他的派系。",
+ "He is also notable for his <1>Meitou</1>-grade <2>Ringed Sabre</2> as well as a valuable <3>AI Core</3>, however, removing this core causes him to die.": "他还以其<1>Meitou</1>级<2>九环刀</2>和一枚珍贵的<3>人工智能核心</3>而著称，不过取出这枚核心会导致他死亡。",
+ "The Elder": "长者",
+ "If <1>The Elder</1> is killed or imprisoned, it will cause the Iron HQ to be taken over by the <2>Southern Hive</2>. Furthermore, the patrols of Skeleton Bandits in the areas surrounding <3>The Crags</3> that once consisted of an <4>Upgraded Skeleton Bandit</4> and 10-15 <5>Skeleton Bandits</5> become broken, turning to a small squad of 1-5 <6>Broken Skeleton Bandits</6>": "如果<1>长者</1>被杀死或囚禁，铁之总部会被<2>南部蜂巢族</2>接管。此外，<3>环形山</3>周围地区的骨人族土匪帮巡逻队原本由一名<4>进阶骨人土匪</4>和 10-15 名<5>骨人土匪</5>组成，此后会变得残破，变成由 1-5 名<6>破损的骨人土匪</6>组成的小队",
+ "If <1>Savant</1> is alive and free while <2>The Elder</2> is killed/imprisoned, it will cause <3>Skin Bandits</3> patrols of 8-20 individuals to start patrolling in <4>The Pits</4> and <5>The Crags</5>": "如果<2>长者</2>被杀死/囚禁而<1>学者</1>活着且自由，由 8-20 人组成的<3>人皮土匪帮</3>巡逻队会开始在<4>极恶之地</4>和<5>环形山</5>巡逻",
+ "The smaller Skeleton Bandit presence in the area also causes patrols of Southern Hive consisting of a <1>Prince</1> and 8 <2>Droneguards</2> to start appearing in <3>Stobe’s Garden</3> and <4>The Crags</4>": "该地区骨人族土匪帮的减少还会使由一名<1>王子</1>和 8 名<2>工蜂警卫</2>组成的南部蜂巢族巡逻队开始出现在<3>斯托伯的花园</3>和<4>环形山</4>",
+ "Looting the <1>AI Core</1> from Elder’s inventory will immediately kill him.": "从长者的物品栏中搜走<1>人工智能核心</1>会立即杀死他。",
+ "Elder is the only NPC who has an AI Core as a death item that is counted as “stolen” when looted.": "长者是唯一一个以人工智能核心作为死亡物品的 NPC，搜走时会被算作“偷来的”。",
+ "You can place the AI Core into a Crossbow Locker to remove the “stolen” tag.": "可以把人工智能核心放进十字弩储物柜，以去除“偷来的”标签。",
+ "As Elder has his stealth category level set to 10, his Dexterity is only 10 as well. If he had no stealth stat set, his Dexterity would be 75.": "由于长者的潜行类别等级设为 10，他的灵巧性也只有 10。如果没有设定潜行属性，他的灵巧性会是 75。",
+ "The Elder facts": "长者的资料"
+}

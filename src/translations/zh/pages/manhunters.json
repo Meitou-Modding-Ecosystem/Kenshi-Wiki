@@ -1,0 +1,12 @@
+{
+ "This faction has no Unique Characters.": "该派系没有特殊角色。",
+ "This one kinda looks like an escaped slave, don't you think?": "这家伙看着有点像逃亡奴隶，你不觉得吗？",
+ "<1>Manhunter</1> considering to enslave passerbys": "<1>猎人帮成员</1>考虑奴役过路人时",
+ "<1>Manhunters</1> are a <2>Faction</2> of people who hunt people who escaped <3>Slavery</3> for a living, similar to the <4>Slave Hunters</4>, albeit stronger, better-equipped, more frequent, and more numerous.": "<1>猎人帮</1>是一个以追捕逃脱<3>奴隶制</3>的人为生的<2>派系</2>，与<4>奴隶猎人</4>类似，但更强、装备更好、更常见，人数也更多。",
+ "They can often be found in areas where lots of escaped slaves and bandits are around, usually capturing the likes of <1>Starving Vagrants</1> and <2>Rebel Farmers</2>. Although they will sometimes attack innocents (such as the player) and sell them to the slavers as “escaped slaves”.": "他们常出没于有大量逃亡奴隶和土匪的地区，通常抓捕<1>饥饿流浪者</1>和<2>农民反抗团</2>之类的人。不过他们有时也会袭击无辜者（例如玩家），并把其当作“逃亡奴隶”卖给奴隶贩子。",
+ "They will not target the player if the player is allied with either <1>United Cities</1> or <2>Traders Guild</2>, if there are any police nearby, if they are inside an NPC town, or if they are lesser in number than the player’s squad. Although if the character in question IS indeed an escaped slave, they will still try to recapture them, nonetheless.": "如果玩家与<1>联合城</1>或<2>商人行会</2>结盟、附近有警察、身处 NPC 城镇内，或者他们的人数少于玩家小队，他们就不会以玩家为目标。不过，如果该角色确实是逃亡奴隶，他们仍会试图重新抓捕。",
+ "Escaped slaves, ex-slaves, lone groups": "逃亡奴隶、前奴隶、落单的队伍",
+ "There are no special actions which have an impact on this faction.": "没有任何会影响该派系的特殊行动。",
+ "Players can decrease the likelihood of patrolling squads by <1>killing or imprisoning</1> these characters:": "玩家可以通过<1>杀死或囚禁</1>以下角色来降低巡逻小队出现的可能性：",
+ "Players can also remove the presence of Manhunters in The Hook (including <1>affecting</1> Manhunter Base) if both of these characters have been killed or imprisoned:": "如果以下两名角色都被杀死或囚禁，玩家还可以清除猎人帮在钩子海滨的存在（包括<1>影响</1>猎人帮基地）："
+}
