@@ -18,7 +18,7 @@ export function vocabulary(code){
 }
 // Translates one built page. missing lists what stayed English, with whether it is part of the page's own text.
 export function translatePage(html,path,language,words,has=()=>false){
-  const $=load(html),{code,tag}=language,page=read(pageFile(code,path)),find=translator({...words,page}),missing=[];
+  const $=load(html),{code,tag}=language,page=read(pageFile(code,path)),find=translator({...words,page,marks:language.marks}),missing=[];
   const own=node=>$(node).closest('main').length>0;
   const lookup=(key,node)=>{
     const translation=find(key);

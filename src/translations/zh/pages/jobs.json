@@ -1,0 +1,16 @@
+{
+ "Work: this includes all jobs where a character is using a machine or farm.": "劳作：包括角色使用机器或农田的所有工作。",
+ "Types of Jobs": "工作类型",
+ "Mechanics": "机制",
+ "<1>Jobs</1> are an ordered set of commands that are given by holding Shift and Right-clicking on a task. Characters with the Jobs button enabled will attempt to do the jobs starting from the top of the list. If one job cannot be completed, the character will move to the next one. If a higher-priority job becomes available again, they will usually abandon their current job to address it.": "<1>工作</1>是一组有顺序的命令，按住 Shift 并右键点击任务即可下达。启用了“工作”按钮的角色会从列表顶部开始尝试执行工作。如果某项工作无法完成，角色会转向下一项。如果优先级更高的工作再次可行，他们通常会放下当前的工作去处理。",
+ "These are the categories which jobs fall under:": "工作分为以下类别：",
+ "First Aid: this includes the Medic and Robotics jobs. They can be added through the medic button or when clicking to heal a character. These jobs remain active even when Jobs has been deselected for that character.": "急救：包括医生和机器人科学工作。可以通过医生按钮添加，或在点击治疗角色时添加。即使关闭了该角色的“工作”，这些工作仍然有效。",
+ "Auto-Haul: when characters have these jobs active, they will carry items to the related <1>Storage</1> building. Characters take these items from either their inventory or the building which generates it.": "自动搬运：角色有这类工作时，会把物品搬到相应的<1>储具</1>建筑。角色会从自己的物品栏或产出该物品的建筑中拿取。",
+ "Collection: players can give characters the job of finding dead bodies in order to bring them to a <1>Corpse Furnace</1> as well as the job of looting the bodies of fallen Animals.": "收集：玩家可以让角色寻找尸体并送往<1>焚尸炉</1>，也可以让角色从倒下的动物身上搜取。",
+ "Jobs can be re-ordered by dragging and dropping. The job you drag onto and everything below it will be pushed down.": "可以通过拖放重新排列工作。被拖到的那项工作及其下方的所有工作都会下移。",
+ "The Jobs list will be cleared upon becoming a <1>slave</1> and you will be given the Obedient Slave job instead.": "成为<1>奴隶</1>时，工作列表会被清空，并改为“顺从的奴隶”工作。",
+ "Some jobs, like Medic and <1>Turret</1> jobs, will be given priority whenever a viable target is found, regardless of their position on the list. These jobs will only stop after being removed from the character’s list entirely.": "有些工作，如医生和<1>炮塔</1>工作，只要找到可行的目标就会优先执行，无论在列表中的位置如何。只有从该角色的列表中完全移除后，这些工作才会停止。",
+ "Jobs for outpost-related things like mining and machinery will be ignored once the character gets too far from the outpost the job was issued for. Eventually the description of the job in the window will become simplified and it might not be restored when the character returns.": "采矿和机器等与前哨站有关的工作，一旦角色离下达工作的前哨站太远就会被忽略。最终窗口中的工作描述会变得简化，角色返回时可能不会恢复。",
+ "A <1>skeleton</1> with the Medic job but not the Robotics job does not repair itself, even when carrying <2>Skeleton Repair Kits</2>; once given the Robotics job, it does.": "有医生工作但没有机器人科学工作的<1>骨人</1>不会修理自己，即使带着<2>骨人修理包</2>；给予机器人科学工作后就会修理。",
+ "A damaged skeleton carrying two Skeleton Repair Kits, given only the Medic job, then the Robotics job (Kenshi 1.0.68). <1>MeitouClient pull request 465</1>; saves and test mod: <2>kenshi-test-data</2>. Retrieved November 9, 2026.": "一名受损的骨人带着两个骨人修理包，先只给予医生工作，再给予机器人科学工作（Kenshi 1.0.68）。<1>MeitouClient 拉取请求 465</1>；存档和测试模组：<2>kenshi-test-data</2>。检索于 2026 年 11 月 9 日。"
+}

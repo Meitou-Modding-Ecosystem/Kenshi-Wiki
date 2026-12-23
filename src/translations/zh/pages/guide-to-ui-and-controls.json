@@ -1,0 +1,8 @@
+{
+ "Hopefully, this <1>Guide to User Interface and Controls</1> can answer any questions players have about default control settings and Kenshi’s extensive UI.": "希望这篇<1>用户界面与操作指南</1>能解答玩家对默认操作设置和 Kenshi 庞杂界面的疑问。",
+ "All keyboard controls can be changed in the <1>Options Menu</1>. The default keys for controls are listed <2>here</2>": "所有键盘操作都可以在<1>选项菜单</1>中更改。默认按键列在<2>这里</2>",
+ "The first actionable screen which users encounter is the <1>Main Menu</1>": "用户遇到的第一个可操作画面是<1>主菜单</1>",
+ "When starting a new game, players will be taken to <1>Character Customization</1>. After completing character customization, players will be shown the <2>Loading Screen</2>. The loading screen will also appear after loading or importing a previous save.": "开始新游戏时，玩家会进入<1>角色自定义</1>。完成角色自定义后，会显示<2>加载画面</2>。读取或导入以前的存档后也会出现加载画面。",
+ "During game, players can hit the C key to open the <1>Statistics</1> window. This window will display all skills and levels which the selected character has, as well as descriptions for each skill when the skill is hovered over with the mouse.": "在游戏中，玩家可以按 C 键打开<1>能力值</1>窗口。该窗口显示所选角色的所有技能和等级，把鼠标悬停在技能上时还会显示说明。",
+ "In order to find out about what resources are nearby, players can make use of their selected character’s <1>Science</1> stat and <2>Prospect</2> the area. This opens a screen with statistics, wind speeds, and a heat map, the scale of which is determined by skill level.": "要了解附近有哪些资源，玩家可以利用所选角色的<1>科学</1>属性来<2>勘探</2>该地区。这会打开一个画面，显示统计数据、风速和热力图，其范围由技能等级决定。"
+}

@@ -11,6 +11,7 @@ text (tables, pictures, links, ids) comes from the English page, so a correction
 | `names.json` | The game's own translations, made by `scripts/translations/names.mjs` from an installed Kenshi. Not edited by hand. |
 
 - Languages are listed in `src/lib/languages.mjs`. A language appears in the header's menu once it has `pages/index.json`.
+- `marks` in that file gives a language's own punctuation for lists the build joins itself (Chinese `、` and `：`).
 - A text is one paragraph, heading, table cell or label. Links and bold text are numbered: `<1>Beak Things</1> are fast.` A translation
   may move the numbered marks but must keep all of them; the build stops on one that does not. `{#}` stands for any number.
 - A text is looked up in the page's file, then `interface.json`, then `names.json`, then the patterns. The first one found is used.

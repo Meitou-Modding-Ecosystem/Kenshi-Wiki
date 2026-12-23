@@ -86,7 +86,7 @@ export function withoutNumbers(key){
   return {masked,values};
 }
 // Finds a translation: the page's own, then the interface's, then a name, then the same text with other numbers, then a pattern.
-export function translator({page={},interface:ui={},names={},patterns=[]}){
+export function translator({page={},interface:ui={},names={},patterns=[],marks={}}){
   const sets=[page,ui,names].map(set=>new Map(Object.entries(set)));
   const direct=key=>{for(const text of key.includes('’')?[key,key.replaceAll('’',"'")]:[key])for(const set of sets)if(set.has(text))return set.get(text);};
   const compiled=patterns.map(([from,to])=>[RegExp('^'+from+'$','u'),to]);
@@ -107,7 +107,7 @@ export function translator({page={},interface:ui={},names={},patterns=[]}){
     if(wrapped){const inner=find(wrapped[2],depth+1);return inner===undefined?undefined:`<${wrapped[1]}>${inner}</${wrapped[1]}>`;}
     const parts=key.split(/(, | · | – | — | \/ |(?<!<)\/(?!>)|: | \+ | → |<\d+\/>)/);
     if(parts.length>1){
-      const out=parts.map((part,i)=>i%2||!letters.test(part)?part:find(part.trim(),depth+1));
+      const out=parts.map((part,i)=>i%2?marks[part]??part:!letters.test(part)?part:find(part.trim(),depth+1));
       if(!out.includes(undefined))return out.join('');
     }
   };
