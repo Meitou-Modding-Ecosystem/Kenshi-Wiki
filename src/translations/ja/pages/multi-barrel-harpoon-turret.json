@@ -1,0 +1,4 @@
+{
+ "<1>Multi-Barrel Harpoon Turret</1> is a Defence building. Players can construct this building after researching <2>Revolving-Barrel Harpoon Turret</2>. Unlike other improved turrets, this style of turret cannot be upgraded to contain a light. It uses 10 power.": "<1>多連装ハープーン砲台</1>は防衛の建物である。この建物は、<2>連装式ハープーン砲台</2>を研究すると建てられる。改良されたほかの砲台とは違い、この砲台は照明付きにアップグレードできない。電力を 10 使う。",
+ "The range, accuracy, and speed of a turret is modified by the operator’s related skills. The previously mentioned stats as well as the damage of the turret is affected by the height difference between the turret and its target. Turrets will be more effective if fired from above.": "砲台の射程、命中精度、速さは、操作する者の関連する技能によって変わる。これらのステータスと砲台のダメージは、砲台と標的の高さの差にも影響される。砲台は上から撃つほど効果が高い。"
+}

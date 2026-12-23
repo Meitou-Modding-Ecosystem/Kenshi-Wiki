@@ -1,0 +1,5 @@
+{
+ "The blueprint can be purchased from any of these locations:": "青写真は、次のどの場所でも買える。",
+ "<1>Mercenary Tents</1> are <2>camping</2> <3>buildings</3> which the player can construct anywhere after learning the blueprint. They require very few materials in order to construct and do not result in the creation of a player town. Camps can be used as a quick shelter from acid rain.": "<1>傭兵のテント</1>は、青写真を習得した後、プレイヤーがどこにでも作れる<2>キャンプ</2>用の<3>建物</3>である。建てるのに必要な材料はごくわずかで、プレイヤーの町が作られることもない。酸性雨をしのぐ手早い避難所として使える。",
+ "They can also be placed, for decoration, on the roof of the buildings you own. If placed and then destroyed, a reload is required to be able to place them on the roof again.": "飾りとして、所有する建物の屋上に置くこともできる。置いた後に壊すと、もう一度屋上に置くには読み込み直す必要がある。"
+}

@@ -1,0 +1,7 @@
+{
+ "<1>Elder Blood Spiders</1> are larger <2>Blood Spiders</2> that spawn at a much older age than possible in normal gameplay.": "<1>老ブラッドスパイダー</1>は、通常のゲームではありえないほど高い年齢で出現する、大型の<2>ブラッドスパイダー</2>である。",
+ "Despite their size, their HP is still quite low. A reasonably skilled character can generally bring one down in a single swing to their vitals. And like their smaller brethren, they spawn in a large group, causing them to be a major threat to even late game characters.": "大きさの割に、HP はかなり低い。そこそこの技能があるキャラクターなら、たいてい急所への一振りで倒せる。小さな仲間と同じく大きな群れで出現するため、終盤のキャラクターにとっても大きな脅威になる。",
+ "They are only found in one location, the <1>Tower of Spiders</1>": "<1>スパイダーの塔</1>という 1 か所でしか見つからない",
+ "Static": "固定",
+ "They spawn between 1.6 to 2.0 age with 40 combat stats along with 3 stat randomization. As age is a multiplier for stats, this means that they can have their effective stats reach into the high 80s.": "出現したときの年齢は 1.6～2.0 で、戦闘のステータスは 40、ステータスのばらつきは 3 である。年齢はステータスの倍率なので、実効のステータスは 80 台の後半に達することがある。"
+}

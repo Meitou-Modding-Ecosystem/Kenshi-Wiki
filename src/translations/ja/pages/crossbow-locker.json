@@ -1,0 +1,5 @@
+{
+ "The <1>Crossbow Locker</1> is as <2>Storage</2> container visually identical to the <3>Weapon Cabinet</3>. The crossbow locker can only be used to store <4>Crossbows</4>": "<1>クロスボウ用ロッカー</1>は、見た目が<3>武器用キャビネット</3>と同じ<2>収納容器</2>である。クロスボウ用ロッカーには<4>クロスボウ</4>だけを保管できる",
+ "This container has a storage space of <1>18x18</1> squares.": "この容器の収納の広さは <1>18x18</1> マスである。",
+ "As of patch 1.0.19, a bug exists with the crossbow locker allowing any item to be placed inside. Additionally, removes the stolen tag from any item placed inside.": "パッチ 1.0.19 の時点で、クロスボウ用ロッカーにどんなアイテムでも入れられるバグがある。さらに、中に入れたアイテムからは「盗品」の印が消える。"
+}

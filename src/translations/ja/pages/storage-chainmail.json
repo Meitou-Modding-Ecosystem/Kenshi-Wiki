@@ -1,0 +1,5 @@
+{
+ "<1>Storage: Chainmail</1> is a <2>storage</2> container which exclusively contains <3>Chainmail Sheets</3>. Players can construct this building after researching <4>Storage Boxes: Crafting</4>. It is the only type of storage of industrial materials that must be placed <5>inside</5> a building. This is perhaps an oversight or a tribute to the delicate nature of the chainmail.": "<1>収納容器：鎖帷子</1>は、<3>鎖帷子シート</3>だけを入れる<2>収納容器</2>である。この建物は、<4>収納箱：製作物</4>を研究すると建てられる。工業用の材料の収納容器の中で唯一、建物の<5>中</5>に置かなければならない。見落としかもしれないし、鎖帷子の繊細さへの敬意かもしれない。",
+ "This container can hold a total of 25 <1>Chainmail Sheets</1>": "この容器には、合計 25 枚の<1>鎖帷子シート</1>を入れられる",
+ "This storage container was introduced in version 0.67.0. It shares the exact same model in-game as <1>Storage: Armour Plate</1>. When it was added, <2>Storage: Leather</2> also shared the same model.": "この収納容器は、バージョン 0.67.0 で導入された。ゲーム内のモデルは<1>収納容器：装甲板</1>とまったく同じである。追加された当時は、<2>収納容器：なめし革</2>も同じモデルを使っていた。"
+}

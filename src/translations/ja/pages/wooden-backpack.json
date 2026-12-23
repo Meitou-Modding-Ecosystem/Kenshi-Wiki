@@ -1,0 +1,6 @@
+{
+ "The <1>Wooden Backpack</1> is a piece of starting equipment when beginning the game as <2>The Freedom Seekers</2>": "<1>木製バックパック</1>は、<2>自由を求める者達</2>でゲームを始めたときの初期装備の 1 つである",
+ "It is one of the few Backpacks which allows stacking of <1>Trade Goods</1>. It has a stackable bonus minimum of 3 and mult of 3 allowing items to stack up to 9x inside. (Items which already stack are stacked up 3x, so things like books will stack up to 12)": "<1>交易品</1>を重ねて入れられる数少ないバックパックの 1 つである。重ねられる数のボーナスは最低 3、倍率 3 なので、中ではアイテムを 9 個まで重ねられる。（もともと重ねられるアイテムはその 3 倍まで重ねられるので、本などは 12 冊まで重なる）",
+ "Wooden Backpacks can be purchased from these vendors:": "木製バックパックは、次の商人から買える。",
+ "It should be noted an alternate version of this backpack with a purely cosmetic sunshade, and slightly worse penalties also exists. And it is known as the <1>Trader’s Wooden Backpack</1>": "このバックパックには、見た目だけの日よけが付き、ペナルティがわずかに重い別の種類もある。それは<1>トレーダーの木製バックパック</1>と呼ばれる"
+}

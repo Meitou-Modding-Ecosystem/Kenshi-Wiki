@@ -1,0 +1,19 @@
+{
+ "Item Furnace": "アイテム用の炉",
+ "<1>Article:</1> Item Furnace": "<1>記事：</1>アイテム用の炉",
+ "Article: Item Furnace": "記事：アイテム用の炉",
+ "Amount of Raw Iron produced": "生産される鉄鉱石の量",
+ "Players can construct this <1>building</1>. After researching <2>Weapon Melting</2> it will appear in the Crafting category in the Build Mode menu. All items can be burned but only some types produce <3>Raw Iron</3>, mainly melee weapons. The stack of produced iron can go as high as 2,000. This building can only be constructed on the ground, so it is impossible to build one in a bought house.": "プレイヤーが作れる<1>建物</1>である。<2>溶鉱炉</2>を研究すると、建築モードのメニューの製作の分類に現れる。すべてのアイテムを燃やせるが、<3>鉄鉱石</3>が取れるのは、主に近接武器など一部の種類だけである。生産された鉄鉱石は 2,000 個まで重なる。この建物は地面にしか建てられないため、買った家の中に作ることはできない。",
+ "If the item is a weapon, it will give Raw Iron equal to the weight of the weapon/5. This has a minimum of 0.5 and a Maximum of 5. This cap only applies to weapons. As you cannot be given half of an item, any fraction of ore it says you will get will be lost.": "武器を入れると、武器の重さ/5 に等しい鉄鉱石が取れる。最低は 0.5、最高は 5 である。この上限は武器だけに適用される。アイテムを半分もらうことはできないため、表示された鉱石の端数は失われる。",
+ "Armour gives Raw Iron (As long as it is made of Chain or Armour Plating) based off the coverage of the item. The amount of Raw Iron given is equal to (Chest Coverage/62.5(2/3)) + (Remaining coverage/62.5)": "防具からは、（鎖か装甲板でできていれば）カバー率に応じて鉄鉱石が取れる。取れる鉄鉱石の量は (胸部のカバー率/62.5(2/3)) + (残りのカバー率/62.5) に等しい",
+ "If we use Samurai Armour as an example which has 100% Chest coverage and 85% Left arm, 85% Right Arm and 85% Stomach coverage it would result in (100/62.5(2/3)) + (255/62.5) = 2.4 + 4.08 = 6.48 Raw Iron. Which in game will show as 6.4. If you add another Samurai Armour into the furnace it will display as 12.9 Raw Iron (12.96).": "胸部のカバー率が 100%、左腕、右腕、下腹部が各 85% のサムライの鎧を例にすると、(100/62.5(2/3)) + (255/62.5) = 2.4 + 4.08 = 6.48 の鉄鉱石になり、ゲーム内では 6.4 と表示される。もう 1 つサムライの鎧を炉に入れると、12.9（12.96）と表示される。",
+ "Many items which have Raw Iron listed as an ingredient somewhere along the production chain can also give Raw Iron when put into an Item Furnace.": "生産の過程のどこかで鉄鉱石を材料に使う多くのアイテムも、アイテム用の炉に入れると鉄鉱石になることがある。",
+ "Iron Plates, Bolts, Authentic Skeleton Repair Kits, Generator Cores (Generator Cores cannot be crafted but have Copper Alloy Plates as an ingredient in FCS which has Iron Plates as an ingredient which has Raw Iron as an ingredient) will each give 0.5 Raw Iron.": "鉄板、ボルト、本格的スケルトン修理キット、発電機コア（発電機コアは製作できないが、FCS では材料に銅合金板があり、銅合金板の材料には鉄板、鉄板の材料には鉄鉱石がある）からは、それぞれ 0.5 の鉄鉱石が取れる。",
+ "Skeleton Muscles give 1.0 Raw Iron each.": "スケルトンの筋肉からは、それぞれ 1.0 の鉄鉱石が取れる。",
+ "Robotic Components give 1.5 Raw Iron each.": "ロボットの部品からは、それぞれ 1.5 の鉄鉱石が取れる。",
+ "Skeleton Repair Kits give 2.0 Raw Iron each.": "スケルトン修理キットからは、それぞれ 2.0 の鉄鉱石が取れる。",
+ "An ulterior use of the Item Furnace is laundering stolen goods. Any items put in and then removed will lose their <1>stolen status</1> and stack properly.": "アイテム用の炉には、盗品を洗浄するという裏の使い道もある。入れてから取り出したアイテムは、<1>盗品の印</1>が消え、正しく重なるようになる。",
+ "Although Robotic limbs require Iron ore at some point in their materials to be made, they give no Raw Iron when smelted.": "義肢は、材料をたどればどこかで鉄鉱石が必要だが、溶かしても鉄鉱石は取れない。",
+ "As Robotic limbs fill a “slot” similar to what clothing does the game might try to use the “coverage” to determine the materials given which limbs cannot have resulting in 0 Raw Iron.": "義肢は衣類と同じように「スロット」を占めるため、ゲームは「カバー率」から取れる材料を決めようとするのかもしれない。義肢にはカバー率がないので、鉄鉱石は 0 になる。",
+ "Item Furnace building properties": "アイテム用の炉の建物の特性"
+}

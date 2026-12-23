@@ -1,0 +1,11 @@
+{
+ "Tool": "工具",
+ "<1>Tools</1> are an <2>item</2> that can be bought and sold to make a very small profit. They are sold by <3>Trade Goods Traders</3>": "<1>工具</1>は、売買してごくわずかな利益を得られる<2>アイテム</2>である。<3>交易品の商人</3>が売っている",
+ "They can also be used in the construction of <1>Thief Training Boxes</1> and to open locked containers without requiring the <2>Lockpicking</2> skill.": "<1>窃盗トレーニング箱</1>の建設に使うほか、<2>ピッキング</2>の技能がなくても、鍵の掛かった容器を開けるのに使える。",
+ "The higher your strength level the faster they work.": "筋力のレベルが高いほど、速く働く。",
+ "Stacks in sizes of 4": "4個まで重なる",
+ "If you wait until the Tools almost break a lock and then cancel your action (R), you can then choose to break the lock using Strength so that the Tools are not consumed (as it weakens the lock STR wise).": "工具で錠がほとんど壊れるまで待ってから行動を取り消し（R）、筋力で錠を壊すことを選べば、（筋力で壊す場合の錠が弱くなっているため）工具を消費せずに済む。",
+ "Multiple characters can use Tools at the same time to speed up the process.": "複数のキャラクターが同時に工具を使って、作業を速めることができる。",
+ "Tools and Hacksaw work identically to each other.": "工具と弓鋸の働きはまったく同じである。",
+ "Tools are required to be in your inventory to be used. Attempting to use one from inside a bag will not work.": "工具を使うには、持ち物に入っている必要がある。バックパックの中から使おうとしても、うまくいかない。"
+}

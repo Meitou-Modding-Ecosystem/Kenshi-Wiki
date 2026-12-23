@@ -1,0 +1,13 @@
+{
+ "General Storage Boxes": "汎用収納箱",
+ "<1>Article:</1> General Storage Boxes": "<1>記事：</1>汎用収納箱",
+ "Article: General Storage Boxes": "記事：汎用収納箱",
+ "Info": "情報",
+ "NOTE: Characters will not pick up food from the container when they are hungry. [V 0.93.5]": "注：キャラクターは、空腹になってもこの容器から食料を取らない。[V 0.93.5]",
+ "<1>General Storage Boxes</1> are a basic <2>storage</2> container.": "<1>汎用収納箱</1>は、基本的な<2>収納容器</2>である。",
+ "Players can construct this building after researching <1>Item Storage</1>. It has the same storage capacity as a <2>General Storage Chest</2> and requires more space, making it a less attractive option unless the appearance is preferred.": "この建物は、<1>アイテムの収納容器</1>を研究すると建てられる。収納できる量は<2>汎用収納チェスト</2>と同じだが、場所をより多く取るため、見た目が好みでない限り魅力は劣る。",
+ "grid size 18x18": "マスの広さ 18x18",
+ "stacking storage": "重ねて保管できる",
+ "Subsections of Info": "「情報」の小見出し",
+ "General Storage Boxes building properties": "汎用収納箱の建物の特性"
+}

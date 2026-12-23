@@ -1,0 +1,6 @@
+{
+ "Construction Info": "建設の情報",
+ "The <1>Leather Tanning Bench</1> is a crafting building type introduced in version 0.67.0. This crafting station allows players to craft <2>Leather</2>, which is used by the <3>Leather Armour Crafting Bench</3>": "<1>皮なめし作業台</1>は、バージョン 0.67.0 で導入された製作用の建物である。この作業台では、<3>革製防具を作製する作業台</3>で使う<2>なめし革</2>を作れる",
+ "The Leather Tanning Bench uses <1>Animal Skin</1> to create <2>Leather</2>. It is unlocked with the <3>Leather Armour Crafting</3> Research.": "皮なめし作業台は、<1>獣の皮</1>から<2>なめし革</2>を作る。<3>革製防具の製作</3>の研究で解禁される。",
+ "Using the Leather Tanning Bench improves the <1>Armour Smith</1> skill.": "皮なめし作業台を使うと、<1>防具鍛冶</1>の技能が鍛えられる。"
+}

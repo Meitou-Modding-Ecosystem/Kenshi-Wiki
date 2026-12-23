@@ -1,0 +1,8 @@
+{
+ "The <1>Shop Counter</1> is a <2>storage</2> building which non-player characters can purchase items from. A shop cannot function without a counter.": "<1>店舗のカウンター</1>は、プレイヤーのものでないキャラクターがアイテムを買える<2>収納容器</2>の建物である。カウンターがなければ店は成り立たない。",
+ "Items that customers buy are dictated by their <1>NPC Shopping Behavior</1>": "客が買うアイテムは、<1>NPC の買い物の挙動</1>によって決まる",
+ "Storage - Items for Sale": "保管できるもの - 売り物のアイテム",
+ "Capacity -": "容量 -",
+ "Storage Space -": "収納の広さ -",
+ "Old versions of the shop counter.": "店舗のカウンターの古い種類。"
+}

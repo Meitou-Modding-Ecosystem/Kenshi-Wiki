@@ -1,0 +1,11 @@
+{
+ "L-House": "Lハウス",
+ "<1>Article:</1> L-House": "<1>記事：</1>Lハウス",
+ "Article: L-House": "記事：Lハウス",
+ "L-House Building Info": "Lハウスの建物の情報",
+ "The <1>L-House</1> is one of the medium sized buildings and can be <2>constructed</2> by the player.": "<1>Lハウス</1>は中型の建物の 1 つで、プレイヤーが<2>建てる</2>ことができる。",
+ "To be able to build the L-House you need first to research the <1>Medium Building Shells</1>": "Lハウスを建てるには、まず<1>中型の建物の骨組み</1>を研究する必要がある",
+ "Besides the interior of the building, you have access to a roof as well.": "建物の中のほか、屋上も使える。",
+ "Door condition - 16": "扉の耐久度 - 16",
+ "L-House building properties": "Lハウスの建物の特性"
+}

@@ -1,0 +1,6 @@
+{
+ "<1>Eyesocket</1>, <2>Port North</2>, <3>Port South</3>, <4>Slave Markets</4>": "<1>アイソケット</1>、<2>ポート・ノース</2>、<3>ポート・サウス</3>、<4>奴隷マーケット</4>",
+ "<1>Mud Town</1>, <2>Shark</2>, <3>Swamp Village</3>": "<1>マッドタウン</1>、<2>シャーク</2>、<3>スワンプの村</3>",
+ "<1>Sake</1> is a <2>trade good</2> which has a high mark-up price in <3>United Cities</3>, as well as a low price for sale in <4>The Swamp</4>. Although this item is typically only sold in <5>Bars</5> it cannot be used as <6>food</6>": "<1>酒</1>は、<3>都市連合</3>では高い値が付き、<4>スワンプ</4>では安く売られている<2>交易品</2>である。このアイテムはふつう<5>バー</5>でしか売られていないが、<6>食料</6>として使うことはできない",
+ "Sake is made from <1>Riceweed</1> in a <2>Sake Still</2> using the <3>Cooking</3> skill. Players can farm Riceweed after researching <4>Riceweed Farming</4> and construct a sake still after <5>Sake Distillation</5>": "酒は、<3>料理</3>の技能を使い、<2>酒醸造器</2>で<1>稲</1>から作る。プレイヤーは<4>農業(稲)</4>を研究すると稲を栽培でき、<5>醸造技術(酒)</5>を研究すると酒醸造器を建てられる"
+}

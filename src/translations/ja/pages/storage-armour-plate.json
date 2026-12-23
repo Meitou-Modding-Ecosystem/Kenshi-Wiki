@@ -1,0 +1,9 @@
+{
+ "Storage: Armour Plate": "収納容器：装甲板",
+ "<1>Article:</1> Storage: Armour Plate": "<1>記事：</1>収納容器：装甲板",
+ "Article: Storage: Armour Plate": "記事：収納容器：装甲板",
+ "The <1>Storage: Armour Plate</1> is a <2>storage</2> container which exclusively contains <3>Armour Plating</3>. Players can construct this building after researching <4>Storage Boxes: Crafting (Tech)</4>": "<1>収納容器：装甲板</1>は、<3>装甲板</3>だけを入れる<2>収納容器</2>である。この建物は、<4>収納箱：製作物（技術）</4>を研究すると建てられる",
+ "This container can hold a total of 25 plates.": "この容器には、合計 25 枚の装甲板を入れられる。",
+ "Having Storage: Armour Plate is recommended for outposts with <1>Armour Smiths</1>": "<1>防具鍛冶師</1>のいるアウトポストには、装甲板の収納容器を置くことを勧める",
+ "Storage: Armour Plate building properties": "装甲板の収納容器の建物の特性"
+}

@@ -1,0 +1,21 @@
+{
+ "Special food": "特別な食料",
+ "<1>Raw Meat</1> is an ingredient used primarily in the crafting of <2>food</2> at a <3>Cooking Stove</3>. It can be bought from relevant <4>Traders</4> including those in <5>Hive Villages</5> or gathered from most <6>Fauna</6>": "<1>生肉</1>は、主に<3>コンロ</3>で<2>食料</2>を作るのに使う材料である。<5>ハイブ村</5>を含む、関連する<4>トレーダー</4>から買うか、ほとんどの<6>動物相</6>から集めることができる",
+ "It is only edible to <1>hivers</1>, <2>scorchlanders</2> and <3>animals</3>. Despite its raw status, it retains the same nutritional value as <4>Dried Meat</4>. It does not spoil over time.": "食べられるのは<1>ハイブ</1>、<2>スコーチランド人</2>、<3>動物</3>だけである。生の状態でも、<4>ドライミート</4>と同じ栄養価を持つ。時間がたっても腐らない。",
+ "Meat can be gathered from the following creatures.": "肉は次の生き物から集められる。",
+ "<1>Beak Things</1>, 5 meat per corpse (not counting 12 <2>Foul Raw Meat</2>": "<1>ビークシング</1>：死体1つにつき肉5個（<2>臭い生肉</2>12個は含まない",
+ "<1>Bonedogs</1>, 3 meat per corpse.": "<1>ボーンドッグ</1>：死体1つにつき肉3個。",
+ "<1>Boneyard Wolves</1>, 3 meat per corpse.": "<1>ボーンヤードウルフ</1>：死体1つにつき肉3個。",
+ "<1>Crabs</1>, 6 meat per corpse (not counting 1 <2>Foul Raw Meat</2>": "<1>クラブ</1>：死体1つにつき肉6個（<2>臭い生肉</2>1個は含まない",
+ "<1>Garru</1>, 10 meat per corpse.": "<1>ガル</1>：死体1つにつき肉10個。",
+ "<1>Goats</1>, 7 meat per corpse.": "<1>ヤギ</1>：死体1つにつき肉7個。",
+ "<1>Landbats</1>, 2 meat per corpse (not counting 3 <2>Foul Raw Meat</2>": "<1>ランドバット</1>：死体1つにつき肉2個（<2>臭い生肉</2>3個は含まない",
+ "<1>Swamp Turtles</1>, 14 meat per corpse.": "<1>スワンプタートル</1>：死体1つにつき肉14個。",
+ "<1>Skimmers</1>, 2 meat per corpse (not counting 8 <2>Foul Raw Meat</2>": "<1>スキマー</1>：死体1つにつき肉2個（<2>臭い生肉</2>8個は含まない",
+ "<1>Wild Bulls</1>, 10 meat per corpse.": "<1>野生のブル</1>：死体1つにつき肉10個。",
+ "<1>Domesticated Bulls</1>, 20 meat per corpse.": "<1>家畜化されたブル</1>：死体1つにつき肉20個。",
+ "The safest way to acquire meat is by hunting swamp turtles in the <1>South Wetlands</1>, though weaker unit should be escorted by 30s characters to deal with the other dangers. Swamp turtles can also be found in <2>The Swamp</2>. Garrus and Goats can be found nearly anywhere in the world, but since they do not have nests, they are hard to track down.": "肉を手に入れる最も安全な方法は、<1>サウス・ウェットランド</1>でスワンプタートルを狩ることだが、弱いキャラクターには、ほかの危険に対処するためにステータス30台のキャラクターを付き添わせるべきである。スワンプタートルは<2>スワンプ</2>でも見つかる。ガルとヤギは世界のほとんどどこでも見つかるが、巣を持たないため、探し出すのが難しい。",
+ "Battle-hardened adventurer groups can also hunt for creatures in the Bonefields, <1>Flats Lagoon (Zone)</1> or <2>High Bonefields</2>, where many of the more dangerous animals roam in large packs. Beak things can also be hunted in many other areas, but requires groups with 40-50 stats to do some until a decent amounts can be acquired.": "戦い慣れた冒険者の集団なら、ボーンフィールド、<1>フラットラグーン（地域）</1>、<2>ハイ・ボーンフィールド</2>で狩りをすることもできる。そこでは、より危険な動物の多くが大きな群れで歩き回っている。ビークシングはほかの多くの地域でも狩れるが、十分な量を手に入れるには、ステータス40〜50の集団が必要である。",
+ "If players can ignore potential lore ramifications, raw meat can be looted in large quantities from <1>Cannibal Villages</1>, especially <2>First Village</2>": "世界設定上の影響かもしれないことを無視できるなら、生肉は<1>カニバル村</1>、とりわけ<2>ファースト・ビレッジ</2>から大量に奪うことができる",
+ "Raw Meat initially had an icon which looked vaguely similar to the old icon for <1>Copper</1>": "生肉のアイコンは当初、<1>銅</1>の古いアイコンに何となく似ていた"
+}

@@ -1,0 +1,17 @@
+{
+ "Cannibal Race": "カニバルの種族",
+ "Hive Race": "ハイブの種族",
+ "Human Race": "人間の種族",
+ "Shek Race": "シェクの種族",
+ "<1>Severed Limbs</1> are items which are created when a character loses a limb. Characters must be of a <2>Human</2>, <3>Shek</3>, <4>Hive</4>, or <5>Cannibal</5>/<6>Cannibal Skav</6> race in order for a limb item to be dropped for the corresponding limb. Severed limbs may be grabbed by <7>Bonedogs</7> or <8>Boneyard Wolves</8> who will eventually eat them. <9>Animals</9> never lose limbs.": "<1>切断された四肢</1>は、キャラクターが手足を失ったときにできるアイテムである。手足のアイテムが落ちるのは、キャラクターの種族が<2>人間</2>、<3>シェク</3>、<4>ハイブ</4>、<5>カニバル</5>または<6>カニバル・スカヴ</6>の場合だけである。切断された四肢は、<7>ボーンドッグ</7>や<8>ボーンヤードウルフ</8>がくわえていき、やがて食べてしまうことがある。<9>動物</9>が手足を失うことは決してない。",
+ "Characters with lost limbs can replace said limbs with <1>Robot Limbs</1>": "手足を失ったキャラクターは、<1>義肢</1>でその手足を置き換えることができる",
+ "<1>Loading screen tip:</1> Amputated limbs are a favorite treat for Bonedogs. Younger dogs get overexcited and will run off with their prize.": "<1>ロード画面のヒント：</1>切断された手足は、ボーンドッグの大好物です。若い犬は興奮しすぎて、獲物をくわえて逃げてしまいます。",
+ "These are the limb items which are severed from <1>Cannibal (Race)</1> characters.": "これらは、<1>カニバル（種族）</1>のキャラクターから切断された手足のアイテムである。",
+ "These are the limb items which are severed from <1>Cannibal Skav</1> characters.": "これらは、<1>カニバル・スカヴ</1>のキャラクターから切断された手足のアイテムである。",
+ "These are the limb items which are severed from characters which are <1>Hive Prince</1>, <2>Hive Soldier Drone</2>, and <3>Hive Worker Drone</3>": "これらは、<1>ハイブプリンス</1>、<2>ハイブドローン兵</2>、<3>ハイブワーカードローン</3>のキャラクターから切断された手足のアイテムである",
+ "These are the limb items which are severed from characters which are <1>Southern Hive Prince</1>, <2>Southern Hive Soldier Drone</2>, and <3>Southern Hive Worker Drone</3>": "これらは、<1>サザンハイブプリンス</1>、<2>サザンハイブドローン兵</2>、<3>サザンハイブワーカードローン</3>のキャラクターから切断された手足のアイテムである",
+ "These are the limb items which are severed from characters which are <1>Deadhive Prince</1>, <2>Deadhive Soldier</2>, and <3>Deadhive Worker</3>": "これらは、<1>デッドハイブ・プリンス</1>、<2>デッドハイブ兵</2>、<3>デッドハイブワーカー</3>のキャラクターから切断された手足のアイテムである",
+ "These are the limb items which are severed from characters which are <1>Greenlander</1> and <2>Scorchlander</2>": "これらは、<1>グリーンランド人</1>と<2>スコーチランド人</2>のキャラクターから切断された手足のアイテムである",
+ "These are the limb items which are severed from <1>Shek</1> characters.": "これらは、<1>シェク</1>のキャラクターから切断された手足のアイテムである。",
+ "Severed limbs retain the original shape, size, skin colour and muscle mass as it’s ex-owner. Except in the case where a Bonedog grabs it, where they scale in size with the dog.": "切断された四肢は、元の持ち主と同じ形、大きさ、肌の色、筋肉量を保つ。ただし、ボーンドッグがくわえた場合は、犬の大きさに合わせて大きさが変わる。"
+}

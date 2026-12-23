@@ -1,0 +1,13 @@
+{
+ "Causes of base assault": "拠点への襲撃の原因",
+ "<1>Loading screen tip:</1> If you set up base too near to other outposts, cannibal villages or bandit camps, be prepared for the consequences.": "<1>ロード画面のヒント：</1>ほかのアウトポスト、カニバルの村、盗賊の野営地の近くに拠点を作るなら、その結果を覚悟しておくこと。",
+ "<1>Base Assaults</1> are a scrapped system that has since been replaced. You can find the new version on the <2>Events</2> page.": "<1>拠点への襲撃</1>は、廃止されて別のものに置き換えられた仕組みである。新しいものは<2>イベント</2>のページにある。",
+ "Base Assaults were an attack on the player’s outpost where an army of a <1>faction</1> raids the player’s outpost to either attack the inhabitants or steal resources and items. It was introduced in <2>version 0.60.0</2>": "拠点への襲撃とは、ある<1>勢力</1>の軍がプレイヤーのアウトポストに押し寄せ、住人を攻撃したり、資源やアイテムを盗んだりするものだった。導入されたのは<2>バージョン 0.60.0</2>",
+ "If there are no player characters in a base during an assault, then the invading group will wait outside until someone returns before attacking.": "襲撃のとき、拠点にプレイヤーキャラクターが 1 人もいなければ、攻めてきた集団は、誰かが戻ってくるまで外で待ってから攻撃する。",
+ "Base assaults occur when players are hostile with a faction or, if the player is being extorted out of their <1>Cats</1> via racketeering or taxing, base assault can happen if the player refuses to pay the faction. Sometimes base assaults can just be random.": "拠点への襲撃は、プレイヤーがある勢力と敵対しているときに起こる。また、ゆすりや課税で<1>キャット</1>を取り立てられているときに、その勢力への支払いを断ると起こることもある。単に無作為に起こることもある。",
+ "Once the faction enters the outpost with their army, the player has a few minutes to interact with them, which gives them a few options to coerce them to cease the base assault, such as bribing them by giving up all the funds or half of them, if persuaded. If the player doesn’t interact the invading army for a while, they will automatically attack and raid the player’s outpost of their items and resources. If there are any of the player’s squad members, the army will attack them first before looting the outpost.": "その勢力が軍を連れてアウトポストに入ってくると、プレイヤーには数分間、彼らと話す時間がある。うまく説得すれば、資金の全額か半分を差し出して買収するなど、襲撃をやめさせるための選択肢がいくつかある。しばらく話し掛けないでいると、軍は自動的に攻撃を始め、アウトポストのアイテムや資源を略奪する。プレイヤーの部隊の仲間がいれば、アウトポストを略奪する前に、まず仲間を攻撃する。",
+ "Attacking the invading army after bribing them with valuables will <1>not</1> recover them.": "貴重品で買収した後に軍を攻撃しても、それを取り戻すことは<1>できない</1>。",
+ "Major factions (The Holy Nation, United Cities, and Shek Kingdom) will assault your base when relations become negative enough or if your actions trigger one.": "主要な勢力（ホーリーネーション、都市連合、シェク王国）は、関係が十分に悪化するか、あなたの行動が引き金になると、拠点を襲う。",
+ "Introduced in version 0.60.0.": "バージョン 0.60.0 で導入。",
+ "Introduced in version 0.62.0.": "バージョン 0.62.0 で導入。"
+}

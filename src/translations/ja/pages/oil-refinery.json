@@ -1,0 +1,7 @@
+{
+ "Oil Drill Construction Info": "石油掘削機の建設の情報",
+ "Related Buildings": "関連する建物",
+ "Estimated Build Time - 1 Hours": "建築時間の目安 - 1 時間",
+ "As of version 1.0.10 the <1>Oil Refinery</1> is currently not implemented in the base game (except for three found at <2>Mongrel</2>). It is however possible to access and build the <3>Oil Refinery</3> by using the in-game editor (Shift + F12). This building can be found under the ‘Mining’ section of the build menu.": "バージョン 1.0.10 の時点では、<1>石油精製所</1>は（<2>モングレル</2>にある 3 基を除いて）本体のゲームに実装されていない。ただし、ゲーム内エディター（Shift + F12）を使えば、<3>石油精製所</3>を呼び出して建てることができる。この建物は、建築メニューの「採掘」の項目にある。",
+ "Despite there currently being at least three Oil Refineries in the game, they currently serve very little purpose. Oil Refineries can act as a storage container for <1>Fuel</1>, holding 100 Fuel. Other than this, they do nothing, despite their 100% efficiency.": "ゲームには現在少なくとも 3 基の石油精製所があるが、今のところほとんど役に立たない。石油精製所は<1>燃料</1>の収納容器として使え、燃料を 100 入れられる。効率は 100% でありながら、それ以外には何もしない。"
+}

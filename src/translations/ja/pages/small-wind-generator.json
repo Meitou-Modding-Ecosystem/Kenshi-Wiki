@@ -1,0 +1,6 @@
+{
+ "A <1>Small Wind Generator</1> is a <2>building</2> which produces <3>power</3> via wind. After the initial cost of construction, Small Wind Generators generate power without any additional resource cost.": "<1>小型風力発電機</1>は、風で<3>電力</3>を生む<2>建物</2>である。最初の建築の費用を払えば、その後は追加の資源なしで電力を生む。",
+ "Small Wind Generators currently produce +0.25 power for every 1% of wind in the area, meaning a Small Wind Generator can generate up to a maximum of 25 power generated.": "小型風力発電機は現在、地域の風 1% ごとに +0.25 の電力を生む。つまり、1 台で最大 25 の電力を生める。",
+ "Unlike the <1>Wind Generator</1>, the Small Wind Generator has an arbitrary number as a minimum amount of a wind required (1.12 mph) and is able to produce power nearly 100% of the time. The drawback to its reliability is that it has half the potential power output of the Wind Generator and a mere quarter of the upgraded Wind Generator II. Also unlike the <2>Wind Generator</2>, the Small Wind Generator may be built on the roof of <3>Player-Owned Buildings in Town</3>, which might help if a town has a weak power grid, or the if player is planning to use a lot of power.": "<1>風力発電機</1>とは違い、小型風力発電機には必要な風の最低値として特定の値（1.12 mph）が決まっており、ほぼ 100% の時間、電力を生める。その安定性の代わりに、見込める出力は風力発電機の半分、アップグレードした風力発電機IIのわずか 4 分の 1 である。また、<2>風力発電機</2>とは違い、<3>町にあるプレイヤー所有の建物</3>の屋上にも建てられる。町の電力網が弱いときや、多くの電力を使う予定のときに役立つかもしれない。",
+ "Power Output: +25": "出力：+25"
+}

@@ -1,0 +1,7 @@
+{
+ "Building Cost": "建築の費用",
+ "<1>Stone Processors</1> are <2>Industry Buildings</2> which turn <3>Raw Stone</3> into <4>Building Materials</4>. The partially automated Stone Processors can be constructed after researching <5>Powered Stone Refinery</5> and upgraded with the <6>Stone Refinery Upgrades</6>. Stone Processors use and level up the <7>Labouring</7> stat of its workers, always requiring at least one worker to operate.": "<1>石材加工機</1>は、<3>石材</3>を<4>建築資材</4>に変える<2>産業用の建物</2>である。一部が自動化された石材加工機は、<5>電動精石機</5>を研究すると建てられ、<6>精石機のアップグレード</6>でアップグレードできる。石材加工機は働き手の<7>労働</7>のステータスを使い、同時に鍛える。動かすには常に少なくとも 1 人の働き手が必要である。",
+ "<1>Hybrid Stone Mines</1> remove the need for a separate Stone Processor and, eventually, of a manual labour requirement.": "<1>ハイブリッド石鉱山</1>があれば、別に石材加工機を用意する必要がなくなり、いずれは手作業も要らなくなる。",
+ "Manual Stone Processor": "手動石材加工機",
+ "Manual Stone Processor building properties": "手動石材加工機の建物の特性"
+}

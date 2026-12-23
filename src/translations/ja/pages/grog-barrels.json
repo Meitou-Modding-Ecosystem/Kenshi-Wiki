@@ -1,0 +1,5 @@
+{
+ "The <1>Grog Barrels</1> are a <2>storage</2> container which exclusively contains <3>Grog</3>. Players can construct this building after researching <4>Grog Distillation (Tech)</4>": "<1>グロッグの樽</1>は、<3>グロッグ</3>だけを入れる<2>収納容器</2>である。この建物は、<4>醸造技術（グロッグ）</4>を研究すると建てられる",
+ "This container can hold a total of 25 bottles.": "この容器には、合計 25 本の瓶を入れられる。",
+ "Having Grog Barrels is recommended for outposts with <1>Grog Machines</1>": "<1>グロッグ醸造器</1>のあるアウトポストには、グロッグの樽を置くことを勧める"
+}

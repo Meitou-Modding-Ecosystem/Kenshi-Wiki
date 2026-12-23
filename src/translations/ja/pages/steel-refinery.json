@@ -1,0 +1,5 @@
+{
+ "Research Requirements": "必要な研究",
+ "The <1>Steel Refinery</1> refines <2>Iron Plates</2> into <3>Steel Bars</3> for use in <4>weapon</4> and <5>armour</5> smithing. This machine uses and increases a character’s <6>Labouring</6> stat.": "<1>製鋼機</1>は、<4>武器</4>や<5>防具</5>の鍛冶に使うため、<2>鉄板</2>を<3>鋼鉄地金</3>に精錬する。この機械は、キャラクターの<6>労働</6>のステータスを使い、同時に上げる。",
+ "By default settings, Steel Refinery III requires 28 Kenshi minutes to produce 1 <1>Steel Bar</1>": "既定の設定では、製鋼機IIIが<1>鋼鉄地金</1>を 1 つ作るのに、Kenshi の時間で 28 分掛かる"
+}

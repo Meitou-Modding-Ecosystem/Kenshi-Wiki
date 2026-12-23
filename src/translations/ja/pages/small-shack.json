@@ -1,0 +1,6 @@
+{
+ "Small House Building Info": "小さな家の建物の情報",
+ "A <1>Small Shack</1> is the smallest and cheapest building players can <2>construct</2>. Small shacks require no research in order to build. They take very little time to build and can contain only the <3>Small Research Bench</3> level I, making this building a perfect starting platform for early-game research.": "<1>小屋(小)</1>は、プレイヤーが<2>建てられる</2>最も小さく安い建物である。小屋(小)を建てるのに研究は要らない。建てるのに掛かる時間はごくわずかで、置ける研究台はレベル I の<3>研究台(小)</3>だけなので、序盤の研究の足掛かりとして最適である。",
+ "Purchasable <1>Small Shack</1> can be located almost around the entirety of maps, usually appearing in big or major cities.": "買うことができる<1>小屋(小)</1>は、マップのほぼ全域にあり、ふつうは大きな街や主要な街に見られる。",
+ "For purchasable Small Shacks located in towns, before player bought them, they are usually private and host actual NPC residents. Entering these private shacks will trigger dialogues, and if the player remains in these private shacks, they will be attacked by the original residents. Also, after purchasing these Small Shack, the original interior will disappear.": "町にある売り物の小屋(小)は、プレイヤーが買うまではふつう私有の建物で、実際の NPC の住人が住んでいる。この私有の小屋に入ると会話が始まり、そのまま留まると元の住人に襲われる。また、小屋(小)を買うと、元の内装は消える。"
+}

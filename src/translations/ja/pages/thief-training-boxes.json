@@ -1,0 +1,9 @@
+{
+ "Estimated Build Time": "建築時間の目安",
+ "1 hr": "1 時間",
+ "Building Upgrades": "建物のアップグレード",
+ "Thief Training Boxes are a <1>training</1> objects that can be built inside of player <2>constructed</2> buildings after researching the appropriate <3>technology</3>. The Thief Training Box’s primary purpose is to improve the character’s <4>Thievery</4> statistic, without the dangers of practicing on the belongings of others.": "窃盗トレーニング箱は、しかるべき<3>技術</3>を研究すると、プレイヤーが<2>建てた</2>建物の中に作れる<1>トレーニング</1>用の設備である。主な目的は、他人の持ち物で練習する危険を冒さずに、キャラクターの<4>窃盗</4>のステータスを上げることである。",
+ "Similarly to other training equipment, a character may train only to a certain level, beyond which your character will still “train”, but no progress will be made to the next level. It is suggested to never waste time building these boxes as you can simply “steal” from bandits who are playing dead to reach high levels of thievery in seconds.": "ほかの訓練用の設備と同じく、キャラクターは決まったレベルまでしか鍛えられない。それを超えても「訓練」は続けるが、次のレベルへは進まない。この箱を作るのに時間を費やさないことを勧める。死んだふりをしている盗賊から「盗む」だけで、数秒で高いレベルの窃盗に達するからである。",
+ "Technology Needed": "必要な技術",
+ "Building Upgrades table": "建物のアップグレードの表"
+}

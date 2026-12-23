@@ -1,0 +1,15 @@
+{
+ "Stephouse": "ステップハウス",
+ "<1>Article:</1> Stephouse": "<1>記事：</1>ステップハウス",
+ "Article: Stephouse": "記事：ステップハウス",
+ "Stephouse Building Info": "ステップハウスの建物の情報",
+ "The <1>Stephouse</1> is one of the large buildings that can be constructed by the player. It requires the <2>Large Building Shells</2> research to build. It is the only structure costing 30 <3>Building Materials</3> and falls between numerous buildings in cost, meaning it has no direct comparisons or counterparts. Below are listed its neighbors in comparison:": "<1>ステップハウス</1>は、プレイヤーが建てられる大型の建物の 1 つである。建てるには<2>大型の建物の骨組み</2>の研究が必要である。<3>建築資材</3>を 30 使う唯一の建物で、費用が多くの建物の中間に当たるため、直接比べられる相手がない。以下に、費用の近い建物との比較を挙げる。",
+ "At 24 Building Materials is the <1>Longhouse</1> which yields a narrower and modestly smaller total floor-space. Both of them have elevated segments on their roof-areas that allow for considerable height advantages when using <2>Mounted Crossbows</2> and other defensive weaponry. It is recommended to build both structures with the backs or elevated platforms pointed in the direction of potential encroaching foes.": "建築資材 24 の<1>ロングハウス</1>は、より細長く、床の広さの合計はやや小さい。どちらも屋上に高くなった部分があり、<2>クロスボウ砲台I</2>などの防衛用の武器を使うときに高さの面でかなり有利になる。どちらの建物も、背面や高い足場を、敵が攻めてきそうな方向に向けて建てることを勧める。",
+ "It is considerably large in size, being roughly equal to the 35 Building Material <1>Y-House</1> in total useable floor-space, due to the Y-House’s obstructive central roof-dome.": "かなり大きく、使える床の広さの合計は建築資材 35 の<1>Yハウス</1>とほぼ同じである。Yハウスは、屋上の中央にあるドームが邪魔になるためである。",
+ "The <1>L-House</1> at 35 Building Material is slightly more expensive and smaller, but has a straighter and unobstructed second floor, making construction on it logistically easier than the segmented second floor of the Stephouse.": "建築資材 35 の<1>Lハウス</1>は、わずかに高くて小さいが、2 階がまっすぐで遮るものがないため、区切られたステップハウスの 2 階よりも物を配置しやすい。",
+ "The Stephouse is considerably larger than the more expensive <1>Bughouse</1> at 35 Building Material, which is known to have logistical issues with defensive emplacements on its roof near the dome and thus leaves a portion of the structure indefensible.": "ステップハウスは、建築資材 35 のより高い<1>バグハウス</1>よりもかなり大きい。バグハウスは、屋上のドームの近くに防衛設備を置きにくいことで知られ、そのため建物の一部を守れない。",
+ "Its second segmented roof section is taller than all other structures with an open roof save for the <1>Watchtower</1>, which is more than twice as expensive at a 60 Building Materials and 10 <2>Iron Plates</2>": "区切られた屋上のうち高いほうの部分は、開けた屋上を持つほかのどの建物よりも高い。例外は<1>監視塔</1>だけで、こちらは建築資材 60 と<2>鉄板</2> 10 と、2 倍以上の費用が掛かる",
+ "Like the L-House, its ceiling and roof are separated into two parts. The two levels of the ceiling are connected by a ladder. Lights placed on the higher ceiling of this building will not illuminate the floor directly under them, forcing the player to use either <1>torches</1> or <2>ground-based lamps</2> for lighting.": "Lハウスと同じく、天井と屋上は 2 つの部分に分かれている。2 つの高さの天井ははしごでつながっている。この建物の高いほうの天井に付けた照明は真下の床を照らさないため、明かりには<1>たいまつ</1>か<2>床置きの照明</2>を使わなければならない。",
+ "This building can be purchased in the following cities and towns:": "この建物は、次の街や町で買える。",
+ "Stephouse building properties": "ステップハウスの建物の特性"
+}

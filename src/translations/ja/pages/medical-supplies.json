@@ -1,0 +1,5 @@
+{
+ "<1>Medical Supplies</1> are a <2>trade good</2> that can be bought and sold to make a profit. They aren’t needed in the crafting of any <3>medical items</3> and cannot be used for healing.": "<1>医療用品</1>は、売買して利益を得られる<2>交易品</2>である。<3>医療アイテム</3>の製作には必要なく、治療に使うこともできない。",
+ "Given the fact that medical supplies are not really used for patching up the wounded, one could speculate that they are more of an ancient medicine to cure some of the common diseases or some substances to strengthen the immune system.": "医療用品が実際に負傷者の手当てに使われないことを考えると、よくある病気を治す古代の薬か、免疫力を強める物質のようなものだと推測できるかもしれない。",
+ "They are sold by Trade Goods Traders in towns. They can also be found in <1>Ancient Labs</1>": "町の交易品の商人が売っている。<1>古代の研究所</1>でも見つかる"
+}

@@ -1,0 +1,7 @@
+{
+ "Rum Brewing": "ラム酒の醸造",
+ "Cactus Rum": "サボテンラム",
+ "A <1>Rum Still</1> converts <2>Cacti</2> into <3>Cactus Rum</3>": "<1>ラム蒸留器</1>は、<2>サボテン</2>を<3>サボテンラム</3>に変える",
+ "Using the Rum Still trains the <1>Cooking</1> stat, and is affected by the cooking time reduction multiplier that a higher Cooking level brings.": "ラム蒸留器を使うと<1>料理</1>のステータスが鍛えられ、料理のレベルが上がると得られる調理時間の短縮の倍率も効く。",
+ "NB This building does not require <1>Empty Rum Bottles</1> to store the Rum.": "注：この建物は、ラム酒を入れるための<1>ラム酒の空き瓶</1>を必要としない。"
+}

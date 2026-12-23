@@ -1,0 +1,5 @@
+{
+ "<1>Storage: Cactus</1> is a single-item <2>Storage</2> container which holds <3>Cactus</3>. It can be constructed after researching <4>Cactus Farming</4>": "<1>収納容器：サボテン</1>は、<3>サボテン</3>だけを入れる専用の<2>収納容器</2>である。<4>農業(サボテン)</4>を研究すると建てられる",
+ "Characters will pick up the <1>Cactus</1> from the Storage for <2>Chewsticks</2> and <3>Rum</3> crafting automatically.": "キャラクターは、<2>噛み棒</2>や<3>ラム酒</3>を作るため、自動で収納容器から<1>サボテン</1>を取り出す。",
+ "<1>NOTE:</1> The characters will auto-haul into the storage when they assigned to care for a farm. Make sure when you set multiple tasks for a character, hauling into the storage is the last thing on they list, or at least hauling into a storage is after they put the material into machines. Otherwise they will go back-and-forth between the two building.": "<1>注：</1>農地の世話を割り当てられたキャラクターは、この収納容器へ自動で運搬する。1 人に複数の仕事を設定するときは、収納容器への運搬を一覧の最後に置くか、少なくとも材料を機械に入れる仕事より後に置くこと。そうしないと、2 つの建物の間を行ったり来たりしてしまう。"
+}
