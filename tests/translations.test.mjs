@@ -27,6 +27,8 @@ test('lookup goes page, interface, name, numbers, pattern, list',()=>{
   const find=translator({page:{Bar:'Бар стр.'},interface:{Bar:'Бар',Shek:'Шек','{#} hours':'{#} ч'},names:{Hive:'Улей'},patterns:[['(.+) table','Таблица: $1'],['[A-Z]','=']]});
   assert.equal(find('Bar'),'Бар стр.');assert.equal(find('12 hours'),'12 ч');assert.equal(find('Hive table'),'Таблица: Улей');assert.equal(find('X'),'X');
   assert.equal(find('<1>Shek</1>, <2>Hive</2>'),'<1>Шек</1>, <2>Улей</2>');assert.equal(find('Unknown table'),undefined);assert.equal(find('Shek, unknown'),undefined);
+  const chinese=translator({interface:{Shek:'沙克族',Hive:'蜂巢族'},marks:{', ':'、'}});
+  assert.equal(chinese('<1>Shek</1>, <2>Hive</2>'),'<1>沙克族</1>、<2>蜂巢族</2>');
 });
 test('a translated page keeps readers in their language where it can',()=>{
   const page='<!doctype html><html lang="en"><head><title>Catun · Kenshi Wiki</title><meta name="description" content="Town."><link rel="canonical" href="https://kenshiwiki.com/catun"></head><body><details class="languages"><a href="/catun" data-language="en">English</a><a href="/ru" data-language="ru">Русский</a></details><form action="/search"></form><main><article lang="en"><h1>Catun</h1><p><a href="/hub#x">Hub</a> <a href="/other">Other</a></p></article></main></body></html>';

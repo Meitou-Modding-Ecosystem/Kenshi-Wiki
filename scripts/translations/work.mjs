@@ -26,7 +26,7 @@ if(command==='list'){
   fs.mkdirSync(dirname(queue),{recursive:true});fs.writeFileSync(queue,JSON.stringify(saved));
 }
 if(command==='titles'){
-  const find=translator(words),{categories}=buildCatalog(articleFiles()),titles=JSON.parse(fs.readFileSync('dist/search-titles.json','utf8')).map(([title])=>title);
+  const find=translator({...words,marks:language.marks}),{categories}=buildCatalog(articleFiles()),titles=JSON.parse(fs.readFileSync('dist/search-titles.json','utf8')).map(([title])=>title);
   const keys=[...new Set([...categories.keys(),...titles])].filter(title=>find(title)===undefined);
   const saved=fs.existsSync(queue)?JSON.parse(fs.readFileSync(queue,'utf8')):{};saved.interface=keys;
   fs.writeFileSync(queue,JSON.stringify(saved));

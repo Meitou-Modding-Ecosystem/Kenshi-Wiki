@@ -2,11 +2,12 @@ import fs from 'node:fs';
 import {join} from 'node:path';
 
 // alphabet: a category page lists its articles under these letters. Without one it keeps the English page's groups.
+// marks: how it joins a list of names that are translated one by one.
 // English lives at the root; every other language has its own prefix. docs/translations.md
 export const languages=[
   {code:'ru',tag:'ru',name:'Русский',pagefind:'ru',alphabet:'АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЭЮЯ'},
-  {code:'zh',tag:'zh-Hans',name:'简体中文',pagefind:'zh'},
-  {code:'ja',tag:'ja',name:'日本語',pagefind:'ja'},
+  {code:'zh',tag:'zh-Hans',name:'简体中文',pagefind:'zh',marks:{', ':'、',': ':'：'}},
+  {code:'ja',tag:'ja',name:'日本語',pagefind:'ja',marks:{', ':'、',': ':'：'}},
 ];
 export const translationsRoot='src/translations';
 export const pageFile=(code,path)=>join(translationsRoot,code,'pages',(path==='/'?'index':path.slice(1))+'.json').replaceAll('\\','/');
