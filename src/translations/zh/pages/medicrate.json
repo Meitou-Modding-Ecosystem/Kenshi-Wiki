@@ -1,0 +1,5 @@
+{
+ "The <1>Medicrate</1> is a <2>storage</2> container for <3>Medical Items</3> such as First Aid Kits and Splint Kits. Items stored in the Medicrate can be stacked in groups of five. The ability to construct this building is unlocked after researching <4>Basic First Aid Kits</4>": "<1>医疗板条箱</1>是一种用于存放急救包和夹板包等<3>医疗物品</3>的<2>储具</2>容器。医疗板条箱中的物品可以每五个堆叠一组。研究<4>基础急救包</4>后可以建造这种建筑",
+ "This container does not store Skeleton Repair Kits.": "这个容器不能存放骨人修理包。",
+ "A safe place to store your medikits.": "存放医疗包的安全之处。"
+}

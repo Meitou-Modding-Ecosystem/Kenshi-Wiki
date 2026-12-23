@@ -1,0 +1,17 @@
+{
+ "Cannibal Race": "食人族种族",
+ "Hive Race": "蜂巢族种族",
+ "Human Race": "人类种族",
+ "Shek Race": "沙克族种族",
+ "<1>Severed Limbs</1> are items which are created when a character loses a limb. Characters must be of a <2>Human</2>, <3>Shek</3>, <4>Hive</4>, or <5>Cannibal</5>/<6>Cannibal Skav</6> race in order for a limb item to be dropped for the corresponding limb. Severed limbs may be grabbed by <7>Bonedogs</7> or <8>Boneyard Wolves</8> who will eventually eat them. <9>Animals</9> never lose limbs.": "<1>残肢</1>是角色失去肢体时产生的物品。角色必须属于<2>人类</2>、<3>沙克族</3>、<4>蜂巢族</4>或<5>食人族</5>/<6>食人族斯卡夫</6>种族，相应的肢体才会掉落为物品。残肢可能会被<7>骨犬</7>或<8>埋骨地狼</8>叼走，最终被吃掉。<9>动物</9>永远不会失去肢体。",
+ "Characters with lost limbs can replace said limbs with <1>Robot Limbs</1>": "失去肢体的角色可以用<1>机械义肢</1>替换",
+ "<1>Loading screen tip:</1> Amputated limbs are a favorite treat for Bonedogs. Younger dogs get overexcited and will run off with their prize.": "<1>加载画面提示：</1>断肢是骨犬最爱的美味。年轻的狗会过于兴奋，叼着战利品跑掉。",
+ "These are the limb items which are severed from <1>Cannibal (Race)</1> characters.": "以下是从<1>食人族（种族）</1>角色身上切断的肢体物品。",
+ "These are the limb items which are severed from <1>Cannibal Skav</1> characters.": "以下是从<1>食人族斯卡夫</1>角色身上切断的肢体物品。",
+ "These are the limb items which are severed from characters which are <1>Hive Prince</1>, <2>Hive Soldier Drone</2>, and <3>Hive Worker Drone</3>": "以下是从<1>蜂巢族王子</1>、<2>蜂巢族兵蜂</2>和<3>蜂巢族工蜂</3>角色身上切断的肢体物品",
+ "These are the limb items which are severed from characters which are <1>Southern Hive Prince</1>, <2>Southern Hive Soldier Drone</2>, and <3>Southern Hive Worker Drone</3>": "以下是从<1>南方蜂巢族王子</1>、<2>南方蜂巢族兵蜂</2>和<3>南方蜂巢族工蜂</3>角色身上切断的肢体物品",
+ "These are the limb items which are severed from characters which are <1>Deadhive Prince</1>, <2>Deadhive Soldier</2>, and <3>Deadhive Worker</3>": "以下是从<1>僵尸蜂巢族王子</1>、<2>僵尸蜂巢族士兵</2>和<3>僵尸蜂巢族工蜂</3>角色身上切断的肢体物品",
+ "These are the limb items which are severed from characters which are <1>Greenlander</1> and <2>Scorchlander</2>": "以下是从<1>绿原之子</1>和<2>焦土之子</2>角色身上切断的肢体物品",
+ "These are the limb items which are severed from <1>Shek</1> characters.": "以下是从<1>沙克族</1>角色身上切断的肢体物品。",
+ "Severed limbs retain the original shape, size, skin colour and muscle mass as it’s ex-owner. Except in the case where a Bonedog grabs it, where they scale in size with the dog.": "残肢保留原主人的形状、大小、肤色和肌肉量。例外是被骨犬叼走时，它的大小会随狗的体型缩放。"
+}

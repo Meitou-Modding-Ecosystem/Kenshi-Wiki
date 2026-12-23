@@ -1,0 +1,6 @@
+{
+ "You have something that belongs to the Slave Traders... And we're here to reclaim it!": "你手里有属于奴隶商人的东西……我们是来收回的！",
+ "<1>Slave Capture</1> is an <2>Event</2> that can trigger when recruiting an <3>Escaped Slave</3> or <4>Slave Escapee</4> via dialog, or if a visiting soldier from the <5>United Cities</5> spots an <6>ex-slave or escaped slave status</6> character.": "<1>抓捕奴隶</1>是一个<2>事件</2>，可能在通过对话招募<3>逃跑的奴隶</3>或<4>逃亡奴隶</4>时触发，或者在来访的<5>联合城</5>士兵发现处于<6>前奴隶或逃亡奴隶状态</6>的角色时触发。",
+ "Once triggered the <1>Slave Traders</1> will send an assault to the <2>Player’s</2> <3>Base</3>, this assault will consist of 1-2 squads, each made up of 7-14 <4>Slaver Caravan Guards</4>, 0-1 <5>Slaver Heavy guard</5>, led by a <6>Slaver Caravan Boss</6>": "触发后，<1>奴隶商人</1>会向<2>玩家</2>的<3>基地</3>发起进攻，进攻由 1-2 支小队组成，每队有 7-14 名<4>奴隶主商队警卫</4>、0-1 名<5>奴隶主的保镖警卫</5>，由一名<6>奴隶主商队老大</6>率领",
+ "When the assault arrives, the War Leader will give a short speech before ordering the attack to begin, attacking characters and gates, and kidnapping downed characters. Any kidnapped characters will be enslaved and then delivered to a slave camp.": "进攻部队抵达后，战争领袖会发表简短的讲话，然后下令开始进攻，攻击角色和大门，并绑架倒下的角色。被绑架的角色会被奴役，然后送往奴隶营地。"
+}

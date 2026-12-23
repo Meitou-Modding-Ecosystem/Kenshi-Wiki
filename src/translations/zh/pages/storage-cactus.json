@@ -1,0 +1,5 @@
+{
+ "<1>Storage: Cactus</1> is a single-item <2>Storage</2> container which holds <3>Cactus</3>. It can be constructed after researching <4>Cactus Farming</4>": "<1>储具：仙人掌</1>是一种存放<3>仙人掌</3>的单一物品<2>储具</2>容器。研究<4>仙人掌作物</4>后可以建造它",
+ "Characters will pick up the <1>Cactus</1> from the Storage for <2>Chewsticks</2> and <3>Rum</3> crafting automatically.": "角色会自动从储具中取出<1>仙人掌</1>来制作<2>嚼棒</2>和<3>朗姆酒</3>。",
+ "<1>NOTE:</1> The characters will auto-haul into the storage when they assigned to care for a farm. Make sure when you set multiple tasks for a character, hauling into the storage is the last thing on they list, or at least hauling into a storage is after they put the material into machines. Otherwise they will go back-and-forth between the two building.": "<1>注意：</1>角色被指派照看农场时，会自动把产物搬运到储具。给角色设置多项任务时，请确保搬运到储具是列表中的最后一项，或至少排在他们把材料放入机器之后。否则他们会在两座建筑之间来回奔走。"
+}

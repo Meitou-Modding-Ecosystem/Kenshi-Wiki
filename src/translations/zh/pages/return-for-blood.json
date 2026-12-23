@@ -1,0 +1,13 @@
+{
+ "I'm back for battle! So let's see if you've got the skills to match your bark, mutt!": "我回来应战了！来看看你的本事是否配得上你的叫嚣，杂种狗！",
+ "Shek Warrior War Leader": "沙克族战士战争领袖",
+ "<1>Return for Blood</1> is an event that can trigger if you refuse to pay tribute during the <2>Tribute Round</2> or <3>Return for Tribute</3> events.": "<1>血之回归</1>是一个事件，如果你在<2>祭品回合</2>或<3>祭品之回归</3>事件中拒绝进贡，就可能触发。",
+ "<1>Shek Challengers</1> 120-180 hours, 100% chance": "<1>沙克族挑战者</1> 120-180 小时，100% 的几率",
+ "It also requires that <1>Esata</1>, <2>Bugmaster</2>, <3>Phoenix</3>, <4>Seto</4>, <5>Bayan</5> to all not be killed or captured, and that the player is <6>not</6> allied to the <7>Shek Kingdom</7>": "它还要求<1>艾萨塔</1>、<2>虫师</2>、<3>菲尼克斯</3>、<4>濑户</4>、<5>巴彦</5>都没有被杀死或抓获，并且玩家<6>没有</6>与<7>沙克王国</7>结盟",
+ "If all the conditions are met, the <1>Shek Kingdom</1> will trigger an assault on the player’s base.": "如果满足所有条件，<1>沙克王国</1>会向玩家的基地发起进攻。",
+ "This assault will consist of 1 ~ 2 squads, each made up of (set to 8 individuals):": "进攻由 1 ~ 2 支小队组成（设定为 8 人），每队包括：",
+ "<1>Shek Scouts</1> and 6 ~ 9 <2>Shek Warriors</2>": "<1>沙克族侦查兵</1>和 6 ~ 9 名<2>沙克族战士</2>",
+ "Once the assault arrives the leader will taunt the player in a short speech, then attack the player’s base and characters.": "进攻部队抵达后，领袖会发表简短的讲话嘲讽玩家，然后攻击玩家的基地和角色。",
+ "If the assault is victorious, they’ll leave the player’s base shortly after, and <1>Return for Tribute</1> will trigger in 72 ~ 150 hours (~4.6 days).": "如果进攻获胜，他们会在不久后离开玩家的基地，72 ~ 150 小时（约 4.6 天）后会触发<1>祭品之回归</1>。",
+ "If the assault is defeated, <1>Shek Challengers</1> will trigger in 120 ~ 180 hours (~6.25 days)": "如果进攻被击败，120 ~ 180 小时（约 6.25 天）后会触发<1>沙克族挑战者</1>"
+}

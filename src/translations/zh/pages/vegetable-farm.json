@@ -1,0 +1,16 @@
+{
+ "Farm Info & Building Requirements": "农场信息与建造要求",
+ "A <1>Vegetable Farm</1> produces <2>Greenfruit</2><3/> It can be farmed most efficiently in areas with the Green <4>Environment</4>. Greenfruit can also be grown inside an Arid or Swamp environment, as long as there is more than 0% of Green environment there as well. This building requires no research in order to construct it.": "<1>蔬菜农场</1>产出<2>绿果</2><3/>在具有苍翠<4>环境</4>的区域种植效率最高。绿果也可以在干旱或沼泽环境中种植，只要那里的苍翠环境也高于 0%。建造这种建筑不需要任何研究。",
+ "There are three different sizes of Vegetable Farm, Vegetable Farm S, Vegetable Farm M, and Vegetable Farm L. Each level of Vegetable Farm can be upgraded to the next without having to remove and replant the field. You will, however, lose all growth progress on the current crop.": "蔬菜农场有三种大小：蔬菜农场 s、蔬菜农场 m 和蔬菜农场 l。每一级蔬菜农场都可以升级为下一级，不必拆除并重新种植田地。不过，你会失去当前作物的全部生长进度。",
+ "There are currently no building options for a Vegetable Farm XL.": "目前没有建造蔬菜农场 xl 的选项。",
+ "Costs 10 greenfruit to build": "建造花费 10 个绿果",
+ "Takes 23.33 in-game hours to fully grow at 100% fertility": "100% 肥力下需要 23.33 游戏小时完全长成",
+ "Must be harvested within 18 in-game hours of reaching 100% growth": "必须在生长达到 100% 后 18 游戏小时内收获",
+ "Uses 10 buckets of <1>Water</1> per day, assuming no rain and default usage multiplier.": "假设不下雨且使用默认用量乘数，每天使用 10 桶<1>水</1>。",
+ "Upgrade cost from Vegetable Farm S is 15 greenfruit": "从蔬菜农场 s 升级的花费为 15 个绿果",
+ "Costs 25 greenfruit to build.": "建造花费 25 个绿果。",
+ "Takes 23.33 in game hours to fully grow at 100% fertility": "100% 肥力下需要 23.33 游戏小时完全长成",
+ "Upgrade cost from Vegetable Farm M is 15 greenfruit": "从蔬菜农场 m 升级的花费为 15 个绿果",
+ "Costs 40 greenfruit to build": "建造花费 40 个绿果",
+ "Subsections of Farm Info & Building Requirements": "农场信息与建造要求的子章节"
+}

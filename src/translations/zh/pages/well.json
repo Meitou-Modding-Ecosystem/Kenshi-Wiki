@@ -1,0 +1,14 @@
+{
+ "Required Research": "所需研究",
+ "Well Upgrades": "水井升级",
+ "Groundwater": "地下水",
+ "Well is a structure for drawing <1>Water</1> from the ground.": "水井是从地下抽取<1>水</1>的建筑。",
+ "The output of your wells will depend on location, <1>Prospecting</1> should be used to find a suitable area to build, generally near bodies of water.": "水井的产量取决于位置，应当用<1>勘探中</1>来寻找合适的建造区域，一般在水体附近。",
+ "Watering can be automated by selecting a worker, press <1>Shift+RMouse</1> on the Well/I, II, III, then release on the inventory button. This will create jobs allowing you to arrange order of the assigned jobs so you can bring water to the farm from your well or water tanks.": "浇水可以自动化：选中一名工人，对水井/I、II、III 按下 <1>Shift+鼠标右键</1>，然后在物品栏按钮上松开。这会创建工作，你可以安排所指派工作的顺序，从水井或水箱把水送到农场。",
+ "Always look at your jobs to see what was assigned after <1>Shift+RMouse</1> to make sure your character(s) are doing the work in the correct order or desired order.": "使用 <1>Shift+鼠标右键</1>后，务必查看你的工作列表，看看指派了什么，确保角色按正确或想要的顺序工作。",
+ "Wells 2": "2级水井",
+ "6 x <1>Building Materials</1>, 4 <2>Iron Plates</2>": "6 x <1>建筑材料</1>，4 <2>铁板</2>",
+ "Wells 3": "3级水井",
+ "9 x <1>Building Materials</1>, 6 <2>Iron Plates</2>": "9 x <1>建筑材料</1>，6 <2>铁板</2>",
+ "Well Upgrades table": "水井升级表格"
+}

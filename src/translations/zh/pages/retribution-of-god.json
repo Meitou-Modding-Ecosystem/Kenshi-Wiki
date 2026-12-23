@@ -1,0 +1,16 @@
+{
+ "High Paladins": "高级圣骑士",
+ "Holy Servants": "圣国仆人",
+ "If the raid is victorious, they will occupy the player’s base, patrolling around it, using the furniture, freeing captives, and imprisoning your characters.": "如果袭击获胜，他们会占领玩家的基地，在周围巡逻、使用家具、释放俘虏，并囚禁你的角色。",
+ "Under the divine law of the Holy Lord Phoenix, blessed be his name... I hereby arrest those responsible for the brutalisation of one of Okran's purest of children... For the attack on a High Inquisitor of the holy order... Light of Okran, guide my sword!": "根据圣主菲尼克斯的神圣律法，愿他的名受祝福……我在此逮捕那些残害奥克兰最纯洁孩子之一的人……因袭击圣教团的高级审判官……奥克兰之光，请指引我的剑！",
+ "<1>High Inquisitor Seta</1> or a standard <2>Inquisitor</2>": "<1>高级审判官塞塔</1>或普通的<2>审判官</2>",
+ "<1>Retribution of God</1> is an event that can occur if the player’s outpost is within 7,000 meters of a <2>Holy Nation</2> owned location, and <3>Valtena</3>, or both him and <4>Seta</4>, are killed or captured.": "<1>上帝的惩罚</1>是一个事件，如果玩家的前哨站位于<2>圣国</2>拥有的地点 7,000 米范围内，且<3>瓦尔特纳</3>或他与<4>塞塔</4>两人被杀死或抓获，就可能发生。",
+ "(Note: There is supposed to be a variant for just Seta killed as well, but due to a bug it cannot trigger. when seta is captured, the squad will directly spawn at seta’s location)": "（注意：本来也应该有一种只有塞塔被杀的变体，但由于漏洞无法触发。当塞塔被抓获时，小队会直接刷新在塞塔所在的位置）",
+ "It has up to a 50% chance of triggering if within 4,000 meters of a <1>Holy Nation</1> location and scales down with distance until it reaches a 0% chance at 7,000 meters.": "在<1>圣国</1>地点 4,000 米以内时，最多有 50% 的几率触发，随距离递减，在 7,000 米处达到 0%。",
+ "Once triggered, <1>The Holy Nation</1> will launch an assault on the player’s base. It will consist of 2 or 3 squads (~30 individuals).": "触发后，<1>圣国</1>会向玩家的基地发起进攻，由 2 或 3 支小队组成（约 30 人）。",
+ "The first consisting of 5 <1>Paladins</1> and 3 <2>Inquisitors</2> led by <3>High Inquisitor Seta</3>": "第一支由 5 名<1>圣骑士</1>和 3 名<2>审判官</2>组成，由<3>高级审判官塞塔</3>率领",
+ "While the 2nd and potential 3rd consist of": "第二支以及可能的第三支包括",
+ "In the event that <1>Seta</1> is not available to lead the assault, the first squad will not spawn, and the third squad that normally only has a chance to spawn will be guaranteed to accompany the assault.": "如果<1>塞塔</1>无法率领进攻，第一支小队不会刷新，而通常只有一定几率刷新的第三支小队必定会随同进攻。",
+ "After arriving at the outpost, the War Leader will issue the arrest of the character or characters responsible for the attack on a High Inquisitor and then order his men to attack the outpost and the player characters inside it.": "抵达前哨站后，战争领袖会宣布逮捕对袭击高级审判官负责的角色，然后命令手下攻击前哨站和里面的玩家角色。",
+ "If the raid is defeated, it will trigger a <1>Wrath of God</1> event in 36-80 hours.": "如果袭击被击败，36-80 小时后会触发<1>上帝之怒</1>事件。"
+}

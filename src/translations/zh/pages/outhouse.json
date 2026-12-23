@@ -1,0 +1,5 @@
+{
+ "Outhouse Building Info": "厕所建筑信息",
+ "An Outhouse is a <1>building</1> type available from the “Buildings” category of the Build Menu. It requires 1 <2>Building Material</2> to construct and has to be placed outside as it is still a type of building (a slight hint may be found its name). It allows your character to sit in it (by assigning a “worker” to it), presumably acting like any other chair in the game - reducing the hunger rate of said character. It is researched with a <3>Random Furniture</3> blueprint.": "厕所是建造菜单“建筑”类别中的一种<1>建筑物</1>。建造需要 1 份<2>建筑材料</2>，而且必须放在室外，因为它仍然是一种建筑（从英文名 Outhouse 中或许能看出一点提示）。它可以让角色坐在里面（给它指派一名“工人”），作用大概与游戏中其他椅子相同——降低该角色的饥饿速度。它通过<3>随机家具</3>蓝图来研究。",
+ "Door Condition - always open": "门的耐久 - 始终敞开"
+}

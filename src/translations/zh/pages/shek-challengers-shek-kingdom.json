@@ -1,0 +1,17 @@
+{
+ "Shek Warrior War Leader": "沙克族战士战争领袖",
+ "Shek Warriors": "沙克族战士",
+ "Well fought, enemy... Well fought. Rumour has it the last warriors to fight you are still licking their wounds... But I'll believe your strength only when I bleed from it with my own blood! So show me what you've got!": "打得好，敌人……打得好。传闻上一批与你交战的战士还在舔伤口……但只有当我自己的血因你的力量而流淌时，我才会相信！所以让我看看你的本事！",
+ "<1>Shek Challengers</1> is an event that can trigger if you defeat any of the following events:": "<1>沙克族挑战者</1>是一个事件，如果你击败了以下任一事件，就可能触发：",
+ "<1>Return For Tribute</1> Instant, 100% chance": "<1>祭品之回归</1> 立即，100% 的几率",
+ "<1>Enemy Hunt</1> (30%, 72 ~ 150 hours) (~4.6 days)": "<1>敌人猎杀</1>（30%，72 ~ 150 小时）（约 4.6 天）",
+ "<1>Tribute Round</1> (100%, 6 ~ 12 hours) (~0.4 days)": "<1>祭品回合</1>（100%，6 ~ 12 小时）（约 0.4 天）",
+ "<1>Return For Blood</1> (100%, 120 ~ 180 hours) (~6.3 days)": "<1>血之回归</1>（100%，120 ~ 180 小时）（约 6.3 天）",
+ "<1>Return For Tribute</1> (100%, 48 ~ 72 hours) (~2.5 days)": "<1>祭品之回归</1>（100%，48 ~ 72 小时）（约 2.5 天）",
+ "<1>Shek Revenge</1> (60%, 200 ~ 272 hours) (~9.8 days)": "<1>沙克族复仇</1>（60%，200 ~ 272 小时）（约 9.8 天）",
+ "It also requires that <1>Bayan</1>, <2>Esata</2>, <3>Seto</3>, <4>Bugmaster</4>, and <5>Phoenix</5> to all not be killed or captured and be <6>not</6> allied to <7>Shek Kingdom</7>": "它还要求<1>巴彦</1>、<2>艾萨塔</2>、<3>濑户</3>、<4>虫师</4>和<5>菲尼克斯</5>都没有被杀死或抓获，并且<6>没有</6>与<7>沙克王国</7>结盟",
+ "Once the conditions are met, the <1>Shek Kingdom</1> will launch an assault composed of 3 ~ 4 squads (an average of 20 individuals) composed of:": "条件满足后，<1>沙克王国</1>会发起进攻，由 3 ~ 4 支小队（平均 20 人）组成，包括：",
+ "Once the assault arrives, the war leader will make a short speech about how they want to fight you, before launching their assault.": "进攻部队抵达后，战争领袖会发表简短的讲话，说他们想与你一战，然后发起进攻。",
+ "If victorious, the assault will leave shortly after, and a <1>Return For Tribute</1> event will trigger almost instantly. If defeated, the <2>Shek Revenge</2> event will trigger in 72-150 hours.": "如果获胜，进攻部队会在不久后离开，<1>祭品之回归</1>事件几乎会立即触发。如果被击败，72-150 小时后会触发<2>沙克族复仇</2>事件。",
+ "This event is known as “Shek Assault (loss trigger)” in <1>FCS</1>": "该事件在 <1>FCS</1> 中称为“Shek Assault (loss trigger)”"
+}

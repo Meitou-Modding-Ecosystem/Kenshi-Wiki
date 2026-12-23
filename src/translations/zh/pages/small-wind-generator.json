@@ -1,0 +1,6 @@
+{
+ "A <1>Small Wind Generator</1> is a <2>building</2> which produces <3>power</3> via wind. After the initial cost of construction, Small Wind Generators generate power without any additional resource cost.": "<1>小型风力发电机</1>是通过风产生<3>电力</3>的<2>建筑物</2>。在最初的建造花费之后，小型风力发电机发电不需要任何额外的资源。",
+ "Small Wind Generators currently produce +0.25 power for every 1% of wind in the area, meaning a Small Wind Generator can generate up to a maximum of 25 power generated.": "目前，区域内每 1% 的风力可使小型风力发电机产生 +0.25 电力，这意味着小型风力发电机最多可产生 25 电力。",
+ "Unlike the <1>Wind Generator</1>, the Small Wind Generator has an arbitrary number as a minimum amount of a wind required (1.12 mph) and is able to produce power nearly 100% of the time. The drawback to its reliability is that it has half the potential power output of the Wind Generator and a mere quarter of the upgraded Wind Generator II. Also unlike the <2>Wind Generator</2>, the Small Wind Generator may be built on the roof of <3>Player-Owned Buildings in Town</3>, which might help if a town has a weak power grid, or the if player is planning to use a lot of power.": "与<1>风力发电机</1>不同，小型风力发电机所需的最低风力是一个随意设定的数值（1.12 mph），几乎 100% 的时间都能发电。这种可靠性的代价是，它的潜在发电量只有风力发电机的一半，仅为升级后的2级风力发电机的四分之一。同样与<2>风力发电机</2>不同的是，小型风力发电机可以建在<3>城镇中玩家拥有的建筑</3>的屋顶上，如果某个城镇电网较弱，或玩家打算使用大量电力，这可能会有帮助。",
+ "Power Output: +25": "输出电力：+25"
+}

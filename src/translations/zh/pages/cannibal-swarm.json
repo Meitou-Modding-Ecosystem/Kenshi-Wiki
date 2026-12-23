@@ -1,0 +1,7 @@
+{
+ "Meat! Meat! MEAT!": "肉！肉！肉！！",
+ "Cannibal War Leader": "食人族战争领袖",
+ "<1>Cannibal Swarm</1> is an <2>Event</2> that can trigger if the <3>Player</3> defeats the <4>Cannibal Raid</4> or <5>Scrawny Raid</5> events.": "<1>食人族群</1>是一个<2>事件</2>，如果<3>玩家</3>击败了<4>食人族偷袭</4>或<5>骨瘦食人族偷袭</5>事件，就可能触发。",
+ "Once triggered, the Cannibals will send an assault to the player’s base. This assault will consist of 2-11 squads, with more spawning if the squads spawned are smaller, and fewer spawning if the squads are larger. These squads will consist of most often 6-25 <1>Cannibals</1>, and less often 10-35 <2>Scrawny Cannibals</2>": "触发后，食人族会向玩家的基地发起进攻。进攻由 2-11 支小队组成，刷新的小队越小则数量越多，越大则数量越少。这些小队最常由 6-25 名<1>食人族</1>组成，较少见地由 10-35 名<2>干瘦食人族</2>组成",
+ "When the assault arrives the War Leader will shout “Meat!” a number of times, before the attack begins. At which point the cannibals will begin attacking gates and characters, and kidnapping fallen characters to take back to their village or camp. Characters taken will be eaten later if not rescued.": "进攻部队抵达后，战争领袖会大喊几次“肉！”，然后进攻开始。食人族会攻击大门和角色，并绑架倒下的角色带回他们的村庄或营地。被带走的角色如果没有被救出，之后会被吃掉。"
+}

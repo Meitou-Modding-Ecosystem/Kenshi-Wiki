@@ -1,0 +1,5 @@
+{
+ "<1>Storage: Chainmail</1> is a <2>storage</2> container which exclusively contains <3>Chainmail Sheets</3>. Players can construct this building after researching <4>Storage Boxes: Crafting</4>. It is the only type of storage of industrial materials that must be placed <5>inside</5> a building. This is perhaps an oversight or a tribute to the delicate nature of the chainmail.": "<1>储具：链甲</1>是一种专门存放<3>链甲薄片</3>的<2>储具</2>容器。研究<4>储物盒：制作</4>后，玩家可以建造这种建筑。它是唯一必须放在建筑<5>内部</5>的工业材料储具。这也许是个疏忽，也许是在致敬链甲的精致。",
+ "This container can hold a total of 25 <1>Chainmail Sheets</1>": "这个容器总共可以存放 25 块<1>链甲薄片</1>",
+ "This storage container was introduced in version 0.67.0. It shares the exact same model in-game as <1>Storage: Armour Plate</1>. When it was added, <2>Storage: Leather</2> also shared the same model.": "这种储存容器在 0.67.0 版本中加入。它在游戏中的模型与<1>储具：铠甲原板</1>完全相同。刚加入时，<2>储具：皮革</2>也使用同一模型。"
+}

@@ -1,0 +1,11 @@
+{
+ "Fist injury": "拳头受伤",
+ "<1>Crab Armour</1> is a Heavy Armour that is equipped in the Body Armour slot. It is the body armour with the highest cut and harpoon resistance.": "<1>蟹型盔甲</1>是一件装备在躯干铠甲栏位的重甲。它是切割和鱼叉抗性最高的躯干铠甲。",
+ "It can be crafted if a blueprint is bought from the <1>Crab Raiders</1> and is part of a Crab Armour “set” together with <2>Crab Helmet</2>, <3>Crab Trousers</3> and <4>Crab Shoes</4>": "如果从<1>螃蟹掠夺者</1>那里购买了蓝图，就可以制作它。它与<2>蟹型头盔</2>、<3>蟹型裤</3>和<4>蟹型鞋</4>一起组成蟹型盔甲“套装”",
+ "This armour has inventory dimensions of <1>4x6.</1>": "这件铠甲在库存中占 <1>4x6</1> 格。",
+ "The <1>Crab Armour</1> looks like large pieces of brown scrap metal strapped over chainmail that covers the entire upper body. The chest portion is composed of a single, wide ridged plate. Two ridged plates connected to each other cover the stomach, with a smaller plate covering the crotch. A studded, rust-colored shawl covers the neck, shoulders, and upper chest.": "<1>蟹型盔甲</1>看起来像是绑在链甲上的大块棕色废金属，覆盖整个上半身。胸部由一整块宽大的带棱金属板组成。两块相连的带棱金属板覆盖腹部，一块较小的金属板覆盖裆部。一条带铆钉的铁锈色披肩覆盖颈部、肩部和上胸部。",
+ "Heavy Armour Class · Metal Plates": "重甲级别 · 金属板",
+ "The blueprint can be bought from a <1>Crabsmith</1>": "可以从<1>螃蟹工匠</1>那里购买蓝图",
+ "90 is the most Cut Resistance an item can have. If this was not the case, then Crab Armour would have 90.75% Cut Resistance at Masterwork quality.": "90 是物品所能拥有的最高切割抗性。如果不是这样，蟹型盔甲在杰作品质下的切割抗性将达到 90.75%。",
+ "Although Crab Armour has insane damage mitigation, it comes at the cost of a crippling 50% Dexterity penalty, -10 attack as well as a combat speed penalty. It is suggested to use this armour only when training Assassination, Toughness, Attack, Defense or Dodge.": "虽然蟹型盔甲有惊人的减伤能力，但代价是严重的 50% 灵巧性惩罚、-10 攻击以及战斗速度惩罚。建议只在训练暗杀、韧性、攻击、防御或躲闪时使用这件铠甲。"
+}

@@ -1,0 +1,6 @@
+{
+ "<1>Electrical Workbench</1> is a <2>Crafting</2> station which converts <3>Copper</3> into <4>Electrical Components</4>, at a one-to-one ratio. This station uses and trains the <5>Science</5> stat of its worker.": "<1>电子工作台</1>是一种<2>制作</2>工作台，以一比一的比例把<3>铜</3>转化为<4>电气元件</4>。这个工作台使用并训练工人的<5>科学</5>属性。",
+ "Players can construct this building after researching <1>Electrical Crafting</1>": "研究<1>电力锻造技术</1>后，玩家可以建造这种建筑",
+ "Consumes 10 Power": "消耗 10 电力",
+ "1 Worker": "1 名工人"
+}

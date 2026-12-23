@@ -1,0 +1,19 @@
+{
+ "Research Requirements": "研究要求",
+ "Farming Plots": "种植地块",
+ "A Cotton Farm produces <1>cotton</1>, which can be used to make <2>fabric</2>. It can be farmed most efficiently in areas with the Green <3>Environment</3>": "棉花农场出产<1>棉花</1>，可以用来制作<2>布料</2>。在有苍翠<3>环境</3>的地区种植效率最高",
+ "Contrary to the description, cotton can also be grown inside an Arid or Swamp environment, as long as there is more than 0% of Green environment there as well.": "与描述相反，只要当地苍翠环境的比例高于 0%，棉花也可以在干旱或沼泽环境中种植。",
+ "2 cotton and 2 books": "2 个棉花和 2 本书",
+ "Requires 10 crops to build": "建造需要 10 个作物",
+ "Produces 30 crops": "产出 30 个作物",
+ "Takes 30 in game hours to fully grow at 100% fertility": "在 100% 肥力下需要 30 个游戏小时才能完全成熟",
+ "Must be harvested within 20 in-game hours": "必须在 20 个游戏小时内收获",
+ "Uses 6 buckets of water per day, assuming no rain.": "假设没有下雨，每天用水 6 桶。",
+ "Requires 25 crops to build": "建造需要 25 个作物",
+ "Produces 56 crops": "产出 56 个作物",
+ "Takes 30 in-game hours to fully grow at 100% fertility": "在 100% 肥力下需要 30 个游戏小时才能完全成熟",
+ "Requires 40 crops to build": "建造需要 40 个作物",
+ "Produces 90 crops": "产出 90 个作物",
+ "Requires 60 crops to build": "建造需要 60 个作物",
+ "Produces 121 crops": "产出 121 个作物"
+}

@@ -1,0 +1,17 @@
+{
+ "<1>Positive Multiplier:</1><2/>There are no races which have positive experience multipliers for this stat.": "<1>正倍数：</1><2/>没有任何种族在该属性上有正的经验倍数。",
+ "Main article: <1>Meitou</1>": "主条目：<1>Meitou</1>",
+ "Weapon Skill - Katana": "武器技能 - 武士刀",
+ "Katana Class Weapons": "武士刀类武器",
+ "Meitou quality weapon locations": "铭物品质武器地点",
+ "<1>Katanas</1> are a class of <2>weapons</2> that specialize in cutting damage. They are a very commonly found weapon type, and their low weight makes them easy for beginners to use.": "<1>武士刀</1>是一类专注于切割伤害的<2>武器</2>。它们是非常常见的武器类型，重量轻，因此初学者很容易使用。",
+ "Katanas are offensive weapons, featuring attack bonuses and defense penalties, as well as a high blood loss multiplier. A major characteristic of Katanas are big penalties for armour penetration and robot damage, making them a poor choice for the latter stages of the game. However, they are quite useful against early-game enemies, who are predominantly humans in little to no armor.": "武士刀是进攻型武器，具有攻击加成和防御惩罚，以及很高的失血倍率。武士刀的一个主要特点是在穿甲和对机器人伤害方面有很大的惩罚，因此不适合游戏后期。不过，它们对付游戏早期的敌人相当有用，因为那些敌人主要是几乎没有铠甲的人类。",
+ "They feature a two-hit combo attack (called Downward Combo) that makes them particularly useful when fighting animals or singular weak opponents but leaves their wielder vulnerable to getting hit in battles with multiple foes. The combo attack is the only weapon animation<1/> which has less than 100 power (100% of the weapon’s damage). It makes up for this by attacking twice: the power of the first strike is 80 and the second one is 60. Unfortunately, though, Downward Combo is usually too slow_[clarify]_ to land the second hit on an opponent if they were staggered by another attack. This leads to overall less damage over time when compared to weapon types like <2>Sabres</2> or <3>Polearms</3>": "它们具有两连击攻击（称为 Downward Combo），这使它们在对付动物或单个弱小对手时特别有用，但在与多个敌人战斗时会使使用者更容易被击中。该连击是唯一威力低于 100（武器伤害的 100%）的武器动画<1/>。它通过攻击两次来弥补：第一击的威力为 80，第二击为 60。不过遗憾的是，如果对手已被其他攻击打得踉跄，Downward Combo 通常太慢_[需要说明]_，无法命中第二击。因此，与<2>军刀</2>或<3>长柄刀</3>等武器类型相比，总体的持续伤害更低",
+ "Katana Weapon Skill description": "武士刀技能描述",
+ "Most Katanas can be wielded as secondary weapons.": "大多数武士刀可以用作副武器。",
+ "Can only be equipped as a main weapon": "只能装备为主武器",
+ "Each Katana type has a Meitou quality version. The Wakizashi is one of the few weapon types in the game which have multiple (3, in this case) units with Meitou quality. <1>Dimak</1>’s <2>Ninja Blade</2> is one of the most easily acquirable Meitou weapons but deals less damage than most Edgewalker Katanas.": "每种武士刀都有铭物品质的版本。胁差是游戏中少数有多个（此处为3个）单位持有铭物品质的武器类型之一。<1>迪玛克</1>的<2>忍者之刃</2>是最容易获得的铭物武器之一，但造成的伤害低于大多数刃行者武士刀。",
+ "Not counting attacks used when crippled, or Martial Arts as they are not an actual weapon": "不包括残废时使用的攻击，也不包括武术，因为它们不是真正的武器",
+ "This is statistically true, but probably a quite negligible factor, as this is not the only attack animation in use": "从统计上看这是事实，但可能是一个相当微不足道的因素，因为这不是唯一使用的攻击动画",
+ "Katana Class Weapons table": "武士刀类武器表格"
+}

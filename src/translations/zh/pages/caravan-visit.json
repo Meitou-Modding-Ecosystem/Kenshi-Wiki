@@ -1,0 +1,7 @@
+{
+ "What are you after, drifter? I've got food, meds, all the supplies you need.": "你想要什么，漂流者？我有食物、药品，你需要的补给应有尽有。",
+ "<1>Caravan Visit</1> is an <2>Event</2> that can trigger if the player has an outpost within 11,000 meters of <3>Trader’s Edge</3>. It cannot trigger if the player is an enemy of the <4>Traders Guild</4>": "<1>商队来访</1>是一个<2>事件</2>，如果玩家在<3>商人边境</3> 11,000 米范围内有前哨站，就可能触发。如果玩家与<4>商人行会</4>为敌，则无法触发",
+ "When the conditions have been fulfilled, the event has a 20% chance to trigger each day if the <1>player’s base</1> is within 6,000 meters of <2>Trader’s Edge</2>, this chance scales down with distance until it hits 0% chance at 11,000 meters.": "条件满足后，如果<1>玩家的基地</1>位于<2>商人边境</2> 6,000 米以内，事件每天有 20% 的几率触发，几率随距离递减，在 11,000 米处降为 0%。",
+ "Once triggered, the <1>Trader’s Guild</1> will send a caravan to the player’s base, consisting of 7-11 <2>Caravan Guards</2> and 1-3 <3>Pack Beasts</3>, led by a <4>Caravan Trader Boss</4>": "触发后，<1>商人行会</1>会向玩家的基地派出一支商队，由 7-11 名<2>商队警卫</2>和 1-3 只<3>驮兽</3>组成，由一名<4>商队商人老大</4>率领",
+ "When the caravan arrives, the leader will shout out asking the player to come trade. If the player does so, they will be met with a selection from the items below. Note however, the caravan lacks any money to buy items from the player, unless the player has already purchased something from them.": "商队抵达后，领袖会喊话请玩家过来交易。如果玩家照做，就可以从下列物品中选购。不过请注意，商队没有钱向玩家购买物品，除非玩家已经从他们那里买过东西。"
+}

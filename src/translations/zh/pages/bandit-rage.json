@@ -1,0 +1,6 @@
+{
+ "I AM SERIOUSLY PISSED! You bastards are gonna be sorry you stabbed me in the face!! Ain't nobody does that to the Dust Bandits and gets away! GET 'EM!!!": "老子真的火了！你们这帮混蛋会后悔捅了我的脸！！没人能对砂之土匪帮干这种事还能跑掉！给我上！！！",
+ "<1>Bandit Rage</1> is an <2>Event</2> that can trigger in response to stabbing the <3>Dust Boss</3> War Leader during dialog in the <4>Bandit Demands</4> event.": "<1>土匪之怒</1>是一个<2>事件</2>，在<4>土匪需求</4>事件的对话中刺伤<3>砂之老大</3>战争领袖后可能作为回应触发。",
+ "Once the conditions have been fulfilled, the <1>Dust Bandits</1> will send an assault to the <2>player’s base</2>. This assault will consist of 3-6 squads, each made up of 0-4 <3>Dust Bandit Bowmen</3>, 5-10 <4>Dust Bandits</4>, led by a <5>Dust Boss</5>": "条件满足后，<1>砂之土匪帮</1>会向<2>玩家的基地</2>发起进攻。进攻由 3-6 支小队组成，每队有 0-4 名<3>砂之土匪帮弓箭手</3>、5-10 名<4>砂之土匪帮</4>，由一名<5>砂之老大</5>率领",
+ "Once the assault arrives the War Leader will give a short speech before ordering the attack to begin, attacking gates and characters, and liberating captives. If the attackers are victorious, the <1>Bandit Demands</1> event will trigger in 40-50 hours.": "进攻部队抵达后，战争领袖会发表简短的讲话，然后下令开始进攻，攻击大门和角色，并解救俘虏。如果进攻者获胜，40-50 小时后会触发<1>土匪需求</1>事件。"
+}

@@ -1,0 +1,7 @@
+{
+ "<1>Armour Storage</1> are containers that can be built inside player buildings (<2>constructed</2> or bought). They cannot be placed anywhere else, unlike some other forms of storage that can be constructed both inside and outside. They are used to store both <3>Armour</3> and <4>Clothing</4>": "<1>铠甲储具</1>是可以建在玩家建筑（<2>建造的</2>或购买的）内的容器。与一些室内外都能建造的其他储具不同，它们不能放在其他任何地方。它们用于储存<3>铠甲</3>和<4>服装</4>",
+ "When placing Armour Storage, consider that characters can get stuck in parallel rows of armour chests if they are placed as close as the BUILD mode allows. Experiment with placing these rows of chests so that they are apart by at least a length of a single individual chest, removing the possibility to get stuck.": "放置铠甲储具时请注意，如果按建造模式允许的最近距离放置，角色可能会卡在平行的铠甲箱之间。试着让各排箱子至少相隔一个箱子的长度，以免卡住。",
+ "Placing stolen items in the Armour Storage container will clear them of their “stolen” tag.": "把偷来的物品放进铠甲储具，会清除其“赃物”标记。",
+ "Storage - <1>Armour</1>, <2>Clothing</2>": "储具 - <1>铠甲</1>、<2>服装</2>",
+ "Storage Space - 22x18": "存储空间 - 22x18"
+}

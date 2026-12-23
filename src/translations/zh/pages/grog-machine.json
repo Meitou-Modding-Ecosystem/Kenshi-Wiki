@@ -1,0 +1,5 @@
+{
+ "A <1>Grog Machine</1> converts <2>Wheatstraw</2> and <3>Water</3> into <4>Grog</4>. It can be constructed after researching <5>Grog Distillation</5> at Tech Level 2. It requires a worker to operate.": "<1>格洛格酒酿造机</1>把<2>麦秸</2>和<3>水</3>转化为<4>格洛格酒</4>。在科技等级 2 研究<5>格罗格酒蒸馏技术</5>后可以建造它。它需要一名工人操作。",
+ "It uses 20 <1>Wheatstraw</1> and 1 <2>Water</2> per unit of <3>Grog</3>. Using the Grog Machine trains the <4>Cooking</4> stat and is affected by the cooking time reduction multiplier that a higher Cooking level brings.": "每份<3>格洛格酒</3>使用 20 个<1>麦秸</1>和 1 份<2>水</2>。使用格洛格酒酿造机会训练<4>烹饪</4>属性，并受到更高烹饪等级所带来的烹饪时间减少乘数的影响。",
+ "Be aware, for most settlements assigning your chef to make Grog as an automatic job will swiftly drain your supplies of Wheatstraw.": "请注意，对大多数定居点来说，把厨师的自动工作设为酿造格洛格酒，会很快耗尽麦秸储备。"
+}

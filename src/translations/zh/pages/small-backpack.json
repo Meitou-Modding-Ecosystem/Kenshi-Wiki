@@ -1,0 +1,5 @@
+{
+ "<1>Small Backpack</1> is a lightweight <2>backpack</2> that is unable to stack <3>trade goods</3> and has comparatively little space, but hinders combatants only slightly.": "<1>小型背包</1>是一种轻便的<2>背包</2>，无法堆叠<3>交易物品</3>，空间相对较小，但对战斗者的妨碍也很小。",
+ "Small Backpacks have an inventory size of <1>3x3</1>, making it the smallest of all backpacks. When equipped in the BACKPACK slot, this backpack adds a backpack inventory with a size of <2>8x8</2>": "小型背包在库存中占 <1>3x3</1> 格，是所有背包中最小的。装备在背包栏位时，它会增加一个 <2>8x8</2> 格的背包空间",
+ "Can be bought commonly from <1>Item Traders</1> or sometimes looted from <2>Wandering Traders</2> or <3>Slaver Caravan Guards</3>": "通常可以从<1>物品商人</1>那里购买，有时也能从<2>流动商人</2>或<3>奴隶主商队警卫</3>身上搜刮"
+}

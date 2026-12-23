@@ -1,0 +1,12 @@
+{
+ "Skill Levels": "技能等级",
+ "​The <1>Skeleton Limb Bench</1> is a crafting <2>Building</2>. This crafting station allows players to craft <3>Robot Limbs</3> to replace any lost appendages. It is unlocked with the <4>Hiver Skeleton Legs</4> research.": "​<1>骨人四肢工作台</1>是一种制作<2>建筑物</2>。玩家可以用这个工作台制作<3>机械义肢</3>，替换失去的肢体。它通过<4>蜂巢族的骨人之腿</4>研究解锁。",
+ "Produces - <1>Robot Limbs</1>": "产出 - <1>机械义肢</1>",
+ "Requires - Electrical Components, Iron Plate, Steel Bar, Robotic Component": "需要 - 电气元件、铁板、钢条、机器人组件",
+ "The quality outcome for any crafted limbs is based on crafter’s <1>robotics</1> level.": "所制作肢体的品质取决于制作者的<1>机器人科学</1>等级。",
+ "Just like <1>armour and</1> <2>weapon smithing</2>, it is possible to crit a higher grade level. Although the chance does not display in the queue window.": "与<1>盔甲锻造和</1><2>武器锻造</2>一样，有可能暴击出更高的等级。不过队列窗口中不会显示这一几率。",
+ "Level Range": "等级范围",
+ "Skeleton Limb Grades by Level": "各等级的骨人四肢品质",
+ "The Skeleton Limb Bench was introduced in version 0.98.4X.": "骨人四肢工作台在 0.98.4X 版本中加入。",
+ "Skeleton Limb Grades by Level table": "各等级的骨人四肢品质表格"
+}

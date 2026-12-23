@@ -1,0 +1,7 @@
+{
+ "<1>Cleanser Units</1> are a huge, <2>leviathan</2>-like <3>Robots</3> that patrol the Ashlands. They attract ‘Birds’ and have average stats but high health. They are the only source of “renewable” <4>AI Cores</4> in the game.": "<1>清洁组件</1>是在灰烬之地巡逻的巨型<3>机器人</3>，外形类似<2>利维坦</2>。它们会吸引“鸟”，属性一般但生命值很高。它们是游戏中<4>人工智能核心</4>唯一“可再生”的来源。",
+ "There is only one squad which the Cleanser Unit can spawn in. Multiple squads can be spawned in simultaneously in different parts of the Ashlands.": "清洁组件只在一种小队中刷新。灰烬之地的不同地方可以同时刷新多支小队。",
+ "The squad “robo levi” spawns a single Cleanser Unit between the age of 0.65 to 0.9.": "小队“robo levi”会刷新一台年龄在 0.65 到 0.9 之间的清洁组件。",
+ "The Cleanser Unit may actually be an inspiration taken from the Leviathans, as the only squad which Cleanser Units can spawn in is named in the FCS as “robo levi”.": "清洁组件的灵感可能确实来自利维坦，因为刷新它的唯一小队在 FCS 中名为“robo levi”。",
+ "Cleanser Units lack self healing meaning that unlike most animals, they will not heal up cut damage on their own.": "清洁组件没有自我治疗能力，这意味着与大多数动物不同，它们不会自行治愈切割伤害。"
+}

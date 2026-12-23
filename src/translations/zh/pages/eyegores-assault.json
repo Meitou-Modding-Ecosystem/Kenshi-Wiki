@@ -1,0 +1,22 @@
+{
+ "Rrrrh... Kill... Eyegore... Kill! Rrrrrrh!": "嗬嗬嗬……杀……目之血……杀！嗬嗬嗬嗬！",
+ "<1>Eyegore’s Assault</1> (also shown in-game as “Eyegore Assault” instead) is an <2>Event</2> that can trigger if the player has killed or kidnapped <3>Emperor Tengu</3>, <4>Longen</4>, or as a retaliation for defeating the <5>Elite Hunter Assault</5> event.": "<1>目之血攻击</1>（游戏中也显示为“Eyegore Assault”）是一个<2>事件</2>，如果玩家杀死或绑架了<3>天狗皇帝</3>、<4>龙恩</4>，或作为对击败<5>精英猎人攻击</5>事件的报复，就可能触发。",
+ "50-200% chance": "50-200% 的几率",
+ "11,000-99,999 meters": "11,000-99,999 米",
+ "5,000-99,999 meters": "5,000-99,999 米",
+ "<1>Elite Hunter Assault</1> 24-72 hours, 0-40% chance": "<1>精英猎人攻击</1> 24-72 小时，0-40% 的几率",
+ "In the scenario of a Tengu trigger, it will have a 200% chance to trigger each day anywhere on the map, as its range is more than 3x the size of the map.": "由天狗触发时，在地图上任何地方每天都有 200% 的几率触发，因为其范围是地图大小的 3 倍以上。",
+ "For a Longen trigger, it will have a 50% chance to trigger within 5,000 meters, and the chance will scale down with distance until it reaches a 0% chance at 11,000 meters.": "由龙恩触发时，在 5,000 米以内有 50% 的几率触发，几率随距离递减，在 11,000 米处达到 0%。",
+ "Killing or capturing <1>Eyegore</1> will stop the events from being triggered. In addition, killing or capturing <2>Tengu</2>, <3>Inaba</3>, <4>Nagata</4>, <5>Yoshinaga</5>, <6>Sanda</6>, <7>Tsugi</7> will stop the Longen or Tengu triggered variants.": "杀死或抓获<1>目之血</1>会阻止这些事件触发。此外，杀死或抓获<2>天狗</2>、<3>稻羽</3>、<4>永田</4>、<5>吉永</5>、<6>三田</6>、<7>津义</7>会阻止由龙恩或天狗触发的变体。",
+ "Once triggered, the <1>United Cities</1> or <2>Traders Guild</2> will launch an assault on the player’s base. The forces making up the assault will differ drastically depending on the trigger.": "触发后，<1>联合城</1>或<2>商人行会</2>会向玩家的基地发起进攻。组成进攻的部队会因触发方式不同而有很大差异。",
+ "Tengu triggered assault will consist of 3-9 squads (80 individuals set).": "由天狗触发的进攻由 3-9 支小队组成（设定为 80 人）。",
+ "Longen triggered assault will consist of 2 squads (20 individuals set)": "由龙恩触发的进攻由 2 支小队组成（设定为 20 人）",
+ "Retaliation trigger will consist of 2-4 squads. (35 individuals set)": "由报复触发的进攻由 2-4 支小队组成。（设定为 35 人）",
+ "The squad composition will have": "小队构成为",
+ "<1>Eyegore</1>, 1 <2>Samurai Captain</2>, 2 <3>Samurai Sergeants</3>, 3 <4>Samurai Heavies</4>, 1 <5>Samurai Scout</5>, 10 <6>Samurai</6>": "<1>目之血</1>、1 名<2>武士长官</2>、2 名<3>武士警长</3>、3 名<4>武士打手</4>、1 名<5>侦查员武士</5>、10 名<6>武士</6>",
+ "The remaining squads have two possible variants they can spawn as. With the 1st one spawning more frequently than the latter.": "其余小队有两种可能刷新的变体，第一种比第二种更常刷新。",
+ "<1>Samurai Sergeant</1>, 1-3 <2>Samurai Scouts</2>, 10-15 <3>Samurai</3>, 8-20 <4>Samurai Conscripts</4>": "<1>武士警长</1>、1-3 名<2>侦查员武士</2>、10-15 名<3>武士</3>、8-20 名<4>武士应征入伍者</4>",
+ "<1>Samurai Sergeant</1>, 1-3 <2>Samurai Scouts</2>, 5-8 <3>Samurai</3>, 1-4 <4>Samurai Conscripts</4>": "<1>武士警长</1>、1-3 名<2>侦查员武士</2>、5-8 名<3>武士</3>、1-4 名<4>武士应征入伍者</4>",
+ "Once the assault arrives Eyegore and his Samurai will have a short conversation, usually differing depending on the trigger source or faction relations. And then Eyegore and his soldiers will attack.": "进攻部队抵达后，目之血和他的武士会进行一段简短的对话，内容通常因触发来源或派系关系而异。然后目之血和他的士兵会发起进攻。",
+ "If victorious, the assault should leave the base shortly afterward. If defeated and it was a Longen or Tengu trigger, there will be a 40% chance to trigger an <1>Elite Hunter Assault</1> in 24-72 hours. If it was a retaliation trigger, nothing else will trigger.": "如果获胜，进攻部队应该会在不久后离开基地。如果被击败，且由龙恩或天狗触发，24-72 小时后有 40% 的几率触发<1>精英猎人攻击</1>。如果由报复触发，则不会再触发其他事件。"
+}

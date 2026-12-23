@@ -1,0 +1,5 @@
+{
+ "A <1>Research Bench</1> is a work station where a <2>science</2> oriented party member can study new <3>technologies</3>. At each increase in <4>Tech Level</4> players gain access to a new level of research bench capable of researching higher technologies.": "<1>研究工作台</1>是一种工作台，擅长<2>科学</2>的队员可以在这里研究新的<3>科技</3>。每提升一个<4>科技等级</4>，玩家就能使用新一级的研究工作台，研究更高级的科技。",
+ "Any bench starting at level 2 and above can be upgraded to the next level by clicking and hitting upgrade button. There is no need to remove the old bench and build from scratch. Researching from multiple benches is possible and gives diminishing returns on the speed of research with every new bench used in the process.": "从 2 级起，任何工作台都可以通过点击并按下升级按钮升级到下一级。不需要拆除旧工作台从头建造。可以用多个工作台同时研究，但每增加一个工作台，研究速度的收益都会递减。",
+ "10x <1>Iron Plate</1>": "10x <1>铁板</1>"
+}

@@ -1,0 +1,10 @@
+{
+ "Alright, boys! You know the drill... The little guys piss on the big guys... The big guys pay us to mop up the piss.": "好了，小伙子们！规矩你们都懂……小人物往大人物身上撒尿……大人物付钱让我们来擦尿。",
+ "Er... what?": "呃……什么？",
+ "MOP UP THE PISS AND BREAK SOME BONES. GO!": "把尿擦干净，再打断几根骨头。上！",
+ "<1>Thug Attack</1> is an <2>Event</2> that can trigger as a result of failing or refusing to pay the fees in the <3>Traders Guild Visit</3> event. It cannot trigger if the player is allied to the <4>Traders Guild</4>": "<1>恶棍攻击</1>是一个<2>事件</2>，在<3>商人行会来访</3>事件中未能支付或拒绝支付费用时可能触发。如果玩家与<4>商人行会</4>结盟，则无法触发",
+ "<1>Thug Attack</1> 50-120 Hours, 75-90% Chance": "<1>恶棍攻击</1> 50-120 小时，75-90% 的几率",
+ "When the conditions have been fulfilled, the <1>United Heroes League</1> will send one of two variants of assault to the player’s <2>Base</2>": "条件满足后，<1>联合英雄联盟</1>会向玩家的<2>基地</2>发起两种变体之一的进攻",
+ "The first variant will be sent if it is the initial attack after refusing to pay the <1>Traders Guild’s</1> fees, or if the previous <2>Thug Attack</2> event was victorious. It consists of 3-6 squads, each made up of 3-7 <3>City Heroes</3>, and led by a <4>Hero Boss</4>. If victorious, the first variant has an 80% chance to trigger again in 90-150 hours. If defeated, the second variant has a 90% chance to trigger in 50-120 hours.": "第一种变体在拒绝支付<1>商人行会的</1>费用后的初次攻击，或前一次<2>恶棍攻击</2>事件获胜时派出。它由 3-6 支小队组成，每队有 3-7 名<3>城市英雄</3>，由一名<4>英雄老大</4>率领。如果获胜，第一种变体有 80% 的几率在 90-150 小时后再次触发。如果被击败，第二种变体有 90% 的几率在 50-120 小时后触发。",
+ "The second variant will be sent if the previous <1>Thug Attack</1> event was defeated, and as long as <2>Lord Mirage</2> is alive and free. It consists of 4-6 squads, the first being made up of 6-8 <3>City Heroes</3> led by <4>Lord Mirage</4>, and the rest being made up of 3-7 <5>City Heroes</5> led by a <6>Hero Boss</6>. If victorious, the first variant has an 80% chance to trigger again instantly. If defeated, the second variant has a 75% chance to trigger in 50-120 hours.": "第二种变体在前一次<1>恶棍攻击</1>事件被击败，且<2>幻影大人</2>活着且自由时派出。它由 4-6 支小队组成，第一支由 6-8 名<3>城市英雄</3>组成，由<4>幻影大人</4>率领，其余每队由 3-7 名<5>城市英雄</5>组成，由一名<6>英雄老大</6>率领。如果获胜，第一种变体有 80% 的几率立即再次触发。如果被击败，第二种变体有 75% 的几率在 50-120 小时后触发。"
+}

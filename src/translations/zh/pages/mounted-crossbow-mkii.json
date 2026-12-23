@@ -1,0 +1,7 @@
+{
+ "-Rotation speed:": "-转动速度：",
+ "<1>Mounted Crossbow mkII</1> is a Defence building. Players can construct this building after researching <2>Mounted Crossbows II</2>. They can be built on the ground or on top of <3>Defensive Walls</3>": "<1>Mk2装载式十字弩</1>是一种防御建筑。研究<2>2级装载十字弩</2>后，玩家可以建造这种建筑。它可以建在地面上或<3>防御墙</3>顶部",
+ "The range, accuracy, and speed of a turret is modified by the operator’s related skills as well as the height difference between the turret and its target. The damage is also affected by height difference. Turrets will be more effective if fired from above, and less effective when fired from below.": "炮塔的射程、精准度和速度受操作者相关技能以及炮塔与目标之间高度差的影响。伤害也受高度差影响。炮塔从高处射击更有效，从低处射击效果较差。",
+ "Mounted Crossbow mkII can be upgraded to Mounted Crossbow mkII [light] after researching <1>Crossbow Turret Spotlight Fitting</1>. The stats for an unlighted Mounted Crossbow mkII are the same as a lighted one, disregarding the negative effects of working in darkness.": "研究<1>十字弩炮塔射灯装置</1>后，Mk2装载式十字弩可以升级为Mk2装载式十字弩[灯]。如果不考虑在黑暗中操作的负面影响，不带灯的Mk2装载式十字弩与带灯的属性相同。",
+ "This crossbow uses 0 power, except when upgraded with the light, which requires 4 power.": "这把弩的耗电量为 0，除非升级加装射灯，此时需要 4 点电力。"
+}

@@ -1,0 +1,5 @@
+{
+ "The <1>Crossbow Locker</1> is as <2>Storage</2> container visually identical to the <3>Weapon Cabinet</3>. The crossbow locker can only be used to store <4>Crossbows</4>": "<1>十字弩储物柜</1>是一种外观与<3>武器箱</3>完全相同的<2>储具</2>容器。十字弩储物柜只能用来储存<4>十字弩</4>",
+ "This container has a storage space of <1>18x18</1> squares.": "这个容器的存储空间为 <1>18x18</1> 格。",
+ "As of patch 1.0.19, a bug exists with the crossbow locker allowing any item to be placed inside. Additionally, removes the stolen tag from any item placed inside.": "截至 1.0.19 补丁，十字弩储物柜存在一个漏洞，可以放入任何物品。此外，它会去除放入物品的赃物标记。"
+}

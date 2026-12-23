@@ -1,0 +1,15 @@
+{
+ "Amount of Raw Iron produced": "产出的铁原料数量",
+ "Players can construct this <1>building</1>. After researching <2>Weapon Melting</2> it will appear in the Crafting category in the Build Mode menu. All items can be burned but only some types produce <3>Raw Iron</3>, mainly melee weapons. The stack of produced iron can go as high as 2,000. This building can only be constructed on the ground, so it is impossible to build one in a bought house.": "玩家可以建造这种<1>建筑物</1>。研究<2>武器熔炉</2>后，它会出现在建造模式菜单的制作类别中。所有物品都可以焚烧，但只有某些类型会产出<3>铁原料</3>，主要是近战武器。产出的铁最多可以堆叠到 2,000。这种建筑只能建在地面上，因此无法在购买的房屋内建造。",
+ "If the item is a weapon, it will give Raw Iron equal to the weight of the weapon/5. This has a minimum of 0.5 and a Maximum of 5. This cap only applies to weapons. As you cannot be given half of an item, any fraction of ore it says you will get will be lost.": "如果物品是武器，它产出的铁原料等于武器重量/5。最小值为 0.5，最大值为 5。这一上限只适用于武器。由于无法给出半个物品，显示的矿石小数部分会丢失。",
+ "Armour gives Raw Iron (As long as it is made of Chain or Armour Plating) based off the coverage of the item. The amount of Raw Iron given is equal to (Chest Coverage/62.5(2/3)) + (Remaining coverage/62.5)": "铠甲（只要由锁链或盔甲用金属板制成）根据物品的覆盖率产出铁原料。产出的铁原料数量等于（胸部覆盖率/62.5(2/3)）+（其余覆盖率/62.5）",
+ "If we use Samurai Armour as an example which has 100% Chest coverage and 85% Left arm, 85% Right Arm and 85% Stomach coverage it would result in (100/62.5(2/3)) + (255/62.5) = 2.4 + 4.08 = 6.48 Raw Iron. Which in game will show as 6.4. If you add another Samurai Armour into the furnace it will display as 12.9 Raw Iron (12.96).": "以武士盔甲为例，它的胸部覆盖率为 100%，左臂 85%、右臂 85%、腹部 85%，结果为 (100/62.5(2/3)) + (255/62.5) = 2.4 + 4.08 = 6.48 铁原料。游戏中会显示为 6.4。如果再往熔炉里放入一件武士盔甲，会显示为 12.9 铁原料（12.96）。",
+ "Many items which have Raw Iron listed as an ingredient somewhere along the production chain can also give Raw Iron when put into an Item Furnace.": "许多在生产链某处以铁原料为原料的物品，放进物品熔炉时也能产出铁原料。",
+ "Iron Plates, Bolts, Authentic Skeleton Repair Kits, Generator Cores (Generator Cores cannot be crafted but have Copper Alloy Plates as an ingredient in FCS which has Iron Plates as an ingredient which has Raw Iron as an ingredient) will each give 0.5 Raw Iron.": "铁板、弩箭、正宗的骨架修理工具包、发电机核心（发电机核心无法制作，但在 FCS 中以铜合金板为原料，铜合金板以铁板为原料，铁板以铁原料为原料）每个产出 0.5 铁原料。",
+ "Skeleton Muscles give 1.0 Raw Iron each.": "骨人肌肉每个产出 1.0 铁原料。",
+ "Robotic Components give 1.5 Raw Iron each.": "机器人组件每个产出 1.5 铁原料。",
+ "Skeleton Repair Kits give 2.0 Raw Iron each.": "骨人修理包每个产出 2.0 铁原料。",
+ "An ulterior use of the Item Furnace is laundering stolen goods. Any items put in and then removed will lose their <1>stolen status</1> and stack properly.": "物品熔炉还有一个隐秘用途，就是给赃物“洗白”。放进去再取出的物品会失去<1>赃物状态</1>，并能正常堆叠。",
+ "Although Robotic limbs require Iron ore at some point in their materials to be made, they give no Raw Iron when smelted.": "虽然制作机械肢体的材料在某个环节需要铁矿石，但熔炼时不产出任何铁原料。",
+ "As Robotic limbs fill a “slot” similar to what clothing does the game might try to use the “coverage” to determine the materials given which limbs cannot have resulting in 0 Raw Iron.": "由于机械肢体与服装类似，会占用一个“栏位”，游戏可能会尝试用“覆盖率”来决定产出的材料，而肢体没有覆盖率，因此铁原料为 0。"
+}

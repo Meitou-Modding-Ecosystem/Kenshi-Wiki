@@ -1,0 +1,9 @@
+{
+ "<1>Grog</1> is a <2>trade good</2>. Grog has no markup due to its rarity in any faction. Grog is made in a <3>Grog Machine</3> using <4>Wheatstraw</4> and <5>Water</5> via the <6>Cooking</6> skill. It is stored in its own unique storage container, <7>Grog Barrels</7>. It cannot be used as <8>food</8>": "<1>格洛格酒</1>是一种<2>交易物品</2>。由于稀有，格洛格酒在任何派系都没有加价。格洛格酒在<3>格洛格酒酿造机</3>用<4>麦秸</4>和<5>水</5>通过<6>烹饪</6>技能制作。它存放在自己独有的储存容器<7>格洛格酒桶</7>中。它不能用作<8>食物</8>",
+ "In the description for <1>Wheatstraw</1>, grog is referred to as a “rum that makes you go blind”.": "在<1>麦秸</1>的描述中，格洛格酒被称为“让你失明的朗姆酒”。",
+ "<1>Grog Machine</1><2/>Brewing Booze Barrels": "<1>格洛格酒酿造机</1><2/>酿酒桶",
+ "Grog is small, stacks easily, and will not be taken by Hungry Bandits if they attack your trade caravan. It is also simple to produce, requiring only unprocessed <1>Wheatstraw</1> and Water.": "格洛格酒体积小，容易堆叠，而且饥饿土匪攻击你的贸易商队时不会拿走它。它生产起来也很简单，只需要未加工的<1>麦秸</1>和水。",
+ "The average cost to make a single Grog is c.825, resulting in c.330 of profit. (Not including Markups. If you purchase Wheatstraw from Slavers (-80% cost) the cost to make a single Grog is only c.165, resulting in c.990 of profit.)": "制作一份格洛格酒的平均成本为 825 开币，利润为 330 开币。（不包括加价。如果你从奴隶主那里购买麦秸（成本 -80%），制作一份格洛格酒的成本仅为 165 开币，利润为 990 开币。）",
+ "Grog and <1>Empty Grog Can</1> initially both had rusty metallic icons. They have since been switched to cleaner looking bottle icons.": "格洛格酒和<1>空的格洛格酒罐</1>最初都使用生锈的金属图标。后来改成了看起来更干净的瓶子图标。",
+ "Despite being an alcoholic drink, many Skeletons appear to have the ability to drink Grog noted by several Grog seen in <1>Skeleton Bar</1> and <2>Skinhouse HQ</2> and other Skeleton places.": "尽管是酒精饮料，许多骨人似乎能够喝格洛格酒，因为在<1>骨架吧</1>、<2>人皮之屋总部</2>和其他骨人场所都能看到一些格洛格酒。"
+}

@@ -1,0 +1,6 @@
+{
+ "<1>Chewsticks</1> are a <2>food</2> item purchased from relevant <3>traders</3>. Players can cook Chewsticks in a <4>Cooking Stove</4> after researching <5>Desert Cooking</5>": "<1>嚼棒</1>是一种从相关<3>商人</3>那里购买的<2>食物</2>物品。玩家研究<5>沙漠烹饪</5>后可以用<4>烹饪炉</4>烹制嚼棒",
+ "If <1>Water</1> is a rare commodity, Chewsticks are a very water-efficient food, with XL Cactus Fields producing 64 Cactus/24h for 2 Water +.25 per Chewstick = 8 per 4 water, 160nu/24h while <2>Rice Bowls</2> and <3>Cooked Vegetables</3> require massively more water to produce equivalent nutrition.": "如果<1>水</1>是稀缺商品，嚼棒是一种非常省水的食物：特大号仙人掌田每24小时用2份水生产64个仙人掌，每根嚼棒再加 .25 份水 = 每4份水8根，每24小时 160nu；而<2>饭碗</2>和<3>煮熟的蔬菜</3>需要多得多的水才能产生同等的营养。",
+ "A similar water-cost 1-ingredient food that provides similar nutrition would be Bread at 3.75 water per 150nu.": "一种耗水相近、营养相近的单一原料食物是面包，每 150nu 耗水 3.75 份。",
+ "The lowest of all cultivated food is the <1>Dustwich</1>, costing 1 water per 70nu.": "在所有种植类食物中耗水最低的是<1>沙漠三明治</1>，每 70nu 耗水1份。"
+}

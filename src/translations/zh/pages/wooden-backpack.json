@@ -1,0 +1,6 @@
+{
+ "The <1>Wooden Backpack</1> is a piece of starting equipment when beginning the game as <2>The Freedom Seekers</2>": "以<2>自由探索者</2>开局时，<1>木质背包</1>是初始装备之一",
+ "It is one of the few Backpacks which allows stacking of <1>Trade Goods</1>. It has a stackable bonus minimum of 3 and mult of 3 allowing items to stack up to 9x inside. (Items which already stack are stacked up 3x, so things like books will stack up to 12)": "它是少数允许堆叠<1>交易物品</1>的背包之一。它的堆叠加成最小值为 3，乘数为 3，物品在里面最多可堆叠 9 倍。（本来就能堆叠的物品堆叠数为 3 倍，例如书最多可堆叠 12 本）",
+ "Wooden Backpacks can be purchased from these vendors:": "木质背包可以从以下商人处购买：",
+ "It should be noted an alternate version of this backpack with a purely cosmetic sunshade, and slightly worse penalties also exists. And it is known as the <1>Trader’s Wooden Backpack</1>": "值得注意的是，这个背包还有一个带有纯装饰性遮阳棚、惩罚略大的版本，叫作<1>商人的木质背包</1>"
+}

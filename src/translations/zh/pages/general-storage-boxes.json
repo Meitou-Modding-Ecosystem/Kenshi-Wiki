@@ -1,0 +1,9 @@
+{
+ "Info": "信息",
+ "NOTE: Characters will not pick up food from the container when they are hungry. [V 0.93.5]": "注意：角色饥饿时不会从这个容器中取食物。[V 0.93.5]",
+ "<1>General Storage Boxes</1> are a basic <2>storage</2> container.": "<1>通用储物盒</1>是一种基础的<2>储具</2>容器。",
+ "Players can construct this building after researching <1>Item Storage</1>. It has the same storage capacity as a <2>General Storage Chest</2> and requires more space, making it a less attractive option unless the appearance is preferred.": "研究<1>物品贮藏技术</1>后，玩家可以建造这种建筑。它的存储容量与<2>通用储物箱</2>相同，但需要更多空间，因此除非喜欢它的外观，否则吸引力较低。",
+ "grid size 18x18": "网格大小 18x18",
+ "stacking storage": "可堆叠储存",
+ "Subsections of Info": "信息的子章节"
+}

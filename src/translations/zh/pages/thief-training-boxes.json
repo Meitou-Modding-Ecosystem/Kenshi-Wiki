@@ -1,0 +1,9 @@
+{
+ "Estimated Build Time": "预计建造时间",
+ "1 hr": "1 小时",
+ "Building Upgrades": "建筑升级",
+ "Thief Training Boxes are a <1>training</1> objects that can be built inside of player <2>constructed</2> buildings after researching the appropriate <3>technology</3>. The Thief Training Box’s primary purpose is to improve the character’s <4>Thievery</4> statistic, without the dangers of practicing on the belongings of others.": "小偷训练盒是一种<1>训练</1>设施，研究相应的<3>科技</3>后，可以建在玩家<2>建造</2>的建筑内。小偷训练盒的主要用途是提升角色的<4>偷窃</4>属性，而不必冒着风险拿别人的财物练习。",
+ "Similarly to other training equipment, a character may train only to a certain level, beyond which your character will still “train”, but no progress will be made to the next level. It is suggested to never waste time building these boxes as you can simply “steal” from bandits who are playing dead to reach high levels of thievery in seconds.": "与其他训练设备类似，角色只能训练到一定等级，超过后角色仍会“训练”，但不会再有升级进度。建议永远不要浪费时间建造这些盒子，因为你只需从装死的土匪身上“偷窃”，几秒钟就能达到很高的偷窃等级。",
+ "Technology Needed": "所需科技",
+ "Building Upgrades table": "建筑升级表格"
+}
