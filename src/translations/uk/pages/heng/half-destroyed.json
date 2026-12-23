@@ -1,0 +1,10 @@
+{
+ "x2 Power Generators": "x2 Power Generators",
+ "x1 Barrack": "x1 Barrack",
+ "x1 Resident": "x1 Resident",
+ "x1 Farm Shop {3}": "x1 Farm Shop {3}",
+ "x1 Empire Barracks {3}": "x1 Empire Barracks {3}",
+ "x1 Empire Big Bar {2 if Tengu alive, 1 if Longen alive}": "x1 Empire Big Bar {2 if Tengu alive, 1 if Longen alive}",
+ "<1>Kidnapping or killing</1> <2>Longen</2> or <3>Emperor Tengu</3> results in <4>Heng</4> being <5>half-destroyed</5> and in a civil war.": "<1>Викрадення чи вбивство</1> <2>Лонгена</2> чи <3>Імператора Тенгу</3> призводить до того, що <4>Хенг</4> <5>наполовину зруйновано</5> і там триває громадянська війна.",
+ "3 squads of <1>Rebel Swordsmen</1> each composed of (6 ~ 10 <2>Outlaw Farmers</2>, 2 ~ 4 <3>Rebel Swordsmen</3> and 0 ~ 1 <4>Bonedog</4>) will spawn in the town and engage in combat with townsfolk.": "У місті з'являться 3 загони <1>Повстанців-мечників</1>, кожен із яких складається з (6-10 <2>розбійників-фермерів</2>, 2-4 <3>повстанців-мечників</3> і 0-1 <4>кістепса</4>) і битимуться з містянами."
+}

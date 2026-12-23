@@ -1,0 +1,5 @@
+{
+ "Kana is dead. She was a strong influencer in the Slave Traders. The north shores are in disarray with her gone, not to mention the loss of the port's supplies have left some of the cities in chaos": "Кана мертва. Вона мала великий вплив серед Работорговців. Без неї північні береги в безладі, не кажучи вже про те, що втрата постачання з порту кинула деякі міста в хаос",
+ "If <1>Lady Kana</1> is <2>killed or imprisoned</2>, <3>Port North</3> falls to <4>ruins</4>. All inhabitants are dead or missing in this override.": "Якщо <1>Леді Кану</1> <2>вбито чи ув'язнено</2>, <3>Північний порт</3> перетворюється на <4>руїни</4>. У цьому перезаписі всі мешканці мертві чи зникли.",
+ "This may switch to the other override (controlled by <1>Empire Peasants</1>) if the appropriate condition is fulfilled.": "Може змінитися на інший перезапис (під контролем <1>селян Імперії</1>), якщо виконано відповідну умову."
+}

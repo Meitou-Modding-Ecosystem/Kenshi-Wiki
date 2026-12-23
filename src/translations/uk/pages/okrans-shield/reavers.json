@@ -1,0 +1,6 @@
+{
+ "If <1>Valtena</1>, <2>Tengu</2> and <3>Tsugi</3> are dead while <4>Valamon</4> is alive and free, <5>Okran’s Shield</5> will <6>fall under the control</6> of the <7>Reavers</7>": "Якщо <1>Валтена</1>, <2>Тенгу</2> і <3>Цугі</3> мертві, а <4>Валамон</4> живий і на волі, <5>Щит Окрана</5> <6>перейде під контроль</6> <7>спустошувачів</7>",
+ "Assuming the conditions for achieving this override remains the same, this settlement will immediately switch to <1>Destroyed override upon 2nd entry</1>, unless either <2>Valtena</2> or <3>Tengu</3> is released from prison and kept alive. <4>Valamon</4> is needed for this override to be achieved to trigger, but is not needed to be alive for this override to remain.": "Якщо умови цього перезапису не зміняться, поселення одразу перемкнеться на <1>перезапис «Зруйнований» при другому вході</1>, хіба що <2>Валтену</2> чи <3>Тенгу</3> звільнять із в'язниці й залишать живими. <4>Валамон</4> потрібен, щоб перезапис спрацював, але щоб він лишався, Валамон не мусить бути живим.",
+ "The icon of the area would be a Town icon if the player hasn’t visited the place before.": "Якщо гравець ще не бував тут, значок місця буде значком міста.",
+ "The override can flip to become the <1>Destroyed variant</1>": "Перезапис може змінитися на <1>зруйнований варіант</1>"
+}

@@ -1,0 +1,16 @@
+{
+ "Related Skill": "Пов'язана навичка",
+ "<1>Heavy Clubs</1> were weapons which could have been created by the player’s faction. Blueprints were not required, they are craftable as soon as a <2>Weapon Smith</2> is created, just like normal <3>Iron Clubs</3>": "<1>Важкі палиці</1> — зброя, яку могла виготовляти фракція гравця. Креслення не були потрібні: їх можна було виготовляти, щойно збудовано <2>зброярню</2>, як і звичайні <3>залізні палиці</3>",
+ "Heavy Iron Clubs were considered part of the <1>Blunt</1> class, and were the heaviest weapons available, with the heaviest weighing in at a staggering 64 kilograms. They inflict massive blunt damage, but cause little bleeding and, unless their wielder is extremely strong, will be swung very slowly.": "Важкі залізні палиці належали до класу <1>Дробильної зброї</1> і були найважчою доступною зброєю: найважча важила приголомшливі 64 кілограми. Вони завдають величезної тупої шкоди, але майже не спричиняють кровотечі, і, якщо власник не надзвичайно сильний, замахуються дуже повільно.",
+ "The <1>Blunt</1> skill determines the amount of damage a Heavy Club will inflict.": "Навичка <1>Дробильна зброя</1> визначає, скільки шкоди завдасть важка палиця.",
+ "Buy <1>Value</1>": "Купівля: <1>цінність</1>",
+ "When originally implemented <1>Heavy Iron Clubs</1> were classified as <2>Heavy Weapons</2>. This was fixed with version 0.90.0 when the <3>Blunt</3> class was implemented.": "Спершу <1>Важкі залізні палиці</1> належали до <2>Важкої зброї</2>. Це виправили у версії 0.90.0, коли з'явився клас <3>Дробильної зброї</3>.",
+ "Inventory Height": "Висота в інвентарі",
+ "Inventory Width": "Ширина в інвентарі",
+ "All possible variations in an un-modded <1>Old World</1> game.": "Усі можливі варіації в немодифікованій грі <1>Старого світу</1>.",
+ "Manufacturer(s)": "Виробник(и)",
+ "Buy Value": "Ціна купівлі",
+ "Totally Rusted Junk": "Цілковитий іржавий мотлох",
+ "Edge Type 4": "Тип леза 4",
+ "Edge Type 5": "Тип леза 5"
+}

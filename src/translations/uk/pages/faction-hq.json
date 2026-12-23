@@ -1,0 +1,18 @@
+{
+ "List of known Faction HQ’s": "Список відомих штабів фракцій",
+ "The <1>Faction HQ</1> is a building function available in few towns. It is usually the home of a <2>Faction</2>’s leader. It is most commonly located in a <3>Stationhouse</3> or in a similarly important location either in status or size (for minor factions).": "<1>Штаб фракції</1> — функція будівлі, що є в кількох містах. Зазвичай це дім ватажка <2>фракції</2>. Найчастіше він міститься в <3>Станційному домі</3> чи в іншому так само важливому за статусом або розміром місці (для малих фракцій).",
+ "The following is the list of Faction HQ’s visible in the <1>FCS</1>. Please note that some of them may function differently from others, while some may be dependent on <2>World States</2> or not even be fully implemented in the game. Most of these are named <3>Faction HQ</3> in-game.": "Нижче список штабів фракцій, які видно у <1>FCS</1>. Зважте, що деякі можуть працювати інакше за інших, деякі залежать від <2>станів світу</2>, а деякі навіть не повністю реалізовані в грі. Більшість із них у грі звуться <3>Штаб фракції</3>.",
+ "Blackshifter HQ (Worlds State: <1>Shark</1>": "Штаб Чорноперевертнів (стан світу: <1>Акула</1>",
+ "<1>Anti-Slaver HQ</1> (World State: <2>Trader’s Edge</2>": "<1>Штаб Противників рабства</1> (стан світу: <2>Край торговця</2>",
+ "Grayflayer HQ (Worlds State: <1>Shark</1>": "Штаб Сірих Здирників (стан світу: <1>Акула</1>",
+ "Hound HQ": "Штаб Гончаків",
+ "Kral’s Chosen HQ": "Штаб Обранців Крала",
+ "Mourn HQ": "Штаб Морна",
+ "Preacher HQ": "Штаб Проповідника",
+ "Reaver HQ": "Штаб спустошувачів",
+ "Rebel Farmer HQ": "Штаб Повсталих фермерів",
+ "Swamper Stone Rat HQ": "Штаб болотяних Кам'яних щурів",
+ "Tinfist HQ": "Штаб Бляшаного Кулака",
+ "Yabuta HQ (World State: <1>Fort Simion</1>": "Штаб Ябути (стан світу: <1>Форт Сіміон</1>",
+ "Shek HQ": "Штаб шеків"
+}
