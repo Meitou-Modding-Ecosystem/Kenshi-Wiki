@@ -1,0 +1,15 @@
+{
+ "Crafting Machines": "Верстати",
+ "Summary": "Підсумок",
+ "Crafting is considered one of the lowest risk strategies for making <1>money</1>. This guide aims to be a helpful way to understand the profit margins for each item, and how to best use your time when crafting.": "Ремесло вважають одним із найменш ризикованих способів заробити <1>гроші</1>. Цей посібник має допомогти зрозуміти прибутковість кожного предмета й те, як найкраще використати час на виготовлення.",
+ "The profitability of the Crafting Machines is dependent on the corresponding skill that is required for that machine. Seen below are results of an experiment, in which the skill level remained at the following trade skills levels:": "Прибутковість верстатів залежить від навички, потрібної для конкретного верстата. Нижче наведено результати досліду, у якому рівні навичок залишалися такими:",
+ "For the Clothing Bench the most profitable item to craft is the Bandana.": "На швейному верстаті найприбутковіший предмет — бандана.",
+ "Time (hrs)": "Час (год)",
+ "<1>Fabric</1> Cost": "Вартість <1>тканини</1>",
+ "<1>Fabric</1> Average Cost": "Середня вартість <1>тканини</1>",
+ "Cost per Unit": "Вартість за штуку",
+ "Profit / unit": "Прибуток за штуку",
+ "Profit / hr": "Прибуток за годину",
+ "<1>Bandana</1> (Colored as well)": "<1>Бандана</1> (зокрема кольорова)",
+ "Subsections of Crafting Machines": "Підрозділи «Верстатів»"
+}
