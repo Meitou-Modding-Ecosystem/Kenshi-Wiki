@@ -1,0 +1,8 @@
+{
+ "Small Generator": "小型発電機",
+ "Generator II": "発電機II",
+ "<1>Fuel</1> is essential to keep generators running in areas where <2>wind power</2> is not reliable.": "<1>燃料</1>は、<2>風力</2>に頼れない地域で発電機を動かし続けるのに欠かせない。",
+ "To acquire fuel, a player can buy it from construction traders or steal it from various places, additionally it can sometimes be found in ruined buildings.": "燃料は、建築資材の商人から買うか、さまざまな場所から盗むことで手に入る。廃墟の建物で見つかることもある。",
+ "The above means of acquiring fuel can be substituted by researching <1>Biofuel</1>, and building <2>Biofuel Distilleries</2>, which can convert <3>Greenfruit</3>, <4>Wheatstraw</4>, and <5>Hemp</5> into Fuel, providing a free and reliable source, though somewhat more labor intensive and time consuming.": "上記の方法の代わりに、<1>バイオ燃料</1>を研究して<2>バイオ燃料蒸留器</2>を建てると、<3>グリーンフルーツ</3>、<4>麦</4>、<5>麻</5>を燃料に変えることができる。無料で確実な供給源になるが、いくらか手間と時間がかかる。",
+ "Fuel and <1>Water</1> both previously had similar icons.": "燃料と<1>水</1>は、以前はどちらも似たアイコンだった。"
+}

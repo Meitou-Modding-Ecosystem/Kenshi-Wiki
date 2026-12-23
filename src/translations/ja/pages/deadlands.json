@@ -1,0 +1,23 @@
+{
+ "Narko's sweet arse! This is the freakin' Deadlands, we can't come here!": "ナルコの麗しい尻にかけて！ ここはデッドランドじゃないか、来ちゃいけない場所だぞ！",
+ "It's not a place for humans...": "ここは人間の来る場所じゃない……",
+ "Shek or Greenlander Player Characters": "シェクまたはグリーンランド人のプレイヤーのキャラクター",
+ "The <1>Deadlands,</1> one of the most polluted zones in the game, is home to the <2>Skeletons</2> faction in their town of Black Desert City as well as the Scraphouse next to it. Constant acid rain, <3>acidic ground</3>, dark weather, and a dead environment defines this gloomy area, with multiple iron spiders scattered around, both active and not. It can be a hard zone to settle in or traverse for an unprepared group, but it is a perfect place for a large and technologically advanced community to hide from the <4>Holy Nation</4>, and to isolate themselves from others.": "ゲームで最も汚染された地域の1つである<1>デッドランド</1>は、<2>スケルトン</2>の勢力の本拠地で、その町ブラックデザートシティと、隣のスクラップハウスがある。絶え間ない酸性雨、<3>酸性の地面</3>、暗い天候、死んだ環境がこの陰鬱な地域の特徴で、動いているものも動いていないものも含め、複数のアイアンスパイダーが散らばっている。準備のない集団には、住み着くのも通り抜けるのも難しい地域だが、技術の進んだ大きな共同体が<4>ホーリーネーション</4>から身を隠し、他者から離れて暮らすには最適な場所である。",
+ "This zone does not spawn <1>Nests</1> or Camps.": "この地域には、<1>巣</1>もキャンプも出現しない。",
+ "These are squads which spawn without being tied to a location, camp, or nest (1x multiplier). This list is in order of likelihood.": "これらは、場所、キャンプ、巣に結び付かずに出現する部隊である（1 倍の倍率）。一覧は出やすい順に並んでいる。",
+ "Robot Spider Static (1 ~ 2 <1>Iron Spiders</1>": "Robot Spider Static（1 ~ 2匹の<1>アイアンスパイダー</1>",
+ "Robot Spiders (1 ~ 2 <1>Iron Spiders</1>": "Robot Spiders（1 ~ 2匹の<1>アイアンスパイダー</1>",
+ "This location has <1>Acid Ground</1> as well as many Acid Lakes.": "この場所には、<1>酸性の地面</1>と、多くの酸の湖がある。",
+ "This zone has the ‘deadlands’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "この地域には「deadlands」の季節がある。季節は有害な<1>天候の影響</1>をもたらすこともあれば、見た目だけのこともある。",
+ "Heavy Rain deadlands: This is acidic rain which occasionally has a lightning bolt effect. This effect is strictly visual and does NOT deal damage.": "Heavy Rain deadlands：酸性の雨で、時々稲妻の効果を伴う。この効果は純粋に見た目だけのもので、ダメージは与えない。",
+ "Despite the heavy rain, rain collectors will not capture any water, this is due to it being acid rain (Farms can still be watered however by this rain).": "大雨にもかかわらず、雨水採取装置で水を集めることはできない。酸性雨だからである（ただし、この雨で農場に水をやることはできる）。",
+ "There is no wind in the deadlands so any base must be powered by generators or expand into another zone to make use of wind generators.": "デッドランドには風がないため、拠点の電力は発電機で賄うか、別の地域まで広げて風力発電機を使わなければならない。",
+ "You will need really good acid protection to stay alive for long periods of time in this area if you bring a Human or a Shek there:": "人間やシェクをこの地域に連れて行くなら、長く生き延びるために、非常に優れた酸への保護が必要である：",
+ "Rain protection: <1>Iron Hat</1> or <2>Ashland Hat</2>, <3>Longcoat</3>, <4>Sleeveless Longcoat</4>, <5>Dustcoat</5>, or <6>Sleeveless Dustcoat</6>": "雨からの保護：<1>鉄笠</1>または<2>アッシュランドの帽子</2>、<3>ロングコート</3>、<4>袖なしロングコート</4>、<5>ダスターコート</5>、または<6>袖なしダスターコート</6>",
+ "Ground protection: Wear boots.": "地面からの保護：ブーツを履く。",
+ "Avoid swimming in Acid Lakes.": "酸の湖で泳ぐのは避けること。",
+ "Build <1>Tents</1> when you need resting in the wild.": "野外で休む必要があるときは、<1>テント</1>を建てる。",
+ "Building a base in the area might be good late game because of the lack of active bandits. The only thing patrolling are single iron spiders. Although it should be noted that generators and hydroponics must be used.": "活動的な野盗がいないため、ゲームの終盤にこの地域に拠点を築くのは良いかもしれない。巡回しているのは単独のアイアンスパイダーだけである。ただし、発電機と水耕栽培を使わなければならないことに注意。",
+ "Only <1>Humans</1> and <2>Shek</2> are affected by the acid rain and soil. <3>Hivers</3>, <4>Skeletons</4> and animals are immune to acid, so they can safely pass through the region if they have enough common sense to avoid the <5>Iron Spiders</5>": "酸性の雨と土の影響を受けるのは、<1>人間</1>と<2>シェク</2>だけである。<3>ハイブ</3>、<4>スケルトン</4>、動物は酸の影響を受けないため、<5>アイアンスパイダー</5>を避けるだけの分別があれば、この地方を安全に通り抜けることができる",
+ "Oddly enough, Hydroponic Farms placed on rooftops are permanently watered, eliminating the need for water imports/well runs from nearby zones meaning it is entirely possible to setup a functional and sustainable base. Even more strange is <1>Rain Collectors</1> do not function.": "奇妙なことに、屋上に置いた水耕農場には常に水が供給されるため、近くの地域から水を運んだり井戸を使ったりする必要がなく、機能的で持続可能な拠点を作ることも十分に可能である。さらに奇妙なことに、<1>雨水採取装置</1>は機能しない。"
+}

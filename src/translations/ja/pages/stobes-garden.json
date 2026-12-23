@@ -1,0 +1,19 @@
+{
+ "Land Bats": "Land Bats",
+ "1 Black Gorillo aged 80 {1}": "1 Black Gorillo aged 80 {1}",
+ "Oh... Damn....": "ああ……。くそ……。",
+ "This place is way too sad...": "ここは、あまりにも悲しすぎる……",
+ "<1>Stobe’s Garden</1> is the home of the <2>Reavers</2> with <3>Skeleton Bandits</3> and <4>Crab Raiders</4> often times having skirmishes with one another. It is also the final resting place of <5>Stobe</5>": "<1>ストーブガーデン</1>は、<2>リーバー</2>の本拠地で、<3>スケルトン盗賊</3>と<4>クラブレイダー</4>がしばしば互いに小競り合いをしている。<5>ストーブ</5>の永眠の地でもある",
+ "Bounty Hunters and Black Dragon Ninjas occasionally roam through this area.": "賞金稼ぎとブラックドラゴンニンジャが、時々この地域をうろついている。",
+ "There are no <1>Major Towns</1> in Stobe’s Garden. This zone does not spawn <2>Nests</2> or Camps.": "ストーブガーデンには<1>主要な町</1>はない。この地域には<2>巣</2>もキャンプも出現しない。",
+ "Reaver Patrol (1 <1>Reaver Ironclad</1>, 4 ~ 7 <2>Reaver Bloodeds</2>, 1 ~ 6 <3>Reaver Slaves</3>) {30} (<4>Valamon</4> alive)": "Reaver Patrol（1人の<1>甲鉄のリーバー</1>、4 ~ 7人の<2>鮮血のリーバー</2>、1 ~ 6人の<3>奴隷のリーバー</3>）{30}（<4>バラモン</4>生存）",
+ "Skeleton Bandits Patrol (1 <1>Upgraded Skeleton Bandit</1>, 10 ~ 15 <2>Skeleton Bandits</2>) {10} (<3>Elder</3> alive)": "Skeleton Bandits Patrol（1人の<1>アップグレードされたスケルトン盗賊</1>、10 ~ 15人の<2>スケルトン盗賊</2>）{10}（<3>長老</3>生存）",
+ "Skeleton Bandits Patrol (broken) (1 ~ 5 <1>Broken Skeleton Bandits</1>) {5} (<2>Elder</2> dead)": "Skeleton Bandits Patrol (broken)（1 ~ 5人の<1>壊れたスケルトン盗賊</1>）{5}（<2>長老</2>死亡）",
+ "Crab Raiders Patrol (8 ~ 14 <1>Crab Raiders</1>, 4 ~ 10 <2>Crabs</2> aged 80) {5} (<3>Crab Queen</3> alive)": "Crab Raiders Patrol（8 ~ 14人の<1>クラブレイダー</1>、4 ~ 10匹の80歳の<2>クラブ</2>）{5}（<3>クラブクイーン</3>生存）",
+ "Crab Raiders (broken) (1 <1>Crab Raider</1>, 3 ~ 5 <2>Crabs</2> aged 80) {1} (<3>Crab Queen</3> dead)": "Crab Raiders (broken)（1人の<1>クラブレイダー</1>、3 ~ 5匹の80歳の<2>クラブ</2>）{1}（<3>クラブクイーン</3>死亡）",
+ "Land Bat Squad (1 ~ 10 <1>Land Bats</1> aged 80) {5}": "Land Bat Squad（1 ~ 10匹の80歳の<1>ランドバット</1>）{5}",
+ "Black Dragon Squad (9 ~ 11 <1>Black Dragon Genins</1>) {1} (<2>Dimak</2> alive)": "Black Dragon Squad（9 ~ 11人の<1>ブラックドラゴン下忍</1>）{1}（<2>ディマク</2>生存）",
+ "3 ~ 20 Scavengers {1} (<1>Gutterhead</1> alive)": "スカベンジャー 3～20人{1}（<1>ガターヘッド</1>生存）",
+ "<1>Southern Hive</1> - If <2>Queen of the South</2> is alive and <3>Elder</3> is dead. {5}": "<1>サザンハイブ</1> - <2>南の女王</2>が生存し、<3>長老</3>が死亡している場合。{5}",
+ "This is the only zone where <1>Black Dragon Ninjas</1> patrols can spawn in.": "<1>ブラックドラゴンニンジャ</1>の巡回部隊が出現する可能性のある唯一の地域である。"
+}

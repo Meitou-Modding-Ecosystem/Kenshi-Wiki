@@ -1,0 +1,11 @@
+{
+ "Bloodraiders": "ブラッドレイダー",
+ "This zone has the ‘great desert small’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "この地域には「great desert small」の季節がある。季節は有害な<1>天候の影響</1>をもたらすこともあれば、見た目だけのこともある。",
+ "<1>Spine Canyon</1> is a long rocky plateau range that separates <2>Skimsands</2> and <3>The Great Desert</3>. The <4>Bloodraiders</4> and <5>Sand Ninjas</5> call this place home and can be found roaming this small region.": "<1>スパインキャニオン</1>は、<2>スキムサンド</2>と<3>グレート・デザート</3>を隔てる、岩だらけの長い台地の連なりである。<4>ブラッドレイダー</4>と<5>砂ニンジャ</5>がここを本拠地としており、この小さな地方をうろついている。",
+ "There are no <1>Major Towns</1> or Ancient Locations in Spine Canyon. This zone does not spawn <2>Nests</2>": "スパインキャニオンには<1>主要な町</1>、古代の場所はない。この地域には<2>巣</2>は出現しない。",
+ "These are temporary locations which can spawn randomly. They usually spawn with <1>Camp Beds</1> which are free to use. This zone has a max number nest of 4.": "ランダムに出現する一時的な場所。多くの場合、自由に使える<1>キャンプベッド</1>とともに出現する。この地域のキャンプの最大数は 4。",
+ "Blood Bandits Nest {4} (3 ~ 11 <1>Bloodraiders</1>": "Blood Bandits Nest {4}（3 ~ 11人の<1>ブラッドレイダー</1>",
+ "Sand Ninja Cell (3 ~ 5 <1>Sand Ninjas</1>": "Sand Ninja Cell（3 ~ 5人の<1>砂ニンジャ</1>",
+ "Sand Ninja Jounin (1 <1>Sand Ninja Jounin</1>": "Sand Ninja Jounin（1人の<1>砂ニンジャ上忍</1>",
+ "Extreme sandstorms are almost unending in this region, making wind turbines extremely useful. However, these storms also give stat debuffs to any unprotected characters.": "この地方では、激しい砂嵐がほとんど絶え間なく続くため、風力タービンが極めて役立つ。しかし、この嵐は、身を守っていないキャラクターのステータスを下げもする。"
+}

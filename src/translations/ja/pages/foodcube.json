@@ -1,0 +1,7 @@
+{
+ "A <1>Foodcube</1> is a <2>food</2> item, purchased from relevant <3>traders</3> or created in a <4>Cooking Stove</4>. They make good travelling rations and can be very easy to mass produce. Making Foodcubes for profit is not recommended however as food sells for half of their value unless sold in a <5>counter</5>. Foodcubes have the same nutritional value as <6>Gohan</6> but are much more expensive.": "<1>ブロック型栄養食</1>は、関連する<3>トレーダー</3>から買うか、<4>コンロ</4>で作る<2>食料</2>のアイテムである。旅の糧食に適しており、大量生産も非常に簡単である。ただし、食料は<5>カウンター</5>で売らない限り価値の半分でしか売れないため、利益のためにブロック型栄養食を作ることは勧めない。ブロック型栄養食の栄養価は<6>ご飯</6>と同じだが、ずっと高価である。",
+ "Foodcubes are essentially a nutritious block made from a vegetable-grain mixture. It is similar in concept and appearance to the real-world <1>nutraloaf</1>": "ブロック型栄養食は、基本的に、野菜と穀物を混ぜて作った栄養のある塊である。考え方も見た目も、現実世界の<1>ニュートラローフ</1>に似ている",
+ "Foodcubes are listed as an ingredient for <1>Ration Packs</1>, however they are not actually craftable.": "ブロック型栄養食は<1>糧食パック</1>の材料として記載されているが、実際には糧食パックを製作することはできない。",
+ "The ideal ratio of same sized farm beds is 5 Wheat to 4 Greenfruit.": "同じ大きさの農地の理想的な比率は、麦 5 に対してグリーンフルーツ 4 である。",
+ "Foodcubes are the second most water-efficient cultivated foods in the game, costing 1.477 water per unit from seed-to-table, narrowly beating the 1.49 of Gohan. The best water-efficient food is the <1>Dustwich</1> at 1 water per 70nu.": "ブロック型栄養食は、栽培する食料の中でゲームで2番目に水の効率が良く、種から食卓まで1個につき水 1.477 で、ご飯の 1.49 をわずかに下回る。水の効率が最も良い食料は、栄養 70 につき水 1 の<1>ダストウィッチ</1>である。"
+}

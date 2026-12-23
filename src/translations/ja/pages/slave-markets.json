@@ -1,0 +1,12 @@
+{
+ "Slave Markets": "奴隷マーケット",
+ "<1>Article:</1> Slave Markets": "<1>記事：</1>奴隷マーケット",
+ "Article: Slave Markets": "記事：奴隷マーケット",
+ "Town Override": "町のオーバーライド",
+ "The <1>Slave Markets</1> is a location in <2>South Wetlands</2> at which slavers sell their slaves. It can be found by exploration or by acquiring and reading the <3><4>Map</4> of the United Cities (Extended Territories)</3>. <5>Slave Market Master</5> is in charge of the <6>Slave Markets</6>": "<1>奴隷マーケット</1>は、奴隷屋が奴隷を売る、<2>サウス・ウェットランド</2>にある場所である。探索するか、<3>都市連合の<4>地図</4>（拡大領土）</3>を手に入れて読むと見つけられる。<5>奴隷マーケットのマスター</5>が<6>奴隷マーケット</6>を取り仕切っている",
+ "Unlike other slave camps, this place has zero industrial facilities as slaves neither farm nor mine here. It is therefore likely that this is a place that organizes the capturing (such as the likes of <1>Red Sabres</1> and <2>Swamp Ninjas</2> going by the zone’s spawns), organizing, trading and transferring of slaves to the neighboring <3>Slave Farm South</3> with the necessary personnel to utilize plantations effectively.": "他の奴隷キャンプと違い、ここでは奴隷が農作業も採掘もしないため、産業施設がまったくない。したがって、（この地域に出現する<1>レッドサーベル</1>や<2>スワンプニンジャ</2>などによって）奴隷を捕らえ、まとめ、取引し、農場を効率よく動かすのに必要な人員として、隣の<3>南の奴隷農場</3>へ移送する場所である可能性が高い。",
+ "There are a few <1>Unique Recruits</1> in this location, as well as many <2>Slave Recruits</2>. The unique recruits that can spawn here are: <3>Headshot</3>, <4>Ray</4>, named <5>Scarred Adventurer</5>, named <6>Soldier Drone Swordslinger</6> and <7>Wall Man</7>. The unique slave trader <8>Garret</8> can also spawn here, though he is not a recruit. All of these characters can also spawn in <9>Eyesocket</9>, except Wall Man who can also spawn in many other locations.": "この場所には、多くの<2>奴隷の仲間</2>のほか、数人の<1>ユニークな仲間</1>がいる。ここに出現することのあるユニークな仲間は、<3>ヘッドショット</3>、<4>レイ</4>、名前の付いた<5>傷だらけの冒険者</5>、名前の付いた<6>剣士のドローン兵</6>、<7>ウォールマン</7>である。ユニークな奴隷トレーダーの<8>ギャレット</8>もここに出現することがあるが、仲間にはできない。これらのキャラクターは全員<9>アイソケット</9>にも出現することがあるが、ウォールマンだけは他の多くの場所にも出現することがある。",
+ "Players can use the prisoner cages here to collect bounties for characters wanted by <1>United Cities</1>": "プレイヤーは、ここの囚人用の檻を使って、<1>都市連合</1>に指名手配されているキャラクターの懸賞金を受け取ることができる",
+ "If Slave Market Master is <1>killed or imprisoned</1>, this area will become ruins.": "奴隷マーケットのマスターが<1>殺害または投獄</1>されると、この地域は廃墟になる。",
+ "Slave Markets facts": "奴隷マーケットの情報"
+}

@@ -1,0 +1,6 @@
+{
+ "Bread Oven": "パン焼きオーブン",
+ "<1>Bread</1> is a <2>food</2> item purchased from <3>bars and bakeries</3> or created in a <4>Bread Oven</4>. The item can be stored in <5>Bread Baskets</5> in high quantities.": "<1>パン</1>は、<3>バーやパン屋</3>で買うか、<4>パン焼きオーブン</4>で作る<2>食料</2>のアイテムである。<5>パン用のバスケット</5>に大量に保管できる。",
+ "Bread is one of the most water-efficient one-ingredient food in the game, tied with <1>Chewsticks</1>. 1 water = 20 Wheatstraw = 2 Wheatflour, meaning .5=10=1, each Bread requires .25 water to cook, making each unit, 30nu cost .75 water.": "パンは、<1>噛み棒</1>と並んで、材料が1つの食料の中でゲームで最も水の効率が良いものの1つである。水 1 = 麦 20 = 小麦粉 2、つまり .5=10=1 で、パン1個を焼くのに水 .25 が必要なので、栄養 30 の1個につき水 .75 がかかる。",
+ "Bread is an ingredient in the following recipes:": "パンは、次のレシピの材料である："
+}

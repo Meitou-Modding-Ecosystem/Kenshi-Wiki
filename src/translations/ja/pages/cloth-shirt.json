@@ -1,0 +1,8 @@
+{
+ "City Hero": "シティヒーロー",
+ "The <1>Cloth Shirt</1> is Clothing that is equipped in the Shirt slot. There is a separate <2>Black Cloth Shirt</2> which is exactly the same. Unlike the latter, this item can be <3>dyed</3>": "<1>布シャツ</1>は、シャツのスロットに装備する衣類である。まったく同じ性能の<2>黒い布シャツ</2>が別にある。そちらと違い、このアイテムは<3>染める</3>ことができる",
+ "The un-sleeved version of this is <1>White Vest</1>, while the fully sleeved version of this is <2>Turtleneck</2>": "これの袖なしの版は<1>白いベスト</1>で、長袖の版は<2>タートルネック</2>である",
+ "A plain, white cloth shirt.": "無地の白い布のシャツ。",
+ "Barfly": "酒場の常連",
+ "A blueprint for this item exists but is unneeded unless the player lacks the Book for the research.": "このアイテムの青写真は存在するが、研究に必要な本がない場合を除いて、必要ない。"
+}

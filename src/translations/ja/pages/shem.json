@@ -1,0 +1,22 @@
+{
+ "Dust Bandit Squad {7}": "Dust Bandit Squad {7}",
+ "Starving Bandit Mob {1}": "Starving Bandit Mob {1}",
+ "Starving Bandit Big Mob {1}": "Starving Bandit Big Mob {1}",
+ "Starving Bandit Giant Mob {1}": "Starving Bandit Giant Mob {1}",
+ "Small Blood Spiders {1}": "Small Blood Spiders {1}",
+ "Nomads {1}": "Nomads {1}",
+ "Drifter Solo {1}": "Drifter Solo {1}",
+ "Desert -dust-swirls WEATHER": "Desert -dust-swirls WEATHER",
+ "Clear times SHORT hot 0.5": "Clear times SHORT hot 0.5",
+ "Ground sand": "Ground sand",
+ "<1>Shem</1> is a sandy oasis area. It is home to <2>Nomads</2> as well as Smugglers from the <3>Grayflayers</3> gang.": "<1>シェム</1>は、砂地のオアシスの地域である。<2>遊牧民</2>のほか、<3>グレイフレーヤー</3>のギャングの密売人の住みかとなっている。",
+ "This is a rather isolated and underpopulated area is mostly filled with <1>Dust Bandits</1>, <2>Starving Bandits</2> and <3>Nomads</3>, as well as <4>Beak Things</4> and <5>Bloodspiders</5>, likely wandered in from the neighboring <6>Venge</6> or <7>The Burning Forest</7>": "かなり人里離れた人口の少ない地域で、ほとんどは<1>ダスト盗賊</1>、<2>飢えた野盗</2>、<3>遊牧民</3>と、おそらく隣の<6>ヴェンジ</6>や<7>バーニング・フォレスト</7>から迷い込んできた<4>ビークシング</4>や<5>ブラッドスパイダー</5>で占められている",
+ "Smugglers Bar is a location worth remembering, especially for players travelling through nearby <1>Venge</1>. There are numerous Beds and, short of kidnapping <2>Big Gray</2>, there isn’t any reason for the Grayflayers to be hostile to the player.": "密売人のバーは、特に近くの<1>ヴェンジ</1>を通るプレイヤーにとって、覚えておく価値のある場所である。ベッドがたくさんあり、<2>ビッグ・グレイ</2>を誘拐でもしない限り、グレイフレーヤーがプレイヤーに敵対する理由はない。",
+ "There are no <1>Major Towns</1> or Ancient Locations in Shem. This zone does not spawn <2>Nests</2>": "シェムには<1>主要な町</1>、古代の場所はない。この地域には<2>巣</2>は出現しない。",
+ "These are temporary locations which can spawn randomly. They usually spawn with <1>Camp Beds</1> which are free to use. This zone has a max number nest of 5.": "ランダムに出現する一時的な場所。多くの場合、自由に使える<1>キャンプベッド</1>とともに出現する。この地域のキャンプの最大数は 5。",
+ "Band of Bones Squad {1} (<1>Tora</1> alive)": "Band of Bones Squad {1}（<1>トラ</1>生存）",
+ "Drifter (<1>Tech Hunters</1>": "Drifter（<1>テックハンター</1>",
+ "Slaver Caravan {1} (<1>Longen</1> alive, <2>Tinfist</2> dead)": "Slaver Caravan {1}（<1>ロンゲン</1>生存、<2>ティンフィスト</2>死亡）",
+ "Desert Calm": "砂漠の凪",
+ "Shem is a <1>popular location for player outposts</1> given its central location, lack of tax-collecting factions, and relatively flat ground.": "シェムは、中央に位置し、税を取り立てる勢力がおらず、地面が比較的平らなため、<1>プレイヤーのアウトポストの人気の場所</1>となっている。"
+}

@@ -1,0 +1,22 @@
+{
+ "Desert-dust-swirls WEATHER": "Desert-dust-swirls WEATHER",
+ "The other one is still running here. Watch out for the sky.": "もう1つの方が、ここではまだ動いている。空に気をつけろ。",
+ "<1>Venge</1> consists of heated valleys and mountains. The most distinctive feature of Venge are the laser beams that damage anyone who is not wearing 100% <2>Burn resistance</2> armor (except the <3>Skeletons</3>) with cut damage.": "<1>ヴェンジ</1>は、灼熱の谷と山から成る。ヴェンジの最も際立った特徴はレーザー光線で、<2>火傷耐性</2> 100% の防具を着ていない者（<3>スケルトン</3>を除く）全員に、斬撃ダメージを与える。",
+ "Player characters may also comment that Venge is “where the gutters come to hunt for spiders.” Although <1>Beak Things</1> and <2>Blood Spiders</2> as well as <3>Iron Spiders</3> can spawn in this area, the primary dangers are large squads of <4>Weak Thralls</4> (likely originating from <5>Tower of Abuse</5>": "プレイヤーのキャラクターは、ヴェンジを「ガッターがスパイダーを狩りに来る場所」とも言うことがある。この地域には<1>ビークシング</1>、<2>ブラッドスパイダー</2>、<3>アイアンスパイダー</3>が出現することもあるが、主な危険は<4>小型スラル</4>（おそらく<5>虐待の塔</5>から来たもの）の大部隊である",
+ "This place is also a biome where 3 control towers as well as a <1>Ruined Waystation</1> can be found.": "ここは、3つの制御塔と<1>廃墟のウェイステーション</1>があるバイオームでもある。",
+ "Skeleton player characters will remark that this zone’s burning beams from above are a result of “The other Eye” which is “still running”, likely referring to the one in <1>The Eye</1> where it’s largely harmless.": "スケルトンのプレイヤーのキャラクターは、上空から降り注ぐこの地域の灼熱の光線は、「まだ動いている」「もう1つの目」によるものだと述べる。もう1つとは、おそらく、ほとんど無害な<1>ジ・アイ</1>にあるものとの対比である。",
+ "There are no <1>Major Towns</1> in Venge. This zone does not spawn <2>Nests</2> or Camps.": "ヴェンジには<1>主要な町</1>はない。この地域には<2>巣</2>もキャンプも出現しない。",
+ "<1>Weak Thralls</1>) {40} (If at least <2>Ponk</2> OR <3>Screamer</3> is alive) {40}": "<1>小型スラル</1>）{40}（<2>ポンク</2>と<3>スクリーマー</3>の少なくとも一方が生存している場合）{40}",
+ "Small Blood Spiders {2} (1 ~ 3 <1>Blood Spiders</1> aged 90) {2}": "Small Blood Spiders {2}（1 ~ 3匹の90歳の<1>ブラッドスパイダー</1>）{2}",
+ "Robot Spiders Static {1 ~ 2 <1>Iron Spiders</1> aged 100) {1}": "Robot Spiders Static（年齢 100 の<1>アイアンスパイダー</1> 1～2体）{1}",
+ "Though this area has some fertile land, the majority of the region sits at 0% fertility.": "この地域にはいくらか肥沃な土地があるが、地方の大部分の肥沃度は 0% である。",
+ "This zone has the ‘venge’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "この地域には「venge」の季節がある。季節は有害な<1>天候の影響</1>をもたらすこともあれば、見た目だけのこともある。",
+ "Desert Calm hot 0.6": "砂漠の凪、暑い 0.6",
+ "Venge beams": "ヴェンジの光線",
+ "If you do not want to risk the lasers, it is best to venture this zone at night since the lasers only come on during the day. The best time to head into Venge would be 23:00, and the best time to find cover would be 05:00.": "レーザーの危険を冒したくないなら、レーザーは日中にしか現れないため、夜にこの地域へ入るのが最も良い。ヴェンジに入るのに最適な時刻は 23:00、身を隠す場所を見つけるのに最適な時刻は 05:00 である。",
+ "When a character is inside of a building, they will not take damage from the beams. This includes being on the top floor. Care should be taken, though, when loading a save, as if a beam happens to spawn on top of a character, they <1>will</1> take damage for a short time until the game registers that the unit is indoors.": "キャラクターが建物の中にいるときは、光線のダメージを受けない。最上階にいる場合も同じである。ただし、セーブを読み込むときは注意が必要で、光線がたまたまキャラクターの真上に出現すると、ゲームがそのキャラクターを屋内にいると認識するまでの短い間、ダメージを<1>受ける</1>。",
+ "This will deal a few hit points at most. It should not be lethal.": "受けるダメージはせいぜい数ポイントで、致命的ではないはずである。",
+ "When building an outpost, you are not safe from dangers tied with other factions - Holy Nation and Reavers can summon a raid from the moment you build first shack. Sometimes beams will leave enemies unharmed - so it is advised to have at least one good athlete and evacuate the others in case of a raid. Bait enemies by running around in circles, while waiting for laser beams to appear and do the job of defending the base.": "アウトポストを築くとき、他の勢力に関わる危険から安全なわけではない。ホーリーネーションとリーバーは、最初の小屋を建てた瞬間から襲撃を仕掛けてくることがある。光線が敵を傷つけないこともあるため、足の速い者を少なくとも1人用意し、襲撃の際には他の者を避難させることを勧める。円を描いて走り回って敵をおびき寄せ、レーザー光線が現れて拠点を守ってくれるのを待つとよい。",
+ "A partial remains of a Behemoth can be found at the southern part close to Stobe’s Gamble.": "ストーブギャンブルに近い南部で、巨大兵器の残骸の一部が見つかる。",
+ "<1>Ponk</1> and <2>Screamer the False</2> influence <3>Weak Thrall</3> spawns.": "<1>ポンク</1>と<2>偽物のスクリーマー</2>は、<3>小型スラル</3>の出現に影響する。"
+}

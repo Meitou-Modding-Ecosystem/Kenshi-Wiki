@@ -1,0 +1,18 @@
+{
+ "<1>The Free City</1> is a <2>Town Override</2> which can occur at <3>Free Settlement</3> if <4>Tinfist</4> is alive while <5>Longen</5> and <6>Tengu</6> are dead, it is controlled by the <7>Anti Slavers</7>. The Free City will remain under the control of the Anti-slavers even if Tinfist is subsequently imprisoned or killed.": "<1>自由都市</1>は、<4>ティンフィスト</4>が生きていて<5>ロンゲン</5>と<6>テング</6>が死亡している場合に、<3>自由定住地</3>で起こる<2>町のオーバーライド</2>で、<7>反奴隷主義者</7>が支配する。その後ティンフィストが投獄または殺害されても、ザ・フリーシティは反奴隷主義者の支配下にとどまる。",
+ "Although this settlement appears to be a “Town” type in the icon, it resembles more of a small <1>Waystation</1> due to its low population and tech hunter shops.": "この集落はアイコンでは「町」のように見えるが、人口が少なく、テックハンターの店があるため、どちらかというと小さな<1>ウェイステーション</1>に似ている。",
+ "Since there are no power generators that work here, Hydroponics and Power Stations don’t actually work in this location unless the player deliberately installs some.": "ここには動く発電機がないため、プレイヤーがわざわざ設置しない限り、水耕栽培と発電所は実際には機能しない。",
+ "Since this override condition directly coincides with another override at <1>Trader’s Edge (Anti-Slaver takeover)</1>, it could be inferred that this is a jumping point for Anti-Slavers to expand their operations <2>into</2> <3>the</3> <4>desert</4>": "このオーバーライドの条件は、<1>トレイダーズエッジ（反奴隷主義者による占領）</1>のオーバーライドと直接重なるため、ここは反奴隷主義者が<4>砂漠</4><2>へと</2>活動を<3>広げる</3>足がかりだと推測できる",
+ "A significant portion of buildings are completely empty.": "建物のかなりの部分は完全に空である。",
+ "As well as four purchasable buildings:": "購入できる4軒の建物もある：",
+ "2x Old <1>Storm House</1> (c.32.000)": "2x 古い<1>ストームハウス</1>（32,000 キャット）",
+ "1x <1>Bughouse</1> (c.56.000)": "1x <1>バグハウス</1>（56,000 キャット）",
+ "x1 Anti-Slaver Gate Guard {3}": "x1 Anti-Slaver Gate Guard {3}",
+ "x1 Generators {3}": "x1 Generators {3}",
+ "x1 Adventurer Gate Guard {2}": "x1 Adventurer Gate Guard {2}",
+ "x1 Super Adventure Shop {2}": "x1 Super Adventure Shop {2}",
+ "x1 Hydroponic {2}": "x1 Hydroponic {2}",
+ "x1 Adventurer Mechanical Shop {2}": "x1 Adventurer Mechanical Shop {2}",
+ "x1 Adventurer Bar {2}": "x1 Adventurer Bar {2}",
+ "x4 Anti-Slaver Recruit {1}": "x4 Anti-Slaver Recruit {1}"
+}

@@ -1,0 +1,13 @@
+{
+ "This zone has the ‘Boneyard dry times’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "この地域には「Boneyard dry times」の季節がある。季節は有害な<1>天候の影響</1>をもたらすこともあれば、見た目だけのこともある。",
+ "<1>The Outlands</1> is a rugged Zone which is home to the minor Faction <2>Black Dog</2>. It is the location of a <3>Tech Hunters</3> controlled Major Town: <4>Black Scratch</4>. Black Scratch is notable for having <5>The Great Library</5> and the <6>Anti-Slaver</6> Unique Recruit <7>Bo</7>": "<1>アウトランド</1>は、小規模な勢力<2>ブラックドッグ</2>の本拠地である、険しい地域である。<3>テックハンター</3>が支配する主要な町、<4>ブラックスクラッチ</4>がある。ブラックスクラッチは、<5>グレート・ライブラリ</5>と、<6>反奴隷主義者</6>の固有の仲間<7>ボー</7>がいることで知られる",
+ "Players should be mindful of the Encumbrance percentage of their characters in this area. Being weighed down only makes it harder to run from the very common <1>Reavers</1> patrols. If characters are KO’d by the Reavers, there is a high chance that they will be <2>enslaved</2> and their items will be stolen from them. It would also be helpful to bring a splint kit to outrun attacks from them should a character have their legs injured.": "この地域では、キャラクターの負荷の割合に気を配ること。荷物が重いと、非常によく見られる<1>リーバー</1>の巡回部隊から逃げるのが難しくなるだけである。キャラクターがリーバーに気絶させられると、<2>奴隷にされ</2>、アイテムを盗まれる可能性が高い。キャラクターが脚を負傷したときに攻撃から逃げ切れるよう、添え木キットを持って行くのも役立つ。",
+ "There are no Ancient Locations in The Outlands. This zone does not spawn <1>Nests</1> or Camps.": "アウトランドには古代の場所はない。この地域には<1>巣</1>もキャンプも出現しない。",
+ "These are squads which spawn without being tied to a location, camp, or nest. This list is in order of likelihood. This zone has a homeless spawn rate of 1x.": "これらは、場所、キャンプ、巣に結び付かずに出現する部隊である。一覧は出やすい順に並んでいる。この地域の、拠点を持たない部隊の出現率は 1 倍である。",
+ "Reaver Patrol (1 <1>Reaver Ironclad</1>, 4 ~ 7 <2>Reaver Bloodeds</2>, 1 ~ 6 <3>Reaver Slaves</3>) {20} (<4>Valamon</4> alive)": "Reaver Patrol（1人の<1>甲鉄のリーバー</1>、4 ~ 7人の<2>鮮血のリーバー</2>、1 ~ 6人の<3>奴隷のリーバー</3>）{20}（<4>バラモン</4>生存）",
+ "Straw Pirate Patrol {10} (1 <1>Straw Lieutenant</1>, 5 ~ 12 <2>Grass Pirates</2>": "Straw Pirate Patrol {10}（1人の<1>麦わら中尉</1>、5 ~ 12人の<2>グラス・パイレーツ</2>",
+ "Black Dog Extortionists (4 ~ 6 <1>Blackdog Bodyguards</1>": "Black Dog Extortionists（4 ~ 6人の<1>Blackdog Bodyguards</1>",
+ "Scavengers (3 ~ 20 <1>Scavengers</1>) (<2>Gutterhead</2> alive) {1}": "Scavengers（3 ~ 20人の<1>スカベンジャー</1>）（<2>ガターヘッド</2>生存）{1}",
+ "Empire Bandits Diaspora (4 ~ 13 <1>Samurai Rogues</1>) (<2>Tengu</2>, <3>Sanda</3>, <4>Nagata</4>, <5>Inaba</5>, <6>Yoshinaga</6> dead) {3}": "Empire Bandits Diaspora（4 ~ 13人の<1>悪徒サムライ</1>）（<2>テング</2>、<3>サンダ</3>、<4>ナガタ</4>、<5>イナバ</5>、<6>ヨシナガ</6>死亡）{3}",
+ "Slaver Caravan (<1>Tinfist</1> dead, <2>Longen</2> alive) {3}": "Slaver Caravan（<1>ティンフィスト</1>死亡、<2>ロンゲン</2>生存）{3}"
+}

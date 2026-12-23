@@ -1,0 +1,15 @@
+{
+ "[Model # Mk I]": "[Model # Mk I]",
+ "[Model # Mk II]": "[Model # Mk II]",
+ "This weapon has inventory dimensions of <1>2x10</1>, meaning it can only be used as a primary weapon. Like other heavy weapons, this item will not fit into standard inventories. It must either be equipped or carried inside a backpack.": "この武器の持ち物での大きさは <1>2x10</1> なので、主武器としてしか使えない。他の重武器と同じく、このアイテムは普通の持ち物には収まらない。装備するか、バックパックに入れて運ばなければならない。",
+ "The <1>Falling Sun</1>, like the other <2>Heavy Weapons</2>, has an extremely high damage potential, sometimes doing enough damage to outright kill an opponent in one hit. The Falling Sun is the lightest of the Heavy Weapons. As it has a lower blunt damage amount, it requires less strength to be able to use it effectively. An experienced user is someone to be feared.": "<1>フォーリング・サン</1>は、他の<2>重武器</2>と同じく、極めて高いダメージを出す可能性があり、時には一撃で相手を殺すほどである。フォーリング・サンは重武器の中で最も軽い。打撃ダメージが低いため、効果的に使うのに必要な筋力も少ない。熟練した使い手は恐るべき存在である。",
+ "The damage boost against Gorillos applies to only standard <1>Gorillo</1> and the <2>Great White Gorillo</2>, not <3>Black Gorillos</3> or the <4>King Gorillo</4> (nor the character <5>Gorrillo</5> and his <6>Gorrillo Bandits</6> for that matter).": "ゴリロに対するダメージの上昇は、普通の<1>ゴリロ</1>と<2>グレートホワイトゴリロ</2>にのみ適用され、<3>ブラックゴリロー</3>や<4>キングゴリロ</4>には適用されない（ついでに言えば、キャラクターの<5>ゴリロ</5>と彼の<6>ゴリロ盗賊団</6>にも適用されない）。",
+ "The Falling Sun stands out among heavy weapons for its greater cutting damage compared to its blunt damage, making a Rusted Junk quality one a somewhat viable <1>Dexterity</1> training weapon.": "フォーリング・サンは、打撃ダメージに比べて斬撃ダメージが高いことで重武器の中でも際立っており、なまくら刀の品質のものは、<1>器用さ</1>の訓練用の武器としてもある程度使える。",
+ "High-quality versions of this weapon are commonly found in the <1>Scraphouse</1>. Low to Medium quality versions of this weapon are sometimes found in <2>Shek</2>, <3>Mongrel</3>, <4>Flotsam</4>, and <5>Tech Hunter</5> weapon shops. <6>Cross</6>-manufactured Falling Sun is found on one <7>ancient leader</7>. A Rusted Junk quality version may be found extremely rarely in bars in <8>The Hub</8> or <9>Mourn</9>, in shops in the Shek Kingdom, or crafted.": "この武器の高品質のものは、<1>スクラップハウス</1>でよく見つかる。低品質から中品質のものは、<2>シェク</2>、<3>モングレル</3>、<4>浮浪人</4>、<5>テックハンター</5>の武器店で時々見つかる。<6>クロス</6>製のフォーリング・サンは、ある<7>古代の指導者</7>が持っている。なまくら刀の品質のものは、極めてまれに<8>ハブ</8>や<9>モウン</9>のバー、シェク王国の店で見つかるほか、製作もできる。",
+ "The <1>Meitou</1>-version of this weapon can be found on <2>Mad Cat-Lon</2>, the leader of the <3>Second Empire Exile</3>": "この武器の<1>Meitou</1>版は、<3>第二帝国亡命者</3>の指導者である<2>狂ったキャットロン</2>が持っている",
+ "-Damage vs Beak Thing": "-対ビークシングダメージ",
+ "-Damage vs Gorillo": "-対ゴリロダメージ",
+ "-Damage vs Leviathan": "-対リバイアサンダメージ",
+ "Falling Sun [Model # Mk I]": "フォーリング・サン [Model # Mk I]",
+ "Falling Sun [Model # Mk II]": "フォーリング・サン [Model # Mk II]"
+}

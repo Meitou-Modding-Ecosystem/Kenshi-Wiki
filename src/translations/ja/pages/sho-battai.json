@@ -1,0 +1,19 @@
+{
+ "<1>Small Shack</1> x2 (For Sale: c.4,000)": "<1>小屋(小)</1> x2（売り出し中：4,000 キャット）",
+ "1x Empire Noble Nagata (5)": "1x Empire Noble Nagata (5)",
+ "1x Empire Hat Shop (3)": "1x Empire Hat Shop (3)",
+ "1x Empire Crossbow (3)": "1x Empire Crossbow (3)",
+ "1x Adventure Shop (2)": "1x Adventure Shop (2)",
+ "1x Empire Storehouse (1)": "1x Empire Storehouse (1)",
+ "<1>Sho-Battai</1> is a <2>Major Town</2> located in the middle of <3>The Great Desert</3> region. This town is presided over by the noble <4>Lord Nagata</4>. Its economy relies solely on the supplies from <5>Port North</5>. It can be discovered by travelling near or by acquiring and reading the <6><7>Map</7> of the United Cities (Central Territories)</6> or <8>Map of the United Cities (Extended Territories).</8>": "<1>ショーバタイ</1>は、<3>グレート・デザート</3>地方の中央にある<2>主要な町</2>である。この町は貴族の<4>ロード・ナガタ</4>が治めている。経済は、<5>ポート・ノース</5>からの物資だけに頼っている。近くまで旅をするか、<6>都市連合の<7>地図</7>（中央領土）</6>または<8>都市連合の地図（拡大領土）</8>を手に入れて読むと発見できる",
+ "At the ‘backyard’ of this town, a unique <1>Sho-Battai-variant Headgear Shop</1> can be found, alongside 2 power stations and several camp beds. The latter are most likely slums for the homeless to sleep constructed by the government or <2>peasants</2> themselves. This town is noteworthy for both the only Headgear shop in the entire UC, and a Thieves Guild where the player could buy some sneaky equipment.": "この町の「裏庭」には、ユニークな<1>ショーバタイ特有の頭部装備品店</1>があり、2つの発電所といくつかのキャンプベッドもある。後者は、おそらく、政府か<2>百姓</2>自身が作った、家のない者が眠るための貧民街である。この町は、都市連合全体で唯一の頭部装備品店と、隠密用の装備品を買える盗賊ギルドがあることで注目に値する。",
+ "Some unique companions who spawn in this town are <1>Riddly</1>, <2>Jewel</2> and <3>Izumi</3> which can be often found in one of the bars or the <4>bakery</4>. Checking by the outhouses might yield another unique recruit - <5>Ells</5>": "この町に出現するユニークな仲間には<1>リドリィ</1>、<2>ジュエル</2>、<3>イズミ</3>がおり、バーのどれかか<4>パン屋</4>によくいる。屋外の便所のそばを調べると、もう1人のユニークな仲間、<5>エリス</5>に会えるかもしれない",
+ "There is always at least one squad of <1>United Heroes League</1> members set to spawn here and may harass your non-human squad if seen by them.": "ここには常に、少なくとも1つの<1>連合英雄連盟</1>の部隊が出現するよう設定されており、人間以外の部隊が見つかると嫌がらせを受けることがある。",
+ "You can start the game in Sho-Battai with the “Empire Citizen” <1>game start</1>. The “Rock Bottom” game start has you spawning in the desert east of the city.": "<1>ゲームスタート</1>に「帝国の市民」を選ぶと、ショーバタイからゲームを始めることができる。「どん底」のゲームスタートでは、この都市の東の砂漠に出現する。",
+ "<1>Sho-Battai</1> can be <2>affected</2> by a few <3>World States</3>": "<1>ショーバタイ</1>は、いくつかの<3>ワールドステート</3>の<2>影響を受ける</2>ことがある",
+ "Civil war": "内戦",
+ "<1>Sho-Battai</1> is the only town that can be found in both extended and central territory maps of UC.": "<1>ショーバタイ</1>は、都市連合の拡大領土と中央領土の両方の地図に載っている唯一の町である。",
+ "Sho-Battai can be considered to be the 4th largest town of all 6 northern UC towns given the overall patrol spawn value of <1>Nagata</1>": "<1>ナガタ</1>の巡回部隊の出現の合計値から、ショーバタイは都市連合の北部の6つの町の中で4番目に大きいとみなせる",
+ "Sho-Battai translates to “First Time Trying Pad Thai” in Japanese": "ショーバタイは、日本語で「初めてパッタイを食べてみること」という意味だという",
+ "Nagata's homeless spawn value in individuals is \"120\"": "ナガタの、拠点を持たない部隊の出現人数の値は「120」である"
+}

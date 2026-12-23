@@ -1,0 +1,8 @@
+{
+ "<1>Dried Meat</1> is a <2>food</2> item purchased from relevant <3>traders</3>, typically Bars. Often, players can find dried meat through looting campfires found in the world.": "<1>ドライミート</1>は、関連する<3>トレーダー</3>、普通はバーで買える<2>食料</2>のアイテムである。世界各地にあるキャンプファイヤーを漁って見つかることも多い。",
+ "Dried Meat is made from <1>Raw Meat</1> at either a <2>Cooking Stove</2> or a <3>Campfire</3>": "ドライミートは、<2>コンロ</2>か<3>キャンプファイヤー</3>で<1>生肉</1>から作られる",
+ "It is the most affordable vendor-bought food that grants the highest Nu-per-Cats value. This makes it a money-conscious pick-me-up when traveling, if caught out without food or before player farming is established.": "商人から買える中で最も手頃な食料で、キャットあたりの栄養の値が最も高い。旅の途中で食料がなくなったときや、自分の農業が軌道に乗る前の、懐にやさしい栄養源である。",
+ "<1>Campfire</1><2/><3>Cooking Stove</3><4/>Invisible Campfire": "<1>キャンプファイヤー</1><2/><3>コンロ</3><4/>見えないキャンプファイヤー",
+ "_Default Start blueprint: 12 hours at tech level 0.": "_Default Start の青写真：技術レベル0で12時間。",
+ "_Low Start blueprint: 12 hours at tech level 0.": "_Low Start の青写真：技術レベル0で12時間。"
+}

@@ -1,0 +1,12 @@
+{
+ "Ancient Tech Lab": "古代の技術研究所",
+ "Heavy Rain": "大雨",
+ "<1>The Iron Trail</1> is a narrow flatland with sparse vegetation leading from the <2>Cannibal Plains</2> to the east and all the way to the western sea. Numerous inactive and active <3>iron spiders</3> will be seen along its sapphire-colored glassy ground up until an island on the tip of the trail.": "<1>アイアントレイル</1>は、植生のまばらな細長い平地で、東の<2>カニバル・プレーン</2>から西の海までずっと続いている。サファイア色のガラスのような地面に沿って、道の先端の島に至るまで、停止した、または動いている多数の<3>アイアンスパイダー</3>が見られる。",
+ "There are no <1>Major Towns</1> or <2>Minor Outposts</2> in The Iron Trail. This zone does not spawn <3>Nests</3> or Camps.": "アイアントレイルには<1>主要な町</1>、<2>小さなアウトポスト</2>はない。この地域には<3>巣</3>もキャンプも出現しない。",
+ "Robot Spiders Static (1 ~ 2 <1>Iron Spiders</1> aged 100) {10}": "Robot Spiders Static（1 ~ 2匹の100歳の<1>アイアンスパイダー</1>）{10}",
+ "The Iron Trail has fertility of up to 75% but water for well construction is scarce and there are raw mineral resources within the vicinity.": "アイアントレイルの肥沃度は最大 75% だが、井戸を建てるための水は乏しい。近くには鉱物の原料がある。",
+ "The Iron Trail is full of passive iron spiders and there isn’t other fauna that can be farmed for sustenance, although Garru might stumble upon the region and be attacked by iron spiders. Farming is still primarily recommended as it can be a rare occurrence.": "アイアントレイルは中立的なアイアンスパイダーでいっぱいで、食料のために狩れる他の動物はいない。ただし、ガルがこの地方に迷い込み、アイアンスパイダーに攻撃されることはある。それはまれな出来事なので、やはり主に農業を勧める。",
+ "The Iron Trail island can be a good location for an isolated base, far from many civilization centers.": "アイアントレイルの島は、多くの文明の中心地から遠く離れた、孤立した拠点に良い場所である。",
+ "The isolated base can greatly benefit from <1>small wind generator technology</1> as the iron spiders drop electronic components upon being defeated/killed, creating a straightforward path towards acquiring electrical power far from civilization.": "アイアンスパイダーは倒されると/殺されると電子部品を落とすため、孤立した拠点は<1>小型風力発電機の技術</1>から大きな恩恵を受けられる。文明から遠く離れて電力を得る、わかりやすい道となる。",
+ "This zone has the highest homeless spawn rate than any other zone, a total of 4x.": "この地域は、拠点を持たない部隊の出現率が他のどの地域よりも高く、合計 4 倍である。"
+}
