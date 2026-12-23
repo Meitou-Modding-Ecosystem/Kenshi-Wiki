@@ -1,0 +1,5 @@
+{
+ "<1>Rebel Swordsmen</1> are members of the <2>Rebel Swordsmen</2> faction. They appear as guards and patrols of towns fully controlled by <3>Empire Peasants</3> in the northeastern territories.": "<1>Мятежные мечники</1> принадлежат к <2>одноимённой фракции</2>. Они служат стражей и патрулями в северо-восточных городах, полностью подвластных <3>Имперским селянам</3>.",
+ "If the local noble of a town is killed but <1>Emperor Tengu</1> is still alive(conditions vary by town), then Rebel Swordsmen along with <2>Outlaw Farmers</2> show up in force to assault the town and potentially occupy it if they overrun the defenders.": "Если дворянин города убит, а <1>император Тэньгу</1> ещё жив (условия зависят от города), Мятежные мечники вместе с <2>фермерами-изгоями</2> большими силами штурмуют город и могут занять его, если одолеют защитников.",
+ "They have a 10% chance to spawn with a bounty ranging from 300 - 1300 Cats. They wear [Shoddy] armour (5% chance of [Standard]) and have weapons manufactured by <1>Ancient</1>": "С шансом 10% за них назначена награда от 300 до 1300 катов. Броня: [Низкий] (шанс 5% на [Стандартный]). Изготовитель оружия: <1>Древние</1>"
+}

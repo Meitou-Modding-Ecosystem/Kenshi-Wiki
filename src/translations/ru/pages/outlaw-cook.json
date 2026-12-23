@@ -1,0 +1,6 @@
+{
+ "*Sigh* Everyone underrates the cook. But you know what, without a good cook you'll be shitting sideways for the rest of your days. Part of a swordsman's training, a scientists research... part of it all is good food! How can you improve without the fuel to nourish the mind and body?!": "*Вздох* Поваров все недооценивают. А ведь без хорошего повара до конца дней будешь мучиться животом. Тренировки мечника, исследования учёного… всему этому нужна хорошая еда! Как расти, если нечем питать ум и тело?!",
+ "<1>Outlaw Cook</1> is a randomly named <2>Generic Recruit</2>. They are a cook looking for work. They can be hired for c.6,000.": "<1>Повар-изгой</1> — <2>обычный рекрут</2> со случайным именем, повар, который ищет работу. Стоит 6 000 к.",
+ "They have a Smart <1>Personality</1> and after recruited have the “Player THUG” Dialogue Package. They wear [Shoddy] armour (5% chance of [Standard]) and have weapons manufactured by <2>Unknown</2>": "<1>Характер</1> умный, после вербовки используется диалоговый пакет \"Player THUG\". Броня: [Низкий] (шанс 5% на [Стандартный]). Изготовитель оружия: <2>Неизвестно</2>",
+ "hirecook outlaw": "hirecook outlaw"
+}
