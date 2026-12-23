@@ -24,7 +24,7 @@ export async function auditPackage(manifest){
  let html=0,indexable=0,edits=0,sourcePairs=0;
  for(const file of fs.readdirSync(root,{recursive:true}).filter(f=>f.endsWith('.html'))){
   const path=file==='index.html'?'/':'/'+file.replaceAll('\\','/').slice(0,-5),$=load(fs.readFileSync(join(root,file),'utf8'));html++;
-  if(path==='/404'){assert.equal($('link[rel=canonical]').length,0);assert.match($('meta[name=robots]').attr('content')??'',/noindex/);continue;}
+  if(path.endsWith('/404')){assert.equal($('link[rel=canonical]').length,0);assert.match($('meta[name=robots]').attr('content')??'',/noindex/);continue;}
   assert.equal($('link[rel=canonical]').attr('href'),'https://kenshiwiki.com'+path,path);
   if(['/contact','/contact/copyright'].includes(path)){assert.equal($('#contact-form').attr('data-sitekey'),contact.sitekey);assert.equal($('#contact-form').attr('data-origin'),contact.origin);}
   const robots=$('meta[name=robots]').attr('content')??'';if(isIndexablePath(path)){assert.ok(!robots.includes('noindex'),path);indexable++;}else assert.ok(robots.includes('noindex'),path);
