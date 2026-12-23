@@ -1,0 +1,23 @@
+{
+ "How to make a proper head mask": "正しい頭のマスクの作り方",
+ "Colors:": "色：",
+ "Glowing Eyes": "光る目",
+ "Glowing Body/The Body Mask": "光る体/体のマスク",
+ "A head mask should <1>not</1> have any transparency added to it. You should also be very careful with the size of the mask and the compression chosen, because if it gets too pixelated you can cause artifacts on the character’s face. Use BC1/DXT1 or BC3/DXT5 and do not make the mask too small. 1024x1024 pixels is perfectly fine. You should probably not go under 512x512. Well, naturally if your mask is all magenta, go for 128x128 but any details added you are safer with a 512 or 1024. The opposite is also true, do not make the mask too big either.": "頭のマスクには、透明を<1>加えてはならない</1>。マスクのサイズと選ぶ圧縮にも、よく注意すること。粗くなりすぎると、キャラクターの顔に乱れが生じることがある。BC1/DXT1 か BC3/DXT5 を使い、マスクを小さくしすぎないこと。1024x1024 ピクセルなら十分である。512x512 より小さくしないほうがよい。もちろん、マスクがすべてマゼンタなら 128x128 でもよいが、細部を加えるなら 512 か 1024 のほうが安全である。逆に、マスクを大きくしすぎるのもよくない。",
+ "It’s also important to note: dds is a compressed packed file type. It is far better to make your own mask than edit a mask someone else made, <1>because you are accumulating pixelating errors</1> if you repack once packed file. Especially if the original mask is of a small size. Now with dds this issue is not as bad as it is with jpg, but you will definitely see all the pixelation on the character’s face, if you get them. And yeah, the artifacts can also appear as 3D protrusions.": "もう一つ重要なことがある。dds は圧縮されたファイル形式である。一度圧縮されたファイルを圧縮し直すと<1>ピクセルの誤差が積み重なる</1>ので、ほかの人が作ったマスクを編集するより、自分でマスクを作るほうがずっとよい。元のマスクが小さい場合は特にそうである。dds では jpg ほどひどくはないが、乱れが生じれば、キャラクターの顔にはっきりと見える。そして、乱れは 3D の突起として現れることもある。",
+ "Remember, the mipmaps are smaller, more pixelated versions of the main image. So if your image is originally small, the mipmaps will be even smaller and even more pixelated.": "ミップマップは、主な画像を小さく、粗くした版であることを覚えておくこと。元の画像が小さければ、ミップマップはさらに小さく、さらに粗くなる。",
+ "Magenta &lt;255,0,255> = all the parts you want to have the skin color wash added": "マゼンタ &lt;255,0,255> = 肌の色を重ねたいすべての部分",
+ "Black &lt;0,0,0> = all the parts you do not want any skin color wash": "黒 &lt;0,0,0> = 肌の色をまったく重ねたくないすべての部分",
+ "Dark Magenta colors between &lt;0,0,0> - &lt;255,0,255>, partial skin color wash": "&lt;0,0,0> から &lt;255,0,255> までの暗いマゼンタ = 肌の色を部分的に重ねる",
+ "White &lt;255,255,255>, Green &lt;0,255,0>, Yellow &lt;255,255,0> and any variations between &lt;0,0,0> and &lt;255,255,255> = glowing bits (the key being any value on green channel)": "白 &lt;255,255,255>、緑 &lt;0,255,0>、黄 &lt;255,255,0> と、&lt;0,0,0> から &lt;255,255,255> までのあらゆる変化 = 光る部分（鍵となるのは、緑チャンネルに値があること）",
+ "Blue &lt;0,0,255> not really used on head mask as is.": "青 &lt;0,0,255> は、頭のマスクではそのままでは使われない。",
+ "Vanilla Scorchlanders have slightly glowing eyes. This is achieved by color green over their eyes in the head mask texture. Also colors white, grey and yellow show glowing on the head texture. Mixing in black will dilute the glow brightness. But as you see on the grey-scale you need to put quite a lot black in to see a difference. So maybe it just is the darkness of the color that does the diluting and not necessarily the amount of black.": "バニラのスコーチランド人の目は、わずかに光っている。これは、頭のマスクのテクスチャで、目の上に緑を置くことで実現されている。白、灰色、黄も、頭のテクスチャでは光って見える。黒を混ぜると光が弱まる。しかし、グレースケールを見ると分かるように、違いを出すには黒をかなり混ぜる必要がある。そのため、光を弱めるのは黒の量ではなく、色の暗さなのかもしれない。",
+ "Testing different colors gave this result.": "さまざまな色を試すと、次の結果になった。",
+ "White &lt;255,255,255> = skin color wash": "白 &lt;255,255,255> = 肌の色を重ねる",
+ "Black &lt;0,0,0> = no color wash": "黒 &lt;0,0,0> = 色を重ねない",
+ "Any value between black and white = partial color wash": "黒と白の間の値 = 色を部分的に重ねる",
+ "Unfortunately, there is no glow color for the body, so if you need glowing parts on the character body, you have to move all the mesh UVs you want to glow to the head texture location, aka moving the UVs to UDIM one up.": "残念ながら、体には光る色がない。そのため、キャラクターの体に光る部分が必要な場合は、光らせたいメッシュの UV をすべて頭のテクスチャの位置に移動する、つまり UV を 1 つ上の UDIM に移動しなければならない。",
+ "Do note, if you move the entire body UVs up, you will mess up the part map and thus also all the blood splatters the game paints on the character. Meaning the character cannot have its parts invisible under clothing and no blood splatter on its skin. It also makes it impossible for the character to wear shirts. But, I would say if you have small glowing bits like buttons or LEDs it probably won’t matter much if you can see them through clothing.": "体全体の UV を上に移動すると、パーツマップが崩れ、ゲームがキャラクターに描く血しぶきもすべて崩れることに注意。つまり、衣類の下の部分を透明にできず、肌に血しぶきも付かなくなる。シャツを着ることもできなくなる。しかし、ボタンや LED のような小さな光る部分なら、衣類を通して見えても、おそらく大した問題ではない。",
+ "Subsections of How to make a proper head mask": "「正しい頭のマスクの作り方」の小見出し",
+ "Subsections of Glowing Body/The Body Mask": "「光る体/体のマスク」の小見出し"
+}

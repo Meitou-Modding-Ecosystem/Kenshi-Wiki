@@ -1,0 +1,8 @@
+{
+ "When editing a mod with the “<1><2>Forgotten Construction Set</2></1>” you may encounter one of these colour properties": "「<1><2>Forgotten Construction Set</2></1>」で MOD を編集していると、次のような色の表示に出会うことがある",
+ "<1>Red</1>: item has been deleted in a previous mod": "<1>赤</1>：アイテムが以前の MOD で削除されている",
+ "<1>Blue</1>: the <2>active</2> mod in <3>FCS</3> has changed the item": "<1>青</1>：<3>FCS</3> で<2>有効になっている</2> MOD がアイテムを変更した",
+ "<1>Green</1>: a new item the <2>active</2> mod in <3>FCS</3> has added": "<1>緑</1>：<3>FCS</3> で<2>有効になっている</2> MOD が追加した新しいアイテム",
+ "<1>Orange</1>: an item added by a <2>later</2> mod in the load order": "<1>オレンジ</1>：ロード順で<2>あとの</2> MOD が追加したアイテム",
+ "<1>Grey</1>: a previously added item that has been deleted by the <2>FCS</2> <3>active</3> mod": "<1>灰色</1>：以前に追加され、<2>FCS</2> で<3>有効になっている</3> MOD が削除したアイテム"
+}

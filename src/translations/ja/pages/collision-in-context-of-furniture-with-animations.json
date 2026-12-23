@@ -1,0 +1,8 @@
+{
+ "Why is my character yeeted upwards when standing up?": "立ち上がるときにキャラクターが上に吹き飛ばされるのはなぜか",
+ "Kenshi does not like overlapping collisions or overlapping meshes. The yeeting happens when the two collisions expel each other.": "Kenshi は、当たり判定どうしやメッシュどうしが重なることを嫌う。2 つの当たり判定が互いを押し出すと、吹き飛ばしが起こる。",
+ "How to fix": "直し方",
+ "When you make the animation, make sure the Bip01 bone stays at center, but move all the other bones to the side. Make the mesh object to match the offset.": "アニメーションを作るとき、Bip01 ボーンは必ず中心に置いたままにし、ほかのすべてのボーンを横に動かす。メッシュオブジェクトは、そのずれに合わせて作る。",
+ "When you make the collision for the mesh object, move the origo to match the offset (result: animation and mesh origoes at center and mesh collision origo to the side), This way the collision origo and the animation origo do not overlap at animation end (when character is clicked to stand up) and the character will not be yeeted upwards.": "メッシュオブジェクトの当たり判定を作るときは、そのずれに合わせて原点を動かす（結果：アニメーションとメッシュの原点は中心、メッシュの当たり判定の原点は横になる）。こうすると、アニメーションの終わり（キャラクターをクリックして立ち上がらせるとき）に当たり判定の原点とアニメーションの原点が重ならず、キャラクターが上に吹き飛ばされなくなる。",
+ "See my youtube tutorial <1>Kenshi Furniture Tutorial: Custom Collision</1>": "私の YouTube の解説動画を参照：<1>Kenshi Furniture Tutorial: Custom Collision</1>"
+}

@@ -1,0 +1,15 @@
+{
+ "By Cattrina": "作者：Cattrina",
+ "When making a new town you might want to spice it up with items, that the player can pick up/loot from it.": "新しい町を作るときは、プレイヤーが拾ったり略奪したりできるアイテムで変化をつけたくなるかもしれない。",
+ "Your first initial might be to have a character spawn with the item, take it to a building and then drop the item. However the game has an auto-despawn to all dropped items upon a reload of the region and dropped items are never saved to a mod. What you need to do, is to make a placeable object of the item. Placeables are saved to mods.": "最初に思いつくのは、アイテムを持ったキャラクターを出現させ、建物へ連れていってアイテムを落とさせることかもしれない。しかし、落としたアイテムは地域が読み込み直されると自動的に消え、MOD に保存されることもない。必要なのは、アイテムの設置可能なオブジェクトを作ることである。設置可能なオブジェクトは MOD に保存される。",
+ "Here’s a <1>step by step guide</1> how to make a placeable clothing item, but it applies to any item in general.": "ここでは、設置可能な衣類アイテムを作る方法を<1>手順を追って</1>説明するが、アイテム全般に当てはまる。",
+ "You need a floor mesh for the item, so the player understands what it is. The base game just has this general bundle and the player will prob disregard it. So it has to be special for them to notice. It is preferred it uses the same texture as the garment.": "プレイヤーに何のアイテムか分かるように、床に置くメッシュが必要である。基本ゲームにあるのは一般的な包みだけで、おそらくプレイヤーは気に留めないだろう。気づいてもらうには特別なものでなければならない。衣服と同じテクスチャを使うのが望ましい。",
+ "After you have created an armor/garment file in FCS for it:": "FCS で防具や衣服のファイルを作ったら：",
+ "<1>Step 1)</1> create a <2>low-poly</2> mesh item to serve as a floor mesh for the garment and add that to your garment file. If you do not how, see this tutorial video series for basics; <3>Furniture Tutorial Basics</3>": "<1>手順 1)</1> 衣服の床用メッシュとして<2>ローポリ</2>のメッシュを作り、衣服のファイルに追加する。やり方が分からない場合は、基本を解説した次の動画シリーズを参照：<3>Furniture Tutorial Basics</3>",
+ "<1>Step 2)</1> Go to items, Placeable Groups in the FCS and create a new file": "<1>手順 2)</1> FCS で items の Placeable Groups に移り、新しいファイルを作る",
+ "<1>Step 3)</1> Add clothing and a link to your garment": "<1>手順 3)</1> clothing と、衣服へのリンクを追加する",
+ "<1>Step 4)</1> Load a save of your town, move a char in the building you want the garment in, sift+12 edit interiors and Items": "<1>手順 4)</1> 町のセーブを読み込み、衣服を置きたい建物にキャラクターを移動させ、shift+12 を押して内装とアイテムを編集する",
+ "<1>Step 5)</1> Find the name of your Placeable and use the ingame editor to place it carefully in the scene.": "<1>手順 5)</1> 設置可能なオブジェクトの名前を見つけ、ゲーム内エディターで慎重に配置する。",
+ "<1>Step 6)</1> When you are happy of the location, save the interior layout to your mod. If you are just adding this item to already existing house you really need to make the house a custom interior layout following this guide (steps 4 and 5) so your item actually spawns along with the interior. <2>https://kenshi.fandom.com/wiki/Creating\\_New\\_Towns</2>": "<1>手順 6)</1> 位置に満足したら、内装の配置を MOD に保存する。既存の家にこのアイテムを追加するだけの場合は、内装と一緒にアイテムが実際に出現するように、次のガイド（手順 4 と 5）に従って、その家に独自の内装の配置を作る必要がある。<2>https://kenshi.fandom.com/wiki/Creating\\_New\\_Towns</2>",
+ "If the house is in ruins, I think it only has an exterior layout, I might be wrong. So in that case save as exterior layout.": "家が廃墟の場合は、外装の配置しかないと思うが、間違っているかもしれない。その場合は外装の配置として保存する。"
+}
