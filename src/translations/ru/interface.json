@@ -1768,7 +1768,9 @@
   "- Research menu": "- Меню исследований",
   "Note that you will not be able to <1>Upgrade</1> existing <2>Defensive Walls</2> to subsequent higher levels; you will have to dismantle your existing walls and replace them.": "Учтите, что <1>улучшить</1> уже стоящие стены (<2>Защитные стены</2>) до следующих уровней нельзя: их придётся разобрать и построить заново.",
   "Critical Success Chance": "Шанс критического успеха",
-  "Name of Smith": "Имя кузнеца"
+  "Name of Smith": "Имя кузнеца",
+  "Main Targets": "Главные цели",
+  "(This part includes the targets that are directly referenced by the questline)": "(Здесь перечислены цели, которые прямо названы в цепочке заданий)"
  },
  "patterns": [
   [

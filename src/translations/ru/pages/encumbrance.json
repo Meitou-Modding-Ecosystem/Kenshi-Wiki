@@ -1,0 +1,23 @@
+{
+ "Calculating Encumbrance": "Как считается перегруз",
+ "States of Encumbrance": "Степени перегруза",
+ "Penalties": "Штрафы",
+ "<1>Encumbrance</1> is the term used to define the amount of weight you can carry, and at what speed you can do so. Every <2>item</2> in the game has a weight value which contributes to your encumbrance. Encumbrance is defined by multiple factors, such as <3>Strength</3> and location of the items in your inventory. Penalties for exceeding your carry weight include loss of movement speed, combat speed, martial arts, dodge and increased Hunger Rate.": "<1>Перегруз</1> показывает, какой вес вы можете нести и с какой скоростью. У каждого <2>предмета</2> в игре есть вес, который увеличивает перегруз. Он зависит от нескольких вещей: от навыка <3>Сила</3>, от того, где именно лежат предметы, и так далее. Если нести слишком много, снижаются скорость движения, скорость боя, боевые искусства и уворот, а голод наступает быстрее.",
+ "There are a few factors to consider when calculating encumbrance, but the main things to consider are:": "На перегруз влияет несколько вещей, но главное вот что:",
+ "Strength directly affects your carry weight at a ratio of 1:1.": "Сила напрямую увеличивает допустимый вес в соотношении 1:1.",
+ "When worn, items in your <1>backpack</1> weigh less depending on the backpack. However, for a majority of them this comes at a reduction in combat skills and combat speed.": "Предметы в надетом <1>рюкзаке</1> весят меньше, насколько — зависит от рюкзака. Но большинство рюкзаков снижает боевые навыки и скорость боя.",
+ "<1>Equipment</1> counts against your carry weight.": "<1>Снаряжение</1> тоже идёт в счёт веса.",
+ "Carrying a body adds 30 weight to a character.": "Если персонаж несёт тело, это прибавляет 30 веса.",
+ "To calculate base carry weight use this formula.": "Базовый допустимый вес считается по этой формуле.",
+ "There are multiple different states of encumbrance, each which affect your character’s performance.": "Есть несколько степеней перегруза, и каждая по-своему сказывается на персонаже.",
+ "Weightless - Anything less than 120% of your maximum carry weight is considered Weightless.": "Невесомый — всё, что меньше 120% от вашего наибольшего веса.",
+ "Lightweight - Anything between 120% and 150% of your maximum carry weight is considered Lightweight.": "Лёгкий — от 120% до 150% от вашего наибольшего веса.",
+ "Moderate - Anything between 150% and 200% of your maximum carry weight is considered Moderate.": "Средний — от 150% до 200% от вашего наибольшего веса.",
+ "Heavy -": "Тяжёлый —",
+ "Overloaded - 90%+ encumbrance": "Перегрузка — перегруз 90%+",
+ "Dodge = Reduced by 1% per 1% Encumbrance. Max Penalty achieved once at 60% Encumbrance for a total of -60% Dodge.": "Уворот = меньше на 1% за каждый 1% перегруза. Наибольший штраф — при перегрузе 60%, всего -60% уворота.",
+ "Movement Speed = Reduced by 1% per 1% Encumbrance. Max Penalty achieved once at 100% Encumbrance for a total of -100% movement speed (Shown speed is 2mph at this point)": "Скорость движения = меньше на 1% за каждый 1% перегруза. Наибольший штраф — при перегрузе 100%, всего -100% скорости (игра показывает тогда 2 миль/ч)",
+ "Hunger Rate = Increased by 0.007 per 1% Encumbrance. Max Penalty achieved once at 100% Encumbrance for a total of +0.7x Hunger Rate.": "Скорость голода = больше на 0.007 за каждый 1% перегруза. Наибольший штраф — при перегрузе 100%, всего +0.7x к скорости голода.",
+ "Martial Arts = Reduced by 0.8% per 1% Encumbrance. Max Penalty achieved once at 100% Encumbrance for a total of -80% Martial Arts.": "Боевые искусства = меньше на 0.8% за каждый 1% перегруза. Наибольший штраф — при перегрузе 100%, всего -80% боевых искусств.",
+ "Combat Speed = Reduced by 0.235% per 1% Encumbrance. Max Penalty achieved once at 100% Encumbrance for a total of -23.5% Combat Speed. (In other words, 0.765x Combat speed)": "Скорость боя = меньше на 0.235% за каждый 1% перегруза. Наибольший штраф — при перегрузе 100%, всего -23.5% скорости боя. (Другими словами, 0.765x скорости боя.)"
+}
