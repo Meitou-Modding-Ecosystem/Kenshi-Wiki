@@ -51,3 +51,12 @@ test('every translation file is for a page of the wiki and keeps its markup',()=
   }
   assert.equal(localPath('ru','/'),'/ru');assert.equal(localPath('ru','/catun'),'/ru/catun');
 });
+test('every language translates the same patterns and script texts',()=>{
+  const read=code=>JSON.parse(fs.readFileSync(`${translationsRoot}/${code}/interface.json`,'utf8')),russian=read('ru');
+  for(const {code} of languages){
+    if(code==='ru'||!fs.existsSync(`${translationsRoot}/${code}/interface.json`))continue;
+    const {patterns,scripts}=read(code);
+    assert.deepEqual(patterns.map(([from])=>from).sort(),russian.patterns.map(([from])=>from).sort(),`${code}: patterns`);
+    assert.deepEqual(Object.keys(scripts).sort(),Object.keys(russian.scripts).sort(),`${code}: scripts`);
+  }
+});
