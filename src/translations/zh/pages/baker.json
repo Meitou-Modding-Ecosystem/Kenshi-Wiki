@@ -1,0 +1,6 @@
+{
+ "<1>Bakers</1> are shopkeepers of the <2>United Cities</2>. They man the <3>Bakeries</3> in their towns.": "<1>面包师</1>是<2>联合城</2>的店主。他们在城镇中经营<3>面包店</3>。",
+ "Although being an unrecruitable shopkeeper, this character has a player dialogue package linked to it. Despite being a baker, this character has no cooking stats.": "虽然是无法招募的店主，但该角色关联有一个玩家对话包。尽管是面包师，该角色却没有烹饪属性。",
+ "<1>United Cities</1>; <2>Empire Peasants</2> for spawns in <3>Empire Peasants-controlled Sho-Battai</3>": "<1>联合城</1>；在<3>帝国平民控制的肖巴泰</3>刷新时为<2>帝国平民</2>",
+ "From the squads that place this character in the game data of vanilla Kenshi 1.0.68. Bakeries were saved as United Cities in the checked saves from the original game. The Empire Peasants spawn in Empire Peasants-controlled Sho-Battai, a world-state version of the town, comes from the data and did not occur in those saves. Script, record IDs and save check: <1>kenshi-test-data</1>. Retrieved December 1, 2026.": "数据来自原版Kenshi 1.0.68游戏数据中放置该角色的小队。在所检查的原版游戏存档中，面包店保存为联合城所有。帝国平民的刷新发生在由帝国平民控制的肖巴泰，即该城镇的一个世界状态版本；这一点来自数据，并未在这些存档中出现。脚本、记录ID和存档检查：<1>kenshi-test-data</1>。检索于2026年12月1日。"
+}

@@ -1,0 +1,9 @@
+{
+ "Barman waystation": "Barman waystation",
+ "Welcome, customer, what can I do for you?": "欢迎，顾客，有什么可以为你效劳的？",
+ "Barman greeting": "酒保的问候",
+ "<1>Waystation Barmen</1> are named shopkeepers of the <2>Tech Hunters</2> and <3>Anti-Slavers</3> found manning <4>Adventurer Bars</4>": "<1>中继站酒保</1>是<2>科技猎人</2>和<3>反奴隶主联盟</3>有名字的店主，经营<4>冒险者酒吧</4>",
+ "Despite their name, the bars they sell their wares in can be found in cities belonging to the Tech Hunters or Anti-Slavers, not just in Waystations.": "尽管名称如此，他们出售商品的酒吧不仅在中继站，还分布在属于科技猎人或反奴隶主联盟的城市。",
+ "<1>Tech Hunters</1>; <2>Anti-Slavers</2> for spawns in <3>Spring</3> and <4>The Free City</4>": "<1>科技猎人</1>；在<3>泉眼镇</3>和<4>自由城</4>刷新时为<2>反奴隶主联盟</2>",
+ "From the squads that place this character in the game data of vanilla Kenshi 1.0.68. Waystation bars were saved as Tech Hunters in the checked saves from the original game. The Anti-Slavers spawns in Spring and The Free City (a world-state version of Free Settlement) come from the data and did not occur in those saves. Script, record IDs and save check: <1>kenshi-test-data</1>. Retrieved December 1, 2026.": "数据来自原版Kenshi 1.0.68游戏数据中放置该角色的小队。在所检查的原版游戏存档中，中继站酒吧保存为科技猎人所有。反奴隶主联盟在泉眼镇和自由城（自由定居地的一个世界状态版本）的刷新来自数据，并未在这些存档中出现。脚本、记录ID和存档检查：<1>kenshi-test-data</1>。检索于2026年12月1日。"
+}

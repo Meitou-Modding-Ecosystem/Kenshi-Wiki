@@ -1,0 +1,9 @@
+{
+ "Shoplifters get broken fingers!": "商店扒手的手指会被打断！",
+ "Shop Guard catching a thief": "商店警卫抓住小偷时",
+ "<1>Shop Guards</1> are guards of the faction the shop they reside in belongs to. The possible factions include the <2>Empire Peasants</2>, <3>Flotsam Ninjas</3>, <4>Free Traders</4>, <5>Mongrel</5>, <6>Shek Kingdom</6>, <7>Tech Hunters</7>, <8>The Holy Nation</8>, and <9>United Cities</9>. They are normally found residing in bars and shops in the city.": "<1>商店警卫</1>是其所在商店所属派系的警卫。可能的派系包括<2>帝国平民</2>、<3>浪忍团</3>、<4>自由商人</4>、<5>蒙格勒</5>、<6>沙克王国</6>、<7>科技猎人</7>、<8>圣国</8>和<9>联合城</9>。他们通常驻守在城市的酒吧和商店里。",
+ "If a character is still inside the shop during closing hours the Guards will remind them to leave before resorting to violence. Intruders found inside the shop after closing hours are immediately assaulted.": "如果打烊时仍有角色留在店内，警卫会先提醒其离开，之后才诉诸暴力。打烊后在店内发现的闯入者会立即遭到攻击。",
+ "There is a <1>Holy Shop Guard</1> variant that are found exclusively in the Holy Nation. Aside from equipping shoddier blunt weapons and slightly weaker stats, their main difference is that the holy variant are always greenlander males. However, some shops will still spawn normal Shop Guards, resulting in a chance for HN shop guards to be greenlander females.": "有一种<1>圣国商店警卫</1>变体，只出现在圣国。除了装备更劣质的钝器、属性略低之外，主要区别在于圣国变体始终是绿原之子男性。不过，有些商店仍会刷新普通商店警卫，因此圣国的商店警卫有几率是绿原之子女性。",
+ "Faction-based": "视派系而定",
+ "These factions employ Shop Guards.": "以下派系雇佣商店警卫。"
+}
