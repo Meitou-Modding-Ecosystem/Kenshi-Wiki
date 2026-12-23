@@ -1,0 +1,15 @@
+{
+ "Located east of <1>Stormgap Coast</1>, the <2>Forbidden Isle</2> is a hostile and miserable place. Inhabited by legions of <3>Iron Spiders</3>, likely originating from the <4>Spider Factory</4> situated in the middle of the isle and aggressive <5>Tech Hunters</5> who wish to lay claim to the lost secrets, this small land mass should be explored by either the mad or the courageous.": "<1>Берег грозового ущелья</1> лежит к западу отсюда. <2>Запретный остров</2> — враждебное и унылое место. Здесь живут полчища, в которых <3>железные пауки</3>, вероятно, с <4>Завода пауков</4> посреди острова, и злобные <5>Техохотники</5>, которые хотят завладеть утраченными тайнами. Исследовать этот клочок суши возьмутся лишь безумцы или храбрецы.",
+ "Aside from the hostile enemies, there is often a blanket of acid rain that covers the island making exploration even more perilous without the proper protective gear.": "Кроме врагов, остров часто накрывает кислотный дождь, и без защитного снаряжения вылазка ещё опаснее.",
+ "There are no <1>Major Towns</1> or <2>Minor Outposts</2> in the Forbidden Isle. This zone does not spawn <3>Nests</3> or Camps.": "На Запретном острове нет ни <1>крупных городов</1>, ни <2>малых форпостов</2>. Ни <3>гнёзда</3>, ни лагеря в этой зоне не появляются.",
+ "Robot Spider Army Forbidden {10} (4 ~ 12 <1>Iron Spiders</1> aged 100) (<2>Spider Foreman</2> alive)": "Robot Spider Army Forbidden {10} (4 ~ 12 <1>железных пауков</1> возраста 100) (<2>Паучий техник</2> жив)",
+ "Robot Spider Static Forbidden {10} (1 <1>Iron Spiders</1> aged 100) (<2>Spider Foreman</2> dead)": "Robot Spider Static Forbidden {10} (1 <1>железный паук</1> возраста 100) (<2>Паучий техник</2> мёртв)",
+ "Tech Hunter Ruins (1 ~ 5 <1>Tech Hunter Ruins</1>": "Tech Hunter Ruins (1 ~ 5 <1>техохотников в руинах</1>",
+ "Goats": "Goats",
+ "Wild Goats Forbidden {10} (<1>Spider Foreman</1> dead)": "Wild Goats Forbidden {10} (<1>Паучий техник</1> мёртв)",
+ "Garrus": "Garrus",
+ "Wild Pack Beast Family Forbidden {4} (<1>Spider Foreman</1> dead)": "Wild Pack Beast Family Forbidden {4} (<1>Паучий техник</1> мёртв)",
+ "This zone has the ‘random acid’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "В этой зоне действует сезон «random acid». Сезоны могут приносить вредные <1>погодные эффекты</1> или быть чисто декоративными.",
+ "Light rain ACID": "Слабый кислотный дождь",
+ "After the <1>Spider Foreman</1> is killed, wild goats and garru can become homeless spawns.": "Когда <1>Паучий техник</1> убит, среди бездомных отрядов могут появиться дикие козлы и гарру."
+}

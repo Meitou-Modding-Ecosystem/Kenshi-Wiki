@@ -1,0 +1,19 @@
+{
+ "Oh... Damn....": "Ох... Чёрт....",
+ "This place is way too sad...": "Здесь слишком уж грустно...",
+ "<1>Stobe’s Garden</1> is the home of the <2>Reavers</2> with <3>Skeleton Bandits</3> and <4>Crab Raiders</4> often times having skirmishes with one another. It is also the final resting place of <5>Stobe</5>": "<1>Сад Стоба</1> — дом, где живут <2>Разбойники</2>, а <3>Скелетные бандиты</3> и <4>Крабовые налётчики</4> здесь часто сходятся в стычках. Здесь же нашёл последний покой <5>Стоб</5>",
+ "Bounty Hunters and Black Dragon Ninjas occasionally roam through this area.": "Изредка тут бродят охотники за наградой и Ниндзя Чёрного Дракона.",
+ "There are no <1>Major Towns</1> in Stobe’s Garden. This zone does not spawn <2>Nests</2> or Camps.": "В Саду Стоба нет <1>крупных городов</1>. Ни <2>гнёзда</2>, ни лагеря в этой зоне не появляются.",
+ "Reaver Patrol (1 <1>Reaver Ironclad</1>, 4 ~ 7 <2>Reaver Bloodeds</2>, 1 ~ 6 <3>Reaver Slaves</3>) {30} (<4>Valamon</4> alive)": "Reaver Patrol (1 <1>броненосец Разбойников</1>, 4 ~ 7 <2>окроплённых</2>, 1 ~ 6 <3>рабов Разбойников</3>) {30} (<4>Валамон</4> жив)",
+ "Skeleton Bandits Patrol (1 <1>Upgraded Skeleton Bandit</1>, 10 ~ 15 <2>Skeleton Bandits</2>) {10} (<3>Elder</3> alive)": "Skeleton Bandits Patrol (1 <1>улучшенный скелетный бандит</1>, 10 ~ 15 <2>скелетных бандитов</2>) {10} (<3>Старейшина</3> жив)",
+ "Skeleton Bandits Patrol (broken) (1 ~ 5 <1>Broken Skeleton Bandits</1>) {5} (<2>Elder</2> dead)": "Skeleton Bandits Patrol (broken) (1 ~ 5 <1>сломанных скелетных бандитов</1>) {5} (<2>Старейшина</2> мёртв)",
+ "Crab Raiders Patrol (8 ~ 14 <1>Crab Raiders</1>, 4 ~ 10 <2>Crabs</2> aged 80) {5} (<3>Crab Queen</3> alive)": "Crab Raiders Patrol (8 ~ 14 <1>крабовых налётчиков</1>, 4 ~ 10 <2>крабов</2> возраста 80) {5} (<3>Королева Крабов</3> жива)",
+ "Crab Raiders (broken) (1 <1>Crab Raider</1>, 3 ~ 5 <2>Crabs</2> aged 80) {1} (<3>Crab Queen</3> dead)": "Crab Raiders (broken) (1 <1>крабовый налётчик</1>, 3 ~ 5 <2>крабов</2> возраста 80) {1} (<3>Королева Крабов</3> мертва)",
+ "Land Bats": "Land Bats",
+ "Land Bat Squad (1 ~ 10 <1>Land Bats</1> aged 80) {5}": "Land Bat Squad (1 ~ 10 <1>ползучих мышей</1> возраста 80) {5}",
+ "Black Dragon Squad (9 ~ 11 <1>Black Dragon Genins</1>) {1} (<2>Dimak</2> alive)": "Black Dragon Squad (9 ~ 11 <1>генинов Чёрного Дракона</1>) {1} (<2>Димак</2> жив)",
+ "1 Black Gorillo aged 80 {1}": "1 Black Gorillo aged 80 {1}",
+ "3 ~ 20 Scavengers {1} (<1>Gutterhead</1> alive)": "3 ~ 20 Scavengers {1} (<1>Живоглотья башка</1> жива)",
+ "<1>Southern Hive</1> - If <2>Queen of the South</2> is alive and <3>Elder</3> is dead. {5}": "<1>Южный улей</1> — если <2>Королева Юга</2> жива, а <3>Старейшина</3> мёртв. {5}",
+ "This is the only zone where <1>Black Dragon Ninjas</1> patrols can spawn in.": "Это единственная зона, где могут появиться патрули, которые шлют <1>Ниндзя Чёрного Дракона</1>."
+}

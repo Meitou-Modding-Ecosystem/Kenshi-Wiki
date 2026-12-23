@@ -1,0 +1,18 @@
+{
+ "The <1>South Wetlands</1> is a swampy area easily recognized by the large lake in the middle. The most notable aspect of this zone is the <2>slave market</2> located on the eastern side.": "<1>Южные болота</1> — заболоченная область, которую легко узнать по большому озеру посередине. Самое примечательное здесь — <2>рабский рынок</2> на востоке.",
+ "This area is also where the HQ of <1>Swamp Ninjas</1> can be found as well as their patrols, often times in skirmish with their rival <2>Red Sabres</2>": "Здесь же свой штаб держат <1>Болотные ниндзя</1>. Их патрули часто бьются с соперниками, которых зовут <2>Красные сабли</2>",
+ "There are no <1>Major Towns</1> in the South Wetlands. This zone does not spawn Camps.": "В Южных болотах нет <1>крупных городов</1>. Лагеря в этой зоне не появляются.",
+ "These are squads which spawn without being tied to a location, camp, or nest. This list is in order of likelihood. (<1>1.2x</1> multiplier}": "Это отряды, которые появляются без привязки к месту, лагерю или гнезду. Список идёт в порядке вероятности. (Множитель <1>1.2x</1>)",
+ "Swamp Turtle Squad (1 ~ 3 <1>Swamp Turtles</1> aged 70) {2}": "Swamp Turtle Squad (1 ~ 3 <1>болотные черепахи</1> возраста 70) {2}",
+ "Swamp Turtle Herd (5 ~ 12 <1>Swamp Turtles</1> aged 80, 0 ~ 3 <2>Swamp Turtles</2> aged 35) {2}": "Swamp Turtle Herd (5 ~ 12 <1>болотных черепах</1> возраста 80, 0 ~ 3 <2>болотные черепахи</2> возраста 35) {2}",
+ "Swamp Ninja Genins (1 <1>Swamp Ninja Chunin</1>, 5 ~ 10 <2>Swamp Ninja Genins</2>) {2} (<3>Shade</3> alive)": "Swamp Ninja Genins (1 <1>тюнин Болотных ниндзя</1>, 5 ~ 10 <2>генинов Болотных ниндзя</2>) {2} (<3>Тень</3> жива)",
+ "Water Clan Squad {2} (7 ~ 11 <1>Red Sabres</1>) (<2>Red Sabre Boss</2> alive)": "Water Clan Squad {2} (7 ~ 11 <1>бойцов Красных сабель</1>) (<2>главарь Красных сабель</2> жив)",
+ "Water Clan Weakened {1} (2 ~ 6 <1>Red Sabres</1>) (<2>Red Sabre Boss</2> dead)": "Water Clan Weakened {1} (2 ~ 6 <1>бойцов Красных сабель</1>) (<2>главарь Красных сабель</2> мёртв)",
+ "Spider Squad Mini Swamp (1 ~ 10 <1>Blood Spiders</1> aged 90) {1}": "Spider Squad Mini Swamp (1 ~ 10 <1>кровавых пауков</1> возраста 90) {1}",
+ "This zone has the ‘wetlands south’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "В этой зоне действует сезон «wetlands south». Сезоны могут приносить вредные <1>погодные эффекты</1> или быть чисто декоративными.",
+ "Great place to practice <1>swimming</1>": "Отличное место, чтобы развивать <1>плавание</1>",
+ "It’s advised that you practice swimming in the river going from the Wetlands to <1>Clownsteady</1> instead of inside the wetlands, as Blood Spiders are known to traverse the area.": "Плавать лучше не в самих болотах, а в реке, которая течёт из них в <1>Клаунстэди</1>: по болотам ходят кровавые пауки.",
+ "Swamp Turtles can be found traveling in larger groups here than in The Swamp.": "Болотные черепахи ходят здесь более крупными группами, чем в зоне Болото.",
+ "Be careful setting up an outpost here unless you can handle herds of swamp raptors going after crops.": "Осторожнее с форпостом, если не можете справиться со стадами болотных ящеров, которые охотятся за посевами.",
+ "Practical place to build a water fortress. Have some land for production/else, and a building shell with crossbows/guys indoors for a big fight.": "Удобное место для крепости на воде. Оставьте немного суши под производство и прочее, а для большого боя поставьте здание-коробку с арбалетами и людьми внутри."
+}
