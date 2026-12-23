@@ -10,6 +10,11 @@ test('documentation keeps required structural checks without building the site',
 test('content selects actual registered identities and affected families',()=>{
  const p=selectChecks({changes:change(articles[0].file),articles});assert.equal(p.kind,'content');assert.deepEqual(p.articleIds,['catun']);assert.ok(p.browser.includes('tests/geography.spec.mjs'));assert.ok(p.browser.includes('tests/bookmarks.spec.mjs'));assert.ok(!p.browser.includes('tests/items.spec.mjs'));assert.equal(p.editing,false);
 });
+test('translated text runs the translation checks only',()=>{
+ const plan=selectChecks({changes:[{path:'src/translations/ru/pages/catun.json',status:'M'},{path:'src/translations/ru/interface.json',status:'M'}]});
+ assert.equal(plan.kind,'content');assert.deepEqual(plan.browser,['tests/translations.spec.mjs']);assert.ok(plan.catalog.includes('tests/translations.test.mjs'));
+ assert.equal(selectChecks({changes:[{path:'src/translations/ru/pages/catun.json',status:'D'}]}).kind,'broad');
+});
 test('shared and uncertain changes stay broad; exhaustive audits are explicit',()=>{
  const tests=inventory();
  for(const path of ['src/layouts/Frame.astro','src/styles/wiki.css','src/scripts/search.js']){

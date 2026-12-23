@@ -1,4 +1,5 @@
 'use strict';
+import { t } from './text.js';
 
 const frame = document.getElementById('frame');
 const rail = document.getElementById('left-navigation');
@@ -11,7 +12,7 @@ const systemDark = matchMedia('(prefers-color-scheme: dark)');
 const pageTheme = document.documentElement;
 const more = document.getElementById('site-more');
 const toolsMenu = document.getElementById('tools');
-const headerPopups = [more, toolsMenu, document.getElementById('article-tools'), ...document.querySelectorAll('details.edit-file')].filter(Boolean);
+const headerPopups = [more, document.getElementById('languages'), toolsMenu, document.getElementById('article-tools'), ...document.querySelectorAll('details.edit-file')].filter(Boolean);
 for (const editor of document.querySelectorAll('details.edit-file')) {
   const copy = editor.querySelector('[data-copy-file]');
   const status = editor.querySelector('[role=status]');
@@ -20,9 +21,9 @@ for (const editor of document.querySelectorAll('details.edit-file')) {
     copy.addEventListener('click', async () => {
       try {
         await navigator.clipboard.writeText(editor.querySelector('code').textContent);
-        status.textContent = 'Copied';
+        status.textContent = t('Copied');
       } catch {
-        status.textContent = 'Select the path to copy it.';
+        status.textContent = t('Select the path to copy it.');
       }
     });
   }
@@ -38,8 +39,8 @@ function refreshTheme() {
   const theme = ['light', 'dark'].includes(chosenTheme) ? chosenTheme : (systemDark.matches ? 'dark' : 'light');
   pageTheme.dataset.theme = theme;
   for (const button of document.querySelectorAll('.theme-control')) {
-    button.querySelector('.theme-caption').textContent = 'Theme: ' + (theme === 'dark' ? 'Dark' : 'Light');
-    button.title = 'Switch to ' + (theme === 'dark' ? 'light' : 'dark') + ' theme';
+    button.querySelector('.theme-caption').textContent = theme === 'dark' ? t('Theme: Dark') : t('Theme: Light');
+    button.title = theme === 'dark' ? t('Switch to light theme') : t('Switch to dark theme');
   }
 }
 refreshTheme();
