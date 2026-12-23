@@ -6,5 +6,5 @@
  "Also, you cannot see the nutrition value correctly when you spawn the items directly to inventory. That is pure randomization by the game engine, rolling each time how many nu is left of the max charges.": "また、アイテムをインベントリに直接出現させた場合は、栄養価を正しく確認できない。これはゲームエンジンによる純粋な無作為化で、charges の最大値のうち、どれだけの栄養が残っているかが毎回決められるからである。",
  "Food price/value is calculated by the value of its ingredients.": "食料の価格/価値は、材料の価値で計算される。",
  "Do note, each time a new game begins the global prices get randomized.": "新しいゲームを始めるたびに、全体の価格が無作為に決まることに注意。",
- "Fe. Food ingredients are in %, so 800 means 8. So, if your food takes 8 cactus (1 cat) and one riceweed (2 cats) to make, the item will then cost 10 cats. Adjusted by the quality of the item.": "たとえば、食料の材料は % で表されるので、800 は 8 を意味する。そのため、作るのにサボテン 8 個（1 キャット）とライスウィード 1 個（2 キャット）が必要な食料の価格は、10 キャットになる。アイテムの品質で調整される。"
+ "Fe. Food ingredients are in %, so 800 means 8. So, if your food takes 8 cactus (1 cat) and one riceweed (2 cats) to make, the item will then cost 10 cats. Adjusted by the quality of the item.": "たとえば、食料の材料は % で表されるので、800 は 8 を意味する。そのため、作るのにサボテン 8 個（1 キャット）と稲 1 個（2 キャット）が必要な食料の価格は、10 キャットになる。アイテムの品質で調整される。"
 }
