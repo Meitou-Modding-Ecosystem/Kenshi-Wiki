@@ -1,0 +1,15 @@
+{
+ "by Cattrina": "作者：Cattrina",
+ "Option A": "選択肢 A",
+ "Option B": "選択肢 B",
+ "To make a NPC follow the player, one needs first to establish target (easiest is to use PLAYER_TALK_TO_ME) and then either": "NPC をプレイヤーに付いてこさせるには、まず対象を決める必要がある（最も簡単なのは PLAYER_TALK_TO_ME を使うこと）。そのうえで、次のどちらかを使う",
+ "A) An AI contract (bodyguard) or B) an effect DA_FOLLOW_WHILE TALKING": "A) AI 契約（ボディガード）、または B) 効果 DA_FOLLOW_WHILE TALKING",
+ "See ‘Bodyguard’ dialogue in FCS. Using AI contract has its limits, for one, it has a set time limit the NPC follows. If you want ‘follow me until I say to stop’ then use option B": "FCS の「Bodyguard」の会話を参照。AI 契約には制約がある。一つには、NPC が付いてくる時間に決まった上限がある。「やめろと言うまで付いてこい」にしたいなら、選択肢 B を使うこと",
+ "<1>You need</1>: an AI assigned to the NPC, that includes the AI goal ‘follow mission target’ and the AI contract set to trigger from a dialogue line.": "<1>必要なもの</1>：AI の目標「follow mission target」を含む、NPC に割り当てた AI と、会話の行から発生するように設定した AI 契約。",
+ "Tip: you can duplicate the Bodyguard AI, assign that to your NPC and then just remove the bodyguard part from the AI task list, if you only want the follow.": "ヒント：付いてくるだけでよいなら、Bodyguard の AI を複製して NPC に割り当て、AI のタスクの一覧から護衛の部分を取り除けばよい。",
+ "You can copy the set up from my mod <1>NPC Barber Droid</1>": "設定は私の MOD <1>NPC Barber Droid</1> からコピーできる",
+ "<1>You need</1>: to toggle between unlock and lock dialogues. You can use this basis to also toggle AIs (instead of locking, you use ‘change AI’).": "<1>必要なもの</1>：会話のロック解除とロックを切り替えること。この仕組みは AI の切り替えにも使える（ロックの代わりに「change AI」を使う）。",
+ "A main PLAYER_TALK_TO_ME dialogue, in which the player can select if they want the NPC to follow.": "NPC に付いてきてほしいかどうかをプレイヤーが選べる、主な PLAYER_TALK_TO_ME の会話。",
+ "Follow player dialogue (DA_FOLLOW_PLAYER_WHILE_TALKING) with timer (DA_FORCE_SPEECH_TIMER) making the NPC say ‘.’ every minute. The follow while talking requires the NPC to say something every 2 minutes the least, but I noticed Kenshi’s ticks are not regular. Sometimes they either slow or speed up a bit and it made 120 ticks unreliable, thus the follow_while_talking timer stopping abruptly. This is why I chose 60 ticks, it has room to fail both directions and the following continues without breaking, every 3-minute loop renewing it three times (lines 2-4 in repeat loop).": "プレイヤーに付いていく会話（DA_FOLLOW_PLAYER_WHILE_TALKING）と、NPC に毎分「.」と言わせるタイマー（DA_FORCE_SPEECH_TIMER）。follow while talking では、NPC が少なくとも 2 分ごとに何かを言う必要があるが、Kenshi のティックは規則的でないことに気づいた。少し遅くなったり速くなったりすることがあるため、120 ティックでは確実でなく、follow_while_talking のタイマーが突然止まってしまった。そこで 60 ティックを選んだ。どちらの方向にずれても余裕があり、付いてくる動作は途切れずに続く。3 分ごとのループの間に 3 回更新される（repeat loop の 2～4 行目）。",
+ "NPC stops when the player clicks to talk to it again. The timer loop stops when it is locked.": "プレイヤーがもう一度クリックして話しかけると、NPC は止まる。タイマーのループは、ロックされると止まる。"
+}

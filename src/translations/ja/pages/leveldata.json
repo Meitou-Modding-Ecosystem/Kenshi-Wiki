@@ -1,0 +1,11 @@
+{
+ "Interiors.level": "Interiors.level",
+ "Leveldata.level": "Leveldata.level",
+ "https://steamcommunity.com/app/233860/discussions/0/4356743502307270114/": "https://steamcommunity.com/app/233860/discussions/0/4356743502307270114/",
+ "<1>Leveldata</1> is where the information on the Kenshi worldspace is stored. Whenever you mod the Kenshi worldspace in-game, you generate leveldata. All leveldata files are able to be opened in the FCS, though it is recommended when initially starting to mod to stick with the in-game editor for world edits as it is more intuitive.": "<1>レベルデータ</1>とは、Kenshi の世界空間に関する情報が保存される場所である。ゲーム内で Kenshi の世界空間を改変すると、レベルデータが生成される。すべてのレベルデータのファイルは FCS で開けるが、MOD 制作を始めたばかりのころは、より直感的なゲーム内エディターで世界を編集することを勧める。",
+ "There are three types of leveldata files that generate with two specific file types:": "生成されるレベルデータのファイルは 3 種類で、ファイル形式は 2 つある：",
+ "Interiors.level is where all edits to the interiors of structures are stored.": "Interiors.level には、建物の内装に対するすべての編集が保存される。",
+ "Leveldata.level is where all information on towns and their coordinates are stored.": "Leveldata.level には、町とその座標に関するすべての情報が保存される。",
+ "Zone.#.#.zone is where all information on buildings and structures are stored. These files generate anytime an edit is made to a specific zone.": "Zone.#.#.zone には、建物と構造物に関するすべての情報が保存される。これらのファイルは、特定の地域を編集するたびに生成される。",
+ "In Kenshi, zones are organized as grid tiles on the map, ranging from values of 0 to 63. The first numerical value is the horizontal or column position of a zone tile. The second numerical value is the vertical or row position of a zone tile.": "Kenshi では、地域はマップ上のマス目として並んでいて、値は 0 から 63 までである。1 つ目の数値は、地域のマスの横の位置（列）を表す。2 つ目の数値は、縦の位置（行）を表す。"
+}

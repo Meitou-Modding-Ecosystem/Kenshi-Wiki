@@ -1,0 +1,20 @@
+{
+ "Go to town you want to claim.": "所有したい町へ行く。",
+ "Select Town Placement and search for the name of the town you are in.": "Town Placement を選び、今いる町の名前を検索する。",
+ "Click on the name of the town you are in and then the town marker statue should vanish.": "今いる町の名前をクリックすると、町の目印の像が消えるはずである。",
+ "Find “Your outpost” in the town placement menu and place it where the old town marker was.": "town placement メニューで「Your outpost」を見つけ、元の町の目印があった場所に置く。",
+ "Option 1: Mods": "選択肢 1：MOD",
+ "Option 2: Using the in-game editor:": "選択肢 2：ゲーム内エディターを使う：",
+ "Option 3: FCS or save editing: Save Editing 101 By Shidan": "選択肢 3：FCS またはセーブデータの編集：Save Editing 101 By Shidan",
+ "These are the three currently known methods to claim a town for the player faction.<1/> Do note that it was never intended for the player to gain ownership of towns, so all these are cheats and may cause unforeseen problems. Also, this is a “good” way to avoid raids, as the raiders get confused where your outpost is if you build another one besides the town.": "町をプレイヤーの勢力のものにする方法として、現在知られているのは次の 3 つである。<1/> プレイヤーが町を所有することは本来想定されていないため、これらはすべてチートであり、思わぬ問題を起こす可能性があることに注意。また、これは襲撃を避ける「よい」方法でもある。町のそばに別のアウトポストを建てると、襲撃者はあなたのアウトポストがどこにあるのか分からなくなるからである。",
+ "Fe. ‘Take Over the World’ allows you to fight for the ownership of a town.": "たとえば「Take Over the World」では、町の所有権をめぐって戦える。",
+ "Open in-game editor with “shift + F12”.": "「shift + F12」でゲーム内エディターを開く。",
+ "Save and reload the save so that changes are applied.": "変更を適用するには、保存してからセーブデータを読み込み直す。",
+ "Do note, that if the town marker change is not saved to a mod, it is very likely next time you import the town ownership goes back to original owner. Best used in unison with Option 3.": "町の目印の変更を MOD に保存していないと、次にインポートしたときに、町の所有者が元に戻る可能性がとても高い。選択肢 3 と組み合わせて使うのが最善である。",
+ "Option 3: FCS or save editing: <1>Save Editing 101 By Shidan</1>": "選択肢 3：FCS またはセーブデータの編集：<1>Save Editing 101 By Shidan</1>",
+ "Open FCS and create a new mod.": "FCS を開き、新しい MOD を作る。",
+ "Find the town you wish to own (in “Towns”) and open its file.": "所有したい町を（「Towns」で）見つけ、そのファイルを開く。",
+ "Change the faction ownership to the player faction (Nameless). Don’t forget to remove that previous owner.": "勢力の所有者をプレイヤーの勢力（Nameless）に変える。以前の所有者を取り除くのを忘れないこと。",
+ "Save the mod and load it next time you launch the game.": "MOD を保存し、次にゲームを起動するときに読み込む。",
+ "There is talk on <1>Changing Town Ownership</1> that doing this without removing the old town marker will result to two markers in the town, which may cause more issues. So, you should do this in unison of Option 2.": "<1>町の所有者を変える</1>では、古い町の目印を取り除かずにこれを行うと、町に目印が 2 つできてしまい、さらに問題が起こる可能性があるという話が出ている。そのため、選択肢 2 と組み合わせて行うべきである。"
+}

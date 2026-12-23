@@ -1,0 +1,16 @@
+{
+ "1. Choose what parts you wish to color with color 1 OR which with color 2 by selecting only those UVs in Blender (choose the ones you find easier to select).": "1. カラー 1 で色を付けたい部分、またはカラー 2 で色を付けたい部分を、Blender でその UV だけを選択して決める（選択しやすいほうを選ぶ）。",
+ "Fig 1: Drifters 1 Plated Boots UVs show on the vanilla texture": "図 1：Drifters 1 Plated Boots の UV をバニラのテクスチャに重ねたところ",
+ "Fig 2: Only Plates selected": "図 2：金属板だけを選択したところ",
+ "Fig 3: Plates and straps selected": "図 3：金属板とベルトを選択したところ",
+ "Take a <1>screen capture</1> of this and paste it on your image editing software.": "この<1>画面を撮影</1>し、画像編集ソフトに貼り付ける。",
+ "2. In your image editing software, use the magic wand/fuzzy editing tool to select the black around the UVs.": "2. 画像編集ソフトで、自動選択/ファジー選択ツールを使い、UV の周りの黒を選択する。",
+ "3. Make a new layer, use the bucket tool to paint it &lt;255,0,0> red (color 1).": "3. 新しいレイヤーを作り、塗りつぶしツールで &lt;255,0,0> の赤（カラー 1）に塗る。",
+ "4. Invert the selection and use the bucket tool to paint &lt;0,255,0> green (color 2).": "4. 選択範囲を反転し、塗りつぶしツールで &lt;0,255,0> の緑（カラー 2）に塗る。",
+ "Fig 4: The color map. Color 1 chosen for everything else and color 2 chosen for plates and straps": "図 4：カラーマップ。金属板とベルトにはカラー 2、それ以外にはカラー 1 を選んだ",
+ "5. Scale the image down to as small it can be without causing fuzziness to the edges, 128x128, 256x256, 512x512 etc. DO NOT SOFTEN THE EDGES!": "5. 縁がぼやけない範囲で、画像をできるだけ小さく縮小する。128x128、256x256、512x512 など。縁をぼかさないこと！",
+ "6. Export as .dds, DXT 1 + Mipmaps enabled, if your image editing software does not support .dds, open your image in Gimp for exporting.": "6. .dds、DXT 1、ミップマップ有効で書き出す。画像編集ソフトが .dds に対応していない場合は、Gimp で画像を開いて書き出す。",
+ "7. In the FCS do these changes to your item file": "7. FCS で、アイテムのファイルに次の変更を加える",
+ "8. Put your color map .dds file inside your mod in a folder and set its link here.": "8. カラーマップの .dds ファイルを MOD 内のフォルダーに入れ、ここでリンクを設定する。",
+ "This page is a companion to: <1>How to make a color map for your armor</1>": "このページは、次のページを補足するものである：<1>防具のカラーマップの作り方</1>"
+}

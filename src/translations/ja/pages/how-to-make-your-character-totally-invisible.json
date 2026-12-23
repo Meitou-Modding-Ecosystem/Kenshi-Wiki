@@ -1,0 +1,7 @@
+{
+ "To make a character invisible, just turn all mesh faces inside out (flip).": "キャラクターを透明にするには、メッシュの面をすべて裏返す（反転する）だけでよい。",
+ "Uses for invisible characters": "透明なキャラクターの用途",
+ "A phantom leader can lead cavalry units without being seen (patrol function requires a leader and that to work the leader cannot be carried)": "幽霊のリーダーなら、姿を見せずに騎兵の部隊を率いることができる（巡回の機能にはリーダーが必要で、機能させるにはリーダーが運ばれていてはならない）",
+ "You can make ghosts (although you cannot have them wear visible clothes, it seems)": "幽霊を作れる（ただし、見える服を着せることはできないようである）",
+ "A NPC can serve as an interactive console or device": "NPC を、操作できる端末や装置として使える"
+}

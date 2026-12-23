@@ -1,0 +1,9 @@
+{
+ "You can make a dialogue between three persons, including a player character.": "プレイヤーキャラクターを含む 3 人の会話を作ることができる。",
+ "For this to function, you need a host character, that does not take part in the conversation, but the player clicks on. They have the first line(s), but the moment you change the speaker they cannot talk again. They cannot be added as an interjector.": "これを機能させるには、会話には参加しないが、プレイヤーがクリックするホストのキャラクターが必要である。ホストは最初の行を話すが、話し手が変わった時点で、もう話すことはできない。口挟み役として追加することもできない。",
+ "You can then alternate between interjectors and the player. You cannot have interjectors to talk each other; you need a player input after each interjector line. You could put something like [continue listening] for the player line. I would also recommend an option to exit the conversation.": "その後は、口挟み役とプレイヤーを交互に話させられる。口挟み役どうしに話をさせることはできず、口挟み役の行のあとには必ずプレイヤーの入力が必要である。プレイヤーの行には [聞き続ける] のようなものを入れるとよい。会話を抜ける選択肢も用意することを勧める。",
+ "All affects (like da join squad fast) apply to the host.": "すべての効果（da join squad fast など）はホストに適用される。",
+ "I noticed this works best if you have the interjectors as specific characters, because if you do not use ‘is character’ it is possible someone else to be triggered instead.": "口挟み役を特定のキャラクターにすると、最もうまく機能することに気づいた。「is character」を使わないと、代わりにほかの誰かが選ばれる可能性があるからである。",
+ "And, of course, the entire chain breaks if there is no NPC to interject.": "そしてもちろん、口を挟む NPC がいなければ、会話の連鎖全体が途切れる。",
+ "This article is part of the <1>Dialogue Structure Overlook</1> guide.": "この記事は<1>会話の構造の概要</1>のガイドの一部である。"
+}
