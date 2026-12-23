@@ -1,0 +1,6 @@
+{
+ "<1>Swamp Raptor Nests</1> are randomly spawning animal <2>Nests</2>. They can spawn in the <3>Burning Forest</3>, <4>Leviathan Coast</4>, <5>Raptor Island</5>, <6>South Wetlands</6>, <7>The Swamp</7>, and <8>The Unwanted Zone</8>": "<1>Гнізда болотяних рапторів</1> — випадкові <2>гнізда</2> тварин. Вони можуть з'являтися в <3>Палаючому лісі</3>, на <4>Узбережжі Левіафанів</4>, <5>Острові рапторів</5>, у <6>Південних мокрих землях</6>, на <7>Болоті</7> і в <8>Небажаній зоні</8>",
+ "This squad can contain 3 to 12 <1>Swamp Raptors</1>. They spawn with an age multiplier between 0.7x to 0.9x. These are the standard squads which have a chance to spawn at this nest. More information about these squads can be found in <2>FCS</2>": "У цьому загоні може бути від 3 до 12 <1>болотяних рапторів</1>. Вони з'являються з множником віку від 0,7x до 0,9x. Це стандартні загони, що можуть з'являтися в цьому гнізді. Більше про ці загони можна дізнатися у <2>FCS</2>",
+ "No items spawn in Swamp Raptor Nests.": "У гніздах болотяних рапторів предмети не з'являються.",
+ "Unlike the similar <1>River Nest</1>, the Swamp Raptor Nest’s faction is the <2>Swamp Creatures</2> faction.": "На відміну від схожого <1>Річкового гнізда</1>, Гніздо болотяних рапторів належить фракції <2>Болотяні істоти</2>."
+}

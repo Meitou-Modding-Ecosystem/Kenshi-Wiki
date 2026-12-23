@@ -1,0 +1,7 @@
+{
+ "Need any supplies? I got some skeleton repair beds upstairs too if you need 'em.": "Треба припасів? Нагорі в мене ще є ремонтні ліжка для скелетів, якщо знадобляться.",
+ "<1>Travel and Repairs Shop</1> is a <2>Tech Hunters</2> shop which sells travel items and <3>Robot Limbs</3>. This location also sells many <4>Maps</4>. The second floor of this building will contain <5>Skeleton Repair Beds</5>. The shop inventory is similar to the <6>Travel Gear</6> vendor, additionally selling <7>Robot Limbs</7>, but no <8>Bolts</8>": "<1>Крамниця подорожей і ремонту</1> — крамниця <2>Техномисливців</2>, що продає речі для подорожей і <3>кінцівки роботів</3>. Тут також продають багато <4>карт</4>. На другому поверсі цієї будівлі є <5>ремонтні ліжка для скелетів</5>. Асортимент схожий на торговця <6>Похідне спорядження</6>, але тут ще продають <7>кінцівки роботів</7>, проте немає <8>болтів</8>",
+ "Adventure shop adv w/repair": "Adventure shop adv w/repair",
+ "Depending on certain <1>World States</1>, this vendor might spawn in:": "Залежно від певних <1>станів світу</1> цей торговець може з'являтися в:",
+ "This shop is capable of spawning <1>Artifacts</1>, as such it may spawn items not in the list. These items, however, will not respawn when the shop restocks. Towns marked with an asterisk will have the shop spawn artifacts.": "У цій крамниці можуть з'являтися <1>артефакти</1>, тож тут можуть бути предмети, яких немає в списку. Проте ці предмети не з'являються знову, коли крамниця поповнює запаси. У містах, позначених зірочкою, крамниця матиме артефакти."
+}

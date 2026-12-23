@@ -1,0 +1,5 @@
+{
+ "<1>Mongrel Clothes Shop</1> is a shop which sells <2>Clothing</2> and some <3>Armour</3> in <4>Mongrel</4>, it is also possible to buy some blueprints from this area.": "<1>Крамниця одягу Монгрела</1> продає <2>одяг</2> і трохи <3>броні</3> в <4>Монгрелі</4>; тут також можна купити деякі креслення.",
+ "Shop clothes": "Shop clothes",
+ "This shop is capable of spawning <1>Artifacts</1>, as such it may spawn items not in the list. These items, however, will not respawn when the shop restocks provided that they are purchased.": "У цій крамниці можуть з'являтися <1>артефакти</1>, тож тут можуть бути предмети, яких немає в списку. Проте якщо їх купити, вони не з'являться знову, коли крамниця поповнить запаси."
+}
