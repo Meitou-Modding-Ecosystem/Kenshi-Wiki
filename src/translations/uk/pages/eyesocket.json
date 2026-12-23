@@ -1,0 +1,17 @@
+{
+ "The town of <1>Eyesocket</1> is located on a small hill, in the <2>Stormgap Coast</2> region. <3>Slave Master Grande</3> is in charge of this location. You can find it by exploration or by acquiring and reading the <4><5>Map</5> of the United Cities (Central Territories)</4>": "Містечко <1>Очна Западина</1> розташоване на невеликому пагорбі в регіоні <2>Узбережжя Штормової ущелини</2>. Цією локацією керує <3>Рабовласник Гранде</3>. Його можна знайти, досліджуючи світ, або здобувши й прочитавши <4><5>карту</5> Об'єднаних Міст (центральні території)</4>",
+ "This Slave Camp provides supply lines to <1>Brink</1>, <2>Heng</2> and <3>Trader’s Edge</3>": "Цей рабський табір постачає <1>Край</1>, <2>Хенг</2> і <3>Край торговця</3>",
+ "The <1>Unique Recruits</1> <2>Headshot</2>, <3>Ray</3>, named <4>Scarred Adventurer</4>, named <5>Soldier Drone Swordslinger</5> and named <6>Wall Man</6> can spawn here, as well as in the <7>Slave Markets</7>. The unique slave trader <8>Garret</8> can also spawn at this location.": "Тут, а також на <7>Ринках рабів</7>, можуть з'являтися <1>унікальні рекрути</1> <2>Постріл у голову</2>, <3>Рей</3>, іменований <4>Шукач пригод зі шрамом</4>, іменований <5>Мечник-трутень-солдат</5> та іменований <6>Стіновик</6>. У цій локації також може з'явитися унікальний работорговець <8>Гаррет</8>.",
+ "Slaver Platform": "Платформа работорговців",
+ "x1 <1>Noble Slave Boss Grande</1>": "x1 <1>Шляхетний рабовласник Гранде</1>",
+ "x1 Slaver Barracks {2}": "x1 Казарми работорговців {2}",
+ "x3 Work Camp Gate Guard {2}": "x3 Вартовий брами трудового табору {2}",
+ "x1 Slave Platform Sales {2}": "x1 Продаж рабів з платформи {2}",
+ "x3 Slaver Shop {1}": "x3 Крамниця работорговців {1}",
+ "x3 Slave Clothing Shop {0}": "x3 Крамниця одягу для рабів {0}",
+ "With Eyesocket destroyed, the Grey desert is looking all clear. Now we have an easy path for attack.": "Зі знищенням Очної Западини Сіра пустеля, схоже, чиста. Тепер у нас легкий шлях для наступу.",
+ "<1>Killing or kidnapping</1> <2>Slave Master Grande</2> causes Eyesocket to become ruined. All inhabitants are dead or missing in this override.": "<1>Вбивство чи викрадення</1> <2>Рабовласника Гранде</2> перетворює Очну Западину на руїни. За цієї зміни всі мешканці мертві або зникли.",
+ "<1>Eyesocket</1> used to be a town in the <2>Alpha</2> version of the game.": "В <2>альфа</2>-версії гри <1>Очна Западина</1> була містечком.",
+ "The naming of this area could be as a result of being on the edge of the neighboring zone, <1>The Eye</1>": "Назва цієї місцевості може бути пов'язана з тим, що вона на краю сусідньої зони, <1>Ока</1>",
+ "Eyesocket could be considered to be the 4th most impactful labor camps of all 6, as it supplies both <1>Heng</1> and <2>Brink</2>, neccessary for taking over <3>Cult Village</3>, and blocks <4>Anti-Slaver</4> presence at <5>Stormgap Coast</5> and <6>Heng</6>": "Очну Западину можна вважати 4-м за впливом з усіх 6 трудових таборів, бо вона постачає і <1>Хенг</1>, і <2>Край</2>, потрібна для захоплення <3>Села культу</3> і блокує присутність <4>Противників рабства</4> на <5>Узбережжі Штормової ущелини</5> і у <6>Хенгу</6>"
+}

@@ -1,0 +1,11 @@
+{
+ "The <1>Islands of None</1> are a set islands which are considered in the NONE zone. located to the east of <2>Howler Maze</2> and north of <3>Forbidden Isle</3>": "<1>Острови None</1> — група островів, що вважаються частиною зони NONE, на схід від <2>Лабіринту Виючих</2> і на північ від <3>Забороненого острова</3>",
+ "The only way to access the islands is by <1>swimming</1> to them.": "Дістатися островів можна лише <1>вплав</1>.",
+ "There are several wandering patrols of single crabs that roam the area, with each island being separated by a path of shallow water. Overall, the land itself is quite limited, and the location is inconvenient for travel due to being surrounded by water. Don’t be mistaken by slightly darker brown areas on the map, they are under sea level. Only suitable place for building a base is on the two islands northeast that contain the necessary resources for a self-sustainable outpost. Lonely walking adult crabs are good training for your soldiers; nothing more disturbs you there.": "Місцевістю блукає кілька патрулів крабів-одинаків, а острови розділені смугами мілководдя. Загалом суходолу тут небагато, а розташування незручне для подорожей, бо його оточує вода. Не обманюйтеся трохи темнішими коричневими ділянками на карті, вони нижче рівня моря. Єдине придатне місце для бази — два острови на північному сході, де є потрібні ресурси для самодостатнього аванпосту. Самотні дорослі краби — добре тренування для ваших вояків; більше вас там ніщо не турбує.",
+ "There are no <1>Major Towns</1>, <2>Minor Outposts</2>, or <3>Ancient Locations</3> in None. This zone does not spawn <4>Nests</4> or Camps.": "На островах None немає <1>великих міст</1>, <2>малих аванпостів</2> чи <3>стародавніх локацій</3>. У цій зоні не з'являються <4>гнізда</4> чи табори.",
+ "Wind Range (mph)": "Діапазон вітру (миль/год)",
+ "Wind Average": "Середній вітер",
+ "Rain (keg/hr)": "Дощ (keg/год)",
+ "Acid Rain %": "Кислотний дощ, %",
+ "Occasionally, roaming <1>Empire Peasants</1> with small bounties (c.2,000) might somehow make their way here from Howler’s Maze.": "Іноді сюди якось добираються з Лабіринту Виючих блукаючі <1>Селяни Імперії</1> з невеликими нагородами за голову (близько 2 000)."
+}

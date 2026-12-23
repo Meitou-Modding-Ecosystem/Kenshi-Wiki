@@ -1,0 +1,13 @@
+{
+ "Located east of <1>Stormgap Coast</1>, the <2>Forbidden Isle</2> is a hostile and miserable place. Inhabited by legions of <3>Iron Spiders</3>, likely originating from the <4>Spider Factory</4> situated in the middle of the isle and aggressive <5>Tech Hunters</5> who wish to lay claim to the lost secrets, this small land mass should be explored by either the mad or the courageous.": "<2>Заборонений острів</2>, розташований на схід від <1>Узбережжя Штормової ущелини</1>, — вороже й жалюгідне місце. Його населяють легіони <3>залізних павуків</3>, що, ймовірно, походять з <4>Павукової фабрики</4> посеред острова, і агресивні <5>техномисливці</5>, які хочуть заволодіти втраченими таємницями. Досліджувати цей невеликий суходіл варто або божевільним, або відважним.",
+ "Aside from the hostile enemies, there is often a blanket of acid rain that covers the island making exploration even more perilous without the proper protective gear.": "Окрім ворогів, острів часто вкриває пелена кислотного дощу, що робить дослідження ще небезпечнішим без належного захисного спорядження.",
+ "There are no <1>Major Towns</1> or <2>Minor Outposts</2> in the Forbidden Isle. This zone does not spawn <3>Nests</3> or Camps.": "На Забороненому острові немає <1>великих міст</1> чи <2>малих аванпостів</2>. У цій зоні не з'являються <3>гнізда</3> чи табори.",
+ "Robot Spider Army Forbidden {10} (4 ~ 12 <1>Iron Spiders</1> aged 100) (<2>Spider Foreman</2> alive)": "Армія павуків-роботів Забороненого острова {10} (4–12 <1>залізних павуків</1> віком 100) (<2>Павук-бригадир</2> живий)",
+ "Robot Spider Static Forbidden {10} (1 <1>Iron Spiders</1> aged 100) (<2>Spider Foreman</2> dead)": "Нерухомі павуки-роботи Забороненого острова {10} (1 <1>залізний павук</1> віком 100) (<2>Павук-бригадир</2> мертвий)",
+ "Tech Hunter Ruins (1 ~ 5 <1>Tech Hunter Ruins</1>": "Руїни техномисливців (1–5 <1>руїн техномисливців</1>",
+ "Wild Goats Forbidden {10} (<1>Spider Foreman</1> dead)": "Дикі кози Забороненого острова {10} (<1>Павук-бригадир</1> мертвий)",
+ "Wild Pack Beast Family Forbidden {4} (<1>Spider Foreman</1> dead)": "Родина диких в'ючних звірів Забороненого острова {4} (<1>Павук-бригадир</1> мертвий)",
+ "This zone has the ‘random acid’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "Ця зона має сезон «випадкова кислота». Сезони можуть спричиняти шкідливі <1>погодні ефекти</1> або бути суто декоративними.",
+ "Light rain ACID": "Легкий КИСЛОТНИЙ дощ",
+ "After the <1>Spider Foreman</1> is killed, wild goats and garru can become homeless spawns.": "Після вбивства <1>Павука-бригадира</1> дикі кози й гарру можуть стати безпритульними появами."
+}
