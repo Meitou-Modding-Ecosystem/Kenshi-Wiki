@@ -1,0 +1,14 @@
+{
+ "I just want to live... I... need... food!": "Я просто хочу жити... Мені... треба... їжі!",
+ "desperate Servant attacks": "відчайдушний слуга нападає",
+ "<1>Escaped Servants</1> are members of the <2>Holy Nation Outlaws</2>. As their name and faction implies, they are escaped criminals such as <3>Lower Servants</3> and <4>Rebirth Slaves</4> who originated from the <5>Holy Nation</5>": "<1>Утікачі-слуги</1> — члени <2>Вигнанців Священної Нації</2>. Як і випливає з назви та фракції, це злочинці-втікачі, як-от <3>нижчі слуги</3> і <4>раби Відродження</4>, родом зі <5>Священної Нації</5>",
+ "They spawn in groups of 1 to 8. They can infrequently to rarely spawn in the <1>Border Zone</1>, <2>Cannibal Plains</2>, <3>Dreg</3>, <4>Fog Islands</4>, <5>Okran’s Gulf</5>, <6>Okran’s Pride</6>, <7>Okran’s Valley</7>, <8>Skinner’s Roam</8>, and <9>Vain</9> as homeless spawns. The Hub’s is controlled by the <10>Holy Nation Outlaws</10>, so they may also spawn as a patrol squad from <11>The Hub</11> and patrol near it.": "Вони з'являються групами від 1 до 8. Іноді чи зрідка вони з'являються як безпритульні появи в <1>Прикордонній зоні</1>, на <2>Рівнинах канібалів</2>, у <3>Дрезі</3>, на <4>Туманних островах</4>, у <5>Затоці Окрана</5>, <6>Гордості Окрана</6>, <7>Долині Окрана</7>, <8>Угіддях Шкуродера</8> і <9>Вейні</9>. Хаб контролюють <10>Вигнанці Священної Нації</10>, тож вони можуть з'являтися і як патрульний загін з <11>Хабу</11> й патрулювати поблизу.",
+ "An Escaped Servant will likely attack any nearby squad, although less likely compared to a <1>Hungry Bandit</1>. If they find unconscious characters, they search them and loot any <2>food</2> items. As well as butcher any animal.": "Утікач-слуга, ймовірно, нападе на будь-який загін поблизу, хоча рідше, ніж <1>голодний бандит</1>. Знайшовши непритомних персонажів, вони обшукують їх і забирають <2>їжу</2>. А ще розбирають на м'ясо будь-яку тварину.",
+ "Help! Help me, please!": "Допоможіть! Допоможіть мені, будь ласка!",
+ "I'm hurt, I need aid...": "Я поранений, мені треба допомога...",
+ "I can barely walk... The dogs will eat me alive if you leave me out here!": "Я ледве ходжу... Собаки зжеруть мене живцем, якщо ви мене тут покинете!",
+ "Take me with you, please... don't leave me like this...": "Візьміть мене з собою, будь ласка... не кидайте мене так...",
+ "I've been through too much to die alone like this...": "Я пережив забагато, щоб отак померти на самоті...",
+ "An <1>Escaped Servant</1>, if alone in the squad and is wounded, can initiate dialogue with the player nearby. Selecting the right choices will allow the player to recruit them.": "<1>Утікач-слуга</1>, якщо він сам у загоні й поранений, може заговорити з гравцем поблизу. Правильний вибір у діалозі дозволить гравцеві його завербувати.",
+ "Holy Nation Outlaws were introduced in the v0.90 beta update.": "Вигнанців Священної Нації додали в бета-оновленні v0.90."
+}

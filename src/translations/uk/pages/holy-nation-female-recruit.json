@@ -1,0 +1,18 @@
+{
+ "I hope I'm not too forward speaking to you, brother. But you're from the outside, right? I'm looking for work outside of the city.": "Сподіваюся, я не надто зухвала, що заговорила з тобою, брате. Але ти ж нетутешній, так? Я шукаю роботу за межами міста.",
+ "Talking to a Male character, not Maniacal, Dumb or Traitorous": "Розмова з персонажем-чоловіком, не маніакальна, дурнувата чи зрадлива",
+ "<1>Holy Nation Female Recruit</1> is a <2>Generic Recruit</2> found in <3>The Holy Nation</3>. She can spawn in all Major Towns (<4>Blister Hill</4>, <5>Stack</5>, <6>Bad Teeth</6>). She is a woman looking for work outside of The Holy Nation. She can be hired for c.3,000.": "<1>Рекрутка Священної Нації</1> — <2>звичайна рекрутка</2>, яку можна знайти у <3>Священній Нації</3>. Вона може з'явитися в усіх великих містах (<4>Пагорб Пухирів</4>, <5>Стос</5>, <6>Погані Зуби</6>). Це жінка, що шукає роботу за межами Священної Нації. Найм коштує близько 3 000.",
+ "Except for being female and wearing a shirt, this recruit is almost identical to <1>Holy Nation Male Recruit</1>": "Окрім того, що вона жінка й носить сорочку, ця рекрутка майже ідентична <1>Рекрутові-чоловікові Священної Нації</1>",
+ "She has a random <1>Personality</1> (which determines initial recruitment dialogue) and after recruited has the “Player TOUGH Merc” Dialogue Package.": "Має випадкову <1>особистість</1> (що визначає початковий діалог вербування), а після вербування — пакет діалогів «Player TOUGH Merc».",
+ "Sword for hire Holy Nation female": "Найманий меч жінка Священної Нації",
+ "... Well... It- it's more appropriate of me if I keep my distance from you, holy brother. I wouldn't want to offend you... I guess you're from outside, huh?... I'm looking for work outside...": "... Ну... Мені... мені пристойніше триматися від тебе на відстані, святий брате. Не хотілося б тебе образити... Ти, мабуть, нетутешній, га?... Я шукаю роботу деінде...",
+ "not Brave, Dumb, or Maniacal Personality, to male Player Characters": "не хоробра, дурнувата чи маніакальна особистість, до персонажів гравця чоловіків",
+ "not Maniacal, Dumb, or Traitorous, to male Player Characters": "не маніакальна, дурнувата чи зрадлива, до персонажів гравця чоловіків",
+ "Can I be of assistance, holy brother?": "Чим можу допомогти, святий брате?",
+ "not Fearful, Traitorous, or Maniacal Personality, to male Player Characters": "не боязка, зрадлива чи маніакальна особистість, до персонажів гравця чоловіків",
+ "Sister, I'm looking for work, need a hireling?": "Сестро, я шукаю роботу, потрібна наймичка?",
+ "not Brave, Maniacal, or Traitorous Personality, to female Player Characters": "не хоробра, маніакальна чи зрадлива особистість, до персонажів гравця жінок",
+ "It's not easy being a woman in this town, huh outlander?": "Нелегко бути жінкою в цьому місті, га, чужинко?",
+ "Sister, need a merc? We women need to stick together, stick it to those self-righteous bucket brains.": "Сестро, потрібна найманка? Нам, жінкам, треба триматися разом, утерти носа тим самовдоволеним відрам замість голів.",
+ "not Dumb, Smart, or Fearful Personality, to female Player Characters": "не дурнувата, розумна чи боязка особистість, до персонажів гравця жінок"
+}
