@@ -1,0 +1,8 @@
+{
+ "<1>Copper</1> is a material found across the land used to make anything electrical and much more. Presently it can only be mined from copper outcrops by using the <2>Labouring</2> skill. Large deposits are also found <3>underground</3>, but it is impossible to reach them.": "<1>Медь</1> — материал, который встречается по всему миру и нужен для всего электрического и многого другого. Сейчас её можно добывать только из медных жил с навыком <2>«Работа»</2>. Большие залежи есть и <3>под землёй</3>, но добраться до них нельзя.",
+ "<1>Arrow Making Bench</1> - to make <2>Spring Steel</2> (by combining it with <3>Raw Iron</3>": "<1>Верстак для болтов</1> — на <2>Пружинную сталь</2> (вместе с <3>железной рудой</3>",
+ "<1>Construction</1> - used to construct <2>Small Generator</2>, <3>Skeleton Repair Bed</3>, <4>Wind Generator</4>": "<1>Строительство</1> — на <2>Малый генератор</2>, <3>Ремкровать</3>, <4>Ветрогенератор</4>",
+ "<1>Copper Alloy Bench</1> - to make <2>Copper Alloy Plates</2> (by combining it with <3>Iron Plates</3>": "<1>Верстак для меди</1> — на <2>Пластины медного сплава</2> (вместе с <3>железными листами</3>",
+ "<1>Electrical Workbench</1> - to make <2>Electrical Components</2>": "<1>Электрический верстак</1> — на <2>Электродетали</2>",
+ "This item was previously named “Raw Copper” in the same way as <1>Raw Iron</1> is.": "Раньше этот предмет назывался «Raw Copper» («Медная руда»), по образцу <1>железной руды</1>."
+}
