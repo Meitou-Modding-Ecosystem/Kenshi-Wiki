@@ -1,0 +1,7 @@
+{
+ "Even though one cannot really script Kenshi, here a list of links to few examples what things can be done with dialogue and other means.": "Настоящих сценариев в Kenshi писать нельзя, но вот ссылки на несколько примеров того, что можно сделать диалогами и другими средствами.",
+ "Want to add? Go ahead, post a link to your page here.": "Хотите добавить свой? Смело размещайте здесь ссылку на свою страницу.",
+ "<1>Follow Player</1>, how to make a NPC to follow a player character while speaking.": "<1>«Следование за игроком»</1>: как заставить персонажа идти за игроком во время разговора.",
+ "The other option is to use a contract and set the NPC to follow mission target. But there are some caveats with it; a) to make the NPC to stop follow temporarily the contract needs to end (and then start again) and b) it gets a bit complicated if you want the character to fe. flee randomly.": "Другой способ — контракт, по которому персонаж следует за целью задания. Но есть оговорки: а) чтобы персонаж на время остановился, контракт должен закончиться (а потом начаться снова), и б) всё усложняется, если вы хотите, чтобы персонаж, например, случайно убегал.",
+ "<1>Scripting AKA How to make a multi-threaded conversation</1>, includes unlocking/locking conversations": "<1>«Скриптинг, или как сделать многоветочный разговор»</1>, в том числе блокировка и разблокировка разговоров"
+}

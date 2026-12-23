@@ -1,0 +1,21 @@
+{
+ "Can I have multiple vendors in the same shop?": "Можно ли поставить нескольких торговцев в одну лавку?",
+ "This guide entails NPC stores in towns or outposts; it does not deal with traveling trade caravans or player-owned shops.": "Это руководство о лавках персонажей игры в городах и на заставах; о странствующих караванах и лавках игрока здесь речи нет.",
+ "When you are making a shop to your NPC town, you might face an odd error; the shopkeeper trade window opens, but there is nothing in it, even if you made sure the list is correctly set up. This happens because you do not have a shop counter in that chosen interior layout.": "Делая лавку в своём городе, можно столкнуться со странной ошибкой: окно торговли открывается, но в нём пусто, хотя список настроен верно. Так бывает, когда в выбранной планировке интерьера нет прилавка.",
+ "Read more about interiors and exteriors here: <1>Creating New Towns</1>": "Подробнее о внутренних и внешних планировках: <1>«Создание новых городов»</1>",
+ "To function a NPC shop must have": "Чтобы лавка работала, нужны",
+ "a squad with vendor list (and items in the list)": "отряд со списком торговца (и предметы в списке)",
+ "a shopkeeper with the dialogue": "лавочник с диалогом",
+ "a house": "дом",
+ "a shop counter": "прилавок",
+ "You start with setting up the house in the game (assuming you have a town already), using the in-game editor. Next choose the exterior and interior layouts from the list or make your own. Make sure the chosen interior layout contains a shop counter.": "Сначала поставьте в игре дом с помощью внутриигрового редактора (считаем, что город уже есть). Затем выберите из списка внешнюю и внутреннюю планировки или сделайте свои. Убедитесь, что во внутренней есть прилавок.",
+ "Write the names of the interior and exterior layouts on to the squad you want to spawn in that shop house.": "Впишите названия внутренней и внешней планировок в отряд, который должен появляться в этой лавке.",
+ "Choose a character of the squad to be the shopkeeper. Usually it is the leader, but anyone can be one. Set a dialogue or dialogue pack for the shopkeeper in the squad file, not as an individual character. The shopkeeper uses the squad’s vendor list.": "Выберите лавочника из отряда. Обычно это командир, но подойдёт любой. Диалог или пакет диалогов задавайте лавочнику в файле отряда, а не у отдельного персонажа. Лавочник использует список торговца своего отряда.",
+ "Then add how many vendor lists you want. The combined inventory item count is pulled from these lists by the chance you set up. Note also items inside vendor lists can have their own chances to spawn. For best result, it is always recommended you replace with a copy any vanilla vendor list you want to use, so you do not accidentally make changes to vanilla lists.": "Затем добавьте сколько угодно списков торговца. Товары берутся из всех этих списков с заданной вами вероятностью. Учтите, что у предметов внутри списков могут быть и свои шансы. Списки из игры лучше всегда заменять копиями, чтобы случайно не изменить исходные.",
+ "Technically yes. You can have <1>a bar</1> with caravan sellers as bar squads. The trick is the caravan must have pack beasts as item storage. But nothing prevents you from making fe. invisible pack beasts for immersion purposes. Best way to ensure you have all things you need, is to duplicate the vanilla caravan squad. What you need to do to it, is to make a copy of the dialogue and remove the conditions from the player_talk_to_me.": "В принципе да. Можно сделать <1>бар</1>, где караванщики — отряды бара. Хитрость в том, что товар каравана хранят вьючные звери. Но ничто не мешает сделать их, например, невидимыми, чтобы не портить впечатление. Чтобы ничего не упустить, лучше скопировать отряд каравана из игры. Нужно будет сделать копию диалога и убрать условия у player_talk_to_me.",
+ "To function a secondary vendor must have": "Чтобы второй торговец работал, ему нужны",
+ "a leader with the dialogue": "командир с диалогом",
+ "a pack animal with a backpack": "вьючное животное с рюкзаком",
+ "set as bar squad in the town": "статус отряда бара в городе",
+ "have a ‘hang out in bar’ AI pack (you can make your own version with additional behavior)": "пакет ИИ «hang out in bar» (можно сделать свой вариант с дополнительным поведением)"
+}
