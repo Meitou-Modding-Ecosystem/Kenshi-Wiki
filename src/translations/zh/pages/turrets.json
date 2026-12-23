@@ -1,0 +1,15 @@
+{
+ "Stats Affected": "受影响的属性",
+ "<1>Description:</1><2/>Skill at shooting defensive weapon turrets. Affects accuracy, reload speed, target acquisition, and the ability to avoid friendly fire.": "<1>描述：</1><2/>操作防御性武器炮塔射击的技能。影响准确度、装填速度、目标捕获以及避免误伤的能力。",
+ "-Accuracy<1/>-Rate of fire<2/>-Reload speed": "- 准确度<1/>- 射速<2/>- 装填速度",
+ "-Using harpoon and crossbow turrets": "- 使用鱼叉和十字弩炮塔",
+ "-Ranged-": "- 远程 -",
+ "<1>Turrets</1> is a ranged weapon <2>stat</2> that affects the character’s ability to use defensive weapon turrets. The only way to train this skill is by using turrets or training turret.": "<1>炮塔</1>是一项远程武器<2>属性</2>，影响角色使用防御性武器炮塔的能力。训练该技能的唯一方法是使用炮塔或训练炮塔。",
+ "Turrets are buildings and do not require ammunition. They, like crossbows, can deal damage to friendly units.": "炮塔是建筑，不需要弹药。与十字弩一样，它们可能对友方单位造成伤害。",
+ "The level of a character’s Turrets skill improves their accuracy, rate of fire and friendly fire avoidance.": "角色的炮塔技能等级会提高准确度、射速和避免误伤的能力。",
+ "Accuracy: this affects the character’s likelihood of hitting their target. The default value for a character with a skill of 0 is 25% and will max at 125%.": "准确度：影响角色命中目标的可能性。技能为 0 的角色默认值为 25%，最高 125%。",
+ "Rate of fire: this affects the amount of time it takes for a character to reload an arrow or harpoon on a turret. The default value for a skill of 0 is 25% and will max at 125%.": "射速：影响角色在炮塔上装填箭矢或鱼叉所需的时间。技能为 0 时默认值为 25%，最高 125%。",
+ "Friendly fire avoidance: this will lower the chance that a character will shoot a friendly character while operating a turret. At level 0 the character will have a 0% chance to avoid shooting friendlies but will have a 100% chance from committing friendly fire when the skill reaches level 50.": "避免误伤：降低角色操作炮塔时射中友方角色的几率。0 级时角色有 0% 的几率避免射中友方，技能达到 50 级时则有 100% 的几率避免误伤。",
+ "<1>Loading screen tip:</1> Mounted crossbow turrets don't need any power supply, this means they can be built anywhere out in the wilds.": "<1>加载画面提示：</1>装载式十字弩炮塔不需要任何电力供应，因此可以建在荒野的任何地方。",
+ "The following structures use and train the Turrets skill of the worker:": "以下建筑使用并训练操作者的炮塔技能："
+}

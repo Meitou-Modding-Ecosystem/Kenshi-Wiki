@@ -1,0 +1,18 @@
+{
+ "(runs a shop)": "（经营一家商店）",
+ "Joining the Thieves": "加入盗贼",
+ "Bar Squad": "酒吧小队",
+ "Exploits": "利用技巧",
+ "So, you want in on the Shinobi, eh? The guards try to lay the crackdown but they ain't fooling nobody, they're nothing. Nothing a few Cats can't handle.": "这么说，你想加入忍者小偷，嗯？警卫们想要严打，可他们骗不了任何人，他们什么都不是。没有什么是几个开币解决不了的。",
+ "The <1>Shinobi Thieves</1> are career criminals who act as thieves, fences and smugglers in the world of Kenshi. They are usually found in <2>bars</2> or residing inside <3>Thief watchtowers</3> within various factions (most notably <4>United Cities</4><5/>). They can also be occasionally found roaming the wilderness. Their characters are composed mostly of <6>Scorchlanders</6>, with a significant proportion of <7>Hivers</7>": "<1>忍者小偷</1>是职业罪犯，在 Kenshi 的世界里充当小偷、销赃者和走私者。他们通常出现在各派系（最主要是<4>联合城</4><5/>）的<2>酒吧</2>中，或住在<3>盗贼望塔</3>里，偶尔也能看到他们在荒野中游荡。其成员大多是<6>焦土之子</6>，也有相当比例的<7>蜂巢族</7>",
+ "You can pay c.10,000 to join their organization by talking to a <1>Thief Boss</1> standing outside of one of their watchtowers. Joining gives you access to their towers, <2>Assassination Dummies</2>, <3>Locksmith Training Boxes</3>, <4>Beds,</4> <5>Shinobi Traders</5>. <6>Guild Plastic Surgeons</6>, and <7>Wandering Assassins</7> will heal you when nearby. <8>Thieves</8> and <9>Ninja Guards</9> will also aid you in combat.": "与站在其望塔外的<1>小偷头头</1>交谈并支付 10,000 开币，就可以加入他们的组织。加入后，你可以使用他们的塔楼、<2>暗杀人形模型</2>、<3>锁匠训练盒</3>、<4>床、</4><5>忍者商人</5>。<6>整形外科医生行会</6>和<7>流浪刺客</7>在附近时会为你治疗。<8>小偷</8>和<9>忍者警卫</9>也会在战斗中协助你。",
+ "Talk to the Thief Boss standing near or inside of a <1>Thieves Tower</1> (such as the one available in <2>The Hub</2>) and pay him c.10,000. No other job or quest is required aside from gathering cats to pay the initial fee.": "与站在<1>盗贼塔楼</1>（例如<2>枢纽城</2>的那座）附近或内部的小偷头头交谈，并付给他 10,000 开币。除了攒够开币支付入会费之外，不需要其他工作或任务。",
+ "These regions of Kenshi can potentially have a Wandering Assassin roaming along paths.": "在 Kenshi 的这些地区，可能会有流浪刺客沿道路游荡。",
+ "These towns contain a <1>Thieves Tower</1>": "这些城镇设有<1>盗贼塔楼</1>",
+ "These factions control towns that might have a Thief Group bar squad.": "这些派系控制的城镇可能会有盗贼团体酒吧小队。",
+ "When you have stolen items that have a low chance to fence, go to shinobi trader, sell your items, buy them back and sell them to local dealer for higher price because items will not be considered stolen anymore.": "如果你有销赃几率较低的赃物，可以去找忍者商人把物品卖掉，再买回来，然后以更高的价格卖给当地商人，因为这些物品将不再被视为赃物。",
+ "Can also buy half off items offered by shinobi trader and sell for higher price at local store.": "也可以买下忍者商人半价出售的物品，再到当地商店以更高的价格卖出。",
+ "In Japanese, “Shinobi” means male ninja and “Kunoichi” (in the modern era fiction) means female ninja.": "在日语中，“Shinobi”指男忍者，“Kunoichi”（在现代虚构作品中）指女忍者。",
+ "There is a rare bug in Kenshi where, if you’ve managed to raise relations with the Shinobi Thieves to be considered allied without having joined them, you will not be able to later join even if the dialogue is completed. The way you can tell you are experiencing this bug is you will not lose c.10,000 upon dialogue completion. The mod, <1><2>Thieves Guild Fix</2></1>, resolves this issue.": "Kenshi 中有一个罕见的漏洞：如果你在没有加入的情况下，把与忍者小偷的关系提升到被视为盟友的程度，那么之后即使完成对话也无法加入。判断是否遇到此漏洞的方法是：对话完成后你不会失去 10,000 开币。模组 <1><2>Thieves Guild Fix</2></1> 可以解决这个问题。",
+ "A thieves guild tower is set to spawn in all UC towns in FCS": "在 FCS 中，联合城的所有城镇都设定会刷新一座盗贼行会塔楼"
+}

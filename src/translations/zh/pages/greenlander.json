@@ -1,0 +1,12 @@
+{
+ "Primarily from farmer cultures, they still tend to be an aggressive race and are easily led astray. The worst of them live in ignorance, knowing only greed and fear, reacting to anything different with hatred and violence, but the best of them are some of the greatest civilised scientists, engineers and warriors in the land.": "他们主要来自农耕文化，但仍往往是好斗的种族，容易误入歧途。其中最坏的人生活在无知之中，只知贪婪与恐惧，对任何不同的事物报以仇恨和暴力；而最优秀的人则是这片土地上最伟大的文明科学家、工程师和战士。",
+ "<1>Greenlander</1> is a very common <2>Race</2> in Kenshi. It is a subrace of <3>Human</3>. Greenlanders can be found all across the game but are most abundant in <4>The Holy Nation</4>. <5>Rebel Farmers</5> in particular have large proportion of Greenlanders.": "<1>绿原之子</1>是 Kenshi 中非常常见的<2>种族</2>，是<3>人类</3>的一个亚种。绿原之子遍布整个游戏，但在<4>圣国</4>最多。尤其是<5>农民反抗团</5>中，绿原之子的比例很高。",
+ "Greenlanders have no experience rate penalties to any <1>stats</1>. This allows players to play characters of this race in any way they want without having to worry about slower leveling speed.": "绿原之子的任何<1>属性</1>都没有经验速率惩罚。这使玩家可以随心所欲地使用该种族的角色，而不必担心升级速度变慢。",
+ "Greenlanders have a blood color of rgb 128 0 0": "绿原之子的血液颜色为 rgb 128 0 0",
+ "There are no Statistics which Greenlanders are penalized in.": "绿原之子没有任何受惩罚的能力值。",
+ "In the earliest versions of the game before it was released, this was the only available species.": "在游戏发布前的最早版本中，这是唯一可用的种族。",
+ "Greenlanders have the highest bleedrate of any playable humanoid race.": "在所有可玩的类人种族中，绿原之子的流血速率最高。",
+ "Greenlanders are the default race when no races are assigned to the Faction or Character in <1>FCS</1>": "在 <1>FCS</1> 中，如果没有为派系或角色指定种族，绿原之子就是默认种族",
+ "When starting a new game (Provided another race is not “forced”) all characters you start with will have their Cooking, Farming and Science multiplied by 1.2x as they start out originally as a Greenlander.": "开始新游戏时（如果没有“强制”使用其他种族），你的所有初始角色的烹饪、耕作和科学都会乘以 1.2x，因为他们最初是作为绿原之子创建的。",
+ "Due to how the game saves character data, saving the game while bleeding (&lt;’s over blood) and then loading that save causes the bleeding value of all NPCs to go up by 20%, and then be multiplied by their racial bleedrate. As Greenlanders have a bleedrate of 1.0, this can be repeated to stack up an insane amount of bleeding to kill any Greenlander after multiple save/loads.": "由于游戏保存角色数据的方式，在流血（血量上有 &lt; 标志）时保存游戏再读取该存档，会使所有 NPC 的流血值上升 20%，然后再乘以其种族流血速率。由于绿原之子的流血速率为 1.0，反复这样做可以叠加出惊人的流血量，在多次保存/读取后杀死任何绿原之子。"
+}

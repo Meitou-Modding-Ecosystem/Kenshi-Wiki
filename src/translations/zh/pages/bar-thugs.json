@@ -1,0 +1,8 @@
+{
+ "'ey, hairbrusher. Yer in my spot.": "喂，梳头的。你占了我的位子。",
+ "<1>Bar Thugs</1> is a <2>faction</2> which can only be found in <3>The Swamp</3>. Despite there being many different type of bar thug characters in Kenshi, this Bar Thugs “faction” only contains one of them.": "<1>酒吧恶棍</1>是一个只能在<3>沼泽地</3>找到的<2>派系</2>。尽管 Kenshi 中有许多不同类型的酒吧恶棍角色，但这个酒吧恶棍“派系”只包含其中一种。",
+ "The only character which can spawn as part of this faction is the <1>Swamper Bar Thug</1>. Swamper Bar Thug is a <2>randomly named</2> character. They are not unique.": "唯一可能作为该派系一部分刷新的角色是<1>沼泽地酒吧恶棍</1>。沼泽地酒吧恶棍是<2>随机命名</2>的角色，并非独特角色。",
+ "This faction cannot be allied with, nor is there any dialogue which specifically effects player relations with this faction.": "无法与该派系结盟，也没有任何专门影响玩家与该派系关系的对话。",
+ "Swamper Bar Thug can only be found in <1>Shark</1>": "沼泽地酒吧恶棍只能在<1>鲨鱼村</1>找到",
+ "If Shark is overridden, the Swamper Bar Thug will still spawn.": "如果鲨鱼村发生变化，沼泽地酒吧恶棍仍会刷新。"
+}

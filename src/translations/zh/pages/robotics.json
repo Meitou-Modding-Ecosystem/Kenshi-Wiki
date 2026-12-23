@@ -1,0 +1,11 @@
+{
+ "Crafting robot parts": "制作机器人零件",
+ "This article is about Robotics skill. For the Robotics technology research, see <1>Robotics (Tech)</1>": "本文介绍机器人科学技能。关于机器人科学的科技研究，请见<1>机器人科学（科技）</1>",
+ "<1>Description:</1><2/>The equivalent of a medical skill for anything or anyone robotic. Used for repairs.": "<1>描述：</1><2/>相当于针对任何机械事物或机械人的医疗技能。用于修理。",
+ "Robotics is the ability to restore the damage which <1>Skeletons</1> or <2>Robot Limbs</2> suffer during combat by using <3>repair kits</3>. As such, the ability is comparable to <4>Field Medic</4>, but that skill only heals the wounds of organic creatures and limbs with first aid kits.": "机器人科学是使用<3>修理包</3>恢复<1>骨人</1>或<2>机械义肢</2>在战斗中所受损伤的能力。因此，该能力与<4>战地医生</4>类似，但后者只用急救包治疗有机生物和肢体的伤口。",
+ "This ability also allows characters to craft robotic parts, but that will become available when the following technologies have been researched:": "该能力还能让角色制作机器人零件，但需要先研究以下科技：",
+ "The following robot parts can be crafted when a <1>Robotics Bench</1> has been built:": "建造<1>机器人科技工作台</1>后，可以制作以下机器人零件：",
+ "Inputs": "投入",
+ "Iron Plate": "铁板",
+ "Robotics Repair Kit": "机器人修理包"
+}

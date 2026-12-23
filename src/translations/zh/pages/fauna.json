@@ -1,0 +1,18 @@
+{
+ "Aggressive": "攻击性",
+ "Domesticated": "驯养",
+ "<1>Fauna</1> are organic <2>animals</2> found within Kenshi. Fauna can be found roaming in packs or alone. They can also be found in <3>Nests</3> or living in abandoned ruins. Nests often contain eggs and will send squads of their respective animals to attack the player’s outpost if they are within range.": "<1>动物</1>（Fauna）是 Kenshi 中的有机<2>动物</2>。它们可能成群或单独游荡，也可以在<3>巢穴</3>中找到，或栖息在废弃遗迹里。巢穴通常有蛋，如果玩家的前哨站在范围内，会派出相应动物的小队来袭击。",
+ "There are many types of fauna which can be purchased and kept as an Animal Player Character. More information on this can be found on <1>Guide to Animals</1>": "有许多类型的动物可以购买并作为动物玩家角色饲养。更多信息见<1>动物指南</1>",
+ "Spawn Areas": "刷新地区",
+ "Spawn Area": "刷新地区",
+ "10x <1>Raw Meat</1> 3x <2>Animal Skin</2>": "10x <1>肉原料</1> 3x <2>动物皮毛</2>",
+ "2x <1>Animal Skin</1> 7x <2>Raw Meat</2>": "2x <1>动物皮毛</1> 7x <2>肉原料</2>",
+ "4x <1>Animal Skin</1> 10x <2>Raw Meat</2> 2x <3>Animal Horn</3>": "4x <1>动物皮毛</1> 10x <2>肉原料</2> 2x <3>动物角</3>",
+ "Spawn Area \\ (*) means an override is implied": "刷新地区 \\ (*) 表示隐含城镇变化",
+ "Dog": "狗",
+ "4x <1>Animal Skin</1> 20x <2>Raw Meat</2>": "4x <1>动物皮毛</1> 20x <2>肉原料</2>",
+ "10x <1>Raw Meat</1> 4x <2>Animal Skin</2>": "10x <1>肉原料</1> 4x <2>动物皮毛</2>",
+ "**Only with Caravans of <1>Nomads</1>, <2>Traders Guild</2>, <3>Western Hive</3>": "**仅与<1>流浪者</1>、<2>商人行会</2>、<3>西部蜂巢族</3>的商队一起",
+ "Aggressive table": "攻击性表格",
+ "Domesticated table": "驯养表格"
+}

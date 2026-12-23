@@ -1,0 +1,9 @@
+{
+ "The factions this faction has special relations towards, though they may not share the same opinion. For all others, it will use this faction’s default (0).": "该派系与之有特殊关系的派系，不过对方未必抱有同样的看法。对于其他所有派系，则使用该派系的默认值（0）。",
+ "(runs a shop)": "（经营一家商店）",
+ "The <1>University of Machinists</1> is an organization of scholars who have dedicated themselves to researching the history of the world, and recovering lost technologies to share with others in an effort to improve the lives of others. They put the information into <2>Books</2>, which allows them to spread the knowledge easily. They are based in the town of <3>World’s End</3>": "<1>机械师大学</1>是一个学者组织，他们致力于研究世界历史，恢复失落的科技并与他人分享，以改善他人的生活。他们把信息写进<2>书籍</2>，从而轻松传播知识。他们以<3>世界尽头</3>镇为基地",
+ "They are headed by <1>Finch</1>, a brilliant <2>Hive Prince</2> scientist. His assistant, a <3>Skeleton</3> named <4>Iyo</4>, deals with outsiders for the university, though he’s pretty intelligent in his own right. They have a close relation with the <5>Tech Hunters</5>. As the scientists are not usually capable of surviving the hostile world outside, they rely on the Tech Hunters to handle the dangerous tasks of collecting the artifacts and scouring the ruins.": "他们由<1>芬奇</1>领导，他是一位才华横溢的<2>蜂巢族王子</2>科学家。他的助手是名为<4>伊予</4>的<3>骨人</3>，代表大学与外来者打交道，不过他本人也相当聪明。他们与<5>科技猎人</5>关系密切。由于科学家通常无法在外面的危险世界中生存，他们依靠科技猎人来完成收集文物和搜索废墟的危险任务。",
+ "Knocking Out the Machinist leader, <1>Finch</1> (-100 rep).": "击倒机械师领袖<1>芬奇</1>（-100 声望）。",
+ "Attacking Finch’s assistant, <1>Iyo</1>, unprovoked (-4).": "无端攻击芬奇的助手<1>伊予</1>（-4）。",
+ "<1>Atticus</1>, <2>Idad</2>, <3>Sabina</3>, the authors of many lore books in the history of Kenshi, most probably are (or were) Machinists.": "<1>阿提库斯</1>、<2>伊达德</2>、<3>萨比娜</3>是 Kenshi 历史上许多背景故事书籍的作者，他们很可能是（或曾是）机械师。"
+}
