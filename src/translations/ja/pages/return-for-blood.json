@@ -1,0 +1,13 @@
+{
+ "I'm back for battle! So let's see if you've got the skills to match your bark, mutt!": "戦いに戻ってきたぞ！ さあ、お前の腕がその吠え声に見合うものか見せてもらおう、駄犬め！",
+ "Shek Warrior War Leader": "シェクの戦士の War Leader",
+ "<1>Return for Blood</1> is an event that can trigger if you refuse to pay tribute during the <2>Tribute Round</2> or <3>Return for Tribute</3> events.": "<1>血の逆襲</1>は、<2>貢物の回収</2>か<3>貢物の逆襲</3>のイベントで貢ぎ物を断ると発生することのあるイベントである。",
+ "<1>Shek Challengers</1> 120-180 hours, 100% chance": "<1>シェクの挑戦者</1> 120～180 時間、確率 100%",
+ "It also requires that <1>Esata</1>, <2>Bugmaster</2>, <3>Phoenix</3>, <4>Seto</4>, <5>Bayan</5> to all not be killed or captured, and that the player is <6>not</6> allied to the <7>Shek Kingdom</7>": "また、<1>エサタ</1>、<2>バグマスター</2>、<3>フェニックス</3>、<4>セト</4>、<5>バヤン</5>の全員が殺されても捕らえられてもおらず、プレイヤーが次の勢力と同盟して<6>いない</6>ことが必要である：<7>シェク王国</7>",
+ "If all the conditions are met, the <1>Shek Kingdom</1> will trigger an assault on the player’s base.": "条件がすべて満たされると、<1>シェク王国</1>がプレイヤーの拠点に襲撃を仕掛ける。",
+ "This assault will consist of 1 ~ 2 squads, each made up of (set to 8 individuals):": "この襲撃隊は 1～2 つの部隊からなり、それぞれの構成は次のとおり（8 人に設定）。",
+ "<1>Shek Scouts</1> and 6 ~ 9 <2>Shek Warriors</2>": "<1>シェクの斥候</1>と、6～9 人の<2>シェクの戦士</2>",
+ "Once the assault arrives the leader will taunt the player in a short speech, then attack the player’s base and characters.": "襲撃隊が到着すると、リーダーが短い演説でプレイヤーを挑発し、それからプレイヤーの拠点とキャラクターを攻撃する。",
+ "If the assault is victorious, they’ll leave the player’s base shortly after, and <1>Return for Tribute</1> will trigger in 72 ~ 150 hours (~4.6 days).": "襲撃隊が勝つと、その後まもなくプレイヤーの拠点を去り、72～150 時間後（約 4.6 日後）に<1>貢物の逆襲</1>が発生する。",
+ "If the assault is defeated, <1>Shek Challengers</1> will trigger in 120 ~ 180 hours (~6.25 days)": "襲撃を撃退すると、120～180 時間後（約 6.25 日後）に<1>シェクの挑戦者</1>が発生する"
+}

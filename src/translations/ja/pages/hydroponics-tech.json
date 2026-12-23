@@ -1,0 +1,7 @@
+{
+ "Hydroponic farms require <1>Water</1> and <2>Power</2> to grow. If there is not enough power, farms can pause growth or grow at a decreased rate.": "水耕栽培で育てるには、<1>水</1>と<2>電力</2>が必要である。電力が足りないと、生育が止まったり遅くなったりする。",
+ "<1>Wheatstraw Farming</1>, Hydroponics": "<1>麦の栽培</1>、水耕栽培",
+ "A way to reliably grow crops indoors would be the ultimate advantage for survival outposts deep in inhospitable zones where food can not normally be grown.": "屋内で確実に作物を育てる方法があれば、普通は食料を育てられない過酷な地域の奥にあるアウトポストが生き延びるうえで、究極の強みになるだろう。",
+ "After researching <1>Hydroponics</1>, characters can research how to make hydroponic growing stations for four different types of crops. Only <2>Hemp</2>, <3>Riceweed</3>, <4>Greenfruit</4>, and <5>Wheatstraw</5> can be grown with hydroponics. Hydroponics Bays are smaller than outdoor farms but can allow for bases to be built in any area without concern for what <6>Environment</6> it is.": "<1>水耕栽培</1>を研究すると、キャラクターは4種類の作物の水耕栽培の設備の作り方を研究できるようになる。水耕栽培で育てられるのは、<2>麻</2>、<3>稲</3>、<4>グリーンフルーツ</4>、<5>麦</5>だけである。水耕栽培の設備は屋外の農地より小さいが、その地域の<6>環境</6>を気にせずに、どこにでも拠点を建てられるようになる。",
+ "After completing all the research, characters can build Hydroponics with 4 <1>Iron Plates</1>, 2 <2>Electrical Components</2>, and 10 of their desired crop.": "すべての研究を終えると、<1>鉄板</1> 4、<2>電子部品</2> 2、そして育てたい作物 10 で、水耕栽培の設備を建てられる。"
+}

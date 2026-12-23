@@ -1,0 +1,6 @@
+{
+ "So, here stands the palace of the mighty bugmaster slayer... I like the sound of that challenge. Fight us, slayer!": "ほう、ここが偉大なるバグマスター殺しの宮殿か... その挑戦の響き、気に入ったぞ。我らと戦え、殺し手よ！",
+ "<1>Shek Challenge</1> is an <2>Event</2> that can trigger if the <3>Player</3> has killed or captured the <4>Bugmaster</4>, <5>Esata the Stone Golem</5>, or the <6>Holy Lord Phoenix</6>, and has a <7>Base</7> within 7,000 meters of <8>New Kralia</8>. It has a 10% chance to trigger each day if within 3,000 meters, this chance scales down with distance until it hits 0% at 7,000 meters.": "<1>シェクの挑戦</1>は、<3>プレイヤー</3>が<4>バグマスター</4>、<5>ストーンゴレムのエサタ</5>、<6>ホーリーロードフェニックス</6>の誰かを殺すか捕らえていて、<7>拠点</7>が<8>ニュークラリア</8>から 7,000 m 以内にあると発生することのある<2>イベント</2>である。3,000 m 以内なら毎日 10% の確率で発生し、この確率は距離とともに下がって 7,000 m で 0% になる。",
+ "When the conditions are fulfilled, <1>Kral’s Chosen</1> will send an assault to the player’s base. This assault will consist of 4-7 squads, each made up of 5-8 <2>Kral’s Chosen</2>": "条件が満たされると、<1>クラル戦士団</1>がプレイヤーの拠点に襲撃隊を送る。この襲撃隊は 4～7 つの部隊からなり、各部隊の構成は 5～8 人の<2>クラル戦士団</2>",
+ "When the assault arrives, the War Leader will give a short speech before ordering the attack to begin, attacking gates and characters, and liberating captives.": "襲撃隊が到着すると、War Leader が短い演説をしてから攻撃の開始を命じ、門やキャラクターを攻撃し、捕虜を解放する。"
+}

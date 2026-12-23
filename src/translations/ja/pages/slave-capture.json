@@ -1,0 +1,6 @@
+{
+ "You have something that belongs to the Slave Traders... And we're here to reclaim it!": "お前たちは、奴隷トレーダーのものを持っている... 返してもらいに来た！",
+ "<1>Slave Capture</1> is an <2>Event</2> that can trigger when recruiting an <3>Escaped Slave</3> or <4>Slave Escapee</4> via dialog, or if a visiting soldier from the <5>United Cities</5> spots an <6>ex-slave or escaped slave status</6> character.": "<1>奴隷狩り</1>は、会話で<3>逃亡奴隷</3>や<4>脱走した奴隷</4>を仲間にしたとき、または<5>都市連合</5>から訪れた兵士が<6>元奴隷か逃亡奴隷の状態</6>のキャラクターを見つけたときに発生することのある<2>イベント</2>である。",
+ "Once triggered the <1>Slave Traders</1> will send an assault to the <2>Player’s</2> <3>Base</3>, this assault will consist of 1-2 squads, each made up of 7-14 <4>Slaver Caravan Guards</4>, 0-1 <5>Slaver Heavy guard</5>, led by a <6>Slaver Caravan Boss</6>": "発生すると、<1>奴隷トレーダー</1>が<2>プレイヤーの</2><3>拠点</3>に襲撃隊を送る。この襲撃隊は 1～2 つの部隊からなり、それぞれ 7～14 人の<4>奴隷屋のキャラバン護衛</4>と 0～1 人の<5>奴隷屋の護衛</5>で構成され、率いるのは<6>奴隷屋のキャラバンボス</6>",
+ "When the assault arrives, the War Leader will give a short speech before ordering the attack to begin, attacking characters and gates, and kidnapping downed characters. Any kidnapped characters will be enslaved and then delivered to a slave camp.": "襲撃隊が到着すると、War Leader が短い演説をしてから攻撃の開始を命じ、キャラクターや門を攻撃し、倒れたキャラクターをさらう。さらわれたキャラクターは奴隷にされ、奴隷キャンプへ送られる。"
+}

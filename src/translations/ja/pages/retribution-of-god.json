@@ -1,0 +1,16 @@
+{
+ "High Paladins": "高位のパラディン",
+ "Holy Servants": "ホーリーネーションの召使",
+ "If the raid is victorious, they will occupy the player’s base, patrolling around it, using the furniture, freeing captives, and imprisoning your characters.": "襲撃隊が勝つと、プレイヤーの拠点を占拠し、周りを巡回し、家具を使い、捕虜を解放し、あなたのキャラクターを投獄する。",
+ "Under the divine law of the Holy Lord Phoenix, blessed be his name... I hereby arrest those responsible for the brutalisation of one of Okran's purest of children... For the attack on a High Inquisitor of the holy order... Light of Okran, guide my sword!": "ホーリーロードフェニックスの神聖なる法のもと、その御名に祝福あれ... オクランの最も清き子の 1 人を痛めつけた者を、ここに逮捕する... 聖なる教団の高位審問官を襲った罪により... オクランの光よ、我が剣を導きたまえ！",
+ "<1>High Inquisitor Seta</1> or a standard <2>Inquisitor</2>": "<1>高位審問官セタ</1>、または普通の<2>審問官</2>",
+ "<1>Retribution of God</1> is an event that can occur if the player’s outpost is within 7,000 meters of a <2>Holy Nation</2> owned location, and <3>Valtena</3>, or both him and <4>Seta</4>, are killed or captured.": "<1>天罰</1>は、プレイヤーのアウトポストが<2>ホーリーネーション</2>の所有する場所から 7,000 m 以内にあり、<3>ヴァルテナ</3>、または彼と<4>セタ</4>の両方が、殺されるか捕らえられていると起こることのあるイベントである。",
+ "(Note: There is supposed to be a variant for just Seta killed as well, but due to a bug it cannot trigger. when seta is captured, the squad will directly spawn at seta’s location)": "（注：セタだけが殺された場合のものもあるはずだが、バグのため発生しない。セタが捕らえられている場合、部隊はセタのいる場所に直接出現する）",
+ "It has up to a 50% chance of triggering if within 4,000 meters of a <1>Holy Nation</1> location and scales down with distance until it reaches a 0% chance at 7,000 meters.": "<1>ホーリーネーション</1>の場所から 4,000 m 以内なら最大 50% の確率で発生し、距離とともに下がって 7,000 m で 0% になる。",
+ "Once triggered, <1>The Holy Nation</1> will launch an assault on the player’s base. It will consist of 2 or 3 squads (~30 individuals).": "発生すると、<1>ホーリーネーション</1>がプレイヤーの拠点に襲撃を仕掛ける。2 つか 3 つの部隊からなる（約 30 人）。",
+ "The first consisting of 5 <1>Paladins</1> and 3 <2>Inquisitors</2> led by <3>High Inquisitor Seta</3>": "1 つ目は 5 人の<1>パラディン</1>と 3 人の<2>審問官</2>で構成され、率いるのは<3>高位審問官セタ</3>",
+ "While the 2nd and potential 3rd consist of": "2 つ目と、出現することのある 3 つ目の構成は次のとおり",
+ "In the event that <1>Seta</1> is not available to lead the assault, the first squad will not spawn, and the third squad that normally only has a chance to spawn will be guaranteed to accompany the assault.": "<1>セタ</1>が襲撃を率いられない場合、1 つ目の部隊は出現せず、ふつうは出現するとは限らない 3 つ目の部隊が必ず襲撃に加わる。",
+ "After arriving at the outpost, the War Leader will issue the arrest of the character or characters responsible for the attack on a High Inquisitor and then order his men to attack the outpost and the player characters inside it.": "アウトポストに到着すると、War Leader は、高位審問官を襲ったキャラクターの逮捕を宣言し、それからアウトポストと中にいるプレイヤーキャラクターを攻撃するよう部下に命じる。",
+ "If the raid is defeated, it will trigger a <1>Wrath of God</1> event in 36-80 hours.": "襲撃を撃退すると、36～80 時間後に<1>神の怒り</1>のイベントが発生する。"
+}

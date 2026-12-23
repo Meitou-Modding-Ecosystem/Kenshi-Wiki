@@ -1,0 +1,5 @@
+{
+ "+10 Power to <1>Battery Bank</1>": "<1>バッテリーバンク</1>の電力 +10",
+ "<1>Battery Power</1> is <2>Electrics Tech</2> which allows the player to upgrade their <3>Battery Bank</3> buildings. This research does not require the buildings to be rebuilt and will be implemented instantaneously.": "<1>バッテリー出力</1>は<2>電機の技術</2>で、プレイヤーは<3>バッテリーバンク</3>の建物を改良できるようになる。この研究では、建物を建て直す必要はなく、即座に反映される。",
+ "This research is good for players who have large bases or simply want to use more <1>power</1> without more generators.": "この研究は、大きな拠点を持つプレイヤーや、単に発電機を増やさずにより多くの<1>電力</1>を使いたいプレイヤーに向いている。"
+}

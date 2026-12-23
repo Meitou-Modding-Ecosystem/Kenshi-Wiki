@@ -1,0 +1,6 @@
+{
+ "Why are you here?! This is King's land! Get out! Greeee!": "なぜここにいる？！ ここはキングの土地だ！ 出て行け！ グリィィィ！",
+ "<1>Hive Eviction</1> is an <2>Event</2> that can trigger if the <3>Player</3> has defeated the <4>Southern Hive Visit</4> event. It cannot trigger if the <5>Queen of the South</5> has been killed or captured.": "<1>ハイブの立ち退き</1>は、<3>プレイヤー</3>が<4>サザンハイブの訪問</4>のイベントを撃退すると発生することのある<2>イベント</2>である。<5>南の女王</5>が殺されるか捕らえられていると発生しない。",
+ "Once the conditions are fulfilled, the <1>Southern Hive</1> will send an assault to the player’s <2>Base</2>. This assault will consist of 3 squads, each squad made up of 8 <3>Droneguards</3>, 1 <4>War Gorillo</4>, and led by a <5>Prince</5>": "条件が満たされると、<1>サザンハイブ</1>がプレイヤーの<2>拠点</2>に襲撃隊を送る。この襲撃隊は 3 つの部隊からなり、それぞれ 8 人の<3>ドローンガード</3>と 1 頭の<4>ウォーゴリロ</4>で構成され、率いるのは<5>プリンス</5>",
+ "When the assault arrives the War Leader will give a short speech complaining about the player being in <1>King’s</1> territory, then order the attack to begin, attacking gates and characters, and liberating captives. If the assault is victorious, they will occupy the base until defeated.": "襲撃隊が到着すると、War Leader が、プレイヤーが<1>キングの</1>領土にいることをとがめる短い演説をしてから攻撃の開始を命じ、門やキャラクターを攻撃し、捕虜を解放する。襲撃隊が勝つと、倒されるまで拠点を占拠する。"
+}

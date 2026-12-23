@@ -1,0 +1,10 @@
+{
+ "-Attributes-": "-属性-",
+ "-Accuracy<1/>-Range": "-命中精度<1/>-射程",
+ "-Using turrets and ranged weapons": "-砲台と遠距離武器を使う",
+ "<1>Description:</1><2/>Your perception affects your general accuracy with all ranged weapons, including your ability to hit far away or moving targets.": "<1>説明：</1><2/>知覚は、すべての遠距離武器の全般的な命中精度に影響し、遠くの的や動く的に当てる能力もこれに含まれる。",
+ "<1>Perception</1> is the <2>Statistic</2> that determines how well a character will perceive things in their environment.": "<1>知覚</1>は、キャラクターが周囲の物事をどれだけよく感じ取るかを決める<2>ステータス</2>である。",
+ "Perception governs the characters accuracy with ranged weapons. It’s especially important for hitting far away or moving targets.": "知覚は、遠距離武器を使うキャラクターの命中精度を左右する。遠くの的や動く的に当てるときに特に重要である。",
+ "Perception is reduced by up to -20% during <1>dust storms</1>, depending on the severity of the storm.": "知覚は、<1>砂嵐</1>の間、嵐の強さに応じて最大 -20% 下がる。",
+ "There are a few <1>Headgear</1> items which boost a character’s Perception stat.": "キャラクターの知覚のステータスを上げる<1>頭部装備</1>がいくつかある。"
+}
