@@ -1526,7 +1526,20 @@
   "Dust Bandit": "Пыльные бандиты",
   "NPCs": "Персонажи",
   "Generic": "Обычные",
-  "This faction will always be hostile towards the player.": "Эта фракция всегда враждебна игроку."
+  "This faction will always be hostile towards the player.": "Эта фракция всегда враждебна игроку.",
+  "Brave": "храбрый",
+  "Smart": "умный",
+  "Dumb": "глупый",
+  "Fearful": "боязливый",
+  "Honorable": "честный",
+  "Honourable": "честный",
+  "Traitorous": "вероломный",
+  "Maniacal": "безумный",
+  "Seta controls Stack in the south west of the plains. Valtena you'll find in a military outpost, Okran's Shield, on the eastern border. Do not underestimate their hold on the Holy Nation, the two of them are probably smarter than the Phoenix himself - he was born into his role, remember, but those guys earned it with pure Okranite crazy and cunning.": "Сэта держит Стопку на юго-западе равнин. Валтэну найдёшь в военной заставе на восточной границе, это Щит Окрана. Не стоит недооценивать их власть над Святой Нацией: эти двое, пожалуй, умнее самого Феникса. Он-то родился для своей роли, а эти ребята заслужили её чистым окранитским безумием и хитростью.",
+  "He also functions as a regular <1>Inquisitor</1> and players can hand in <2>Bounty</2> to him.": "Он выполняет и обязанности обычного <1>инквизитора</1>: ему можно сдавать преступников за <2>награду</2>.",
+  "It will also allow <1>Stone Golem’s Revenge</1> to be launched provided that the player isn’t allied to <2>Shek Kingdom</2>": "Кроме того, станет возможна <1>«Месть Каменного голема»</1>, если игрок не в союзе с <2>Королевством шеков</2>",
+  "Base Events": "События на базе",
+  "EEEEEEEEEH!": "И-И-И-И-И-ИХ!"
  },
  "patterns": [
   [
@@ -1704,6 +1717,38 @@
   [
    "(?:The )?(.+?) patrols can spawn in (?:the )?(.+?)\\.?",
    "Где появляются патрули «$1»: $2"
+  ],
+  [
+   "(?:He|She|They|It) (?:has|have) (?:a |an |the )?(\\w+) <1>[Pp]ersonality</1>\\.?",
+   "<1>Характер</1>: $1"
+  ],
+  [
+   "(Brave|Smart|Dumb|Fearful|Honou?rable|Traitorous|Maniacal) [Pp]ersonality",
+   "Характер: $1"
+  ],
+  [
+   "They wear no armour and have weapons manufactured by (.+?)\\.?",
+   "Брони нет, изготовитель оружия: $1"
+  ],
+  [
+   "If (.+?) (?:is|are) (?:both |all |also )?(?:killed|dead)(?: or |/)?(?:imprisoned)?:",
+   "Если нейтрализовать ($1):"
+  ],
+  [
+   "([+-]\\d+) relations with (.+)",
+   "$1 отношений: $2"
+  ],
+  [
+   "(\\d+(?:-\\d+)?) (Strength|Dexterity|Toughness|Perception|Athletics|Stealth|Assassination|Swimming|Lockpicking|Thievery|Field Medic|Robotics|Science|Engineer|Labouring|Farming|Cooking|Turrets|Dodge|Martial Arts|Melee Attack|Melee Defence)",
+   "$2 $1"
+  ],
+  [
+   "(<\\d+>[^<]+</\\d+>(?:, <\\d+>[^<]+</\\d+>)*),? or (<\\d+>[^<]+</\\d+>)\\.?",
+   "$1 или $2"
+  ],
+  [
+   "(<\\d+>[^<]+</\\d+>(?:, <\\d+>[^<]+</\\d+>)*) and (<\\d+>[^<]+</\\d+>)\\.?",
+   "$1 и $2"
   ],
   [
    "(.+), and ([^,]+?)\\.?",

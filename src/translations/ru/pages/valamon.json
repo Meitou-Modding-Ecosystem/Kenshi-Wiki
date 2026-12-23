@@ -1,0 +1,17 @@
+{
+ "What's this?!.. A new conscript? Well, my sister, today is your lucky day!": "Что такое?!.. Новобранец? Ну, сестрёнка, сегодня у тебя счастливый день!",
+ "<1>Valamon</1> is the leader of the <2>Reavers</2>. He can be found in the capital of Reavers, <3>Ark</3>": "<1>Валамон</1> — вожак <2>Разбойников</2>. Он находится в их столице, <3>Ковчеге</3>",
+ "He is only wanted by the <1>United Cities</1>": "Его разыскивают только <1>Союзные Города</1>",
+ "<1>Longsword</1> (<2>Meitou</2>": "<1>Меч</1> (<2>Мейто</2>",
+ "Description: Tall, muscular, grey-skinned": "Приметы: высокий, мускулистый, серокожий",
+ "Warlord and leader of the Reaver bandits notorious from the Forbidden Zone. Wanted for robbery, murder, kidnapping and indoctrination of United Cities patrols and travelling citizens.": "Полководец и вожак банды Разбойников, печально известной в Запретной зоне. Разыскивается за грабежи, убийства, похищения и обращение в свою веру патрулей Союзных Городов и путешествующих граждан.",
+ "WARNING: Organised, armed and dangerous.": "ВНИМАНИЕ: организован, вооружён и опасен.",
+ "If <1>Valamon</1> is killed or kidnapped, some of the locations controlled by the Reavers will be <2>overtaken</2> by other factions:": "Если <1>Валамон</1> убит или похищен, некоторые владения Разбойников <2>захватят</2> другие фракции:",
+ "<1>Ark</1> becomes overtaken by the <2>Crab Raiders</2> if the <3>Crab Queen</3> is alive. If she is also killed or kidnapped, it becomes inhabited by a bunch of <4>squatters</4>": "<1>Ковчег</1> захватят <2>Крабовые налётчики</2>, если <3>Королева Крабов</3> жива. Если и она убита или похищена, там поселятся <4>самозахватчики</4>",
+ "<1>Reaver Camps</1> will be overtaken by the <2>Southern Hive</2> if the <3>Queen of the South</3> is alive and free, if she is also killed or kidnapped, all Reaver Camps will become <4>ruins</4>": "<1>Лагеря Разбойников</1> захватит <2>Южный улей</2>, если <3>Королева Юга</3> жива и свободна. Если и она убита или похищена, все лагеря превратятся в <4>руины</4>",
+ "If <1>Valamon</1> is killed or kidnapped, The <2>Blooded Raid</2> event will also cease to trigger.": "Если <1>Валамон</1> убит или похищен, событие <2>«Набег Кровавых»</2> тоже больше не случится.",
+ "<1>The Eye</1> and <2>Heng</2> if the world states for them to spawn there were already achieved beforehand. Crab Raider patrols will start spawning in Stormgap Coast and Heng if the Crab Queen is alive.": "<1>Глаз</1> и <2>Хэн</2>, если условия их появления там уже были выполнены. Если Королева Крабов жива, в зонах Берег грозового ущелья и Хэн появятся патрули Крабовых налётчиков.",
+ "If <1>Tsugi</1> is dead, <2>Reavers</2> will take over <3>Brink</3> and start patrolling <4>Stormgap Coast</4> and <5>The Eye</5>. If <6>Yoshinaga</6> is also killed, they will start patrolling <7>Heng</7>": "Если <1>Суги</1> мертва, <2>Разбойники</2> захватят <3>Грань</3> и начнут патрулировать зоны <4>Берег грозового ущелья</4> и <5>Глаз</5>. Если убит и <6>Йошинага</6>, они появятся и в зоне <7>Хэн</7>",
+ "If <1>Crab Queen</1> is dead, Reavers will take over <2>Crab Village</2>": "Если <1>Королева Крабов</1> мертва, Разбойники захватят <2>Деревню крабов</2>",
+ "If <1>Tsugi</1>, <2>Tengu</2> and <3>Valtena</3> are all dead, Reavers <4>will take over Okran’s Shield</4>": "Если <1>Суги</1>, <2>Тэньгу</2> и <3>Валтэна</3> мертвы, Разбойники <4>захватят Щит Окрана</4>"
+}
