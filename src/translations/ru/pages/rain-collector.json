@@ -1,0 +1,11 @@
+{
+ "Differences to the well": "Отличия от колодца",
+ "The <1>Rain Collector</1> is a building which collects <2>Water</2> when it is raining. It can be constructed after researching <3>Rain Collector</3>": "<1>Дождевой коллектор</1> собирает <2>воду</2>, когда идёт дождь. Его можно построить после исследования <3>«Дождевой коллектор»</3>",
+ "It cannot convert <1>Acid Rain</1> into useable Water. Despite the red-hued rain of <2>Vain</2> being understandably dubious, it is harmless and can be collected whereas places like the <3>Deadlands</3> or <4>The Unwanted Zone</4>’s Acid Rain is hazardous and uncollectable. The Litmus test should be “Is the colored/acid rain deadly to an unprotected Human?” If no, harvestable. If yes, uncollectable.": "Пригодную воду из <1>кислотного дождя</1> он не получает. Красноватый дождь в зоне <2>Тщета</2> выглядит подозрительно, но он безвреден, и собирать его можно. А вот кислотный дождь в зонах <3>Гиблые земли</3> или <4>Ненужная зона</4> опасен, и собрать его нельзя. Проверка простая: убивает ли цветной или кислотный дождь незащищённого человека? Если нет — воду можно собирать, если да — нельзя.",
+ "Rain Collectors are the only water source which can be built in <1>Player-Owned Buildings in Town</1>. This building is fully automated and does not require any workers nor use any power.": "Дождевой коллектор — единственный источник воды, который можно построить в <1>своём здании в городе</1>. Он работает сам, без рабочих и без энергии.",
+ "Material cost": "Стоимость",
+ "Max. 10 <1>Water Barrels</1>": "До 10 <1>бочек воды</1>",
+ "Not based on the water table (prospecting water value), but rather a hidden rain value": "Зависит не от грунтовых вод (показатель воды при геологоразведке), а от скрытого показателя дождя",
+ "No upgraded version": "Улучшенной версии нет",
+ "Does not use power": "Энергии не требует"
+}

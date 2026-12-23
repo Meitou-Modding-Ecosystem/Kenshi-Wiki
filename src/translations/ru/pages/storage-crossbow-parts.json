@@ -1,0 +1,5 @@
+{
+ "The <1>Storage: Crossbow Parts</1> is a <2>storage</2> container which exclusively contains <3>Crossbow Smithing</3> parts. Players can construct this building after researching <4>Crossbow Crafting (Tech)</4>": "<1>Хранение: детали арбалетов</1> — <2>хранилище</2> только для деталей, нужных для <3>ковки арбалетов</3>. Его можно построить после исследования <4>«Арбалеты»</4>",
+ "This container has a storage space of <1>6x6</1> squares and a stacking multiplier of 25.": "Внутри у него <1>6x6</1> клеток, множитель стопки — 25.",
+ "Storage box for crossbow parts": "Ящик для деталей арбалетов"
+}

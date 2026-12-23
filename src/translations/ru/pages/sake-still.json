@@ -1,0 +1,4 @@
+{
+ "A <1>Sake Still</1> creates <2>Sake</2> from <3>Riceweed</3>. It can be constructed after researching <4>Sake Distillation</4> and requires a worker to operate.": "<1>Дистиллятор сакэ</1> делает <2>сакэ</2> из <3>рисовой травы</3>. Его можно построить после исследования <4>«Перегонка сакэ»</4>. Для работы нужен рабочий.",
+ "Processing <1>Riceweed</1> into <2>Sake</2> trains a party member’s <3>Cooking</3> stat, and as such brewing time is affected by the Cooking multiplier.": "Когда персонаж превращает <1>рисовую траву</1> в <2>сакэ</2>, у него растёт навык <3>«Готовка»</3>, и от него же зависит скорость."
+}

@@ -1,0 +1,7 @@
+{
+ "<1>Armour Storage</1> are containers that can be built inside player buildings (<2>constructed</2> or bought). They cannot be placed anywhere else, unlike some other forms of storage that can be constructed both inside and outside. They are used to store both <3>Armour</3> and <4>Clothing</4>": "<1>Хранение: доспехи</1> — ящики, которые ставят в своих зданиях (<2>построенных</2> или купленных). В отличие от некоторых других хранилищ, на улице их поставить нельзя. В них хранят и <3>броню</3>, и <4>одежду</4>",
+ "When placing Armour Storage, consider that characters can get stuck in parallel rows of armour chests if they are placed as close as the BUILD mode allows. Experiment with placing these rows of chests so that they are apart by at least a length of a single individual chest, removing the possibility to get stuck.": "Если поставить ряды таких ящиков так близко, как позволяет режим строительства, персонажи могут застрять между ними. Чтобы этого не было, оставляйте между рядами хотя бы длину одного ящика.",
+ "Placing stolen items in the Armour Storage container will clear them of their “stolen” tag.": "Если положить сюда краденые вещи, они перестанут считаться крадеными.",
+ "Storage - <1>Armour</1>, <2>Clothing</2>": "Хранит: <1>броню</1>, <2>одежду</2>",
+ "Storage Space - 22x18": "Место внутри — 22x18"
+}

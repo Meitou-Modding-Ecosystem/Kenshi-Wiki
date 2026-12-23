@@ -1,0 +1,5 @@
+{
+ "<1>Storage: Cactus</1> is a single-item <2>Storage</2> container which holds <3>Cactus</3>. It can be constructed after researching <4>Cactus Farming</4>": "<1>Хранение: кактус</1> — <2>хранилище</2> только для <3>кактусов</3>. Его можно построить после исследования <4>«Выращивание кактусов»</4>",
+ "Characters will pick up the <1>Cactus</1> from the Storage for <2>Chewsticks</2> and <3>Rum</3> crafting automatically.": "Персонажи сами берут отсюда <1>кактус</1>, чтобы делать <2>жевательные палочки</2> и <3>ром</3>.",
+ "<1>NOTE:</1> The characters will auto-haul into the storage when they assigned to care for a farm. Make sure when you set multiple tasks for a character, hauling into the storage is the last thing on they list, or at least hauling into a storage is after they put the material into machines. Otherwise they will go back-and-forth between the two building.": "<1>ПРИМЕЧАНИЕ:</1> если персонажу поручена ферма, он сам носит урожай в хранилище. Когда даёте персонажу несколько задач, ставьте перенос в хранилище последним в списке или хотя бы после загрузки сырья в машины. Иначе он будет ходить туда-сюда между двумя постройками."
+}

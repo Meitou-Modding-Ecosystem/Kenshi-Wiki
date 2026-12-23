@@ -1,0 +1,7 @@
+{
+ "Refinery Upgrades": "Улучшения обработки",
+ "<1>Iron refineries</1> are necessary for the processing of <2>Raw Iron</2> into <3>Iron Plates</3>. A non-upgradable, unpowered <4>manual version</4> can be constructed after researching <5>Iron Plates.</5> All of the <6>Iron Refinery</6> buildings require electricity and can be constructed after research in Iron Plates II, Iron Plates III, etc.": "<1>Обработка железа</1> превращает <2>железную руду</2> в <3>железные листы</3>. <4>Ручную версию</4>, без улучшений и без энергии, можно построить после исследования <5>«Железные листы»</5>. Всем остальным постройкам <6>обработки железа</6> нужно электричество, а открывают их следующие исследования: «Iron Plates II», «Iron Plates III» и так далее.",
+ "<1>Iron Refinery III,</1> <2>Iron Refinery IV</2> buildings are not fully automated as you will still require at least one worker to keep load them with ore.": "<1>Обработка железа III</1> и <2>обработка железа IV</2> автоматизированы не полностью: хотя бы один рабочий должен загружать руду.",
+ "Tech Needed": "Нужная технология",
+ "Refinery Upgrades table": "Таблица улучшений обработки"
+}

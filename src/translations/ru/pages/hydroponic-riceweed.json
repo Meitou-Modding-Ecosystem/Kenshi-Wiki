@@ -1,0 +1,5 @@
+{
+ "<1>Hydroponic Vegetables</1> is a <2>Hydroponics</2> bay which grows <3>Riceweed</3>. It can be constructed after researching <4>Hydroponic Riceweed</4>. This building uses and levels characters’ <5>Farming</5> stat. It requires inputs of <6>Power</6> (10 used) and <7>Water</7> to grow.": "<1>Парник для риса</1> — грядка <2>гидропоники</2>, на которой растёт <3>рисовая трава</3>. Его можно построить после исследования <4>«Парник для риса»</4>. Здесь нужен и растёт навык <5>«Фермерство»</5>. Для роста требуются <6>энергия</6> (10) и <7>вода</7>.",
+ "Despite being an “interior” building, Hydroponics can be placed on the roofs of buildings.": "Хотя гидропоника считается внутренней постройкой, её можно ставить на крышах зданий.",
+ "Each growth cycle it produces 18 plants, but each plant harvests for 3 <1>Riceweed</1>, for a total of 54 <2>Riceweed</2> (assuming 100% harvest chance)as of v1.0.68": "За цикл вырастает 18 растений, и каждое даёт по 3 <1>рисовые травы</1>, всего 54 <2>рисовые травы</2> (при шансе сбора 100%) по данным версии 1.0.68"
+}

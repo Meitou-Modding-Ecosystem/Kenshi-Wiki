@@ -1,0 +1,6 @@
+{
+ "<1>Weapon Stands</1> are containers that can be built in player <2>constructed</2> buildings. They are used to store <3>weapons</3>, and can only hold those types of items.": "<1>Оружейные стенды</1> — хранилища, которые ставят в <2>построенных</2> игроком зданиях. В них хранят <3>оружие</3>, и ничего другого туда не положить.",
+ "The Weapon Stand and <1>Weapon Cabinet</1> both have the same storage capacity and the same material cost.": "Вместимость и стоимость у оружейного стенда и <1>оружейного шкафа</1> одинаковы.",
+ "Storage - <1>Weapons</1>": "Хранит — <1>оружие</1>",
+ "Storage Space - 18x18": "Место внутри — 18x18"
+}
