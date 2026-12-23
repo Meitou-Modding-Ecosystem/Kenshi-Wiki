@@ -1,0 +1,11 @@
+{
+ "Bread Basket": "パン用のバスケット",
+ "<1>Article:</1> Bread Basket": "<1>記事：</1>パン用のバスケット",
+ "Article: Bread Basket": "記事：パン用のバスケット",
+ "The <1>Bread Basket</1> is a <2>Storage</2> container for storing up to 50 <3>Bread</3> items. The ability to build this building is unlocked after researching <4>Baking</4>. It can be used to automate the <5>Hunger</5> management of the units inside a <6>player-owned outpost</6> or <7>building in town</7>": "<1>パン用のバスケット</1>は、<3>パン</3>を 50 個まで保管できる<2>収納容器</2>である。<4>パン焼き技術</4>を研究すると建てられるようになる。<6>プレイヤーのアウトポスト</6>や<7>町の建物</7>の中にいるユニットの<5>空腹</5>の管理を自動化するのに使える",
+ "This container has a storage space of <1>6x6</1> that exclusively stores bread.": "この容器の収納の広さは <1>6x6</1> で、パンだけを保管できる。",
+ "This structure is one of several storage containers that player characters can be assigned to <1>auto-haul</1> resources into.": "この建造物は、プレイヤーキャラクターに資源の<1>自動運搬</1>を割り当てられる収納容器の 1 つである。",
+ "Similar to the <1>Food Store</1>, hungry player characters will automatically move to this storage and take the bread for consumption.": "<1>食料保管庫</1>と同じように、空腹のプレイヤーキャラクターは自動でこの収納のところへ行き、パンを取って食べる。",
+ "Humorously enough, characters will sometimes still prioritize eating out of the basket over their current task - even if their hunger stat is more than fully satisfied. This can cause minor problems for players utilizing automation in their outposts and living spaces, especially if their squad is munching on food faster than they can stockpile it.": "おかしなことに、空腹が十分すぎるほど満たされていても、キャラクターが今の仕事よりバスケットのパンを食べることを優先する場合がある。アウトポストや住まいで自動化を使っているプレイヤーにとっては、特に部隊が蓄えるより速く食料を食べているとき、ちょっとした問題になりうる。",
+ "Bread Basket building properties": "パン用のバスケットの建物の特性"
+}

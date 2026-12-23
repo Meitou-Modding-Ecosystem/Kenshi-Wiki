@@ -1,0 +1,12 @@
+{
+ "Skill Levels": "技能のレベル",
+ "​The <1>Skeleton Limb Bench</1> is a crafting <2>Building</2>. This crafting station allows players to craft <3>Robot Limbs</3> to replace any lost appendages. It is unlocked with the <4>Hiver Skeleton Legs</4> research.": "​<1>スケルトンの四肢組立台</1>は製作用の<2>建物</2>である。この作業台では、失った手足の代わりになる<3>義肢</3>を作れる。<4>ハイブ用スケルトン脚</4>の研究で解禁される。",
+ "Produces - <1>Robot Limbs</1>": "生産物 - <1>義肢</1>",
+ "Requires - Electrical Components, Iron Plate, Steel Bar, Robotic Component": "必要なもの - 電子部品、鉄板、鋼鉄地金、ロボットの部品",
+ "The quality outcome for any crafted limbs is based on crafter’s <1>robotics</1> level.": "作った義肢の品質は、製作者の<1>ロボット工学</1>のレベルで決まる。",
+ "Just like <1>armour and</1> <2>weapon smithing</2>, it is possible to crit a higher grade level. Although the chance does not display in the queue window.": "<1>防具や</1><2>武器の鍛冶</2>と同じように、1 つ上の品質が出ることもある。ただし、その確率は製作待ちの画面には表示されない。",
+ "Level Range": "レベルの範囲",
+ "Skeleton Limb Grades by Level": "レベルごとのスケルトンの四肢の品質",
+ "The Skeleton Limb Bench was introduced in version 0.98.4X.": "スケルトンの四肢組立台は、バージョン 0.98.4X で導入された。",
+ "Skeleton Limb Grades by Level table": "レベルごとのスケルトンの四肢の品質の表"
+}

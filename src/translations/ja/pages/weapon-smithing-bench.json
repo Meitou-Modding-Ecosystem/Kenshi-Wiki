@@ -1,0 +1,12 @@
+{
+ "Fabric": "布地",
+ "In game this structure is named “Weapon Smith” but for the purposes of this wiki we will refer it to as the “Weapon Smithing Bench” to avoid confusion with the <1>Weapon Smith</1> skill.": "ゲーム内ではこの建造物は「武器鍛冶」という名前だが、<1>武器鍛冶</1>の技能との混同を避けるため、このウィキでは「武器製作用の作業台」と呼ぶ。",
+ "Each level of this building allows crafting of higher quality weapons at the expense of more valuable raw materials. As input the first level uses <1>iron plates</1>, the second level uses iron plates and <2>fabric</2>, and the third level uses <3>steel bars</3> and fabric. Each level takes progressively more raw materials to build and requires more <4>research</4> for its construction.": "この建物は、レベルが上がるごとに、より高価な原料と引き換えに、より品質の高い武器を作れるようになる。材料として、第 1 段階では<1>鉄板</1>、第 2 段階では鉄板と<2>布地</2>、第 3 段階では<3>鋼鉄地金</3>と布地を使う。段階が上がるごとに、建てるのに必要な原料が増え、より多くの<4>研究</4>も必要になる。",
+ "Materials Used": "使う材料",
+ "Min Quality": "最低の品質",
+ "Max Quality": "最高の品質",
+ "Tech Level Required": "必要な技術レベル",
+ "Weapon Smith I": "武器鍛冶 I",
+ "Edge Type 3*": "エッジタイプ3*",
+ "*As listed by <1>FCS</1>. In practice and sans mods, the maximum quality able to be crafted by the player is Edge Type 2 with a critical success and Edge Type 1 without it.": "*<1>FCS</1> の記載による。実際には、MOD なしでプレイヤーが作れる最高の品質は、大成功した場合でエッジタイプ2、しなかった場合でエッジタイプ1である。"
+}

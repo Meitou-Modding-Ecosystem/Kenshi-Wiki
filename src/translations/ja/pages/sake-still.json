@@ -1,0 +1,4 @@
+{
+ "A <1>Sake Still</1> creates <2>Sake</2> from <3>Riceweed</3>. It can be constructed after researching <4>Sake Distillation</4> and requires a worker to operate.": "<1>酒醸造器</1>は、<3>稲</3>から<2>酒</2>を作る。<4>醸造技術(酒)</4>を研究すると建てられ、動かすには働き手が必要である。",
+ "Processing <1>Riceweed</1> into <2>Sake</2> trains a party member’s <3>Cooking</3> stat, and as such brewing time is affected by the Cooking multiplier.": "<1>稲</1>から<2>酒</2>を造ると、仲間の<3>料理</3>のステータスが鍛えられる。そのため、醸造の時間には料理の倍率が効く。"
+}

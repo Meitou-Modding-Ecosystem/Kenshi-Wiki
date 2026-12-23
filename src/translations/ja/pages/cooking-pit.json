@@ -1,0 +1,4 @@
+{
+ "<1>Cooking Pit</1> usually found in <2>Cannibals</2> camps, also with some of the Prisoner Pole beside it. The function of Cooking Pit is to cook the prisoner or the victim of cannibals, but it also functions as <3>Corpse Furnace</3>": "<1>釜戸</1>は、ふつう<2>カニバル</2>のキャンプにあり、そばに囚人拘束柱が置かれていることもある。釜戸の役目は、カニバルの囚人や犠牲者を調理することだが、<3>火葬炉</3>としても使える",
+ "When disposing a corpse using the Cooking Pit, there will be a floating “Cooking” line as opposed to showing “Incinerating” when using a typical Corpse Furnace.": "釜戸で死体を処理するとき、普通の火葬炉を使ったときの「焼却中」の代わりに、「調理中」という文字が浮かんで表示される。"
+}

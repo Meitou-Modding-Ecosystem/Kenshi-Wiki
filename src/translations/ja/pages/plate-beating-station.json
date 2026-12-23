@@ -1,0 +1,5 @@
+{
+ "The <1>Plate Beating Station</1> is a crafting building type introduced in patch 0.50. This crafting station allows players to craft <2>Armour Plating</2> from <3>Raw Iron</3>. Armour Plating is later used to construct plate based armour at the <4>Heavy Armour Smithy</4>. The station requires no power to run, but does require manual labour of a worker. Using it improves the <5>Armour Smithing</5> skill.": "<1>装甲板の加工台</1>は、パッチ 0.50 で導入された製作用の建物である。この作業台では、<3>鉄鉱石</3>から<2>装甲板</2>を作れる。装甲板は、後に<4>鍛冶場(重装甲)</4>で装甲板を基にした防具を作るのに使う。動かすのに電力は要らないが、働き手の手作業が必要である。使うと<5>防具鍛冶</5>の技能が鍛えられる。",
+ "Some <1>worker drones</1> can be seen working at these stations in <2>Western Hive</2> <3>Villages</3>": "<2>ウェスタンハイブ</2>の<3>村</3>では、この加工台で働く<1>ワーカードローン</1>の姿が見られる",
+ "Using a Plate beating station in a shop produces armor plates that are ‘owned’ by the shop. The output will have to be stolen.": "店にある装甲板の加工台を使うと、店が「所有する」装甲板ができる。作ったものは盗まなければならない。"
+}

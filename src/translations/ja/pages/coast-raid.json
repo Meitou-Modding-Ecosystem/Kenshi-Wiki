@@ -1,0 +1,7 @@
+{
+ "GLURRRGH!": "グルルルルッ！",
+ "<1>Coast Raid</1> is an <2>Event</2> that is supposed to trigger if the <3>Player</3> has a base within 5,000 meters of a <4>Fishmen</4> owned location. It has a 15% chance to trigger each day if within 3,500 meters, this chance scales down with distance until it reaches 0% at 5,000 meters. The event cannot trigger if the <5>King Gurgler</5> is killed or captured.": "<1>海岸からの襲撃</1>は、<3>プレイヤー</3>の拠点が<4>フィッシュマン</4>の所有する場所から 5,000 m 以内にあると発生するはずの<2>イベント</2>である。3,500 m 以内なら毎日 15% の確率で発生し、この確率は距離とともに下がって 5,000 m で 0% になる。<5>ガーグラーの王</5>が殺されるか捕らえられていると発生しない。",
+ "Once the conditions are fulfilled, the <1>Fishmen</1> will send an assault to the player’s base. This assault will consist of 2-4 squads, each consisting of 20-40 <2>Gurglers</2> and 0-3 <3>Alpha Gurglers</3>": "条件が満たされると、<1>フィッシュマン</1>がプレイヤーの拠点に襲撃隊を送る。この襲撃隊は 2～4 つの部隊からなり、各部隊の構成は 20～40 体の<2>ガーグラー</2>と 0～3 体の<3>アルファ・ガーグラー</3>",
+ "Once it arrives, the War Leader will shout a few times before the assault begins, breaking down gates and attacking characters.": "到着すると、War Leader が何度か叫んでから襲撃が始まり、門を壊してキャラクターを攻撃する。",
+ "<1>Note:</1> As of 1.0.64, this event is currently broken and cannot trigger without a mod fixing it, due to the faction having a “not real” faction flag.": "<1>注：</1>1.0.64 の時点で、このイベントは現在壊れており、勢力に「not real」（実在しない）の勢力フラグが付いているため、修正する MOD がなければ発生しない。"
+}

@@ -1,0 +1,10 @@
+{
+ "Functionality": "働き",
+ "<1>Wind Generator</1> is an energy production building that generates <2>Power</2> based on the current wind speed, which can be seen in the <3>Prospecting</3> information screen or by clicking on the wind generator. Wind power is tied to weather and is not a consistent resource.": "<1>風力発電機</1>は、そのときの風速に応じて<2>電力</2>を生むエネルギー生産の建物である。風速は、<3>調査中</3>の情報画面を見るか、風力発電機をクリックするとわかる。風力は天候に左右され、安定した資源ではない。",
+ "A <1>Wind Generator II</1> can produce +1 power for every 1% of wind in the area, meaning it can generate up to a maximum of 100 power.": "<1>風力発電機II</1>は、地域の風 1% ごとに +1 の電力を生める。つまり、最大で 100 の電力を生める。",
+ "If upgrading a Wind Generator instead of building a Wind Generator II from scratch, the building cost is only 8 <1>Electrical Components</1> and the <2>Iron Plates</2> are waived.": "風力発電機IIを最初から建てるのではなく、風力発電機をアップグレードする場合、建築の費用は<1>電子部品</1> 8 個だけで、<2>鉄板</2>は要らない。",
+ "EnergyOutput": "出力",
+ "Minimum Speed needed (mph)": "必要な最低の風速（mph）",
+ "Maximum Speed (mph)": "最高の風速（mph）",
+ "Functionality table": "働きの表"
+}

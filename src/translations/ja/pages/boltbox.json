@@ -1,0 +1,4 @@
+{
+ "<1>Boltbox</1> is a <2>Storage</2> container that can be built inside player constructed buildings. They are used to store any type of <3>crossbow bolts</3> and can only store those items.": "<1>ボルトの箱</1>は、プレイヤーが建てた建物の中に作れる<2>収納容器</2>である。あらゆる種類の<3>クロスボウのボルト</3>を保管するのに使い、ほかのアイテムは入れられない。",
+ "This container has a storage space of 10x5.": "この容器の収納の広さは 10x5 である。"
+}

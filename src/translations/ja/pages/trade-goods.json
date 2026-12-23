@@ -1,0 +1,14 @@
+{
+ "Trade Goods": "交易品",
+ "Animal Products": "動物からとれるもの",
+ "Variable": "可変",
+ "Vices": "嗜好品",
+ "Cactus Rum": "サボテンラム",
+ "<1>Article:</1> Trade Goods": "<1>記事：</1>交易品",
+ "Article: Trade Goods": "記事：交易品",
+ "<1>Trade Goods</1> are items generally meant for trading, crafting or other uses depending on the item. They buy and sell for their full value unlike most other items, which tend to sell for a much lower value, and are often either ingredients or craftable themselves. <2>Stolen</2> trade goods, however, will sell for half the price, like most other items. The value at any given town is randomized from town to town to allow for players to make profit via trading between them, though the value is still restricted to +/- 30% from the base value. Some towns also have an additional modifier to specific goods to make them worth more or less there.": "<1>交易品</1>は、一般に取引、製作、またはアイテムごとのそのほかの用途のためのアイテムである。ずっと安い値でしか売れないほかのほとんどのアイテムと違い、額面どおりの価値で売買でき、多くは材料であるか、それ自体が製作できるものである。ただし、<2>盗んだ</2>交易品は、ほかのほとんどのアイテムと同じく半額でしか売れない。町ごとの価値は無作為に決まるため、プレイヤーは町の間の取引で利益を上げられるが、価値は基本の価値の +/- 30% の範囲に限られる。一部の町では、特定の品の価値を上げ下げする追加の倍率もある。",
+ "Nearly all items that are not <1>Weapons</1> or <2>Equipment</2> are Trade Goods.": "<1>武器</1>や<2>装備</2>でないアイテムは、ほとんどすべて交易品である。",
+ "Classification": "分類",
+ "Markup values": "値の上乗せ",
+ "Trade Goods table": "交易品の表"
+}

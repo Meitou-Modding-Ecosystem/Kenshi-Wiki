@@ -1,0 +1,8 @@
+{
+ "Obtaining": "入手方法",
+ "SHACKLES-BODY": "SHACKLES-BODY",
+ "<1>Hive Prisoner Shackles</1> are shackles specifically for <2>Hive</2> and <3>Skeleton</3> prisoners since they do not have a boots slot and cannot have regular <4>Prisoner Shackles</4> equipped, as well as <5>Human</5> or <6>Shek</6> characters who have prosthetic legs. Though any character can wear them, regardless of race or limb status. These shackles are instead equipped in the armour slot. They have a lock level of 20 and a strength level of 20.": "<1>ハイブの囚人の枷</1>は、靴のスロットがなく、普通の<4>囚人の枷</4>を装備できない<2>ハイブ</2>と<3>スケルトン</3>の囚人、そして義足を着けた<5>人間</5>や<6>シェク</6>のキャラクターのための専用の枷である。ただし、種族や手足の状態にかかわらず、どのキャラクターでも身に着けられる。この枷は代わりに防具のスロットに装備する。錠のレベルは20、強度のレベルは20である。",
+ "They may be used to train melee attack and defence but please note that a character will be considered “enslaved” by the game once they equip the shackles so one would have to deal with the whole escaped slave mechanics after training.": "近接攻撃と近接防御の訓練に使えるが、枷を装備するとゲームからは「奴隷にされた」キャラクターとみなされるため、訓練のあとで逃亡奴隷の仕組みに一通り対処しなければならないことに注意。",
+ "Have one of your hiver or skeleton teammates be a slave and have them pick their own shackles. Any other attempt at having someone else pick shackles either to a teammate or some other slave just has them disappear as soon as they are unlocked.": "仲間のハイブかスケルトンの1人を奴隷にして、自分の枷を外させること。ほかの誰かに、仲間やほかの奴隷の枷を外させようとしても、外れた途端に枷が消えてしまう。",
+ "The way they affect the stats is not shown directly in the item description, but could be seen in chosen character information (lower left field).": "ステータスへの影響は、アイテムの説明には直接示されないが、選んだキャラクターの情報（左下の欄）で確認できる。"
+}

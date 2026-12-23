@@ -1,0 +1,9 @@
+{
+ "Weapon Cabinet": "武器用キャビネット",
+ "<1>Article:</1> Weapon Cabinet": "<1>記事：</1>武器用キャビネット",
+ "Article: Weapon Cabinet": "記事：武器用キャビネット",
+ "<1>Weapon Cabinet</1> is a <2>Storage</2> building which contains <3>Weapons</3>. It can be constructed after researching <4>Gear Storage (Tech)</4>": "<1>武器用キャビネット</1>は、<3>武器</3>を入れる<2>収納容器</2>の建物である。<4>装備品保管庫（技術）</4>を研究すると建てられる",
+ "This chest has a storage space of <1>18x18</1> squares.": "このチェストの収納の広さは <1>18x18</1> マスである。",
+ "Mechanically, this building is identical to <1>Weapon Stand</1>, the only difference being cosmetics.": "働きの面では、この建物は<1>武器スタンド</1>とまったく同じで、違いは見た目だけである。",
+ "Weapon Cabinet building properties": "武器用キャビネットの建物の特性"
+}

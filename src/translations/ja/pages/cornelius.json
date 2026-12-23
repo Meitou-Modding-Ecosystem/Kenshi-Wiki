@@ -1,0 +1,10 @@
+{
+ "Warning!": "警告！",
+ "Aye, seems to have taken a liking to ya. He's a clever fella, deserves to go out into the world, spread his wings, not stay couped up in an old town like this. Wanna buy him? I'll sell him to ya for a special price.": "ああ、あんたのことが気に入ったみたいだな。こいつは賢いやつでね、こんな古い町に閉じ込めておくより、広い世界に出て羽を伸ばすのがふさわしい。買ってくれないか？特別な値段で譲るよ。",
+ "<1>Cornelius</1> is a <2>Goat</2> <3>Unique Recruit</3>. He can be found in <4>Settled Nomad Village</4> in <5>Dreg</5>. Nomad Animal Trader sells Cornelius for 15,000, but if you talk to his owner, <6>Goat Man</6>, in a nearby Hideout building he will offer you a half off discount!": "<1>コーネリアス</1>は、<3>ユニークな仲間</3>の<2>ヤギ</2>である。<5>ドレッグ</5>の<4>定住した遊牧民の村</4>で見つかる。コーネリアスは遊牧民の家畜トレーダーが 15,000 で売っているが、近くの隠れ家の建物にいる飼い主の<6>ヤギ男</6>に話し掛けると、半額にしてもらえる！",
+ "Cornelius has base stats slightly higher than the average goat, but he takes almost twice as long to mature to Elder. Otherwise, he is just a goat.": "コーネリアスの基本ステータスは平均的なヤギより少し高いが、長老に育つまでに 2 倍近くの時間が掛かる。それ以外は、ただのヤギである。",
+ "As with all animals, he technically has levels in skills he cannot use. These have no effect on him, nor can he ever raise them.": "すべての動物と同じく、使えない技能にも一応レベルがある。しかしコーネリアスには何の効果もなく、上げることもできない。",
+ "DO NOT leave the door open that he is in especially if you don’t intend on buying him immediately. There are many roaming squads of <1>Scrawny Cannibals</1>, <2>Starving Bandits</2>, and <3>Escaped Servants</3> that he will attack. Despite being “unique” he cannot tank mobs by himself and once he leaves his hut he does not return to his owner’s side and can easily die from bleeding.": "すぐに買うつもりがないなら特に、コーネリアスがいる建物の扉を開けたままにしてはいけない。<1>痩せたカニバル</1>、<2>飢えた野盗</2>、<3>逃亡した召使</3>など、彼が襲い掛かる徘徊する部隊が多いからである。「ユニーク」とはいえ、ひとりで敵の群れを引き受けることはできず、いったん小屋を出ると飼い主のもとへは戻らないため、出血で簡単に死んでしまうことがある。",
+ "Cornelius has 1 Animal Skin and 7 Raw Meat as death items, compared to a normal Goat having 2 Animal Skins and 7 Raw Meat.": "コーネリアスが死亡時に落とすアイテムは獣の皮 1 枚と生肉 7 個で、普通のヤギは獣の皮 2 枚と生肉 7 個である。",
+ "Cornelius takes longer to reach Elder when compared to another Goat of the same age.": "コーネリアスは、同じ年齢の別のヤギと比べて、長老になるまでに長い時間が掛かる。"
+}

@@ -1,0 +1,17 @@
+{
+ "Farm Info & Building Requirements": "農地の情報と建てる要件",
+ "Vegetable Farm L": "野菜農地L",
+ "A <1>Vegetable Farm</1> produces <2>Greenfruit</2><3/> It can be farmed most efficiently in areas with the Green <4>Environment</4>. Greenfruit can also be grown inside an Arid or Swamp environment, as long as there is more than 0% of Green environment there as well. This building requires no research in order to construct it.": "<1>野菜農地</1>は<2>グリーンフルーツ</2>を生産する<3/>グリーンの<4>環境</4>がある地域で最も効率よく育てられる。グリーンの環境が 0% より多くある限り、乾燥帯やスワンプの環境でもグリーンフルーツを育てられる。この建物を建てるのに研究は要らない。",
+ "There are three different sizes of Vegetable Farm, Vegetable Farm S, Vegetable Farm M, and Vegetable Farm L. Each level of Vegetable Farm can be upgraded to the next without having to remove and replant the field. You will, however, lose all growth progress on the current crop.": "野菜農地には、野菜農地S、野菜農地M、野菜農地Lの 3 つの大きさがある。どの段階の野菜農地も、畑を取り除いて植え直すことなく次の段階にアップグレードできる。ただし、今の作物の生育の進み具合はすべて失われる。",
+ "There are currently no building options for a Vegetable Farm XL.": "現在、野菜農地XLを建てることはできない。",
+ "Costs 10 greenfruit to build": "建てるのにグリーンフルーツが 10 必要",
+ "Takes 23.33 in-game hours to fully grow at 100% fertility": "肥沃度 100% なら、完全に育つまでゲーム内時間で 23.33 時間掛かる",
+ "Must be harvested within 18 in-game hours of reaching 100% growth": "100% まで育ってから、ゲーム内時間で 18 時間以内に収穫しなければならない",
+ "Uses 10 buckets of <1>Water</1> per day, assuming no rain and default usage multiplier.": "雨が降らず、使用量の倍率が既定のままなら、1 日に<1>水</1>をバケツ 10 杯使う。",
+ "Upgrade cost from Vegetable Farm S is 15 greenfruit": "野菜農地Sからのアップグレードの費用はグリーンフルーツ 15",
+ "Costs 25 greenfruit to build.": "建てるのにグリーンフルーツが 25 必要。",
+ "Takes 23.33 in game hours to fully grow at 100% fertility": "肥沃度 100% なら、完全に育つまでゲーム内時間で 23.33 時間掛かる",
+ "Upgrade cost from Vegetable Farm M is 15 greenfruit": "野菜農地Mからのアップグレードの費用はグリーンフルーツ 15",
+ "Costs 40 greenfruit to build": "建てるのにグリーンフルーツが 40 必要",
+ "Subsections of Farm Info & Building Requirements": "「農地の情報と建てる要件」の小見出し"
+}

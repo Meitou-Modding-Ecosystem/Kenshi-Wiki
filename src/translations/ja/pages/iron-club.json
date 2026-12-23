@@ -1,0 +1,12 @@
+{
+ "Ability to Research": "研究の能力",
+ "Basic Weapon Grades (Tech)": "武器グレード(基本)（技術）",
+ "[Model # Mk I]": "[Model # Mk I]",
+ "[Model # Mk II]": "[Model # Mk II]",
+ "<1>Iron Clubs</1> are <2>Blunt class weapons</2> introduced in update 0.42. With a focus on <3>Blunt Damage</3>, they make decent tools for capturing bandits and other criminals for their bounties. Packs of <4>Escaped Servants</4>, <5>Slave Hunters</5>, <6>Holy Servants</6> and <7>Starving Bandits</7> are known to carry these, often of the rusted variety.": "<1>鉄棒</1>は、アップデート 0.42 で導入された<2>打撃武器の一覧</2>である。<3>打撃ダメージ</3>に重点を置いており、懸賞金目当てに盗賊などの犯罪者を捕まえるのに悪くない道具である。<4>逃亡した召使</4>、<5>奴隷狩り</5>、<6>ホーリーネーションの召使</6>、<7>飢えた野盗</7>の群れが持っていることが知られており、多くは錆びたものである。",
+ "The ability to make these weapons is unlocked by researching <1>Basic Weapon Smithing</1>": "この武器を作る能力は、<1>基本的な武器の製作</1>を研究すると解放される",
+ "When originally implemented <1>Iron Clubs</1> were classified as <2>Sabres</2>. This was fixed in version 0.90.0 when the <3>Blunt</3> class was implemented.": "最初に導入されたとき、<1>鉄棒</1>は<2>サーベル</2>に分類されていた。これはバージョン 0.90.0 で<3>打撃</3>の種類が導入されたときに修正された。",
+ "Even though there is a <1>Meitou</1> texture, it does not spawn in game, making it impossible to get your hands on without mods.": "<1>Meitou</1>のテクスチャはあるが、ゲーム内には出現しないため、MODなしで手に入れることはできない。",
+ "Iron Club [Model # Mk I]": "鉄棒 [Model # Mk I]",
+ "Iron Club [Model # Mk II]": "鉄棒 [Model # Mk II]"
+}

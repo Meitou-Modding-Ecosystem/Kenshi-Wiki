@@ -1,0 +1,15 @@
+{
+ "Snailhouse": "スネイルハウス",
+ "Door condition - 16": "扉の耐久度 - 16",
+ "<1>Article:</1> Snailhouse": "<1>記事：</1>スネイルハウス",
+ "Article: Snailhouse": "記事：スネイルハウス",
+ "Unique characteristics": "独自の特徴",
+ "Snailhouse Building Info": "スネイルハウスの建物の情報",
+ "<1>Snailhouse</1> is a building in Kenshi which can be constructed or <2>purchased</2> by the player. It can be constructed after researching <3>Large Building Shells</3>. It is a considerably large structure, costing the same resources to build as the <4>Stationhouse</4>": "<1>スネイルハウス</1>は、プレイヤーが建てたり<2>買ったり</2>できる Kenshi の建物である。<3>大型の建物の骨組み</3>を研究すると建てられる。かなり大きな建物で、建てるのに必要な資源は<4>ステーションハウス</4>と同じである",
+ "<1>Black Dog HQ</1> is a Snailhouse.": "<1>ブラックドッグ本部</1>はスネイルハウスである。",
+ "The Snailhouse’s curvy shape makes it less arrangeable than the Stationhouse, while also being smaller in general. However, it offers a mostly roofed second floor, which has both advantages and drawbacks:": "スネイルハウスは曲線的な形のため、ステーションハウスよりも物を配置しにくく、全体的に小さい。しかし、2 階の大部分に屋根があり、これには利点と欠点の両方がある。",
+ "It offers a lot of interior floor space protected from the environment while having a relatively small footprint (e.g. compared to Stationhouse), making it a potentially good choice for compact bases.": "占める土地が（たとえばステーションハウスと比べて）比較的小さい割に、天候から守られた屋内の床が広いため、小さくまとまった拠点には良い選択肢になりうる。",
+ "Conversely, it is a bad choice for town living due to the severely limited area for placing <1>Small Wind Generators</1> and <2>Rain Collectors</2>": "逆に、<1>小型風力発電機</1>や<2>雨水採取装置</2>を置ける場所が極めて限られるため、町で暮らすには悪い選択肢である",
+ "The small exposed portion on the second floor can have turrets. However they can only cover the area near the entrance, which makes this building a much worse option if the player wants to utilize buildings as a second layer of defense (first one being <1>Defensive Walls</1>": "2 階の外に出た小さな部分には砲台を置ける。しかし、入り口の近くしか守れないため、建物を第 2 の防衛線として使いたいプレイヤーにとっては、ずっと劣る選択肢になる（第 1 の防衛線は<1>防護壁</1>",
+ "Snailhouse building properties": "スネイルハウスの建物の特性"
+}

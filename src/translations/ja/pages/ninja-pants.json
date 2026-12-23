@@ -1,0 +1,8 @@
+{
+ "<1>Ninja Pants</1> are black <2>Gi Pants</2>. They are a <3>Clothing</3> item and offer no armour protection. They can be worn as part of a set together with the <4>Ninja Gi</4> and a <5>Ninja Mask</5>. A white version of this item is called the <6>Gi Pants</6> and grants Martial Arts instead of stealth.": "<1>ニンジャのズボン</1>は黒い<2>道着パンツ</2>である。<3>衣類</3>のアイテムで、防具としての防御力はない。<4>ニンジャの胴着</4>と<5>ニンジャマスク</5>と合わせて一式で身に着けられる。このアイテムの白いものは<6>道着パンツ</6>と呼ばれ、隠密ではなく武術が上がる。",
+ "They are worn by members of the <1>Shinobi Thieves</1> as well as the unique recruit <2>Bo</2>": "<1>シノビ盗賊</1>の構成員と、固有の志願者<2>ボー</2>が身に着けている",
+ "These are the only pants that give a <1>Stealth</1> bonus.": "<1>隠密</1>のボーナスが付く唯一のズボンである。",
+ "After researching the appropriate blueprint, it can be crafted at the <1>Clothing Bench</1>": "該当する青写真を研究すると、<1>衣類製作用の作業台</1>で製作できる",
+ "The blueprint can be found in Clothing shops. (<1>Heng</1>, Heft, Mongrel, Stack, Blister Hill to name a few locations)": "青写真は衣料品店で見つかる（<1>ヘング</1>、ヘフト、モングレル、スタック、ブリスターヒルなど）。",
+ "When naked, characters have 1.2x Stealth, 1.1x Dexterity and 1.1x Dodge. Due to this if you do not have two items which increase your stealth you will be better off just stripping.": "裸のとき、キャラクターは隠密が1.2倍、器用さが1.1倍、回避が1.1倍になる。そのため、隠密を上げるアイテムを2つ持っていないなら、脱いでしまう方がよい。"
+}

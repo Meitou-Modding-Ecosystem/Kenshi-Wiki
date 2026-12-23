@@ -1,0 +1,7 @@
+{
+ "This footwear has inventory dimensions of <1>2x4</1>": "この履物の持ち物での大きさは <1>2x4</1> である",
+ "<1>Wooden Sandals</1> are armour that is equipped in the Boots slot. They can be bought from a Boot Trader or looted off of Bandits.": "<1>下駄</1>は、靴のスロットに装備する防具である。ブーツ・トレーダーから買うか、盗賊から奪うことができる。",
+ "They provide no protection, but increase the wearer’s effective <1>Athletics</1> skill, allowing them to run faster. Asides from that, they also provide a slight bonus to Combat speed effect.": "防御力はないが、身に着けた者の実効の<1>運動能力</1>の技能を上げ、より速く走れるようにする。そのほか、戦闘速度にもわずかなボーナスを与える。",
+ "Wooden Sandals are simple footwear made from wood. They are similar in appearance to the Japanese Geta. A leather band keeps the sandals held in place on the feet.": "下駄は、木で作られた簡素な履物である。見た目は日本の下駄に似ている。革の帯で足に固定する。",
+ "If the player looks closely at the feet of their character, they can notice that their feet are “floating” slightly above the ground (unless the character is a <1>Hiver</1>), it is likely made so that it fits wooden sandals so if the characters put them on it will not appear as if it’s buried into the ground.": "キャラクターの足元をよく見ると、（<1>ハイブ</1>でない限り）足が地面からわずかに「浮いている」ことに気付く。これはおそらく下駄に合わせたもので、下駄を履いたときに地面に埋まって見えないようにするためだろう。"
+}

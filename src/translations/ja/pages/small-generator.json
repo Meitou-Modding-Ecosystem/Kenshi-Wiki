@@ -1,0 +1,9 @@
+{
+ "Small Generator": "小型発電機",
+ "<1>Article:</1> Small Generator": "<1>記事：</1>小型発電機",
+ "Article: Small Generator": "記事：小型発電機",
+ "<1>Small Generator</1> is a <2>building</2> which turns <3>Fuel</3> into <4>power</4>. It can be constructed after researching <5>Fuel Generator Theory</5> and upgraded through research into <6>Upgraded Small Generators</6>. This upgrade can be repeated for a total output of 70.": "<1>小型発電機</1>は、<3>燃料</3>を<4>電力</4>に変える<2>建物</2>である。<5>火力発電の理論</5>を研究すると建てられ、<6>小型発電機のアップグレード</6>を研究するとアップグレードできる。このアップグレードは繰り返すことができ、最大の出力は 70 になる。",
+ "Fuel can be made with a <1>Biofuel Distillery</1> (using Wheatstraw, Greenfruit, or Hemp) or found in some Construction Shops.": "燃料は、（麦、グリーンフルーツ、麻を使って）<1>バイオ燃料蒸留器</1>で作れるほか、一部の建設用品店で見つかる。",
+ "Power output: 40": "出力：40",
+ "Small Generator building properties": "小型発電機の建物の特性"
+}

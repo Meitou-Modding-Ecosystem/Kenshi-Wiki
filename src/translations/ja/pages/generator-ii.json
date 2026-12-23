@@ -1,0 +1,12 @@
+{
+ "Generator II": "発電機II",
+ "<1>Article:</1> Generator II": "<1>記事：</1>発電機II",
+ "Article: Generator II": "記事：発電機II",
+ "A Generator produces <1>power</1> by burning <2>Fuel</2>. Power output can be increased by 15 by researching <3>Amplified Generators</3>. This can be done twice for a full power output of 130.": "発電機は、<2>燃料</2>を燃やして<1>電力</1>を生む。<3>出電力が増幅された発電機</3>を研究すると、出力を 15 増やせる。これは 2 回でき、最大の出力は 130 になる。",
+ "With the existence of <1>Wind Generators</1>, some of which produce similar or greater power than Fuel-based Generators, one might question the need for them. The answer is simple: Some regions of Kenshi have very low wind speeds or are wind-dead. Because of this the only functional or reliable energy source would be Fuel-based Generators.": "燃料式の発電機と同じかそれ以上の電力を生むものもある<1>風力発電機</1>があるのに、なぜ必要なのかと思うかもしれない。答えは簡単で、Kenshi には風がとても弱い地域や、まったく吹かない地域があるからである。そのような場所で働く、頼れるエネルギー源は、燃料式の発電機だけになる。",
+ "Comparably, wind farms will eventually require gargantuan amounts of space to power well-developed mid/late game bases and will need numerous <1>Battery Banks</1> to ensure reliability during drops in wind-speed. On the other hand, all a vast array of Generators requires is a meager infrastructure of <2>Biofuel Distilleries</2>, which can be drawn from food-crops or Hemp which is more preferable due to the massive production-speed increase.": "また、風力発電は、発展した中盤や終盤の拠点に電力を送ろうとすると、いずれ途方もない広さの土地が必要になり、風が弱まったときにも安定させるために多くの<1>バッテリーバンク</1>が要る。一方、発電機をどれだけ並べても、必要なのはささやかな<2>バイオ燃料蒸留器</2>の設備だけである。原料には食用の作物か麻を使えるが、生産の速さがはるかに上がる麻のほうが望ましい。",
+ "If space is a concern yet more power required, 4 <1>Small Generators</1> can be used in the same space as the Generator II. Fully upgraded, the 4 Small Generators will massively outclass the Generator II, yet will yield HORRENDOUS Fuel-efficiency as a result.": "広さが気になるが、もっと電力が必要なら、発電機IIと同じ広さに <1>小型発電機</1>を 4 台置ける。完全にアップグレードした 4 台の小型発電機は、発電機IIをはるかに上回るが、その代わり燃費はひどく悪くなる。",
+ "Power Output: 100": "出力：100",
+ "Generator II will burn 1 fuel in 220 in game minutes at 100% load, or ~6.55 Fuel per day, regardless of anything else.": "発電機IIは、ほかの条件にかかわらず、負荷 100% でゲーム内の 220 分に燃料を 1、つまり 1 日に約 6.55 の燃料を燃やす。",
+ "Generator II building properties": "発電機IIの建物の特性"
+}

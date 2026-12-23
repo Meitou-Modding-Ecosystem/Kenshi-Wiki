@@ -1,0 +1,6 @@
+{
+ "Despite being an “interior” building, Hydroponics can be placed on the roofs of buildings.": "「内装」の建物だが、水耕栽培は建物の屋上にも置ける。",
+ "<1>Hydroponic Vegetables</1> is a <2>Hydroponics</2> bay which grows <3>Greenfruit</3>. It can be constructed after researching <4>Hydroponics Vegetables</4>. This building uses and levels characters’ <5>Farming</5> stat. It requires inputs of <6>Power</6> (10 used) and <7>Water</7> to grow.": "<1>水耕栽培(野菜)</1>は、<3>グリーンフルーツ</3>を育てる<2>水耕栽培</2>の設備である。<4>水耕栽培(野菜)</4>を研究すると建てられる。この建物は、キャラクターの<5>農業</5>のステータスを使い、同時に鍛える。育てるには<6>電力</6>（10 使用）と<7>水</7>を送る必要がある。",
+ "Plants Produced: 18 (2 plants per harvest at 100% harvest chance, for a total of 36 <1>Greenfruit</1> per cycle)": "育つ株の数：18（収穫の成功率 100% なら 1 回の収穫につき 2 つ、1 回の生育で合計 36 の<1>グリーンフルーツ</1>）",
+ "Maturation Time: ~17.5 Hours": "成熟までの時間：約 17.5 時間"
+}

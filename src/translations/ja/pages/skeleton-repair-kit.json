@@ -1,0 +1,12 @@
+{
+ "Skeleton Repair Kit": "スケルトン修理キット",
+ "Function 12": "Function 12",
+ "<1>Article:</1> Skeleton Repair Kit": "<1>記事：</1>スケルトン修理キット",
+ "Article: Skeleton Repair Kit": "記事：スケルトン修理キット",
+ "<1>Skeleton Repair Kits</1> are <2>medical</2> <3>items</3> used to heal cutting <4>damage</4> on <5>robotic</5> body parts. Players can learn how to craft this item by researching <6>Robotics</6>. After researching, these kits can be crafted on a <7>Robotics Bench</7>. These kits can be stored in <8>Storage: Robotics</8>": "<1>スケルトン修理キット</1>は、<5>機械</5>の部位の斬撃<4>ダメージ</4>を治すために使う<2>医療</2><3>アイテム</3>である。プレイヤーは、<6>ロボット工学</6>を研究すると、このアイテムの製作方法を覚えられる。研究の後、このキットは<7>ロボット工学作業台</7>で製作できる。このキットは<8>収納容器：ロボット部品</8>に保管できる",
+ "They can be found on some skeleton characters (such as <1>Tinfist</1>) and <2>Police Chiefs</2> (United Cities Police), as well as on <3>pretend skeletons</3>. They can also be found in many ancient ruins.": "（<1>ティンフィスト</1>などの）一部のスケルトンのキャラクター、<2>憲兵隊長</2>（都市連合の憲兵）、そして<3>スケルトンのふりをする者</3>が持っている。多くの古代の遺跡でも見つかる。",
+ "They can also be found at some shops. Typically, they are sold in Adventurer shops.": "一部の店でも見つかる。たいていは冒険者向けの店で売られている。",
+ "Its id in the save editor is 18020-gamedata.base.": "セーブエディターでの id は 18020-gamedata.base である。",
+ "Skeleton Repair Kit facts": "スケルトン修理キットの情報",
+ "Skeleton Repair Kit table": "スケルトン修理キットの表"
+}

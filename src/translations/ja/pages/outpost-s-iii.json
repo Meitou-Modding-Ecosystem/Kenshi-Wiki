@@ -1,0 +1,14 @@
+{
+ "Interior limitations": "屋内の制限",
+ "Outpost s-III Building Info": "アウトポストs-IIIの建物の情報",
+ "<1>Outpost s-III</1> are large building models that require appropriate <2>technologies</2> to be researched in order to be built. As the in-game description suggests, these building types construct well on awkward or uneven terrain.": "<1>アウトポストs-III</1>は大型の建物で、建てるにはしかるべき<2>技術</2>の研究が必要である。ゲーム内の説明が示すとおり、この種類の建物は、扱いにくい地形やでこぼこした地形にもうまく建てられる。",
+ "The outside ramp prevents characters from walking under them, therefore avoiding an issue present in exterior stairs of buildings like <1>Storm Houses</1> and <2>Stephouses</2> where characters get stuck underneath when the building protrudes from the ground too much.": "外の傾斜路があるため、キャラクターが下を歩くことができない。そのため、<1>ストームハウス</1>や<2>ステップハウス</2>のような建物の外階段で、建物が地面から高く突き出しているときにキャラクターが下に挟まるという問題が起こらない。",
+ "Outpost s-III can be purchased in the following cities and towns:": "アウトポストs-IIIは、次の街や町で買える。",
+ "Due to a low ceiling, not every <1>interior building</1> can fit inside. For example, a <2>Heavy Armour Smithy</2> is impossible to fit on the first floor due to its height.": "天井が低いため、すべての<1>屋内の建造物</1>が中に収まるわけではない。たとえば<2>鍛冶場(重装甲)</2>は、高さのために 1 階には置けない。",
+ "Ceiling lamps on the first floor will hang low to the floor, limiting their light cone.": "1 階の天井灯は床の近くまで下がるため、照らす範囲が狭くなる。",
+ "Interior buildings cannot be constructed on the exterior “ring” walkway of the Outpost s-III tower because that space is qualified as “outside”.": "アウトポストs-IIIの塔の外側を囲む「輪」の通路は「屋外」と見なされるため、そこに屋内の建造物を建てることはできない。",
+ "This building has no mount points for turrets_[clarify]<1>. However, they can be built as freely standing on the outer ring</1>[clarify]_.": "この建物には砲台を取り付ける場所がない_[要説明]<1>。ただし、外側の輪の上に独立して建てることはできる</1>[要説明]_。",
+ "The similarly shaped and sized <1>Outpost s-IV</1> gives the player more flexibility in furnishing.": "形も大きさもよく似た<1>アウトポストs-IV</1>のほうが、家具の配置の自由度が高い。",
+ "The <1>Outpost s-III</1> types can technically be placed on top of <2>Stationhouses</2>. This could have been an amazing opportunity to create spacious palace-like structures. It is however impossible to regulate the height of the new construction, leaving the outpost uselessly hanging above the Stationhouse structure. Using the FCS might help you to construct one building on top of another correctly.": "<1>アウトポストs-III</1>は、技術的には<2>ステーションハウス</2>の上に置くことができる。広々とした宮殿のような建物を作るすばらしい機会になったはずである。しかし、新しい建物の高さを調整できないため、アウトポストはステーションハウスの上に無駄に浮いてしまう。FCS を使えば、建物の上に別の建物を正しく建てられるかもしれない。",
+ "This type of building has visual variants which cannot be built by the player: <1>Outpost s-I</1> and <2>Outpost s-V</2>": "この種類の建物には、プレイヤーが建てられない見た目の違う種類がある：<1>アウトポストs-I</1>と<2>アウトポストs-V</2>"
+}

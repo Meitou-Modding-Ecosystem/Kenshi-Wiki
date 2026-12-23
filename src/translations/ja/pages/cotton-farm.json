@@ -1,0 +1,20 @@
+{
+ "Research Requirements": "必要な研究",
+ "Farming Plots": "農地の区画",
+ "A Cotton Farm produces <1>cotton</1>, which can be used to make <2>fabric</2>. It can be farmed most efficiently in areas with the Green <3>Environment</3>": "綿花農地は<1>綿花</1>を生産する。綿花は<2>布地</2>を作るのに使える。グリーンの<3>環境</3>がある地域で最も効率よく育てられる",
+ "Contrary to the description, cotton can also be grown inside an Arid or Swamp environment, as long as there is more than 0% of Green environment there as well.": "説明文とは違い、グリーンの環境が 0% より多くある限り、乾燥帯やスワンプの環境でも綿花を育てられる。",
+ "2 cotton and 2 books": "綿花 2 つと本 2 冊",
+ "Requires 10 crops to build": "建てるのに作物が 10 必要",
+ "Produces 30 crops": "作物を 30 生産する",
+ "Takes 30 in game hours to fully grow at 100% fertility": "肥沃度 100% なら、完全に育つまでゲーム内時間で 30 時間掛かる",
+ "Must be harvested within 20 in-game hours": "ゲーム内時間で 20 時間以内に収穫しなければならない",
+ "Uses 6 buckets of water per day, assuming no rain.": "雨が降らなければ、1 日に水をバケツ 6 杯使う。",
+ "Requires 25 crops to build": "建てるのに作物が 25 必要",
+ "Produces 56 crops": "作物を 56 生産する",
+ "Takes 30 in-game hours to fully grow at 100% fertility": "肥沃度 100% なら、完全に育つまでゲーム内時間で 30 時間掛かる",
+ "Requires 40 crops to build": "建てるのに作物が 40 必要",
+ "Produces 90 crops": "作物を 90 生産する",
+ "Cotton Farm XL": "綿花農地XL",
+ "Requires 60 crops to build": "建てるのに作物が 60 必要",
+ "Produces 121 crops": "作物を 121 生産する"
+}

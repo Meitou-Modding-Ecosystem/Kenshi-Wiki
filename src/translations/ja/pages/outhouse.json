@@ -1,0 +1,5 @@
+{
+ "Outhouse Building Info": "トイレの建物の情報",
+ "An Outhouse is a <1>building</1> type available from the “Buildings” category of the Build Menu. It requires 1 <2>Building Material</2> to construct and has to be placed outside as it is still a type of building (a slight hint may be found its name). It allows your character to sit in it (by assigning a “worker” to it), presumably acting like any other chair in the game - reducing the hunger rate of said character. It is researched with a <3>Random Furniture</3> blueprint.": "トイレは、建築メニューの「建物」の分類にある<1>建物</1>の一種である。建てるには<2>建築資材</2>が 1 つ必要で、これも建物の一種なので屋外に置かなければならない（その名前にもわずかな手掛かりがあるかもしれない）。キャラクターを（「働き手」として割り当てて）中に座らせることができ、おそらくゲーム内のほかの椅子と同じように働き、空腹の進みを遅くする。<3>雑多な家具</3>の青写真で研究できる。",
+ "Door Condition - always open": "扉の耐久度 - 常に開いている"
+}

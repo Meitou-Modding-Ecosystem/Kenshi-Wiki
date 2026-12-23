@@ -1,0 +1,15 @@
+{
+ "<1>Goats</1> are small <2>Herbivores</2> that roam free in many parts of the world, usually in groups of around 8, and can also be found domesticated, mostly by <3>Nomads</3>. They look much like real-world goats except for their prominent bony faceplates. They can be hunted for their <4>Raw Meat</4> and <5>Animal Skin</5> drops but make tougher melee opponents than their low stats might suggest. A new character who mistakes them for an easy meal will likely get an unpleasant surprise.": "<1>Goats</1>は小さな<2>草食動物</2>で、世界の多くの場所を、ふつう 8匹ほどの群れで自由にうろついている。主に<3>遊牧民</3>に飼われているものもいる。目立つ骨の顔当てを除けば、現実のヤギによく似ている。<4>生肉</4>と<5>獣の皮</5>を目当てに狩ることができるが、低いステータスから想像するよりも近接戦では手強い。簡単に手に入る食事だと勘違いした新しいキャラクターは、痛い目を見るだろう。",
+ "Goats do not have <1>Nests</1>, although domesticated ones can be found in Nomad <2>Goat Herder Camps</2>. They can be purchased from those herders, and also from Nomad animal shops and caravans. A unique goat named <3>Cornelius</3> can be purchased in <4>Settled Nomad Village</4>. Like all tamed animals in Kenshi (and many real goats), domesticated goats will happily eat any type of food at all.": "ヤギに<1>巣</1>はないが、飼われているものは遊牧民の<2>ヤギ飼いのキャンプ</2>で見つかる。そのヤギ飼いのほか、遊牧民の家畜の店やキャラバンからも買える。<4>定住した遊牧民の村</4>では、<3>コーネリアス</3>という名のユニークなヤギを買える。Kenshi で飼い慣らされたすべての動物（そして現実の多くのヤギ）と同じく、飼われているヤギはどんな食べ物でも喜んで食べる。",
+ "Goats are a niche addition to a player squad. They cannot be used to haul goods and are not as sturdy or strong as a <1>Bonedog</1>. But they are relatively fast, not very expensive, mature quickly, and do not eat as much as most other tamed animals, potentially making them useful as expendable scouts/kiters or a low-maintenance choice for early base defense.": "ヤギは、プレイヤーの部隊に加える仲間としては用途が限られる。荷運びには使えず、<1>ボーンドッグ</1>ほど頑丈でも強くもない。しかし、比較的速く、あまり高くなく、早く成長し、ほかのほとんどの家畜ほど食べないため、使い捨ての偵察役やおとり役、あるいは序盤の拠点の守りの手の掛からない選択肢として役に立つかもしれない。",
+ "20 to 30 hostile Adult Goats can be found in the <1>Tower of Goats</1> in <2>Sinkuun</2>": "<2>シンクーン</2>の<1>ヤギの塔</1>では、敵対的な大人のヤギが 20～30匹見つかる",
+ "<1>Herbivore</1> if found in the wilds": "野生のものは<1>草食動物</1>",
+ "<1>Cut =</1> 18 + Martial Arts(0.77961008) + Dexterity(0.77961008)": "<1>斬撃 =</1> 18 + 武術(0.77961008) + 器用さ(0.77961008)",
+ "<1>Blunt =</1> Martial Arts(0.0039) + Strength(0.0117)": "<1>打撃 =</1> 武術(0.0039) + 筋力(0.0117)",
+ "<1>Cut =</1> 18 + Martial Arts(0.83928) + Dexterity(0.83928)": "<1>斬撃 =</1> 18 + 武術(0.83928) + 器用さ(0.83928)",
+ "<1>Blunt =</1> Martial Arts(0.0052) + Strength(0.0156)": "<1>打撃 =</1> 武術(0.0052) + 筋力(0.0156)",
+ "<1>Cut =</1> 18 + Martial Arts(0.89894992) + Dexterity(0.89894992)": "<1>斬撃 =</1> 18 + 武術(0.89894992) + 器用さ(0.89894992)",
+ "<1>Blunt</1> <2/> Martial Arts(0.0065) + Strength(0.0195)": "<1>打撃</1> <2/> 武術(0.0065) + 筋力(0.0195)",
+ "Goats, as other non-pack domestic animals, have a <1>backpack</1> slot which was not intended by the devs and should have been removed. It cannot be interacted with.": "ヤギには、荷運び用でないほかの家畜と同じく<1>バックパック</1>のスロットがあるが、これは開発者が意図したものではなく、取り除かれるはずのものだった。操作することはできない。",
+ "Goats do the same damage as a Bonedog if they have identical stats.": "ステータスが同じなら、ヤギはボーンドッグと同じダメージを与える。"
+}

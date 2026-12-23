@@ -1,0 +1,12 @@
+{
+ "Fist injury": "拳の負傷",
+ "<1>Martial Artist Bindings</1> is a <2>shirt</2> which provides no armour protection and is therefore considered <3>clothing</3>": "<1>武闘家のバンデージ</1>は、防具としての防御力がないため<3>衣類</3>とみなされる<2>シャツ</2>である",
+ "Martial Artist Bindings are white cloth hand, abdominal, and foot wrappings on the character. The appearance is similar to what professional fighters wear to prevent injuries sustained from striking and being struck.": "武闘家のバンデージは、キャラクターの手、腹、足に巻いた白い布である。見た目は、打ったり打たれたりしたときのけがを防ぐために格闘家が着けるものに似ている。",
+ "Female characters will have the bindings wrapped around their breasts instead of their abdomen, covering the original breasts wrappings in cloth of a whiter and cleaner material. As with males, the bindings also cover hands and feet.": "女性キャラクターの場合は、腹ではなく胸にバンデージが巻かれ、もともとの胸の布を、より白くきれいな布で覆う。男性と同じく、手と足も覆われる。",
+ "If the character that is wearing this clothing has prosthetics or is limbless, the MA bindings will not cover the limbless/prosthetic part (oddly, the effects of MA bindings will still apply nonetheless).": "この衣類を着けているキャラクターが義肢を着けているか、手足を失っている場合、武闘家のバンデージはその部分を覆わない（不思議なことに、それでも武闘家のバンデージの効果は適用される）。",
+ "It can be crafted at a <1>Clothing Bench</1> after researching <2>Clothing Manufacture</2>": "<2>衣料品の製作</2>を研究すると、<1>衣類製作用の作業台</1>で製作できる",
+ "The attack damage effect impacts Martial Arts and melee weapon damage.": "攻撃ダメージの効果は、武術と近接武器のダメージに影響する。",
+ "It has no impact on ranged weapons or turrets.": "遠距離武器や砲台には影響しない。",
+ "As the attack damage effect is a multiplier it will stack with other bonuses like Sleeveless Dustcoat.": "攻撃ダメージの効果は倍率なので、袖なしダスターコートなどのほかのボーナスと重なる。",
+ "Combined they grant 1.1025x damage. (1.05x1.05).": "合わせるとダメージは 1.1025倍になる（1.05x1.05）。"
+}

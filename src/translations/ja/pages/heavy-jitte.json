@@ -1,0 +1,10 @@
+{
+ "[Model # Mk I]": "[Model # Mk I]",
+ "[Model # Mk II]": "[Model # Mk II]",
+ "<1>Heavy Jittes</1>, along with their smaller counterpart the <2>Jitte</2>, are <3>Blunt weapons</3> that inflict <4>stun damage</4> (blunt) and extremely minor cut damage/blood loss. As Dexterity experience gained is based off the cut damage of a weapon, using either of the two variants will reward no Dexterity at all. Due to their lack of any serious cut damage this makes them somewhat useful for subduing bandit leaders and other <5>bounties</5> without running the risk of them dying due to wound degeneration. Please note that KO time is almost entirely based on blood loss and cut damage received, stun damage only adds time when hit under 0 health in a bodypart so characters knocked out with a Heavy Jitte may get up very quickly before you can pick them up.": "<1>重十手</1>は、小型の<2>十手</2>と同じく、<4>気絶ダメージ</4>（打撃）と、ごくわずかな斬撃ダメージと出血を与える<3>打撃武器</3>である。得られる器用さの経験値は武器の斬撃ダメージによって決まるため、どちらの十手を使っても器用さはまったく得られない。まともな斬撃ダメージがないので、傷の悪化で死なせる危険を冒さずに、盗賊の頭などの<5>賞金首</5>を取り押さえるのにそこそこ役立つ。気絶の時間は、ほぼ完全に出血と受けた斬撃ダメージで決まり、気絶ダメージは、部位の健康度が0を下回った状態で打たれたときにしか時間を延ばさない。そのため、重十手で気絶させた相手は、担ぎ上げる前にすぐ起き上がることがあるので注意すること。",
+ "They are notably carried by <1>Samurai Police</1>": "とりわけ<1>サムライ憲兵</1>が持っている",
+ "The <1>Cross</1>-version of this weapon can be found on <2>General Hat-12</2> in <3>Ashland Dome IV</3>, who used to be the Chief of the <4>Second Empire</4>’s police force.": "この武器の<1>クロス</1>版は、<4>第二帝国</4>の憲兵の長官だった、<3>アッシュランド・ドームIV</3>の<2>Hat-12将軍</2>が持っている",
+ "This item’s blueprint is not available as loot at any location.": "このアイテムの青写真は、どの場所でも戦利品として手に入らない。",
+ "Heavy Jitte [Model # Mk I]": "重十手 [Model # Mk I]",
+ "Heavy Jitte [Model # Mk II]": "重十手 [Model # Mk II]"
+}

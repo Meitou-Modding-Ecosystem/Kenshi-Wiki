@@ -1,0 +1,5 @@
+{
+ "<1>Hydroponic Vegetables</1> is a <2>Hydroponics</2> bay which grows <3>Riceweed</3>. It can be constructed after researching <4>Hydroponic Riceweed</4>. This building uses and levels characters’ <5>Farming</5> stat. It requires inputs of <6>Power</6> (10 used) and <7>Water</7> to grow.": "<1>水耕栽培(野菜)</1>は、<3>稲</3>を育てる<2>水耕栽培</2>の設備である。<4>水耕栽培(稲)</4>を研究すると建てられる。この建物は、キャラクターの<5>農業</5>のステータスを使い、同時に鍛える。育てるには<6>電力</6>（10 使用）と<7>水</7>を送る必要がある。",
+ "Despite being an “interior” building, Hydroponics can be placed on the roofs of buildings.": "「内装」の建物だが、水耕栽培は建物の屋上にも置ける。",
+ "Each growth cycle it produces 18 plants, but each plant harvests for 3 <1>Riceweed</1>, for a total of 54 <2>Riceweed</2> (assuming 100% harvest chance)as of v1.0.68": "v1.0.68 の時点では、1 回の生育ごとに 18 株が育ち、1 株から<1>稲</1>が 3 つ収穫できるため、<2>稲</2>は合計 54 になる（収穫の成功率を 100% とした場合）"
+}

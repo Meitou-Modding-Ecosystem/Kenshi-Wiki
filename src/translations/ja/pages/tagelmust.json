@@ -1,0 +1,8 @@
+{
+ "The <1>Tagelmust</1> is a Light Armour Class Hat item. It can be made by using a <2>Clothing Bench</2>. This armour can be <3>dyed</3>": "<1>ターゲルムスト</1>は、軽装の帽子のアイテムである。<2>衣類製作用の作業台</2>で作ることができる。この防具は<3>染める</3>ことができる",
+ "It also has a chainmail <1>blackened</1> and <2>rusted</2> version.": "鎖帷子の<1>黒</1>と<2>錆びた</2>種類もある。",
+ "Made from what looks like one sheet of cloth, the Tagelmust is wrapped around the character’s head in a manner that leaves the face exposed while covering the neck, forehead and the top of the head.": "1枚の布でできているように見えるターゲルムストは、顔を出したまま首、額、頭の上を覆うように、キャラクターの頭に巻かれている。",
+ "There is a bug/feature found in v1.0.51. When <1>Cat</1> wears an ordinary Tagelmust it becomes black while its name and all the stats remain the same.": "v1.0.51 で見つかったバグ、または仕様がある。<1>キャット</1>が普通のターゲルムストを身に着けると、名前とすべてのステータスはそのままで、色が黒くなる。",
+ "A blueprint can only be found at <1>The Great Library</1>": "青写真は<1>グレート・ライブラリ</1>でしか見つからない",
+ "It can be unlocked by researching <1>Hats and Headgear (Tech)</1>, and crafted at a <2>Clothing Bench</2>": "<1>帽子と頭部装備（技術）</1>を研究すると解放され、<2>衣類製作用の作業台</2>で製作できる"
+}

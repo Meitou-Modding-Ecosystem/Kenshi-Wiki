@@ -1,0 +1,6 @@
+{
+ "<1>Electrical Workbench</1> is a <2>Crafting</2> station which converts <3>Copper</3> into <4>Electrical Components</4>, at a one-to-one ratio. This station uses and trains the <5>Science</5> stat of its worker.": "<1>電子部品の製作用作業台</1>は、<3>銅</3>を 1 対 1 の割合で<4>電子部品</4>に変える<2>製作</2>用の作業台である。この作業台は、働き手の<5>科学</5>のステータスを使い、同時に鍛える。",
+ "Players can construct this building after researching <1>Electrical Crafting</1>": "この建物は、<1>電子工作技術</1>を研究すると建てられる",
+ "Consumes 10 Power": "電力を 10 消費する",
+ "1 Worker": "働き手 1 人"
+}

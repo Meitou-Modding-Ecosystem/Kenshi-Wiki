@@ -1,0 +1,13 @@
+{
+ "-Rotation speed:": "-回転速度：",
+ "Harpoon Turret MkII [light] Details": "ハープーン砲台 MkII（照明付き）の詳細",
+ "The <1>Harpoon Turret</1> is a building under the Defence category. It requires the <2>Harpoon Turrets tech</2> line to build.": "<1>ハープーン砲台</1>は、防衛の分類の建物である。建てるには<2>ハープーン砲台の技術</2>の系列が必要である。",
+ "Like the <1>Mounted Crossbow</1> it is primarily used to guard an outpost or a building. It can be attached on the edges of buildings and walls at certain nodes or placed freely.": "<1>クロスボウ砲台</1>と同じく、主にアウトポストや建物を守るのに使う。建物や壁の縁の決まった取り付け場所に付けるか、自由に置くことができる。",
+ "They train a user’s <1>Perception</1> and <2>Turrets</2> skill when used. Reloading trains <3>Dexterity</3> and shooting an ally trains their <4>Precision Shooting</4>": "使うと、使用者の<1>知覚</1>と<2>砲台</2>の技能が鍛えられる。再装填は<3>器用さ</3>を、味方を撃つことは<4>高精度射撃</4>を鍛える",
+ "The range, accuracy, and speed of a turret is modified by the operator’s related skills. The previously mentioned attributes as well as damage is affected based off the height difference between the turret and its target. Turrets will be more effective if fired from above, and less effective when fired from below.": "砲台の射程、命中精度、速さは、操作する者の関連する技能によって変わる。これらの性能とダメージは、砲台と標的の高さの差にも影響される。砲台は、上から撃つと効果が高く、下から撃つと効果が低い。",
+ "Pierce: 75": "貫通：75",
+ "Upgrades to Harpoon Turret MkII": "ハープーン砲台 MkIIにアップグレードできる",
+ "The <1>Harpoon Turret MkII</1> is the upgrade to the Harpoon Turret. It is stronger and can be outfitted with a spotlight for night-time raids. The stats for an unlighted Harpoon Turret are the same as a lighted one, disregarding the negative effects of working in darkness.": "<1>ハープーン砲台 MkII</1>は、ハープーン砲台をアップグレードしたものである。より強く、夜間の襲撃に備えてスポットライトを付けられる。暗闇で操作するときの悪影響を除けば、照明のないハープーン砲台と照明付きのもののステータスは同じである。",
+ "Upgrades to Harpoon Turret MkII [light]": "ハープーン砲台 MkII（照明付き）にアップグレードできる",
+ "Estimated Build Time: 16 hours": "建築時間の目安：16 時間"
+}

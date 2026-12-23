@@ -1,0 +1,5 @@
+{
+ "One of the <1>Suspicious Settler’s</1> pets, along with the <2>Beloved Goat</2>. Can be found in the <3>Gatherer Villages</3> west of the city <4>Mongrel</4>. Will come to the aid of the <5>Settler</5> if he is attacked.": "<2>いとしのヤギ</2>とともに、<1>不審な定住者</1>が飼っている動物の 1 匹。<4>モングレル</4>の街の西にある<3>ギャザラーの村</3>で見つかる。<5>定住者</5>が襲われると助けに来る。",
+ "It is slightly stronger than the average <1>Bonedog</1>, with 5 higher base stats. It also has a unique set scale min + max which causes it to have 214 health in its body parts when age 1.1 which is 34 more than a normal Bonedog. Settlers Pup is notable as it is the only animal which spawns with no death item (so, it cannot die from butchering. Bandits will still attempt to butcher the animal, but nothing will happen as a result of it).": "平均的な<1>ボーンドッグ</1>より少し強く、基本ステータスが 5 高い。大きさの最小値と最大値にも独自の値があり、そのため年齢 1.1 のとき体の部位の体力は 214 になる。これは普通のボーンドッグより 34 多い。定住者の子犬は、死亡時に落とすアイテムを持たずに出現する唯一の動物である点で特筆に値する（そのため、解体されて死ぬことがない。盗賊は解体しようとするが、何も起こらない）。",
+ "Despite the name, <1>Settler’s Pup</1> spawns as an Adult. (Age 0.9 to 1.0)": "名前とは違い、<1>定住者の子犬</1>は成体として出現する。（年齢 0.9～1.0）"
+}
