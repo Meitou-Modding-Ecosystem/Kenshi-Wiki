@@ -1,0 +1,14 @@
+{
+ "Types of Traders": "商人の種類",
+ "Trading with an unconscious squad member": "気絶した部隊のメンバーとの取引",
+ "Madness! Everybody needs supplies, no-hive...": "正気じゃない！物資は誰にでも必要だぞ、ノーハイブ……",
+ "<1>Hive Caravan Boss</1>, after being declined trade": "取引を断られた後の<1>ハイブキャラバンのボス</1>",
+ "Traders in Kenshi are NPCs who focus on the buying and selling of goods for profit. Traders can be found in <1>Major Towns</1> and most <2>Minor Outposts</2>": "Kenshi の商人は、利益のために品物を売買する NPC である。商人は、<1>主要な町</1>と、ほとんどの<2>小さなアウトポスト</2>で見つかる",
+ "For the Category page please <1>go here</1>": "カテゴリページは<1>こちら</1>",
+ "General Item Trader": "雑貨商",
+ "Farm Shops": "農作物店",
+ "Travel Supplies Shop": "旅の用品店",
+ "Trade Cultures dictate whether some items spawn in locations as well as whether an item or building is illegal or not. Trade Cultures are tied to <1>factions</1>, meaning that the same building spawned as a United Cities building can have slightly different items than if it was spawned as part of the Holy Nation.": "交易文化は、その場所にアイテムが出現するかどうかと、アイテムや建物が違法かどうかを決める。交易文化は<1>勢力</1>に結び付いているため、同じ建物でも、都市連合の建物として出現した場合と、ホーリーネーションの建物として出現した場合とでは、アイテムが少し異なることがある。",
+ "An unconscious squad member can still trade while another member carries them. During a trade, click their portrait: their inventory takes the carrier’s place beside the trader’s, and items can be sold from it and bought back into it.": "気絶した部隊のメンバーは、別のメンバーに担がれている間も取引できる。取引中に肖像をクリックすると、商人の横に表示されていた担ぎ手の所持品がその人のものに切り替わり、そこからアイテムを売ったり、買ってそこに入れたりできる。",
+ "A squad member carried the unconscious Beep into a bar and opened a trade with the barman; clicking Beep's portrait showed his inventory beside the barman's, and a Basic First Aid Kit sold from it for its listed sell value of 29 cats and was bought back into it for the same 29 (Kenshi 1.0.68). Saves: <1>kenshi-test-data</1>. Found while working on <2>MeitouClient pull request 627</2>. Retrieved November 13, 2026.": "部隊のメンバーが、気絶したビープをバーに運び込み、バーテンダーとの取引を開いた。ビープの肖像をクリックすると、バーテンダーの横にビープの所持品が表示され、そこから基本的な応急医療キットを表示どおりの売値 29 キャットで売り、同じ 29 キャットで買い戻せた（Kenshi 1.0.68）。セーブデータ：<1>kenshi-test-data</1>。<2>MeitouClient のプルリクエスト 627</2> の作業中に見つかった。2026年11月13日閲覧。"
+}

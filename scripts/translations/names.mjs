@@ -16,12 +16,13 @@ for(const file of [folder+'/gamedata.po',folder+'/LC_MESSAGES/main.po']){
 }
 // The game's Russian writes both genders into one text ("Охотни/кца1/"): the wiki uses the masculine.
 const genders={кца:'к',аяий:'ий',аяый:'ый',каец:'ец'};
-// The game writes some headings in capitals or with a small letter; the wiki writes them as its English does.
+// The game writes some headings in capitals or with a small letter; the wiki writes them as its English does. Chinese and Japanese have no capitals: there only
+// a numeral or an abbreviation is in them.
 const upperFirst=text=>text[0].toUpperCase()+text.slice(1);
 function wikiName(key){
   let name=official.get(key.toLowerCase());if(!name||name.toLowerCase()===key.toLowerCase())return;
   name=name.replace(/\/([а-яё]+)\d?\//g,(all,forms)=>genders[forms]??all);if(/\/[а-яё]+\d?\//.test(name)){console.log('Left out: '+key+' = '+name);return;}
-  if(name===name.toUpperCase()&&key!==key.toUpperCase()&&name.length>3)name=name.toLowerCase();
+  if(name===name.toUpperCase()&&key!==key.toUpperCase()&&name.length>3&&!/[\u3040-\u9fff]/.test(name))name=name.toLowerCase();
   return key[0]===key[0].toUpperCase()?upperFirst(name):name;
 }
 const names={},prefixes=languages.map(l=>l.code+'/');

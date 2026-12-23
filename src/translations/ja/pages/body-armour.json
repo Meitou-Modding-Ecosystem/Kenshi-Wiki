@@ -1,0 +1,22 @@
+{
+ "Plate Jacket": "プレートジャケット",
+ "<1>Body Armour</1> includes any piece of equipment of any armour class that is meant to cover the torso in the chest armour slot.": "<1>胴体防具</1>とは、胸部の防具スロットで胴体を覆うための、あらゆる防具の分類の装備を指す。",
+ "Characters of all humanoid <1>races</1> can equip body armour in the armour slot.": "人型の<1>種族</1>のキャラクターは全員、防具スロットに胴体防具を装備できる。",
+ "For damage and resistance calculations, see <1>Damage</1> and <2>Resistances</2>": "ダメージと耐性の計算については、<1>ダメージ</1>と<2>耐性</2>を参照",
+ "These armors provide no protection. Gi provides a 2 <1>Martial Arts</1> bonus while Ninja Gi provides a 1.10x <2>Stealth</2> bonus. Hive Prisoner Shackles are shackles meant for <3>Hives</3>, <4>Skeletons</4>, or characters without both legs, as the normal shackles cannot be equipped on them.": "これらの防具はまったく身を守らない。胴着は<1>武術</1>に +2 のボーナスを、ニンジャの胴着は<2>隠密</2>に 1.10倍のボーナスを与える。ハイブの囚人の枷は、<3>ハイブ</3>、<4>スケルトン</4>、または両脚のないキャラクター用の枷である。普通の枷は、彼らには装備できないからだ。",
+ "These armours offer very little protection. They are commonly found being worn by citizens, slaves, or bandits. <1>Monk Robes</1> and <2>Dyed Robes</2> however, can also be found on <3>Holy Nation</3> priests and <4>United Cities</4> nobles respectively.": "これらの防具は、ほとんど身を守らない。市民、奴隷、野盗が着ていることが多い。ただし、<1>僧侶の衣</1>は<3>ホーリーネーション</3>の祭司が、<2>染物ローブ</2>は<4>都市連合</4>の貴族が着ていることもある。",
+ "Harpoon": "ハープーン",
+ "These armours offer a small amount of protection but make up for it by weighing little and having a number of bonuses to stats. They are commonly found being worn by adventurers, bandits, drifters, ninjas, and swampers.": "これらの防具は、守りは控えめだが、軽く、ステータスへのボーナスが多いことで補っている。冒険者、野盗、放浪者、ニンジャ、沼地の住民が着ていることが多い。",
+ "<1>Combat speed</1> 1.10x": "<1>戦闘速度</1> 1.10x",
+ "<1>Attack damage</1> 1.05x": "<1>攻撃ダメージ</1> 1.05x",
+ "These armours have decent protection but have small penalties to some skills, although some may still provide bonuses. They are commonly worn by adventurers, guards, mercenaries, and richer bandits.": "これらの防具は、守りはまずまずだが、一部の技能に小さなペナルティがある。ただし、ボーナスのあるものもある。冒険者、衛兵、傭兵、裕福な野盗が着ていることが多い。",
+ "<1>Combat speed</1> 0.98x": "<1>戦闘速度</1> 0.98x",
+ "These armours provide the most protection, although they severely hamper some stats. Commonly worn by heavy guards, elite soldiers and elite bandits.": "これらの防具は最も守りが固いが、一部のステータスを大きく下げる。重装備の衛兵、精鋭の兵士、精鋭の野盗が着ていることが多い。",
+ "<1>Attack damage</1> 0.85x": "<1>攻撃ダメージ</1> 0.85x",
+ "<1>Stealth</1> 0.06x³": "<1>隠密</1> 0.06x³",
+ "<1>Attack Damage</1> 0.85x": "<1>攻撃ダメージ</1> 0.85x",
+ "<1>Stealth</1> 0.04x³": "<1>隠密</1> 0.04x³",
+ "¹ Dyeable.": "¹ 染色できる。",
+ "² Has a dyeable variant marked by (coloured) name.": "² 名前に（染色）と付く、染色できる変種がある。",
+ "³ Values are impacted by quality.": "³ 値は品質の影響を受ける。"
+}

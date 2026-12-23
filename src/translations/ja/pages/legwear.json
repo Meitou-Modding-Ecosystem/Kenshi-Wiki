@@ -1,0 +1,19 @@
+{
+ "For damage and resistance calculations, see <1>Damage</1> and <2>Resistances</2>": "ダメージと耐性の計算については、<1>ダメージ</1>と<2>耐性</2>を参照",
+ "Harpoon": "ハープーン",
+ "These armours offer a small amount of protection but make up for it by weighing little and having a number of bonuses to stats. They are commonly found being worn by adventurers, bandits, drifters, ninjas, and swampers.": "これらの防具は、守りは控えめだが、軽く、ステータスへのボーナスが多いことで補っている。冒険者、野盗、放浪者、ニンジャ、沼地の住民が着ていることが多い。",
+ "These armours have decent protection but have small penalties to some skills, although some may still provide bonuses. They are commonly worn by adventurers, guards, mercenaries, and richer bandits.": "これらの防具は、守りはまずまずだが、一部の技能に小さなペナルティがある。ただし、ボーナスのあるものもある。冒険者、衛兵、傭兵、裕福な野盗が着ていることが多い。",
+ "These armours provide the most protection, although they severely hamper some stats. Commonly worn by heavy guards, elite soldiers and elite bandits.": "これらの防具は最も守りが固いが、一部のステータスを大きく下げる。重装備の衛兵、精鋭の兵士、精鋭の野盗が着ていることが多い。",
+ "<1>Legwear</1> includes any piece of equipment of any armour class that is meant to be in the pants slot.": "<1>脚部装備</1>とは、ズボンのスロットに着けるための、あらゆる防具の分類の装備を指す。",
+ "While these items also offer no armour protection, wearing them may help characters not look like slaves while escaping <1>slavery</1>. <2>Gi Pants</2> give their wearer a +2 <3>Martial Arts</3> bonus, while <4>Ninja Pants</4> grant a 1.10x bonus to <5>Stealth</5>. The rest offer no other bonuses. Most <6>Clothing</6> can be crafted at a <7>Clothing Bench</7>": "これらのアイテムも身を守らないが、着けていると、<1>奴隷の身</1>から逃げるときに奴隷に見えにくくなる。<2>道着パンツ</2>は<3>武術</3>に +2 のボーナスを、<4>ニンジャのズボン</4>は<5>隠密</5>に 1.10倍のボーナスを与える。残りには他のボーナスがない。ほとんどの<6>衣類</6>は<7>衣類製作用の作業台</7>で製作できる",
+ "These armours offer very little protection. They are commonly found being worn by citizens, slaves, or bandits.": "これらの防具は、ほとんど身を守らない。市民、奴隷、野盗が着ていることが多い。",
+ "<1>Athletics </1>0.92x": "<1>運動能力 </1>0.92x",
+ "<1>Dodge </1>0.80x": "<1>回避 </1>0.80x",
+ "<1>Athletics </1>0.91x": "<1>運動能力 </1>0.91x",
+ "<1>Dodge </1>0.70x": "<1>回避 </1>0.70x",
+ "<1>Dodge </1>0.60x": "<1>回避 </1>0.60x",
+ "<1>Athletics </1>0.95x": "<1>運動能力 </1>0.95x",
+ "<1>Combat speed </1>0.91x": "<1>戦闘速度 </1>0.91x",
+ "<1>Athletics </1>0.85x": "<1>運動能力 </1>0.85x",
+ "<1>Combat speed </1>0.90x": "<1>戦闘速度 </1>0.90x"
+}

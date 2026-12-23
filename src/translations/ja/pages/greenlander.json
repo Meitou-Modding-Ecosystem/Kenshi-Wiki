@@ -1,0 +1,15 @@
+{
+ "Son of a Captain": "隊長の息子",
+ "Bloodraiders": "ブラッドレイダー",
+ "United Heroes League": "連合英雄連盟",
+ "Primarily from farmer cultures, they still tend to be an aggressive race and are easily led astray. The worst of them live in ignorance, knowing only greed and fear, reacting to anything different with hatred and violence, but the best of them are some of the greatest civilised scientists, engineers and warriors in the land.": "主に農耕文化の出身だが、それでも攻撃的な種族になりがちで、簡単に道を踏み外す。最悪の者たちは無知の中に生き、欲と恐れしか知らず、異なるものすべてに憎しみと暴力で応じる。だが最良の者たちは、この地で最も偉大な、文明的な科学者、技術者、戦士である。",
+ "<1>Greenlander</1> is a very common <2>Race</2> in Kenshi. It is a subrace of <3>Human</3>. Greenlanders can be found all across the game but are most abundant in <4>The Holy Nation</4>. <5>Rebel Farmers</5> in particular have large proportion of Greenlanders.": "<1>グリーンランド人</1>は、Kenshi でとてもよく見かける<2>種族</2>である。<3>人間</3>の亜種族にあたる。グリーンランド人はゲーム内のいたるところにいるが、最も多いのは<4>ホーリーネーション</4>である。特に<5>反乱分子農民</5>は、グリーンランド人の割合が高い。",
+ "Greenlanders have no experience rate penalties to any <1>stats</1>. This allows players to play characters of this race in any way they want without having to worry about slower leveling speed.": "グリーンランド人には、どの<1>ステータス</1>にも経験値のペナルティがない。そのため、レベルアップの遅さを気にせず、好きなように育てられる。",
+ "Greenlanders have a blood color of rgb 128 0 0": "グリーンランド人の血の色は rgb 128 0 0",
+ "There are no Statistics which Greenlanders are penalized in.": "グリーンランド人にペナルティのあるステータスはない。",
+ "In the earliest versions of the game before it was released, this was the only available species.": "発売前のごく初期のバージョンでは、プレイできる種族はこれだけだった。",
+ "Greenlanders have the highest bleedrate of any playable humanoid race.": "グリーンランド人は、プレイ可能な人型の種族の中で最も出血が速い。",
+ "Greenlanders are the default race when no races are assigned to the Faction or Character in <1>FCS</1>": "グリーンランド人は、<1>FCS</1>で勢力やキャラクターに種族が割り当てられていない場合の、初期設定の種族である",
+ "When starting a new game (Provided another race is not “forced”) all characters you start with will have their Cooking, Farming and Science multiplied by 1.2x as they start out originally as a Greenlander.": "新しいゲームを始めるとき（別の種族が「強制」されていない場合）、最初のキャラクターは全員、もともとグリーンランド人として始まるため、料理、農業、科学に 1.2倍が掛けられる。",
+ "Due to how the game saves character data, saving the game while bleeding (&lt;’s over blood) and then loading that save causes the bleeding value of all NPCs to go up by 20%, and then be multiplied by their racial bleedrate. As Greenlanders have a bleedrate of 1.0, this can be repeated to stack up an insane amount of bleeding to kill any Greenlander after multiple save/loads.": "ゲームがキャラクターのデータを保存する仕組みのため、出血中（血液の上に &lt; が表示されている状態）にセーブし、そのデータをロードすると、すべての NPC の出血の値が 20% 上がり、さらに種族ごとの出血率が掛けられる。グリーンランド人の出血率は 1.0 なので、セーブとロードを何度か繰り返すと、とてつもない量の出血が積み重なり、どんなグリーンランド人も殺せる。"
+}
