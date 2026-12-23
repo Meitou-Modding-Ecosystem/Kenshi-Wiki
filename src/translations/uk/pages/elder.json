@@ -1,0 +1,19 @@
+{
+ "We are superior!": "Ми вищі!",
+ "We are free from flesh pleasures!": "Ми вільні від утіх плоті!",
+ "We are free from bodily filth!": "Ми вільні від тілесної скверни!",
+ "We are free from the grasping mind!": "Ми вільні від жадібного розуму!",
+ "We. Are. Skeletons.": "Ми. Скелети.",
+ "Elder's propaganda": "Пропаганда Старійшини",
+ "<1>The Elder</1> is the leader of the <2>Skeleton Bandits</2> faction. Talking to him at <3>Iron HQ</3> allows you to join his faction regardless of race with the right dialogue choices.": "<1>Старійшина</1> — лідер фракції <2>Скелети-бандити</2>. Якщо поговорити з ним у <3>Залізному штабі</3> і зробити правильні вибори в діалозі, можна приєднатися до його фракції незалежно від раси.",
+ "He is also notable for his <1>Meitou</1>-grade <2>Ringed Sabre</2> as well as a valuable <3>AI Core</3>, however, removing this core causes him to die.": "Він також примітний своєю <2>шаблею з кільцями</2> класу <1>Мейто</1>, а також цінним <3>ядром ШІ</3>, однак вийняття цього ядра вбиває його.",
+ "The Elder": "Старійшина",
+ "If <1>The Elder</1> is killed or imprisoned, it will cause the Iron HQ to be taken over by the <2>Southern Hive</2>. Furthermore, the patrols of Skeleton Bandits in the areas surrounding <3>The Crags</3> that once consisted of an <4>Upgraded Skeleton Bandit</4> and 10-15 <5>Skeleton Bandits</5> become broken, turning to a small squad of 1-5 <6>Broken Skeleton Bandits</6>": "Якщо <1>Старійшину</1> вбито чи ув'язнено, Залізний штаб захопить <2>Південний вулик</2>. Крім того, патрулі скелетів-бандитів довкола <3>Скель</3>, що складалися з <4>покращеного скелета-бандита</4> і 10–15 <5>скелетів-бандитів</5>, стають зламаними й перетворюються на малий загін з 1–5 <6>зламаних скелетів-бандитів</6>",
+ "If <1>Savant</1> is alive and free while <2>The Elder</2> is killed/imprisoned, it will cause <3>Skin Bandits</3> patrols of 8-20 individuals to start patrolling in <4>The Pits</4> and <5>The Crags</5>": "Якщо <1>Вчений</1> живий і на волі, а <2>Старійшину</2> вбито чи ув'язнено, у <4>Ямах</4> і <5>Скелях</5> почнуть патрулювати загони <3>бандитів-шкуродерів</3> з 8–20 осіб",
+ "The smaller Skeleton Bandit presence in the area also causes patrols of Southern Hive consisting of a <1>Prince</1> and 8 <2>Droneguards</2> to start appearing in <3>Stobe’s Garden</3> and <4>The Crags</4>": "Через меншу присутність скелетів-бандитів у місцевості в <3>Саду Стоуба</3> і <4>Скелях</4> також починають з'являтися патрулі Південного вулика з <1>принца</1> і 8 <2>трутнів-вартових</2>",
+ "Looting the <1>AI Core</1> from Elder’s inventory will immediately kill him.": "Якщо забрати <1>ядро ШІ</1> з інвентарю Старійшини, він одразу помре.",
+ "Elder is the only NPC who has an AI Core as a death item that is counted as “stolen” when looted.": "Старійшина — єдиний NPC, що має ядро ШІ як предмет смерті, який вважається «краденим», коли його забрати.",
+ "You can place the AI Core into a Crossbow Locker to remove the “stolen” tag.": "Ядро ШІ можна покласти в шафу для арбалетів, щоб прибрати мітку «крадене».",
+ "As Elder has his stealth category level set to 10, his Dexterity is only 10 as well. If he had no stealth stat set, his Dexterity would be 75.": "Оскільки рівень категорії скритності Старійшини — 10, його спритність теж лише 10. Якби характеристику скритності не задано, спритність була б 75.",
+ "The Elder facts": "Факти про Старійшину"
+}
