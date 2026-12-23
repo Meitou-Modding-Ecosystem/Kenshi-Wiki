@@ -1,0 +1,14 @@
+{
+ "Backstory": "背景故事",
+ "<1>Hamut</1> is a <2>unique recruit</2> whose wife was taken by slavers. He can rarely be found in a bar in <3>Clownsteady</3>, <4>Drifter’s Last</4>, or more commonly in <5>Shark</5>. He is a potential recruit, costing nothing provided the interacting character opposes slavery. He can also spawn in other <6>UC</6> bars.": "<1>哈姆特</1>是一名妻子被奴隶贩子抓走的<2>特殊可招募角色</2>。很少能在<3>科隆斯城</3>、<4>漂流者终点</4>的酒吧找到他，在<5>鲨鱼村</5>则较为常见。他是一名潜在的新成员，只要与他互动的角色反对奴隶制，就不收任何费用。他也可能在其他<6>联合城</6>酒吧刷新。",
+ "He will spawn with the Honorable <1>Personality</1>": "他刷新时具有“高尚”<1>性格</1>",
+ "Hamut does not appear to track the player’s stance on slavery after recruitment and does not attack slavers unprovoked.": "招募之后，哈姆特似乎不会追踪玩家对奴隶制的立场，也不会无端攻击奴隶贩子。",
+ "<1>Drifters</1> (until recruited)": "<1>漂流者</1>（招募之前）",
+ "Hamut’s opposition to slavery stems from his wife being taken as a slave. He has apparently contacted the Anti-Slavery Guild named <1>Spring</1>, who failed to save his wife, and refused to recruit Hamut. Depending on the conversation choices, Hamut can state that he knows his wife is dead or imply that he believes she can still be saved. It is unclear which statement is true. Hamut does not refer to the site of his wife’s incarceration by name- only mentioning that it is a mine.": "哈姆特反对奴隶制，是因为他的妻子被抓去当奴隶。他显然联系过名为<1>泉眼镇</1>的反奴隶制行会，但对方没能救出他的妻子，并拒绝招募哈姆特。根据对话选择，哈姆特可能会说他知道妻子已经死了，也可能暗示他相信仍能救她。尚不清楚哪种说法是真的。哈姆特没有说出妻子被关押地点的名字，只提到那是一座矿井。",
+ "When Hamut is traveling with <1>Miu</1>, he might say:": "当哈姆特与<1>美羽</1>同行时，他可能会说：",
+ "Hamut: This scent… it reminds me of her…": "哈姆特：这气味……让我想起了她……",
+ "Miu: I’m sorry about your wife, Hamut. Slavers, they’re the scum of the earth.": "美羽：你妻子的事，我很难过，哈姆特。奴隶贩子，他们是世上的渣滓。",
+ "Hamut: And I’m sorry about your time in the mines… I won’t let them take you again": "哈姆特：你在矿井里的那段日子，我也很难过……我不会让他们再把你抓走",
+ "Miu: We’ll take them down one day, Hamut. You and me, together.": "美羽：总有一天我们会打倒他们的，哈姆特。你和我，一起。",
+ "From the squads that place this character in the game data of vanilla Kenshi 1.0.68. His squad was saved as Drifters in the checked saves from the original game. Script, record IDs and save check: <1>kenshi-test-data</1>. Retrieved December 1, 2026.": "来自原版 Kenshi 1.0.68 游戏数据中包含该角色的小队。在检查过的原版游戏存档中，他的小队保存为漂流者。脚本、记录 ID 和存档检查：<1>kenshi-test-data</1>。检索于 2026 年 12 月 1 日。"
+}

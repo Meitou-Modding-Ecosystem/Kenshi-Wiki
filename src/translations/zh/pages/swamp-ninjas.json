@@ -1,0 +1,13 @@
+{
+ "This faction is always hostile when approaching the player.": "该派系在接近玩家时始终怀有敌意。",
+ "The factions this faction has special relations with. Most others will use the default (0), bandits use (-100).": "与该派系有特殊关系的派系。其他大多数派系使用默认值（0），土匪使用（-100）。",
+ "Faction Leader": "派系领袖",
+ "And take only what you need. No more junky trinkets clogging our chest!": "只拿你需要的。别再让那些破烂小玩意塞满我们的箱子了！",
+ "The <1>Swamp Ninjas</1> are a bandit faction from <2>The Swamp</2>. They are the rivals of the <3>Red Sabres</3> and can often be found fighting them. Nothing much is known about their history.": "<1>沼泽忍者</1>是来自<2>沼泽地</2>的土匪派系。他们是<3>赤色剑客团</3>的对手，常能看到双方交战。关于他们的历史所知甚少。",
+ "The Swamp Ninjas can also be found in the <1>Swamp Ninja Base</1> which is in the <2>South Wetlands</2>. This is where their boss <3>Shade</3> can be found.": "也可以在位于<2>南方湿地</2>的<1>沼泽忍者基地</1>找到沼泽忍者。他们的老大<3>影人</3>就在那里。",
+ "The Swamp Ninja uniform includes Dyed <1>Rag Shirts</1>, <2>Turtlenecks</2>, <3>Cargopants</3>, and <4>Swamp Ninja Masks</4>. They are armed with <5>Ninja Blades</5>, <6>Guardless Katanas</6> and sometimes <7>Tooth Picks</7>": "沼泽忍者的制服包括染色的<1>破布衬衫</1>、<2>圆翻领衬衫</2>、<3>工装裤</3>和<4>沼泽忍者面具</4>。他们装备<5>忍者之刀</5>、<6>无锷武士刀</6>，有时还有<7>牙签弩</7>",
+ "Swamp Ninja patrols can spawn in <1>South Wetlands</1> and <2>The Swamp</2>": "沼泽忍者的巡逻队可能在<1>南方湿地</1>和<2>沼泽地</2>刷新",
+ "Killing or imprisoning <1>Shade</1> results in smaller squads for Swamp Ninja patrols.": "杀死或囚禁<1>影人</1>会使沼泽忍者的巡逻小队规模变小。",
+ "Killing or imprisoning the <1>Red Sabre Boss</1> results in Swamp Ninja Squads increasing and <2>Swamp Ninja Jonin</2> will join patrols.": "杀死或囚禁<1>赤色剑客团老大</1>会使沼泽忍者的小队增加，并且<2>沼泽地上忍</2>会加入巡逻。",
+ "Depending on <1>World States</1>, this location can be controlled by this faction if <2>Big Grim</2> and <3>Big Al</3> are dead and <4>Shade</4> is alive.": "视<1>世界状态</1>而定，如果<2>大格琳</2>和<3>大阿尔</3>死亡而<4>影人</4>仍活着，该地点可能由该派系控制。"
+}

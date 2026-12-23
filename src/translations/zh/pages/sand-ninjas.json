@@ -1,0 +1,11 @@
+{
+ "Wandered far from home, ain'tcha?!": "离家很远了吧？！",
+ "<1>Sand Ninja</1>'s reaction to a character trespassing in the <2>Cactus Den</2>": "<1>砂之忍者团</1>对闯入<2>仙人掌窝</2>的角色的反应",
+ "The <1>Sand Ninjas</1> are a <2>Faction</2> of bandits led by <3>Sand Ninja Oni</3>": "<1>砂之忍者团</1>是由<3>砂之忍者团的恶鬼</3>领导的土匪<2>派系</2>",
+ "They are based mostly in and around <1>Spine Canyon</1>, as well as <2>The Great Desert</2> and <3>The Eye</3> that are adjacent to them.": "他们主要活动于<1>勇气峡谷</1>及其周边，以及与之相邻的<2>大沙漠</2>和<3>目之地</3>。",
+ "The Sand Ninjas are a cult of highly skilled highwaymen, who attack any passersby they deem weak. Some ninjas must go through cult challenges to prove their worthiness as lieutenants: such as surviving the badlands alone. These challenges might involve getting limbs broken as Sand Ninja Jounins are among the few characters in game which carry <1>splint kits</1>. However, they lack the AI goal to actually use the kits.": "砂之忍者团是一个由技艺高超的拦路强盗组成的教团，会袭击他们认为弱小的任何过路人。有些忍者必须通过教团的考验来证明自己配得上副官之位，例如独自在荒野中生存。这些考验可能包括被打断肢体，因为砂之忍者团的上忍是游戏中少数携带<1>夹板包</1>的角色之一。然而，他们缺少实际使用这些夹板包的 AI 目标。",
+ "Sand Ninjas will no longer <1>raid</1> the player’s <2>outpost</2> if their <3>leader</3> is <4>kidnapped or killed</4>, or if the player is allied with the <5>United Cities</5> or the <6>Traders Guild</6>": "如果砂之忍者团的<3>领袖</3>被<4>绑架或杀死</4>，或者玩家与<5>联合城</5>或<6>商人行会</6>结盟，他们就不会再<1>突袭</1>玩家的<2>前哨站</2>",
+ "Killing/imprisoning the Sand Ninja Oni will upset the Sand Ninjas": "杀死/囚禁砂之忍者团的恶鬼会激怒砂之忍者团",
+ "Entering the Cactus Den will also upset the Sand Ninjas": "进入仙人掌窝也会激怒砂之忍者团",
+ "<1>Sand Ninjas</1> are among the rarest of all bandit types across the northern United Cities, smaller than <2>Starving Vagrants</2>, <3>Bloodraiders</3> and <4>Grass Pirates</4>": "<1>砂之忍者团</1>是联合城北部各类土匪中最少见的之一，规模小于<2>饥饿流浪者</2>、<3>鲜血劫掠团</3>和<4>草之海盗</4>"
+}

@@ -1,0 +1,11 @@
+{
+ "The <1>United Heroes League</1> is a faction of self-proclaimed “<2>city heroes</2>” that operate around <3>United Cities</3> territory. Made up of <4>Greenlanders</4>, they are hostile vigilantes of the United Cities, opposed to foreigners and nonhuman races (although not foreign humans). <5>Lord Mirage</5> and many city heroes can be found at <6>Fort Mirage</6> in <7>The Great Desert</7>": "<1>联合英雄联盟</1>是由一群自封的“<2>城市英雄</2>”组成的派系，活动于<3>联合城</3>领土一带。他们由<4>绿原之子</4>组成，是联合城中充满敌意的义务警员，反对外国人和非人类种族（不过不反对外国人类）。可以在<7>大沙漠</7>的<6>幻影堡</6>找到<5>幻影大人</5>和许多城市英雄",
+ "Patrols may follow and harass your non-human characters. If they still follow you and you leave the city with them, they could attack.": "巡逻队可能会跟踪并骚扰你的非人类角色。如果他们仍在跟着你，而你带着他们离开城市，他们可能会发动攻击。",
+ "They are a guaranteed spawn in <1>Sho-Battai</1> at either of the bars or food stores and can easily be lured to guards in town.": "他们必定会在<1>肖巴泰</1>的任一酒吧或食品店刷新，很容易把他们引到城里的警卫那里。",
+ "They accuse foreign races of committing rape, stealing their jobs, making slaves, sexually harassing and assaulting women, damaging farms, technology, businesses, etc.": "他们指责外来种族强奸、抢走他们的工作、制造奴隶、性骚扰和侵犯妇女、破坏农场、科技和生意等。",
+ "They spawn in a squad composed of 1 <1>Hero Boss</1> carrying an <2>Unknown</2> quality <3>Nodachi</3>, and a few <4>City Heroes</4>. The Nodachi as well as the armour they wear can be sold in any town for some easy early game cash without fear of getting into trouble.": "他们以小队形式刷新，由 1 名携带<2>未知</2>品质<3>野太刀</3>的<1>英雄老大</1>和几名<4>城市英雄</4>组成。那把野太刀以及他们穿的铠甲可以在任何城镇出售，在游戏初期轻松赚取一些开币，而不必担心惹上麻烦。",
+ "<1>The Traders Guild</1> will hire them as expendable troops for their <2>Base Assault</2>": "<1>商人行会</1>会雇佣他们作为其<2>基地攻击</2>的炮灰部队",
+ "Their NPC class is set to OT_BANDIT, meaning you can attack members of this faction in towns and the guards will come to your defense.": "他们的 NPC 类别设为 OT_BANDIT，也就是说你可以在城镇中攻击该派系的成员，而警卫会来保护你。",
+ "The United Heroes League can be found patrolling <1>Bark</1>, <2>Heft</2>, <3>Heng</3>, <4>Sho-Battai</4>, and <5>Stoat</5>": "可以发现联合英雄联盟在<1>巴克镇</1>、<2>赫夫特城</2>、<3>恒城</3>、<4>肖巴泰</4>和<5>白鼬镇</5>巡逻",
+ "United Heroes League can be found patrolling overridden versions of <1>Bark</1>, <2>Blister Hill</2>, <3>Heng</3>, <4>Sho-Battai</4>, and <5>Stoat</5>": "可以发现联合英雄联盟在<1>巴克镇</1>、<2>水泡山丘</2>、<3>恒城</3>、<4>肖巴泰</4>和<5>白鼬镇</5>的变化版本中巡逻"
+}

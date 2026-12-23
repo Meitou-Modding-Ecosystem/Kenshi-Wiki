@@ -1,0 +1,16 @@
+{
+ "|| Error Code 0xFFFFFF ||": "|| 错误代码 0xFFFFFF ||",
+ "Master!": "主人！",
+ "<1>Error Code 0xFFFFFF</1> are skeletons found exclusively in the <2>Reprogramming Workshop</2>. They are members of the <3>Broken Ones</3> faction. They will become allies with the player upon discovery.": "<1>错误代码 0xFFFFFF</1>是只出现在<2>重新编程车间</2>的骨人。它们是<3>破损者</3>派系的成员。被发现后，它们会成为玩家的盟友。",
+ "Once the Error Code bots see the player, they will immediately follow the character around as bodyguards almost permanently. They will indiscriminately attack most targets they see, be they enemies or neutral factions. (Excluding many neutral wildlife)": "错误代码机器人一看到玩家，就会立即作为保镖跟随该角色，几乎是永久性的。它们会不分青红皂白地攻击看到的大多数目标，无论是敌人还是中立派系。（许多中立的野生动物除外）",
+ "Error.": "错误。",
+ "Talking to any Error Code bot will be given a single line of dialogue, along with the bot turning towards the character.": "与任何错误代码机器人交谈都只会得到一句对话，同时机器人会转向该角色。",
+ "Once they are allied, the bots will allow themselves to be picked up by player characters after a short time. This will bring two advantages that makes these characters invaluable. First, they allow themselves to be placed in <1>Prisoner Cages</1>, creating a “jack-in-the-box” kind of reserve military force. Being caged also keeps them away from neutral characters that these bots could otherwise attack. Second, once picked up, the bots can be equipped with new armour, weapons, and repair kits significantly extending their survivability and usefulness.": "结盟后，过一小段时间，这些机器人会允许玩家角色把它们扛起来。这带来两个好处，使这些角色极其宝贵。首先，它们允许自己被放进<1>囚犯笼</1>，形成一种“玩偶盒”式的后备军事力量。关在笼子里还能使它们远离中立角色，以免机器人攻击对方。其次，扛起来之后，可以给机器人装备新的铠甲、武器和修理包，大大提高其生存能力和用处。",
+ "You need to save and then load your save after giving one a repair kit in order for them to be used (if you are playing an organic character be sure to also give them first aid kits to help patch you up when injured).": "给它们修理包后，需要存档再读档，它们才会使用（如果你操作的是有机角色，请务必也给它们急救包，以便在你受伤时帮你包扎）。",
+ "If the character they are following is sneaking, they (mostly) don’t attack everything around you. This can be extremely helpful for traveling longer distances to avoid losing many of your Error Codes.": "如果它们跟随的角色正在潜行，它们（大多）不会攻击你周围的一切。在长途旅行时，这对避免损失大量错误代码机器人非常有帮助。",
+ "As NPCs do not consume charges you can equip them with crossbows and a single bolt to create a massive firing squad.": "由于 NPC 不消耗弹药次数，你可以给它们装备十字弩和一支弩箭，组成一支庞大的射击队。",
+ "They will instantly get off of a Skeleton Repair Bed if placed in one. So, if you wish to heal the wear damage of an Error Code you may pick one up and drop them on the ground. This will KO the Error Code for a short time. Simply pick the unit back up and place in a Skeleton Repair bed. Repeat if needed until the wear damage is healed.": "如果把它们放进骨人修理床，它们会立即下来。因此，如果想修复错误代码机器人的磨损伤害，可以把它扛起来再丢到地上，这会使它短暂昏迷。然后再把它扛起来放进骨人修理床。如有需要，重复操作，直到磨损伤害修复。",
+ "If enslaved/jailed by an NPC, their AI goals may change to retreating fast and will despawn once they travel far enough away from you.": "如果被 NPC 奴役/监禁，它们的 AI 目标可能会变为快速撤退，并在离你足够远后消失。",
+ "0xFFFFFF is the Hex Code for the color white.": "0xFFFFFF 是白色的十六进制代码。",
+ "It is also the maximum value of a 64-bit unsigned integer in binary notation. This might imply that the bots’ odd behavior is the result of an integer overflow error possibly caused by remaining active for hundreds of years without resetting.": "它也是二进制表示法中 64 位无符号整数的最大值。这可能暗示，这些机器人的古怪行为是整数溢出错误所致，原因也许是持续运行数百年而未重置。"
+}

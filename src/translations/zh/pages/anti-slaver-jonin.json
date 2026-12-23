@@ -1,0 +1,23 @@
+{
+ "Know what I hate more than the stinking gutters?... Slavers.": "知道我比这臭阴沟更讨厌什么吗？……奴隶贩子。",
+ "Jonin.": "上忍。",
+ "<1>Anti-Slaver Jonin</1> are elite members of the <2>Anti-Slavers</2>. They can be found in small numbers patrolling <3>Spring</3> or other Anti-Slaver controlled territories. They also lead attacks on the player’s base should the player earn their ire, although they do so in small numbers.": "<1>反奴隶主联盟上忍</1>是<2>反奴隶主联盟</2>的精英成员。可以发现他们以少量人数在<3>泉眼镇</3>或反奴隶主联盟控制的其他领土巡逻。如果玩家招致他们的怒火，他们也会率队袭击玩家的基地，不过人数不多。",
+ "There is a HQ variant that is only found in <1>Tinfist</1>’s squad.": "还有一种总部变体，只出现在<1>锡拳</1>的小队中。",
+ "They have a 50% chance to have a bounty from the <1>United Cities</1> ranging from c.2,000 to c.4,000.": "他们有 50% 的几率带有<1>联合城</1>的悬赏，金额从 2,000 开币到 4,000 开币不等。",
+ "I could use some action with the legend himself.": "能和传奇本人一起行动，我求之不得。",
+ "<1>Anti-Slaver Jonin</1> can accompany or bodyguard the player that require a few conditions, but most require the player to be allied with the Anti-Slavers.": "<1>反奴隶主联盟上忍</1>可以陪同玩家或担任其保镖，这需要满足一些条件，但大多数都要求玩家与反奴隶主联盟结盟。",
+ "If the player is responsible for killing or kidnapping <1>Eyegore</1>, <2>Emperor Tengu</2>, or <3>Longen</3>, they will bodyguard the player for 72 hours.": "如果玩家杀死或绑架了<1>目之血</1>、<2>天狗皇帝</2>或<3>龙恩</3>，他们会为玩家担任 72 小时的保镖。",
+ "If <1>Lady Kana</1>, <2>Slave Mistress Ren</2> or <3>Slave Master Haga</3> are not okay, they will bodyguard the player for 72 hours.": "如果<1>佳奈夫人</1>、<2>奴隶主莲</2>或<3>奴隶主哈加</3>的状态不正常，他们会为玩家担任 72 小时的保镖。",
+ "If <1>Big Bo</1> is in the squad, she will hail a squad of Anti-Slavers who will then bodyguard the squad for 72 hours.": "如果小队中有<1>Big Bo</1>，她会招呼一支反奴隶主联盟小队，后者随后会为小队担任 72 小时的保镖。",
+ "Looks like you could use some help, comrade...<1/>We'll stick together a while 'til you're feeling better, eh...": "看来你需要帮忙，同志……<1/>我们会陪着你一阵子，直到你好些，嗯……",
+ "If the Anti-Slavers come across a KO’d squad, they will stick around and guard them for 6 hours. Likewise, if the player is nearly KO’d, have a damaged head, or broken arms or legs, they will guard the player for 6 hours and will additionally give them a Basic First Aid Kit or a Skeleton Repair Kit, depending on the race of who they target first.": "如果反奴隶主联盟遇到一支被击晕的小队，他们会留下来守护 6 小时。同样，如果玩家接近昏迷、头部受损，或者手臂或腿断了，他们会守护玩家 6 小时，还会根据首先选中之人的种族，给予基础急救包或骨人修理包。",
+ "You look terrible, comrade...<1/>Eat.": "你看起来糟透了，同志……<1/>吃吧。",
+ "They will also toss a ration pack to a starving player if they see them.": "如果看到饥饿的玩家，他们还会扔给他一份口粮包。",
+ "Due to their very high base stats and decent stat randomization certain races can spawn with stats past the max level achievable by leveling. Many of these skills can actually continue to level again due to how the experience curve works. This makes recruiting an Anti-Slaver extremely game breaking. The following races can spawn with “break” stats, and the max random stat they can spawn with. (Note not all stats over 100 can continue to level, all “combat” stats listed can but others will need more testing to verify. Not including Field Medic as it can go beyond 100 normally)": "由于基础属性非常高，且有相当幅度的属性随机，某些种族刷新时的属性可能超过通过升级所能达到的最高等级。由于经验曲线的运作方式，其中许多技能实际上还能继续升级。这使得招募反奴隶主联盟成员会极大地破坏游戏平衡。以下种族可能带着“突破”属性刷新，并列出其刷新时可能的最大随机属性。（注意，并非所有超过 100 的属性都能继续升级；列出的所有“战斗”属性都可以，其他属性则需要更多测试来验证。不包括战地医生，因为它通常就可以超过 100）",
+ "Scorchlander: 102 Athletics.": "焦土之子：102 奔跑。",
+ "Shek: 102 Attack, 102 Toughness.": "沙克族：102 攻击、102 韧性。",
+ "Hive Soldier Drone: 102 Attack, 102 Toughness.": "蜂巢族兵蜂：102 攻击、102 韧性。",
+ "Hive Worker Drone: 102 Athletics, 102 Toughness, 102 Turrets.": "蜂巢族工蜂：102 奔跑、102 韧性、102 炮塔。",
+ "Hive Prince: 102 Athletics, 102 Toughness.": "蜂巢族王子：102 奔跑、102 韧性。",
+ "Skeleton: 102 Heavy Weapons, 102 Turrets.": "骨人：102 重型武器、102 炮塔。"
+}
