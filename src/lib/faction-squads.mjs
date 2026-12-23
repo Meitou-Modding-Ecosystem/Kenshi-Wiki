@@ -43,6 +43,7 @@ export function merged(entries){
 
 export const countText=({min,max})=>min===undefined?'':min===max?String(min):min+'–'+max;
 
+// Squad names are record names, so translations leave them alone (translate="no").
 // The table placed under the faction article's Squad templates heading. Every game-data string goes in as text.
 export function squadsHtml(rows,href,link){
   const $=load('<div class="faction-squads"></div>',{},false),box=$('.faction-squads');
@@ -52,7 +53,7 @@ export function squadsHtml(rows,href,link){
   const list=(cell,entries,prefix)=>{if(!entries?.length)return;const ul=$('<ul>');for(const e of entries){const li=$('<li>'),n=countText(e);li.append((prefix??'')+(n?n+' × ':''));named(li,e.name);ul.append(li);}cell.append(ul);};
   const table=$('<table data-sortable><thead><tr><th scope="col">Squad</th><th scope="col" class="unsortable">Members</th><th scope="col" class="unsortable">Animals</th><th scope="col" class="unsortable">Found in</th></tr></thead><tbody></tbody></table>');
   for(const row of rows){
-    const c=row.composition,name=$('<th scope="row">').text(row.name),members=$('<td>'),animals=$('<td>'),found=$('<td>');
+    const c=row.composition,name=$('<th scope="row">').append($('<span translate="no">').text(row.name)),members=$('<td>'),animals=$('<td>'),found=$('<td>');
     const tags=[row.unique&&'unique',row.trader&&'runs a shop'].filter(Boolean);
     if(tags.length)name.append($('<span class="squad-tags">').text(' ('+tags.join(', ')+')'));
     if(c.leader){const p=$('<p>').text('Leader: ');named(p,c.leader.name);members.append(p);}
