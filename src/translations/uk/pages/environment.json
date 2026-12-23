@@ -1,8 +1,8 @@
 {
  "Types of Soil": "Типи ґрунту",
  "Zone Statistics": "Статистика зон",
- "Arid, Green, and Swamp Fertility Maps": "Мапи родючості посушливих, зелених і болотяних земель",
- "Other Maps": "Інші мапи",
+ "Arid, Green, and Swamp Fertility Maps": "Карти родючості посушливих, зелених і болотяних земель",
+ "Other Maps": "Інші карти",
  "<1>Environment</1> refers to the different soil types in Kenshi. Data about a location’s environment can be found by <2>Prospecting</2> the area. Players should learn what environment they are in before <3>Farming</3>": "<1>Довкілля</1> — це різні типи ґрунту в Kenshi. Дані про довкілля місця можна дізнатися, провівши <2>розвідку надр</2> на ділянці. Гравцям варто дізнатися, яке довкілля навколо, перш ніж займатися <3>фермерством</3>",
  "Arid land is desert-like or sandy. It is prone to sand storms. The crop yield of <1>Cactus Farms</1> and to a lesser extent, <2>Wheat Farms</2> and <3>Hemp Farms</3>, are based on arid fertility.": "Посушлива земля схожа на пустелю чи пісок. На ній бувають піщані бурі. Урожай <1>кактусових ферм</1> і меншою мірою <2>пшеничних ферм</2> і <3>конопляних ферм</3> залежить від посушливої родючості.",
  "Green land has grass and more trees than other environments. The crop yield of <1>Cotton Farms</1>, <2>Hemp Farms</2>, <3>Vegetable Farms</3>, and <4>Wheat Farms</4> are based on green fertility.": "На зеленій землі є трава й більше дерев, ніж деінде. Урожай <1>бавовняних ферм</1>, <2>конопляних ферм</2>, <3>овочевих ферм</3> і <4>пшеничних ферм</4> залежить від зеленої родючості.",
