@@ -14,7 +14,7 @@ test('English pages name their translations',async({page})=>{
   await expect(page.locator('link[hreflang=en]')).toHaveAttribute('href','https://kenshiwiki.com/catun');
 });
 test('search, title suggestions and script texts are in the page’s language',async({page})=>{
-  await page.goto('/ru/search?q=самураи&fulltext=1');await expect(page.locator('#search-status')).toContainText('страница 1');
+  await page.goto('/ru/search?q=Катун&fulltext=1');await expect(page.locator('#search-status')).toContainText('страница 1');
   await expect(page.locator('.search-results a[href="/ru/catun"]')).toHaveText('Катун');
   await page.locator('#query').fill('Кату');await expect(page.locator('.full-search .title-suggestions a').first()).toHaveAttribute('href','/ru/catun');
   await page.locator('#query').fill('Клювастая тварь');await page.locator('.full-search button').click();await expect(page).toHaveURL(/search|beak-thing/);

@@ -1,0 +1,15 @@
+{
+ "<1>Iron Valleys</1> is an area located north of the <2>Deadlands</2>. Much like the <3>Deadlands</3>, Iron Valleys acts like an environmental barrier because of constant Acid Rain plaguing the area. The area is made harder to traverse because of the rocky valleys it’s named for, but there are some bridges connecting the top portions making it a little easier. The area is also patrolled by <4>Iron Spiders</4>": "<1>Железные долины</1> лежат к северу от зоны <2>Гиблые земли</2>. Как и <3>Гиблые земли</3>, они служат природной преградой: здесь постоянно идёт кислотный дождь. Проход затрудняют и каменистые долины, давшие зоне имя, но вершины кое-где соединены мостами, и так немного легче. По округе бродят <4>железные пауки</4>",
+ "There are no <1>Major Towns</1> in the Iron Valleys. This zone does not spawn <2>Nests</2> or Camps.": "В Железных долинах нет <1>крупных городов</1>. Ни <2>гнёзда</2>, ни лагеря в этой зоне не появляются.",
+ "Robot spiders - 20": "Robot spiders - 20",
+ "A single 0.9x age <1>Iron Spider</1>": "Один <1>железный паук</1> возраста 0.9x",
+ "Drifter solo skeleton": "Drifter solo skeleton",
+ "A single 70 combat stat <1>Tech Hunter</1> Skeleton.": "Один скелет из фракции <1>Техохотники</1> с боевыми навыками 70.",
+ "Cloud Ninjas": "Cloud Ninjas",
+ "Skeleton Killer - 4": "Skeleton Killer - 4",
+ "A single 50 combat stat <1>Broken Skeleton</1>": "Один <1>сломанный скелет</1> с боевыми навыками 50",
+ "A single 70 combat stat <1>Skeleton</1> <2>Skeleton Drifter</2>": "Один персонаж расы <1>скелет</1> с боевыми навыками 70, <2>скелет-скиталец</2>",
+ "The water here is acidic so <1>Human</1>, <2>Shek</2>, and most animal characters will be harmed if they attempt to swim. The ground here is 50% acidic, meaning that characters which are not immune to acid and are not wearing shoes will be hurt, but it will not be as severe as in other locations with acidic ground.": "Вода здесь кислотная, поэтому <1>люди</1>, <2>шеки</2> и большинство животных получат урон, если поплывут. Почва кислотная на 50%: персонажи без обуви и без невосприимчивости к кислоте получат урон, но не такой сильный, как в других местах с кислотной почвой.",
+ "This zone has the ‘deadlands’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "В этой зоне действует сезон «deadlands». Сезоны могут приносить вредные <1>погодные эффекты</1> или быть чисто декоративными.",
+ "Heavy rain deadlands": "Сильный дождь Гиблых земель"
+}

@@ -1,0 +1,21 @@
+{
+ "This is where the Bugmaster has lived for hundreds of years...": "Здесь сотни лет живёт Хозяин жуков...",
+ "Nobody knows what he is or where he came from...": "Никто не знает, что он такое и откуда взялся...",
+ "But what we do know is.. those that do find him never come back.": "Но одно мы знаем: те, кто его находит, не возвращаются.",
+ "Skeleton Player Characters": "Персонажи игрока: скелеты",
+ "<1>Arach</1> is the home of the <2>Bugmaster</2>. This is one of the most dangerous zones in Kenshi because of how frequently groups of <3>Skin Spiders</3> spawn.": "<1>Арах</1> — дом, где живёт <2>Хозяин жуков</2>. Это одна из самых опасных зон в Kenshi, потому что здесь очень часто появляются группы, в которых <3>кожаные пауки</3>.",
+ "Arach has no <1>Major Towns</1>. There are no <2>Nests</2> or Camps set to spawn in this area.": "В зоне Арах нет <1>крупных городов</1>. Ни <2>гнёзда</2>, ни лагеря здесь не появляются.",
+ "These are squads which spawn without being tied to a location, camp, or nest. This list is in order of likelihood. Values listed are their relative chance to spawn.": "Это отряды, которые появляются без привязки к месту, лагерю или гнезду. Список идёт в порядке вероятности. Числа показывают относительный шанс появления.",
+ "Spider squad {10} 1 ~ 10 <1>Skin Spiders</1> aged 0.9.": "Spider squad {10} 1 ~ 10 <1>кожаных пауков</1> возраста 0.9.",
+ "Spider swarm {2} 20 ~ 30 <1>Skin Spiders</1> aged 0.7.": "Spider swarm {2} 20 ~ 30 <1>кожаных пауков</1> возраста 0.7.",
+ "This zone has the Vain season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "В этой зоне действует сезон Vain. Сезоны могут приносить вредные <1>погодные эффекты</1> или быть чисто декоративными.",
+ "Red Rain (no acidic effect)": "Красный дождь (без кислоты)",
+ "Clear skies": "Ясное небо",
+ "<1>Skeleton</1> characters cannot be eaten, so they are extremely useful here.": "Персонажей расы <1>скелет</1> съесть нельзя, поэтому здесь они очень полезны.",
+ "Avoid <1>swimming</1>, as spiders can walk through water and attack your swimming characters.": "Избегайте такого дела, как <1>плавание</1>: пауки ходят сквозь воду и нападают на плывущих.",
+ "Weapons with racial bonuses against animals or spiders such as <1>Polearms</1> and <2>Desert Sabres</2> work extremely well here.": "Здесь отлично работает оружие с прибавкой по животным или паукам: <1>древковое</1> и <2>пустынные сабли</2>.",
+ "Skin Spider are relatively slow, large creatures. Do not let yourself be surrounded. Use hit and run tactics to clear groups, or stealth to avoid conflict.": "Кожаные пауки — довольно медлительные, крупные твари. Не дайте себя окружить. Чтобы перебить группу, бейте и отбегайте, а чтобы избежать боя, прокрадывайтесь.",
+ "If you are brave enough and avoid getting surrounded, you can level up your stealth here extremely fast.": "Если вам хватит смелости и вас не окружат, скрытность здесь прокачивается невероятно быстро.",
+ "Throughout the area there are small wooden lookouts you can position ranged characters in and use the hold position command in order to safely snipe groups of spiders as they have trouble pathfinding up there. Without the need for melee one can clear areas of spiders while recovering health on said melee characters at the same time before pushing further inside.": "По всей области стоят небольшие деревянные вышки. Поставьте туда стрелков, включите «Держать позицию» — и спокойно отстреливайте группы пауков: те с трудом находят туда дорогу. Так можно зачищать местность без ближнего боя, пока ваши рукопашники восстанавливают здоровье, а потом двигаться дальше вглубь.",
+ "The name of this region comes from the Ancient Greek word for “spider” (ἀράχνη).": "Название области происходит от древнегреческого слова «паук» (ἀράχνη)."
+}

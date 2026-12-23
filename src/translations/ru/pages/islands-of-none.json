@@ -1,0 +1,11 @@
+{
+ "The <1>Islands of None</1> are a set islands which are considered in the NONE zone. located to the east of <2>Howler Maze</2> and north of <3>Forbidden Isle</3>": "<1>Острова None</1> — группа островов, которые относятся к зоне NONE. Они лежат к востоку от зоны <2>Ревущий лабиринт</2> и к северу от зоны <3>Запретный остров</3>",
+ "The only way to access the islands is by <1>swimming</1> to them.": "Единственный способ попасть на острова — <1>плавание</1>.",
+ "There are several wandering patrols of single crabs that roam the area, with each island being separated by a path of shallow water. Overall, the land itself is quite limited, and the location is inconvenient for travel due to being surrounded by water. Don’t be mistaken by slightly darker brown areas on the map, they are under sea level. Only suitable place for building a base is on the two islands northeast that contain the necessary resources for a self-sustainable outpost. Lonely walking adult crabs are good training for your soldiers; nothing more disturbs you there.": "По округе бродят одинокие крабы, а острова разделены полосами мелководья. Суши здесь в целом мало, и добираться неудобно: кругом вода. Не обманывайтесь чуть более тёмными коричневыми пятнами на карте: они ниже уровня моря. Для базы годятся только два острова на северо-востоке, где есть всё нужное для самодостаточного форпоста. Одинокие взрослые крабы — хорошая тренировка для бойцов; больше вас тут никто не побеспокоит.",
+ "There are no <1>Major Towns</1>, <2>Minor Outposts</2>, or <3>Ancient Locations</3> in None. This zone does not spawn <4>Nests</4> or Camps.": "В зоне None нет ни <1>крупных городов</1>, ни <2>малых форпостов</2>, ни <3>древних мест</3>. Ни <4>гнёзда</4>, ни лагеря в этой зоне не появляются.",
+ "Wind Range (mph)": "Разброс ветра (миль/ч)",
+ "Wind Average": "Средний ветер",
+ "Rain (keg/hr)": "Дождь (кег/ч)",
+ "Acid Rain %": "Кислотный дождь, %",
+ "Occasionally, roaming <1>Empire Peasants</1> with small bounties (c.2,000) might somehow make their way here from Howler’s Maze.": "Иногда сюда из Ревущего лабиринта каким-то образом забредают <1>Имперские селяне</1> с небольшой наградой за голову (2 000 к.)."
+}

@@ -1,0 +1,22 @@
+{
+ "Oh man, I forgot that thing is still here.": "Ох ты, я и забыл, что эта штука ещё здесь.",
+ "You can see it in the distance there": "Вон она, виднеется вдалеке",
+ "It's still chugging away even now.": "Она и сейчас всё пыхтит.",
+ "<1>The Eye</1> is a region surrounding a central structure. When the player gets close enough to the structure, an ally will begin to talk about it. The central structure appears to be a fallen satellite in the shape of a ring whose visibility is heavily obstructed by the sandstorm/duststorm around the structure.": "<1>Глаз</1> — область вокруг центрального сооружения. Когда игрок подходит к нему достаточно близко, кто-то из союзников заводит о нём речь. Похоже, это упавший спутник в форме кольца, который плохо видно из-за песчаной и пыльной бури вокруг.",
+ "A Skeleton party member may imply that a second, functioning Eye satellite is responsible for the laser beams that plague the region of <1>Venge</1> during daylight, referring to “the other one” when traversing the said area.": "Скелет в отряде может намекнуть, что лучи, которые днём жгут зону <1>Мщение</1>, исходят от второго, ещё работающего спутника-Глаза: проходя там, он говорит о «втором».",
+ "The region itself is a wilderness with neither towns nor outposts, sparsely populated by <1>Skimmers</1> and <2>Bonedogs</2>, alongside various groups of bandits.": "Сама область — глушь без городов и форпостов, где изредка попадаются <1>рвачи</1> и <2>костепсы</2>, а также разные группы бандитов.",
+ "There are no <1>Major Towns</1>, <2>Minor Outposts</2>, or Ancient Locations in The Eye. This zone does not spawn Camps.": "В зоне Глаз нет ни <1>крупных городов</1>, ни <2>малых форпостов</2>, ни древних мест. Лагеря в этой зоне не появляются.",
+ "are temporary locations which can spawn randomly and typically belong to <1>Animals</1>. This zone has a maximum number nest of 3.": "— это временные места, которые появляются случайно и обычно принадлежат <1>животным</1>. В этой зоне может быть не больше 3 гнёзд.",
+ "Wolf Pack Patrol Day (1 ~ 7 <1>Bonedogs</1> aged 70) {100}": "Wolf Pack Patrol Day (1 ~ 7 <1>костепсов</1> возраста 70) {100}",
+ "Skimmer Hunter Solo 24hr (1 <1>Skimmer</1> aged 100) {100}": "Skimmer Hunter Solo 24hr (1 <1>рвач</1> возраста 100) {100}",
+ "Blood Bandits (3 ~ 11 <1>Bloodraiders</1>": "Blood Bandits (3 ~ 11 <1>кровавых налётчиков</1>",
+ "Straw Pirate Patrol (1 <1>Straw Lieutenant</1>, 5 ~ 12 <2>Grass Pirates</2>": "Straw Pirate Patrol (1 <1>лейтенант</1>, 5 ~ 12 <2>луговых пиратов</2>",
+ "Manhunter Patrol (5 ~ 14 <1>Manhunters</1>": "Manhunter Patrol (5 ~ 14 <1>охотников на людей</1>",
+ "Empire Slave Escapees (1 ~ 5 Empire Escaped Slaves) {5}": "Empire Slave Escapees (1 ~ 5 беглых рабов Империи) {5}",
+ "Venge Thralls {1} (2 ~ 22 <1>Weak Thralls</1>) (if at least <2>Ponk</2> or <3>Screamer</3> is alive)": "Venge Thralls {1} (2 ~ 22 <1>слабых невольника</1>) (жив хотя бы один из персонажей: <2>Понк</2> или <3>Крикун</3>)",
+ "Reaver Patrol (1 <1>Reaver Ironclad</1>, 4 ~ 7 <2>Reaver Blooded</2>, 1 ~ 6 <3>Reaver Slaves</3>) {30} (<4>Valamon</4> alive, <5>Tsugi</5> dead)": "Reaver Patrol (1 <1>броненосец Разбойников</1>, 4 ~ 7 <2>окроплённых</2>, 1 ~ 6 <3>рабов Разбойников</3>) {30} (<4>Валамон</4> жив, <5>Суги</5> мертва)",
+ "Empire Guard Bandits (Diaspora) (4 ~ 13 <1>Samurai Rogues</1>) {10} (<2>Inaba</2>, <3>Yoshinaga</3>, <4>Nagata</4>, <5>Sanda</5>, <6>Tengu</6> all dead)": "Empire Guard Bandits (Diaspora) (4 ~ 13 <1>самураев-бандитов</1>) {10} (<2>Инаба</2>, <3>Йошинага</3>, <4>Нагата</4>, <5>Санда</5> и <6>Тэньгу</6> мертвы)",
+ "Empire Guard Bandits (Diaspora) (Malnourished S) (4 ~ 13 <1>Samurai Rogues</1>) {10} (<2>Tengu</2> alive, <3>Ren</3> and <4>Ruben</4> dead)": "Empire Guard Bandits (Diaspora) (Malnourished S) (4 ~ 13 <1>самураев-бандитов</1>) {10} (<2>Тэньгу</2> жив, <3>Рэн</3> и <4>Рубэн</4> мертвы)",
+ "This zone has the ‘grey desert’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "В этой зоне действует сезон «grey desert». Сезоны могут приносить вредные <1>погодные эффекты</1> или быть чисто декоративными.",
+ "Despite the “Eye” chugging out a large amount of dust/sand, it does not count as a Duststorm <1>weather</1> effect.": "Хотя «Глаз» извергает много пыли и песка, это не считается <1>погодным</1> эффектом «Пыльная буря»."
+}

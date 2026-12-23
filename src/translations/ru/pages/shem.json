@@ -1,0 +1,19 @@
+{
+ "<1>Shem</1> is a sandy oasis area. It is home to <2>Nomads</2> as well as Smugglers from the <3>Grayflayers</3> gang.": "<1>Сим</1> — песчаный оазис. Здесь живут <2>Кочевники</2> и контрабандисты из банды <3>Серодёры</3>.",
+ "This is a rather isolated and underpopulated area is mostly filled with <1>Dust Bandits</1>, <2>Starving Bandits</2> and <3>Nomads</3>, as well as <4>Beak Things</4> and <5>Bloodspiders</5>, likely wandered in from the neighboring <6>Venge</6> or <7>The Burning Forest</7>": "Это довольно уединённая и малолюдная область, где бродят в основном <1>Пыльные бандиты</1>, <2>Голодные бандиты</2> и <3>Кочевники</3>, а также <4>клювастые твари</4> и <5>кровавые пауки</5>, которые, вероятно, забрели из соседних зон <6>Мщение</6> и <7>Горящий лес</7>",
+ "Smugglers Bar is a location worth remembering, especially for players travelling through nearby <1>Venge</1>. There are numerous Beds and, short of kidnapping <2>Big Gray</2>, there isn’t any reason for the Grayflayers to be hostile to the player.": "Бар контрабандистов стоит запомнить, особенно если вы идёте через соседнюю зону <1>Мщение</1>. Кроватей там много, и, если только вы не похитите персонажа по имени <2>Туз Серый</2>, у Серодёров нет причин враждовать с игроком.",
+ "There are no <1>Major Towns</1> or Ancient Locations in Shem. This zone does not spawn <2>Nests</2>": "В зоне Сим нет ни <1>крупных городов</1>, ни древних мест. <2>Гнёзда</2> в этой зоне не появляются",
+ "These are temporary locations which can spawn randomly. They usually spawn with <1>Camp Beds</1> which are free to use. This zone has a max number nest of 5.": "Это временные места, которые появляются случайно. Обычно в них есть <1>спальники</1>, которыми можно пользоваться бесплатно. В этой зоне может быть не больше 5 гнёзд.",
+ "Dust Bandit Squad {7}": "Dust Bandit Squad {7}",
+ "Starving Bandit Mob {1}": "Starving Bandit Mob {1}",
+ "Starving Bandit Big Mob {1}": "Starving Bandit Big Mob {1}",
+ "Starving Bandit Giant Mob {1}": "Starving Bandit Giant Mob {1}",
+ "Small Blood Spiders {1}": "Small Blood Spiders {1}",
+ "Nomads {1}": "Nomads {1}",
+ "Drifter (<1>Tech Hunters</1>": "Drifter (<1>Техохотники</1>",
+ "Drifter Solo {1}": "Drifter Solo {1}",
+ "Slaver Caravan {1} (<1>Longen</1> alive, <2>Tinfist</2> dead)": "Slaver Caravan {1} (<1>Лонген</1> жив, <2>Жестькулак</2> мёртв)",
+ "Clear times SHORT hot 0.5": "Ясная погода, КОРОТКАЯ, жарко 0.5",
+ "Ground sand": "Позёмка из песка",
+ "Shem is a <1>popular location for player outposts</1> given its central location, lack of tax-collecting factions, and relatively flat ground.": "Сим — <1>популярное место для форпостов игрока</1>: он в центре карты, здесь нет фракций, собирающих налоги, и земля довольно ровная."
+}
