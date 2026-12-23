@@ -1,0 +1,10 @@
+{
+ "Functionality": "功能",
+ "<1>Wind Generator</1> is an energy production building that generates <2>Power</2> based on the current wind speed, which can be seen in the <3>Prospecting</3> information screen or by clicking on the wind generator. Wind power is tied to weather and is not a consistent resource.": "<1>风力发电机</1>是一种能源生产建筑，根据当前风速产生<2>电力</2>，风速可以在<3>勘探中</3>信息界面或点击风力发电机查看。风力与天气有关，不是稳定的资源。",
+ "A <1>Wind Generator II</1> can produce +1 power for every 1% of wind in the area, meaning it can generate up to a maximum of 100 power.": "区域内每 1% 的风力可使<1>2级风力发电机</1>产生 +1 电力，这意味着它最多可产生 100 电力。",
+ "If upgrading a Wind Generator instead of building a Wind Generator II from scratch, the building cost is only 8 <1>Electrical Components</1> and the <2>Iron Plates</2> are waived.": "如果是升级风力发电机，而不是从头建造2级风力发电机，建造花费只有 8 个<1>电气元件</1>，不需要<2>铁板</2>。",
+ "EnergyOutput": "能量输出",
+ "Minimum Speed needed (mph)": "所需最低风速（mph）",
+ "Maximum Speed (mph)": "最高风速（mph）",
+ "Functionality table": "功能表格"
+}

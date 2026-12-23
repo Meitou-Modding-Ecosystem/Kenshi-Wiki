@@ -1,0 +1,6 @@
+{
+ "Why are you here?! This is King's land! Get out! Greeee!": "你们为什么在这里？！这是国王的土地！滚出去！咯咿咿咿！",
+ "<1>Hive Eviction</1> is an <2>Event</2> that can trigger if the <3>Player</3> has defeated the <4>Southern Hive Visit</4> event. It cannot trigger if the <5>Queen of the South</5> has been killed or captured.": "<1>蜂巢族驱逐</1>是一个<2>事件</2>，如果<3>玩家</3>击败了<4>南部蜂巢族来访</4>事件，就可能触发。如果<5>南部蜂巢女王</5>已被杀死或抓获，则无法触发。",
+ "Once the conditions are fulfilled, the <1>Southern Hive</1> will send an assault to the player’s <2>Base</2>. This assault will consist of 3 squads, each squad made up of 8 <3>Droneguards</3>, 1 <4>War Gorillo</4>, and led by a <5>Prince</5>": "条件满足后，<1>南部蜂巢族</1>会向玩家的<2>基地</2>发起进攻。进攻由 3 支小队组成，每队有 8 名<3>工蜂警卫</3>、1 只<4>战斗喙嘴猩猩</4>，由一名<5>王子</5>率领",
+ "When the assault arrives the War Leader will give a short speech complaining about the player being in <1>King’s</1> territory, then order the attack to begin, attacking gates and characters, and liberating captives. If the assault is victorious, they will occupy the base until defeated.": "进攻部队抵达后，战争领袖会发表简短的讲话，抱怨玩家身处<1>国王的</1>领地，然后下令开始进攻，攻击大门和角色，并解救俘虏。如果进攻获胜，他们会占领基地，直到被击败。"
+}

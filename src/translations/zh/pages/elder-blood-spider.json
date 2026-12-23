@@ -1,0 +1,7 @@
+{
+ "<1>Elder Blood Spiders</1> are larger <2>Blood Spiders</2> that spawn at a much older age than possible in normal gameplay.": "<1>老年血之蜘蛛</1>是体型更大的<2>血之蜘蛛</2>，刷新时的年龄比正常游戏中可能达到的大得多。",
+ "Despite their size, their HP is still quite low. A reasonably skilled character can generally bring one down in a single swing to their vitals. And like their smaller brethren, they spawn in a large group, causing them to be a major threat to even late game characters.": "尽管体型大，它们的生命值仍然很低。技能尚可的角色一般能以一次命中要害的挥击放倒一只。与较小的同类一样，它们成群刷新，即使对游戏后期的角色也是重大威胁。",
+ "They are only found in one location, the <1>Tower of Spiders</1>": "它们只在一个地点出现：<1>蜘蛛之塔</1>",
+ "Static": "固定",
+ "They spawn between 1.6 to 2.0 age with 40 combat stats along with 3 stat randomization. As age is a multiplier for stats, this means that they can have their effective stats reach into the high 80s.": "它们刷新时年龄为 1.6 到 2.0，战斗属性为 40，属性随机值为 3。由于年龄是属性的乘数，它们的有效属性可以达到 80 多。"
+}

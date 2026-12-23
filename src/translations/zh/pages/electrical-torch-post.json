@@ -1,0 +1,5 @@
+{
+ "<1>Electrical Torch Post</1> is a <2>Lighting</2> building. It is similar to a standard <3>Torch Post</3>, except it requires <4>power</4>. It can be constructed after researching <5>Indoor Lighting</5>": "<1>电灯柱</1>是一种<2>照明</2>建筑。它与标准的<3>火把柱</3>相似，只是需要<4>电力</4>。研究<5>室内照明</5>后可以建造它",
+ "Power usage -1": "用电量 -1",
+ "Efficiency 100%": "效率 100%"
+}

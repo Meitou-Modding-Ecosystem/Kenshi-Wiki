@@ -1,0 +1,7 @@
+{
+ "Oil Drill Construction Info": "石油钻建造信息",
+ "Related Buildings": "相关建筑",
+ "Estimated Build Time - 1 Hours": "预计建造时间 - 1 小时",
+ "As of version 1.0.10 the <1>Oil Refinery</1> is currently not implemented in the base game (except for three found at <2>Mongrel</2>). It is however possible to access and build the <3>Oil Refinery</3> by using the in-game editor (Shift + F12). This building can be found under the ‘Mining’ section of the build menu.": "截至 1.0.10 版本，<1>石油精炼机</1>尚未在基础游戏中实装（<2>蒙格勒</2>中的三台除外）。不过，可以用游戏内编辑器（Shift + F12）找到并建造<3>石油精炼机</3>。这种建筑位于建造菜单的“采矿”部分。",
+ "Despite there currently being at least three Oil Refineries in the game, they currently serve very little purpose. Oil Refineries can act as a storage container for <1>Fuel</1>, holding 100 Fuel. Other than this, they do nothing, despite their 100% efficiency.": "尽管游戏中目前至少有三台石油精炼机，但它们用处很小。石油精炼机可以作为<1>燃料</1>的储存容器，容纳 100 份燃料。除此之外，尽管显示效率为 100%，它们什么也不做。"
+}

@@ -1,0 +1,6 @@
+{
+ "Efficiency 100%": "效率 100%",
+ "<1>Light Post</1> is a <2>Lighting</2> building which can be constructed by the player. It is unlocked through research of <3>Light Post</3>": "<1>照明灯柱</1>是一种玩家可以建造的<2>光照</2>建筑。研究<3>照明灯柱</3>后解锁",
+ "There are Light Posts type I and III. Since they are found in a list BUILD menu, similar to Walls, Type III might be easy to miss as a viable <1>construction</1> option.": "照明灯柱有 I 型和 III 型。由于它们位于建造菜单的列表中，与墙体类似，III 型作为可行的<1>建造</1>选项可能容易被忽略。",
+ "Power Usage -4": "用电量 -4"
+}

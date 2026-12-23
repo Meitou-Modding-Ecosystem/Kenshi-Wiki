@@ -1,0 +1,5 @@
+{
+ "Appearances": "出现地点",
+ "<1>Faulty Prisoner Shackles</1> is <2>Clothing</2> that is equipped in the <3>Footwear</3> slot. It has a Level 5 Lock and a Level 10 Strength, which is a lower level compared to the standard shackles. This item is part of the “slaver loot store” ITEM_PLACEMENT_GROUP which is not found in game, so it is impossible to obtain in an unmodded playthrough.": "<1>有问题的的犯人枷锁</1>是装备在<3>鞋类</3>栏位的<2>服装</2>。它的锁为5级，强度为10级，低于标准枷锁。该物品属于“slaver loot store”物品放置组，而该组在游戏中找不到，因此在没有模组的游戏中不可能获得它。",
+ "<1>Faulty Prisoner Shackles</1> are identical to <2>Prisoner Shackles</2> visually.": "<1>有问题的的犯人枷锁</1>在外观上与<2>囚犯枷锁</2>相同。"
+}

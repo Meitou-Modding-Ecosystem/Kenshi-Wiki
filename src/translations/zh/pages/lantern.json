@@ -1,0 +1,18 @@
+{
+ "<1>Lantern</1> is an item which can be equipped in the Belt slot. Unlike <2>Lanterns of Radiance</2>, regular Lantern items are not found in stores and must be looted from locations.": "<1>灯笼</1>是一种可以装备在腰带栏位的物品。与<2>发光的灯笼</2>不同，普通灯笼在商店里找不到，必须从各地点搜刮。",
+ "This item has a quality of 25, unlike the <1>Lanterns of Radiance</1>": "与<1>发光的灯笼</1>不同，该物品的品质为 25",
+ "It can be found in:": "它可以在以下地方找到：",
+ "<1>Lady Sanda</1> not alive": "<1>三田夫人</1>未存活",
+ "<1>Lord Shiro</1> not alive": "<1>四郎大人</1>未存活",
+ "<1>Crab Queen</1> not alive": "<1>螃蟹女王</1>未存活",
+ "<1>Crab Queen</1> is alive": "<1>螃蟹女王</1>存活",
+ "<1>Holy Lord Phoenix</1> not alive": "<1>圣主菲尼克斯</1>未存活",
+ "<1>High Inquisitor Valtena</1> not alive": "<1>高级审判官瓦尔特纳</1>未存活",
+ "<1>Emperor Tengu</1> not alive": "<1>天狗皇帝</1>未存活",
+ "<1>Lord Nagata</1> not alive": "<1>永田大人</1>未存活",
+ "<1>Boss Simion</1> not alive": "<1>西蒙大人</1>未存活",
+ "<1>Savant</1> not alive": "<1>学者</1>未存活",
+ "<1>Queen of the South</1> is alive": "<1>南部蜂巢女王</1>存活",
+ "<1>Lord Inaba</1> not alive": "<1>稻羽大人</1>未存活",
+ "<1>Yabuta of the Sands</1> is alive": "<1>砂之薮田</1>存活"
+}

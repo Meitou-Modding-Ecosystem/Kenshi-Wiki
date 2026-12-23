@@ -1,0 +1,8 @@
+{
+ "The <1>Tagelmust</1> is a Light Armour Class Hat item. It can be made by using a <2>Clothing Bench</2>. This armour can be <3>dyed</3>": "<1>裹头巾</1>是一件轻甲级别的帽子类物品。它可以用<2>衣物工作台</2>制作。这件铠甲可以<3>染色</3>",
+ "It also has a chainmail <1>blackened</1> and <2>rusted</2> version.": "它还有链甲制的<1>黑色</1>和<2>生锈</2>版本。",
+ "Made from what looks like one sheet of cloth, the Tagelmust is wrapped around the character’s head in a manner that leaves the face exposed while covering the neck, forehead and the top of the head.": "裹头巾看起来由一整块布制成，缠在角色头上，脸部露出，同时遮住颈部、额头和头顶。",
+ "There is a bug/feature found in v1.0.51. When <1>Cat</1> wears an ordinary Tagelmust it becomes black while its name and all the stats remain the same.": "v1.0.51 中发现了一个漏洞/特性。当<1>阿猫</1>佩戴普通裹头巾时，它会变成黑色，而名称和所有属性保持不变。",
+ "A blueprint can only be found at <1>The Great Library</1>": "蓝图只能在<1>大图书馆</1>找到",
+ "It can be unlocked by researching <1>Hats and Headgear (Tech)</1>, and crafted at a <2>Clothing Bench</2>": "研究<1>帽子与头饰（科技）</1>可以解锁它，并在<2>衣物工作台</2>制作"
+}

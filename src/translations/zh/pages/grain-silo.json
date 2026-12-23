@@ -1,0 +1,9 @@
+{
+ "Automatic Grain Silo Construction Info": "自动谷粮仓建造信息",
+ "Automatic Grain Silo Building Info": "自动谷粮仓建筑信息",
+ "Grain silos grind <1>Wheatstraw</1> to produce <2>Strawflour</2>, which is solely used to bake <3>Bread</3>. The non-automatic grain silo trains the <4>Farming</4> skill of the operator.": "谷粮仓把<1>麦秸</1>磨成<2>麦秸面粉</2>，后者只用于烘焙<3>面包</3>。非自动的谷粮仓会训练操作者的<4>耕作</4>技能。",
+ "Requires <1>Automatic Flour Grinding</1> researched": "需要研究<1>全自动面粉研磨技术</1>",
+ "Estimated Build Time - 6 Hours": "预计建造时间 - 6 小时",
+ "Produces - <1>Strawflour</1>": "产出 - <1>麦秸面粉</1>",
+ "Requires - <1>Wheatstraw</1>": "需要 - <1>麦秸</1>"
+}

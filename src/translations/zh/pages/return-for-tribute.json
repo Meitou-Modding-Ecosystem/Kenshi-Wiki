@@ -1,0 +1,14 @@
+{
+ "Shek Scouts": "沙克族侦查兵",
+ "Shek Warriors": "沙克族战士",
+ "You are defeated. You will serve us, lowly <1>Flatskins</1>. I will be your overlord now. My people will be your masters. You will provide us with food and supplies when we need it. In return, we will spare your paltry life.": "你们被打败了。你们要侍奉我们，卑微的<1>平肤人</1>。从现在起我就是你们的霸主，我的族人就是你们的主人。我们需要时，你们要提供食物和补给。作为回报，我们会饶过你们微不足道的性命。",
+ "<1>Return for Tribute</1> is an event that triggers if you paid tribute in the <2>Tribute Round</2> or was defeated in <3>Return For Blood</3> or <4>Shek Challengers</4> events.": "<1>祭品之回归</1>是一个事件，如果你在<2>祭品回合</2>中进了贡，或在<3>血之回归</3>或<4>沙克族挑战者</4>事件中被击败，就会触发。",
+ "<1>Shek Challengers</1> 48-72 hours, 100% chance": "<1>沙克族挑战者</1> 48-72 小时，100% 的几率",
+ "It also requires that <1>Bayan</1>, <2>Esata</2>, <3>Seto</3>, <4>Bugmaster</4>, and <5>Phoenix</5> to all not be killed, and be <6>not</6> allied with <7>Shek Kingdom</7> to trigger.": "触发还要求<1>巴彦</1>、<2>艾萨塔</2>、<3>濑户</3>、<4>虫师</4>和<5>菲尼克斯</5>都没有被杀死，并且<6>没有</6>与<7>沙克王国</7>结盟。",
+ "When viable, <1>Shek Kingdom</1> will send 1 squad composed of:": "条件具备时，<1>沙克王国</1>会派出 1 支小队，包括：",
+ "After arrival, the leader will give a short speech based on whether you were previously defeated by them or not.": "抵达后，领袖会根据你此前是否被他们击败过，发表简短的讲话。",
+ "If you refuse or ignore their demands, the <1>Return for Blood</1> event will trigger in 24-30 hours (hadn’t refused tribute). If you had previously refused, it will instead trigger earlier in 12-24 hours.": "如果你拒绝或不理会他们的要求，24-30 小时后会触发<1>血之回归</1>事件（此前没有拒绝过进贡的情况）。如果你之前拒绝过，则会更早，在 12-24 小时后触发。",
+ "If tribute is paid, the assault’s forces will wander around the base, looting food from any food storage containers they can find. Eventually they will leave, and another <1>Return for Tribute</1> event will trigger in 100-150 hours.": "如果进了贡，来访部队会在基地里四处走动，从能找到的任何食物储存容器中搜刮食物。最终他们会离开，100-150 小时后会触发另一次<1>祭品之回归</1>事件。",
+ "Like most tax Events, if the campaign is defeated by a third party faction like bandits or wild animals on the way to the player’s outpost, it will prevent any future tax visits from the faction until the player’s next import. This is due to the long repeat limit timer, and the fact that it doesn’t consider being defeated by a third party as the player killing them. This can be exploited by purposefully luring hostiles to the event’s forces while they en route to the player’s base. Though in the case of the <1>Shek Kingdom</1> here, it is possible to reactivate the tribute events by failing to defeat a <2>Shek Challengers</2> event.": "与大多数税收事件一样，如果队伍在前往玩家前哨站的途中被第三方派系（如土匪或野生动物）击败，在玩家下次导入游戏之前，该派系不会再来征税。这是由于重复限制计时很长，而且被第三方击败不算玩家杀死他们。可以利用这一点，在他们前往玩家基地途中故意把敌人引向他们。不过对<1>沙克王国</1>来说，在<2>沙克族挑战者</2>事件中战败可以重新激活进贡事件。",
+ "An exploit: It is possible to pick up all your food before paying tribute, and the assault’s forces will not react to it. Even if they find nothing, they will leave satisfied.": "一个可利用的漏洞：可以在进贡之前把所有食物都拿走，来访部队不会有反应。即使什么都没找到，他们也会满意地离开。"
+}

@@ -1,0 +1,6 @@
+{
+ "There you are. I've been looking for you. Looks like you've been causing a bit of a stir lately, eh. WELL YOU AIN'T GONNA GET AWAY WITH IT! Time to pay for what you've done, bastard!": "你在这儿啊。我一直在找你。看来你最近惹了不少事，嗯。哼，你别想就这么算了！该为你干的事付出代价了，混蛋！",
+ "<1>Revenge of the Hounds</1> is an <2>Event</2> can trigger as a result of killing or capturing <3>Big Grim</3>, or by defeating the <4>Hound Check In</4> event. It has a 100% chance of triggering each day if the <5>Player</5> has a <6>Base</6> within 1,000 meters of <7>Rot</7>, this chance scales down with distance until it reaches 0% at 6,000 meters.": "<1>猎犬帮复仇</1>是一个<2>事件</2>，可能因杀死或抓获<3>大格琳</3>，或击败<4>猎犬帮签到</4>事件而触发。如果<5>玩家</5>的<6>基地</6>位于<7>腐烂镇</7> 1,000 米以内，每天有 100% 的几率触发，几率随距离递减，在 6,000 米处达到 0%。",
+ "Once the conditions have been fulfilled, the <1>Hounds</1> will send an assault to the player’s base. This assault will consist of 2 squads, each made up of 19 <2>Hounds</2>": "条件满足后，<1>猎犬</1>会向玩家的基地发起进攻。进攻由 2 支小队组成，每队有 19 名<2>猎犬</2>",
+ "When the assault arrives, the War Leader will give a speech, then order the attack to begin, attacking gates and characters, and liberating captives.": "进攻部队抵达后，战争领袖会发表讲话，然后下令开始进攻，攻击大门和角色，并解救俘虏。"
+}

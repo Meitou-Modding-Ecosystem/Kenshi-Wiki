@@ -1,0 +1,5 @@
+{
+ "<1>Small Generator</1> is a <2>building</2> which turns <3>Fuel</3> into <4>power</4>. It can be constructed after researching <5>Fuel Generator Theory</5> and upgraded through research into <6>Upgraded Small Generators</6>. This upgrade can be repeated for a total output of 70.": "<1>小型发电机</1>是把<3>燃料</3>转化为<4>电力</4>的<2>建筑物</2>。研究<5>燃料发电机技术</5>后可以建造它，并可通过研究升级为<6>进阶小型发电机</6>。这项升级可以重复进行，总输出为 70。",
+ "Fuel can be made with a <1>Biofuel Distillery</1> (using Wheatstraw, Greenfruit, or Hemp) or found in some Construction Shops.": "燃料可以用<1>生物燃料蒸馏间</1>制作（使用麦秸、绿果或大麻），也可以在一些建筑商店中找到。",
+ "Power output: 40": "输出电力：40"
+}

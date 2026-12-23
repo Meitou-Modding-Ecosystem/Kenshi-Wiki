@@ -1,0 +1,14 @@
+{
+ "Fist injury": "拳头受伤",
+ "Use Case": "使用场景",
+ "<1>Mercenary Plate</1> is a Heavy Armour that is equipped in the Body Armour slot.": "<1>局佣兵之甲</1>是一件装备在躯干铠甲栏位的重甲。",
+ "It is often seen worn by <1>Shop Guards</1>, <2>Caravan Guards</2>, <3>Manhunters</3>, <4>Slavemongers</4>, <5>Slaver Guards</5>, <6>Slaver Heavy Guards</6> and other guard variants.": "<1>商店警卫</1>、<2>商队警卫</2>、<3>猎人帮</3>、<4>奴隶贩子</4>、<5>奴隶主的警卫</5>、<6>奴隶主的保镖警卫</6>以及其他警卫常常穿着它。",
+ "It can be crafted in the <1>Heavy Armour Smithy</1> after researching the appropriate blueprint.": "研究相应蓝图后，可以在<1>重甲铁匠铺</1>制作它。",
+ "This item can be <1>dyed</1>": "这件物品可以<1>染色</1>",
+ "Mercenary Plate is built from several different pieces of armour plating. From the shoulders to mid-chest are heavily protected by pieces of armour plating designed with the appearance of muscles. The shoulders are protected by giant pauldrons. Wristguards held by leather bands cover the forearms and hands of the character. Despite all this, the armour leaves the stomach fairly exposed.": "雇佣兵之甲由数块不同的装甲板制成。从肩膀到胸部中段都由做成肌肉外形的装甲板严密保护。肩部有巨大的肩甲。用皮带固定的护腕覆盖角色的前臂和手。尽管如此，这件铠甲让腹部相当暴露。",
+ "This item can also be found in different colours throughout the world. For example a blue variant can be found on <1>Slavemongers</1>, and a black variant on <2>Shop Guards</2>": "这件物品在世界各地还有不同颜色的版本。例如，<1>奴隶贩子</1>身上可以找到蓝色版本，<2>商店警卫</2>身上可以找到黑色版本",
+ "As noted in-game, the Mercenary Plate is a versatile medium-heavy armour, trading some defence for increased offensive capabilities, with only a -4 penalty to attack skill, and lacking the .85 damage modifier of the <1>Samurai Armour</1>, for example. In terms of protection, it gives roughly one third less protection against cut damage, although the blunt damage protection is almost on par, making it a good choice against foes using mainly blunt damage, especially against enemies who have stats roughly on parity with the player and against whom the effect of stat debuffs are more significant.": "如游戏内所述，雇佣兵之甲是一件多用途的中重型铠甲，以部分防御换取更强的进攻能力，攻击技能惩罚只有 -4，也没有<1>武士盔甲</1>等铠甲的 .85 伤害乘数。就防护而言，它对切割伤害的防护大约少三分之一，但对钝器伤害的防护几乎相当，因此很适合对付主要使用钝器伤害的敌人，尤其是属性与玩家大致相当、属性减益影响更明显的敌人。",
+ "A player may consider using the Mercenary Plate with <1>Leather Turtleneck</1> or <2>Martial Artist Bindings</2> if he wants to maintain a dextrous medium-heavy fighter. The <3>Samurai Legplates</3> also pair well with the Mercenary Plate, due to having 50% stomach coverage, helping to cover the gap in the Mercenary Plate’s protection.": "如果玩家想保持一名灵巧的中重型战士，可以考虑把雇佣兵之甲与<1>皮革圆翻领衬衫</1>或<2>武术家绑带</2>搭配使用。<3>武士腿铠</3>与雇佣兵之甲也很相配，因为它有 50% 的腹部覆盖率，有助于弥补雇佣兵之甲防护上的缺口。",
+ "Despite its name, and the claim that it has become standard amongst their kind, no members of the <1>Mercenary Guild</1> wear Mercenary Plate.": "尽管它有这样的名字，并且据称已成为同行中的标准装备，<1>雇佣兵行会</1>却没有任何成员穿雇佣兵之甲。",
+ "Blueprints can be found at an Armour Shop.": "蓝图可以在铠甲商店找到。"
+}

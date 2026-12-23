@@ -1,0 +1,5 @@
+{
+ "<1>Weapon Cabinet</1> is a <2>Storage</2> building which contains <3>Weapons</3>. It can be constructed after researching <4>Gear Storage (Tech)</4>": "<1>武器箱</1>是一种存放<3>武器</3>的<2>储具</2>建筑。研究<4>装备贮藏技术（科技）</4>后可以建造它",
+ "This chest has a storage space of <1>18x18</1> squares.": "这个箱子有 <1>18x18</1> 格的存储空间。",
+ "Mechanically, this building is identical to <1>Weapon Stand</1>, the only difference being cosmetics.": "从机制上看，这种建筑与<1>武器储存箱</1>完全相同，唯一的区别是外观。"
+}

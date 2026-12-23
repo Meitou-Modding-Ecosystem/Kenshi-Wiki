@@ -1,0 +1,6 @@
+{
+ "Know where you built your walls, scumsuckers? You built 'em on swamper land. Got the stones to set up on swamper land? Let's put you to the test, shall we?": "知道你们把墙筑在哪儿了吗，人渣？你们筑在了沼泽人的地盘上。敢在沼泽人的地盘上安家，有胆量吗？那咱们就来考验考验你们，怎么样？",
+ "<1>Red Sabre Raid</1> is an <2>Event</2> that can trigger if the <3>Player</3> has a <4>Base</4> within 4,200 meters of the <5>Red Sabre Hideout</5>. It has a 40% to trigger each day if within 3,700 meters, this chance scales down with distance until it hits 0% at 4,200 meters. It cannot trigger if the <6>Red Sabre Boss</6> has been killed or captured.": "<1>赤色剑客团偷袭</1>是一个<2>事件</2>，如果<3>玩家</3>的<4>基地</4>位于<5>赤色剑客团藏身处</5> 4,200 米范围内，就可能触发。在 3,700 米以内时，每天有 40% 的几率触发，几率随距离递减，在 4,200 米处降为 0%。如果<6>赤色剑客团老大</6>已被杀死或抓获，则无法触发。",
+ "Once the conditions have been fulfilled, the <1>Red Sabres</1> will send an assault to the player’s base. This assault will consist of 2 squads, each made up of 7-11 <2>Red Sabres</2>": "条件满足后，<1>赤色剑客团</1>会向玩家的基地发起进攻。进攻由 2 支小队组成，每队有 7-11 名<2>赤色剑客团</2>",
+ "When the assault arrives, the War Leader will give a short speech, before ordering the assault to begin, breaking down gates, attacking characters, and liberating captives.": "进攻部队抵达后，战争领袖会发表简短的讲话，然后下令开始进攻，破坏大门、攻击角色并解救俘虏。"
+}

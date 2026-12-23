@@ -1,0 +1,12 @@
+{
+ "Fist injury": "拳头受伤",
+ "<1>Martial Artist Bindings</1> is a <2>shirt</2> which provides no armour protection and is therefore considered <3>clothing</3>": "<1>武术家绑带</1>是一件不提供任何铠甲防护的<2>衬衫</2>，因此被视为<3>服装</3>",
+ "Martial Artist Bindings are white cloth hand, abdominal, and foot wrappings on the character. The appearance is similar to what professional fighters wear to prevent injuries sustained from striking and being struck.": "武术家绑带是缠在角色手部、腹部和脚部的白色布条。外观类似职业格斗选手为防止击打和被击打时受伤而使用的缠带。",
+ "Female characters will have the bindings wrapped around their breasts instead of their abdomen, covering the original breasts wrappings in cloth of a whiter and cleaner material. As with males, the bindings also cover hands and feet.": "女性角色的绑带缠在胸部而不是腹部，用更白、更干净的布料盖住原本的裹胸。与男性一样，绑带也覆盖手和脚。",
+ "If the character that is wearing this clothing has prosthetics or is limbless, the MA bindings will not cover the limbless/prosthetic part (oddly, the effects of MA bindings will still apply nonetheless).": "如果穿着这件服装的角色装有义肢或缺少肢体，武术家绑带不会覆盖缺失或义肢的部位（奇怪的是，绑带的效果仍然生效）。",
+ "It can be crafted at a <1>Clothing Bench</1> after researching <2>Clothing Manufacture</2>": "研究<2>衣物制造</2>后，可以在<1>衣物工作台</1>制作它",
+ "The attack damage effect impacts Martial Arts and melee weapon damage.": "攻击伤害效果会影响武术和近战武器的伤害。",
+ "It has no impact on ranged weapons or turrets.": "它对远程武器或炮塔没有影响。",
+ "As the attack damage effect is a multiplier it will stack with other bonuses like Sleeveless Dustcoat.": "由于攻击伤害效果是一个乘数，它会与无袖防尘外衣等其他加成叠加。",
+ "Combined they grant 1.1025x damage. (1.05x1.05).": "两者合计提供 1.1025 倍伤害（1.05x1.05）。"
+}

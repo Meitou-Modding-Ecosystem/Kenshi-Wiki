@@ -1,0 +1,22 @@
+{
+ "Assassins Rags": "刺客的破布",
+ "Traders Leathers": "商人皮甲",
+ "Armour and Clothing Produced": "生产的铠甲和服装",
+ "The <1>Leather Armour Crafting Bench</1> is a crafting <2>building</2> type introduced in patch 0.50. This crafting station allows characters to craft both leather-based armour and clothing by hand. Prior to version 0.67.2 the Leather Armour Crafting Bench used <3>Fabric</3> rather than <4>Leather</4> to make armour.": "<1>皮铠甲锻造台</1>是在 0.50 补丁中加入的一种制作<2>建筑物</2>。角色可以用它手工制作皮革类铠甲和服装。在 0.67.2 版本之前，皮铠甲锻造台使用<3>布料</3>而不是<4>皮革</4>来制作铠甲。",
+ "N.B. <1>Hack Stopper Jacket</1>, <2>Hack Stopper Pants</2> and <3>Sleeveless Dustcoat</3> are not possible to craft without modding.": "注意：不使用模组就无法制作<1>防攻击夹克</1>、<2>防攻击裤</2>和<3>无袖防尘外衣</3>。",
+ "Armour Class": "铠甲级别",
+ "Material Type": "材料类型",
+ "Resources needed to craft": "制作所需资源",
+ "Crafting Time": "制作时间",
+ "How to unlock": "解锁方式",
+ "2.125 Leather + 0.425 Fabrics": "2.125 皮革 + 0.425 布料",
+ "Research needed.": "需要研究。",
+ "5.95 Leather + 1.19 Fabrics": "5.95 皮革 + 1.19 布料",
+ "4.3 Leather + 0.86 Fabrics": "4.3 皮革 + 0.86 布料",
+ "Research or Blueprint needed.": "需要研究或蓝图。",
+ "2.5 Leather + 0.5 Fabrics": "2.5 皮革 + 0.5 布料",
+ "Available from start.": "一开始即可使用。",
+ "3.1 Leather + 0.62 Fabric": "3.1 皮革 + 0.62 布料",
+ "0.6 leather and 0.12 fabric.": "0.6 皮革和 0.12 布料。",
+ "Armour and Clothing Produced table": "生产的铠甲和服装表格"
+}

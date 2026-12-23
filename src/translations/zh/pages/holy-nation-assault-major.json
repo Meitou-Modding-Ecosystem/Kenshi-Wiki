@@ -1,0 +1,17 @@
+{
+ "If the raid is victorious, they will occupy the player’s base, patrolling around it, using the furniture, freeing captives, and imprisoning your characters.": "如果袭击获胜，他们会占领玩家的基地，在周围巡逻、使用家具、释放俘虏，并囚禁你的角色。",
+ "Leave this land, unholy ones! The Lord of Light repels you!": "离开这片土地，不洁之人！光明之主驱逐你们！",
+ "Inquisitor War Leader": "审判官战争领袖",
+ "<1>Holy Nation Assault (Major)</1>, simply referred to as ‘Holy Nation Assault’ in-game, is an <2>event</2> that can occur if the player has defeated the <3>Holy Assault</3>, <4>Holy Nation Assault (Minor)</4>, or <5>Holy Nation Assault (Major)</5> events. It is closely related to, but not to be confused with, two other events of the same name, <6>Holy Nation Assault (Minor)</6>, and <7>Holy Nation Assault (Inquisitor)</7>": "<1>圣国攻击（大规模）</1>在游戏中只称为“圣国攻击”，是一个<2>事件</2>，如果玩家击败了<3>神圣攻击</3>、<4>圣国攻击（小规模）</4>或<5>圣国攻击（大规模）</5>事件，就可能发生。它与另外两个同名事件<6>圣国攻击（小规模）</6>和<7>圣国攻击（审判官）</7>密切相关，但不要混淆",
+ "<1>Holy Nation Assault (Major)</1> 72-200 hours, 30% chance<2/><3>Holy Nation Assault (Inquisitor)</3> 72-200 hours, 20-40% chance": "<1>圣国攻击（大规模）</1> 72-200 小时，30% 的几率<2/><3>圣国攻击（审判官）</3> 72-200 小时，20-40% 的几率",
+ "The event cannot trigger if the <1>Phoenix</1>, <2>Seta</2>, and <3>Valtena</3> are all killed or captured.": "如果<1>菲尼克斯</1>、<2>塞塔</2>和<3>瓦尔特纳</3>全部被杀死或抓获，该事件无法触发。",
+ "If the requirements above are met, <1>The Holy Nation</1> will send an assault to the player’s outpost in": "如果满足以上要求，<1>圣国</1>会在以下时间后向玩家的前哨站发起进攻：",
+ "100-250 hours (~7.3 days) if it was triggered off of a <1>Holy Assault</1> event": "100-250 小时（约 7.3 天），如果由<1>神圣攻击</1>事件触发",
+ "72-110 hours (~3.8 days) if it was trigger off of a <1>Holy Nation Assault (Minor)</1> event,": "72-110 小时（约 3.8 天），如果由<1>圣国攻击（小规模）</1>事件触发，",
+ "72-200 hours (~5.7 days) hours if it was triggered off of a <1>Holy Nation Assault (Major)</1> event.": "72-200 小时（约 5.7 天），如果由<1>圣国攻击（大规模）</1>事件触发。",
+ "The assault will consist of 10-12 <1>Paladins</1>, 1-2 <2>High Paladins</2>, and 4-9 <3>Holy Servants</3> being led by an <4>Inquisitor</4> (set number force of 15).": "进攻由 10-12 名<1>圣骑士</1>、1-2 名<2>高级圣骑士</2>和 4-9 名<3>圣国仆人</3>组成，由一名<4>审判官</4>率领（设定人数为 15）。",
+ "After arriving at the outpost, the War Leader will order his men to attack the outpost and the player characters inside it.": "抵达前哨站后，战争领袖会命令手下攻击前哨站和里面的玩家角色。",
+ "If the raid is defeated:": "如果袭击被击败：",
+ "There is a 30% chance to trigger another <1>Holy Nation Assault (Major)</1> event in 72-200 hours (~5.7 days)": "有 30% 的几率在 72-200 小时（约 5.7 天）后触发另一次<1>圣国攻击（大规模）</1>事件",
+ "and a 20% or 40% (depending on <1>Valtena’s</1> status, the latter if he is killed/captured) to trigger a <2>Holy Nation Assault (Inquisitor)</2> event in 72-200 hours (~5.7 days).": "并有 20% 或 40%（取决于<1>瓦尔特纳的</1>状态，如果他被杀死/抓获则为后者）的几率在 72-200 小时（约 5.7 天）后触发<2>圣国攻击（审判官）</2>事件。"
+}

@@ -1,0 +1,7 @@
+{
+ "-Rotation speed:": "-转动速度：",
+ "The <1>Mounted Crossbow</1> is a type of defensive turret. It can be built on the ground or on top of <2>Defensive Walls</2>. By researching <3>Crossbow Turret Strings</3> and <4>Composite Runners</4> you can increase the damage of your Mounted Crossbows.": "<1>装载式十字弩</1>是一种防御炮塔。它可以建在地面上或<2>防御墙</2>顶部。研究<3>十字弩炮塔战线</3>和<4>复合行者</4>可以提高装载式十字弩的伤害。",
+ "The accuracy, and speed of reloading a turret is modified by the operator’s related skills and the height difference between the turret and its target impacts the accuracy, range and damage. Turrets will be more effective if fired from above, less effective if fired from below a target.": "炮塔的精准度和装填速度受操作者相关技能影响，炮塔与目标之间的高度差会影响精准度、射程和伤害。炮塔从高处射击更有效，从低于目标的位置射击效果较差。",
+ "This building cannot be upgraded to <1>Mounted Crossbow MkII</1>. In order to switch a mounted crossbow to an improved mounted crossbow, players must dismantle their existing mounted crossbow, then build the desired one.": "这种建筑无法升级为<1>Mk2装载式十字弩</1>。要把装载式十字弩换成改进版，玩家必须拆除现有的装载式十字弩，然后建造想要的那种。",
+ "This crossbow uses 0 power, except when upgraded with the light, which requires 4 more power.": "这把弩的耗电量为 0，除非升级加装射灯，此时需要额外 4 点电力。"
+}

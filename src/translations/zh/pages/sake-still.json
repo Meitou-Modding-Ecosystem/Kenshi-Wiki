@@ -1,0 +1,4 @@
+{
+ "A <1>Sake Still</1> creates <2>Sake</2> from <3>Riceweed</3>. It can be constructed after researching <4>Sake Distillation</4> and requires a worker to operate.": "<1>清酒蒸馏器</1>用<3>水稻</3>制作<2>清酒</2>。研究<4>清酒蒸馏技术</4>后可以建造它，需要一名工人操作。",
+ "Processing <1>Riceweed</1> into <2>Sake</2> trains a party member’s <3>Cooking</3> stat, and as such brewing time is affected by the Cooking multiplier.": "把<1>水稻</1>加工成<2>清酒</2>会训练队员的<3>烹饪</3>属性，因此酿造时间受烹饪乘数的影响。"
+}

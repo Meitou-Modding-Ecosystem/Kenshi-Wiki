@@ -1,0 +1,8 @@
+{
+ "Tents": "帐篷",
+ "Picture": "图片",
+ "Camping structures are temporary <1>buildings</1> that can be set up while out travelling. These buildings do not create a <2>player town</2> and therefore do not result in <3>events</3> being drawn to the player. All of the tents require blueprints to be built; the Campfire and Camp Bed do not.": "露营建筑是外出旅行时可以搭建的临时<1>建筑物</1>。这些建筑不会产生<2>玩家城镇</2>，因此不会引来<3>事件</3>。所有帐篷都需要蓝图才能建造，篝火和露营床则不需要。",
+ "<1>Loading screen tip:</1> You can build a tent out of fabrics to protect yourself from acid rain out in the wilds": "<1>加载画面提示：</1>在野外，你可以用布料搭一顶帐篷来躲避酸雨",
+ "Materials cost": "材料花费",
+ "A flat shelter commonly used on rooftops of the <1>United Cities</1>. Protects from the rain.": "一种平顶遮棚，常用于<1>联合城</1>的屋顶上。可以防雨。"
+}

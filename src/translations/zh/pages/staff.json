@@ -1,0 +1,13 @@
+{
+ "The <1>Staff</1> is a long, relatively fast weapon with a short reach (For a Polearm). Please note that the “fast” part has to do with the animations assigned to all Polearms. Its moderate blunt damage and low cut damage means that it is the worst weapon to train Dexterity with. (Not including Jitte/Heavy Jitte which give 0 Dex for training with) It is often found as a weapon on farmers and various civilians.": "<1>杖</1>是一种长而相对较快的武器，但攻击距离（以长柄刀而言）较短。请注意，“快”与所有长柄刀所用的动作有关。它的钝器伤害中等，切割伤害低，因此是训练灵巧性最差的武器。（不包括训练时提供 0 灵巧性的十手/重型十手）农民和各种平民常把它当作武器。",
+ "This weapon can primarily be found in shops in <1>The Swamp</1>. It is often the weapon of choice of <2>Rebel Farmers</2>. A <3>Meitou</3> grade staff is in the hands of <4>Spider Foreman</4> in <5>Spider Factory</5>": "这件武器主要在<1>沼泽地</1>的商店中找到。它常是<2>农民反抗团</2>的首选武器。<5>蜘蛛工厂</5>中的<4>蜘蛛工头</4>手中有一把<3>Meitou</3>等级的杖",
+ "The staff is unique among the <1>Polearms</1> for not having a damage bonus against animals.": "杖在<1>长柄刀</1>中独树一帜，因为它对动物没有伤害加成。",
+ "The ability to make this weapon can be learned by researching <1>Basic Weapon Smithing</1>": "通过研究<1>基础武器锻造</1>可以学会制作这件武器",
+ "There are no <1>Blueprints</1> for this item available in the game as it is learned when researching <2>Basic Weapon Smithing</2>": "游戏中没有这件物品的<1>蓝图</1>，因为研究<2>基础武器锻造</2>时就会学会它",
+ "The Staff has the lowest total damage of any Polearm of the same quality.": "在相同品质的长柄刀中，杖的总伤害最低。",
+ "The Staff has the lowest range of all polearms.": "杖的攻击距离是所有长柄刀中最短的。",
+ "The Staff has the same reach and blunt damage as a Paladin’s Cross but lacks Armour Penetration, Bonus Skeleton damage and has far less cut damage.": "杖的攻击距离和钝器伤害与圣骑士十字剑相同，但没有护甲穿透和对骨人的伤害加成，切割伤害也低得多。",
+ "With the exception of Jitte/Heavy Jitte, the Staff has the lowest cut damage of all the weapons in Kenshi.": "除十手/重型十手外，杖的切割伤害是 Kenshi 所有武器中最低的。",
+ "If all weapons had Cross quality variants and were wielded by a character with 100 in all stats, the Staff would have 85.748 damage.": "如果所有武器都有十字品质的版本，并由所有属性都是 100 的角色使用，杖的伤害为 85.748。",
+ "This means the Staff features the 3rd lowest damage of all weapons, only beating Iron Stick by 2.652 damage and Ninja Blade by 4.108.": "这意味着杖的伤害在所有武器中倒数第三，只比铁棍高 2.652，比忍者之刃高 4.108。"
+}

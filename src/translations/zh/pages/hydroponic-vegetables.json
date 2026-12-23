@@ -1,0 +1,6 @@
+{
+ "Despite being an “interior” building, Hydroponics can be placed on the roofs of buildings.": "尽管是“室内”建筑，水培设施也可以放在建筑屋顶上。",
+ "<1>Hydroponic Vegetables</1> is a <2>Hydroponics</2> bay which grows <3>Greenfruit</3>. It can be constructed after researching <4>Hydroponics Vegetables</4>. This building uses and levels characters’ <5>Farming</5> stat. It requires inputs of <6>Power</6> (10 used) and <7>Water</7> to grow.": "<1>水培蔬菜</1>是一种种植<3>绿果</3>的<2>水培技术</2>槽。研究<4>水培蔬菜</4>后可以建造它。这种建筑使用并提升角色的<5>耕作</5>属性。种植需要<6>电力</6>（使用 10）和<7>水</7>。",
+ "Plants Produced: 18 (2 plants per harvest at 100% harvest chance, for a total of 36 <1>Greenfruit</1> per cycle)": "产出植株：18（收获几率为 100% 时每次收获 2 个，每个周期总共 36 个<1>绿果</1>）",
+ "Maturation Time: ~17.5 Hours": "成熟时间：约 17.5 小时"
+}

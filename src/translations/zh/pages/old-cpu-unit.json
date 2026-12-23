@@ -1,0 +1,6 @@
+{
+ "<1>Old</1> <2>CPU Unit</2> is an <3>item</3> which can only be found in a few locations. It serves no function outside of being worth a small amount of money.": "<1>旧的</1><2>中央处理器单体</2>是一种只能在少数地点找到的<3>物品</3>。除了值一点小钱之外，它没有任何用途。",
+ "Found on:": "可在以下角色身上找到：",
+ "In every case, removing this item will result in the immediate death of the skeleton which was holding it. Aspiring ninja/assassin can clear up <1>Skinhouse HQ</1> from patrolling <2>skin bandits</2> by <3>incapacitating</3> them, killing them by removing their CPUs and then kidnap <4>their leader</4> from his bed, all without a single skirmish.": "无论哪种情况，取走这件物品都会让持有它的骨人立即死亡。有志成为忍者/刺客的人可以这样清空<1>人皮之屋总部</1>中巡逻的<2>人皮土匪帮</2>：先<3>使他们失去行动能力</3>，取走他们的中央处理器杀死他们，然后从床上绑走<4>他们的首领</4>，全程无需一次交战。",
+ "It is possible to remove this item without killing the owner by placing them in a <1>Prisoner Cage</1> before retrieving the CPU.": "先把主人关进<1>囚犯笼</1>，再取走中央处理器，就可以在不杀死主人的情况下取下这件物品。"
+}

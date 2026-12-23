@@ -1,0 +1,7 @@
+{
+ "Meat! Meat! MEAT!": "肉！肉！肉！！",
+ "Cannibal War Leader": "食人族战争领袖",
+ "<1>Cannibal Raid</1> is an <2>Event</2> that can trigger if the <3>Player</3> has a <4>Base</4> within 4,000 meters of a <5>Cannibals</5> owned location or camp. It has a 15% chance to trigger if within 2,200 meters, this chance scales down with distance until it hits 0% at 4,000 meters.": "<1>食人族偷袭</1>是一个<2>事件</2>，如果<3>玩家</3>的<4>基地</4>位于<5>食人族</5>拥有的地点或营地 4,000 米范围内，就可能触发。在 2,200 米以内时有 15% 的几率触发，几率随距离递减，在 4,000 米处降为 0%。",
+ "Once triggered, the <1>Cannibals</1> will send an assault to the player’s base. This assault will consist of usually one to three squads, though can rarely spawn as many as six if the squads spawn in small enough sizes, each squad will be made up of either 10-35 <2>Scrawny Cannibals</2>, or more uncommonly 6-25 <3>Cannibals</3>": "触发后，<1>食人族</1>会向玩家的基地发起进攻。进攻通常由一到三支小队组成，不过如果小队刷新的规模足够小，偶尔也可能多达六支。每队由 10-35 名<2>干瘦食人族</2>组成，或较少见地由 6-25 名<3>食人族</3>组成",
+ "When the assault arrives at the player’s base, the War Leader will shout “Meat!” a number of times, before they start the assault, attacking gates and characters, and kidnapping fallen characters to return them to their camp or village where they will eventually be eaten if not rescued. If the assault is defeated, there is a 50% chance for a <1>Cannibal Swarm</1> event to trigger in 24-96 hours.": "进攻部队抵达玩家基地后，战争领袖会大喊几次“肉！”，然后开始进攻，攻击大门和角色，并绑架倒下的角色，带回他们的营地或村庄，如果没有被救出，最终会被吃掉。如果进攻被击败，24-96 小时后有 50% 的几率触发<1>食人族群</1>事件。"
+}

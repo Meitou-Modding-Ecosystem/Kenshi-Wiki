@@ -1,0 +1,11 @@
+{
+ "The outside ramp prevents characters from walking under them, therefore avoiding an issue present in exterior stairs of buildings like <1>Storm Houses</1> and <2>Stephouses</2> where characters get stuck underneath when the building protrudes from the ground too much.": "外部坡道使角色无法走到建筑下面，从而避免了<1>风暴屋</1>和<2>阶梯房</2>等建筑外部楼梯存在的问题，即建筑高出地面太多时角色会卡在下面。",
+ "Outpost s-IV Building Info": "村庄 s-4级建筑信息",
+ "<1>Outpost s-IV</1> are large building models that require appropriate <2>technologies</2> to be researched in order to be built. This building type constructs well on awkward or uneven terrain.": "<1>村庄s-4级</1>是大型建筑模型，需要研究相应的<2>科技</2>才能建造。这类建筑适合建在崎岖或不平的地形上。",
+ "The second floor’s exterior walkway is technically considered to be an “interior” zone, allowing the placement of interior-type buildings such as <1>beds</1> or even <2>small research benches</2> in that area. Unlike with furnishing of the <3>Outpost s-III</3>, this allows for placement of <4>mounted turrets</4> on that walkway, greatly contributing to defensibility of the building.": "二楼的外部走道在技术上被视为“室内”区域，因此可以在那里放置<1>床</1>甚至<2>小型研究工作台</2>等室内类建筑。与<3>村庄 s-3级</3>的布置不同，这允许在该走道上放置<4>装载式炮塔</4>，大大提高了建筑的防御能力。",
+ "Outpost s-IV can be purchased in the following cities and towns:": "可以在以下城市和城镇购买村庄 s-4级：",
+ "Door Lock - lvl 100": "门锁 - 100 级",
+ "The <1>Outpost s-IV</1> types can technically be placed on top of <2>Stationhouses</2>. This could have been an amazing opportunity to create spacious palace-like structures. It is however impossible to regulate the height of the new construction, leaving the outpost uselessly hanging above the Stationhouse structure. Using the FCS might help you to construct one building on top of another correctly.": "从技术上说，<1>村庄s-4级</1>类型可以放置在<2>驻地营房</2>顶部。这本可以成为创建宽敞宫殿式建筑的绝佳机会。然而，新建筑的高度无法调节，导致前哨站毫无用处地悬在驻地营房上方。使用 FCS 或许可以帮助你把一座建筑正确地建在另一座上面。",
+ "The description of the structure states “The ultimate building. Large, spacious, and tough.” The durability of structures is not worth mention due to it having no actual impact on the game. It is likely referring to the Door Condition, of which is the highest of all buildings in the game.": "建筑描述写道：“终极建筑。巨大、宽敞、坚固。”建筑的耐久度不值一提，因为它对游戏没有实际影响。这很可能指的是门的耐久，它是游戏中所有建筑里最高的。",
+ "This type of building has a visual variant which cannot be built by the player: <1>Outpost s-II</1>": "这种建筑有一种玩家无法建造的外观变体：<1>村庄 s-2级</1>"
+}

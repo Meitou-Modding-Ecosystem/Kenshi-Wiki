@@ -1,0 +1,21 @@
+{
+ "Can be used in the secondary weapon slot": "可以在副武器栏位中使用",
+ "Main article: <1>Meitou</1>": "主条目：<1>Meitou</1>",
+ "Hacker Class Weapons": "砍刀类武器",
+ "Meitou Weapon Locations": "铭物武器地点",
+ "Affects damage. Often considered a thug's weapon, hackers are heavy axe-bladed weapons that do as much blunt damage as chopping damage, relying mainly on brute strength rather than skill. The crude blades don't cause as much bloodloss, so victims tend to get maimed to death instead. Easy to learn, not much to master.": "影响伤害。砍刀常被认为是恶棍的武器，是带有斧刃的重型武器，造成的钝器伤害与劈砍伤害一样多，主要依靠蛮力而非技巧。粗糙的刀刃不会造成太多失血，因此受害者往往是被砍残致死。容易学会，没有太多需要精通的。",
+ "Hacker Weapon Skill description": "砍刀技能描述",
+ "<1>Hackers</1> are a class of <2>weapons</2> that specialize in a balance between cutting and blunt damage. These weapons all deal additional damage to <3>Robots</3> and have some of the highest Armour Penetration values in game, at the expense of slightly lower damage against <4>Animals</4>": "<1>砍刀</1>是一类<2>武器</2>，专注于切割伤害与钝器伤害之间的平衡。这些武器都对<3>机器人</3>造成额外伤害，并拥有游戏中最高的一些穿甲数值，代价是对<4>动物</4>的伤害略低",
+ "The Hackers skill determines damage with weapons classified as such. Only the Short-Cleaver can be equipped in the secondary weapon slot.": "砍刀技能决定被归类为砍刀的武器的伤害。只有环首直刃刀可以装备在副武器栏位。",
+ "All hackers feature:": "所有砍刀都具有：",
+ "A varying degree of <1>Damage vs Robots</1> bonuses": "不同程度的<1>对机器人的伤害</1>加成",
+ "Armour penetration of +30% (with the exception of <1>Short-Cleaver</1>, which has +10%)": "+30% 的穿甲（<1>环首直刃刀</1>除外，它为 +10%）",
+ "Hackers are a relatively uncommon weapon type and rarely show up in shops (with the exception of Long Cleavers, which are commonly sold by Sheks). Low quality Flesh Cleavers can be found on <1>Cannibals</1> and <2>Shrieking Bandits</2>. <3>Paladin’s Cross</3> is wielded by <4>Paladins</4>, who tend to travel in large groups and have decent stats, making this an unlikely place to get hackers from. <5>Band of Bones</5> frequently wield Rusted Blade quality Combat Cleavers, making them a good source of hackers in the early game. Various medium-high quality hackers spawn via the <6>Artifacts</6> system.": "砍刀是相对少见的武器类型，很少出现在商店里（长砍刀除外，沙克族经常出售它）。低品质的血肉砍刀可以在<1>食人族</1>和<2>尖叫土匪帮</2>身上找到。<3>圣骑士十字剑</3>由<4>圣骑士</4>使用，他们往往成大群行动，属性也不错，因此不太可能从他们那里得到砍刀。<5>骸骨团</5>经常使用生锈刀刃品质的战斗砍刀，因此在游戏早期是砍刀的良好来源。各种中高品质的砍刀会通过<6>文物</6>系统刷新。",
+ "There are four Meitou weapons which belong to the Hacker Class:": "有四件铭物武器属于砍刀类：",
+ "Combat Cleaver can be found on <1>King Gurgler</1> in <2>Island Lab</2>": "战斗砍刀可以在<2>岛屿实验室</2>的<1>鱼形人国王</1>身上找到",
+ "Moon Cleaver can be found on <1>The Preacher</1> in <2>Cult Village</2>": "月刃刀可以在<2>异教镇</2>的<1>布道者</1>身上找到",
+ "Paladin’s Cross can be found on <1>Holy Lord Phoenix</1> in <2>Blister Hill</2>": "圣骑士十字剑可以在<2>水泡山丘</2>的<1>圣主菲尼克斯</1>身上找到",
+ "Short-Cleaver can be found on <1>Head of Agriculture</1> in <2>Ashland Dome I</2>": "环首直刃刀可以在<2>灰烬之地穹顶 1</2>的<1>农业之首</1>身上找到",
+ "There are no Flesh Cleavers or Long Cleavers of Meitou quality.": "没有铭物品质的血肉砍刀或长砍刀。",
+ "Hacker Class Weapons table": "砍刀类武器表格"
+}

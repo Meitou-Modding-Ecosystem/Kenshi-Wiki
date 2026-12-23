@@ -1,0 +1,7 @@
+{
+ "The <1>Cloth Shirt</1> is Clothing that is equipped in the Shirt slot. There is a separate <2>Black Cloth Shirt</2> which is exactly the same. Unlike the latter, this item can be <3>dyed</3>": "<1>布衬衫</1>是装备在衬衫栏位的服装。另有一件完全相同的<2>黑色布衬衫</2>。与后者不同，该物品可以<3>染色</3>",
+ "The un-sleeved version of this is <1>White Vest</1>, while the fully sleeved version of this is <2>Turtleneck</2>": "它的无袖版本是<1>白色背心</1>，而全袖版本是<2>圆翻领衬衫</2>",
+ "A plain, white cloth shirt.": "一件普通的白色布衬衫。",
+ "Barfly": "酒吧常客",
+ "A blueprint for this item exists but is unneeded unless the player lacks the Book for the research.": "该物品存在蓝图，但除非玩家缺少研究所需的书，否则并不需要它。"
+}

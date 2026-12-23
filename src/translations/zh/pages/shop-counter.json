@@ -1,0 +1,8 @@
+{
+ "The <1>Shop Counter</1> is a <2>storage</2> building which non-player characters can purchase items from. A shop cannot function without a counter.": "<1>商店柜台</1>是一种<2>储具</2>建筑，非玩家角色可以从中购买物品。没有柜台，商店无法运作。",
+ "Items that customers buy are dictated by their <1>NPC Shopping Behavior</1>": "顾客购买什么物品由他们的<1>NPC 购物行为</1>决定",
+ "Storage - Items for Sale": "储存 - 待售物品",
+ "Capacity -": "容量 -",
+ "Storage Space -": "储存空间 -",
+ "Old versions of the shop counter.": "商店柜台的旧版本。"
+}

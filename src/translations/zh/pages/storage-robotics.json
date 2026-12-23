@@ -1,0 +1,6 @@
+{
+ "Compatible items": "可存放物品",
+ "<1>Storage: Robotics</1> is a <2>Storage</2> container mainly for storing <3>Robotics</3> and <4>Technology</4> items. Players can construct this building after researching <5>Robotics (Tech)</5>": "<1>储具：机骨人科技</1>是一种主要用来存放<3>机器人科学</3>和<4>科技</4>物品的<2>储具</2>容器。研究<5>机器人科学（科技）</5>后，玩家可以建造这种建筑",
+ "This chest has a storage space of <1>12x12</1> squares and a stacking multiplier of 5, which is the same as <2>General Storage Chest</2>. As such, the main use case for this storage box is for robotics crafting jobs.": "这个箱子有 <1>12x12</1> 格的存储空间，堆叠乘数为 5，与<2>通用储物箱</2>相同。因此，这种储物箱的主要用途是配合机器人制作工作。",
+ "Notably, robotic trade junk like <1>CPU Units</1> or <2>Power Cores</2> are not compatible.": "值得注意的是，<1>中央处理器单体</1>或<2>动力核心</2>等机器人贸易垃圾无法存放。"
+}

@@ -1,0 +1,11 @@
+{
+ "Tool": "工具",
+ "<1>Tools</1> are an <2>item</2> that can be bought and sold to make a very small profit. They are sold by <3>Trade Goods Traders</3>": "<1>工具</1>是一种可以通过买卖获得微薄利润的<2>物品</2>。它们由<3>贸易商品商人</3>出售",
+ "They can also be used in the construction of <1>Thief Training Boxes</1> and to open locked containers without requiring the <2>Lockpicking</2> skill.": "它们还可以用于建造<1>偷窃训练箱</1>，以及在不需要<2>撬锁</2>技能的情况下打开上锁的容器。",
+ "The higher your strength level the faster they work.": "你的力量等级越高，它们开锁越快。",
+ "Stacks in sizes of 4": "每组堆叠 4 个",
+ "If you wait until the Tools almost break a lock and then cancel your action (R), you can then choose to break the lock using Strength so that the Tools are not consumed (as it weakens the lock STR wise).": "如果等到工具快要破开锁时取消行动（R），就可以选择用力量破锁，这样不会消耗工具（因为工具会削弱锁的力量要求）。",
+ "Multiple characters can use Tools at the same time to speed up the process.": "多名角色可以同时使用工具来加快进度。",
+ "Tools and Hacksaw work identically to each other.": "工具和钢锯的作用完全相同。",
+ "Tools are required to be in your inventory to be used. Attempting to use one from inside a bag will not work.": "工具必须放在物品栏中才能使用。放在背包里无法使用。"
+}

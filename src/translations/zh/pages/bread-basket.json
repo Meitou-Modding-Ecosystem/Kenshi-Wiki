@@ -1,0 +1,7 @@
+{
+ "The <1>Bread Basket</1> is a <2>Storage</2> container for storing up to 50 <3>Bread</3> items. The ability to build this building is unlocked after researching <4>Baking</4>. It can be used to automate the <5>Hunger</5> management of the units inside a <6>player-owned outpost</6> or <7>building in town</7>": "<1>面包篮</1>是一种<2>储具</2>容器，最多可以储存 50 个<3>面包</3>。研究<4>烘焙</4>后可以建造它。它可以用来自动管理<6>玩家拥有的前哨站</6>或<7>城镇建筑</7>内单位的<5>饥饿</5>",
+ "This container has a storage space of <1>6x6</1> that exclusively stores bread.": "这个容器有 <1>6x6</1> 的存储空间，只能储存面包。",
+ "This structure is one of several storage containers that player characters can be assigned to <1>auto-haul</1> resources into.": "这种建筑是几种可以指派玩家角色<1>自动搬运</1>资源的储存容器之一。",
+ "Similar to the <1>Food Store</1>, hungry player characters will automatically move to this storage and take the bread for consumption.": "与<1>食物存储</1>类似，饥饿的玩家角色会自动走到这个储具旁取面包食用。",
+ "Humorously enough, characters will sometimes still prioritize eating out of the basket over their current task - even if their hunger stat is more than fully satisfied. This can cause minor problems for players utilizing automation in their outposts and living spaces, especially if their squad is munching on food faster than they can stockpile it.": "有趣的是，角色有时仍会优先从篮子里吃东西，而不是做当前的工作——即使饥饿值已经完全满足。这可能会给在前哨站和居住空间中使用自动化的玩家带来小麻烦，尤其是当小队吃食物的速度超过储备速度时。"
+}

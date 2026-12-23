@@ -1,0 +1,8 @@
+{
+ "beak elder": "beak elder",
+ "<1>Elder Beak Things</1> are, due to their age, much larger, stronger, and faster <2>Beak Things</2>. They are fairly rare and only found in the <3>Bonefields</3> and <4>High Bonefields</4>. They are not a distinct species of <5>Gutters</5>, but rather the same species that have grown to an exceptional size.": "<1>老年喙嘴兽</1>是因年龄较大而体型大得多、更强更快的<2>喙嘴兽</2>。它们相当稀有，只在<3>骸骨荒原</3>和<4>骸骨荒原高地</4>出现。它们不是<5>喙嘴兽</5>的另一个物种，而是同一物种长到了异常巨大的体型。",
+ "Caution is advised when approaching, as it is nearly impossible to escape from one using speed alone. One should use their large size against them and escape by baiting the Elder into attacking then running behind objects to hide from sight. Their attack speed is faster, allowing them to potentially hit a fleeing target more often than younger Beak Things. Their running speed can outpace even a high-level Athletics character with Masterwork <1>Scout Legs</1>, however due to their slow attack animation they usually cannot hit said character.": "接近时请务必小心，因为单靠速度几乎不可能逃脱。应利用它们庞大的体型，引诱老年喙嘴兽攻击，然后跑到物体后面躲开视线来逃脱。它们的攻击速度更快，因此比年轻的喙嘴兽更常击中逃跑的目标。它们的奔跑速度甚至能超过装有杰作<1>侦察腿</1>的高奔跑等级角色，不过由于攻击动作缓慢，通常无法击中该角色。",
+ "Elder Beak Things’ attack radius is bigger than what you might expect as animals weapon reach is increased with age. It makes them capable of hitting large groups of characters if they’re too close to each other. Combined with their age-boosted stats, this makes them a terrifyingly powerful enemy.": "老年喙嘴兽的攻击范围比你预想的更大，因为动物武器的攻击距离随年龄增加。如果角色彼此靠得太近，它们能一次击中一大群人。再加上因年龄而提升的属性，它们成为极其可怕的强敌。",
+ "Upon spawning, their age is between 1.9 and 2.1.": "刷新时，它们的年龄在 1.9 到 2.1 之间。",
+ "Speed: Scales dependent on their age.": "速度：随年龄变化。"
+}

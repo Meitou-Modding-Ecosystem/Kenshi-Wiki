@@ -1,0 +1,12 @@
+{
+ "Research Requirements": "研究要求",
+ "A wheat farm produces <1>Wheatstraw</1>, it can be farmed in Arid <2>Environments</2> at 60% efficiency and green biomes at 100% efficiency. It takes ten wheatstraw to make one strawflour, if you’re going to survive on bread then you will need to make it a priority to get a lot of wheat farms up and running.": "小麦农场产出<1>麦秸</1>，在干旱<2>环境</2>中种植效率为 60%，在苍翠生态群系中为 100%。制作一份麦粉需要十份麦秸，如果打算靠面包生存，就需要优先建立并运营大量小麦农场。",
+ "Costs 10 Wheatstraw to build": "建造花费 10 份麦秸",
+ "Takes 24 in game hours to fully grow at 100% fertility": "100% 肥力下需要 24 游戏小时完全长成",
+ "Must be harvested within 48 in game hours": "必须在 48 游戏小时内收获",
+ "Costs 25 Wheatstraw to build, 15 to upgrade from Wheat Farm S": "建造花费 25 份麦秸，从小麦农场 s 升级花费 15 份",
+ "Costs 40 Wheatstraw to build, 15 to upgrade from Wheat Farm M": "建造花费 40 份麦秸，从小麦农场 m 升级花费 15 份",
+ "Costs 60 Wheatstraw to build, 20 to upgrade from Wheat Farm L": "建造花费 60 份麦秸，从小麦农场 l 升级花费 20 份",
+ "Takes 24 (25?) in game hours to fully grow": "需要 24（25？）游戏小时完全长成",
+ "Takes ~2.4 in game minutes for each plant to harvest, so ~4 hours for a full farm, not considering moving of the farmer": "每株收获约需 2.4 游戏分钟，因此整片农场约需 4 小时，不含农民走动的时间"
+}

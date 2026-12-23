@@ -1,0 +1,5 @@
+{
+ "Related Buildings": "相关建筑",
+ "As of version 1.0.10 the <1>Oil Drill</1> is currently not implemented in the base game (Except for one that appears in <2>Mongrel</2>). It is however possible to access and build the <3>Oil Drill</3> by using the in-game editor (Shift + F12). This building can be found under the ‘Mining’ section of buildings.": "截至 1.0.10 版本，<1>石油钻</1>尚未在基础游戏中实装（<2>蒙格勒</2>中出现的一台除外）。不过，可以用游戏内编辑器（Shift + F12）找到并建造<3>石油钻</3>。这种建筑位于建筑的“采矿”部分。",
+ "Despite the fact that there is already at least one <1>Oil Drill</1> placed in the game, they are currently only a decoration. They do not produce <2>Fuel</2> or any other item.": "尽管游戏中已经放置了至少一台<1>石油钻</1>，但它们目前只是装饰。它们不会产出<2>燃料</2>或任何其他物品。"
+}
