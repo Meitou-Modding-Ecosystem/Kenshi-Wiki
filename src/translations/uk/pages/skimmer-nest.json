@@ -1,0 +1,7 @@
+{
+ "skimmer hunter solo 24hr": "skimmer hunter solo 24hr",
+ "<1>Skimmer Nests</1> are randomly spawning animal <2>Nests</2>. They can spawn in the <3>Skimsands</3> and <4>The Great Desert</4>. Non-patrolling Skimmers of these nests will sleep under the sand during the day and will only emerge from beneath the sand at night, or to attack any who get too close.": "<1>Гнізда скімерів</1> — випадкові <2>гнізда</2> тварин. Вони можуть з'являтися в <3>Ковзких пісках</3> і у <4>Великій пустелі</4>. Скімери цих гнізд, що не патрулюють, удень сплять під піском і вилазять лише вночі або щоб напасти на тих, хто підійде надто близько.",
+ "This squad will contain 1 <1>Skimmer</1>. They spawn with age multipliers between 0.9x and 1.0x.": "У цьому загоні буде 1 <1>скімер</1>. Вони з'являються з множниками віку від 0,9x до 1,0x.",
+ "This squad can contain from 1 to 3 <1>Skimmers</1>. They spawn with age multipliers between 0.5x and 0.9x.": "У цьому загоні може бути від 1 до 3 <1>скімерів</1>. Вони з'являються з множниками віку від 0,5x до 0,9x.",
+ "No items spawn at Skimmer Nests.": "У гніздах скімерів предмети не з'являються."
+}

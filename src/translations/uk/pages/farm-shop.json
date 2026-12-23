@@ -1,0 +1,7 @@
+{
+ "A <1>Farm Shop</1> is a <2>Free Traders</2> vendor located in some towns. As implied, it sells mostly farming supplies. The trader also sells animals as well as food for them.": "<1>Фермерська крамниця</1> — торговець <2>Вільних торговців</2> у деяких містах. Як видно з назви, вона продає переважно фермерське приладдя. Торговець також продає тварин і корм для них.",
+ "farm shop UC": "farm shop UC",
+ "<1>Garru</1> (1 to 2 at 40% adult age)": "<1>Гарру</1> (1-2 віком 40% дорослого)",
+ "<1>Bonedog</1> (1 at -10% adult age)": "<1>Кістепес</1> (1 віком -10% дорослого)",
+ "Hemp and Rice Bowl have been removed from this vendor because of the Free Traders’ Trade Culture.": "Коноплі й миску рису прибрано з асортименту через торгову культуру Вільних торговців."
+}

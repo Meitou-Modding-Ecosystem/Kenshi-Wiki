@@ -1,0 +1,12 @@
+{
+ "Artifacts spawned": "Що з'являється з артефактів",
+ "Vendor List": "Список торговців",
+ "<1>Armour King’s Shop</1> is a hidden unique <2>armour shop</2> found in <3>Drowned Ruins</3> in the river <4>Wend</4>. It carries some of the highest quality <5>armour</5> in the game, for those that can afford it.": "<1>Крамниця Короля броні</1> — прихована унікальна <2>крамниця броні</2> в <3>Затоплених руїнах</3> у річці <4>Венд</4>. Тут продають одну з найякісніших <5>бронь</5> у грі для тих, хто може її собі дозволити.",
+ "This shop also rents out beds upstairs for free if the player is in need of healing.": "Ця крамниця також безкоштовно здає ліжка нагорі, якщо гравцеві треба лікуватися.",
+ "This location has a gear <1>Artifacts</1> value of c.150,000, meaning it will spawn armour and weapons from the Artifacts system.": "Це місце має цінність <1>артефактів</1> спорядження c.150 000, тобто через систему артефактів тут з'являтимуться броня й зброя.",
+ "Relative Armour Quality chances :": "Відносні шанси якості броні:",
+ "Standard = 2": "Стандартна = 2",
+ "High = 80": "Висока = 80",
+ "Specialist = 110": "Спеціалістська = 110",
+ "Masterwork = 50": "Майстерна = 50"
+}

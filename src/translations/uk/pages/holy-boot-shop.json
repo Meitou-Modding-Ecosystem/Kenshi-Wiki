@@ -1,0 +1,6 @@
+{
+ "<1>Holy Boot Shop</1> is a shop which sells <2>Footwear</2> and travel items. This location can potentially sell the blueprint for <3>Drifter’s Boots</3>. This vendor is different from the <4>Boot Shop</4> because it only spawns <5>human</5> characters and sells fewer items.": "<1>Свята взуттєва крамниця</1> продає <2>взуття</2> і речі для подорожей. Тут можна натрапити на креслення <3>Чобіт мандрівника</3>. Цей торговець відрізняється від <4>Взуттєвої крамниці</4> тим, що тут з'являються лише персонажі-<5>люди</5>, а предметів менше.",
+ "shop travel/boots holy": "shop travel/boots holy",
+ "Scripture of Radiance Series": "Серія «Писання сяйва»",
+ "The Guiding Light Series": "Серія «Провідне світло»"
+}

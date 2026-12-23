@@ -1,0 +1,5 @@
+{
+ "<1>Bank</1> is a <2>Traders Guild</2> location found in <3>Trader’s Edge</3>. This location has a copy of the life-changing lore book <4>Money is Freedom</4>. Despite storing some valuable items such as <5>Leviathan Pearls</5>, this institution does not provide any banking services to the player.": "<1>Банк</1> — місце <2>Гільдії торговців</2> у <3>Краю торговця</3>. Тут є примірник книги легенд, що змінює життя, — <4>«Гроші — це свобода»</4>. Хоча тут зберігаються цінні предмети, як-от <5>перлини левіафанів</5>, ця установа не надає гравцеві жодних банківських послуг.",
+ "false": "false",
+ "This location has an item artifacts value of c.25,000, meaning it will spawn additional items through the <1>Artifacts</1> system.": "Це місце має цінність артефактів предметів c.25 000, тобто через систему <1>артефактів</1> тут з'являтимуться додаткові предмети."
+}

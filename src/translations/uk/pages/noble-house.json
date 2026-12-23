@@ -1,0 +1,18 @@
+{
+ "Locations & Residents": "Місця й мешканці",
+ "Drifter’s Last²": "Останній притулок мандрівника²",
+ "Sho-Battai¹": "Шо-Баттай¹",
+ "Catun²": "Катун²",
+ "Heng³": "Хенг³",
+ "{{{string id}}}A <1>Noble House</1> is a building in <2>United Cities</2> and <3>Slave Traders</3> locations. This is the home of Nobles and their guards. Often there will be guards standing outside the doors. Nobles lead their lives of luxury inside these palace-like residences. A lucky thief may profit from the riches stored inside.": "{{{string id}}}<1>Шляхетний дім</1> — будівля в місцях <2>Об'єднаних Міст</2> і <3>Работорговців</3>. Тут живуть шляхтичі та їхня варта. Часто біля дверей стоять вартові. Шляхтичі ведуть розкішне життя в цих схожих на палаци оселях. Удачливий злодій може поживитися багатствами всередині.",
+ "Be aware though, being caught committing theft inside a Noble House will incur a <1>Noble’s Wrath</1> on the players outpost.": "Утім, будьте обережні: якщо вас спіймають на крадіжці в Шляхетному домі, на форпост гравця обрушиться <1>Гнів шляхти</1>.",
+ "varied": "різне",
+ "1. The Noble House here spawns as a <1>Bughouse</1>": "1. Шляхетний дім тут з'являється як <1>Жуковий дім</1>",
+ "As the characters here are tied to <1>World States</1> that affect the town they are in, they will, of course, not remain in the town if they have been taken out, as such they will almost never reappear in malnourished, half-destroyed, destroyed, or takeover versions of the town.": "Оскільки персонажі тут прив'язані до <1>станів світу</1> їхнього міста, вони, звісно, не залишаться в місті, якщо їх прибрали, тож майже ніколи не з'являться знову в голодних, наполовину зруйнованих, зруйнованих чи захоплених версіях міста.",
+ "Exceptions are made for United Cities towns turned into a malnourished or half-destroyed state via elimination of the surrounding slave masters or <1>Tengu</1>. These UC Nobles can still remain if only these external nobles are eliminated.": "Винятки — міста Об'єднаних Міст, що стали голодними чи наполовину зруйнованими через усунення навколишніх рабовласників або <1>Тенгу</1>. Ці шляхтичі ОМ можуть лишитися, якщо усунуто лише цих зовнішніх шляхтичів.",
+ "2. These UC towns have no exterior nobles that can influence it, as such only the death or imprisonment of the noble inside can affect it.": "2. Ці міста ОМ не мають зовнішніх шляхтичів, що могли б на них вплинути, тож на них впливає лише смерть чи ув'язнення шляхтича всередині.",
+ "3. Heng is not affected at all by the state of Yoshinaga. As it is connected to <1>Trader’s Edge</1>, it is instead <2>Longen</2>’s wellbeing that is taken into account.": "3. На Хенг стан Йошинаґи не впливає зовсім. Оскільки Хенг пов'язаний із <1>Краєм торговця</1>, натомість враховується добробут <2>Лонгена</2>.",
+ "All items have the same relative chance. These locations also have a possibility of spawning money in the form of <1>Cats</1> or <2>String of Cats</2> items.": "Усі предмети мають однаковий відносний шанс. У цих місцях також можуть з'являтися гроші у вигляді предметів <1>Коти</1> чи <2>Низка Котів</2>.",
+ "c.?": "c.?",
+ "Subsections of Locations & Residents": "Підрозділи «Місця й мешканці»"
+}

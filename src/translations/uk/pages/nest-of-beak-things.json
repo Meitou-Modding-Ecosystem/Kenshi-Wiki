@@ -1,0 +1,8 @@
+{
+ "Beak Squad Small": "Beak Squad Small",
+ "Beak Squad -Nest": "Beak Squad -Nest",
+ "Run.": "Тікай.",
+ "<1>Nests of Beak Things</1> are randomly spawning animal <2>Nests</2>. They can spawn in the <3>Bonefields</3>, <4>Cannibal Plains</4>, <5>Gut</5>, <6>High Bonefields</6>, <7>Leviathan Coast</7>, <8>The Crater</8>, <9>The Unwanted Zone</9>, and <10>Vain</10>": "<1>Гнізда дзьобатих тварюк</1> — випадкові <2>гнізда</2> тварин. Вони можуть з'являтися на <3>Кісткових полях</3>, <4>Рівнинах канібалів</4>, у <5>Нутрі</5>, на <6>Високих кісткових полях</6>, <7>Узбережжі Левіафанів</7>, у <8>Кратері</8>, <9>Небажаній зоні</9> і <10>Вейні</10>",
+ "This squad can contain 1 to 3 <1>Beak Things</1>. They spawn with age multipliers between 0.6x and 0.85x.": "У цьому загоні може бути від 1 до 3 <1>дзьобатих тварюк</1>. Вони з'являються з множниками віку від 0,6x до 0,85x.",
+ "This squad can contain from 1 to 5 <1>Beak Things</1>. One to three of the Beak Things spawn with age multipliers between 0.6x and 0.85x., the rest will be spawn with age multipliers between 0.15x to 0.4x.": "У цьому загоні може бути від 1 до 5 <1>дзьобатих тварюк</1>. Від однієї до трьох з'являються з множниками віку від 0,6x до 0,85x, решта — з множниками віку від 0,15x до 0,4x."
+}
