@@ -1,7 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import {packPictures} from '../scripts/pack-pictures.mjs';
 import {search,articleFor,colour} from '../src/lib/fcs-search.mjs';
+import {placeInPack,readPack,writePack} from '../src/lib/fcs-packs.mjs';
 import {typeLabels} from '../src/lib/fcs-types.mjs';
 const read = file => JSON.parse(fs.readFileSync(file, 'utf8'));
 const summary = read('src/data/fcs.json'), index = read('public/fcs-viewer/data/index.json');
@@ -50,7 +54,37 @@ test('every picture an entry names is there, none is left over, and only picture
   assert.equal(files.length, summary.pictures);
   for (const row of index.records) if (row[3]) assert.ok(named.has(row[3] + '.webp'), row[0]);
   for (const file of files) assert.equal(fs.readFileSync('public/fcs-viewer/pictures/' + file).toString('latin1', 8, 12), 'WEBP', file);
-  assert.ok(files.length < 10000, 'Too close to the 20,000 files a site may have');
+});
+
+test('pictures come out of a pack as they went in', () => {
+  const pictures = [[1, 2, 3], [], [255], Array.from({length: 70000}, (_, i) => i % 251)].map(bytes => Uint8Array.from(bytes));
+  assert.deepEqual(readPack(writePack(pictures).buffer), pictures);
+  assert.deepEqual(readPack(writePack([]).buffer), []);
+  assert.deepEqual(placeInPack('0a1b.12'), ['0a1b', 12]);
+  assert.equal(placeInPack('0e8614781ed1'), null);
+});
+
+test('packing a site keeps every picture, under the name its data then has', t => {
+  const site = fs.mkdtempSync(path.join(os.tmpdir(), 'fcs-')), folder = path.join(site, 'fcs-viewer');
+  t.after(() => fs.rmSync(site, {recursive: true}));
+  const picture = {a: 'first', b: 'second', c: 'on the page', d: 'x'.repeat(70000)};
+  fs.mkdirSync(path.join(folder, 'data'), {recursive: true});
+  fs.mkdirSync(path.join(folder, 'pictures'));
+  fs.writeFileSync(path.join(site, 'fcs-viewer.html'), '<img src="/fcs-viewer/pictures/c.webp">');
+  for (const [name, bytes] of Object.entries(picture)) fs.writeFileSync(path.join(folder, 'pictures', name + '.webp'), bytes);
+  fs.writeFileSync(path.join(folder, 'data/index.json'), JSON.stringify({types: ['Item'], records: [['1', 'One', 0, 'a'], ['2', 'Two', 0, 'c'], ['3', 'Three', 0]]}));
+  fs.writeFileSync(path.join(folder, 'data/Item.json'), JSON.stringify({1: {pictures: [['Icon', 'a'], ['Model', 'd'], ['Side', 'b']]}, 2: {pictures: [['Icon', 'c']]}, 3: {borrowed: ['a', '1']}}));
+
+  assert.deepEqual(packPictures(site), {pictures: 3, packs: 3});
+  const shown = name => {
+    const place = placeInPack(name), file = path.join(folder, 'pictures', place ? place[0] + '.pack' : name + '.webp');
+    return Buffer.from(place ? readPack(Uint8Array.from(fs.readFileSync(file)).buffer)[place[1]] : fs.readFileSync(file)).toString();
+  };
+  const packedIndex = read(path.join(folder, 'data/index.json')), items = read(path.join(folder, 'data/Item.json'));
+  assert.deepEqual(packedIndex.records.map(row => row[3] && shown(row[3])), [picture.a, picture.c, undefined]);
+  assert.deepEqual(items[1].pictures.map(([, name]) => shown(name)), [picture.a, picture.d, picture.b]);
+  assert.deepEqual([shown(items[2].pictures[0][1]), shown(items[3].borrowed[0])], [picture.c, picture.a]);
+  assert.deepEqual(fs.readdirSync(path.join(folder, 'pictures')).filter(file => !file.endsWith('.pack')), ['c.webp']);
 });
 
 test('a head is shown as a head before its textures', () => {
