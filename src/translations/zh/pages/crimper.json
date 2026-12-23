@@ -1,0 +1,6 @@
+{
+ "Not to be confused with <1>Crimper (Faction)</1>": "不要与<1>卷缩者（派系）</1>混淆",
+ "The <1>Crimper</1> is a massive maintenance skeleton that resembles a <2>Gorillo</2>. They use the same “weapon” that Gorillos use along with attack animations. There is only one Crimper in game, and it’s the Southern Hive <3>King</3>": "<1>卷缩者</1>是一台外形像<2>喙嘴猩猩</2>的巨型维护用骨人。它们使用与喙嘴猩猩相同的“武器”和攻击动作。游戏中只有一台卷缩者，就是南部蜂巢族的<3>国王</3>",
+ "<1>King</1> and the <2>Hive Queens</2> are the only robotic units with a hunger rate. If placed into a player owned cage they will eventually starve to death. The only way to tell they are starving it by looking at their stats.": "<1>国王</1>和<2>蜂巢族女王</2>是唯一有饥饿速度的机械单位。如果关进玩家拥有的笼子，他们最终会饿死。只有查看属性才能知道他们正在挨饿。",
+ "Crimpers (Along with Gorillo variants and <1>Cleanser Units</1>) do not have self healing. This means unlike other animals while conscious they are not immune to wound degeneration. However, the only Crimper which spawns in game has an average Toughness of 147 (Not counting the “raid” version of King) which means his wound degeneration value is in the negatives. This means he will actually heal cut damage faster than an animal with self healing even while awake.": "卷缩者（以及喙嘴猩猩变体和<1>清洁组件</1>）没有自我治疗能力。这意味着与其他动物不同，它们清醒时也会受伤口恶化影响。不过，游戏中刷新的唯一一台卷缩者平均韧性为 147（不计国王的“袭击”版本），这意味着它的伤口恶化数值为负。因此即使醒着，它治愈切割伤害的速度实际上也比有自我治疗能力的动物更快。"
+}

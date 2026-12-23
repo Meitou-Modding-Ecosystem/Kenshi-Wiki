@@ -1,0 +1,20 @@
+{
+ "Randomly Named": "随机命名",
+ "The factions this faction has special relations towards, though they may not share the same opinion. For all others, it will use this faction’s default (0).": "该派系与之有特殊关系的派系，不过对方未必抱有同样的看法。对于其他所有派系，则使用该派系的默认值（0）。",
+ "Patrolling Characters": "巡逻角色",
+ "Hub Squatters": "枢纽城流民",
+ "<1>Holy Nation Outlaws</1> are a small and insignificant <2>Faction</2> of bandits and criminals who are on the run from <3>The Holy Nation</3>. They are typically found in small groups of gangs wandering out in the wilds. <4>The Hub</4> and <5>Rebel Base</5> are nominally controlled by them.": "<1>圣国逃犯</1>是一个由逃离<3>圣国</3>的强盗和罪犯组成的微不足道的小<2>派系</2>。他们通常以小团伙的形式在荒野中游荡。<4>枢纽城</4>和<5>反抗团基地</5>名义上由他们控制。",
+ "While not inherently hostile to the player, they can attack out of a need for food like the starvers, or for other reasons. One could potentially recruit them if they are injured in the wild. They will often have the same dialogue reactions as the Holy Nation when spotting skeleton player characters, but do not attack on sight unless the player is already their enemy.": "虽然他们本身并不敌视玩家，但可能像饥饿土匪那样因需要食物而攻击，或出于其他原因攻击。如果他们在荒野中受伤，有可能招募他们。发现玩家的骨人角色时，他们的对话反应往往与圣国相同，但不会一见就攻击，除非玩家已经是他们的敌人。",
+ "They are generally found in areas in and around The Holy Nation territory, albeit usually in a much lesser frequency and numbers compared to the more numerous <1>Starving Bandits</1> in regions where they overlap<2/><3/>, making them even more insignificant than starvers.": "他们通常出现在圣国领土及其周边地区，不过在与数量更多的<1>饥饿土匪帮</1>重叠的地区<2/><3/>，其频率和数量通常要低得多，这使他们比饥饿土匪更加微不足道。",
+ "Compared to the <1>starvers</1>, they are also rarely found in <2>Vain</2>, <3>Fog Islands</3>, <4>Cannibal Plains</4> but <5>not</5> in <6>Shem</6> or <7>Northern Coast</7>": "与<1>饥饿土匪</1>相比，他们也很少出现在<2>虚荣谷</2>、<3>雾岛</3>、<4>食人族平原</4>，而且<5>不</5>出现在<6>闪</6>或<7>北部海岸</7>",
+ "These characters can be found in certain zones as Homeless Spawns.": "这些角色可以在某些区域作为流浪刷新找到。",
+ "Slave escapee Holy Nation (only found in <1>Dreg</1>": "圣国逃亡奴隶（仅见于<1>渣滓</1>",
+ "These characters are linked to this faction because they spawn in locations controlled by this faction.": "这些角色与该派系有关联，因为他们在该派系控制的地点刷新。",
+ "Randomly Named <1>Drifter</1>": "随机命名的<1>漂流者</1>",
+ "Randomly Named Lost Person": "随机命名的迷途者",
+ "There are no unique actions which affect this faction’s relations.": "没有会影响该派系关系的独特行动。",
+ "Holy Nation Outlaw squads can spawn in <1>Border Zone</1>, <2>Cannibal Plains</2>, <3>Dreg</3>, <4>Fog Islands</4>, <5>Okran's Gulf</5>, <6>Okran's Pride</6>, <7>Okran's Valley</7>, <8>Skinner's Roam</8>, and <9>Vain</9>": "圣国逃犯小队可以在<1>边境之地</1>、<2>食人族平原</2>、<3>渣滓</3>、<4>雾岛</4>、<5>奥克兰之湾</5>、<6>奥克兰之傲</6>、<7>奥克兰之谷</7>、<8>剥皮人的漫游</8>和<9>虚荣谷</9>刷新",
+ "<1>Starving Bandits</1> are 11.1x (<2>Skinner's Roam</2>), 5.4x (<3>Border Zone</3>), 4.5x (<4>Okran's Gulf</4>), 1.7x (<5>Okran's Pride</5>) 1.33x (<6>Dreg</6>) more than HNO, and is only slightly outnumbered by them in <7>Okran's Valley</7> by being only 0.88x as common as there.": "<1>饥饿土匪帮</1>的数量是圣国逃犯的 11.1 倍（<2>剥皮人的漫游</2>）、5.4 倍（<3>边境之地</3>）、4.5 倍（<4>奥克兰之湾</4>）、1.7 倍（<5>奥克兰之傲</5>）和 1.33 倍（<6>渣滓</6>），仅在<7>奥克兰之谷</7>略少于他们，为其 0.88 倍。",
+ "Its estimated that Starving Bandits across all zones are around 4x as much as HNO": "据估计，所有区域的饥饿土匪总数约为圣国逃犯的 4 倍",
+ "Slave escapee Holy Nation": "圣国逃亡奴隶"
+}

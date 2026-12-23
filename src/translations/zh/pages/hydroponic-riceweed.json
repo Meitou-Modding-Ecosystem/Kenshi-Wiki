@@ -1,0 +1,5 @@
+{
+ "<1>Hydroponic Vegetables</1> is a <2>Hydroponics</2> bay which grows <3>Riceweed</3>. It can be constructed after researching <4>Hydroponic Riceweed</4>. This building uses and levels characters’ <5>Farming</5> stat. It requires inputs of <6>Power</6> (10 used) and <7>Water</7> to grow.": "<1>水培水稻</1>是一种种植<3>水稻</3>的<2>水培技术</2>槽。研究<4>水培水稻</4>后可以建造它。这种建筑使用并提升角色的<5>耕作</5>属性。种植需要<6>电力</6>（使用 10）和<7>水</7>。",
+ "Despite being an “interior” building, Hydroponics can be placed on the roofs of buildings.": "尽管是“室内”建筑，水培设施也可以放在建筑屋顶上。",
+ "Each growth cycle it produces 18 plants, but each plant harvests for 3 <1>Riceweed</1>, for a total of 54 <2>Riceweed</2> (assuming 100% harvest chance)as of v1.0.68": "截至 v1.0.68，每个生长周期产出 18 株，但每株可收获 3 个<1>水稻</1>，总共 54 个<2>水稻</2>（假设收获几率为 100%）"
+}

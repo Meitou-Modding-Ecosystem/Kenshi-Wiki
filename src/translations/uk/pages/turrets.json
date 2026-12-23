@@ -1,0 +1,15 @@
+{
+ "Stats Affected": "Вплив на характеристики",
+ "<1>Description:</1><2/>Skill at shooting defensive weapon turrets. Affects accuracy, reload speed, target acquisition, and the ability to avoid friendly fire.": "<1>Опис:</1><2/>Вміння стріляти з захисних турелей. Впливає на точність, швидкість перезаряджання, вибір цілі й здатність не влучати у своїх.",
+ "-Accuracy<1/>-Rate of fire<2/>-Reload speed": "-Точність<1/>-Темп стрільби<2/>-Швидкість перезаряджання",
+ "-Using harpoon and crossbow turrets": "-Стрільба з гарпунних і арбалетних турелей",
+ "-Ranged-": "-Дальній бій-",
+ "<1>Turrets</1> is a ranged weapon <2>stat</2> that affects the character’s ability to use defensive weapon turrets. The only way to train this skill is by using turrets or training turret.": "<1>Турелі</1> — <2>характеристика</2> дальньої зброї, що впливає на здатність персонажа користуватися захисними турелями. Тренувати цю навичку можна лише турелями чи тренувальною туреллю.",
+ "Turrets are buildings and do not require ammunition. They, like crossbows, can deal damage to friendly units.": "Турелі — це будівлі, і боєприпаси їм не потрібні. Як і арбалети, вони можуть ранити своїх.",
+ "The level of a character’s Turrets skill improves their accuracy, rate of fire and friendly fire avoidance.": "Рівень навички турелей підвищує точність, темп стрільби й уникнення вогню по своїх.",
+ "Accuracy: this affects the character’s likelihood of hitting their target. The default value for a character with a skill of 0 is 25% and will max at 125%.": "Точність: впливає на ймовірність влучити в ціль. Стандартне значення для навички 0 — 25%, максимум 125%.",
+ "Rate of fire: this affects the amount of time it takes for a character to reload an arrow or harpoon on a turret. The default value for a skill of 0 is 25% and will max at 125%.": "Темп стрільби: впливає на час, за який персонаж перезаряджає стрілу чи гарпун у турелі. Стандартне значення для навички 0 — 25%, максимум 125%.",
+ "Friendly fire avoidance: this will lower the chance that a character will shoot a friendly character while operating a turret. At level 0 the character will have a 0% chance to avoid shooting friendlies but will have a 100% chance from committing friendly fire when the skill reaches level 50.": "Уникнення вогню по своїх: знижує шанс, що персонаж за туреллю влучить у свого. На рівні 0 шанс уникнути пострілу по своїх 0%, а на рівні 50 — 100%.",
+ "<1>Loading screen tip:</1> Mounted crossbow turrets don't need any power supply, this means they can be built anywhere out in the wilds.": "<1>Порада з екрана завантаження:</1> стаціонарним арбалетним турелям не потрібне живлення, тож їх можна будувати будь-де в глушині.",
+ "The following structures use and train the Turrets skill of the worker:": "Такі споруди використовують і тренують навичку турелей працівника:"
+}

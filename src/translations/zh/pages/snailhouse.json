@@ -1,0 +1,11 @@
+{
+ "Door condition - 16": "门的耐久 - 16",
+ "Unique characteristics": "独有特点",
+ "Snailhouse Building Info": "蜗牛房建筑信息",
+ "<1>Snailhouse</1> is a building in Kenshi which can be constructed or <2>purchased</2> by the player. It can be constructed after researching <3>Large Building Shells</3>. It is a considerably large structure, costing the same resources to build as the <4>Stationhouse</4>": "<1>蜗牛房</1>是 Kenshi 中玩家可以建造或<2>购买</2>的建筑。研究<3>大型建筑外壳</3>后可以建造。它是一座相当大的建筑，建造所需资源与<4>驻地营房</4>相同",
+ "<1>Black Dog HQ</1> is a Snailhouse.": "<1>黑狗总部</1>就是一座蜗牛房。",
+ "The Snailhouse’s curvy shape makes it less arrangeable than the Stationhouse, while also being smaller in general. However, it offers a mostly roofed second floor, which has both advantages and drawbacks:": "蜗牛房的弧形外观使它比驻地营房更难布置，而且总体上更小。不过，它的二楼大部分有屋顶，这既有优点也有缺点：",
+ "It offers a lot of interior floor space protected from the environment while having a relatively small footprint (e.g. compared to Stationhouse), making it a potentially good choice for compact bases.": "它提供大量不受环境影响的室内空间，同时占地相对较小（例如与驻地营房相比），因此可能是紧凑型基地的好选择。",
+ "Conversely, it is a bad choice for town living due to the severely limited area for placing <1>Small Wind Generators</1> and <2>Rain Collectors</2>": "相反，它不适合在城镇中居住，因为可放置<1>小型风力发电机</1>和<2>雨水收集器</2>的区域非常有限",
+ "The small exposed portion on the second floor can have turrets. However they can only cover the area near the entrance, which makes this building a much worse option if the player wants to utilize buildings as a second layer of defense (first one being <1>Defensive Walls</1>": "二楼露天的一小部分可以安装炮塔。不过它们只能覆盖入口附近的区域，因此如果玩家想把建筑用作第二道防线（第一道是<1>防御墙</1>），这座建筑就差得多"
+}

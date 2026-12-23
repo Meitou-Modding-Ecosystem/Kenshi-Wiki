@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import {load} from 'cheerio';
 import {eachSegment,replaceSegment,markupProblem,translator} from '../scripts/translations/core.mjs';
 import {translatePage} from '../scripts/translations/build.mjs';
+import {isGeneratedUtilityPath,isIndexablePath} from '../src/lib/utility-routes.mjs';
 import {languages,translatedPaths,translationsRoot,pageFile,localPath} from '../src/lib/languages.mjs';
 
 function translate(html,find){
@@ -38,6 +39,13 @@ test('a translated page keeps readers in their language where it can',()=>{
   assert.deepEqual($('main p a').toArray().map(a=>$(a).attr('href')),['/catun','/ru/hub#x','/other']);assert.equal($('form').attr('action'),'/ru/search');
   assert.equal($('.languages a').first().attr('href'),'/catun');assert.equal($('a[href="/other"]').attr('lang'),'en');assert.deepEqual(missing.map(m=>m.key),['Other']);
 });
+test('search and random pages stay out of search engines in every language',()=>{
+  for(const {code} of languages){
+    assert.ok(isIndexablePath(localPath(code,'/catun')),code);assert.ok(!isIndexablePath(localPath(code,'/search')),code);assert.ok(!isIndexablePath(localPath(code,'/random')),code);
+    assert.ok(isGeneratedUtilityPath(localPath(code,'/')),code);assert.ok(isGeneratedUtilityPath(localPath(code,'/catun')),code);
+  }
+  assert.ok(!isGeneratedUtilityPath('/zhou'));
+});
 test('every translation file is for a page of the wiki and keeps its markup',()=>{
   for(const {code} of languages)for(const path of translatedPaths().get(code)){
     const file=pageFile(code,path);
@@ -50,4 +58,13 @@ test('every translation file is for a page of the wiki and keeps its markup',()=
     for(const [from] of patterns)RegExp(from,'u');
   }
   assert.equal(localPath('ru','/'),'/ru');assert.equal(localPath('ru','/catun'),'/ru/catun');
+});
+test('every language translates the same patterns and script texts',()=>{
+  const read=code=>JSON.parse(fs.readFileSync(`${translationsRoot}/${code}/interface.json`,'utf8')),russian=read('ru');
+  for(const {code} of languages){
+    if(code==='ru'||!fs.existsSync(`${translationsRoot}/${code}/interface.json`))continue;
+    const {patterns,scripts}=read(code);
+    assert.deepEqual(patterns.map(([from])=>from).sort(),russian.patterns.map(([from])=>from).sort(),`${code}: patterns`);
+    assert.deepEqual(Object.keys(scripts).sort(),Object.keys(russian.scripts).sort(),`${code}: scripts`);
+  }
 });

@@ -1,0 +1,21 @@
+{
+ "roaming, nesting": "游荡、筑巢",
+ "<1>Skimmers</1> are large, hostile insectoids native to desert and arid climates. They resemble antlion larvae with tall antenniform forelimbs and a fanged mouth which they use to feed on corpses.": "<1>剪嘴鸥</1>是原产于沙漠和干旱气候的大型敌对昆虫类生物。它们形似蚁狮幼虫，有高高的触角状前肢，以及用来啃食尸体的带獠牙的嘴。",
+ "They spawn primarily in <1>Skimsands</1>, as well as in the adjacent regions of <2>The Eye</2>, <3>Heng</3>, <4>The Great Desert</4>, <5>Bast</5>, with likely migrations to <6>Sinkuun</6> in the latter 2 cases. They are highly aggressive, making them a hazard for new characters starting in the <7>United Cities</7>": "它们主要刷新在<1>飞掠沙漠</1>，以及相邻的<2>目之地</2>、<3>恒城</3>、<4>大沙漠</4>、<5>巴斯特城</5>，在后两者的情况下很可能迁徙到<6>辛昆半岛</6>。它们攻击性很强，对在<7>联合城</7>开局的新角色来说是一种危险",
+ "<1>Samurai Gate Guards</1> can frequently be found battling the large pests, usually dispatching them with ease using their polearms. As Skimmers are generally slower than a player character, kiting them to gate guards can be an effective way to get food and cats in the very early game.": "经常可以看到<1>武士大门警卫</1>与这些大型害虫战斗，通常用长柄刀轻松解决它们。由于剪嘴鸥一般比玩家角色慢，在游戏极早期，把它们引到大门警卫那里是获取食物和开币的有效方法。",
+ "Skimmers can spawn in <1>Skimmer Nests</1> and Small Skimmer Nests in <2>Heng</2>, <3>Skimsands</3>, and <4>The Great Desert</4>. While sleeping in a nest, Skimmers are buried in sand and hard to see, and may ambush an unwary passer-by. They can be detected by carefully looking for their white faceplates poking through the sand.": "剪嘴鸥可以刷新在<2>恒城</2>、<3>飞掠沙漠</3>和<4>大沙漠</4>的<1>剪嘴鸥巢穴</1>和小型剪嘴鸥巢穴。在巢穴中睡觉时，剪嘴鸥埋在沙里，很难看见，可能伏击毫无防备的路人。仔细寻找从沙中露出的白色面甲就能发现它们。",
+ "If one Skimmer spawns alone it will hunt without resting. However, Skimmers from nests and larger squads will conceal themselves under the ground to sleep from 6:00 to 23:00, only waking up before then if something walks too close. Once awoken (during the day) Skimmers will go back to sleep after wandering for around 140 in-game minutes, provided they are not in combat.": "如果单独刷新一只剪嘴鸥，它会不停地狩猎。不过，来自巢穴和较大小队的剪嘴鸥会在 6:00 到 23:00 藏到地下睡觉，只有当有东西走得太近时才会提前醒来。一旦被惊醒（白天），剪嘴鸥在没有战斗的情况下游荡约 140 游戏分钟后会回去睡觉。",
+ "Bodyparts of adults have around 200-250 HP. Their attacks damage a single target.": "成年个体的身体部位约有 200-250 点生命值。它们的攻击伤害单个目标。",
+ "These values are for when striking a target with 0% damage resistance. Usually, animals can have one of three qualities for their “weapon”, but Skimmers are different. (Moving their position in a squad, saving and then reloading can change to another quality of the weapon) Their “weapon” provides them with 23 cut damage which is unaffected by stats.": "这些数值是击中伤害抗性为 0% 的目标时的数值。通常动物的“武器”可以有三种品质之一，但剪嘴鸥不同。（改变它们在小队中的位置，保存后重新加载，可以变为武器的另一种品质）它们的“武器”提供 23 点切割伤害，不受属性影响。",
+ "<1>Cut</1> = 23 + 0.84006 (Martial Arts + Dexterity)": "<1>切割</1> = 23 + 0.84006（武术 + 灵巧性）",
+ "<1>Blunt</1> = Martial Arts (0.013) + Strength (0.039)": "<1>钝器</1> = 武术 (0.013) + 力量 (0.039)",
+ "<1>Cut</1> = 23 + 0.85332(Martial Arts + Dexterity)": "<1>切割</1> = 23 + 0.85332（武术 + 灵巧性）",
+ "<1>Blunt</1> = Martial Arts (0.026) + Strength (0.078)": "<1>钝器</1> = 武术 (0.026) + 力量 (0.078)",
+ "The Skimsands are obviously named after Skimmers, but they appear across the Northeast: Bast, Grey Desert, Heng, Sinkuun, The Eye, and The Great Desert": "飞掠沙漠（Skimsands）显然以剪嘴鸥（Skimmer）命名，但它们遍布东北部：巴斯特城、灰色沙漠、恒城、辛昆、目之地和大沙漠",
+ "Skimmers are extremely vulnerable to <1>Desert Sabre</1>, making it a good weapon to defeat them.": "剪嘴鸥极易受到<1>沙漠军刀</1>的伤害，因此它是击败它们的好武器。",
+ "Skimmers are nocturnal animals.": "剪嘴鸥是夜行动物。",
+ "When Skimmers are buried in the sand, they are actually sleeping.": "剪嘴鸥埋在沙里时，其实是在睡觉。",
+ "Skimmers make the same sound as the <1>Spiders</1> do.": "剪嘴鸥发出的声音与<1>蜘蛛</1>相同。",
+ "Skimmers are the only animal which use <1>unknown</1> quality weapons, meaning they only have 2 qualities.": "剪嘴鸥是唯一使用<1>未知</1>品质武器的动物，这意味着它们只有 2 种品质。",
+ "A vast majority of most animal damage is from pierce damage which is not affected by quality so this is not that big of a deal.": "大多数动物的绝大部分伤害来自不受品质影响的穿刺伤害，因此这影响不大。"
+}

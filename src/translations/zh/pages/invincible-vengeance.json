@@ -1,0 +1,18 @@
+{
+ "Hundred Guardians": "百团守卫",
+ "You defeated our leader, and denied her death in battle. You dishonor Sheks, you Dishonor all Sheks!": "你打败了我们的首领，却不让她战死沙场。你侮辱了沙克族，侮辱了所有沙克族！",
+ "<1>The Five Invincibles</1> War Leader (Esata captured but not killed)": "<1>无敌五人组</1>战争领袖（艾萨塔被抓获但没有被杀死）",
+ "<1>Invincible Vengeance</1> <2>Event</2> occurs when <3>Esata the Stone Golem</3> is killed/imprisoned, and the player’s outpost is in vicinity of a <4>Shek Kingdom</4> settlement.": "<1>无敌仇杀队</1><2>事件</2>在<3>艾萨塔，石魔</3>被杀死/囚禁，且玩家的前哨站位于<4>沙克王国</4>定居点附近时发生。",
+ "<1>Enemy Hunt</1> 72-150 hours, 80% chance<2/><3>Shek Revenge</3> 72-150 hours, 20-60% chance": "<1>敌人猎杀</1> 72-150 小时，80% 的几率<2/><3>沙克族复仇</3> 72-150 小时，20-60% 的几率",
+ "The campaign has a maximum chance of triggering of 50% within 2,500 meters, which scales down with distance until it hits 0% at 9,000 meters away.": "在 2,500 米以内时，触发几率最高为 50%，随距离递减，在 9,000 米外降为 0%。",
+ "The assault’s forces will consist of 4-6 squads each made up of (up to 20 individuals in total):": "进攻部队由 4-6 支小队组成（总共最多 20 人），每队包括：",
+ "The Five Invincible": "无敌五人组",
+ "Amusingly, this can result in more than five members of the <1>Five Invincibles</1> assaulting your base at the same time.": "有趣的是，这可能导致同时有超过五名<1>无敌五人组</1>成员进攻你的基地。",
+ "Once the assault arrives at your base, the War Leader will give a short speech that changes depending on various factors including the War Leader’s personality, the exact world states, triggered, and player faction size. Then the assault will attack the player’s base, and hunt down any characters within.": "进攻部队抵达你的基地后，战争领袖会发表简短的讲话，内容取决于多种因素，包括战争领袖的性格、所触发的具体世界状态和玩家派系的规模。然后进攻部队会攻击玩家的基地，追杀里面的所有角色。",
+ "If the raid is victorious, they will leave shortly after defeating all your characters.": "如果袭击获胜，他们会在击败你的所有角色后不久离开。",
+ "If the raid is defeated, there is a chance to trigger (80%) <1>Enemy Hunt</1> or (20%) <2>Shek Revenge</2> in 72-150 hours.": "如果袭击被击败，72-150 小时后有几率触发<1>敌人猎杀</1>（80%）或<2>沙克族复仇</2>（20%）。",
+ "If the player is somehow not hostile with the <1>Shek Kingdom</1> despite taking down <2>Esata</2> and fending off this attack, there will be a 60% chance for the <3>Shek Revenge</3> event in 72-150 hours, and 40% chance of no retaliation.": "如果玩家击败了<2>艾萨塔</2>并抵挡住这次进攻，却不知怎么没有与<1>沙克王国</1>敌对，则有 60% 的几率在 72-150 小时后触发<3>沙克族复仇</3>事件，40% 的几率没有报复。",
+ "This event is known as “Shek 5 Invincible Esata killed/ caged” in <1>FCS</1>": "该事件在 <1>FCS</1> 中称为“Shek 5 Invincible Esata killed/ caged”",
+ "This event has almost the exact same squad composition as <1>Stone Golem’s Revenge</1>": "该事件的小队构成与<1>石魔的复仇</1>几乎完全相同",
+ "Ironically, despite being the highest-tier level of assaults that Shek Kingdom could field, this assault is notably downsized by around half as compared to <1>Shek Revenge</1>": "讽刺的是，尽管这是沙克王国所能派出的最高级别的进攻，其规模却明显比<1>沙克族复仇</1>小了约一半"
+}

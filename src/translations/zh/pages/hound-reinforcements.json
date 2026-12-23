@@ -1,0 +1,5 @@
+{
+ "Red Sabres are on their way over... But not on our watch, eh, Hounds? We're ready for 'em.": "赤色剑客团正往这儿来……但有我们在，休想得逞，对吧，猎犬们？我们已经准备好对付他们了。",
+ "<1>Hound Reinforcements</1> is an <2>Event</2> that will trigger in response to the <3>Bandit Raid</3> or <4>Red Sabre Raid</4> events, as long as the <5>Player</5> is allied to the <6>Hounds</6>, and <7>Big Grim</7> is alive and free.": "<1>猎犬援兵</1>是一个<2>事件</2>，作为对<3>土匪偷袭</3>或<4>赤色剑客团偷袭</4>事件的回应触发，前提是<5>玩家</5>与<6>猎犬</6>结盟，并且<7>大格琳</7>活着且自由。",
+ "Once triggered the <1>Hounds</1> will send reinforcements from <2>Rot</2> to the player’s <3>Base</3>. While they will move faster than most hostile events, they can still arrive too late if the player’s base is closer to the hostile event’s spawn location than to the origin of the reinforcements. These reinforcements will consist of 1-2 squads, each made up of 4-7 <4>Hounds</4>": "触发后，<1>猎犬</1>会从<2>腐烂镇</2>向玩家的<3>基地</3>派出援兵。虽然他们比大多数敌对事件移动得更快，但如果玩家的基地离敌对事件的刷新地点比离援兵出发地更近，他们仍可能来得太晚。援兵由 1-2 支小队组成，每队有 4-7 名<4>猎犬</4>"
+}

@@ -1,0 +1,10 @@
+{
+ "Generic": "普通",
+ "A comprehensive list of information regarding this faction. Click the button below each section to reveal its information.": "有关该派系的综合信息列表。点击每个部分下方的按钮即可显示其信息。",
+ "Show/Hide Info": "显示/隐藏信息",
+ "-- The factions this faction has special relations towards, though they may not share the same opinion. For all others, it will use this faction’s default (0).": "-- 该派系对其有特殊关系的派系，不过对方未必持同样看法。对于所有其他派系，将使用该派系的默认值 (0)。",
+ "Similar to the <1>Drifters</1>, the <2>Outlaw</2> <3>faction</3> is comprised of various criminals with no allegiance to any other faction. Mostly used as the faction for various slaves. Their name would imply that they are criminals that are imprisoned and enslaved": "与<1>漂流者</1>类似，<2>逃犯</2><3>派系</3>由不效忠于任何其他派系的各类罪犯组成。主要用作各种奴隶所属的派系。其名称暗示他们是被囚禁和奴役的罪犯",
+ "Not technically a unified faction but more of a loose category of bandits, deserters, and looters that share a common belligerence with the established powers of the land of Kenshi. Many outlaws are runaways from the mainstream society - usually oppressed by the status quo, stowaways from main worlds. Most outlaw rebels would hardly call themselves such, rather seeing themselves as challengers to the inept rule of The Holy Nation or the United Cities, seeking vengeance for the wrongs caused by such a misled and flawed society and taking what they can take through their thievery skills. Characters who are later enslaved by UC are usually kept in cages.": "严格来说并不是一个统一的派系，而更像是强盗、逃兵和劫掠者的松散类别，他们的共同点是与 Kenshi 大地上的既有势力为敌。许多逃犯是主流社会的逃亡者，通常是受现状压迫之人，或从主要世界偷渡而来者。大多数逃犯叛逆者不会这样称呼自己，而是把自己视为圣国或联合城无能统治的挑战者，为这样一个误入歧途、充满缺陷的社会所造成的不公寻求复仇，并凭借偷窃技能夺取能夺取的一切。后来被联合城奴役的角色通常被关在笼子里。",
+ "Slaves can spawn with <1>Noble Hunters</1> in <2>Stormgap Coast</2>, <3>The Great Desert</3>, and <4>The Hook</4>": "奴隶可以与<1>贵族猎人</1>一起在<2>风暴口海岸</2>、<3>大沙漠</3>和<4>钩子海滨</4>刷新",
+ "There are no locations which the Outlaws control.": "没有由逃犯控制的地点。"
+}

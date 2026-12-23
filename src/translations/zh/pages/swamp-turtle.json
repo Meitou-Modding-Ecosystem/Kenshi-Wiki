@@ -1,0 +1,10 @@
+{
+ "<1>Swamp Turtles</1> are tall, passive creatures that quietly roam the swamplands at a glacially slow pace. They have wrinkly, mossy green skin, long snouts, and wide “shells” that resemble a mushroom cap. These gentle giants are entirely peaceful unless attacked. They drop enormous amounts of meat, if one can bring oneself to assault such a noble beast.": "<1>沼泽乌龟</1>是高大、没有攻击性的生物，以冰川般缓慢的步伐静静地在沼泽地游荡。它们有布满皱纹的苔绿色皮肤、长长的口鼻，以及形似蘑菇伞盖的宽大“龟壳”。除非受到攻击，这些温和的巨兽完全和平。如果有人忍心攻击如此高贵的野兽，它们会掉落大量的肉。",
+ "Swamp Turtles can be found alone or in pairs in <1>The Swamp</1>. In the <2>South Wetlands</2>, they can be found in groups of 6.": "沼泽乌龟在<1>沼泽地</1>单独或成对出现。在<2>南方湿地</2>，它们以 6 只为一群出现。",
+ "roaming": "游荡",
+ "Swamp Turtles appear mostly in the area around the swamp: Burning Forest, South Wetlands, The Swamp, and The Unwanted Zone": "沼泽乌龟主要出现在沼泽周围的区域：燃烧森林、南方湿地、沼泽地和厌恶区域",
+ "Swamp Turtle Herd (5-12 Adults, 0-3 Pups, South Wetlands)": "沼泽乌龟群（5-12 只成年个体，0-3 只幼崽，南方湿地）",
+ "Swamp Turtle Squad (1-3 Adults)": "沼泽乌龟小队（1-3 只成年个体）",
+ "Unlike all other animals in Kenshi Swamp Turtles do not have a weapon assigned to them. Because of this the game instead gives them a random ancient quality weapon instead. (Due to this you’ll find Swamp Turtles with + and - attack/defense depending on which weapon they spawned with).": "与 Kenshi 中所有其他动物不同，沼泽乌龟没有被指定武器。因此，游戏会随机给它们一件古人品质的武器。（所以你会看到沼泽乌龟的攻击/防御有加有减，取决于刷新时带有哪种武器）。",
+ "Swamp Turtles also have an incorrect attack animation assigned to them. This means that, when players do take damage from them, they do not actually see the attack animation play. The attack animation also somewhat determines what type of attack the Swamp Turtles have, which in this case is supposed to be a stomp AoE attack. The mod, <1>Swamp Turtle FIX</1>, resolves this issue by changing the attack animation to the correct one. Please note that by using the mod Swamp Turtles will be MUCH more dangerous.": "沼泽乌龟还被指定了错误的攻击动画。这意味着玩家受到它们伤害时，实际上看不到攻击动画播放。攻击动画也在一定程度上决定了沼泽乌龟的攻击类型，它本应是践踏式的范围攻击。模组 <1>Swamp Turtle FIX</1> 把攻击动画改为正确的动画，解决了这个问题。请注意，使用该模组后，沼泽乌龟会危险得多。"
+}

@@ -1,0 +1,7 @@
+{
+ "Even though one cannot really script Kenshi, here a list of links to few examples what things can be done with dialogue and other means.": "尽管 Kenshi 无法真正编写脚本，这里仍列出了一些示例链接，展示通过对话和其他方式可以做到什么。",
+ "Want to add? Go ahead, post a link to your page here.": "想要添加吗？尽管在此发布你页面的链接。",
+ "<1>Follow Player</1>, how to make a NPC to follow a player character while speaking.": "<1>跟随玩家</1>，如何让 NPC 在说话时跟随玩家角色。",
+ "The other option is to use a contract and set the NPC to follow mission target. But there are some caveats with it; a) to make the NPC to stop follow temporarily the contract needs to end (and then start again) and b) it gets a bit complicated if you want the character to fe. flee randomly.": "另一种选择是使用契约，并将 NPC 设为跟随任务目标。但这有一些需要注意的地方：a) 要让 NPC 暂时停止跟随，契约需要结束（然后重新开始）；b) 如果你希望角色例如随机逃跑，就会有点复杂。",
+ "<1>Scripting AKA How to make a multi-threaded conversation</1>, includes unlocking/locking conversations": "<1>脚本编写，即如何制作多线对话</1>，包括解锁/锁定对话"
+}

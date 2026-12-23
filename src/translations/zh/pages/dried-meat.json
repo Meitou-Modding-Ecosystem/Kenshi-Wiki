@@ -1,0 +1,8 @@
+{
+ "<1>Dried Meat</1> is a <2>food</2> item purchased from relevant <3>traders</3>, typically Bars. Often, players can find dried meat through looting campfires found in the world.": "<1>肉干</1>是一种从相关<3>商人</3>（通常是酒吧）那里购买的<2>食物</2>物品。玩家常常可以通过搜刮世界各处的篝火找到肉干。",
+ "Dried Meat is made from <1>Raw Meat</1> at either a <2>Cooking Stove</2> or a <3>Campfire</3>": "肉干由<1>肉原料</1>在<2>烹饪炉</2>或<3>篝火</3>上制成",
+ "It is the most affordable vendor-bought food that grants the highest Nu-per-Cats value. This makes it a money-conscious pick-me-up when traveling, if caught out without food or before player farming is established.": "它是可以从商贩处买到的最实惠的食物，每开币获得的营养最高。因此在旅行途中没有食物，或玩家尚未建立农场时，它是一种省钱的补给。",
+ "<1>Campfire</1><2/><3>Cooking Stove</3><4/>Invisible Campfire": "<1>篝火</1><2/><3>烹饪炉</3><4/>隐形篝火",
+ "_Default Start blueprint: 12 hours at tech level 0.": "_Default Start 蓝图：科技等级 0 时需要12小时。",
+ "_Low Start blueprint: 12 hours at tech level 0.": "_Low Start 蓝图：科技等级 0 时需要12小时。"
+}

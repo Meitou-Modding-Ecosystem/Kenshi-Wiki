@@ -1,0 +1,7 @@
+{
+ "Ability to Research": "能否研究",
+ "<1>Iron Clubs</1> are <2>Blunt class weapons</2> introduced in update 0.42. With a focus on <3>Blunt Damage</3>, they make decent tools for capturing bandits and other criminals for their bounties. Packs of <4>Escaped Servants</4>, <5>Slave Hunters</5>, <6>Holy Servants</6> and <7>Starving Bandits</7> are known to carry these, often of the rusted variety.": "<1>铁棒</1>是在 0.42 更新中引入的<2>钝器类武器</2>。它们专注于<3>钝器伤害</3>，是抓捕土匪和其他罪犯以领取悬赏的不错工具。已知成群的<4>逃跑的仆人</4>、<5>奴隶猎人</5>、<6>圣国仆人</6>和<7>饥饿土匪帮</7>会携带它们，通常是生锈的品种。",
+ "The ability to make these weapons is unlocked by researching <1>Basic Weapon Smithing</1>": "制作这些武器的能力通过研究<1>基础武器锻造</1>解锁",
+ "When originally implemented <1>Iron Clubs</1> were classified as <2>Sabres</2>. This was fixed in version 0.90.0 when the <3>Blunt</3> class was implemented.": "最初实装时，<1>铁棒</1>被归类为<2>军刀</2>。这在 0.90.0 版本实装<3>钝器</3>类别时得到修正。",
+ "Even though there is a <1>Meitou</1> texture, it does not spawn in game, making it impossible to get your hands on without mods.": "虽然存在<1>Meitou</1>贴图，但它不会在游戏中刷新，因此没有模组就不可能得到它。"
+}

@@ -1,0 +1,7 @@
+{
+ "Oil Drill Construction Info": "石油钻建造信息",
+ "Related Buildings": "相关建筑",
+ "As of version 0.62.0 the <1>Manual Oil Drill</1> is currently not implemented in the base game. It is however possible to access and build the <2>Manual Oil Drill</2> by using the in-game editor (Shift + F12). This building can be found under the ‘Mining’ section of buildings.": "截至 0.62.0 版本，<1>手工石油钻</1>尚未在基础游戏中实装。不过，可以用游戏内编辑器（Shift + F12）找到并建造<2>手工石油钻</2>。这种建筑位于建筑的“采矿”部分。",
+ "Though currently not part of the game, it has been said that certain building types like the Generator will require fuel in the future. The <1>Manual Oil Drill</1> will most likely be used to draw up fuel or some other form of crude oil from the ground. Since there is also an <2>Oil Drill</2> this will most likely be a character operated building.": "虽然目前还不属于游戏的一部分，但据说将来发电机等某些建筑会需要燃料。<1>手工石油钻</1>很可能会用于从地下抽取燃料或其他形式的原油。由于还有一种<2>石油钻</2>，它很可能是由角色操作的建筑。",
+ "Estimated Build Time - 1 Hours": "预计建造时间 - 1 小时"
+}

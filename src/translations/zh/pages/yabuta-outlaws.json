@@ -1,0 +1,8 @@
+{
+ "This faction is hostile to player no matter what.": "无论如何，该派系都对玩家怀有敌意。",
+ "<1>Yabuta Outlaws</1> is a minor <2>Hostile Faction</2>. The Yabuta Outlaws are created after the character <3>Yabuta of the Sands</3> is released from <4>Tengu’s Vault</4>. Despite ostensibly created under the leadership of Yabuta, he is nowhere to be found in this faction.": "<1>薮田逃犯团</1>是一个次要的<2>敌对派系</2>。薮田逃犯团在角色<3>砂之薮田</3>从<4>天狗的地牢</4>获释之后成立。尽管表面上是在薮田的领导下创建的，但在该派系中找不到他的踪影。",
+ "This faction has no special relations with any factions. Their default relation is -100.": "该派系与任何派系都没有特殊关系。其默认关系为 -100。",
+ "If certain <1>World States</1> are achieved, this faction can be found patrolling <2>Bast</2>, <3>Grey Desert</3>, <4>Heng</4>, <5>Sinkuun</5>, <6>Skimsands</6>, <7>The Great Desert</7>, and <8>The Hook</8>": "如果达成特定的<1>世界状态</1>，可以发现该派系在<2>巴斯特城</2>、<3>灰色沙漠</3>、<4>恒城</4>、<5>辛昆半岛</5>、<6>飞掠沙漠</6>、<7>大沙漠</7>和<8>钩子海滨</8>巡逻",
+ "<1>Fort Yabuta</1> (initially named <2>Fort Simion</2>": "<1>薮田堡</1>（最初名为<2>西蒙堡</2>",
+ "Despite the fact that this faction is created when Yabuta of the Sands is freed from <1>prison</1>, he never officially becomes a member of the Yabuta Outlaws, nor do the members of the faction recognize you as the one who rescued Yabuta.": "尽管该派系是在砂之薮田从<1>监牢</1>获释时成立的，但他从未正式成为薮田逃犯团的成员，该派系的成员也不会认出你就是救出薮田的人。"
+}

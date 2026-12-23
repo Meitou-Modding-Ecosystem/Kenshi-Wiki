@@ -1,0 +1,17 @@
+{
+ "Totally Rusted Junk": "Totally Rusted Junk",
+ "Related skill": "相关技能",
+ "A Flat Topper is a <1>Hacker Class</1> weapon. It has a nice balance between cutting and blunt damage. Hackers are considered a thug’s weapon due to the fact that they require brute force rather than any skill, however this does make them easy to use.": "平头长卷刀（Flat Topper）是一种<1>砍刀类</1>武器。它在切割和钝器伤害之间有良好的平衡。砍刀被视为暴徒的武器，因为它们需要的是蛮力而不是技巧，不过这也使它们易于使用。",
+ "Flat Toppers were removed from Kenshi when the map overhaul was released, and their niche was replaced with <1>Longswords</1>": "地图大改版发布时，平头长卷刀被从 Kenshi 中移除，其定位由<1>长剑</1>取代",
+ "Although the weapon has been removed from the game world and can no longer be found, the weapon’s model still exists in the game files and can be restored through a mod.": "虽然这件武器已从游戏世界中移除，无法再找到，但其模型仍存在于游戏文件中，可以通过模组恢复。",
+ "Inventory Height": "物品栏高度",
+ "Inventory Width": "物品栏宽度",
+ "The <1>Hacker</1> skill determines damage with weapons classified as Hackers.": "<1>砍刀</1>技能决定被归为砍刀类的武器造成的伤害。",
+ "All possible variations in an un-modded <1>Old World</1> game.": "未加装模组的<1>旧世界</1>游戏中所有可能的变体。",
+ "Manufacturer(s)": "制造商",
+ "Cutting<1> Damage</1>": "切割<1>伤害</1>",
+ "Blunt<1> Damage</1>": "钝器<1>伤害</1>",
+ "Buy Value": "购买价值",
+ "Edge Type 4": "刃之四",
+ "Edge Type 5": "刃之五"
+}

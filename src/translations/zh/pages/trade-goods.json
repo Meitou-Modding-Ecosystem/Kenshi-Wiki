@@ -1,0 +1,9 @@
+{
+ "Animal Products": "动物制品",
+ "Variable": "不定",
+ "Vices": "恶习品",
+ "<1>Trade Goods</1> are items generally meant for trading, crafting or other uses depending on the item. They buy and sell for their full value unlike most other items, which tend to sell for a much lower value, and are often either ingredients or craftable themselves. <2>Stolen</2> trade goods, however, will sell for half the price, like most other items. The value at any given town is randomized from town to town to allow for players to make profit via trading between them, though the value is still restricted to +/- 30% from the base value. Some towns also have an additional modifier to specific goods to make them worth more or less there.": "<1>交易物品</1>一般是用于交易、制作或视物品而定的其他用途的物品。与大多数售价低得多的其他物品不同，它们以全额价值买卖，并且往往是原料，或本身可以制作。不过，<2>偷来的</2>贸易商品会像大多数其他物品一样以半价出售。各城镇的价值是随机的，玩家可以在城镇之间交易获利，但价值仍限制在基础价值的 +/- 30% 以内。一些城镇对特定商品还有额外的修正，使它们在那里更值钱或更不值钱。",
+ "Nearly all items that are not <1>Weapons</1> or <2>Equipment</2> are Trade Goods.": "几乎所有不是<1>武器</1>或<2>装备</2>的物品都是贸易商品。",
+ "Classification": "分类",
+ "Markup values": "加价数值"
+}

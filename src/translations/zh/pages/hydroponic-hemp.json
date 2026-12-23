@@ -1,0 +1,6 @@
+{
+ "<1>Hydroponic Hemp</1> is a farming building which grows <2>Hemp</2>. It can be constructed after researching <3>Hydroponic Hemp</3>. This building uses and levels characters’ <4>Farming</4> stat. It requires inputs of <5>Power</5> (10 used) and <6>Water</6> to grow.": "<1>水培麻</1>是一种种植<2>大麻</2>的农业建筑。研究<3>水培麻</3>后可以建造它。这种建筑使用并提升角色的<4>耕作</4>属性。种植需要<5>电力</5>（使用 10）和<6>水</6>。",
+ "Despite being an “indoor only” placement, <1>Hydroponics</1> can be placed on the roofs of buildings.": "尽管是“仅限室内”的建筑，<1>水培技术</1>也可以放在建筑屋顶上。",
+ "Hydroponic Hemp farms can be found inside the buildings in <1>Secret Drug Farm</1>": "<1>秘密毒品农场</1>的建筑内可以找到水培麻农场",
+ "If used to create <1>biofuel</1>, it can be grown self-sufficiently.": "如果用来生产<1>生物燃料</1>，它可以自给自足地种植。"
+}

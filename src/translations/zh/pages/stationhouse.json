@@ -1,0 +1,11 @@
+{
+ "Defenses": "防御",
+ "Comparison to Snailhouse": "与蜗牛房的比较",
+ "Stationhouse Building Info": "驻地营房建筑信息",
+ "The <1>Stationhouse</1> is a big structure that requires <2>Large Building Shells</2> tech and 40 <3>Building Materials</3> to build, same as the <4>Snailhouse</4>. It provides the biggest amount of usable floor space out of the buildings shells which can be built by the player.": "<1>驻地营房</1>是一座大型建筑，需要<2>大型建筑外壳</2>科技和 40 份<3>建筑材料</3>来建造，与<4>蜗牛房</4>相同。在玩家可以建造的建筑外壳中，它提供的可用地面空间最大。",
+ "Stationhouses can usually be found in larger cities and commonly functions as HQ, for example for <1>Esata the Stone Golem</1> and <2>Holy Lord Phoenix</2>": "驻地营房通常出现在较大的城市，常用作总部，例如<1>艾萨塔，石魔</1>和<2>圣主菲尼克斯</2>的总部",
+ "While it may seem that the ramp leading to the entrance of the building could be useful as a defensible choke point, the Stationhouse has the same measly 16 door durability as a <1>Storm House</1>, severely reducing its use as a bunker. In fact, it is slightly less defensible than the Storm House, because the latter’s stairs somewhat restrict the number of enemies who simultaneously can bash at the door, while the Stationhouse provides a large platform for everyone to fit by the door.": "通往建筑入口的坡道看似可以用作易守的咽喉要道，但驻地营房的门耐久与<1>风暴屋</1>一样只有区区 16，这大大降低了它作为堡垒的用处。实际上，它比风暴屋还略难防守，因为后者的楼梯多少限制了能同时砸门的敌人数量，而驻地营房提供了一个大平台，让所有人都能挤在门前。",
+ "If the player is looking for a bunker-style building, <1>Outpost s-IV</1> is the only significant improvement over the regular buildings with its 50 door condition and turret points right over the door (<2>Outpost s-III</2> has 40 door condition but doesn’t allow shooting turrets from the inside).": "如果玩家想要堡垒式建筑，<1>村庄s-4级</1>是唯一明显优于普通建筑的选择，它的门耐久为 50，门的正上方有炮塔安装点（<2>村庄 s-3级</2>的门耐久为 40，但无法从内部用炮塔射击）。",
+ "Main article: <1>Snailhouse</1>": "主条目：<1>蜗牛房</1>",
+ "Asides from being simply bigger, the Stationhouse is a much more standard and utilitarian building than the Snailhouse, but this has more to do with the limitations of the Snailhouse than Stationhouse having specific advantages.": "除了更大以外，驻地营房是一座比蜗牛房标准和实用得多的建筑，但这更多是由于蜗牛房的局限，而不是驻地营房有什么特别的优势。"
+}

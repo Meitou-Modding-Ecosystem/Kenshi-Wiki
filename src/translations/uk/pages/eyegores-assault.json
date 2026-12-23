@@ -1,0 +1,22 @@
+{
+ "Rrrrh... Kill... Eyegore... Kill! Rrrrrrh!": "Р-р-р-х... Вбити... Айгор... Вбити! Р-р-р-р-х!",
+ "<1>Eyegore’s Assault</1> (also shown in-game as “Eyegore Assault” instead) is an <2>Event</2> that can trigger if the player has killed or kidnapped <3>Emperor Tengu</3>, <4>Longen</4>, or as a retaliation for defeating the <5>Elite Hunter Assault</5> event.": "<1>Напад Айгора</1> (у грі також «Eyegore Assault») — <2>подія</2>, що може статися, якщо гравець убив чи викрав <3>Імператора Тенгу</3> чи <4>Лонгена</4>, або як відплата за перемогу над подією <5>Напад елітних мисливців</5>.",
+ "50-200% chance": "Шанс 50-200%",
+ "11,000-99,999 meters": "11 000-99 999 метрів",
+ "5,000-99,999 meters": "5000-99 999 метрів",
+ "<1>Elite Hunter Assault</1> 24-72 hours, 0-40% chance": "<1>Напад елітних мисливців</1> 24-72 години, шанс 0-40%",
+ "In the scenario of a Tengu trigger, it will have a 200% chance to trigger each day anywhere on the map, as its range is more than 3x the size of the map.": "Якщо запуск від Тенгу, шанс щодня становить 200% будь-де на мапі, бо радіус утричі більший за мапу.",
+ "For a Longen trigger, it will have a 50% chance to trigger within 5,000 meters, and the chance will scale down with distance until it reaches a 0% chance at 11,000 meters.": "Якщо запуск від Лонгена, шанс у межах 5000 метрів становить 50%, із відстанню він зменшується до 0% на 11 000 метрах.",
+ "Killing or capturing <1>Eyegore</1> will stop the events from being triggered. In addition, killing or capturing <2>Tengu</2>, <3>Inaba</3>, <4>Nagata</4>, <5>Yoshinaga</5>, <6>Sanda</6>, <7>Tsugi</7> will stop the Longen or Tengu triggered variants.": "Вбивство чи захоплення <1>Айгора</1> зупинить ці події. Крім того, вбивство чи захоплення <2>Тенгу</2>, <3>Інаби</3>, <4>Наґати</4>, <5>Йошінаги</5>, <6>Санди</6>, <7>Цугі</7> зупинить варіанти, запущені Лонгеном чи Тенгу.",
+ "Once triggered, the <1>United Cities</1> or <2>Traders Guild</2> will launch an assault on the player’s base. The forces making up the assault will differ drastically depending on the trigger.": "Після запуску <1>Об'єднані Міста</1> чи <2>Гільдія торговців</2> почнуть штурм бази гравця. Склад сил штурму дуже різниться залежно від запуску.",
+ "Tengu triggered assault will consist of 3-9 squads (80 individuals set).": "Штурм від Тенгу складатиметься з 3-9 загонів (задано 80 осіб).",
+ "Longen triggered assault will consist of 2 squads (20 individuals set)": "Штурм від Лонгена складатиметься з 2 загонів (задано 20 осіб)",
+ "Retaliation trigger will consist of 2-4 squads. (35 individuals set)": "Штурм-відплата складатиметься з 2-4 загонів (задано 35 осіб)",
+ "The squad composition will have": "Склад загонів буде такий",
+ "<1>Eyegore</1>, 1 <2>Samurai Captain</2>, 2 <3>Samurai Sergeants</3>, 3 <4>Samurai Heavies</4>, 1 <5>Samurai Scout</5>, 10 <6>Samurai</6>": "<1>Айгор</1>, 1 <2>капітан самураїв</2>, 2 <3>самураї-сержанти</3>, 3 <4>важкі самураї</4>, 1 <5>самурай-розвідник</5>, 10 <6>самураїв</6>",
+ "The remaining squads have two possible variants they can spawn as. With the 1st one spawning more frequently than the latter.": "Решта загонів може з'явитися в одному з двох варіантів. Перший з'являється частіше за другий.",
+ "<1>Samurai Sergeant</1>, 1-3 <2>Samurai Scouts</2>, 10-15 <3>Samurai</3>, 8-20 <4>Samurai Conscripts</4>": "<1>Самурай-сержант</1>, 1-3 <2>самураї-розвідники</2>, 10-15 <3>самураїв</3>, 8-20 <4>самураїв-рекрутів</4>",
+ "<1>Samurai Sergeant</1>, 1-3 <2>Samurai Scouts</2>, 5-8 <3>Samurai</3>, 1-4 <4>Samurai Conscripts</4>": "<1>Самурай-сержант</1>, 1-3 <2>самураї-розвідники</2>, 5-8 <3>самураїв</3>, 1-4 <4>самураї-рекрути</4>",
+ "Once the assault arrives Eyegore and his Samurai will have a short conversation, usually differing depending on the trigger source or faction relations. And then Eyegore and his soldiers will attack.": "Коли штурм прибуває, Айгор і його самураї коротко розмовляють, зазвичай по-різному залежно від джерела запуску чи стосунків із фракцією. А тоді Айгор і його солдати нападають.",
+ "If victorious, the assault should leave the base shortly afterward. If defeated and it was a Longen or Tengu trigger, there will be a 40% chance to trigger an <1>Elite Hunter Assault</1> in 24-72 hours. If it was a retaliation trigger, nothing else will trigger.": "У разі перемоги штурм мав би невдовзі покинути базу. Якщо його відбито, а запуск був від Лонгена чи Тенгу, з шансом 40% за 24-72 години станеться <1>Напад елітних мисливців</1>. Якщо запуск був відплатою, більше нічого не станеться."
+}

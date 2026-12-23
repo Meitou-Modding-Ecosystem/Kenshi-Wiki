@@ -1,0 +1,18 @@
+{
+ "T_ME": "T_ME",
+ "T_TARGET": "T_TARGET",
+ "T_TARGET_IF_PLAYER": "T_TARGET_IF_PLAYER",
+ "T_INTERJECTOR (1,2,3)": "T_INTERJECTOR (1,2,3)",
+ "T_TARGET_WITH_RACE": "T_TARGET_WITH_RACE",
+ "Target options in Conditions": "条件中的目标选项",
+ "This page expands the dialogue guide, see the main page <1>Dialogue Structure Overlook</1>": "本页是对话指南的扩展，请参见主页面<1>对话结构概览</1>",
+ "The host NPC to whom the dialogue is attached to (owner of dialogue), is always a NPC": "对话所附着的主持 NPC（对话拥有者），始终是 NPC",
+ "Can be a NPC or player, requires some trigger that determines the target, fe. ev_see_neutral_squad.": "可以是 NPC 或玩家，需要某个确定目标的触发器，例如 ev_see_neutral_squad。",
+ "Is the Player, if happened through ev_player_talk_to_me event": "如果通过 ev_player_talk_to_me 事件发生，则为玩家",
+ "Specifies that the target is actually a player character. Handy when doing broad scans like ev_see_neutral_squad": "指定目标确实是玩家角色。在进行 ev_see_neutral_squad 等大范围扫描时很方便",
+ "Makes interjector the target, please note that an interjector is seldom a specific character as it is randomly (with conditions) selected from the available NPCs around the speaker. Interjectors work only on free speech (monologue, bar talk), they do not work in conversation dialogues where player gets options, unless set carefully like this: <1>How to make a three person conversation including player</1>": "使插话者成为目标。请注意，插话者很少是特定角色，因为它是从说话者周围可用的 NPC 中随机（按条件）选出的。插话者只在自由发言（独白、酒馆闲谈）中有效，在玩家有选项的对话中无效，除非像这样仔细设置：<1>如何制作包括玩家在内的三人对话</1>",
+ "As interjector must be decided somewhere at the beginning of the dialogue, interjector cannot be the target on root level.": "由于插话者必须在对话开头的某处确定，因此在根层级，插话者不能作为目标。",
+ "An interjector is also always a member of the same squad as the host, so interjector is never selected via I_SEE event.": "插话者也始终是与主持者同一小队的成员，因此绝不会通过 I_SEE 事件选出插话者。",
+ "Triggers if the targeted character has this race person in their squad. Not necessarily target themselves.": "如果目标角色的小队中有该种族的人，则触发。不一定是目标本人。",
+ "Subsections of Target options in Conditions": "“条件中的目标选项”的子章节"
+}

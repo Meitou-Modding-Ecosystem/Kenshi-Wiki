@@ -1,0 +1,5 @@
+{
+ "The <1>Large Trader’s Backpack</1> is a heavy weight <2>backpack</2> that is able to stack <3>Trade Goods</3> by at least two items per spot. It makes usually non stackable items stack by atleast 2, then multiplies the maximum stack for any stackable item by 3 leading to stack sizes of 6 in most cases.": "<1>巨型商人背包</1>是一种重型<2>背包</2>，每格至少可以堆叠两件<3>交易物品</3>。它让通常不可堆叠的物品至少堆叠 2 件，然后把任何可堆叠物品的最大堆叠数乘以 3，多数情况下可堆叠 6 件。",
+ "Can be found equipped (not sold) by traders at the <1>Holy Armour Shop</1>, Clothing Shop - Holy Nation, <2>Holy Headgear Shop</2>, <3>Holy Boot Shop</3>, and <4>Boot Shops</4>": "可以看到<1>圣国铠甲商店</1>、服装商店 - 圣国、<2>圣国头饰商店</2>、<3>圣国靴子商店</3>和<4>靴子商店</4>的商人背着它（不出售）",
+ "They cannot be bought, so to obtain one they must be taken from a Shopkeepers. As it looks similar to the other Traders Backpack in game an easy way to tell if a Shopkeeper is wearing a Traders Backpack Large and not a Shopkeepers good bag is to check their movement speed. If they are not slowed down a ton by encumbrance, then they have a Traders Backpack Large.": "它们无法购买，只能从店主身上获得。由于它在游戏中看起来与另一种商人背包相似，判断店主背的是巨型商人背包而不是店主货物包的简单方法，是查看其移动速度。如果他们没有因负重而大幅变慢，背的就是巨型商人背包。"
+}

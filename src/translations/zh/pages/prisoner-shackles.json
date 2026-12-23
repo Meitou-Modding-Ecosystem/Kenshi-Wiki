@@ -1,0 +1,11 @@
+{
+ "This footwear has inventory dimensions of <1>2x4</1>": "这件鞋类在库存中占 <1>2x4</1> 格",
+ "<1>Prisoner Shackles</1> are automatically equipped on a character when they are <2>enslaved</2>. Any gear in the “<3>Boots</3>” slot will be placed on the floor. Shackles weigh 20kg so that slaves are weighed down and run slower. Characters wearing prisoner’s shackles will have their Stealth and movement speed severely reduced.": "角色被<2>奴役</2>时会自动装备<1>囚犯枷锁</1>。“<3>靴子</3>”栏位中的任何装备都会被放到地上。枷锁重 20 千克，让奴隶负重而跑得更慢。戴着囚犯枷锁的角色，潜行和移动速度会大幅降低。",
+ "Shackles can be removed by <1>Lockpicking</1>, using <2>Tools</2>, or broken off using <3>Strength</3>. These items have a lockpicking level of 20 and a strength level of 20.": "枷锁可以通过<1>撬锁</1>、使用<2>工具</2>或凭<3>力量</3>挣断来取下。这些物品的撬锁等级为 20，力量等级为 20。",
+ "Equipping these on a character will immediately give that person the <1>Slave</1> status. However, they are not considered a slave of the <2>player’s faction</2>, but usually a slave of the faction where the shackles originated from.": "给角色装备枷锁会立即使其获得<1>奴隶</1>状态。不过，他们并不算<2>玩家派系</2>的奴隶，通常是枷锁来源派系的奴隶。",
+ "<1>Hive</1>, <2>Skeleton</2>, and characters of other races which have <3>Robot Limbs</3> equipped on both legs will be given <4>Hive Prisoner Shackles</4> instead, as they are unable to wear “normal” boots.": "<1>蜂巢族</1>、<2>骨人</2>以及双腿都装有<3>机械义肢</3>的其他种族角色会改为戴上<4>蜂巢囚犯枷锁</4>，因为他们无法穿“普通”的靴子。",
+ "SHACKLES": "枷锁",
+ "Because of their weight one may consider shackles for strength training, but unfortunately they do not stack unlike <1>Raw Iron</1>. One may fill a <2>Large Backpack</2> of shackles for a maximum of 600 kg, or a <3>Traders Backpack Large</3> with 126 Raw Irons for 1,134 kg.": "由于枷锁很重，有人可能会考虑用它训练力量，但可惜它不像<1>铁原料</1>那样可以堆叠。用枷锁装满一个<2>巨型背包</2>最多 600 千克，而用 126 个铁原料装满一个<3>巨型商人背包</3>则有 1,134 千克。",
+ "If the character is bought from slavery, unequipping and re-equipping the now unlocked shackles will assign the ‘Escaped Slave’ status, but the faction of origin is unspecified, defaulting to “Someone”.": "如果角色是从奴隶市场买来的，取下再重新装备已解锁的枷锁会赋予“逃跑的奴隶”状态，但来源派系未指定，默认为“某人”。",
+ "NPCs who have AI packages which include “LOOTING” will loot Prisoner Shackles if a slave in knocked unconscious nearby them, locking it into their own inventory.": "AI 包中含有“LOOTING”的 NPC，如果附近有奴隶被打昏，就会搜刮囚犯枷锁，并把它锁进自己的物品栏。"
+}

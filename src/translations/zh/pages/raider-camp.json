@@ -1,0 +1,11 @@
+{
+ "Rebel Farmers Patrol": "Rebel Farmers Patrol",
+ "x2": "x2",
+ "<1>Raider Camps</1> are randomly spawning camps. They can spawn in <2>The Great Desert</2> and <3>Heng</3>": "<1>掠夺者营地</1>是随机刷新的营地。它们可以在<2>大沙漠</2>和<3>恒城</3>刷新",
+ "This location spawns <1>Camp Beds</1> which the player can use for free, however since <2>Rebel Farmers</2> tend to be aggressive without allying with them it is not advised to use the beds before taking care of the threat.": "该地点会刷新<1>露营床</1>，玩家可以免费使用，但由于在未结盟时<2>农民反抗团</2>往往会主动攻击，因此不建议在解决威胁之前使用床。",
+ "However, due to their relatively high population, they can be an easy way to quickly level up <1>Stealth</1> if you are not allied to them.": "不过，由于人口相对较多，如果你没有与他们结盟，这里可以是快速提升<1>潜行</1>的简便方法。",
+ "As a result of the <1>Rebel Farmers</1>’ hostility towards neutral factions and their poor combat abilities, their camps are often wiped out by roaming <2>Garru</2> herds.": "由于<1>农民反抗团</1>对中立派系怀有敌意且战斗能力差，他们的营地常常被游荡的<2>加鲁兽</2>群消灭。",
+ "These items will spawn randomly with a min of 0 and a max of 10 total in each Raider camp, with the following relative chance. Data is from FCS.": "这些物品会在每个掠夺者营地中随机刷新，总数最少 0 个，最多 10 个，相对几率如下。数据来自 FCS。",
+ "It can also spawn up to 1 <1>Trade Good</1>": "它还可能刷新最多 1 件<1>交易物品</1>",
+ "If <1>Emperor Tengu</1> is killed/imprisoned, <2>Raider Camps</2> will become under the control of <3>Rebel Swordsmen</3> instead of <4>Rebel Farmers</4>": "如果<1>天狗皇帝</1>被杀死/囚禁，<2>掠夺者营地</2>将由<3>反抗团剑士</3>而不是<4>农民反抗团</4>控制"
+}

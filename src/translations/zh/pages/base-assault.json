@@ -1,0 +1,13 @@
+{
+ "Causes of base assault": "基地突袭的原因",
+ "<1>Loading screen tip:</1> If you set up base too near to other outposts, cannibal villages or bandit camps, be prepared for the consequences.": "<1>加载画面提示：</1>如果把基地建得离其他前哨站、食人族村庄或土匪营地太近，就要做好承担后果的准备。",
+ "<1>Base Assaults</1> are a scrapped system that has since been replaced. You can find the new version on the <2>Events</2> page.": "<1>基地袭击</1>是一个已被废弃并取代的系统。新版本请见<2>事件</2>页面。",
+ "Base Assaults were an attack on the player’s outpost where an army of a <1>faction</1> raids the player’s outpost to either attack the inhabitants or steal resources and items. It was introduced in <2>version 0.60.0</2>": "基地袭击是对玩家前哨站的攻击，由某个<1>派系</1>的军队袭击玩家的前哨站，攻击居民或偷取资源和物品。它在 <2>0.60.0 版本</2>中加入",
+ "If there are no player characters in a base during an assault, then the invading group will wait outside until someone returns before attacking.": "如果袭击期间基地里没有玩家角色，入侵队伍会在外面等到有人回来后再进攻。",
+ "Base assaults occur when players are hostile with a faction or, if the player is being extorted out of their <1>Cats</1> via racketeering or taxing, base assault can happen if the player refuses to pay the faction. Sometimes base assaults can just be random.": "当玩家与某个派系敌对时会发生基地突袭；如果玩家正被敲诈或征税而交出<1>开币</1>，拒绝向该派系付钱也可能发生基地突袭。有时基地突袭也可能只是随机的。",
+ "Once the faction enters the outpost with their army, the player has a few minutes to interact with them, which gives them a few options to coerce them to cease the base assault, such as bribing them by giving up all the funds or half of them, if persuaded. If the player doesn’t interact the invading army for a while, they will automatically attack and raid the player’s outpost of their items and resources. If there are any of the player’s squad members, the army will attack them first before looting the outpost.": "派系带着军队进入前哨站后，玩家有几分钟的时间与他们互动，有几种办法可以让他们停止突袭，例如交出全部资金或（在说服成功时）一半资金来贿赂他们。如果玩家一段时间不与入侵军队互动，他们会自动攻击并抢夺玩家前哨站的物品和资源。如果有玩家小队的成员在场，军队会先攻击他们，再搜刮前哨站。",
+ "Attacking the invading army after bribing them with valuables will <1>not</1> recover them.": "用贵重物品贿赂之后再攻击入侵军队，<1>无法</1>拿回这些物品。",
+ "Major factions (The Holy Nation, United Cities, and Shek Kingdom) will assault your base when relations become negative enough or if your actions trigger one.": "当关系变得足够差，或你的行为触发突袭时，主要派系（圣国、联合城和沙克王国）会进攻你的基地。",
+ "Introduced in version 0.60.0.": "在 0.60.0 版本中加入。",
+ "Introduced in version 0.62.0.": "在 0.62.0 版本中加入。"
+}

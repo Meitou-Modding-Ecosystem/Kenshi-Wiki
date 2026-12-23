@@ -1,0 +1,7 @@
+{
+ "Things will go a lot smoother if we organize an efficient method to store and distribute our raw materials. Otherwise things are going to get jammed up. If a dude wants to haul a load of raw stone to the stone processor, and his inventory is full of iron ore, what's he gonna do? Exactly. He needs some kind of storage box. Geez!": "Усе піде набагато гладше, якщо налагодити ефективний спосіб зберігати й розподіляти сировину. Інакше все застрягне. Якщо хлопець хоче віднести купу сирого каменю до переробника каменю, а в нього інвентар повний залізної руди, що йому робити? Отож. Йому потрібен якийсь ящик для зберігання. Їй-богу!",
+ "<1>Storage Boxes</1> is <2>Industry Tech</2> which allows the player to build two new item-specific <3>Storage</3> buildings.": "<1>Ящики для зберігання</1> — <2>промислова технологія</2>, що дає гравцеві змогу будувати дві нові будівлі-<3>сховища</3> для певних предметів.",
+ "These buildings store <1>Raw Stone</1> and <2>Building Materials</2>. This research pairs well with research into <3>Stone Mine</3> and <4>Stone Processor</4> buildings.": "Ці будівлі зберігають <1>Сирий камінь</1> і <2>Будматеріали</2>. Це дослідження добре поєднується з дослідженням будівель <3>Кам'яна шахта</3> і <4>Переробник каменю</4>.",
+ "&lt; 1 Hour": "&lt; 1 години",
+ "<1>Storage: Stones</1>, <2>Storage: Building Materials</2>": "<1>Сховище: каміння</1>, <2>Сховище: будматеріали</2>"
+}

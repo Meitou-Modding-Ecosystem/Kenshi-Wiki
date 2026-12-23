@@ -1,0 +1,6 @@
+{
+ "<1>Weapon Stands</1> are containers that can be built in player <2>constructed</2> buildings. They are used to store <3>weapons</3>, and can only hold those types of items.": "<1>武器储存箱</1>是可以建在玩家<2>建造</2>的建筑中的容器。它们用来存放<3>武器</3>，也只能存放这类物品。",
+ "The Weapon Stand and <1>Weapon Cabinet</1> both have the same storage capacity and the same material cost.": "武器储存箱和<1>武器箱</1>的存储容量和材料花费都相同。",
+ "Storage - <1>Weapons</1>": "储存 - <1>武器</1>",
+ "Storage Space - 18x18": "储存空间 - 18x18"
+}

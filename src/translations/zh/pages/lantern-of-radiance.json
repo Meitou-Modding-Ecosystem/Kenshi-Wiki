@@ -1,0 +1,15 @@
+{
+ "Lantern of radiance... lantern of deception, more like...": "发光的灯笼……我看更像是骗人的灯笼……",
+ "in-game dialogue": "游戏内对话",
+ "The <1>Lantern of Radiance</1> is a <2>lantern</2> that produces a small radius of light around the character when worn in the belt slot. The lantern can be purchased from <3>hivers</3> who will claim it protects you from the creatures of the <4>Fog Islands</4>. However, the lantern has no anomalous effects. Ironically if sneaking through the Fog Islands it could cause you to be discovered, leading to combat and maybe death if unprepared.": "<1>发光的灯笼</1>是一种佩戴在腰带栏位时会在角色周围产生小范围光照的<2>灯笼</2>。可以从<3>蜂巢族</3>那里购买这种灯笼，他们会声称它能保护你免受<4>雾岛</4>的生物伤害。不过，这种灯笼没有任何异常效果。讽刺的是，如果在雾岛潜行，它可能会使你被发现，从而引发战斗，毫无准备的话甚至可能丧命。",
+ "The lanterns have both charges and quality, but the charges never decrease, and the quality will always stay at 20.": "灯笼既有使用次数也有品质，但使用次数永远不会减少，品质始终保持在 20。",
+ "<1>Western Hive Caravan Traders</1> will pester players into purchasing a Lantern of Radiance for c.2,500 while its retail price is c.90. It’s likely because of this that there are some dialogues in game complaining about being scammed from Hivers.": "<1>西部蜂巢族商队商人</1>会纠缠玩家以 2,500 开币购买发光的灯笼，而它的零售价只有 90 开币。游戏中有一些抱怨被蜂巢族骗钱的对话，很可能就是因为这个。",
+ "Wearing the Lantern of Radiance will affect your <1>stats</1> in relation to <2>lighting</2>. (Meaning that mining, crafting or shooting at night will give only small debuffs).": "佩戴发光的灯笼会影响你与<2>光照</2>有关的<1>属性</1>。（也就是说，在夜间采矿、制作或射击只会有很小的减益）。",
+ "Avoiding detection while sneaking will be more difficult if wearing a Lantern of Radiance at night.": "夜间佩戴发光的灯笼潜行时，更难避免被发现。",
+ "Most other light sources (i.e. a <1>torch post</1>) are still superior to the Lantern of Radiance in terms of brightness as they completely negate the penalty of working in the dark however they require you to stand by them.": "在亮度方面，大多数其他光源（例如<1>火把柱</1>）仍优于发光的灯笼，因为它们能完全消除在黑暗中工作的惩罚，不过需要你站在它们旁边。",
+ "Lanterns can be placed onto NPCs when they are sleeping to help keep track of them better at night.": "可以把灯笼放在睡着的 NPC 身上，以便在夜间更好地追踪他们。",
+ "If for whatever reason you wanted to have 200 charges you can sell a lantern to the store, close the shop, and then open it back up and purchase the lantern. It will have full charges.": "如果出于某种原因你想要有 200 次使用次数，可以把灯笼卖给商店，关闭商店，然后重新打开并买回灯笼。它就会有满的使用次数。",
+ "Beware if doing this with multiple lanterns at once as they may stack together into less lanterns if the charges are not enough to exceed the 200 charges point. (If you were to sell 2 lanterns, both with 90 charges they would just combine into a single lantern)": "如果一次对多个灯笼这样做，请当心，因为如果使用次数不足以超过 200 次，它们可能会合并成更少的灯笼。（如果你卖出2个各有 90 次使用次数的灯笼，它们会合并成一个灯笼）",
+ "Attacking Hiver Caravans is a great and quick way to get tons of lanterns for large squads as they always spawn with one on their hip.": "攻击蜂巢族商队是为大型小队获取大量灯笼的绝佳快捷方法，因为他们刷新时腰上总是带着一个。",
+ "You can find a lot of Hiver Caravans around <1>Flat’s Lagoon</1>": "在<1>洼地泻湖镇</1>附近可以找到很多蜂巢族商队"
+}

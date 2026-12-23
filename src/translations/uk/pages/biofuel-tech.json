@@ -1,0 +1,5 @@
+{
+ "<1>Biofuel</1> is <2>Electrics Tech</2> which unlocks the ability to construct two types of <3>Biofuel Distilleries</3>. Research into the third type of distillery is available after completion of this research.": "<1>Біопаливо</1> — <2>технологія електрики</2>, що відкриває змогу будувати два види <3>Перегінних установок біопалива</3>. Після цього дослідження стає доступним дослідження третього виду установки.",
+ "In areas where <1>Power</1> cannot be adequately generated from the wind, <2>Generators</2> are necessary. Since large quantities of <3>Fuel</3> are generally not available in shops, players should research the generation of biofuel.": "Там, де <1>енергію</1> не вдається достатньо виробляти з вітру, потрібні <2>генератори</2>. Оскільки великої кількості <3>палива</3> в крамницях зазвичай немає, гравцям варто дослідити виробництво біопалива.",
+ "<1>Storage: Fuel</1>, <2>Biofuel Distillery (Wheatstraw)</2>, <3>Biofuel Distillery (Greenfruit)</3>": "<1>Сховище: паливо</1>, <2>Перегінна установка біопалива (пшенична солома)</2>, <3>Перегінна установка біопалива (зеленоплід)</3>"
+}

@@ -1,0 +1,6 @@
+{
+ "Unlike most <1>Blunt Weapons</1>, the <2>Spiked Club</2> has an extremely high bleed rate. However, due to its small cut damage this only leads to a small amount of bloodloss.": "与大多数<1>钝器</1>不同，<2>钉头棒</2>的失血率极高。不过由于切割伤害很小，只会造成少量失血。",
+ "The ability to make these weapons can be learned by researching <1>Heavy Weapons</1>": "通过研究<1>重型武器</1>可以学会制作这些武器",
+ "There are no <1>Blueprints</1> for this item available in the game. To learn how to craft Spiked Club the <2>Heavy Weapons</2> must be researched.": "游戏中没有这件物品的<1>蓝图</1>。要学会制作钉头棒，必须研究<2>重型武器</2>。",
+ "As the instant blood loss formula is, (Cut Damage Done x 0.2 x Bloodloss of Weapon x Racial Bleedrate of target hit), the Spiked club will not cause much blood loss due to its low cut damage. If using a Spiked Club to train your Attack, your Dexterity will be extremely low as well resulting in much lower cut damage than blunt.": "由于即时失血的公式是（造成的切割伤害 x 0.2 x 武器的失血 x 被击中目标的种族失血率），钉头棒的切割伤害很低，不会造成太多失血。如果用钉头棒训练攻击，你的灵巧性也会非常低，切割伤害就会远低于钝器伤害。"
+}

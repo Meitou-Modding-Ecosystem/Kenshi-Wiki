@@ -1,0 +1,4 @@
+{
+ "<1>Trader’s Backpack</1> is a <2>backpack</2> that allows for carrying of large quantities of trade goods and building materials due to its allowance of stacking items. Can be purchased from any General <3>Item Trader</3>. Stackable bonus minimum and mult are both 3 resulting in the ability to stack items up to 9x their normal amount.": "<1>商人的背包</1>是一种<2>背包</2>，由于可以堆叠物品，能携带大量贸易商品和建筑材料。可以从任意综合<3>物品商人</3>那里购买。堆叠加成的最小值和乘数都是 3，因此物品可堆叠至正常数量的 9 倍。",
+ "The built-in sun shader provides no benefits and is purely cosmetic. The <1>Trader’s Wooden Backpack</1> has slightly larger Stealth/Dodge penalties, so it is a slightly inferior version to the <2>Wooden Backpack</2>": "自带的遮阳棚没有任何好处，纯属装饰。<1>商人的木质背包</1>的潜行/躲闪惩罚略大，因此略逊于<2>木质背包</2>"
+}

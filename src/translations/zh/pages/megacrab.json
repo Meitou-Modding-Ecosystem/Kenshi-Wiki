@@ -1,0 +1,6 @@
+{
+ "<1>Megacrab</1> is one of the biggest <2>Crabs</2> of all, currently inhabiting the <3>Lost Town</3> in <4>Howler Maze</4>. The crab’s presence here might explain the destruction of the town, or the ruins may predate the Crabs. It is similar to the giant crabs that assault the player faction base during the <5>Crab Tournament</5>. Players can loot a unique trophy after defeating this crab: <6>Megacrab Ganglion</6>": "<1>巨型螃蟹</1>是所有<2>螃蟹</2>中最大的之一，目前栖息在<4>咆哮迷宫岛</4>的<3>失落镇</3>。这只螃蟹的存在也许能解释该镇为何被毁，也可能废墟早于螃蟹。它与<5>螃蟹锦标赛</5>期间袭击玩家派系基地的巨型螃蟹相似。击败这只螃蟹后，玩家可以搜刮一件独特的战利品：<6>巨蟹神经中枢</6>",
+ "Patrols town": "在镇上巡逻",
+ "These values are for when striking a target with 0% damage resistance. Animals can have one of three qualities for their “weapon”. (Moving their position in a squad, saving and then reloading can change to another quality of the weapon) The 23 in the cut calculation is from the minimum cut damage (13) combined with 10 piercing damage which all <1>Crabs</1> have.": "这些数值是击中伤害抗性为 0% 的目标时的数值。动物的“武器”可以有三种品质之一。（改变它们在小队中的位置，保存后重新加载，可以变为武器的另一种品质）切割计算中的 23 来自最小切割伤害（13）加上所有<1>螃蟹</1>都有的 10 点穿刺伤害。",
+ "The Megacrab can only be found in <1>Lost Town</1>. It will not respawn if killed, though similarly huge crabs accompany the Crab Raiders during Crab Tournaments.": "巨型螃蟹只能在<1>失落镇</1>找到。被杀后不会重新刷新，不过在螃蟹锦标赛期间，同样巨大的螃蟹会随螃蟹掠夺者一同前来。"
+}

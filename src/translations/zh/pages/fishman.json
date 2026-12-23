@@ -1,0 +1,10 @@
+{
+ "Movement Statistics": "移动数据",
+ "Nonsense, let me handle those fish men...": "胡说，让我来对付那些鱼人……",
+ "I'm fluent in crustacean, you know.": "你知道吗，我精通甲壳类的语言。",
+ "<1>Fishman</1> is a <2>Race</2> in Kenshi. This race is exclusively used for <3>Gurgler</3> characters. You can easily outrun them even if your athletics is low. They have the highest (5) swim speed multiplier in the game, however they are set to be unable to swim so they simply walk underwater at a speed of 6.711mph.": "<1>鱼形人</1>是 Kenshi 中的一个<2>种族</2>。该种族只用于<3>鱼形人</3>角色。即使你的奔跑等级很低，也能轻松跑赢他们。他们拥有游戏中最高的游泳速度倍率（5），但被设定为不能游泳，因此只是以 6.711mph 的速度在水下行走。",
+ "Fishmen have a blood color of rgb 128 0 0, the same as <1>Greenlanders</1>": "鱼形人的血液颜色为 rgb 128 0 0，与<1>绿原之子</1>相同",
+ "Characters of this race are immune to these types of <1>Weather Effects</1>. It is recommended that they wear protection against the other types of weather if players are entering <2>Zones</2> in which this weather can occur.": "该种族的角色免疫以下类型的<1>天气效果</1>。如果玩家要进入会出现其他类型天气的<2>区域</2>，建议让他们穿戴针对那些天气的防护。",
+ "Fishmen have a single gender, which can be seen in the <1>FCS</1>": "鱼形人只有一种性别，可以在 <1>FCS</1> 中看到",
+ "The Fishman race record was first made in the game’s oldest data file, gamedata.base, and its values there differ from the ones the game uses: marked not playable, with speed values of 70 to 120 (now 65 to 75), a swim speed multiplier of 1 (now 5), 100 health on every body part and no experience multipliers. The later data files give it the Fish Head and its present values.": "鱼形人的种族记录最初是在游戏最早的数据文件 gamedata.base 中创建的，那里的数值与游戏实际使用的不同：标记为不可玩，速度值为 70 到 120（现在为 65 到 75），游泳速度倍率为 1（现在为 5），每个身体部位 100 生命值，且没有经验倍率。之后的数据文件赋予了它鱼头和现在的数值。"
+}

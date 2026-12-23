@@ -1,0 +1,10 @@
+{
+ "How is the food nutrition value determined?": "食物营养值是如何确定的？",
+ "How is food value determined?": "食物价值是如何确定的？",
+ "It is very simple: it is the charges of the item.": "非常简单：它就是物品的使用次数（charges）。",
+ "Do note, there is a global multiplier of 0.5 that effectively makes all food item nut half of the charges value.": "请注意，有一个 0.5 的全局倍率，实际上使所有食物物品的营养值为 charges 值的一半。",
+ "Also, you cannot see the nutrition value correctly when you spawn the items directly to inventory. That is pure randomization by the game engine, rolling each time how many nu is left of the max charges.": "此外，将物品直接刷到物品栏时，你无法正确看到营养值。那完全是游戏引擎的随机化，每次都会掷骰决定在最大使用次数中还剩多少营养。",
+ "Food price/value is calculated by the value of its ingredients.": "食物的价格/价值由其原料的价值计算得出。",
+ "Do note, each time a new game begins the global prices get randomized.": "请注意，每次开始新游戏时，全局价格都会随机化。",
+ "Fe. Food ingredients are in %, so 800 means 8. So, if your food takes 8 cactus (1 cat) and one riceweed (2 cats) to make, the item will then cost 10 cats. Adjusted by the quality of the item.": "例如，食物原料以百分比表示，因此 800 表示 8。所以，如果你的食物需要 8 个仙人掌（1 开币）和一个水稻（2 开币）来制作，该物品将花费 10 开币。并根据物品品质进行调整。"
+}

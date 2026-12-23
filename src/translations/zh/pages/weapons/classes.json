@@ -1,0 +1,18 @@
+{
+ "[Edge Type 2]": "[Edge Type 2]",
+ "[Edge Type 3]": "[Edge Type 3]",
+ "Different weapons deal <1>damage</1> in different ways.": "不同的武器以不同的方式造成<1>伤害</1>。",
+ "<1>Blunt Weapons</1> primarily deal stun damage, which does not require a first aid kit to heal.": "<1>钝器</1>主要造成眩晕伤害，这种伤害无需急救包即可恢复。",
+ "<1>Hackers</1> are weapons which balance cutting and stun damage. Hackers deal additional damage against <2>Robots</2>, and have impressive armour penetration. Their drawback is that they are slightly less effective against <3>Animals</3>": "<1>砍刀</1>是兼顾切割伤害与眩晕伤害的武器。砍刀对<2>机器人</2>造成额外伤害，并且护甲穿透能力出众。缺点是对<3>动物</3>的效果稍差",
+ "<1>Heavy Weapons</1> are weapons which require large amounts of strength to properly wield, but reward the user with the ability to deal large amounts of damage in a wide arc.": "<1>重型武器</1>是需要很高力量才能熟练挥舞的武器，但回报是能够在大范围内造成大量伤害。",
+ "<1>Katanas</1> are weapons which specialize cutting damage. They have a unique double attack animation which can give them an edge in 1v1 fights. They usually have bonus damage against humans at the cost of being weak against armour and robots.": "<1>武士刀</1>是专精于切割伤害的武器。它们拥有独特的双重攻击动画，在一对一战斗中能够占得优势。它们通常对人类有额外伤害，代价是对铠甲和机器人较弱。",
+ "<1>Polearms</1> are long weapons which are very light. They usually deal additional damage against animals. Their drawback is their penalties when used indoors.": "<1>长柄刀</1>是非常轻的长武器。它们通常对动物造成额外伤害。缺点是在室内使用时会受到惩罚。",
+ "<1>Sabres</1> are weapons which deal both types of damage, however they are more centered around cutting damage.": "<1>军刀</1>是同时造成两种伤害的武器，不过更偏向切割伤害。",
+ "Weapon quality is determined by the manufacturer. Shown below are the manufacturers, along with their weapon models.": "武器品质由制造商决定。下面列出了各制造商及其武器型号。",
+ "<1>Unknown</1>: This weapon is probably a few hundred years old, any indentifiable markings have long since rusted away.": "<1>未知</1>：这件武器大概有几百年历史了，任何可供辨认的标记早已锈蚀殆尽。",
+ "<1>Ancient</1>: This weapon dates back to the old empire. It’s not great, but it says something that it has lasted this long. It’s been re-fitted and sharpened in recent times, and still holds a good edge.": "<1>古人</1>：这件武器可以追溯到旧帝国时期。它算不上出色，但能留存至今本身就说明了问题。它在近代经过重新装配和打磨，刃口依然锋利。",
+ "<1>Skeleton Smiths</1>: Skeletons from the Black Desert City produce blades solely for personal use, however it’s inevitable that some eventually end up in circulation.": "<1>骨人铁匠</1>：黑色沙漠城的骨人只为自用而打造刀刃，不过难免会有一些最终流入市面。",
+ "<1>Cross</1>: There was at some point in history a legendary master smith, of whom nothing is known except his (…her?) name from the blade inscriptions: “Cross”. The blades never rust or need sharpening, and are said to be unbreakable. There are only a handful in existence.": "<1>十字</1>：历史上某个时期曾有一位传奇的锻造大师，除了刀刃铭文上的名字“十字”之外，人们对他（……还是她？）一无所知。这些刀刃从不生锈，也无需打磨，据说坚不可摧。存世的只有寥寥几把。",
+ "<1>Homemade</1>, the playermade weapons.": "<1>自制</1>，即玩家制作的武器。",
+ "All models included, except for <1>Meitou</1> and <2>Edge Type 3</2>": "包含所有型号，<1>Meitou</1>和<2>刃之三</2>除外"
+}

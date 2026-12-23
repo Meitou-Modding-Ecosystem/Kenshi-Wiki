@@ -1,0 +1,8 @@
+{
+ "Goat Herder Camp": "牧羊人营地",
+ "<1>Goat Herder’s Camps</1> are randomly spawning camps. They can spawn in the <2>Border Zone</2>, <3>Darkfinger</3>, <4>Dreg</4>, <5>Hidden Forest</5>, <6>Northern Coast</6>, <7>Shem</7>, and <8>Sinkuun</8>": "<1>牧羊人营地</1>是随机刷新的营地。它们可以在<2>边境之地</2>、<3>黑暗之指</3>、<4>渣滓</4>、<5>隐匿森林</5>、<6>北部海岸</6>、<7>闪</7>和<8>辛昆半岛</8>刷新",
+ "This location spawns <1>Camp Beds</1> which the player can use for free.": "该地点会刷新<1>露营床</1>，玩家可以免费使用。",
+ "This squad can contain from 4 to 16 Goats. One or two of these Goats spawn with age multipliers between 0.0x and 0.1x, with the other potential four to fourteen Goats spawning with age multipliers between 0.9x and 1.0x. This squad is led by a <1>Goat Herder</1>": "该小队可包含 4 到 16 只山羊。其中一两只山羊刷新时的年龄倍率在 0.0x 到 0.1x 之间，另外可能的四到十四只山羊刷新时的年龄倍率在 0.9x 到 1.0x 之间。该小队由一名<1>牧羊人</1>带领",
+ "This squad is led by another Goat Herder with between four to ten Goats which spawn with age multipliers between 0.4x and 0.9x.": "该小队由另一名牧羊人带领，有四到十只山羊，刷新时的年龄倍率在 0.4x 到 0.9x 之间。",
+ "This location spawns Dung.": "该地点会刷新粪便。"
+}

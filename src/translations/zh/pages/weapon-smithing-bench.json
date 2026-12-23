@@ -1,0 +1,12 @@
+{
+ "Fabric": "布料",
+ "In game this structure is named “Weapon Smith” but for the purposes of this wiki we will refer it to as the “Weapon Smithing Bench” to avoid confusion with the <1>Weapon Smith</1> skill.": "在游戏中，这种建筑名为“武器工匠”（Weapon Smith），但在本维基中，为了避免与<1>武器锻造</1>技能混淆，我们称它为“武器锻造工作台”。",
+ "Each level of this building allows crafting of higher quality weapons at the expense of more valuable raw materials. As input the first level uses <1>iron plates</1>, the second level uses iron plates and <2>fabric</2>, and the third level uses <3>steel bars</3> and fabric. Each level takes progressively more raw materials to build and requires more <4>research</4> for its construction.": "这种建筑每升一级，都可以用更贵重的原料制作更高品质的武器。第一级的投入为<1>铁板</1>，第二级为铁板和<2>布料</2>，第三级为<3>钢条</3>和布料。每一级建造所需的原料逐渐增多，也需要更多<4>研究</4>才能建造。",
+ "Materials Used": "使用材料",
+ "Min Quality": "最低品质",
+ "Max Quality": "最高品质",
+ "Tech Level Required": "所需科技等级",
+ "Weapon Smith I": "1级武器工匠",
+ "Edge Type 3*": "刃之三*",
+ "*As listed by <1>FCS</1>. In practice and sans mods, the maximum quality able to be crafted by the player is Edge Type 2 with a critical success and Edge Type 1 without it.": "*按 <1>FCS</1> 所列。实际上，在没有模组的情况下，玩家能制作的最高品质为暴击成功时的刃之二，未暴击时为刃之一。"
+}

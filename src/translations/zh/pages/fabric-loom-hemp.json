@@ -1,0 +1,6 @@
+{
+ "<1>Fabric Loom (hemp)</1> is a <2>crafting</2> building which converts <3>hemp</3> into <4>fabrics</4>. A <5>fabric loom</5> produces <6>fabrics</6>, which can be used in the production of <7>armour</7>, <8>clothing</8>, and <9>weapons</9>. Players can construct this building after researching <10>Hemp-Based Fabric</10>": "<1>布料织机（大麻）</1>是一种把<3>大麻</3>转化为<4>布料</4>的<2>制作</2>建筑。<5>布料织机</5>生产<6>布料</6>，可用于生产<7>铠甲</7>、<8>服装</8>和<9>武器</9>。研究<10>大麻布料</10>后，玩家可以建造这种建筑",
+ "Using the Fabric Loom improves the <1>labouring</1> skill.": "使用布料织机会提升<1>劳动</1>技能。",
+ "Fabric Loom (hemp) can be upgraded to Hemp Auto-Loom after researching <1>Automatic Loom (Hemp)</1>": "研究<1>自动织机（大麻）</1>后，布料织机（大麻）可以升级为大麻自动织机",
+ "There’s a similar building utilising a different plant - <1>Fabric Loom (cotton)</1>": "还有一种使用另一种植物的类似建筑——<1>布料织机（棉花）</1>"
+}

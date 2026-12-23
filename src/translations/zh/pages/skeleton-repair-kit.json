@@ -1,0 +1,7 @@
+{
+ "Function 12": "功能 12",
+ "<1>Skeleton Repair Kits</1> are <2>medical</2> <3>items</3> used to heal cutting <4>damage</4> on <5>robotic</5> body parts. Players can learn how to craft this item by researching <6>Robotics</6>. After researching, these kits can be crafted on a <7>Robotics Bench</7>. These kits can be stored in <8>Storage: Robotics</8>": "<1>骨人修理包</1>是用来修复<5>机械</5>身体部位切割<4>伤害</4>的<2>医疗</2><3>物品</3>。玩家研究<6>机器人科学</6>后可以学会制作它。研究后，可以在<7>机器人科技工作台</7>制作修理包。修理包可以储存在<8>储具：机骨人科技</8>中",
+ "They can be found on some skeleton characters (such as <1>Tinfist</1>) and <2>Police Chiefs</2> (United Cities Police), as well as on <3>pretend skeletons</3>. They can also be found in many ancient ruins.": "它们可以在一些骨人角色（如<1>锡拳</1>）和<2>警察局长</2>（联合城警察）身上找到，也可以在<3>假冒骨人者</3>身上找到。许多古代废墟中也能找到。",
+ "They can also be found at some shops. Typically, they are sold in Adventurer shops.": "一些商店中也能找到它们。通常在冒险者商店出售。",
+ "Its id in the save editor is 18020-gamedata.base.": "它在存档编辑器中的 id 是 18020-gamedata.base。"
+}

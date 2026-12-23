@@ -1,0 +1,18 @@
+{
+ "Locations & Residents": "地点与居民",
+ "Drifter’s Last²": "漂流者终点²",
+ "Sho-Battai¹": "肖巴泰¹",
+ "Catun²": "开顿城²",
+ "Heng³": "恒城³",
+ "{{{string id}}}A <1>Noble House</1> is a building in <2>United Cities</2> and <3>Slave Traders</3> locations. This is the home of Nobles and their guards. Often there will be guards standing outside the doors. Nobles lead their lives of luxury inside these palace-like residences. A lucky thief may profit from the riches stored inside.": "{{{string id}}}<1>贵族住宅</1>是<2>联合城</2>和<3>奴隶商人</3>地点中的一种建筑。这里是贵族及其守卫的家。门外常有守卫站岗。贵族在这些宫殿般的宅邸里过着奢华的生活。幸运的盗贼也许能从里面存放的财富中获利。",
+ "Be aware though, being caught committing theft inside a Noble House will incur a <1>Noble’s Wrath</1> on the players outpost.": "不过请注意，在贵族住宅内偷窃被抓会使玩家的前哨站遭到<1>贵族之怒</1>。",
+ "varied": "不定",
+ "1. The Noble House here spawns as a <1>Bughouse</1>": "1. 这里的贵族住宅以<1>虫屋</1>的形式刷新",
+ "As the characters here are tied to <1>World States</1> that affect the town they are in, they will, of course, not remain in the town if they have been taken out, as such they will almost never reappear in malnourished, half-destroyed, destroyed, or takeover versions of the town.": "由于这里的角色与影响其所在城镇的<1>世界状态</1>相关联，如果他们已被除掉，当然不会留在城镇中，因此在饥荒、半毁、损毁或被接管版本的城镇中几乎永远不会再出现。",
+ "Exceptions are made for United Cities towns turned into a malnourished or half-destroyed state via elimination of the surrounding slave masters or <1>Tengu</1>. These UC Nobles can still remain if only these external nobles are eliminated.": "例外的是因周围奴隶主或<1>天狗</1>被除掉而变为饥荒或半毁状态的联合城城镇。如果只除掉这些外部贵族，这些联合城贵族仍会留下。",
+ "2. These UC towns have no exterior nobles that can influence it, as such only the death or imprisonment of the noble inside can affect it.": "2. 这些联合城城镇没有能影响它的外部贵族，因此只有城内贵族的死亡或囚禁才能影响它。",
+ "3. Heng is not affected at all by the state of Yoshinaga. As it is connected to <1>Trader’s Edge</1>, it is instead <2>Longen</2>’s wellbeing that is taken into account.": "3. 恒城完全不受吉永状态的影响。由于它与<1>商人边境</1>相关联，因此考虑的是<2>龙恩</2>的安危。",
+ "All items have the same relative chance. These locations also have a possibility of spawning money in the form of <1>Cats</1> or <2>String of Cats</2> items.": "所有物品的相对几率相同。这些地点还可能以<1>开币</1>或<2>一串开币</2>物品的形式刷新金钱。",
+ "c.?": "? 开币",
+ "Subsections of Locations & Residents": "“地点与居民”的子章节"
+}

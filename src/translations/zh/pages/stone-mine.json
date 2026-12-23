@@ -1,0 +1,10 @@
+{
+ "Number of Workers": "工人数量",
+ "Building Cost": "建筑花费",
+ "Resource Produced": "生产的资源",
+ "Stone Mines are resource production buildings that generate the raw material <1>Raw Stone</1> and directly <2>Building Materials</2> at higher upgrade levels. Stone mines use and level up the <3>Labouring</3> skill of miners. The Hybrid Stone Mine II, at the end of the tech tree, completely removes the need for manual labour.": "石矿是资源生产建筑，产出原料<1>石原料</1>，在较高的升级等级还能直接产出<2>建筑材料</2>。石矿使用并提升矿工的<3>劳动</3>技能。位于科技树末端的2级混合石矿完全不再需要手工劳动。",
+ "The amount and rate of stone gathered will be dependent on where the mine is built. A character should use <1>Prospecting</1> to find a suitable location.": "采集石料的数量和速度取决于石矿的建造地点。角色应当用<1>勘探中</1>来寻找合适的位置。",
+ "Required Research": "所需研究",
+ "Maximum": "最大值",
+ "Default Tech": "默认科技"
+}

@@ -1,0 +1,6 @@
+{
+ "+15 Power to <1>Generator II</1>": "<1>2级发电机</1>电力 +15",
+ "A further 15kw upgrade to all generators.": "所有发电机再升级 15 千瓦。",
+ "<1>Amplified Generators</1> are <2>Electrics Tech</2> which instantly upgrades <3>Power</3> generators for all of the player’s outposts.": "<1>增强发电机</1>是一项<2>电路科技</2>，会立即升级玩家所有前哨站的<3>电力</3>发电机。",
+ "Contrary to the description, this upgrade only applies towards the 2nd version of fuel generator.": "与描述相反，这项升级只适用于第 2 版燃料发电机。"
+}

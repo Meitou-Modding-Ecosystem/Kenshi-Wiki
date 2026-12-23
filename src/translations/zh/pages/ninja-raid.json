@@ -1,0 +1,6 @@
+{
+ "Place sure looks noble these days, eh... Fits in the desert real nice. How about we bring them down a peg before they get too big for their boots... And take some of their goods while we're at it!": "这地方最近看起来挺贵气的，嗯……跟沙漠还挺配。趁他们还没自以为了不起，咱们去杀杀他们的威风怎么样……顺便拿点他们的东西！",
+ "<1>Ninja Raid</1> is an <2>Event</2> that can trigger if the <3>Player</3> has a <4>Base</4> within 5,000 meters of the <5>Cactus Den</5>. It has a 15% chance to trigger each day if within 3,500 meters, this scales down with distance until it reaches a 0% chance at 5,000 meters. The event cannot trigger if the <6>Sand Ninja Oni</6> is killed or captured, or if the player is allied with the <7>United Cities</7> or <8>Traders Guild</8>": "<1>忍者偷袭</1>是一个<2>事件</2>，如果<3>玩家</3>的<4>基地</4>位于<5>仙人掌窝</5> 5,000 米范围内，就可能触发。在 3,500 米以内时，每天有 15% 的几率触发，随距离递减，在 5,000 米处达到 0%。如果<6>砂之忍者团的恶鬼</6>被杀死或抓获，或玩家与<7>联合城</7>或<8>商人行会</8>结盟，则无法触发",
+ "Once the conditions are fulfilled, the <1>Sand Ninjas</1> will send an assault to the player’s base. This assault will consist of 3-5 squads, each made up of 3-5 <2>Sand Ninjas</2>": "条件满足后，<1>砂之忍者团</1>会向玩家的基地发起进攻。进攻由 3-5 支小队组成，每队有 3-5 名<2>砂之忍者团</2>",
+ "Once it arrives, the leader will give a short speech, then order the assault to begin, breaking down gates, attacking characters, and freeing prisoners.": "抵达后，领袖会发表简短的讲话，然后下令开始进攻，破坏大门、攻击角色并释放囚犯。"
+}

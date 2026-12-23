@@ -1,0 +1,8 @@
+{
+ "Building Cost": "建筑花费",
+ "Refinery Upgrades": "炼铁机升级",
+ "<1>Iron refineries</1> are necessary for the processing of <2>Raw Iron</2> into <3>Iron Plates</3>. A non-upgradable, unpowered <4>manual version</4> can be constructed after researching <5>Iron Plates.</5> All of the <6>Iron Refinery</6> buildings require electricity and can be constructed after research in Iron Plates II, Iron Plates III, etc.": "<1>炼铁机</1>是把<2>铁原料</2>加工成<3>铁板</3>所必需的。研究<5>铁板</5>后，可以建造不可升级、不需电力的<4>手动版本</4>。所有<6>炼铁机</6>建筑都需要电力，在研究铁板 2、铁板 3 等之后可以建造。",
+ "<1>Iron Refinery III,</1> <2>Iron Refinery IV</2> buildings are not fully automated as you will still require at least one worker to keep load them with ore.": "<1>3级炼铁机</1>、<2>4级炼铁机</2>建筑并非完全自动化，因为仍然需要至少一名工人不断装入矿石。",
+ "Tech Needed": "所需科技",
+ "Refinery Upgrades table": "炼铁机升级表格"
+}

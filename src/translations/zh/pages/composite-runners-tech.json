@@ -1,0 +1,7 @@
+{
+ "Bugs": "漏洞",
+ "Using a lower friction material for the slide of a crossbow could increase the power by another 5%": "为十字弩的滑槽使用摩擦更小的材料，可以再增加 5% 的威力",
+ "+5% power to <1>Mounted Crossbow</1> and <2>Mounted Crossbow mkII</2>": "<1>装载式十字弩</1>和<2>Mk2装载式十字弩</2>威力 +5%",
+ "This research is currently bugged and will not add an additional 5% damage to Mounted Crossbows or Mounted Crossbow MkII if done after <1>Crossbow Turret Strings (Tech)</1>. If done prior to the 10% research, it will be overwritten by it later. If not after the Crossbow Turret Strings research, it will override the 10% bonus with the 5% one until you save/load the game at which point the Crossbow Turret Strings (Tech) multiplier of 1.1x will be used again making this research useless.": "这项研究目前有漏洞，如果在<1>十字弩炮塔战线（科技）</1>之后完成，不会给装载式十字弩或 Mk2装载式十字弩额外增加 5% 的伤害。如果在 10% 的研究之前完成，之后会被其覆盖。如果在十字弩炮塔战线研究之后完成，它会用 5% 的加成覆盖 10% 的加成，直到你存档/读档，届时会重新使用十字弩炮塔战线（科技）的 1.1 倍乘数，使这项研究毫无用处。",
+ "Attempts at modding this research to give 1.15x instead of 1.05x will result in the same overwrite of 1.1x after reloading.": "试图用模组把这项研究改为 1.15 倍而不是 1.05 倍，重新加载后同样会被 1.1 倍覆盖。"
+}

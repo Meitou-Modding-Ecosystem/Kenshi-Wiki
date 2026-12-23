@@ -1,0 +1,5 @@
+{
+ "false": "false",
+ "<1>Bank</1> is a <2>Traders Guild</2> location found in <3>Trader’s Edge</3>. This location has a copy of the life-changing lore book <4>Money is Freedom</4>. Despite storing some valuable items such as <5>Leviathan Pearls</5>, this institution does not provide any banking services to the player.": "<1>银行</1>是位于<3>商人边境</3>的一处<2>商人行会</2>地点。这里有一本改变人生的传说书籍<4>金钱即自由</4>。尽管存放着<5>利维坦宝珠</5>等一些贵重物品，这家机构并不向玩家提供任何银行服务。",
+ "This location has an item artifacts value of c.25,000, meaning it will spawn additional items through the <1>Artifacts</1> system.": "该地点的物品文物值为 25,000 开币，也就是说它会通过<1>文物</1>系统刷新额外物品。"
+}

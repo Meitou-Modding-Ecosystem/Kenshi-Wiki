@@ -1,0 +1,13 @@
+{
+ "-Rotation speed:": "-转动速度：",
+ "Harpoon Turret MkII [light] Details": "Mk2鱼叉炮台[灯]详情",
+ "The <1>Harpoon Turret</1> is a building under the Defence category. It requires the <2>Harpoon Turrets tech</2> line to build.": "<1>鱼叉炮塔</1>是防御类别下的一种建筑。需要研究<2>鱼叉炮塔科技</2>系列才能建造。",
+ "Like the <1>Mounted Crossbow</1> it is primarily used to guard an outpost or a building. It can be attached on the edges of buildings and walls at certain nodes or placed freely.": "与<1>装载式十字弩</1>一样，它主要用于守卫前哨站或建筑。它可以安装在建筑和墙体边缘的特定节点上，也可以自由放置。",
+ "They train a user’s <1>Perception</1> and <2>Turrets</2> skill when used. Reloading trains <3>Dexterity</3> and shooting an ally trains their <4>Precision Shooting</4>": "使用它会训练使用者的<1>知觉</1>和<2>炮塔</2>技能。装填会训练<3>灵巧性</3>，射中盟友会训练<4>精准射击</4>",
+ "The range, accuracy, and speed of a turret is modified by the operator’s related skills. The previously mentioned attributes as well as damage is affected based off the height difference between the turret and its target. Turrets will be more effective if fired from above, and less effective when fired from below.": "炮塔的射程、精准度和速度受操作者相关技能的影响。上述属性以及伤害还受炮塔与目标之间高度差的影响。炮塔从高处射击更有效，从低处射击效果较差。",
+ "Pierce: 75": "穿刺：75",
+ "Upgrades to Harpoon Turret MkII": "升级为Mk2鱼叉炮台",
+ "The <1>Harpoon Turret MkII</1> is the upgrade to the Harpoon Turret. It is stronger and can be outfitted with a spotlight for night-time raids. The stats for an unlighted Harpoon Turret are the same as a lighted one, disregarding the negative effects of working in darkness.": "<1>Mk2鱼叉炮台</1>是鱼叉炮塔的升级版。它更强，还可以加装射灯，用于应对夜间袭击。如果不考虑在黑暗中操作的负面影响，不带灯的鱼叉炮塔与带灯的属性相同。",
+ "Upgrades to Harpoon Turret MkII [light]": "升级为Mk2鱼叉炮台[灯]",
+ "Estimated Build Time: 16 hours": "预计建造时间：16 小时"
+}

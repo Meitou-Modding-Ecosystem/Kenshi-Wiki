@@ -1,0 +1,8 @@
+{
+ "Why is my character yeeted upwards when standing up?": "为什么我的角色站起来时会被弹飞？",
+ "Kenshi does not like overlapping collisions or overlapping meshes. The yeeting happens when the two collisions expel each other.": "Kenshi 不喜欢重叠的碰撞或重叠的网格。当两个碰撞相互排斥时，角色就会被弹飞。",
+ "How to fix": "修复方法",
+ "When you make the animation, make sure the Bip01 bone stays at center, but move all the other bones to the side. Make the mesh object to match the offset.": "制作动画时，请确保 Bip01 骨骼留在中心，而将所有其他骨骼移到一侧。让网格对象与该偏移相符。",
+ "When you make the collision for the mesh object, move the origo to match the offset (result: animation and mesh origoes at center and mesh collision origo to the side), This way the collision origo and the animation origo do not overlap at animation end (when character is clicked to stand up) and the character will not be yeeted upwards.": "为网格对象制作碰撞时，将原点移动到与偏移相符的位置（结果：动画和网格的原点位于中心，网格碰撞的原点位于一侧）。这样，动画结束时（点击使角色站起来时），碰撞原点与动画原点就不会重叠，角色也就不会被弹飞。",
+ "See my youtube tutorial <1>Kenshi Furniture Tutorial: Custom Collision</1>": "参见我的 YouTube 教程 <1>Kenshi 家具教程：自定义碰撞</1>"
+}

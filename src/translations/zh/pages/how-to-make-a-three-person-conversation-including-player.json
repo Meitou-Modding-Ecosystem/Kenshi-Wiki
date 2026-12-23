@@ -1,0 +1,9 @@
+{
+ "You can make a dialogue between three persons, including a player character.": "你可以制作包括玩家角色在内的三人对话。",
+ "For this to function, you need a host character, that does not take part in the conversation, but the player clicks on. They have the first line(s), but the moment you change the speaker they cannot talk again. They cannot be added as an interjector.": "要使其运作，你需要一个主持角色，该角色不参与对话，但由玩家点击。他们说第一行（或前几行），但一旦你更换说话者，他们就无法再次说话。他们不能添加为插话者。",
+ "You can then alternate between interjectors and the player. You cannot have interjectors to talk each other; you need a player input after each interjector line. You could put something like [continue listening] for the player line. I would also recommend an option to exit the conversation.": "然后你可以在插话者和玩家之间轮换。你不能让插话者互相交谈；每个插话者的行之后都需要玩家输入。你可以在玩家行中放入类似 [继续听] 的内容。我还建议提供退出对话的选项。",
+ "All affects (like da join squad fast) apply to the host.": "所有效果（如 da join squad fast）都应用于主持者。",
+ "I noticed this works best if you have the interjectors as specific characters, because if you do not use ‘is character’ it is possible someone else to be triggered instead.": "我注意到，如果将插话者设为特定角色，效果最好，因为如果不使用“is character”，可能会触发其他人。",
+ "And, of course, the entire chain breaks if there is no NPC to interject.": "当然，如果没有 NPC 来插话，整条链就会中断。",
+ "This article is part of the <1>Dialogue Structure Overlook</1> guide.": "本文是<1>对话结构概览</1>指南的一部分。"
+}

@@ -1,0 +1,11 @@
+{
+ "Number of Workers": "工人数量",
+ "Cactus Farms are <1>Buildings</1> for growing <2>Cactus</2>. Once built, they require water to grow, but no further manpower is needed until harvest time.": "仙人掌农场是用于种植<2>仙人掌</2>的<1>建筑物</1>。建成后需要水才能生长，但在收获之前不需要更多人力。",
+ "After harvesting, the farm will continue to produce as long as it has water.": "收获之后，只要有水，农场就会继续生产。",
+ "When upgrading a farm, any water that was in the farm will remain upon completion of the upgrade. Further, the cactus material cost will only increase by 10 per upgrade. The table shows the amount required to build a farm outright. The “time left to harvest” column only begins to tick down once the crops are ready for harvest.": "升级农场时，农场内原有的水会在升级完成后保留。此外，每次升级的仙人掌材料花费只增加 10。表格显示的是直接建造农场所需的数量。“剩余收获时间”一栏只有在作物可以收获后才开始倒计时。",
+ "Research required - <1>Cactus Farming</1>": "所需研究 - <1>仙人掌作物</1>",
+ "Building Upgrade": "建筑升级",
+ "Materials Cost": "材料花费",
+ "Estimated Build Time": "预计建造时间",
+ "Produces": "产出"
+}

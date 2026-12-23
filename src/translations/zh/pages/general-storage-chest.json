@@ -1,0 +1,5 @@
+{
+ "NOTE: Characters will pick up food from the container when they are hungry but wont leave the chest afterwards. [V 0.93.5]": "注意：角色饥饿时会从这个容器中取食物，但之后不会离开箱子。[V 0.93.5]",
+ "The <1>General Storage Chest</1> is a container for storing any item. Players can construct this building after researching <2>Item Storage</2>": "<1>通用储物箱</1>是一种可以储存任何物品的容器。研究<2>物品贮藏技术</2>后，玩家可以建造这种建筑",
+ "This chest has a storage space of 18 x 18 squares and a stacking multiplier of 5.": "这个箱子有 18 x 18 格的存储空间，堆叠乘数为 5。"
+}

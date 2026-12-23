@@ -1,0 +1,14 @@
+{
+ "Interior limitations": "内部限制",
+ "Outpost s-III Building Info": "村庄 s-3级建筑信息",
+ "<1>Outpost s-III</1> are large building models that require appropriate <2>technologies</2> to be researched in order to be built. As the in-game description suggests, these building types construct well on awkward or uneven terrain.": "<1>村庄 s-3级</1>是大型建筑模型，需要研究相应的<2>科技</2>才能建造。正如游戏内描述所示，这类建筑适合建在崎岖或不平的地形上。",
+ "The outside ramp prevents characters from walking under them, therefore avoiding an issue present in exterior stairs of buildings like <1>Storm Houses</1> and <2>Stephouses</2> where characters get stuck underneath when the building protrudes from the ground too much.": "外部坡道使角色无法走到建筑下面，从而避免了<1>风暴屋</1>和<2>阶梯房</2>等建筑外部楼梯存在的问题，即建筑高出地面太多时角色会卡在下面。",
+ "Outpost s-III can be purchased in the following cities and towns:": "可以在以下城市和城镇购买村庄 s-3级：",
+ "Due to a low ceiling, not every <1>interior building</1> can fit inside. For example, a <2>Heavy Armour Smithy</2> is impossible to fit on the first floor due to its height.": "由于天花板较低，并非每种<1>室内建筑</1>都放得下。例如，<2>重甲铁匠铺</2>因高度问题无法放在一楼。",
+ "Ceiling lamps on the first floor will hang low to the floor, limiting their light cone.": "一楼的吊灯会垂得离地板很近，限制了光锥范围。",
+ "Interior buildings cannot be constructed on the exterior “ring” walkway of the Outpost s-III tower because that space is qualified as “outside”.": "无法在村庄 s-3级塔楼外部的“环形”走道上建造室内建筑，因为该空间被视为“室外”。",
+ "This building has no mount points for turrets_[clarify]<1>. However, they can be built as freely standing on the outer ring</1>[clarify]_.": "这座建筑没有炮塔安装点_[需要说明]<1>。不过，可以在外环上建造独立放置的炮塔</1>[需要说明]_。",
+ "The similarly shaped and sized <1>Outpost s-IV</1> gives the player more flexibility in furnishing.": "形状和大小相似的<1>村庄s-4级</1>在布置家具方面给玩家更大的灵活性。",
+ "The <1>Outpost s-III</1> types can technically be placed on top of <2>Stationhouses</2>. This could have been an amazing opportunity to create spacious palace-like structures. It is however impossible to regulate the height of the new construction, leaving the outpost uselessly hanging above the Stationhouse structure. Using the FCS might help you to construct one building on top of another correctly.": "从技术上说，<1>村庄 s-3级</1>类型可以放置在<2>驻地营房</2>顶部。这本可以成为创建宽敞宫殿式建筑的绝佳机会。然而，新建筑的高度无法调节，导致前哨站毫无用处地悬在驻地营房上方。使用 FCS 或许可以帮助你把一座建筑正确地建在另一座上面。",
+ "This type of building has visual variants which cannot be built by the player: <1>Outpost s-I</1> and <2>Outpost s-V</2>": "这种建筑有玩家无法建造的外观变体：<1>村庄 s-1级</1>和<2>村庄 s-5级</2>"
+}

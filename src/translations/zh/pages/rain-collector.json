@@ -1,0 +1,11 @@
+{
+ "Differences to the well": "与水井的区别",
+ "The <1>Rain Collector</1> is a building which collects <2>Water</2> when it is raining. It can be constructed after researching <3>Rain Collector</3>": "<1>雨水收集器</1>是下雨时收集<2>水</2>的建筑。研究<3>雨水收集器</3>后可以建造它",
+ "It cannot convert <1>Acid Rain</1> into useable Water. Despite the red-hued rain of <2>Vain</2> being understandably dubious, it is harmless and can be collected whereas places like the <3>Deadlands</3> or <4>The Unwanted Zone</4>’s Acid Rain is hazardous and uncollectable. The Litmus test should be “Is the colored/acid rain deadly to an unprotected Human?” If no, harvestable. If yes, uncollectable.": "它无法把<1>酸雨</1>转化为可用的水。尽管<2>虚荣谷</2>的红色雨水令人生疑（这可以理解），但它是无害的，可以收集；而<3>死亡之地</3>或<4>厌恶区域</4>等地的酸雨则有害且无法收集。判断标准应该是“这种有颜色的雨/酸雨对没有防护的人类是否致命？”如果否，可以收集；如果是，则无法收集。",
+ "Rain Collectors are the only water source which can be built in <1>Player-Owned Buildings in Town</1>. This building is fully automated and does not require any workers nor use any power.": "雨水收集器是唯一可以建在<1>城镇中玩家拥有的建筑</1>里的水源。这种建筑完全自动化，不需要任何工人，也不使用任何电力。",
+ "Material cost": "材料花费",
+ "Max. 10 <1>Water Barrels</1>": "最多 10 个<1>水桶</1>",
+ "Not based on the water table (prospecting water value), but rather a hidden rain value": "不取决于地下水位（勘探的水值），而是取决于隐藏的降雨值",
+ "No upgraded version": "没有升级版",
+ "Does not use power": "不使用电力"
+}

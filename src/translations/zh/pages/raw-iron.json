@@ -1,0 +1,9 @@
+{
+ "Sources": "来源",
+ "Stored In": "储存在",
+ "<1>Raw Iron</1> is the base ingredient for many of the production chains in Kenshi. It’s mainly used in the production of iron plates, however it can also be used in its raw state in order to produce <2>Armour Plating</2> at a <3>Plate Beating Station</3> and at the <4>Arrow Making Bench</4> for producing <5>Spring Steel</5>": "<1>铁原料</1>是 Kenshi 中许多生产链的基础原料。它主要用于生产铁板，但也可以直接以原料形态在<3>制板台</3>生产<2>盔甲用金属板</2>，以及在<4>箭矢制作工作台</4>生产<5>春之钢</5>",
+ "<1>Iron Plates</1> are, in turn, used to make more advanced materials, such as <2>Steel Bars</2>, weapons and armour.": "<1>铁板</1>又用于制造更高级的材料，例如<2>钢条</2>、武器和铠甲。",
+ "Raw iron can be extracted from the many iron resource nodes scattered throughout the world. An <1>Ore Drill</1> can later be constructed to further speed up and eventually automate the production of raw iron. Items which use Raw Iron as a material (anywhere along the crafting line) can be placed into an <2>Item Furnace</2> and smelted back into Raw Iron.": "铁原料可以从散布世界各地的许多铁矿资源点开采。之后可以建造<1>矿石钻机</1>来进一步加快并最终自动化铁原料的生产。以铁原料为材料（制作流程的任何环节）的物品可以放进<2>物品熔炉</2>，重新熔炼成铁原料。",
+ "Iron Resource Node": "铁矿资源点",
+ "0.2x <1>Copper</1> + 2x Raw Iron": "0.2x <1>铜</1> + 2x 铁原料"
+}

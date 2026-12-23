@@ -1,0 +1,14 @@
+{
+ "Okran, I am your sword. Okran, I am your executor. And with this holy sword, retribution will be served. For the murder of Okran's apostles...": "奥克兰，我是您的剑。奥克兰，我是您的行刑者。我将用这把圣剑施以惩罚。为了被杀害的奥克兰使徒……",
+ "<1>Holy Nation Assault (Inquisitor)</1>, simply referred to as ‘Holy Nation Assault’ in-game, is an <2>event</2> that can occur if the player has defeated the <3>Holy Nation Assault (Major)</3> event. It is closely related to, but not to be confused with, two other events of the same name, <4>Holy Nation Assault (Minor)</4>, and <5>Holy Nation Assault (Major)</5>": "<1>圣国攻击（审判官）</1>在游戏中只称为“圣国攻击”，是一个<2>事件</2>，如果玩家击败了<3>圣国攻击（大规模）</3>事件，就可能发生。它与另外两个同名事件<4>圣国攻击（小规模）</4>和<5>圣国攻击（大规模）</5>密切相关，但不要混淆",
+ "The event cannot trigger if <1>Seta</1> is killed or captured. (Note: The raid is supposed to be able to trigger with <2>Valtena</2> as the leader instead, in the scenario that Seta has been killed or captured, but the game is not actually capable of triggering it despite this.)": "如果<1>塞塔</1>被杀死或抓获，该事件无法触发。（注意：在塞塔被杀死或抓获的情况下，本应改由<2>瓦尔特纳</2>担任领袖触发袭击，但游戏实际上无法触发。）",
+ "If all the above requirements are met, <1>The Holy Nation</1> will launch an assault on the player’s outpost in 72-200 hours (~5.7 days).": "如果满足以上所有要求，<1>圣国</1>会在 72-200 小时（约 5.7 天）后向玩家的前哨站发起进攻。",
+ "The assault will generally consist of two squads with on average around 25 individuals in total.": "进攻一般由两支小队组成，总共平均约 25 人。",
+ "This 1st and 2nd are made up each of": "第一支和第二支分别由以下人员组成",
+ "<1>High Inquisitor Seta</1> leading 3 <2>Inquisitors</2> and 5 <3>Paladins</3>": "<1>高级审判官塞塔</1>率领 3 名<2>审判官</2>和 5 名<3>圣骑士</3>",
+ "and 1 <1>Inquisitor</1> 10-12 <2>Paladins</2>, 1-2 <3>High Paladins</3>, 4-9 <4>Holy Servants</4>": "以及 1 名<1>审判官</1>、10-12 名<2>圣骑士</2>、1-2 名<3>高级圣骑士</3>、4-9 名<4>圣国仆人</4>",
+ "Very rarely (roughly 3% chance) the squad will be accompanied by a copy of the 2nd.": "极少数情况下（约 3% 的几率），还会有一支与第二支相同的小队随行。",
+ "Once the assault arrives, the War Leader will give a short speech that changes based on your past interaction with him or the faction as a whole, then he will order his men to attack the outpost and the player characters inside it.": "进攻部队抵达后，战争领袖会发表简短的讲话，内容因你过去与他或整个派系的互动而异，然后命令手下攻击前哨站和里面的玩家角色。",
+ "If the raid is victorious, they will occupy the player’s base, patrolling around it, using the furniture, freeing captives, and imprisoning your characters.": "如果袭击获胜，他们会占领玩家的基地，在周围巡逻、使用家具、释放俘虏，并囚禁你的角色。",
+ "There are no special events if it is defeated.": "如果它被击败，没有特殊事件。"
+}

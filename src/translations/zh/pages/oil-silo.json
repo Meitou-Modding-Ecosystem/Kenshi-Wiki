@@ -1,0 +1,7 @@
+{
+ "Oil Drill Construction Info": "石油钻建造信息",
+ "Related Buildings": "相关建筑",
+ "Estimated Build Time - 1 Hours": "预计建造时间 - 1 小时",
+ "As of version 1.0.0 the <1>Oil Silo</1> is currently not implemented in the base game. It is however possible to access and build the <2>Oil Silo</2> by using the in-game editor (Shift + F12). This building can be found under the ‘Mining’ section in the build menu.": "截至 1.0.0 版本，<1>储油罐</1>尚未在基础游戏中实装。不过，可以用游戏内编辑器（Shift + F12）找到并建造<2>储油罐</2>。这种建筑位于建造菜单的“采矿”部分。",
+ "Although certain building types like the Generator require fuel, the <1>Oil Silo</1> is not used in the process.": "虽然发电机等某些建筑类型需要燃料，但这一过程中并不使用<1>储油罐</1>。"
+}

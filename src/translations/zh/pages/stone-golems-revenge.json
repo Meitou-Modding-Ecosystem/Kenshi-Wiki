@@ -1,0 +1,15 @@
+{
+ "The Five Invincible": "无敌五人组",
+ "Hundred Guardians": "百团守卫",
+ "Ironically, despite being the highest-tier level of assaults that Shek Kingdom could field, this assault is notably downsized by around half as compared to <1>Shek Revenge</1>": "讽刺的是，尽管这是沙克王国所能派出的最高级别的进攻，其规模却明显比<1>沙克族复仇</1>小了约一半",
+ "YOUR HEADS ARE MINE! You take my kin, you feel the wrath of Kral! Vengeance for Seto!": "你们的脑袋归我了！你们夺走我的亲族，就要承受克拉尔的怒火！为濑户报仇！",
+ "<1>Stone Golem’s Revenge</1> is an <2>Event</2> that occurs <3>Seto</3> or <4>Bayan</4> has been killed or captured, as long as the player is not an ally of the <5>Shek Kingdom</5> and <6>Esata</6> herself not been killed or captured.": "<1>石魔的复仇</1>是一个<2>事件</2>，在<3>濑户</3>或<4>巴彦</4>被杀死或抓获时发生，前提是玩家没有与<5>沙克王国</5>结盟，且<6>艾萨塔</6>本人没有被杀死或抓获。",
+ "It has an 80% chance to trigger each day if within 3,000 meters of a <1>Shek Kingdom</1> owned location. This scales down with distance until it hits 0% chance at 11,000 meters.": "在<1>沙克王国</1>拥有的地点 3,000 米以内时，每天有 80% 的几率触发，随距离递减，在 11,000 米处降为 0%。",
+ "Once the conditions are met, the <1>Shek Kingdom</1> will launch an assault on the player’s base. This assault will consist of 4-6 squads. The first squad being led by <2>Esata the Stone Golem</2>, joined by a <3>Five Invincible</3> and possibly <4>Seto</4> or <5>Bayan</5> if one or the other is still okay.": "条件满足后，<1>沙克王国</1>会向玩家的基地发起进攻。进攻由 4-6 支小队组成。第一支小队由<2>艾萨塔，石魔</2>率领，另有一名<3>无敌五人组</3>成员加入，如果<4>濑户</4>或<5>巴彦</5>中有一人仍然安好，也可能随行。",
+ "The other squads will each be made up of (up to 20 individuals in total for the assault):": "其他小队（整个进攻总共最多 20 人）每队包括：",
+ "Amusingly, this can lead to more than five members of the <1>Invincible Five</1> assaulting your base at a time.": "有趣的是，这可能导致同时有超过五名<1>无敌五人组</1>成员进攻你的基地。",
+ "Once the assault arrives at your outpost, <1>Esata</1> will give a speech referencing which of the two were killed or captured and then attack the player’s characters and gates. If victorious, the assault’s forces will leave the base shortly after.": "进攻部队抵达你的前哨站后，<1>艾萨塔</1>会发表讲话，提及两人中谁被杀死或抓获，然后攻击玩家的角色和大门。如果获胜，进攻部队会在不久后离开基地。",
+ "If defeated, there is a 30% chance to trigger the <1>Shek Revenge</1> event in 72-150 hours.": "如果被击败，72-150 小时后有 30% 的几率触发<1>沙克族复仇</1>事件。",
+ "This assault composition is almost the exact same as <1>Invincible Vengeance</1>": "这次进攻的构成与<1>无敌仇杀队</1>几乎完全相同",
+ "This event is known as “Shek Esata seeks revenge - seto” or “Shek Esata seeks revenge - bayan” in <1>FCS</1>": "该事件在 <1>FCS</1> 中称为“Shek Esata seeks revenge - seto”或“Shek Esata seeks revenge - bayan”"
+}

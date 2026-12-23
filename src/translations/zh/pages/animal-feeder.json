@@ -1,0 +1,5 @@
+{
+ "Stores": "储存",
+ "The <1>Animal Feeder</1> can store <2>food</2> items so if <3>animal</3> player characters are nearby they can get their <4>food</4> automatically. Non-animal player characters will also eat from the Animal Feeder if it is nearby. This building has an <5>18x18</5> size inventory.": "<1>动物饲料槽</1>可以储存<2>食物</2>物品，如果附近有<3>动物</3>玩家角色，它们可以自动获得<4>食物</4>。如果附近有动物饲料槽，非动物的玩家角色也会从中进食。这种建筑的库存大小为 <5>18x18</5>。",
+ "This building also has the same function as a <1>Food Store</1>. It will be used to store food if it is closer than a proper Food Store. This building is, however, less efficient as a <2>storage</2> building than the proper Food Store because it does not stack identical food items.": "这种建筑与<1>食物存储</1>功能相同。如果它比正规的食物存储更近，就会用来储存食物。不过，作为<2>储具</2>建筑，它的效率不如正规的食物存储，因为它不会堆叠相同的食物。"
+}

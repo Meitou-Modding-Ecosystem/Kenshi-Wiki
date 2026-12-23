@@ -1,0 +1,7 @@
+{
+ "Border between <1>Skinner's Roam</1>, <2>Iron Valleys</2> and <3>Arm of Okran</3>": "<1>剥皮人的漫游</1>、<2>铁之谷</2>与<3>奥克兰之臂</3>的交界处",
+ "If <1>Valtena</1>, <2>Tengu</2> and <3>Tsugi</3> are dead while <4>Valamon</4> is alive and free, <5>Okran’s Shield</5> will <6>fall under the control</6> of the <7>Reavers</7>": "如果<1>瓦尔特纳</1>、<2>天狗</2>和<3>津义</3>死亡，而<4>瓦拉姆</4>活着且自由，<5>奥克兰之盾</5>会<6>落入</6><7>掠夺者</7>的控制。",
+ "Assuming the conditions for achieving this override remains the same, this settlement will immediately switch to <1>Destroyed override upon 2nd entry</1>, unless either <2>Valtena</2> or <3>Tengu</3> is released from prison and kept alive. <4>Valamon</4> is needed for this override to be achieved to trigger, but is not needed to be alive for this override to remain.": "假设达成该变化的条件保持不变，该定居点会立即<1>在第二次进入时变为损毁变化</1>，除非<2>瓦尔特纳</2>或<3>天狗</3>从监狱中获释并保持存活。触发该变化需要<4>瓦拉姆</4>，但保持该变化并不需要其活着。",
+ "The icon of the area would be a Town icon if the player hasn’t visited the place before.": "如果玩家以前没有到过此地，该地区的图标会是城镇图标。",
+ "The override can flip to become the <1>Destroyed variant</1>": "该变化可以转变为<1>损毁变体</1>"
+}

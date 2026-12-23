@@ -1,0 +1,9 @@
+{
+ "-Accuracy<1/>-Range": "-Влучність<1/>-Дальність",
+ "-Using turrets and ranged weapons": "-Користування турелями й дальньою зброєю",
+ "<1>Description:</1><2/>Your perception affects your general accuracy with all ranged weapons, including your ability to hit far away or moving targets.": "<1>Опис:</1><2/>Ваше сприйняття впливає на загальну влучність усієї дальньої зброї, зокрема на здатність влучати в далекі чи рухомі цілі.",
+ "<1>Perception</1> is the <2>Statistic</2> that determines how well a character will perceive things in their environment.": "<1>Сприйняття</1> — <2>показник</2>, що визначає, як добре персонаж сприймає те, що його оточує.",
+ "Perception governs the characters accuracy with ranged weapons. It’s especially important for hitting far away or moving targets.": "Сприйняття керує влучністю персонажа з дальньою зброєю. Воно особливо важливе, щоб влучати в далекі чи рухомі цілі.",
+ "Perception is reduced by up to -20% during <1>dust storms</1>, depending on the severity of the storm.": "Під час <1>пилових бур</1> сприйняття знижується до -20% залежно від сили бурі.",
+ "There are a few <1>Headgear</1> items which boost a character’s Perception stat.": "Є кілька <1>головних уборів</1>, що підвищують показник Сприйняття персонажа."
+}

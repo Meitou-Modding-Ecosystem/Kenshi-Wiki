@@ -1,0 +1,20 @@
+{
+ "Hundred Guardian War Leader": "百团守卫战争领袖",
+ "Shek Warriors": "沙克族战士",
+ "Hundred Guardians": "百团守卫",
+ "Respect, enemy. Your reputation precedes you... And every Shek warrior wants their turn battling you. But now the turn is mine!": "致敬，敌人。你的名声早已传开……每个沙克族战士都想轮到自己与你一战。但现在轮到我了！",
+ "The <1>Shek Revenge</1> is a recurring base assault <2>event</2> that can occur if you defeat any of the following and is <3>not</3> an ally of the <4>Shek Kingdom</4>": "<1>沙克族复仇</1>是一个反复发生的基地突袭<2>事件</2>，如果你击败了以下任一事件且<3>没有</3>与<4>沙克王国</4>结盟，就可能发生",
+ "<1>Shek Challengers (Shek Kingdom)</1> 72-200 hours, 60% chance<2/><3>Shek Revenge</3> 72-200 hours, 40-60% chance": "<1>沙克族挑战者（沙克王国）</1> 72-200 小时，60% 的几率<2/><3>沙克族复仇</3> 72-200 小时，40-60% 的几率",
+ "<1>Shek Revenge</1> (40%/60%, 72 ~ 200 hours) (~5.7 days)": "<1>沙克族复仇</1>（40%/60%，72 ~ 200 小时）（约 5.7 天）",
+ "<1>Enemy Hunt</1> (50%, 72 ~ 150 hours) (~9.25 days)": "<1>敌人猎杀</1>（50%，72 ~ 150 小时）（约 9.25 天）",
+ "<1>Shek Challengers</1> (100%, 72 ~ 150 hours) (~9.25 days)": "<1>沙克族挑战者</1>（100%，72 ~ 150 小时）（约 9.25 天）",
+ "<1>Invincible Vengeance</1> (20%/60%, 72 ~ 150 hours) (~9.25 days)": "<1>无敌仇杀队</1>（20%/60%，72 ~ 150 小时）（约 9.25 天）",
+ "<1>Stone Golem’s Revenge</1> (30%, 72 ~ 150 hours) (~9.25 days)": "<1>石魔的复仇</1>（30%，72 ~ 150 小时）（约 9.25 天）",
+ "Once the conditions are met, the <1>Shek Kingdom</1> will launch an assault on the player’s base. This assault will consist of 5 ~ 9 squads each composed of (up to 40 individuals):": "条件满足后，<1>沙克王国</1>会向玩家的基地发起进攻。进攻由 5 ~ 9 支小队组成（总共最多 40 人），每队包括：",
+ "Once the squads arrive, the leader will make a short speech before proceeding their attack. If victorious, the assault forces will leave shortly after.": "小队抵达后，领袖会发表简短的讲话，然后开始进攻。如果获胜，进攻部队会在不久后离开。",
+ "If defeated, there is a 60% chance for the <1>Shek Challengers</1> event to trigger in 72-200 hours. And if possible, another 40% chance to trigger another <2>Shek Revenge</2> event in the same amount of time.": "如果被击败，72-200 小时后有 60% 的几率触发<1>沙克族挑战者</1>事件。如果条件允许，还有 40% 的几率在同样的时间后触发另一次<2>沙克族复仇</2>事件。",
+ "If the conditions for <1>Shek Challengers</1> are not valid, then the <2>Shek Revenge</2> event will have a 60% chance of restarting instead.": "如果<1>沙克族挑战者</1>的条件不成立，则<2>沙克族复仇</2>事件改为有 60% 的几率重新开始。",
+ "This event is known as “Shek Assault Big (loss trigger)” in <1>FCS</1>": "该事件在 <1>FCS</1> 中称为“Shek Assault Big (loss trigger)”",
+ "Of all assaults that Shek Kingdom launches towards the player, this raid is the most powerful of a standard assault that can be launched without taking down leaders.": "在沙克王国对玩家发动的所有进攻中，这次袭击是无需击败领袖就能触发的最强的常规进攻。",
+ "This assault is roughly 5x the size of <1>Enemy Hunt</1>": "这次进攻的规模约为<1>敌人猎杀</1>的 5 倍"
+}

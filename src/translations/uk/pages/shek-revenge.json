@@ -1,0 +1,17 @@
+{
+ "Respect, enemy. Your reputation precedes you... And every Shek warrior wants their turn battling you. But now the turn is mine!": "Пошана тобі, вороже. Твоя слава йде попереду тебе... І кожен шекський воїн хоче свою чергу битися з тобою. Але тепер моя черга!",
+ "The <1>Shek Revenge</1> is a recurring base assault <2>event</2> that can occur if you defeat any of the following and is <3>not</3> an ally of the <4>Shek Kingdom</4>": "<1>Помста шеків</1> — повторювана <2>подія</2> штурму бази, що може статися, якщо ви переможете будь-яку з наведених нижче подій і <3>не</3> є союзником <4>Королівства Шеків</4>",
+ "<1>Shek Challengers (Shek Kingdom)</1> 72-200 hours, 60% chance<2/><3>Shek Revenge</3> 72-200 hours, 40-60% chance": "<1>Шекські суперники (Королівство Шеків)</1> 72-200 годин, шанс 60%<2/><3>Помста шеків</3> 72-200 годин, шанс 40-60%",
+ "<1>Shek Revenge</1> (40%/60%, 72 ~ 200 hours) (~5.7 days)": "<1>Помста шеків</1> (40%/60%, 72 ~ 200 годин) (~5,7 дня)",
+ "<1>Enemy Hunt</1> (50%, 72 ~ 150 hours) (~9.25 days)": "<1>Полювання ворогів</1> (50%, 72 ~ 150 годин) (~9,25 дня)",
+ "<1>Shek Challengers</1> (100%, 72 ~ 150 hours) (~9.25 days)": "<1>Шекські суперники</1> (100%, 72 ~ 150 годин) (~9,25 дня)",
+ "<1>Invincible Vengeance</1> (20%/60%, 72 ~ 150 hours) (~9.25 days)": "<1>Непереможна помста</1> (20%/60%, 72 ~ 150 годин) (~9,25 дня)",
+ "<1>Stone Golem’s Revenge</1> (30%, 72 ~ 150 hours) (~9.25 days)": "<1>Помста кам'яного голема</1> (30%, 72 ~ 150 годин) (~9,25 дня)",
+ "Once the conditions are met, the <1>Shek Kingdom</1> will launch an assault on the player’s base. This assault will consist of 5 ~ 9 squads each composed of (up to 40 individuals):": "Коли умови виконано, <1>Королівство Шеків</1> почне штурм бази гравця. Штурм складатиметься з 5 ~ 9 загонів, кожен з (до 40 осіб):",
+ "Once the squads arrive, the leader will make a short speech before proceeding their attack. If victorious, the assault forces will leave shortly after.": "Коли загони прибувають, ватажок коротко промовляє, а тоді вони нападають. У разі перемоги сили штурму невдовзі підуть.",
+ "If defeated, there is a 60% chance for the <1>Shek Challengers</1> event to trigger in 72-200 hours. And if possible, another 40% chance to trigger another <2>Shek Revenge</2> event in the same amount of time.": "У разі поразки з шансом 60% за 72-200 годин станеться подія <1>Шекські суперники</1>. А якщо можливо, ще з шансом 40% за той самий час станеться ще одна подія <2>Помста шеків</2>.",
+ "If the conditions for <1>Shek Challengers</1> are not valid, then the <2>Shek Revenge</2> event will have a 60% chance of restarting instead.": "Якщо умови для <1>Шекських суперників</1> не виконано, то подія <2>Помста шеків</2> натомість почнеться знову з шансом 60%.",
+ "This event is known as “Shek Assault Big (loss trigger)” in <1>FCS</1>": "У <1>FCS</1> ця подія відома як «Shek Assault Big (loss trigger)»",
+ "Of all assaults that Shek Kingdom launches towards the player, this raid is the most powerful of a standard assault that can be launched without taking down leaders.": "З усіх штурмів, які Королівство Шеків посилає на гравця, цей набіг найпотужніший зі звичайних штурмів, які можуть статися без знищення ватажків.",
+ "This assault is roughly 5x the size of <1>Enemy Hunt</1>": "Цей штурм приблизно в 5 разів більший за <1>Полювання ворогів</1>"
+}
