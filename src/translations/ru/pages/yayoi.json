@@ -1,0 +1,11 @@
+{
+ "Didn't think we'd let you face the Holy Nation without us, did you?": "Неужели ты думал, что мы оставим тебя со Святой Нацией один на один?",
+ "We fight together, or we die together...": "Вместе сражаемся — вместе и умрём…",
+ "Good luck, my friends.": "Удачи, друзья мои.",
+ "<1>Yayoi</1> is a member of the <2>Flotsam Ninjas</2>": "<1>Эйой</1> принадлежит к <2>Ниндзя отщепенцам</2>",
+ "She is intended to be the leader of an Ally Reinforcements <1>Event</1>, arriving at the player’s Outpost with 4-10 <2>Flotsam Ninja</2> characters to protect the player from base assaults by <3>The Holy Nation</3>, including <4>Wrath of God</4>. However, she does not actually spawn in game.": "По замыслу она возглавляет <1>событие</1> «Подкрепление союзников»: приходит на форпост игрока с 4-10 <2>Ниндзя отщепенцами</2> и защищает его от нападений <3>Святой Нации</3>, в том числе от <4>«Гнева Господня»</4>. Но на деле в игре она не появляется.",
+ "Her event is set to not trigger if <1>Moll</1> is <2>killed or imprisoned</2> or if the player is allied with the <3>Shek Kingdom</3>": "Её событие настроено так, что не срабатывает, если <1>Молл</1> <2>мертва или в плену</2> или если игрок в союзе с <3>Королевством шеков</3>",
+ "She has a c.30,000 Bounty from <1>The Holy Nation</1>. They wear [Specialist] armour (5% chance of [Masterwork]) and have weapons manufactured by <2>Skeleton Smiths</2>. She has a Brave <3>Personality</3> and no unique dialogue aside from announcement dialogue when she arrives at the player’s Outpost.": "За неё назначена награда 30 000 к. от <1>Святой Нации</1>. Броня: [Специальный] (шанс 5% на [Мастерский]). Изготовитель оружия: <2>Скелеты-кузнецы</2>. <3>Характер</3> храбрый; необычных диалогов нет, кроме реплик по прибытии на форпост игрока.",
+ "The issue regarding Yayoi not spawning appears to be due to a missing squad template. The mod, <1>Yayoi Appears</1>, was made to fix this issue.": "Похоже, Эйой не появляется из-за того, что у отряда не задан шаблон. Это исправляет мод <1>Yayoi Appears</1>.",
+ "This character shares the same name as someone listed in the <1>Credits</1> under Additional Translators.": "Так же зовут одного из дополнительных переводчиков, указанных в <1>титрах</1>."
+}

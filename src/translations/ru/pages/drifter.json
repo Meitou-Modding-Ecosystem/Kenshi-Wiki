@@ -1,0 +1,13 @@
+{
+ "Anybody ever disrespects you - I'll kill 'em!": "Если кто проявит к тебе неуважение — я его убью!",
+ "<1>Drifters</1> are randomly-named members of several factions. Depending on their squad they can be part of the: <2>Drifters</2>, <3>Tech Hunters</3>, <4>Mongrel</4>, <5>Flotsam Ninjas</5>, <6>Holy Nation Outlaws</6>, and <7>Vagrants</7>. They can be found squatting in many towns as well as patrolling some zones. Their race is randomly determined by their faction.": "<1>Скитальцы</1> — персонажи со случайными именами из нескольких фракций. В зависимости от отряда это могут быть <2>Скитальцы</2>, <3>Техохотники</3>, <4>Безродный</4>, <5>Ниндзя отщепенцы</5>, <6>Изгои Святой Нации</6> и <7>Бродяги</7>. Они живут во многих городах и бродят по некоторым зонам. Раса случайна и зависит от фракции.",
+ "Drifters that are members of the Tech Hunters can be recruited as bodyguards and outpost guards for the same rate as members of the <1>Mercenary Guild</1>": "Скитальцев из Техохотников можно нанять телохранителями или охранниками форпоста по тем же ценам, что и бойцов <1>Гильдии наёмников</1>",
+ "They have a 4% chance of having a bounty ranging from 1 to 4000 Cats.": "С шансом 4% за них назначена награда от 1 до 4000 к.",
+ "Drifter characters have a chance of triggering recruitment dialogue if they are healed by the player. They have a random <1>Personality</1> but are more likely to be recruited if Honorable. After being recruited, they will have the “Player TOUGH Merc” dialogue package.": "Если игрок вылечит скитальца, может начаться диалог вербовки. <1>Характер</1> у них случайный, но честные соглашаются чаще. После вербовки используется диалоговый пакет \"Player TOUGH Merc\".",
+ "They have <1>NPC Shopping Behavior</1> and can potentially purchase <2>Basic First Aid Kit</2>, <3>Bread</3>, <4>Cactus Rum</4>, <5>Splint Kit</5>, and <6>Water</6> items.": "Они <1>ходят за покупками</1> и могут купить <2>простую аптечку</2>, <3>хлеб</3>, <4>кактусовый ром</4>, <5>набор шин</5> и <6>воду</6>.",
+ "Drifter characters can potentially be residents of these locations:": "Скитальцы могут жить в этих местах:",
+ "<1>Heng</1> - Empire Peasants": "<1>Хэн</1> — Имперские селяне",
+ "<1>Rebirth</1> - Holy Nation Outlaws": "<1>Возрождение</1> — Изгои Святой Нации",
+ "<1>Stoat</1> - Empire Peasants": "<1>Стоат</1> — Имперские селяне",
+ "Squads of Drifter characters have a chance at patrolling these zones:": "Отряды скитальцев могут бродить в этих зонах:"
+}

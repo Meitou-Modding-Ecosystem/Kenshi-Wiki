@@ -1,0 +1,11 @@
+{
+ "Welcome to the outlands, settlers, the land of the godless.": "Добро пожаловать в дальние земли, поселенцы, в землю безбожников.",
+ "Only demons reside here...": "Здесь обитают только демоны…",
+ "And they hunger for war.": "И они жаждут войны.",
+ "Raise your blades.": "Поднимайте клинки.",
+ "-Band of Bones assaulting an outpost": "— «Груда костей» нападает на форпост",
+ "<1>Band of Bones</1> are the generic members of the <2>Band of Bones</2> faction. They can be found roaming the regions of <3>Bonefields</3>, <4>High Bonefields</4>, <5>Shem</5>, <6>Shun</6>, <7>Spider Plains</7>, <8>The Hook</8>, and <9>The Swamp</9> in groups of 4 to 8. If <10>Tora the Fearless</10> is not alive however, these groups are reduced to 2 to 4 members.": "<1>«Груда костей»</1> — рядовые члены <2>одноимённой фракции</2>. Они бродят группами по 4–8 в зонах <3>Поля костей</3>, <4>Верхние поля костей</4>, <5>Сим</5>, <6>Шан</6>, <7>Паучьи равнины</7>, <8>Крюк</8> и <9>Болото</9>. Но если <10>Бесстрашная Тора</10> мертва, в группах остаётся по 2–4.",
+ "They live in the <1>Exile Camp</1> but if <2>Big Gray</2> and <3>Big Grim</3> are not alive while Tora is, they take over <4>Grayflayer Village</4> and may make that their new headquarters.": "Они живут в <1>лагере изгнанников</1>. Но если <2>Туз Серый</2> и <3>Туз Злюка</3> мертвы, а Тора жива, они захватывают <4>деревню Серодёров</4> и могут сделать её своим новым штабом.",
+ "They will raid the player outpost if it is in range with a sizeable force.": "Если форпост игрока в пределах досягаемости, они придут его грабить немалыми силами.",
+ "If a <1>Band of Bones</1> warrior is found in a non-shek biome, they may challenge the player to a battle, which the player can decline. Accepting or insulting them will cause a normal fight.": "Боец <1>«Груды костей»</1>, встреченный за пределами земель шеков, может вызвать игрока на бой. От вызова можно отказаться. Если принять его или оскорбить бойца, начнётся обычная драка."
+}

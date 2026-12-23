@@ -1,0 +1,12 @@
+{
+ "Need a merc?": "Нужен наёмник?",
+ "Merc shop": "Наёмники",
+ "<1>Mercenary Captains</1> are commanders within the <2>Mercenary Guild</2>. They can be found inside the bars in towns and waystations or wandering from town to town.": "<1>Капитаны наёмников</1> — командиры <2>Гильдии наёмников</2>. Они сидят в барах городов и путевых станций или бродят из города в город.",
+ "<1>Mercenary Captains</1> are the representatives of their mercenary squad. Speaking to them allows you to hire them and whoever is following them as bodyguards (c.2,000 per day, max 2 days) or outpost protectors (c.1,000 per day, max 8 days).": "<1>Капитан</1> говорит от имени своего отряда. Через него можно нанять его и всех, кто идёт за ним, телохранителями (2 000 к. в день, не больше 2 дней) или охраной форпоста (1 000 к. в день, не больше 8 дней).",
+ "Job's finished, time to go.": "Работа сделана, пора идти.",
+ "Uhhh... guess you're not conscious... heh.": "Э-э-э… похоже, ты без сознания… хе.",
+ "...can't just leave you in the dirt...": "…не бросать же тебя в грязи…",
+ "Fine, I'll guard you a little longer...": "Ладно, посторожу тебя ещё немного…",
+ "Mercenary Captain guarding downed client": "Капитан наёмников охраняет упавшего клиента",
+ "<1>Mercenary Captains</1>, depending on <2>Personality</2>, may continue bodyguarding the lone (one person in squad) player for an additional 6 hours if the player is down when the contract expires. Honorable and Dumb personalities will always do this regardless of squad size, but Traitorous personalities never will.": "Если к концу договора игрок-одиночка (в отряде один человек) лежит без сознания, <1>капитан наёмников</1> в зависимости от <2>характера</2> может охранять его ещё 6 часов. Честные и глупые делают так всегда, при любом размере отряда, а вероломные — никогда."
+}

@@ -1,0 +1,14 @@
+{
+ "I just want to live... I... need... food!": "Я просто хочу жить… Мне… нужна… еда!",
+ "desperate Servant attacks": "нападает отчаявшийся слуга",
+ "<1>Escaped Servants</1> are members of the <2>Holy Nation Outlaws</2>. As their name and faction implies, they are escaped criminals such as <3>Lower Servants</3> and <4>Rebirth Slaves</4> who originated from the <5>Holy Nation</5>": "<1>Беглые слуги</1> принадлежат к <2>Изгоям Святой Нации</2>. Как видно из названия, это сбежавшие преступники, например <3>мелкие слуги</3> и <4>рабы Возрождения</4>, родом из <5>Святой Нации</5>",
+ "They spawn in groups of 1 to 8. They can infrequently to rarely spawn in the <1>Border Zone</1>, <2>Cannibal Plains</2>, <3>Dreg</3>, <4>Fog Islands</4>, <5>Okran’s Gulf</5>, <6>Okran’s Pride</6>, <7>Okran’s Valley</7>, <8>Skinner’s Roam</8>, and <9>Vain</9> as homeless spawns. The Hub’s is controlled by the <10>Holy Nation Outlaws</10>, so they may also spawn as a patrol squad from <11>The Hub</11> and patrol near it.": "Они ходят группами от 1 до 8. Нечасто или редко они появляются как бездомные в зонах <1>Пограничная зона</1>, <2>Равнины людоедов</2>, <3>Обломки</3>, <4>Острова тумана</4>, <5>Окранов залив</5>, <6>Окранова гордость</6>, <7>Окранова долина</7>, <8>Скорняков край</8> и <9>Тщета</9>. Хаб принадлежит <10>Изгоям Святой Нации</10>, поэтому они могут выйти патрулём и из <11>Хаба</11> и бродить поблизости.",
+ "An Escaped Servant will likely attack any nearby squad, although less likely compared to a <1>Hungry Bandit</1>. If they find unconscious characters, they search them and loot any <2>food</2> items. As well as butcher any animal.": "Беглый слуга вполне может напасть на соседний отряд, хотя реже, чем <1>голодный бандит</1>. Найдя персонажей без сознания, они обыскивают их и забирают <2>еду</2>, а животных разделывают.",
+ "Help! Help me, please!": "Помогите! Помогите мне, пожалуйста!",
+ "I'm hurt, I need aid...": "Я ранен, мне нужна помощь…",
+ "I can barely walk... The dogs will eat me alive if you leave me out here!": "Я еле хожу… Если бросите меня здесь, собаки съедят меня заживо!",
+ "Take me with you, please... don't leave me like this...": "Возьмите меня с собой, пожалуйста… не бросайте меня так…",
+ "I've been through too much to die alone like this...": "Я слишком многое пережил, чтобы вот так умереть в одиночку…",
+ "An <1>Escaped Servant</1>, if alone in the squad and is wounded, can initiate dialogue with the player nearby. Selecting the right choices will allow the player to recruit them.": "<1>Беглый слуга</1>, если он в отряде один и ранен, может сам заговорить с игроком поблизости. При правильных ответах его можно завербовать.",
+ "Holy Nation Outlaws were introduced in the v0.90 beta update.": "Изгои Святой Нации появились в бета-обновлении v0.90."
+}

@@ -1,0 +1,10 @@
+{
+ "Can I help you, sir?": "Чем могу помочь, господин?",
+ "At your service for all membership enquiries!": "К вашим услугам по всем вопросам членства!",
+ "<1>Yamdu</1> is Noble Squire Supreme under his master <2>Longen</2>. He has a Fearful <3>Personality</3>": "<1>Ямду</1> — верховный благородный оруженосец своего господина <2>Лонгена</2>. <3>Характер</3> боязливый.",
+ "If you talk to him he will give an offer to make an alliance with the <1>Traders Guild</1> for c.100,000. If you have an outpost the price will be at a discount for c. 75,000. Players can also talk to Yamdu about which war will best profit the Traders Guild.": "В разговоре он предложит союз с <1>Гильдией Торговцев</1> за 100 000 к. Если у вас есть форпост, цена со скидкой — 75 000 к. С Ямду можно также обсудить, какая война принесёт Гильдии Торговцев больше прибыли.",
+ "If the player is enemies with <1>Slave Traders</1>, or allies with <2>Anti-Slavers</2>, or killed either <3>Tengu</3> or <4>Longen</4>, the dialogue with <5>Yamdu</5> will be locked.": "Если игрок враждует с <1>Рабовладельцами</1>, состоит в союзе с <2>Противниками рабства</2> или убил <3>Тэньгу</3> либо <4>Лонгена</4>, диалог с <5>Ямду</5> закрыт.",
+ "After defeating <1>Tinfist</1>, players can talk to Longen. Longen will then tell Yamdu to “take good care” of the player character, after which Yamdu will join the player faction.": "После победы над <1>Жестькулаком</1> можно поговорить с Лонгеном. Тот велит Ямду «хорошенько позаботиться» о персонаже игрока, и Ямду вступит во фракцию игрока.",
+ "Because Yamdu is not marked as a Unique character, Yamdu will respawn if the player leaves <1>Trader’s Edge</1> and returns. This results in the possibility of controlling an army of Yamdus.": "Ямду не помечен как уникальный персонаж, поэтому он появится снова, если покинуть <1>Край Торговца</1> и вернуться. Так можно собрать целую армию Ямду.",
+ "Yamdu does not have any special dialogue as a player character. They wear [Shoddy] armour (5% chance of [Standard]).": "У Ямду в отряде игрока нет особых диалогов. Броня: [Низкий] (шанс 5% на [Стандартный])."
+}
