@@ -1,0 +1,12 @@
+{
+ "This zone has the ‘crabby island’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "この地域には「crabby island」の季節がある。季節は有害な<1>天候の影響</1>をもたらすこともあれば、見た目だけのこともある。",
+ "The <1>Islands of None</1> are a set islands which are considered in the NONE zone. located to the east of <2>Howler Maze</2> and north of <3>Forbidden Isle</3>": "<1>ナンの島々</1>は、NONE の地域とみなされる一群の島々である。<2>ハウラー・メーズ</2>の東、<3>フォアビドン・アイル</3>の北に位置する。",
+ "The only way to access the islands is by <1>swimming</1> to them.": "島々に行く唯一の方法は、<1>泳ぐ</1>ことである。",
+ "There are several wandering patrols of single crabs that roam the area, with each island being separated by a path of shallow water. Overall, the land itself is quite limited, and the location is inconvenient for travel due to being surrounded by water. Don’t be mistaken by slightly darker brown areas on the map, they are under sea level. Only suitable place for building a base is on the two islands northeast that contain the necessary resources for a self-sustainable outpost. Lonely walking adult crabs are good training for your soldiers; nothing more disturbs you there.": "単独のクラブがいくつかこの地域をうろついており、それぞれの島は浅い水で隔てられている。全体として土地そのものはかなり限られており、水に囲まれているため、旅をするには不便な場所である。マップ上の少し濃い茶色の部分に惑わされないこと。そこは海面より下にある。拠点を築くのに適しているのは、自給自足のアウトポストに必要な資源のある、北東の2つの島だけである。1匹で歩き回る成体のクラブは、兵士の良い訓練相手になる。ほかに邪魔をするものは何もいない。",
+ "There are no <1>Major Towns</1>, <2>Minor Outposts</2>, or <3>Ancient Locations</3> in None. This zone does not spawn <4>Nests</4> or Camps.": "なしには<1>主要な町</1>、<2>小さなアウトポスト</2>、<3>古代の場所</3>はない。この地域には<4>巣</4>もキャンプも出現しない。",
+ "Wind Range (mph)": "風の範囲（mph）",
+ "Wind Average": "風の平均",
+ "Rain (keg/hr)": "雨（樽/時）",
+ "Acid Rain %": "酸性雨の割合（%）",
+ "Occasionally, roaming <1>Empire Peasants</1> with small bounties (c.2,000) might somehow make their way here from Howler’s Maze.": "時々、少額（2,000 キャット）の懸賞金をかけられた<1>帝国の百姓</1>が、ハウラー・メイズからどうにかここへたどり着くことがある。"
+}

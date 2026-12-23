@@ -1,0 +1,15 @@
+{
+ "Crab Wander Group {1}": "Crab Wander Group {1}",
+ "Homeless Spawn": "拠点を持たない部隊の出現",
+ "Fishman Island... There's supposed to be a famous sword here...": "フィッシュマン・アイランド……。ここには有名な剣があるはずだ……",
+ "Player Characters (including <1>Crumblejon</1> and <2>Doctor Chung</2>": "プレイヤーのキャラクター（<1>クランブル・ジョン</1>と<2>ドクター・チュン</2>を含む",
+ "<1>Fishman Island</1> is a small zone south of the <2>Bonefields</2>": "<1>フィッシュマン・アイランド</1>は、<2>ボーンフィールド</2>の南にある小さな地域である",
+ "Despite being an island, players do not have to worry about needing the <1>Swimming</1> stat to enter this zone. The lightened area on the map to the north of the island is the location of a bridge, identical to the one found connecting <2>Black Desert City</2> with <3>Scraphouse</3> and the bridge found crossing the <4>Wend</4> river north of <5>Blister Hill</5>": "島だが、この地域に入るのに<1>水泳</1>のステータスを気にする必要はない。島の北の、マップ上で明るくなっている部分には橋がある。<2>ブラックデザートシティ</2>と<3>スクラップハウス</3>を結ぶ橋や、<5>ブリスターヒル</5>の北で<4>ウェンド</4>川を渡る橋と同じものである",
+ "There are no <1>Minor Outposts</1> in Fishman Island. This zone does not spawn any Camps.": "フィッシュマン・アイランドには<1>小さなアウトポスト</1>はない。この地域にはキャンプは出現しない。",
+ "<1>Gurgler Nest</1> - if <2>King Gurgler</2> is alive.": "<1>ガーグラーの巣</1> - <2>ガーグラーの王</2>が生きている場合。",
+ "<1>Fishmen</1> - if King Gurgler is alive.": "<1>フィッシュマン</1> - ガーグラーの王が生きている場合。",
+ "Fishmen Patrol (20 ~ 40 <1>Gurglers</1>, 0 ~ 3 <2>Alpha Gurglers</2>": "Fishmen Patrol（20 ~ 40人の<1>ガーグラー</1>、0 ~ 3人の<2>アルファ・ガーグラー</2>",
+ "This zone has the ‘mad rain with rare acid’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "この地域には「mad rain with rare acid」の季節がある。季節は有害な<1>天候の影響</1>をもたらすこともあれば、見た目だけのこともある。",
+ "Heavy Rain": "大雨",
+ "Fishman isle has the highest crop yield for hemp due to its environment which has 100 Green and 50 Swamp. However, you cannot harvest more than 1 crop for each plant in a farm so it is a bit overkill. Any zone with 100% yield will do fine as well for hemp.": "フィッシュマン・アイランドは、グリーンが 100、スワンプが 50 の環境のため、麻の作物の収穫量が最も高い。ただし、農場の1株から1つを超える作物を収穫することはできないため、少し過剰である。麻には、収穫量が 100% の地域ならどこでも十分である。"
+}

@@ -1,0 +1,14 @@
+{
+ "Garrus": "Garrus",
+ "Located east of <1>Stormgap Coast</1>, the <2>Forbidden Isle</2> is a hostile and miserable place. Inhabited by legions of <3>Iron Spiders</3>, likely originating from the <4>Spider Factory</4> situated in the middle of the isle and aggressive <5>Tech Hunters</5> who wish to lay claim to the lost secrets, this small land mass should be explored by either the mad or the courageous.": "<1>ストームギャップ・コースト</1>の東に位置する<2>フォアビドン・アイル</2>は、敵意に満ちた悲惨な場所である。おそらく島の中央にある<4>スパイダー工場</4>から来た<3>アイアンスパイダー</3>の大群と、失われた秘密を我が物にしようとする攻撃的な<5>テックハンター</5>がいる。この小さな陸地を探索するのは、正気を失った者か、勇敢な者のどちらかだろう。",
+ "Aside from the hostile enemies, there is often a blanket of acid rain that covers the island making exploration even more perilous without the proper protective gear.": "敵のほかに、島全体を覆う酸性雨が降ることが多く、適切な防具がなければ、探索はさらに危険になる。",
+ "There are no <1>Major Towns</1> or <2>Minor Outposts</2> in the Forbidden Isle. This zone does not spawn <3>Nests</3> or Camps.": "フォアビドン・アイルには<1>主要な町</1>、<2>小さなアウトポスト</2>はない。この地域には<3>巣</3>もキャンプも出現しない。",
+ "Robot Spider Army Forbidden {10} (4 ~ 12 <1>Iron Spiders</1> aged 100) (<2>Spider Foreman</2> alive)": "Robot Spider Army Forbidden {10}（4 ~ 12匹の100歳の<1>アイアンスパイダー</1>）（<2>スパイダー工場長</2>生存）",
+ "Robot Spider Static Forbidden {10} (1 <1>Iron Spiders</1> aged 100) (<2>Spider Foreman</2> dead)": "Robot Spider Static Forbidden {10}（1匹の100歳の<1>アイアンスパイダー</1>）（<2>スパイダー工場長</2>死亡）",
+ "Tech Hunter Ruins (1 ~ 5 <1>Tech Hunter Ruins</1>": "Tech Hunter Ruins（1 ~ 5人の<1>テックハンターの遺跡</1>",
+ "Wild Goats Forbidden {10} (<1>Spider Foreman</1> dead)": "Wild Goats Forbidden {10}（<1>スパイダー工場長</1>死亡）",
+ "Wild Pack Beast Family Forbidden {4} (<1>Spider Foreman</1> dead)": "Wild Pack Beast Family Forbidden {4}（<1>スパイダー工場長</1>死亡）",
+ "This zone has the ‘random acid’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "この地域には「random acid」の季節がある。季節は有害な<1>天候の影響</1>をもたらすこともあれば、見た目だけのこともある。",
+ "Light rain ACID": "小雨（酸）",
+ "After the <1>Spider Foreman</1> is killed, wild goats and garru can become homeless spawns.": "<1>スパイダー工場長</1>が殺されると、野生のヤギとガルが、拠点を持たない群れとして出現することがある。"
+}

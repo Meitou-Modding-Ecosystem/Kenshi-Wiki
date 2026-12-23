@@ -1,0 +1,19 @@
+{
+ "This zone has two seasons. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "この地域には2つの季節がある。季節は、有害な<1>天候の影響</1>をもたらすことも、純粋に見た目だけのこともある。",
+ "Endless cannibals as far as the bloody horizon!": "血まみれの地平線まで、どこまで行ってもカニバルだらけだ！",
+ "Human and Shek Player Characters": "人間とシェクのプレイヤーのキャラクター",
+ "Located in the North West of the map, the <1>Cannibal Plains</1> are characterized by the large presence of <2>Cannibals</2>, as well as some <3>Shrieking Bandits</3> and <4>Berserkers</4> mixed in the fight. <5>Cannibal Hunters</5> sometimes come here to hunt the Cannibals, and sometimes get hunted by them instead.": "マップの北西に位置する<1>カニバル・プレーン</1>は、多数の<2>カニバル</2>と、その戦いに交じるいくらかの<3>叫ぶ野盗</3>や<4>バーサーカー</4>が特徴である。<5>カニバルハンター</5>がカニバルを狩りにここへ来ることがあり、逆に狩られることもある。",
+ "Players can easily be overwhelmed by cannibals as they frequently appear in this region.": "この地方にはカニバルが頻繁に現れるため、プレイヤーは簡単に圧倒されることがある。",
+ "Cannibal Scrawny (10 ~ 35 <1>Scrawny Cannibals</1>) {7} (Malnourished)": "Cannibal Scrawny（10 ~ 35人の<1>痩せたカニバル</1>）{7}（食料不足）",
+ "Shrieking Squad (9 ~ 26 <1>Shrieking Bandits</1>) {9} (Malnourished)": "Shrieking Squad（9 ~ 26人の<1>叫ぶ野盗</1>）{9}（食料不足）",
+ "Berserker Squad (2 ~ 8 <1>Berserkers</1>) {4} (<2>Ghost</2> alive)": "Berserker Squad（2 ~ 8人の<1>バーサーカー</1>）{4}（<2>ゴースト</2>生存）",
+ "Berserker Squad (broken) (2 ~ 5 <1>Berserkers</1>) {2} (<2>Ghost</2> dead)": "Berserker Squad (broken)（2 ~ 5人の<1>バーサーカー</1>）{2}（<2>ゴースト</2>死亡）",
+ "Escaped Holy Servants (1 ~ 8 <1>Escaped Servants</1>) {1} (Malnourished)": "Escaped Holy Servants（1 ~ 8人の<1>逃亡した召使</1>）{1}（食料不足）",
+ "Drifter Solo Skeleton (1 <1>Skeleton Drifter</1>": "Drifter Solo Skeleton（1人の<1>スケルトンの放浪者</1>",
+ "Cannibal Hunter Patrol (6 ~ 9 <1>Cannibal Hunters</1>, 0 ~ 2 <2>Mountain Dogs</2> aged 80) {1}": "Cannibal Hunter Patrol（6 ~ 9人の<1>カニバルハンター</1>、0 ~ 2匹の80歳の<2>マウンテン・ドッグ</2>）{1}",
+ "Coastal: clear nothing, light rain, Heavy Rain, and light rain acid": "Coastal：快晴、小雨、大雨、小雨（酸）",
+ "Nothing, bit of rain, wind: light rain, desert calm, and just wind": "Nothing, bit of rain, wind：小雨、砂漠の凪、風のみ",
+ "This area can be dangerous to traverse, as being swarmed by 40+ enemies is very possible. If traveling through this regions, players should consider bringing either large squads or well-trained, well-geared characters (or bring those who <1>can run as fast as possible</1>": "40人以上の敵に群がられることも十分にありうるため、この地域を渡るのは危険な場合がある。この地方を旅するなら、大きな部隊か、よく訓練され、装備の整ったキャラクターを連れて行くことを検討すべきである（または、<1>できるだけ速く走れる</1>者を連れて行くとよい",
+ "Avoid sleeping on camp beds in open area without guards, as Cannibals can easily pick up player characters who are sleeping and they cannot break free.": "見張りなしで、開けた場所のキャンプベッドで眠るのは避けること。眠っているプレイヤーのキャラクターはカニバルに簡単に抱え上げられ、逃れることができない。",
+ "This area likely has been the source of most of the Cannibal spawns from the western part of the continent, including the zones adjacent or close to this region such as <1>Hidden Forest</1>, <2>Northern Coast</2>, <3>Okran’s Valley</3>, <4>Purple Sands</4>, <5>Berserker Country</5> and <6>Dreg</6>": "この地域はおそらく、<1>ヒドゥン・フォレスト</1>、<2>ノーザンコースト</2>、<3>オクラン・バレー</3>、<4>パープルサンド</4>、<5>バーサーカー・カントリー</5>、<6>ドレッグ</6>など、隣接する地域や近くの地域を含む、大陸西部のカニバルの出現のほとんどの源となっている"
+}

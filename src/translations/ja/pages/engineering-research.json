@@ -1,0 +1,7 @@
+{
+ "Artifact": "アーティファクト",
+ "<1>Engineering Research</1> is a <2>Research Artifact</2> needed for researching various <3>Technologies</3>": "<1>工学研究書</1>は、さまざまな<3>技術</3>の研究に必要な<2>研究材料</2>である",
+ "It is near guaranteed to spawn at <1>Post-Ancient Workshop</1>, <2>Workshop Complex</2>, and <3>Deadland Workshop</3>. It can also be found in various locations using the <4>Artifacts</4> System such as <5>Ancient Labs</5>": "<1>古代のワークショップ</1>、<2>ワークショップ・コンプレックス</2>、<3>デッドランドワークショップ</3>にはほぼ確実に出現する。<4>アーティファクト</4>の仕組みにより、<5>古代の研究所</5>などさまざまな場所でも見つかる",
+ "Shops that have a chance of selling them are <1>Travel and Repairs Shop</1> and <2>Scraphouse</2>": "売っている可能性のある店は、<1>旅用品と修理店</1>と<2>スクラップハウス</2>である",
+ "You need a total of 19 Engineering Research to research everything.": "すべてを研究するには、合計で19冊の工学研究書が必要である。"
+}

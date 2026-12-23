@@ -1,0 +1,6 @@
+{
+ "<1>Chewsticks</1> are a <2>food</2> item purchased from relevant <3>traders</3>. Players can cook Chewsticks in a <4>Cooking Stove</4> after researching <5>Desert Cooking</5>": "<1>噛み棒</1>は、関連する<3>トレーダー</3>から買える<2>食料</2>のアイテムである。<5>砂漠の料理</5>を研究すると、<4>コンロ</4>で噛み棒を料理できる",
+ "If <1>Water</1> is a rare commodity, Chewsticks are a very water-efficient food, with XL Cactus Fields producing 64 Cactus/24h for 2 Water +.25 per Chewstick = 8 per 4 water, 160nu/24h while <2>Rice Bowls</2> and <3>Cooked Vegetables</3> require massively more water to produce equivalent nutrition.": "<1>水</1>が貴重な場合、噛み棒は水の効率が非常に良い食料である。サボテン農地XLは24時間でサボテン 64 個を水 2 で生産し、噛み棒1個につき水 .25 を加えると、水 4 で 8 個、24時間で栄養 160 になる。一方、<2>丼</2>や<3>野菜料理</3>は、同等の栄養を作るのにはるかに多くの水を必要とする。",
+ "A similar water-cost 1-ingredient food that provides similar nutrition would be Bread at 3.75 water per 150nu.": "同じくらいの水で同じくらいの栄養が得られる、材料が1つの食料は、栄養 150 につき水 3.75 のパンである。",
+ "The lowest of all cultivated food is the <1>Dustwich</1>, costing 1 water per 70nu.": "栽培する食料の中で最も少ないのは<1>ダストウィッチ</1>で、栄養 70 につき水 1 がかかる。"
+}

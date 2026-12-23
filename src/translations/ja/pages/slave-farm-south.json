@@ -1,0 +1,17 @@
+{
+ "1x Noble Slave Farm Boss Grace (4)": "1x Noble Slave Farm Boss Grace (4)",
+ "1x Slave Farm Trader (3)": "1x Slave Farm Trader (3)",
+ "3x Slaver Shop (2)": "3x Slaver Shop (2)",
+ "2x Work Camp Gate Guard (2)": "2x Work Camp Gate Guard (2)",
+ "1x Small Generator Shack (1)": "1x Small Generator Shack (1)",
+ "Generators": "発電機",
+ "<1>Slave Farm South</1> in <2>The Hook</2> is where characters are taken after they are enslaved by <3>Slave Traders</3> or <4>Slave Hunters</4>. Slaves can also come from the characters who break the law in <5>Drifter’s Last</5> and are then given to the Slavers.": "<2>フック</2>にある<1>南の奴隷農場</1>は、<3>奴隷トレーダー</3>や<4>奴隷狩り</4>に奴隷にされたキャラクターが連れて行かれる場所である。奴隷は、<5>ドリフターズラスト</5>で法を破り、奴隷屋に引き渡されたキャラクターであることもある。",
+ "There is also another slave farm, called simply the <1>Slave Farm</1>. It is controlled by <2>Slave Mistress Ren</2> and is located in <3>Heng</3>": "単に<1>奴隷農場</1>と呼ばれる、もう1つの奴隷農場もある。<2>奴隷ミストレス・レン</2>が支配し、<3>ヘング</3>に位置する",
+ "Slave Farm South is the home of <1>Slave Mistress Grace</1>": "南の奴隷農場は、<1>奴隷ミストレス・グレース</1>の本拠地である",
+ "Slave Cage shack": "奴隷の檻の小屋",
+ "Slave farm trader": "奴隷農場のトレーダー",
+ "If <1>Slave Mistress Grace</1> is killed or imprisoned, then <2>Slave Farm South</2> will fall to ruins.": "<1>奴隷ミストレス・グレース</1>が殺害または投獄されると、<2>南の奴隷農場</2>は廃墟になる。",
+ "<1>Slave Farm South, Free Traders</1> – if <2>Slave Mistress Grace</2> and <3>Slave Market Master</3> are both either killed or imprisoned, <4>Slave Farm South</4> will be taken over by <5>Free Traders</5>": "<1>南の奴隷農場、フリートレーダー</1> – <2>奴隷ミストレス・グレース</2>と<3>奴隷マーケットのマスター</3>の両方が殺害または投獄されると、<4>南の奴隷農場</4>は<5>フリートレーダー</5>に占領される",
+ "If you’re being brought to the Slave Farm from <1>Drifter’s Last</1>, the slavers will have to swim to get there. While in the water, they can’t attack you for escaping. They will not chase you if you swim away from them.": "<1>ドリフターズラスト</1>から奴隷農場へ連れて行かれる場合、奴隷屋は泳いでそこへ行かなければならない。水の中にいる間、彼らは脱走したことを理由に攻撃することができない。泳いで離れれば、追ってこない。",
+ "The easiest way to escape from inside the Slave Farm is to wait until your character is being ordered to farm in one of the farms outside of the walls. Remove the “obedient slave” job and start running to the <1>Waystation</1>. Before this, you should already pick the lock on your shackles so that you can remove them while running away.": "奴隷農場の中から逃げ出す最も簡単な方法は、壁の外にある農場のどれかで農作業をするよう命じられるまで待つことである。「従順な奴隷」の仕事を外し、<1>ウェイステーション</1>に向かって走り出せばよい。その前に、逃げながら外せるよう、枷の鍵をあらかじめ開けておくこと。"
+}

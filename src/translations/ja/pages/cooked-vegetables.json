@@ -1,0 +1,4 @@
+{
+ "<1>Cooked Vegetables</1> are a <2>food</2> item which can be purchased from relevant <3>traders</3>. Players can cook vegetables in a <4>Cooking Stove</4> after researching <5>Cooking</5>": "<1>野菜料理</1>は、関連する<3>トレーダー</3>から買える<2>食料</2>のアイテムである。<5>料理</5>を研究すると、<4>コンロ</4>で野菜を料理できる",
+ "Cooked Vegetables had an initial icon which simply displayed a top view for the container which holds this food.": "野菜料理の最初のアイコンは、この食料の入った容器を上から見ただけのものだった。"
+}

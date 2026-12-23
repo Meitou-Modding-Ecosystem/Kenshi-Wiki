@@ -1,0 +1,7 @@
+{
+ "<1>Ancient Nutri-Rations</1> are a unique type of <2>Food</2> which exclusively spawns in <3>Old Empire Supply Outposts</3>, “controlled” by the <4>Second Empire</4>": "<1>古代の栄養糧食</1>は、<4>第二帝国</4>に「支配」された<3>旧帝国の補給用アウトポスト</3>にだけ出現する、固有の種類の<2>食料</2>である",
+ "Despite being <1>Skeleton</1>-dominated, the Second Empire was still capable of producing some of the most nutritious food still available for humans and their subspecies.": "<1>スケルトン</1>が支配していたにもかかわらず、第二帝国は、人間とその亜種が今も手に入れられる中で最も栄養のある食料のいくつかを生産することができた。",
+ "A more common equivalent to this item is the <1>Ration Pack</1>": "このアイテムに相当する、より一般的なものは<1>糧食パック</1>である",
+ "Ancient Nutri-Rations are not included in the, “_all food” VENDOR_LIST, therefor they have no mark up applied to them.": "古代の栄養糧食は「_all food」の VENDOR_LIST に含まれていないため、値上げは適用されない。",
+ "This means that the value/nut will never change.": "つまり、栄養あたりの価値が変わることは決してない。"
+}

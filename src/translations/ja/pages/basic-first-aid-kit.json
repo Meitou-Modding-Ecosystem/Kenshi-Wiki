@@ -1,0 +1,8 @@
+{
+ "First aid kit": "応急医療キット",
+ "<1>Basic First Aid Kits</1> are <2>medical</2> <3>items</3> used to heal cutting <4>damage</4> on organic body parts. Players can learn how to craft this item by researching <5>Basic First Aid Kits</5>. After researching, these kits can be crafted on a Basic Medical Workbench and an upgraded <6>Medical Workbench</6>": "<1>基本的な応急医療キット</1>は、有機体の部位の切り傷の<4>ダメージ</4>を治療する<2>医療</2><3>アイテム</3>である。<5>基本的な応急医療キット</5>を研究すると、このアイテムの作り方を学べる。研究後は、基本的な医療品作業台と、改良された<6>医療品作業台</6>で作ることができる",
+ "Basic First Aid Kits can also be found on some of the common infantry units from most factions, including (but not limited to) the <1>United Cities</1> and <2>The Holy Nation</2>. While <3>Shek Kingdom</3> and Hivers (Both <4>Western</4> and <5>Southern</5> types) militaries use this item for all of their units. Many smaller armed groups and (unique) <6>recruits</6> also carry the Basic First Aid Kits with them.": "基本的な応急医療キットは、<1>都市連合</1>や<2>ホーリーネーション</2>など、ほとんどの勢力の一般的な歩兵の一部も持っている。一方、<3>シェク王国</3>とハイブ（<4>ウェスタン</4>と<5>サザン</5>の両方）の軍隊では、すべての兵がこのアイテムを使う。多くの小さな武装集団や（固有の）<6>仲間</6>も、基本的な応急医療キットを持ち歩いている。",
+ "This item is also utilized by slavers and <1>Cannibals</1> to restore their victim’s condition for ‘later use’.": "このアイテムは、奴隷屋や<1>カニバル</1>が、犠牲者の状態を「後で使う」ために回復させるのにも使われる。",
+ "Basic Medical Workbench<1/><2>Medical Workbench</2>": "基本的な医療品作業台<1/><2>医療品作業台</2>",
+ "When this item spawns in <1>Flotsam Safehouse</1>, it spawns as a unique item.": "このアイテムは、<1>浮浪人の隠れ家</1>に出現するときは、固有のアイテムとして出現する。"
+}

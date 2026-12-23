@@ -1,0 +1,8 @@
+{
+ "[Model # Mk I]": "[Model # Mk I]",
+ "[Model # Mk II]": "[Model # Mk II]",
+ "A <1>Flesh Cleaver</1> is a <2>Hacker Class</2> weapon, with a decent balance between Cutting and Stun <3>Damage</3>, and a lower-than-normal Bleed Rate. It is the preferred weapon of <4>Cannibals</4> and the <5>Shrieking Bandits</5>. The Flesh Cleaver is tied with the <6>Wakizashi</6> for having the shortest reach of all weapons.": "<1>肉切り包丁</1>は<2>鉈武器</2>の1つで、斬撃と気絶の<3>ダメージ</3>の釣り合いが取れており、出血率は普通より低い。<4>カニバル</4>と<5>叫ぶ野盗</5>が好んで使う武器である。肉切り包丁は、<6>脇差</6>と並んで、すべての武器の中で間合いが最も短い。",
+ "This weapon has inventory dimensions of 2x8, meaning it can only be used as a primary weapon.": "この武器の持ち物での大きさは 2x8 なので、主武器としてしか使えない。",
+ "Flesh Cleaver [Model # Mk I]": "肉切り包丁 [Model # Mk I]",
+ "Flesh Cleaver [Model # Mk II]": "肉切り包丁 [Model # Mk II]"
+}

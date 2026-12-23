@@ -1,0 +1,13 @@
+{
+ "Stand guard for grievewraiths. They surely exist in the Forbidden Zone...": "グリーブ・レイスに用心しろ。禁断の地には、奴らが間違いなくいる……",
+ "<1>Shek</1> Player Characters": "<1>シェク</1>のプレイヤーのキャラクター",
+ "<1>Greyshelf</1> is a zone in the southeast. It comprises the entirety of the highlands above <2>Stobe’s Gamble</2> and is separated from <3>Royal Valley</3> by a mountain range. It is primarily inhabited by the <4>Southern Hive</4>, with their heartlands to the south of this area.": "<1>グレイシェルフ</1>は、南東部にある地域である。<2>ストーブギャンブル</2>の上の高地全体から成り、山脈によって<3>ロイヤルバレー</3>と隔てられている。主に<4>サザンハイブ</4>が住んでおり、その中心地はこの地域の南にある。",
+ "It is notable for its abundance of <1>Gorillos</1> and <2>Black Gorillos</2>. Most locations that can be found here are <3>Armouries</3>, some of which have been <4>claimed</4> by the Southern Hive.": "<1>ゴリロ</1>と<2>ブラックゴリロー</2>が豊富なことで知られる。ここにある場所のほとんどは<3>武器庫</3>で、そのいくつかはサザンハイブに<4>占拠されている</4>。",
+ "Care should be taken as Acid Rain weather effect can happen in this area.": "この地域では酸性雨が降ることがあるため、注意が必要である。",
+ "There are no <1>Major Towns</1> in Greyshelf. This zone does not spawn <2>Nests</2> or Camps.": "グレイシェルフには<1>主要な町</1>はない。この地域には<2>巣</2>もキャンプも出現しない。",
+ "South Hive Patrol (1 <1>Prince</1>, 8 <2>Droneguards</2>) {2} (<3>South Queen</3> alive)": "South Hive Patrol（1人の<1>プリンス</1>、8人の<2>ドローンガード</2>）{2}（<3>南の女王</3>生存）",
+ "South Hive Scouts (4 <1>Droneguards</1>) {2} (<2>South Queen</2> alive)": "South Hive Scouts（4人の<1>ドローンガード</1>）{2}（<2>南の女王</2>生存）",
+ "Gorillos Blue (1 <1>Black Gorillo</1> aged 80) {1}": "Gorillos Blue（1匹の80歳の<1>ブラックゴリロー</1>）{1}",
+ "Gorillos (1 <1>Gorillo</1> aged 80) {1}": "Gorillos（1匹の80歳の<1>ゴリロ</1>）{1}",
+ "This zone has the ‘royal valley’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "この地域には「royal valley」の季節がある。季節は有害な<1>天候の影響</1>をもたらすこともあれば、見た目だけのこともある。"
+}

@@ -1,0 +1,14 @@
+{
+ "Skinhouse HQ": "スキンハウス本部",
+ "<1>Article:</1> Skinhouse HQ": "<1>記事：</1>スキンハウス本部",
+ "Article: Skinhouse HQ": "記事：スキンハウス本部",
+ "And most importantly, stay away from the big crater with the torches all around it. You can see it from miles away, just give it a wide berth, okay?": "それから一番大事なことだが、周りをぐるりと松明に囲まれた大きなクレーターには近づくな。何マイルも先から見えるから、大きく迂回するんだ、いいな？",
+ "<1>Skinhouse HQ</1> is the headquarters of the <2>Skin Bandits</2> faction. <3>Savant</3>, leader of the Skin Bandits, can be found here.": "<1>スキンハウス本部</1>は、<2>皮剥ぎ盗賊</2>の勢力の本部である。皮剥ぎ盗賊のリーダー、<3>サヴァン</3>がここにいる。",
+ "<1>Humans</1> seen here are at risk of being attacked and skinned alive in a <2>Peeler Machine</2>. Skeletons, Shek and Hivers are safe to be seen and can even speak with Savant. Only Skeletons however can successfully ask to join. Although Sheks and Hivers will not be attacked by the Skin Bandits who reside in the Skinhouse HQ via dialogue, if they are knocked unconscious or are foolish enough to try to use one of the repair beds inside, they will be quickly picked up and placed into a Peeler Machine, just like a human would be.": "ここで見つかった<1>人間</1>は、襲われて<2>皮剥き機</2>で生きたまま皮を剥がれる危険がある。スケルトン、シェク、ハイブは見つかっても安全で、サヴァンと話すことさえできる。ただし、加わりたいと頼んで受け入れられるのはスケルトンだけである。シェクとハイブは、会話を通じてスキンハウス本部に住む皮剥ぎ盗賊に攻撃されることはないが、気絶したり、愚かにも中の修理台を使おうとしたりすると、人間と同じように、すぐに抱え上げられて皮剥き機に入れられる。",
+ "1x Skin Bandit HQ (2) (1 Savant, 16 ~ 22 <1>Skin Bandits</1>": "1x Skin Bandit HQ (2)（サヴァン 1人、<1>皮剥ぎ盗賊</1> 16～22人",
+ "5x Skin House (1) (8 ~ 12 <1>Skin Bandits</1>": "5x Skin House (1)（<1>皮剥ぎ盗賊</1> 8～12人",
+ "If <1>Savant</1> is <2>killed or imprisoned</2>, the <3>Skinhouse HQ</3> falls into <4>ruins</4>. Any valuable loot left behind will then be removed.": "<1>サヴァン</1>が<2>殺害または投獄</2>されると、<3>スキンハウス本部</3>は<4>遺跡</4>になる。残されていた貴重な戦利品は、その後なくなる。",
+ "The “destroyed” overrides of <1>Skinhouses</1> and the <2>Skinhouse HQ</2> are the only <3>FCS</3> items of type “Town” in use which are not assigned to any faction. In practice, though, the game treats them as if they still belonged to the <4>Skin Bandits</4>": "<1>スキンハウス</1>と<2>スキンハウス本部</2>の「破壊済み」のオーバーライドは、使われている「Town」型の <3>FCS</3> の項目の中で、どの勢力にも割り当てられていない唯一のものである。ただし実際には、ゲームは今も<4>皮剥ぎ盗賊</4>のものとして扱う",
+ "Subsections of Skinhouse HQ": "「スキンハウス本部」の小見出し",
+ "Skinhouse HQ facts": "スキンハウス本部の情報"
+}

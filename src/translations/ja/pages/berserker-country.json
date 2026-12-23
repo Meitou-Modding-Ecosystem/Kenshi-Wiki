@@ -1,0 +1,14 @@
+{
+ "<1>Berserker Country</1> is a harsh zone named for its <2>Berserker</2> inhabitants. The entire area is themed with rocky terrain with crimson red background (and some white powder-like substance) in contrast to the greenery in <3>The Shrieking Forest</3>. The coastline seems to be decorated with lots of inactive <4>spiders</4> and spiders can be seen along the coast all the way passing through <5>Purple Sands</5> and to <6>The Iron Trail</6> in the further north.": "<1>バーサーカー・カントリー</1>は、住人の<2>バーサーカー</2>にちなんで名付けられた過酷な地域である。緑豊かな<3>シュリ―キング・フォレスト</3>とは対照的に、全域が岩だらけの地形と深紅の背景（といくらかの白い粉のような物質）で彩られている。海岸線には、動かなくなった多くの<4>スパイダー</4>が並んでおり、海岸に沿って<5>パープルサンド</5>を通り、さらに北の<6>アイアントレイル</6>まで続いている。",
+ "Occasionally, Berserkers and Cannibals will come into clashes with one another here.": "時々、ここではバーサーカーとカニバルが衝突する。",
+ "There are no <1>Major Towns</1>, <2>Minor Outposts</2>, or Ancient Locations in Berserker Country. This zone does not spawn <3>Nests</3> or Camps.": "バーサーカー・カントリーには<1>主要な町</1>、<2>小さなアウトポスト</2>、古代の場所はない。この地域には<3>巣</3>もキャンプも出現しない。",
+ "These are squads which spawn without being tied to a location, camp, or nest. This list is in order of likelihood. (1x multiplier) The numbers in closed brackets are the weight of homeless spawns.": "これらは、場所、キャンプ、巣に結び付かずに出現する部隊である。一覧は出やすい順に並んでいる。（1 倍の倍率）波括弧の中の数字は、拠点を持たない部隊の出現の重みである。",
+ "Berserker Squad (2 ~ 8 <1>Berserkers</1>) (<2>Ghost</2> alive) {10}": "Berserker Squad（2 ~ 8人の<1>バーサーカー</1>）（<2>ゴースト</2>生存）{10}",
+ "Broken Berserker Squad (2 ~ 5 <1>Berserkers</1>) (<2>Ghost</2> dead) {5}": "Broken Berserker Squad（2 ~ 5人の<1>バーサーカー</1>）（<2>ゴースト</2>死亡）{5}",
+ "Wild Bulls": "野生のブル",
+ "Bulls (3 ~ 6 <1>Wild Bulls</1> aged 80, 0 ~ 3 <2>Wild Bulls</2> aged 30) {2}": "Bulls（3 ~ 6匹の80歳の<1>野生のブル</1>、0 ~ 3匹の30歳の<2>野生のブル</2>）{2}",
+ "This zone is classed as a Dead zone. There are few resources.": "この地域は死の地域に分類されている。資源はほとんどない。",
+ "This zone has no set season. No weather should spawn in this area.": "この地域に決まった季節はない。この地域で天候の変化は起こらないはずである。",
+ "On the western part of the zone, there’s an area you cannot traverse over, despite it being relatively flat.": "地域の西部には、比較的平らであるにもかかわらず、越えることのできない場所がある。",
+ "Prospecting reveals this to be a dead zone. Despite the area having many large stones, none are mineable. Many iron nodes are available at 10% and only 1 copper node exists with same quality to the south.": "資源調査をすると、ここが死の地域であることがわかる。大きな石が多いが、採掘できるものはない。10% の鉄の鉱床が多くあり、同じ品質の銅の鉱床が南に1つだけある。"
+}

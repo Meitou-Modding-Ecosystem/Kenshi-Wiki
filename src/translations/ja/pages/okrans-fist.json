@@ -1,0 +1,14 @@
+{
+ "Gate Guards and Patrols": "門衛と巡回部隊",
+ "FCS Values (priority)": "FCS の値（優先順位）",
+ "<1>Okran’s Fist</1> is a fortified garrison belonging to <2>The Holy Nation</2>. The garrison is set into the side of the East <3>Arm of Okran</3> where it guards the Northeastern approach into Holy Nation territory. <4>Paladins</4> and <5>Holy Sentinels</5> man the defenses.": "<1>オクラン・フィスト</1>は、<2>ホーリーネーション</2>の要塞化された駐屯地である。東の<3>アーム・オブ・オクラン</3>の山腹に築かれ、ホーリーネーション領への北東からの進入路を守っている。<4>パラディン</4>と<5>ホーリーネーションの歩哨</5>が守りに就いている。",
+ "Given its approximation to <1>Okran’s Valley</1> and <2>Bast</2>, and the buildings status tied with the leaders of the army in those regions<3/><4/>, it is likely that this is a military garrison meant to station the patrol troops throughout the area.": "<1>オクラン・バレー</1>と<2>バスト</2>に近いこと、また建物の状態がそれらの地方の軍の指導者に結び付いていること<3/><4/>から、この地域全体の巡回部隊を駐留させるための軍の駐屯地である可能性が高い。",
+ "x2 Holy Gate Guards (9 <1>Holy Sentinels</1>": "x2 Holy Gate Guards（<1>ホーリーネーションの歩哨</1> 9人",
+ "x2 Holy Army Patrol (1 <1>High Paladin</1>, 4 ~ 6 <2>Paladins</2>, 6 ~ 8 <3>Holy Servants</3>": "x2 Holy Army Patrol（<1>高位のパラディン</1> 1人、<2>パラディン</2> 4～6人、<3>ホーリーネーションの召使</3> 6～8人",
+ "Power Room": "電力室",
+ "Storehouse": "倉庫",
+ "Much like many other settlements of HN, this place has plenty of buildings set to spawn but doesn’t actually in-game.": "ホーリーネーションの他の多くの集落と同様、この場所には出現するよう設定された建物がたくさんあるが、実際にはゲーム内に出現しない。",
+ "<1>Phoenix</1> and <2>Valtena's</2> status are tied with patrols insde <3>Bast (Zone)</3>": "<1>フェニックス</1>と<2>ヴァルテナ</2>の状態は、<3>バスト（地域）</3>内の巡回部隊と結び付いている",
+ "<1>Phoenix</1> and <2>Valtena</2> each govern roughly half as powerful of forces inside <3>Okran's Valley</3>": "<1>フェニックス</1>と<2>ヴァルテナ</2>はそれぞれ、<3>オクラン・バレー</3>内でおよそ半分の戦力を動かしている",
+ "Subsections of FCS Values (priority)": "「FCS の値（優先順位）」の小見出し"
+}

@@ -1,0 +1,10 @@
+{
+ "5x Skin House (1) (8 ~ 12 <1>Skin Bandits</1>": "5x Skin House (1)（<1>皮剥ぎ盗賊</1> 8～12人",
+ "The “destroyed” overrides of <1>Skinhouses</1> and the <2>Skinhouse HQ</2> are the only <3>FCS</3> items of type “Town” in use which are not assigned to any faction. In practice, though, the game treats them as if they still belonged to the <4>Skin Bandits</4>": "<1>スキンハウス</1>と<2>スキンハウス本部</2>の「破壊済み」のオーバーライドは、使われている「Town」型の <3>FCS</3> の項目の中で、どの勢力にも割り当てられていない唯一のものである。ただし実際には、ゲームは今も<4>皮剥ぎ盗賊</4>のものとして扱う",
+ "A skeleton, I see... If you want to join us, the doctor can cure you of your skinless ways. You'll need to speak to Savant. Savant is the greatest master of science in all the land, he has shown us the way, the truth of the evil skeleton and how we can undergo the skinning transformation in human's purest form.": "スケルトンか、なるほど……。我々に加わりたいなら、ドクターがその皮のない有り様を治してくれる。サヴァンと話す必要がある。サヴァンはこの地で最も偉大な科学の達人で、我々に道を示し、邪悪なスケルトンの真実と、人間の最も純粋な姿で皮剥ぎの変身を遂げる方法を教えてくれたのだ。",
+ "Skin Bandit, if a <1>Skeleton</1> Player Character triggers dialogue": "皮剥ぎ盗賊、<1>スケルトン</1>のプレイヤーのキャラクターが会話を始めた場合",
+ "<1>Skinhouse</1> is a location controlled by the <2>Skin Bandits</2>. These locations include <3>Peeler Machines</3>": "<1>スキンハウス</1>は、<2>皮剥ぎ盗賊</2>が支配する場所である。これらの場所には<3>皮剥き機</3>がある",
+ "<1>Items</1> in relative order of likelihood:": "<1>アイテム</1>（相対的に出やすい順）：",
+ "<1>Armour Plating</1>, <2>Book</2>, <3>Capacitor</3>, <4>Electrical Components</4>, <5>Gears</5>, <6>Hinge</6>, <7>Leather</7>, <8>Robotics Components</8>, <9>Skeleton Repair Kit</9>": "<1>装甲板</1>、<2>本</2>、<3>コンデンサ</3>、<4>電子部品</4>、<5>歯車</5>、<6>蝶番</6>、<7>なめし革</7>、<8>ロボット部品</8>、<9>スケルトン修理キット</9>",
+ "<1>Skinhouses</1> can be affected by multiple <2>World States</2> to produce the following <3>Town Overrides</3>": "<1>スキンハウス</1>は、複数の<2>ワールドステート</2>の影響を受けて、次の<3>町のオーバーライド</3>が起こることがある"
+}

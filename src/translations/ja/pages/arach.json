@@ -1,0 +1,21 @@
+{
+ "This is where the Bugmaster has lived for hundreds of years...": "ここが、バグマスターが何百年も住んでいる場所だ……",
+ "Nobody knows what he is or where he came from...": "奴が何者なのか、どこから来たのか、誰も知らない……",
+ "But what we do know is.. those that do find him never come back.": "だが、確かにわかっているのは……奴を見つけた者は、決して戻ってこないということだ。",
+ "Skeleton Player Characters": "スケルトンのプレイヤーのキャラクター",
+ "<1>Arach</1> is the home of the <2>Bugmaster</2>. This is one of the most dangerous zones in Kenshi because of how frequently groups of <3>Skin Spiders</3> spawn.": "<1>アラック</1>は、<2>バグマスター</2>の本拠地である。<3>スキンスパイダー</3>の群れが頻繁に出現するため、Kenshi で最も危険な地域の1つである。",
+ "Arach has no <1>Major Towns</1>. There are no <2>Nests</2> or Camps set to spawn in this area.": "アラックに<1>主要な町</1>はない。この地域に出現するよう設定された<2>巣</2>やキャンプもない。",
+ "These are squads which spawn without being tied to a location, camp, or nest. This list is in order of likelihood. Values listed are their relative chance to spawn.": "これらは、場所、キャンプ、巣に結び付かずに出現する部隊である。一覧は出やすい順に並んでいる。示された値は、出現する相対確率である。",
+ "Spider squad {10} 1 ~ 10 <1>Skin Spiders</1> aged 0.9.": "Spider squad {10} 年齢 0.9 の<1>スキンスパイダー</1> 1～10匹。",
+ "Spider swarm {2} 20 ~ 30 <1>Skin Spiders</1> aged 0.7.": "Spider swarm {2} 年齢 0.7 の<1>スキンスパイダー</1> 20～30匹。",
+ "This zone has the Vain season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "この地域の季節は Vain である。季節は、有害な<1>天候の影響</1>をもたらすことも、純粋に見た目だけのこともある。",
+ "Red Rain (no acidic effect)": "赤い雨（酸の影響なし）",
+ "Clear skies": "晴れ",
+ "<1>Skeleton</1> characters cannot be eaten, so they are extremely useful here.": "<1>スケルトン</1>のキャラクターは食べられることがないため、ここでは非常に役に立つ。",
+ "Avoid <1>swimming</1>, as spiders can walk through water and attack your swimming characters.": "スパイダーは水の中を歩いて、泳いでいるキャラクターを攻撃できるため、<1>泳ぐ</1>のは避けること。",
+ "Weapons with racial bonuses against animals or spiders such as <1>Polearms</1> and <2>Desert Sabres</2> work extremely well here.": "<1>長柄武器</1>や<2>デザートサーベル</2>のような、動物やスパイダーに対する種族ボーナスのある武器は、ここで非常によく効く。",
+ "Skin Spider are relatively slow, large creatures. Do not let yourself be surrounded. Use hit and run tactics to clear groups, or stealth to avoid conflict.": "スキンスパイダーは、比較的動きの遅い大型の生物である。囲まれないようにすること。一撃離脱の戦法で群れを片付けるか、隠密で戦いを避けるとよい。",
+ "If you are brave enough and avoid getting surrounded, you can level up your stealth here extremely fast.": "十分に勇敢で、囲まれるのを避けられるなら、ここで隠密のレベルを極めて速く上げることができる。",
+ "Throughout the area there are small wooden lookouts you can position ranged characters in and use the hold position command in order to safely snipe groups of spiders as they have trouble pathfinding up there. Without the need for melee one can clear areas of spiders while recovering health on said melee characters at the same time before pushing further inside.": "地域のあちこちに小さな木の見張り台がある。スパイダーはそこへの経路をうまく見つけられないため、射撃のキャラクターを配置して「固守」の命令を使えば、スパイダーの群れを安全に狙撃できる。近接戦闘をせずに地域からスパイダーを一掃でき、その間に近接攻撃のキャラクターの体力を回復させてから、さらに奥へ進むことができる。",
+ "The name of this region comes from the Ancient Greek word for “spider” (ἀράχνη).": "この地方の名前は、「クモ」を意味する古代ギリシャ語（ἀράχνη）に由来する。"
+}
