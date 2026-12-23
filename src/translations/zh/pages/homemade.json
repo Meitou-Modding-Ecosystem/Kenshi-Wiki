@@ -1,0 +1,22 @@
+{
+ "(Level) & Model": "（等级）与型号",
+ "<1>Homemade</1> weapons are weapons crafted by players using the <2>Weapon Smithing Bench</2>. The model made is determined by several factors:": "<1>自制</1>武器是玩家使用<2>武器锻造台</2>制作的武器。制作出的型号由以下几个因素决定：",
+ "The character’s <1>Weapon Smith</1> skill, with each model being unlocked in 5 or 10 level intervals. The skill also determines critical chance - the chance to create a weapon one model higher than normally allowed.": "角色的<1>武器工匠</1>技能，每种型号以 5 或 10 级为间隔解锁。该技能还决定暴击几率，即制作出比通常允许的高一个型号的武器的几率。",
+ "The <1>Weapon Smithing Bench</1>. Barring criticals, a level 1 Bench will allow crafting until Refitted Blade quality, a level 2 Bench will allow until Catun No. 3 quality, and a level 3 Bench will allow the maximum researchable quality Edge Type 1.": "<1>武器锻造台</1>。不计暴击，1 级锻造台最高可制作改装刀品质，2 级锻造台最高可制作开顿 No. 3 品质，3 级锻造台则可制作可研究的最高品质刃之一。",
+ "Unlocked Research. Each level of <1>Basic Weapon Grades</1> allows crafting weapons until Catun No. 1 quality. <2>Advanced Weapon Grades</2> is required for crafting models until Mk III quality, and <3>Edgewalkers</3> is required for the Edge Type 1 quality.": "已解锁的研究。<1>基础武器等级</1>的每一级最高可制作到开顿 No. 1 品质的武器。制作到 Mk III 品质的型号需要<2>进阶的武器等级</2>，而刃之一品质需要<3>刃行者</3>。",
+ "Any weapon made by the <1>player faction</1> will appear as created by this manufacturer, along with the name of the specific smith of player’s faction who made it (for example “Ruka of Nameless”). Playing with faction name and smith’s name can lead to interesting results such as “Weapon of Hunters” for a weapon made by a character named “Weapon” of the “Hunters” faction or “Side Blade of Archers” made by a character named “Side Blade” of the “Archers” faction. With a heavy reliance on the <2>Plastic Surgeon</2> this trick can be used to standardize the weapons and create uniform sets of weapons (and <3>armour</3>": "<1>玩家派系</1>制作的任何武器都会显示为由该制造商制作，并附上玩家派系中制作它的具体工匠的名字（例如“Ruka of Nameless”）。巧妙搭配派系名和工匠名可以得到有趣的结果，例如“Hunters”派系中名为“Weapon”的角色制作的武器会显示为“Weapon of Hunters”，“Archers”派系中名为“Side Blade”的角色制作的武器会显示为“Side Blade of Archers”。通过大量依靠<2>整形医师</2>，这一技巧可以用来统一武器名称，打造整套统一的武器（以及<3>铠甲</3>",
+ "When compared to other manufacturers, Homemade weapons have no inherent bonus or penalty. As such, Homemade weapons are the standard for weapon values. In game, however, usually translates to Homemade weapons being slightly inferior to the equal model of another Manufacturer. For example, they have lesser blunt damage (but are lighter) than the <1>Catun Scrapmasters</1>’ weapons and lesser cut damage than the <2>Edgewalkers</2>’ weapons. The only case in which Homemade weapons are superior (damage wise) to normal Manufacturer weapons is at <3>Ancient</3> quality as they suffer from a 0.9x cut damage modifier. You are unable to (Even if you crit) smith Homemade Edge Type 3 weapons.": "与其他制造商相比，自制武器没有固有的加成或惩罚。因此，自制武器是武器数值的标准。不过在游戏中，这通常意味着自制武器略逊于其他制造商的同等型号。例如，它们的钝器伤害低于<1>开顿废品大师</1>的武器（但更轻），切割伤害低于<2>刃行者</2>的武器。自制武器在伤害方面优于普通制造商武器的唯一情况是<3>古人</3>品质，因为后者的切割伤害有 0.9x 的修正。你无法锻造自制的刃之三武器（即使暴击也不行）。",
+ "(5) Rusted Junk": "(5) 生锈的垃圾",
+ "(10) Rusting Blade": "(10) 生锈的兵刃",
+ "(15) Mid-Grade Salvage": "(15) 中级废品",
+ "(20) Old Refitted Blade": "(20) 旧改装刀",
+ "(25) Refitted Blade": "(25) 改装刀",
+ "(30) Catun No.1": "(30) 开顿 No.1",
+ "(35) Catun No.2": "(35) 开顿 No.2",
+ "(40) Catun No.3": "(40) 开顿 No.3",
+ "(50) Mk I": "(50) Mk 1式",
+ "(55) Mk II": "(55) Mk 2式",
+ "(60) Mk III": "(60) Mk 3式",
+ "(70) Edge Type 1": "(70) 刃之一",
+ "(75) Edge Type 2": "(75) 刃之二"
+}

@@ -1,0 +1,8 @@
+{
+ "None.": "无。",
+ "Locations :": "地点：",
+ "<1>Empire Southwest Trade Culture</1> (named in the FCS <2>empire SW override</2>) is a <3>trade culture</3> which modifies the value of <4>Hemp</4> and <5>Hashish</5>. No one faction uses this trade culture, as it’s only applied at certain locations, which need particular <6>World States</6> to be active.": "<1>帝国西南部贸易文化</1>（在 FCS 中名为<2>西南覆盖的帝国</2>）是一种<3>贸易文化</3>，会修改<4>大麻</4>和<5>大麻制剂</5>的价值。没有任何派系使用这种贸易文化，因为它只在某些地点适用，而且需要特定的<6>世界状态</6>才能生效。",
+ "This trade culture could be complementary with a another one, like <1>Empire Trade Culture</1>. If it’s happens the value of <2>Hemp</2> and <3>Hashish</3> override the similar value of the other concern trade culture. This is the case for <4>Catun</4> (<5>Empire Trade Culture</5> (<6>United Cities</6>) & <7>Empire South West Trade Culture</7>), <8>Mourn</8> and <9>Flats Lagoon</9> (<10>Empire Lawless Trade Culture</10> (<11>Tech Hunters</11>) & <12>Empire South West Trade Culture</12>": "这种贸易文化可以与另一种贸易文化互补，例如<1>帝国贸易文化</1>。如果出现这种情况，其<2>大麻</2>和<3>大麻制剂</3>的价值会覆盖另一种贸易文化的相应价值。<4>开顿城</4>（<5>帝国贸易文化</5>（<6>联合城</6>）和<7>帝国西南贸易文化</7>）、<8>哀矿镇</8>以及<9>洼地泻湖镇</9>（<10>帝国无法地带贸易文化</10>（<11>科技猎人</11>）和<12>帝国西南贸易文化</12>",
+ "The purpose of this trade culture is only modifying the current value of <1>Hemp</1> and <2>Hashish</2> locally. That means it could be still illegal to sell it depending of the faction who controlled the location.": "这种贸易文化的唯一作用是在当地修改<1>大麻</1>和<2>大麻制剂</2>的现有价值。这意味着，根据控制该地点的派系，出售它们仍可能是非法的。",
+ "Trade prices": "贸易价格"
+}

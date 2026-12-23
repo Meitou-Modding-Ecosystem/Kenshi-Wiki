@@ -1,0 +1,8 @@
+{
+ "This weapon is probably a few hundred years old, any indentifiable[sic] markings have long since rusted away.": "这件武器大概有几百年历史了，任何可供辨认的标记早已锈蚀殆尽。",
+ "<1>Unknown</1> weapons are weapons which have no identifiable manufacturers.": "<1>未知</1>武器是没有可辨认制造商的武器。",
+ "Unknown weapons have no identifiable manufacturer due to being oxidized by nature and are particularly low-grade. Their quality is generally weak and very unsuitable for combat. But on the upside, they’re extremely cheap to buy. They deal less damage than any other manufacturer. Various bandit groups such as <1>Starving Bandits</1> and <2>Dust Bandits</2> often wield weapons made by this manufacturer.": "未知武器由于自然氧化而没有可辨认的制造商，等级特别低。它们的品质普遍很差，非常不适合战斗。但好处是买起来极其便宜。它们造成的伤害低于任何其他制造商的武器。<1>饥饿土匪帮</1>和<2>砂之土匪帮</2>等各种土匪团伙经常使用该制造商的武器。",
+ "Consider using weapons of this grade for training attack, dexterity and defense as at Rusted junk quality you’ll get more experience, on top of doing less damage when compared to the other manufacturers.": "可以考虑用这一等级的武器来训练攻击、灵巧性和防御，因为在生锈的垃圾品质下，你能获得更多经验，而且与其他制造商相比造成的伤害更低。",
+ "Rusted Junk (Also has modifier of -1 attack as well as -1 defense)": "生锈的垃圾（还带有攻击 -1 和防御 -1 的修正）",
+ "There was once a third grade of Unknown weapon below Rusted Junk called Totally Rusted Junk.": "未知武器曾经有过第三个等级，低于生锈的垃圾，名为“完全生锈的垃圾”。"
+}

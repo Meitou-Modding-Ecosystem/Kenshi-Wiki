@@ -1,0 +1,9 @@
+{
+ "Forbidden items (unspawnable items, things you won’t find):": "禁止的物品（无法刷新的物品，你不会找到的东西）：",
+ "Illegal buildings (builds that are considered illegal and will trigger the dialogue event):": "非法建筑（被视为非法并会触发对话事件的建筑）：",
+ "Illegal goods (contraband):": "非法商品（违禁品）：",
+ "Trade prices (multiplier for trade prices):": "贸易价格（贸易价格倍率）：",
+ "<1>Slavers Trade Culture</1> is a <2>trade culture</2> which removes cultural items from <3>Holy Nation</3> and some food items. Forbidden items are identical to the <4>Empire Trade Culture</4>, <5>Empire Lawless Trade Culture</5> and <6>Southeast Trade Culture.</6>": "<1>奴隶主贸易文化</1>是一种<2>贸易文化</2>，会移除来自<3>圣国</3>的文化物品和一些食物。禁止的物品与<4>帝国贸易文化</4>、<5>帝国无法地带贸易文化</5>和<6>东南部贸易文化</6>相同。",
+ "List of factions concerned by this trade culture:": "与该贸易文化有关的派系列表：",
+ "Iron plate": "铁板"
+}

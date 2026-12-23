@@ -1,0 +1,10 @@
+{
+ "x1 Farm Shop {3}": "x1 Farm Shop {3}",
+ "x1 Empire Barracks {3}": "x1 Empire Barracks {3}",
+ "x1 Empire Big Bar {2 if Tengu alive, 1 if Longen alive}": "x1 Empire Big Bar {2 if Tengu alive, 1 if Longen alive}",
+ "<1>Kidnapping or killing</1> <2>Longen</2> or <3>Emperor Tengu</3> results in <4>Heng</4> being <5>half-destroyed</5> and in a civil war.": "<1>绑架或杀死</1><2>龙恩</2>或<3>天狗皇帝</3>会导致<4>恒城</4>变为<5>半毁</5>状态并陷入内战。",
+ "3 squads of <1>Rebel Swordsmen</1> each composed of (6 ~ 10 <2>Outlaw Farmers</2>, 2 ~ 4 <3>Rebel Swordsmen</3> and 0 ~ 1 <4>Bonedog</4>) will spawn in the town and engage in combat with townsfolk.": "3 支<1>反抗团剑士</1>小队会在镇内刷新并与镇民交战，每支由 6 ~ 10 名<2>农民逃犯</2>、2 ~ 4 名<3>反抗团剑士</3>和 0 ~ 1 只<4>骨犬</4>组成。",
+ "x2 Power Generators": "x2 发电机",
+ "x1 Barrack": "x1 兵营",
+ "x1 Resident": "x1 居民"
+}

@@ -1,0 +1,15 @@
+{
+ "Waystations": "中继站",
+ "Inside towns": "城镇内",
+ "Bar Squads": "酒吧小队",
+ "<1>Waystations</1> are <2>Minor Outposts</2> controlled by the <3>Tech Hunters</3>. There are four in total and two <4>Waystation Ruins</4>. All Waystation (of the top 4) locations have a chance of being the initial town of the Freedom Seekers <5>Game Start</5>. An additional Waystation building can be found in Black Scratch. 4 Can be found in the city of <6>World’s End</6>": "<1>中继站</1>是由<3>科技猎人</3>控制的<2>小型前哨站</2>。总共有四座，另有两座<4>中继站废墟</4>。所有中继站（前 4 座）都有几率成为“自由追寻者”<5>开局</5>的初始城镇。黑色抓痕另有一座中继站建筑。<6>世界尽头</6>城内可以找到 4 座",
+ "In <1>Border Zone</1>": "位于<1>边境之地</1>",
+ "In <1>Grey Desert</1>": "位于<1>灰色沙漠</1>",
+ "In <1>Stenn Desert</1>": "位于<1>斯坦沙漠</1>",
+ "In <1>The Hook</1>": "位于<1>钩子海滨</1>",
+ "In <1>Venge</1>": "位于<1>复仇之谷</1>",
+ "In <1>Stobe’s Garden</1>": "位于<1>斯托伯的花园</1>",
+ "<1>Black Scratch</1> Waystation": "<1>黑色抓痕</1>的中继站",
+ "<1>World’s End</1> has 4 Waystation buildings": "<1>世界尽头</1>有 4 座中继站建筑",
+ "These locations can spawn any of the following characters:": "这些地点可以刷新以下任意角色："
+}

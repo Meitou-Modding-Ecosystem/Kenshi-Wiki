@@ -1,0 +1,17 @@
+{
+ "Bark (override prosperous), Bark (override prosperous) 2": "Bark (override prosperous), Bark (override prosperous) 2",
+ "<1>Storm House</1> x2 (For Sale: c.12,800)": "<1>风暴屋</1> x2（待售：12,800 开币）",
+ "<1>Swamp Shack</1> x3 (For Sale: c.4,000)": "<1>沼泽棚屋</1> x3（待售：4,000 开币）",
+ "<1>Bark</1> is taken over by <2>Empire Peasants</2> if either:": "满足以下任一条件时，<1>巴克镇</1>会被<2>帝国平民</2>接管：",
+ "<1>Tengu</1> and <2>Sanda</2> are both killed.": "<1>天狗</1>和<2>三田</2>都被杀死。",
+ "Sanda, <1>Wada</1> and <2>Kana</2> are killed (and Bark <3>isn’t</3> <4>half-destroyed</4>": "三田、<1>瓦达</1>和<2>佳奈</2>被杀死（且巴克镇<3>不是</3><4>半毁</4>",
+ "<1>Rebel Swordsmen</1> squads, and those inside the barracks and <2>Empire Peasants</2> are malnourished in this area.": "在该地区，<1>反抗团剑士</1>小队、兵营内的人员以及<2>帝国平民</2>处于饥荒状态。",
+ "In <1>FCS</1> there is two kinds of prosperous Bark, however it’s the same Bark only the conditions to reach the world states are different. However, there is still a slight difference since more <2>Generic Recruits</2> could be found if the override occurs with the Tengu’s death.": "在 <1>FCS</1> 中有两种繁荣的巴克镇，不过它们是同一个巴克镇，只是达成世界状态的条件不同。尽管如此，两者仍略有差异：如果变化是因天狗死亡而发生，可以找到更多<2>普通可招募角色</2>。",
+ "<1>Izumi</1> and <2>Jewel</2> still hang in bars and <3>Hobbs</3> may hang there too.": "<1>和泉</1>和<2>珠儿</2>仍会待在酒吧里，<3>霍布斯</3>也可能在那里。",
+ "Empire Peasants run some shops along <1>Free Traders</1> and <2>Tech Hunters</2> and <3>Rebel Swordsmen</3> protect the town. <4>Anti-Slavers</4> are settled in the noble house if <5>Tinfist</5> is alive and free.": "帝国平民与<1>自由商人</1>和<2>科技猎人</2>一起经营一些商店，<3>反抗团剑士</3>保护着该镇。如果<5>锡拳</5>活着且自由，<4>反奴隶主联盟</4>会入驻贵族住宅。",
+ "<1>Empire Trade Culture</1> still applies here since Empire Peasants and United Cities share the same trade culture.": "<1>帝国贸易文化</1>在此仍然适用，因为帝国平民和联合城共享同一贸易文化。",
+ "Generators x2": "发电机 x2",
+ "<1>Fish Shop</1> x2 (named Bark Fish Shop in FCS but it’s same)": "<1>鱼商店</1> x2（在 FCS 中名为 Bark Fish Shop，但是同一种商店）",
+ "Outlaw Barracks": "逃犯兵营",
+ "<1>Small Shack</1> x3 (For Sale: c.4,000)": "<1>小棚屋</1> x3（待售：4,000 开币）"
+}

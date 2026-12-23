@@ -1,0 +1,9 @@
+{
+ "Border between <1>Skinner's Roam</1>, <2>Iron Valleys</2> and <3>Arm of Okran</3>": "<1>剥皮人的漫游</1>、<2>铁之谷</2>与<3>奥克兰之臂</3>的交界处",
+ "Well done to you, (player name)! We now have a bunch of rabid bone warriors to keep out of our desert after your little cleanup in the grass plains... Genius...": "干得好，（玩家名字）！你在草原上的那次小小清扫之后，我们现在得把一群发狂的骨头战士挡在沙漠外面了……真是天才……",
+ "<1>Emperor Tengu</1> after <2>Holy Lord Phoenix</2>, <3>High Inquisitor Seta</3>, <4>High Inquisitor Valtena</4> all dead": "<1>天狗皇帝</1>，在<2>圣主菲尼克斯</2>、<3>高级审判官塞塔</3>、<4>高级审判官瓦尔特纳</4>全部死亡后",
+ "If <1>High Inquisitor Valtena</1> is <2>killed or imprisoned</2> while <3>Esata the Stone Golem</3> is alive, <4>Okran’s Shield</4> will <5>fall under the control</5> of <6>Shek Kingdom</6> – but only if the player is allied with that faction.": "如果<1>高级审判官瓦尔特纳</1><2>被杀死或囚禁</2>，而<3>艾萨塔，石魔</3>活着，<4>奥克兰之盾</4>会<5>落入</5><6>沙克王国</6>的控制，但前提是玩家与该派系结盟。",
+ "The override can flip to become the <1>destroyed variant</1>": "该变化可以转变为<1>损毁变体</1>",
+ "Despite lacking traversing routes to take over Okran’s Shield, this override can still happen even if both <1>Seta</1> and <2>Phoenix</2> are alive, which prevents much of Shek Kingdom to attack through southern HN territory.": "尽管缺少接管奥克兰之盾的通行路线，但即使<1>塞塔</1>和<2>菲尼克斯</2>都活着，阻止沙克王国大部分军队穿过圣国南部领土进攻，该变化仍可能发生。",
+ "Once this override is achieved, Esata’s status no longer matters. Conversely, if Tengu is killed it will switch to the destroyed variant instead.": "达成该变化后，艾萨塔的状态不再重要。相反，如果天狗被杀死，它会切换为损毁变体。"
+}

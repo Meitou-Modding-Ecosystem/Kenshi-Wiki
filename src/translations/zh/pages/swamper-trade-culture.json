@@ -1,0 +1,6 @@
+{
+ "Illegal buildings (builds that are considered illegal and will trigger the dialogue event) :": "非法建筑（被视为非法并会触发对话事件的建筑）：",
+ "Illegal goods (contraband) :": "非法商品（违禁品）：",
+ "List of factions concerned by this trade culture :": "与该贸易文化有关的派系列表：",
+ "<1>Swamper Trade Culture</1> is a <2>trade culture</2> which removes cultural items from <3>Holy Nation</3> and several food items.": "<1>沼泽居民贸易文化</1>是一种<2>贸易文化</2>，会移除来自<3>圣国</3>的文化物品和若干食物。"
+}
