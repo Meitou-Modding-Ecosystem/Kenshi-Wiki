@@ -1,0 +1,15 @@
+{
+ "/YOURNAME/ - Display’s current target’s name": "/YOURNAME/ - 現在の対象の名前を表示する",
+ "/TARGETFACTION/ - Displays current target’s faction": "/TARGETFACTION/ - 現在の対象の勢力を表示する",
+ "/COST/ - Displays value used in conditions for that dialogue line": "/COST/ - その会話の行の条件で使われている値を表示する",
+ "See also: <1>Simple Dialogue Modding Guide</1>": "関連項目：<1>簡単な会話 MOD 制作ガイド</1>",
+ "Use word swaps to give flare to your speaker.": "単語置換を使って、話し手に個性を持たせよう。",
+ "They can react to many conditions or the speaker may have specific personality. So instead everyone greeting ‘Hi’ make the grumpy ones say ‘What?’ and the kind ones say ’ Hi Hello, nice to meet you’. And maybe honorable ones say: ‘How can I serve?’ You can also make a list of greetings to be shuffled every time.": "置換はさまざまな条件に反応でき、話し手の性格を反映させることもできる。全員が「やあ」と挨拶する代わりに、不機嫌な者には「何だ？」、親切な者には「やあ、こんにちは、会えてうれしいよ」と言わせよう。高潔な者なら「何かお役に立てますか？」と言うかもしれない。挨拶の一覧を作って、毎回無作為に選ばせることもできる。",
+ "It will also be convenient to you, as you do not have to make every (if speaker is kind, then say this) line for every personality in the main script, you can have just this one option with word swap taking care of the personalities. Keeps the tree cleaner and easier to bug hunt too.": "自分にとっても便利である。主なスクリプトの中で、性格ごとにすべての行（話し手が親切なら、これを言う）を作る必要がなく、選択肢は 1 つだけにして、性格のことは単語置換に任せられるからである。ツリーがすっきりし、バグも探しやすくなる。",
+ "How to: Make a new word swap file, give it a name in caps fe. DRIFTERRECRUITGREETINGS. And whenever you want an option raffled in dialogue, you refer to it like this ‘’/DRIFTERRECRUITGREETINGS/, state your business’. Caps, because it makes it easier for you to later see it is a word swap.": "やり方：新しい単語置換ファイルを作り、DRIFTERRECRUITGREETINGS のような大文字の名前を付ける。会話の中で選択肢を無作為に選ばせたいときは、「/DRIFTERRECRUITGREETINGS/、用件を言え」のように参照する。大文字にするのは、あとで見たときに単語置換だと分かりやすいからである。",
+ "These can also be very useful to have different lines play dependent on world states or etc. That way you do not need to branch your dialogue, but can just insert a line based on world state.": "ワールドステートなどに応じて違う行を再生するのにも、とても便利である。会話を枝分かれさせる必要がなく、ワールドステートに基づく行を差し込むだけで済む。",
+ "There are also couple of word swaps not listed anywhere, they are:": "どこにも載っていない単語置換もいくつかある。次のとおりである：",
+ "/MYNAME/ - Displays current speaker’s name (the player char or the host, not interjector)": "/MYNAME/ - 現在の話し手の名前を表示する（プレイヤーキャラクターまたはホスト。口挟み役は除く）",
+ "/PLAYERFACTION/ - (Fallback for /TARGETFACTION/) Display’s player’s faction name, use on passive monologues where the player has not clicked.": "/PLAYERFACTION/ - （/TARGETFACTION/ の代替）プレイヤーの勢力の名前を表示する。プレイヤーがクリックしていない受動的な独り言で使う。",
+ "/CARRIEDPERSON/ - Displays the target’s carried person’s name. Must be a NPC character.": "/CARRIEDPERSON/ - 対象が担いでいる人物の名前を表示する。NPC キャラクターでなければならない。"
+}

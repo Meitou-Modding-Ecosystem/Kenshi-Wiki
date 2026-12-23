@@ -1,0 +1,21 @@
+{
+ "Official Websites": "公式サイト",
+ "Kenshi Mod Nexus": "Kenshi Mod Nexus",
+ "Articles": "記事",
+ "Modding Tutorials": "MOD 制作チュートリアル",
+ "FCS Guides": "FCS ガイド",
+ "Game Modifications": "ゲームの改造",
+ "Adding Mods to Kenshi": "Kenshi に MOD を追加する",
+ "Subscribing to Mods on Steam": "Steam で MOD を登録する",
+ "Other ways": "その他の方法",
+ "Creating Mods": "MOD を作る",
+ "Lo-Fi Games Forum": "Lo-Fi Games フォーラム",
+ "There are several types of modifications (or mods as they are popularly known), mods have a variety of effects, from adding one weapon to total overhauls of the game mechanics. You can also create your own modifications to your Kenshi game via the ‘Forgotten Construction Set’ located in your Kenshi directory.": "改造（一般に MOD と呼ばれる）にはいくつもの種類があり、武器を 1 つ追加するものから、ゲームの仕組みを全面的に作り変えるものまで、効果はさまざまである。Kenshi のフォルダーにある「Forgotten Construction Set」を使って、自分で Kenshi を改造することもできる。",
+ "Game Changing modifications can add many new things to the game from unique play styles, new areas, and even Immunity to death. Modifications can also be found listed <1>here</1> on the forums.": "ゲームを変える改造は、独特の遊び方、新しい地域、さらには死なない能力まで、多くの新しいものをゲームに加えられる。改造の一覧は、フォーラムの<1>こちら</1>にもある。",
+ "Mods can be located through Lo-Fi Games Forum, the Steam Workshop, Nexus Mods, or simply shared between friends. Players can add more mods to their game or remove the mods previously installed easily. After changing which mods are selected, always remember to import your game to avoid issues.": "MOD は、Lo-Fi Games フォーラム、Steam ワークショップ、Nexus Mods で見つけられるほか、友人どうしで共有することもできる。プレイヤーは、ゲームに MOD を追加したり、以前に入れた MOD を取り除いたりすることが簡単にできる。選択する MOD を変えたあとは、問題を避けるため、必ずゲームをインポートすること。",
+ "This method is only available for players who have purchased their game through Steam.": "この方法は、Steam でゲームを購入したプレイヤーだけが使える。",
+ "Players can create mods through the <1>Forgotten Construction Set</1> and the In-Game editor. Please read our related guides. For more specific questions, feel free to post in the <2>Wiki Forum</2>, the official Lo-Fi Games Forum, or the Kenshi Community Discord.": "プレイヤーは、<1>Forgotten Construction Set</1> とゲーム内エディターを使って MOD を作れる。関連するガイドを読んでほしい。より具体的な質問は、<2>wiki のフォーラム</2>、公式の Lo-Fi Games フォーラム、Kenshi Community Discord に気軽に投稿してほしい。",
+ "<1>Note: Discussing Mods on the Wiki</1><2/>All wiki articles are intended to cover current, un-modded versions of Kenshi. Players can discuss mods through the comments or the forum, but should avoid writing about modded content in standard articles.": "<1>注記：wiki で MOD について話すとき</1><2/>すべての wiki の記事は、MOD を入れていない現在の版の Kenshi を扱うものである。プレイヤーは、コメントやフォーラムで MOD について話し合えるが、通常の記事に MOD の内容を書くことは避けるべきである。",
+ "Subsections of Adding Mods to Kenshi": "「Kenshi に MOD を追加する」の小見出し",
+ "Creating Mods table": "「MOD を作る」の表"
+}

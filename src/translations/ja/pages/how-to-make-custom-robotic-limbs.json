@@ -1,0 +1,15 @@
+{
+ "Setting up the file in FCS": "FCS でファイルを設定する",
+ "If you know your way around Blender, you can make new robotic limbs for the characters. I’d start importing a vanilla limb on a human skeleton (use selected skeleton) and see how they are set up. If you do not see weights, you are probably using the wrong Blender and plugin version. At the time of writing this (11/2024) The correct version is Blender 4.0.": "Blender の扱いに慣れていれば、キャラクター用の新しい義肢を作れる。まず、人間のスケルトンにバニラの義肢をインポートし（use selected skeleton）、どのように設定されているかを見るとよい。ウェイトが見えなければ、おそらく Blender とプラグインのバージョンが違う。執筆時点（2024 年 11 月）の正しいバージョンは Blender 4.0 である。",
+ "Being robotic, they do not need to bend like organic limbs do, so often different parts should have 100% or 50% weights to a bone. A joint should have 50% weights to both bones.": "機械なので、生身の手足のように曲がる必要はない。そのため、多くの場合、各部分はボーンに対して 100% か 50% のウェイトを持つべきである。関節は、両方のボーンに 50% ずつのウェイトを持つべきである。",
+ "Export the limb as you would export any piece of armor.": "義肢は、防具の部位を書き出すのと同じように書き出す。",
+ "It is recommended to remove all other vertex groups from the mesh than what is absolutely needed.": "絶対に必要なもの以外の頂点グループは、すべてメッシュから取り除くことを勧める。",
+ "You can take a copy of your limb, mirror it, flip its normals and move it to the other side and you have both sides done with one meshwork.": "義肢をコピーし、左右反転して法線を反転し、反対側に移動すれば、1 つのメッシュの作業で両側が完成する。",
+ "When editing robotic limbs already in the game, import the male skeleton model into blender first, and then with the skeleton selected import the limb. Make sure “use selected skeleton” is checked on the right side of the menu. This will use the rigging already built into the limb": "すでにゲームにある義肢を編集する場合は、先に男性のスケルトンのモデルを Blender にインポートし、スケルトンを選択した状態で義肢をインポートする。メニューの右側で「use selected skeleton」にチェックが入っていることを確かめること。こうすると、義肢にすでに組み込まれているリグが使われる",
+ "In FCS, duplicate a limb file. Rename it and set the stats of the limb and link your mesh to it.": "FCS で義肢のファイルを複製する。名前を変え、義肢のステータスを設定し、メッシュをリンクする。",
+ "You can then put the limbs to any vendor lists or research you want. You can also just put it on a character and call it a day.": "その後、義肢を好きな店の一覧や研究に加えられる。キャラクターに付けるだけで済ませてもよい。",
+ "Open the character": "キャラクターを開く",
+ "Click the top pull down menu, select robotic limbs": "上のドロップダウンメニューをクリックし、robotic limbs を選ぶ",
+ "Pick the limb(s) you want the character to spawn with": "キャラクターが出現時に付けている義肢を選ぶ",
+ "The character can be an NPC or a player character, if a new game is started. Adding robot limbs to already existing characters require save editing.": "キャラクターは NPC でも、新しいゲームを始める場合はプレイヤーキャラクターでもよい。すでに存在するキャラクターに義肢を付けるには、セーブデータの編集が必要である。"
+}

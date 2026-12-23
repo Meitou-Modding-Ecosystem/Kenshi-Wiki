@@ -1,0 +1,23 @@
+{
+ "row2 title": "row2 title",
+ "Code 2 title": "Code 2 title",
+ "row3 title": "row3 title",
+ "Code 3 title": "Code 3 title",
+ "⧼visualeditor-table-caption⧽": "⧼visualeditor-table-caption⧽",
+ "Header cell": "Header cell",
+ "Content cell": "Content cell",
+ "⧼visualeditor-table-caption⧽ table": "⧼visualeditor-table-caption⧽ table",
+ "Scripts that are working as is": "そのまま機能するスクリプト",
+ "Scripts that have failed": "失敗したスクリプト",
+ "You can edit vanilla .pu scripts to see the code, they are located in the kenshi/data/particles/scripts folder. Please do not save over vanilla scripts.": "バニラの .pu スクリプトを編集してコードを見ることができる。kenshi/data/particles/scripts フォルダーにある。バニラのスクリプトに上書き保存しないこと。",
+ "Click expand to see code": "展開をクリックするとコードが見える",
+ "Working Examples": "機能する例",
+ "Ridiculously Large Corpse FireFlies": "ばかばかしいほど巨大な死体のホタル",
+ "Random Experiments": "さまざまな実験",
+ "Multiple Flames Per Object": "1 つのオブジェクトに複数の炎",
+ "Multiple Flames from single source failed, cause apparently Kenshi does not allow resizing particles when they are far from the source. I tried this even with a circle emitter. In this image I have two effects set to the torch; the vanilla original (center) and my multi-particle flame script. Better result comes just adding multiple building parts to the torch, each having one effect. This way we can reduce physics clutter, but keep the multiple flames.": "1 つの発生源から複数の炎を出すのは失敗した。どうやら Kenshi では、発生源から遠いパーティクルの大きさを変えられないようである。円形のエミッターでも試してみた。この画像では、たいまつに 2 つの効果を設定している。バニラの元のもの（中央）と、私の複数パーティクルの炎のスクリプトである。たいまつに複数の建物部品を追加し、それぞれに効果を 1 つずつ付けるだけのほうが、よい結果になる。こうすると、物理計算の無駄を減らしつつ、複数の炎を保てる。",
+ "Working Examples table": "「機能する例」の表",
+ "Particle Script Examples and Experiments code example 1": "「パーティクルスクリプトの例と実験」のコード例 1",
+ "Random Experiments table": "「さまざまな実験」の表",
+ "Particle Script Examples and Experiments code example 2": "「パーティクルスクリプトの例と実験」のコード例 2"
+}
