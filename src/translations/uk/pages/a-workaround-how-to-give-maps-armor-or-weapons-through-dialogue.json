@@ -1,5 +1,5 @@
 {
- "How to give maps, weapons or armor via dialogue": "Як дати мапи, зброю чи броню через діалог",
+ "How to give maps, weapons or armor via dialogue": "Як дати карти, зброю чи броню через діалог",
  "What Object Types are compatible?": "Які типи об'єктів сумісні?",
  "List of FCS.def file lines where you can use this workaround": "Перелік рядків файлу FCS.def, де можна використати цей обхідний шлях",
  "This information is from Boron & Lucius.": "Ці відомості від Boron і Lucius.",
@@ -58,5 +58,5 @@
  "Do note there already is a separate type for prosthetics, armor and weapon crafts.": "Зауважте, що вже є окремі типи для виготовлення протезів, броні й зброї.",
  "Building func: special tool": "Функція будівлі: спеціальний інструмент",
  "See <1>Special Tools</1>. Must be a non-rigged mesh object. Cannot use meshless items. I would venture this is one of the lines you actually cannot use any other object type.": "Див. <1>Спеціальні інструменти</1>. Має бути об'єкт мешу без ригу. Предмети без мешу не підходять. Наважуся сказати, що це один із рядків, де справді не можна використати жоден інший тип об'єкта.",
- "Subsections of How to give maps, weapons or armor via dialogue": "Підрозділи «Як дати мапи, зброю чи броню через діалог»"
+ "Subsections of How to give maps, weapons or armor via dialogue": "Підрозділи «Як дати карти, зброю чи броню через діалог»"
 }

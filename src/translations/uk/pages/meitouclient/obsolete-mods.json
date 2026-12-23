@@ -58,7 +58,7 @@
  "Move and rotate queued ghosts and placed furniture directly in Build Mode.": "Переміщуйте й обертайте заплановані привиди будівель і розміщені меблі прямо в режимі будівництва.",
  "Simple custom-start mods": "Прості моди на власний початок",
  "Built-in <1>Custom Start</1> generator": "Вбудований генератор <1>власного початку</1>",
- "Configure squad members, races, animals, missing/prosthetic limbs, skills, gear, supplies, faction relations, and a world-map start position with a live 3D preview.": "Налаштуйте членів загону, раси, тварин, відсутні кінцівки чи протези, навички, спорядження, припаси, стосунки з фракціями й стартову позицію на мапі світу з живим 3D-переглядом.",
+ "Configure squad members, races, animals, missing/prosthetic limbs, skills, gear, supplies, faction relations, and a world-map start position with a live 3D preview.": "Налаштуйте членів загону, раси, тварин, відсутні кінцівки чи протези, навички, спорядження, припаси, стосунки з фракціями й стартову позицію на карті світу з живим 3D-переглядом.",
  "<1>UI readability and dark-theme reskins</1> (e.g. Dark UI)": "<1>Читабельність інтерфейсу й темні перефарбування</1> (наприклад, Dark UI)",
  "Native <1>Meitou UI</1> and <2>HUD Edit Mode</2>": "Вбудовані <1>Meitou UI</1> і <2>HUD Edit Mode</2>",
  "Optional GPU-rendered dark rust/parchment UI with draggable docks and layout codes. Existing UI reskins like Dark UI remain usable in <1>Faithful</1> mode.": "Необов'язковий темний інтерфейс у кольорах іржі й пергаменту, що малюється на GPU, з панелями, які можна перетягувати, і кодами макета. Наявні перефарбування інтерфейсу, як-от Dark UI, лишаються придатними в режимі <1>Faithful</1>.",

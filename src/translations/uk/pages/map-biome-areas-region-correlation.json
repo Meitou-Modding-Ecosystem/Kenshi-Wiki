@@ -1,12 +1,12 @@
 {
- "Biome Map": "Мапа біомів",
+ "Biome Map": "Карта біомів",
  "Biome Color Table": "Таблиця кольорів біомів",
- "Resource/Spawn Area Map Colors": "Кольори мапи зон ресурсів і появи",
+ "Resource/Spawn Area Map Colors": "Кольори карти зон ресурсів і появи",
  "Resource/Spawn Area Color Table": "Таблиця кольорів зон ресурсів і появи",
- "The following table shows which map coordinates correlate to the biome color index and the rightmost column tells the game regions it overlaps. The map is biomemap.png. It is located in Kenshi\\data\\newland\\land. There is also another biomemap inside the overlays folder, might have to replace both. Kenshi\\data\\newland\\land\\overlaymaps. YOU CAN COLLAPSE OR EXPAND THIS TABLE": "Таблиця нижче показує, які координати мапи відповідають індексу кольору біому, а крайній правий стовпець — які ігрові регіони він перекриває. Мапа — biomemap.png. Вона лежить у Kenshi\\data\\newland\\land. Є ще одна biomemap у теці overlays, можливо, доведеться замінити обидві. Kenshi\\data\\newland\\land\\overlaymaps. ЦЮ ТАБЛИЦЮ МОЖНА ЗГОРНУТИ ЧИ РОЗГОРНУТИ",
+ "The following table shows which map coordinates correlate to the biome color index and the rightmost column tells the game regions it overlaps. The map is biomemap.png. It is located in Kenshi\\data\\newland\\land. There is also another biomemap inside the overlays folder, might have to replace both. Kenshi\\data\\newland\\land\\overlaymaps. YOU CAN COLLAPSE OR EXPAND THIS TABLE": "Таблиця нижче показує, які координати карти відповідають індексу кольору біому, а крайній правий стовпець — які ігрові регіони він перекриває. Карта — biomemap.png. Вона лежить у Kenshi\\data\\newland\\land. Є ще одна biomemap у теці overlays, можливо, доведеться замінити обидві. Kenshi\\data\\newland\\land\\overlaymaps. ЦЮ ТАБЛИЦЮ МОЖНА ЗГОРНУТИ ЧИ РОЗГОРНУТИ",
  "Biome name": "Назва біому",
  "Color Index RGB": "Індекс кольору RGB",
- "Map Square Span": "Охоплені квадрати мапи",
+ "Map Square Span": "Охоплені квадрати карти",
  "Region": "Регіон",
  "Akakus": "Akakus",
  "Akakus Desert Neighbour": "Akakus Desert Neighbour",
@@ -83,7 +83,7 @@
  "South Coast Canyons": "South Coast Canyons",
  "Southern Flint Hills": "Southern Flint Hills",
  "StoneTowers": "StoneTowers",
- "Inside the Swamp, swamp proper the pink area on biome map": "Усередині Болота, власне болото — рожева зона на мапі біомів",
+ "Inside the Swamp, swamp proper the pink area on biome map": "Усередині Болота, власне болото — рожева зона на карті біомів",
  "Swamp Head Outcrop": "Swamp Head Outcrop",
  "Inside The Swamp (the hill ridge northwest of swamp)": "Усередині Болота (пасмо пагорбів на північний захід від болота)",
  "Swampfeeder Canyon": "Swampfeeder Canyon",
@@ -107,6 +107,6 @@
  "5,3 ja 6,3": "5,3 і 6,3",
  "Resource distribution is determined by the areasmap.tga image that is located in the ..\\Kenshi\\data\\newland\\land folder. All BIOME_GROUP files color indexes refer this file. So if you want to change the resource areas you must change the colors in this. (You might need to use Re_Kenshi to load the file for the player).": "Розподіл ресурсів визначає зображення areasmap.tga у теці ..\\Kenshi\\data\\newland\\land. Усі індекси кольорів файлів BIOME_GROUP посилаються на цей файл. Тож щоб змінити зони ресурсів, треба змінити в ньому кольори. (Можливо, знадобиться Re_Kenshi, щоб завантажити файл для гравця).",
  "NONE": "NONE",
- "Subsections of Biome Map": "Підрозділи «Мапа біомів»",
- "Subsections of Resource/Spawn Area Map Colors": "Підрозділи «Кольори мапи зон ресурсів і появи»"
+ "Subsections of Biome Map": "Підрозділи «Карта біомів»",
+ "Subsections of Resource/Spawn Area Map Colors": "Підрозділи «Кольори карти зон ресурсів і появи»"
 }

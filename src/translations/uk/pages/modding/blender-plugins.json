@@ -26,7 +26,7 @@
  "Collision export does nothing in its default “Selected Children” mode. Use “Selection”.": "Експорт колізій нічого не робить у режимі за замовчуванням «Selected Children». Використовуйте «Selection».",
  "Models with several parts sharing one material fail to export unless you pick the 1.10 converter.": "Моделі з кількома частинами на одному матеріалі не експортуються, якщо не вибрати конвертер 1.10.",
  "Can’t import collision files, and its sphere, capsule and convex collision export is unreliable.": "Не імпортує файли колізій, а експорт сферичних, капсульних і опуклих колізій ненадійний.",
- "Crashes on meshes that have vertex colors but no UV map, and on meshes with a single polygon.": "Падає на мешах, що мають кольори вершин, але не мають UV-мапи, і на мешах з одним полігоном.",
+ "Crashes on meshes that have vertex colors but no UV map, and on meshes with a single polygon.": "Падає на мешах, що мають кольори вершин, але не мають UV-карти, і на мешах з одним полігоном.",
  "Vertex colors can shift very slightly.": "Кольори вершин можуть дуже трохи зміщуватися.",
  "Written and tested by <1>teppuM</1> in November 2026. The version and compatibility notes above describe the tests reported in the <2>original contribution</2> and <3>PR #43</3>. Original wiki text is licensed under <4>CC BY-SA 4.0</4>": "Написав і перевірив <1>teppuM</1> у листопаді 2026. Версія й нотатки про сумісність вище описують тести, про які повідомлено в <2>оригінальному внеску</2> і <3>PR #43</3>. Оригінальний текст вікі ліцензовано за <4>CC BY-SA 4.0</4>"
 }
