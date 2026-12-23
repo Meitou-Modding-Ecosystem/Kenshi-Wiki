@@ -1,6 +1,7 @@
 name: Update ported mods
-# Copies the community port sheet into the wiki once a day. GitHub runs the
-# schedule from main; both branches are updated so they never disagree.
+# Copies the community port sheet into the wiki once a day, as a pull request
+# into beta that merges itself when Development readiness passes. The live site
+# gets the list with the next promotion to main. GitHub runs the schedule from main.
 on:
   schedule:
     - cron: '17 9 * * *'
@@ -9,38 +10,67 @@ on:
     branches: [beta]
     paths: [scripts/meitou/ports.mjs, .github/workflows/meitou-ports.yml]
 permissions:
-  contents: write
-  actions: write
+  contents: read
 concurrency:
   group: meitou-ports
   cancel-in-progress: false
 jobs:
   update:
-    name: Update ${{ matrix.branch }}
+    name: Propose the update
     runs-on: ubuntu-24.04
     timeout-minutes: 10
-    strategy:
-      fail-fast: false
-      matrix:
-        branch: ${{ fromJSON(github.event_name == 'push' && '["beta"]' || '["main","beta"]') }}
+    env:
+      BRANCH: update/ported-mods
+      LIST: src/data/meitou-ports.json
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
-          ref: ${{ matrix.branch }}
+          ref: beta
+          persist-credentials: false
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
         with:
           node-version-file: .node-version
       - name: Read the sheet
-        run: node scripts/meitou/ports.mjs
-      - name: Save changes and publish them
-        env:
-          GH_TOKEN: ${{ github.token }}
-          BRANCH: ${{ matrix.branch }}
+        id: sheet
         run: |
-          if git diff --quiet -- src/data/meitou-ports.json; then echo "No change."; exit 0; fi
+          node scripts/meitou/ports.mjs
+          if git diff --quiet -- "$LIST"; then echo "No change."; else echo "changed=true" >> "$GITHUB_OUTPUT"; fi
+      - name: Check for the bot's key
+        if: steps.sheet.outputs.changed == 'true'
+        env:
+          HAS_BOT: ${{ secrets.MEITOU_BOT_APP_ID != '' && secrets.MEITOU_BOT_KEY != '' }}
+        run: |
+          if [ "$HAS_BOT" != true ]; then
+            echo "::error title=The list was not updated::This repository can't read the organization secrets MEITOU_BOT_APP_ID and MEITOU_BOT_KEY."
+            exit 1
+          fi
+      # A pull request opened with the workflow's own token starts no checks, so it could never merge.
+      - name: Sign in as the organization's bot
+        id: bot
+        if: steps.sheet.outputs.changed == 'true'
+        uses: actions/create-github-app-token@fee1f7d63c2ff003460e3d139729b119787bc349
+        with:
+          app-id: ${{ secrets.MEITOU_BOT_APP_ID }}
+          private-key: ${{ secrets.MEITOU_BOT_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
+      - name: Open the pull request
+        if: steps.sheet.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ steps.bot.outputs.token }}
+        run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Update the list of ported mods' -- src/data/meitou-ports.json
-          git push origin "HEAD:$BRANCH"
-          # A push made with this token does not start other workflows.
-          gh workflow run release.yml --ref "$BRANCH"
+          git commit -m 'Update the list of ported mods' -- "$LIST"
+          gh auth setup-git
+          number=$(gh pr list --head "$BRANCH" --base beta --state open --json number --jq '.[0].number // empty')
+          if [ -n "$number" ] && git fetch origin "$BRANCH" && git diff --quiet FETCH_HEAD HEAD -- "$LIST"; then
+            echo "Pull request $number already holds this list."
+          else
+            git push --force origin "HEAD:refs/heads/$BRANCH"
+          fi
+          if [ -z "$number" ]; then
+            gh pr create --head "$BRANCH" --base beta --title 'Update the list of ported mods' \
+              --body 'The daily copy of the community port sheet. It merges when the checks pass.'
+          fi
+          gh pr merge "$BRANCH" --auto --merge --delete-branch
