@@ -1,0 +1,20 @@
+{
+ "Creating a Modification": "创建模组",
+ "Making a new .mod file": "新建 .mod 文件",
+ "Editing your new mod": "编辑你的新模组",
+ "Translations": "翻译",
+ "External links": "外部链接",
+ "The Forgotten Construction Set, better known as “the FCS,” is a tool used to create modifications to Kenshi. The construction set is located in the Kenshi folder under the name “forgotten construction set”.": "Forgotten Construction Set，更常被称为“FCS”，是用来为 Kenshi 制作模组的工具。它位于 Kenshi 文件夹中，名为“forgotten construction set”。",
+ "On Feb 6th, 2024, we got an update to the FCS, the new version has some new features. As of this change one is no longer able to launch the game from Steam Library if FCS is open. However, one is able to have both open at the same time, if both are launched directly from the installation folder (fe. using windows shortcuts). At this time, we do not know if in-world built or edited buildings save correctly if the mod one saves changes to in game, is open in FCS at the same time. Read about the new features here: <1>FCS new abilities on version 1.0.65 onwards</1>": "2024 年 2 月 6 日，FCS 得到更新，新版本有一些新功能。自此更改后，如果 FCS 处于打开状态，就无法再从 Steam 库启动游戏。不过，如果两者都直接从安装文件夹启动（例如使用 Windows 快捷方式），则可以同时打开。目前还不清楚，如果在游戏中保存更改的模组同时在 FCS 中打开，世界中建造或编辑的建筑能否正确保存。新功能请见：<1>FCS new abilities on version 1.0.65 onwards</1>",
+ "The devs have released official documentation on using the FCS, which you can read <1>here</1>": "开发者发布了使用 FCS 的官方文档，可以在<1>这里</1>阅读",
+ "Main article: <1>Introduction to Modding</1>": "主条目：<1>模组制作入门</1>",
+ "In order to create a Kenshi mod, you must first create an empty template. You can do this by pressing “New” (the button that looks like a blank paper), this is where you select the name for your mod. Try to make it something unique and descriptive, like “LightSabers” instead of “MyMod” if you are planning on sharing the mod with others, this will make it easier for people to keep all the mods apart from each other.": "要创建 Kenshi 模组，必须先创建一个空模板。点击“New”（看起来像白纸的按钮）即可，在此为模组选择名称。如果打算与他人分享模组，尽量取一个独特而有描述性的名字，例如用“LightSabers”而不是“MyMod”，这样人们更容易区分各个模组。",
+ "To start editing data files for your mod, press the “Load” button, now make sure both “gamedata.base” and your mod file are selected. Don’t worry about accidentally changing files from gamedata.base, all changes you make are stored in the .mod file and the .base file is not overwritten at any point during modding.": "要开始编辑模组的数据文件，点击“Load”按钮，并确保“gamedata.base”和你的模组文件都已选中。不必担心意外更改 gamedata.base 中的文件，你做的所有更改都存储在 .mod 文件中，制作模组的任何时候都不会覆盖 .base 文件。",
+ "Articles": "文章",
+ "Modding Tutorials": "模组制作教程",
+ "FCS Guides": "FCS 指南",
+ "Lo-fi Games is currently working with modders in order to deploy translations for several major languages into the game. They have published a tutorial for the creation of translations in their website. As of February 2017, the Spanish and Russian translations have already received official, however incomplete, translations.": "Lo-fi Games 目前正与模组作者合作，为游戏加入几种主要语言的翻译。他们在网站上发布了制作翻译的教程。截至 2017 年 2 月，西班牙语和俄语已有官方但不完整的翻译。",
+ "<1>Guide to Translations</1> –by Zodd": "<1>Guide to Translations</1> – 作者 Zodd",
+ "<1>Complete Construction Set Tutorial and Important Links</1> – By ArcaneSaint": "<1>Complete Construction Set Tutorial and Important Links</1> – 作者 ArcaneSaint",
+ "Subsections of Creating a Modification": "“创建模组”的子章节"
+}

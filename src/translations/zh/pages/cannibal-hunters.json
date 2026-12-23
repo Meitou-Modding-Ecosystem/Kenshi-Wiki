@@ -1,0 +1,13 @@
+{
+ "(runs a shop)": "（经营一家商店）",
+ "The factions this faction has special relations towards, though they may not share the same opinion. For all others, it will use this faction’s default (0).": "该派系与之有特殊关系的派系，不过对方未必抱有同样的看法。对于其他所有派系，则使用该派系的默认值（0）。",
+ "The nightmares never go away. We keep killing but they never go away.": "噩梦永远不会消失。我们不停地杀，可它们永远不会消失。",
+ "<1>Cannibal Hunters</1> are a group of people who have dedicated themselves to culling the <2>Cannibal</2> threat, attempting to keep them contained in their own territory. It is presumed they do this for their own reasons, such as personal grudges and the like. Unlike many factions in the world, these people may heal any wounded strangers they see.": "<1>食人族猎人</1>是一群致力于清除<2>食人族</2>威胁的人，他们试图把食人族限制在其自身领土内。据推测，他们这么做是出于私人恩怨之类的个人原因。与世界上的许多派系不同，这些人可能会为他们见到的任何受伤的陌生人治疗。",
+ "Their patrols can often be found in or adjacent to Cannibal-infested zones, alongside their unique <1>Mountain Dog</1>": "他们的巡逻队常常出现在食人族肆虐的区域及其附近，身边还有独特的<1>山犬</1>",
+ "<1>Cannibal Hunter Robun</1> is the leader of the Cannibal Hunters.": "<1>食人族猎人罗本</1>是食人族猎人的首领。",
+ "<1>Mani</1> is a former Cannibal Hunter.": "<1>马尼</1>曾是食人族猎人。",
+ "The player can hire the Cannibal Hunters to help them at the cost of c.3000 per day.": "玩家可以以每天 3000 开币的价格雇佣食人族猎人提供帮助。",
+ "Cannibal Hunter Camps can potentially be found in <1>Hidden Forest</1>, <2>Northern Coast</2>, and <3>Sinkuun</3>": "食人族猎人营地可能出现在<1>隐匿森林</1>、<2>北部海岸</2>和<3>辛昆半岛</3>",
+ "Camp - Cannibal Hunters": "营地 - 食人族猎人",
+ "Cannibal Hunters might hang around in bars near <1>Fishing Village</1>, <2>Hidden Forest</2>, and <3>World's End</3>": "食人族猎人可能会在<1>打渔村庄</1>、<2>隐匿森林</2>和<3>世界尽头</3>附近的酒吧里闲逛"
+}

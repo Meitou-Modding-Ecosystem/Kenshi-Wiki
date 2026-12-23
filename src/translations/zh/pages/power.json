@@ -1,0 +1,4 @@
+{
+ "<1>Power</1> is the amount of electricity required to run and operate many buildings. It is necessary for most if not all automated production buildings as well as most research benches. Various <2>Technologies</2> can be researched to improve the production and <3>Storage</3> capacity of this resource.": "<1>电力</1>是运行许多建筑所需的电量。大多数（甚至全部）自动化生产建筑以及大多数研究工作台都需要它。可以研究各种<2>科技</2>来提高这种资源的产量和<3>储存</3>容量。",
+ "<1>Power:</1> generating / required. <2>Battery charge:</2> current charge / maximum charge.": "<1>电力：</1>发电量 / 需求量。<2>电池电量：</2>当前电量 / 最大电量。"
+}

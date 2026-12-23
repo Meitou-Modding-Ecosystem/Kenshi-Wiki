@@ -1,0 +1,19 @@
+{
+ "Everyone": "所有人",
+ "Outpost Interactions": "前哨站互动",
+ "Other Interactions": "其他互动",
+ "Chumps! Come out and talk to your friendly neighbourhood bandits! We just want to be friends! BEST of friends! Yay!": "傻瓜们！出来和你们友好的土匪邻居聊聊吧！我们只是想交个朋友！最好的朋友！耶！",
+ "<1>Dust Boss</1>, announcing the first <2>base invasion</2>": "<1>砂之老大</1>，宣布首次<2>基地入侵</2>",
+ "<1>Dust Bandits</1> are a hostile faction found around the <2>Border Zone</2>. Dust Bandits are better trained and equipped than some other bandit groups, like <3>Starving Bandits</3>. Members of this faction wear a distinctive uniform of a makeshift style. <4>Spiked Helmets</4>, <5>Heart Protectors</5>, <6>Armoured Rag Skirts</6> and <7>Samurai Boots</7> appear to be common for all of them. They often engage in extortionist tactics, attempting to get their victims to pay tribute to them to prevent attacks from their raiding parties.": "<1>砂之土匪帮</1>是分布在<2>边境之地</2>周围的敌对派系。砂之土匪比<3>饥饿土匪帮</3>等其他一些土匪团体训练更好、装备更精良。该派系的成员穿着风格简陋但独特的制服，<4>尖刺头盔</4>、<5>护心镜</5>、<6>装甲裙</6>和<7>武士靴</7>似乎是他们所有人的标配。他们经常采用勒索手段，试图让受害者进贡，以避免其突袭队的攻击。",
+ "Given their racial composition, they are likely composed of the denizens, outlaws, and outcasts of <1>The Holy Nation</1> and <2>Shek Kingdom</2> for their <3>Greenlanders</3> and <4>Sheks</4>, respectively, who have banded up in between the no-mans-land such as the <5>Border Zone</5> and it’s neighboring <6>Skinner’s Roam</6> and <7>Shem</7>": "从种族构成来看，他们很可能由<1>圣国</1>和<2>沙克王国</2>的居民、逃犯和被放逐者组成，前者对应他们中的<3>绿原之子</3>，后者对应<4>沙克族</4>，这些人在<5>边境之地</5>及邻近的<6>剥皮人的漫游</6>和<7>闪</7>等无人地带结成了团伙",
+ "They are led by a man known as the <1>Dust King</1>, who is much stronger than your average bandit and carries a large bounty on his head.": "他们的首领被称为<1>砂之王</1>，他比普通土匪强得多，头上还有高额悬赏。",
+ "Dust Bandits are able to organize base assaults on player’s outposts.": "砂之土匪能够组织对玩家前哨站的基地袭击。",
+ "Sometimes they will deliver bandit demands. Their designated “War Leader” will show up. If you speak to him, he will demand that the outpost delivers a certain number of <1>Cats</1> at specific intervals. The player can agree or refuse, with the latter causing the bandit army to attack.": "有时他们会提出土匪需求，届时他们指定的“战争领袖”会出现。如果你与他交谈，他会要求前哨站定期交出一定数量的<1>开币</1>。玩家可以同意或拒绝，拒绝会导致土匪大军发动攻击。",
+ "There are also a few dialogue options that allow the player character to simply stab the War Leader in the face (or guts) mid-conversation. This will cause him to scream in pain, and his entire army will flee. However, they will show back up a few days later, doubled in size.": "还有一些对话选项允许玩家角色在谈话途中直接朝战争领袖的脸（或肚子）捅上一刀。这会让他痛得惨叫，整支队伍也会逃跑。不过，几天后他们会以两倍的人数卷土重来。",
+ "See <1>events</1> page for a full list.": "完整列表请参见<1>事件</1>页面。",
+ "When the player nears a group of Dust Bandits on patrol, sometimes the leader will initiate dialog with you and demand <1>Cats</1> from your party for safe passage. If the responding character has no backpack equipped, giving him c.500 will prevent them from attacking you. Giving them c.300 will have them demand more money from you rather than ending the dialog. If the character has a backpack equipped, however, the bandit will assume that you’re hiding more money inside and demand more even if you gave them c.500.": "当玩家接近一群巡逻的砂之土匪时，首领有时会主动与你对话，要求你的队伍交出<1>开币</1>以换取安全通行。如果回应的角色没有装备背包，给他 500 开币就能避免他们攻击你。给 300 开币则会让他们索要更多的钱，而不是结束对话。然而，如果该角色装备了背包，土匪会认为你在里面藏了更多的钱，即使给了 500 开币也会索要更多。",
+ "By preemptively speaking to a Dust Bandit, they will sometimes very bluntly ask if you wish to fight them. Choosing “No” might be enough to prevent hostilities.": "如果抢先与砂之土匪交谈，他们有时会非常直白地问你是否想打架。选择“不”可能就足以避免冲突。",
+ "This faction has a clear hierarchy:": "该派系有明确的等级制度：",
+ "The factions this faction has special relations with. Most others will use the default (0), bandits use (-100).": "与该派系有特殊关系的派系。其他大多数派系使用默认值（0），土匪使用（-100）。",
+ "Killing or imprisoning the <1>Dust King</1> will severely damage relations with this faction.": "杀死或监禁<1>砂之王</1>会严重损害与该派系的关系。"
+}

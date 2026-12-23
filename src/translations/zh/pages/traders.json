@@ -1,0 +1,14 @@
+{
+ "Types of Traders": "商人的类型",
+ "Trading with an unconscious squad member": "与昏迷的队员交易",
+ "Madness! Everybody needs supplies, no-hive...": "疯了！谁都需要物资，非蜂巢者……",
+ "<1>Hive Caravan Boss</1>, after being declined trade": "<1>蜂巢商队老大</1>，在交易被拒绝后",
+ "Traders in Kenshi are NPCs who focus on the buying and selling of goods for profit. Traders can be found in <1>Major Towns</1> and most <2>Minor Outposts</2>": "Kenshi 中的商人是专注于买卖商品获利的 NPC。可以在<1>主要城镇</1>和大多数<2>小型前哨站</2>找到",
+ "For the Category page please <1>go here</1>": "分类页面请<1>前往这里</1>",
+ "General Item Trader": "综合物品商人",
+ "Farm Shops": "农场商店",
+ "Travel Supplies Shop": "旅行用品商店",
+ "Trade Cultures dictate whether some items spawn in locations as well as whether an item or building is illegal or not. Trade Cultures are tied to <1>factions</1>, meaning that the same building spawned as a United Cities building can have slightly different items than if it was spawned as part of the Holy Nation.": "贸易文化决定某些物品是否会在地点刷新，以及某物品或建筑是否违法。贸易文化与<1>派系</1>绑定，这意味着同一建筑作为联合城建筑刷新时，物品可能与作为圣国建筑刷新时略有不同。",
+ "An unconscious squad member can still trade while another member carries them. During a trade, click their portrait: their inventory takes the carrier’s place beside the trader’s, and items can be sold from it and bought back into it.": "昏迷的队员在被另一名队员扛着时仍可以交易。交易过程中，点击他的头像：他的物品栏会取代扛人者的物品栏，显示在商人物品栏旁边，可以从中出售物品，也可以买回到其中。",
+ "A squad member carried the unconscious Beep into a bar and opened a trade with the barman; clicking Beep's portrait showed his inventory beside the barman's, and a Basic First Aid Kit sold from it for its listed sell value of 29 cats and was bought back into it for the same 29 (Kenshi 1.0.68). Saves: <1>kenshi-test-data</1>. Found while working on <2>MeitouClient pull request 627</2>. Retrieved November 13, 2026.": "一名队员把昏迷的哔噗扛进酒吧并与酒保开始交易；点击哔噗的头像后，他的物品栏显示在酒保的旁边，从中以标示的卖价 29 开币出售了一个基础急救包，又以同样的 29 开币买了回来（Kenshi 1.0.68）。存档：<1>kenshi-test-data</1>。在处理 <2>MeitouClient 拉取请求 627</2> 时发现。检索于 2026 年 11 月 13 日。"
+}

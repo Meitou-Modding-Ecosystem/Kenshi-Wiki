@@ -1,0 +1,16 @@
+{
+ "Named Characters": "具名角色",
+ "Others": "其他",
+ "<1>Drifters</1> (AKA “Outlanders”) are independent characters that wander and live off the <2>land</2>. Rather than being a single organized <3>faction</3>, they are more of a general category of various independent individuals and groups who subsist off the land. Despite this, they all appear to have a very high opinion of the <4>Anti-Slavers</4>, <5>Tech Hunters</5>, and the <6>Shinobi Thieves</6>": "<1>漂流者</1>（又称“外乡人”）是四处游荡、靠<2>土地</2>为生的独立角色。他们并不是单一的有组织的<3>派系</3>，而更像是对各种靠土地谋生的独立个人和团体的统称。尽管如此，他们似乎都对<4>反奴隶主联盟</4>、<5>科技猎人</5>和<6>忍者小偷</6>抱有很高的评价",
+ "There are groups and individuals of experienced Drifters that can be seen adventuring and seeking treasure in the Forbidden Zone. Some of them are hostile groups who are willing to attack strangers on sight, while the others are neutral groups who usually mind their own business and will defend themselves when attacked by the <1>Southern Hive</1>, <2>Old Machines</2>, aggressive <3>Fauna</3> or the pit gangs. Some of these groups contain criminals who are <4>wanted</4> by the <5>United Cities</5>. The <6>ones</6> traveling individually are experienced <7>martial artists</7> and can rarely be found wandering in <8>Stobe’s Gamble</8>": "可以看到一些经验丰富的漂流者团体和个人在禁区冒险寻宝。其中一些是见到陌生人就愿意攻击的敌对团体，另一些则是中立团体，通常只管自己的事，在遭到<1>南部蜂巢族</1>、<2>旧机器</2>、好斗的<3>动物</3>或极恶之地的帮派攻击时会自卫。其中一些团体里有被<5>联合城</5><4>通缉</4>的罪犯。独自旅行的<6>那些人</6>是经验丰富的<7>武术家</7>，偶尔可以看到他们在<8>斯托伯的冒险</8>游荡",
+ "Weaker and inexperienced Drifters can be found traveling alone in the territories of the United Cites and the <1>The Holy Nation</1>. Unlike the ones in the Forbidden Zone, these Drifters are unarmed and inexperienced due to their civilian lifestyle, making them easy pickings to aggressive Fauna and bandits. The player is able to talk to and possibly hire some Drifters. A few are generally stronger than hirable NPCs in towns but usually cannot be recruited.": "较弱且缺乏经验的漂流者可以在联合城和<1>圣国</1>的领土上看到，他们独自旅行。与禁区的漂流者不同，由于过着平民生活，这些漂流者没有武器，也缺乏经验，很容易成为好斗的动物和土匪的猎物。玩家可以与一些漂流者交谈，并有可能雇佣他们。少数人通常比城镇中可雇佣的 NPC 更强，但一般无法招募。",
+ "Relative Chance": "相对几率",
+ "Slave Hunter Patron": "奴隶猎人顾客",
+ "UC Bar patron": "联合城酒吧顾客",
+ "Bar bounty hunter": "酒吧赏金猎人",
+ "While technically a faction, they will not show up in the factions list and cannot have their relations change with the player.": "虽然严格来说是一个派系，但他们不会出现在派系列表中，与玩家的关系也无法改变。",
+ "<1>Drifter</1> Treasure Hunter patrols can spawn in <2>Stobe's Gamble</2>, <3>The Crags</3>, and <4>The Pits</4>": "<1>漂流者</1>寻宝者巡逻队可能在<2>斯托伯的冒险</2>、<3>环形山</3>和<4>极恶之地</4>刷新",
+ "Traveller patrols can spawn in <1>Dreg</1>, <2>Okran's Gulf</2>, <3>Okran's Pride</3>, <4>Okran's Valley</4>, <5>Bast (Zone)</5>, <6>The Great Desert</6>, <7>Heng</7>, <8>Stenn Desert</8>, <9>The Hook</9>": "旅行者巡逻队可能在<1>渣滓</1>、<2>奥克兰之湾</2>、<3>奥克兰之傲</3>、<4>奥克兰之谷</4>、<5>巴斯特城（区域）</5>、<6>大沙漠</6>、<7>恒城</7>、<8>斯坦沙漠</8>、<9>钩子海滨</9>刷新",
+ "Once dismissed, all <1>player characters</1> should become Drifters. However, since the <2>Tech Hunters</2> faction uses the ID of the Drifters faction from the <3>old world</3>, all dismissed characters become Tech Hunters instead, as the ID was never updated.": "<1>玩家角色</1>被解雇后，本应全部成为漂流者。然而，由于<2>科技猎人</2>派系使用了<3>旧世界</3>中漂流者派系的 ID，而该 ID 从未更新，所有被解雇的角色都会变成科技猎人。",
+ "Hook Bar patron": "钩子海滨酒吧顾客"
+}
