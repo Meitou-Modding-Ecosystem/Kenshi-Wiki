@@ -1,0 +1,12 @@
+{
+ "Primary Damage Type (At Cross Quality)": "主要伤害类型（十字品质）",
+ "Defense Bonus": "防御加成",
+ "Indoor Bonus": "室内加成",
+ "Damage vs <1>Animals</1>": "对<1>动物</1>伤害",
+ "Damage vs <1>Humans</1>": "对<1>人类</1>伤害",
+ "Damage vs <1>Robots</1>": "对<1>机器人</1>伤害",
+ "Damage vs Special": "对特殊目标伤害",
+ "100% vs <1>Spiders</1>, <2>Skimmer</2>": "对<1>蜘蛛</1>、<2>剪嘴鸥</2> 100%",
+ "+50% vs <1>Small Spiders</1>": "对<1>小蜘蛛</1> +50%",
+ "+25% vs <1>Bonedog</1>": "对<1>骨犬</1> +25%"
+}

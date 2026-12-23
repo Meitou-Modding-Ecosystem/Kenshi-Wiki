@@ -1,0 +1,16 @@
+{
+ "Totally Rusted Junk": "Totally Rusted Junk",
+ "Inventory Height": "物品栏高度",
+ "Inventory Width": "物品栏宽度",
+ "All possible variations in an un-modded <1>Old World</1> game.": "未加装模组的<1>旧世界</1>游戏中所有可能的变体。",
+ "Manufacturer(s)": "制造商",
+ "Buy Value": "购买价值",
+ "Edge Type 4": "刃之四",
+ "Edge Type 5": "刃之五",
+ "Related Skill": "相关技能",
+ "<1>Heavy Clubs</1> were weapons which could have been created by the player’s faction. Blueprints were not required, they are craftable as soon as a <2>Weapon Smith</2> is created, just like normal <3>Iron Clubs</3>": "<1>重型铁棒</1>是玩家派系曾经可以制造的武器。不需要蓝图，只要建造了<2>武器工匠</2>就能制作，与普通的<3>铁棒</3>一样。",
+ "Heavy Iron Clubs were considered part of the <1>Blunt</1> class, and were the heaviest weapons available, with the heaviest weighing in at a staggering 64 kilograms. They inflict massive blunt damage, but cause little bleeding and, unless their wielder is extremely strong, will be swung very slowly.": "重型铁棒被归为<1>钝器</1>类，是当时最重的武器，最重的一把重达惊人的 64 千克。它们造成巨大的钝器伤害，但几乎不会引起流血，除非使用者极其强壮，否则挥动会非常缓慢。",
+ "The <1>Blunt</1> skill determines the amount of damage a Heavy Club will inflict.": "<1>钝器</1>技能决定重型铁棒造成的伤害量。",
+ "Buy <1>Value</1>": "购买<1>价值</1>",
+ "When originally implemented <1>Heavy Iron Clubs</1> were classified as <2>Heavy Weapons</2>. This was fixed with version 0.90.0 when the <3>Blunt</3> class was implemented.": "最初实装时，<1>重型铁棒</1>被归类为<2>重型武器</2>。这一点在 0.90.0 版本实装<3>钝器</3>类时得到修正。"
+}

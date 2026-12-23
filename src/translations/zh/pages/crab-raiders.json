@@ -1,0 +1,23 @@
+{
+ "Randomly Named": "随机命名",
+ "(runs a shop)": "（经营一家商店）",
+ "A traveller? Don't get many victims here in the pits...": "旅行者？在这恶地里可不常有受害者……",
+ "<1>Crab Raider</1> before attacking": "<1>螃蟹掠夺者</1>攻击前",
+ "<1>Crab Raiders</1> are a <2>bandit</2> faction of <3>Scorchlanders</3> who worship <4>Crabs</4>. They are primarily located in <5>The Pits East</5>, the location of their capital <6>Crab Town</6>, but also have <7>villages</7> in <8>Greenbeach</8> and <9>Stobe’s Garden</9>. They are led by the <10>Crab Queen</10> and like other “pit gang” factions, they often engage in border raids and skirmishes with their rivals and share hostility towards <11>United Cities</11>. They will also <12>raid</12> the <13>player outpost</13>, and attack neutral players unless allied.": "<1>螃蟹掠夺者</1>是崇拜<4>螃蟹</4>的<3>焦土之子</3><2>土匪</2>派系。他们主要位于其首府<6>螃蟹镇</6>所在的<5>东极恶之地</5>，在<8>绿色海岸</8>和<9>斯托伯的花园</9>也有<7>村庄</7>。他们由<10>螃蟹女王</10>领导，与其他“恶地帮派”派系一样，经常与对手发生边境袭击和小规模冲突，并共同敌视<11>联合城</11>。他们还会<12>偷袭</12><13>玩家前哨站</13>，除非已结盟，否则会攻击中立玩家。",
+ "Their strong <1>Crab Armour</1>, high combat stats and the usage of pet <2>Crab</2> often allows them to win most skirmishes with their rival gangs.": "他们坚固的<1>蟹型盔甲</1>、较高的战斗属性以及使用宠物<2>螃蟹</2>，常常使他们能在与敌对帮派的大多数小规模冲突中获胜。",
+ "They will host a “<1>Crab Tournament</1>” at a player outpost, seeing you as a rival crab trainer, in order to determine if you are worthy enough to own crabs as well and become crab master.": "他们会在玩家前哨站举办“<1>螃蟹锦标赛</1>”，把你视为与之竞争的螃蟹训练师，以判断你是否也有资格拥有螃蟹并成为螃蟹大师。",
+ "Note: Player can buy a crab at a <1>Crab shop</1> without being allied to them or doing a tournament. The player cannot, however, buy their <2>Crab Armour</2> without being allied.": "注意：玩家可以在<1>螃蟹商店</1>购买螃蟹，而不必与他们结盟或参加锦标赛。但未结盟时，玩家不能购买他们的<2>蟹型盔甲</2>。",
+ "Harming <1>Crab Queen</1> will seriously damage your relations with this faction.": "伤害<1>螃蟹女王</1>会严重损害你与该派系的关系。",
+ "Allying with the <1>Skeleton Bandits</1> or the <2>Skin Bandits</2> will decrease relations with the Crab Raiders by 75.": "与<1>骨人土匪</1>或<2>人皮土匪帮</2>结盟会使与螃蟹掠夺者的关系降低 75。",
+ "Winning a Crab Tournament will increase relations with the Crab Raiders by 200.": "赢得螃蟹锦标赛会使与螃蟹掠夺者的关系提高 200。",
+ "Talking to the Crab Queen, and stating your love for Crabs allows you to join increasing your relations by 75.": "与螃蟹女王交谈并表达你对螃蟹的热爱，就可以加入，使关系提高 75。",
+ "Wearing dyed Crab Raider faction armor will make all wild <1>Crab</1> your allies due to it acting as a <2>Disguise</2>": "穿戴染色的螃蟹掠夺者派系铠甲会使所有野生<1>螃蟹</1>成为你的盟友，因为它起到<2>伪装</2>的作用",
+ "Crab Raider buildings can spawn <1>Holy Nation</1> memorabilia such as <2>Small Emperor Statues</2>, which could imply they are followers of a form of the Okranite faith.": "螃蟹掠夺者的建筑中可能刷新<1>圣国</1>的纪念物，例如<2>小型皇帝雕像</2>，这可能暗示他们信奉某种形式的奥克兰信仰。",
+ "This may explain the lack of <1>Scorchlanders</1> living within the Holy Nation, as they may be the descendants of exiles due to their disdain for authority.": "这也许能解释为何圣国境内缺少<1>焦土之子</1>，因为他们可能是因蔑视权威而遭流放者的后代。",
+ "It could also imply that the Raiders have been living on the south-eastern coast for longer than their rivals such as the <1>Reavers</1> or the <2>Skeleton Bandits</2>": "这也可能暗示，掠夺者在东南海岸生活的时间比<1>掠夺者</1>或<2>骨人土匪</2>等对手更长。",
+ "Winning the <1>Crab Tournament</1> is the only way to increase reputation with the Crab Raiders without incurring penalties with the <2>Reavers</2>, <3>Skeleton Bandits</3> and the <4>Skin Bandits</4> however it is rather buggy and not the ideal method.": "赢得<1>螃蟹锦标赛</1>是提高螃蟹掠夺者声望而不招致<2>掠夺者</2>、<3>骨人土匪</3>和<4>人皮土匪帮</4>惩罚的唯一方法，但它漏洞较多，并非理想方法。",
+ "Winning the Crab Tournament is also the only way to ally with both the Crab Raiders and one of two joinable pit gangs. To do this, join one of the two rival pit gangs first and then start the Crab Tournament.": "赢得螃蟹锦标赛也是同时与螃蟹掠夺者和两个可加入的恶地帮派之一结盟的唯一方法。为此，请先加入两个敌对恶地帮派中的一个，然后开始螃蟹锦标赛。",
+ "Allying does not decrease your reputation with the <1>United Cities</1>, despite them being hostile to the Crab Raiders.": "尽管<1>联合城</1>对螃蟹掠夺者抱有敌意，结盟并不会降低你在他们那里的声望。",
+ "You can have squads of Crab Raiders follow you like <1>Mercenaries</1> in bodyguard work when allied": "结盟后，你可以让螃蟹掠夺者小队像<1>雇佣兵</1>一样作为保镖跟随你",
+ "If certain <1>World States</1> are achieved, this faction can be found patrolling <2>Stormgap Coast</2> and <3>Heng</3>": "如果达成某些<1>世界状态</1>，可以在<2>风暴口海岸</2>和<3>恒城</3>发现该派系巡逻"
+}

@@ -1,0 +1,19 @@
+{
+ "x2 Outlaw Barracks {5}": "x2 Outlaw Barracks {5}",
+ "x1 Outlaw Gate Guard {5}": "x1 Outlaw Gate Guard {5}",
+ "x1 Thieves Guild {4}": "x1 Thieves Guild {4}",
+ "x1 Robotics Workshop {3}": "x1 Robotics Workshop {3}",
+ "x1 Ronin Armor Shop {3}": "x1 Ronin Armor Shop {3}",
+ "x2 Independent Bars {2}": "x2 Independent Bars {2}",
+ "x2 Civilian Family {2}": "x2 Civilian Family {2}",
+ "x1 Outlaw Barracks {5}": "x1 Outlaw Barracks {5}",
+ "x1 Outlaw Gateguard {5}": "x1 Outlaw Gateguard {5}",
+ "x3 Squatters {4}": "x3 Squatters {4}",
+ "x4 Thieves Guild {3}": "x4 Thieves Guild {3}",
+ "x1 Bar Blackmarket {3}": "x1 Bar Blackmarket {3}",
+ "If <1>Longen</1> and <2>Tengu</2> are both <3>killed or imprisoned</3>, <4>Heng</4> will be <5>overtaken</5> by <6>Empire Peasants</6>, with two different overrides depending on whether <7>Tinfist</7> is alive or not. The town is set to be roughly 1/3rd destroyed": "如果<1>龙恩</1>和<2>天狗</2>都<3>被杀死或囚禁</3>，<4>恒城</4>会被<6>帝国平民</6><5>占据</5>，根据<7>锡拳</7>是否活着分为两种不同的变化。该镇被设定为约 1/3 被摧毁",
+ "There are no further possible overrides for this settlement after achieving either of the version of this override.": "达成该变化的任一版本后，该定居点就没有其他可能的变化了。",
+ "<1>Tinfist</1> alive)": "<1>锡拳</1>活着）",
+ "<1>Tinfist</1> dead)": "<1>锡拳</1>死亡）",
+ "Of the 19 buildings set to spawn inside this town, 7 are destroyed.": "在设定于该镇刷新的 19 座建筑中，有 7 座被摧毁。"
+}

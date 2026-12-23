@@ -1,0 +1,18 @@
+{
+ "mw:Extension:Scribunto": "mw:Extension:Scribunto",
+ "wikipedia:Lua (programming language)": "wikipedia:Lua (programming language)",
+ "wikipedia:Project:Lua": "wikipedia:Project:Lua",
+ "mw:Extension:Scribunto/Lua reference manual": "mw:Extension:Scribunto/Lua reference manual",
+ "runescape:Lua/Modules": "runescape:Lua/Modules",
+ "runescape:Lua/Helper modules": "runescape:Lua/Helper modules",
+ "Historical wiki document: these Scribunto, Lua-module and template instructions describe the former MediaWiki/Fandom environment. The current Kenshi Wiki uses Git-backed articles and a static Astro build.": "历史维基文件：这些 Scribunto、Lua 模块和模板说明描述的是以前的 MediaWiki/Fandom 环境。当前的 Kenshi Wiki 使用基于 Git 的文章和静态 Astro 构建。",
+ "<1>Lua</1> is a programming language that is integrated into the <2>Kenshi</2> Wiki with <3>Scribunto</3>. Lua source code is run from Modules in their own namespace, and invoked with <4/>; this should done with a wrapper template. For example, if we have a module named “foo”, then we should have a template called “Template:Foo” consisting of <5/> to call the module, and use <6/> to use the module on pages.": "<1>Lua</1> 是一种通过 <3>Scribunto</3> 集成到<2>Kenshi</2> Wiki 中的编程语言。Lua 源代码在各自命名空间的模块中运行，通过 <4/> 调用；这应当借助包装模板来完成。例如，如果我们有一个名为“foo”的模块，就应当有一个名为“Template:Foo”、由 <5/> 组成的模板来调用该模块，并使用 <6/> 在页面上使用该模块。",
+ "For certain complex templates, Lua runs many times more efficiently than standard wikitext. It can also perform operations not available otherwise in wikitext. Unlike JavaScript, it is available to all readers, and does not need to be enabled. It is also run during parsing, rather than after.": "对于某些复杂的模板，Lua 的运行效率比标准维基文本高出许多倍。它还可以执行维基文本中无法实现的操作。与 JavaScript 不同，它对所有读者都可用，也不需要启用。它还在解析期间运行，而不是在解析之后。",
+ "All templates that directly invoke modules should be marked with the {{Invokes}} template.": "所有直接调用模块的模板都应使用 {{Invokes}} 模板进行标记。",
+ "<1>Wikipedia:Lua (programming language)</1> and <2>Wikipedia:Project:Lua</2>, for a more in-depth breakdown of the coding Language": "<1>Wikipedia:Lua (programming language)</1> 和 <2>Wikipedia:Project:Lua</2>，对该编程语言的更深入介绍",
+ "<1>mw:Extension:Scribunto/Lua reference manual</1>, for the documentation of Lua as used by the Scribunto extension": "<1>mw:Extension:Scribunto/Lua reference manual</1>，Scribunto 扩展所用 Lua 的文档",
+ "Special:PrefixIndex/Module:, for a list of all current modules": "Special:PrefixIndex/Module:，所有现有模块的列表",
+ "<1>RuneScape:Lua/Modules</1>, for a list of all modules, excluding Exchange and miscellaneous data pages": "<1>RuneScape:Lua/Modules</1>，所有模块的列表，不包括 Exchange 和杂项数据页面",
+ "<1>RuneScape:Lua/Helper modules</1>, for a table of modules designed to facilitate writing other modules": "<1>RuneScape:Lua/Helper modules</1>，用于辅助编写其他模块的模块表格",
+ "<1>Category:Lua-based templates</1>, for an index of templates that directly invoke Lua": "<1>Category:Lua-based templates</1>，直接调用 Lua 的模板索引"
+}

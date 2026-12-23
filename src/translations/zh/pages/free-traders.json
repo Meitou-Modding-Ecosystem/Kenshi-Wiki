@@ -1,0 +1,9 @@
+{
+ "Shop trader UC bigger (free)": "Shop trader UC bigger (free)",
+ "Shop Weapons UC small (free)": "Shop Weapons UC small (free)",
+ "(runs a shop)": "（经营一家商店）",
+ "The <1>Free Traders</1> is a small faction that controls <2>Farm Shops</2> in <3>United Cities</3> towns. They also have a single trade caravan that wanders from town to town. This caravan is led by <4>Harmothoe</4> and can spawn in either <5>Trader’s Edge</5> or <6>Heng</6>": "<1>自由商人</1>是一个小型派系，控制着<3>联合城</3>城镇中的<2>农场商店</2>。他们还有一支在城镇之间游走的贸易商队。该商队由<4>哈莫托娥</4>率领，可以在<5>商人边境</5>或<6>恒城</6>刷新",
+ "The Free Traders do not tolerate anything connected to the production of Hemp and its related goods. This means that any <1>Biofuel Distillery (Hemp)</1> or <2>Hemp Farm</2> is illegal inside their territories. <3>Bloodrum</3>, <4>Hashish</4> and <5>Hemp</5> are also illegal to possess.": "自由商人不容忍任何与大麻及其相关商品的生产有关的事物。这意味着任何<1>生物燃料蒸馏间（大麻）</1>或<2>大麻农场</2>在他们的领土内都是非法的。持有<3>血色朗姆酒</3>、<4>大麻制剂</4>和<5>大麻</5>也是非法的。",
+ "<1>Outpost Guard</1> - does not spawn": "<1>前哨警卫</1> - 不会刷新",
+ "-- This faction has special relations towards these particular factions, though they may not share the same opinion. For all others, it will use this faction’s default (0).": "-- 该派系对以下特定派系有特殊关系，不过对方未必持同样看法。对于所有其他派系，将使用该派系的默认值 (0)。"
+}

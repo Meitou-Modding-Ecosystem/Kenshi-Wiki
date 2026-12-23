@@ -38,7 +38,7 @@
  "Yes. MeitouClient loads mods made with the <1>Forgotten Construction Set</1>. Some are no longer needed, and <2>Obsolete Workshop mods</2> lists them.": "能。MeitouClient 可以加载用 <1>Forgotten Construction Set</1> 制作的模组。其中一些已不再需要，<2>过时的创意工坊模组</2>列出了它们。",
  "Yes. MeitouClient opens saves from the original game. Make a copy of an important save before you change your mods.": "能。MeitouClient 可以打开原版游戏的存档。更改模组前，请先备份重要的存档。",
  "Yes. Choose <1>Faithful</1> mode to keep the original look, interface and behaviour, or <2>Meitou</2> mode for the updated version. You can switch individual features on or off.": "能。选择 <1>Faithful</1>（忠实）模式可保留原版的外观、界面和行为，选择 <2>Meitou</2> 模式则使用更新后的版本。各项功能都可以单独开启或关闭。",
- "Yes, though multiplayer is experimental. Share one faction in Co-op, or lead your own in Clans. <1>Multiplayer and Clans</1> explains both.": "能，不过多人游戏仍是实验性的。你可以在合作模式中共用一个派系，或在战队模式中领导自己的派系。<1>多人游戏与战队</1>对两者都有说明。",
+ "Yes, though multiplayer is experimental. Share one faction in Co-op, or lead your own in Clans. <1>Multiplayer and Clans</1> explains both.": "能，不过多人游戏仍是实验性的。你可以在合作模式中共用一个派系，或在氏族模式中领导自己的派系。<1>多人游戏与氏族</1>对两者都有说明。",
  "<1><2>What MeitouClient changes</2>:</1> graphics, performance, fixes and tools.": "<1><2>MeitouClient 改变了什么</2>：</1>画面、性能、修复和工具。",
  "<1><2>Community mods</2>:</1> mods made for Meitou by the community.": "<1><2>社区模组</2>：</1>社区为 Meitou 制作的模组。",
  "<1><2>Make a code mod</2>:</1> build your first Meitou mod, or see the <3>available hooks</3>": "<1><2>制作代码模组</2>：</1>制作你的第一个 Meitou 模组，或查看<3>可用的钩子</3>",
