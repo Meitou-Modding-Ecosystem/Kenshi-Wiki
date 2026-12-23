@@ -7,8 +7,8 @@ import {join} from 'node:path';
 // English lives at the root; every other language has its own prefix. docs/translations.md
 export const languages=[
   {code:'ru',tag:'ru',name:'Русский',pagefind:'ru',alphabet:'АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЭЮЯ'},
-  {code:'zh',tag:'zh-Hans',name:'简体中文',pagefind:'zh',marks:{', ':'、',': ':'：'},stops:{'.':'。',',':'、',':':'：'}},
-  {code:'ja',tag:'ja',name:'日本語',pagefind:'ja',marks:{', ':'、',': ':'：'},stops:{'.':'。',',':'、',':':'：'}},
+  {code:'zh',tag:'zh-Hans',name:'简体中文',pagefind:'zh',marks:{', ':'、',': ':'：'},stops:{'.':'。',',':'、',':':'：',')':'）'}},
+  {code:'ja',tag:'ja',name:'日本語',pagefind:'ja',marks:{', ':'、',': ':'：'},stops:{'.':'。',',':'、',':':'：',')':'）'}},
   {code:'uk',tag:'uk',name:'Українська',pagefind:'uk',alphabet:'АБВГҐДЕЄЖЗИІЇЙКЛМНОПРСТУФХЦЧШЩЮЯ'},
 ];
 export const translationsRoot='src/translations';

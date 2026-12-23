@@ -1,0 +1,17 @@
+{
+ "<1>Fragment Axe</1> (<2>Meitou</2>": "<1>フラグメントアックス</1>（<2>Meitou</2>",
+ "<1>Mukai The Mountain</1> is an influential <2>Shek</2> warrior, and potentially the leader of the <3>Shek Kingdom</3> if <4>Esata the Stone Golem</4> is killed or captured.": "<1>ムカイ・マウンテン</1>は、影響力のある<2>シェク</2>の戦士で、<4>ストーンゴレムのエサタ</4>が殺されるか捕らえられると、<3>シェク王国</3>の指導者になる可能性がある。",
+ "The overwhelming vast majority<1/> of <2>Shek Warriors</2> went <3>Kamikaze</3> after <4>Esata</4> was defeated, <5>completely depopulating Admag</5>": "<4>エサタ</4>が敗れた後、<2>シェクの戦士</2>の圧倒的大多数<1/>が<3>カミカゼ</3>となり、<5>アドマグの人口は完全に失われた</5>",
+ "Mukai takes over the Shek Kingdom, becoming the next <1>Invincible</1> in Esata’s place, the headquarters are then relocated to the much smaller town of <2>Squin</2>, where he holds influence over the token Kamikaze squad inside <3>Stenn Desert</3>": "ムカイはシェク王国を引き継ぎ、エサタに代わる次の<1>不敗の者</1>となる。その後、本部ははるかに小さな町<2>スクイン</2>に移り、そこから、<3>ステンデザート</3>にいる名ばかりのカミカゼの部隊に影響力を及ぼす",
+ "If he is killed, <1>Squin</1> will be taken over by <2>Kral’s Chosen</2> (if <3>Flying Bull’s</3> alive) or <4>Berserkers</4> otherwise.": "彼が殺されると、<1>スクイン</1>は（<3>フライング・ブル</3>が生きていれば）<2>クラル戦士団</2>に、そうでなければ<4>バーサーカー</4>に乗っ取られる。",
+ "He carries a <1>Meitou</1>-level <2>Fragment Axe</2>": "<1>Meitou</1>グレードの<2>フラグメントアックス</2>を持っている",
+ "If Mukai The Mountain is killed/imprisoned there are some World States that would trigger.": "ムカイ・マウンテンが殺害/投獄されると、いくつかのワールドステートが起こる。",
+ "<1>Squin</1> will fall under <2>Kral’s Chosen</2> rule if <3>Flying Bull</3> is alive and free, if <4>Flying Bull</4> is killed/imprisoned as well, Squin will fall under <5>Berserkers</5> rule.": "<3>フライング・ブル</3>が生きていて自由なら、<1>スクイン</1>は<2>クラル戦士団</2>の支配下に入る。<4>フライング・ブル</4>も殺害/投獄されていれば、スクインは<5>バーサーカー</5>の支配下に入る。",
+ "<1>Kamikaze</1> patrols will cease to spawn in <2>Stenn Desert</2> provided that <3>Esata</3> is also killed/imprisoned (which would automatically be the case since Mukai only spawns when that condition is achieved).": "<3>エサタ</3>も殺害/投獄されていれば、<1>カミカゼ</1>の巡回部隊は<2>ステンデザート</2>に出現しなくなる（ムカイはその条件が満たされたときにしか出現しないため、これは自動的に満たされる）。",
+ "In Japanese, his name could be interpreted as「向い」<1>(mukai)</1>, which means “opposing”, “facing”, or even “confront” or “defy”. This could represent how he wants to confront <2>The Holy Nation</2> forces by kamikazeing into them as tensions flare up from a cold war stalemate to the previous total war <3>similar to under Shager</3>": "日本語では、彼の名前は「向い」<1>（mukai）</1>と解釈でき、「対する」「面する」、さらには「立ち向かう」「逆らう」という意味になる。これは、冷戦のような膠着状態から、<3>シェガーの時代のような</3>かつての総力戦へと緊張が高まる中、カミカゼとなって<2>ホーリーネーション</2>の軍勢に突っ込み、立ち向かおうとする彼の姿を表しているのかもしれない",
+ "「向井」<1>(mukai)</1> is also a common Japanese surname.": "「向井」<1>（mukai）</1>は、日本でよくある名字でもある。",
+ "The town override with Mukai has a few weird instances and could be considered to be poorly done, these include:": "ムカイのいる町のオーバーライドには、いくつかおかしな点があり、出来がよくないとみなせる。たとえば次のとおり：",
+ "When handing in <1>Phoenix</1> or <2>Bugmaster</2>, they will still refer you to <3>Bayan</3>, even though Bayan should be dead or missing in this scenario.": "<1>フェニックス</1>や<2>バグマスター</2>を引き渡すと、この状況ではバヤンは死んでいるかいなくなっているはずなのに、やはり<3>バヤン</3>のところへ行くように言われる。",
+ "Calculations between different zones would suggest over 95% of Sheks went Kamikaze or otherwise depopulated themselves": "さまざまな地域の計算から、シェクの 95% 以上がカミカゼになったか、その他の形で人口が失われたことがうかがえる",
+ "The forces that Mukai has status over can be considered to be quite small, estimated to be around 1 ~ 1.5% of total Kamikaze forces": "ムカイの状態に左右される軍勢はかなり小さく、カミカゼの全軍の約 1～1.5% と推定される"
+}

@@ -1,0 +1,6 @@
+{
+ "|| ErrorCode 0x000000 ||": "|| ErrorCode 0x000000 ||",
+ "<1>Old Machines</1> are a faction of hostile robots that wander some of the more dangerous areas of the world, usually locations where lost ruins and similar places are prevalent. Some things indicate some of them may be malfunctioning or perhaps following ancient programming. Regardless, they are hostile and will attack nearly anyone on sight.": "<1>古い機械</1>は、世界のより危険な地域、ふつうは失われた遺跡などが多い場所をさまよう、敵対的なロボットの勢力である。故障しているか、あるいは古代のプログラムに従っている者もいることをうかがわせるものがある。いずれにせよ敵対的で、見かけた者をほぼ誰でも攻撃する。",
+ "The factions this faction has special relations towards, though they may not share the same opinion. For all others, it will use this faction’s default ().": "この勢力が特別な関係を持つ勢力。ただし、相手が同じように見ているとは限らない。それ以外のすべてには、この勢力の初期値（）を使う。",
+ "This faction will be hostile on sight.": "この勢力は、見かけ次第敵対する。"
+}

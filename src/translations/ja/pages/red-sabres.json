@@ -1,0 +1,11 @@
+{
+ "The factions this faction has special relations with. Most others will use the default (0), bandits use (-100).": "この勢力が特別な関係を持つ勢力。それ以外のほとんどは初期値（0）を使い、盗賊は（-100）を使う。",
+ "These ones better have more loot on 'em than the last lot o' schmucks... Cut 'em down!": "今度の連中は、前のまぬけどもよりいい獲物を持ってるんだろうな……叩き斬れ！",
+ "The <1>Red Sabres</1> are a bandit group from <2>The Swamp</2> led by their leader, <3>Red Sabre Boss</3>. The <4>Red Sabres</4> can be found roaming in <5>The Swamp</5> and the <6>South Wetlands</6>. They also reside at their base, <7>Red Sabre Hideout</7>, located southwest in <8>the Swamp</8> with their leader.": "<1>レッドサーベル</1>は、<3>レッドサーベルのボス</3>が率いる<2>スワンプ</2>の盗賊の集団である。<4>レッドサーベル</4>は、<5>スワンプ</5>と<6>サウス・ウェットランド</6>をさまよっているのが見られる。また、<8>スワンプ</8>の南西にある拠点、<7>レッドサーベルの隠れ家</7>に指導者とともに住んでいる。",
+ "True to their name, their choice of clothing is red while their weapon of choice are Sabres. They are constantly in a power struggle with their rivals, the <1>Swamp Ninjas</1>": "その名のとおり、好んで着るのは赤い服、好んで使う武器はサーベルである。ライバルの<1>スワンプニンジャ</1>と、絶えず勢力争いをしている",
+ "This faction is always hostile when approaching the player.": "この勢力は、プレイヤーに近づくと常に敵対する。",
+ "Killing or imprisoning the Red Sabre Boss results in smaller squads for Red Sabre patrols.": "レッドサーベルのボスを殺害または投獄すると、レッドサーベルの巡回部隊が小さくなる。",
+ "Originally was called “Water Clan”, seen in the <1>FCS</1>": "<1>FCS</1>でわかるように、もともとは「Water Clan」と呼ばれていた",
+ "It’s possible that the name “Red Sabres” is a reference to <1>The Red Rebellion</1>. Interestingly, the rogues mentioned in the book and the Red Sabre’s both have presence in the <2>Southern Plains</2>": "「レッドサーベル」という名前は、<1>レッド・レべリオン</1>にちなんでいるのかもしれない。興味深いことに、その本に出てくるならず者とレッドサーベルは、どちらも<2>南部の平原</2>にいる",
+ "While <1>Swamp Ninjas</1> patrols will increase if the leader of the Red Sabres is down, it is not the same vice-versa.": "レッドサーベルの指導者が倒れると<1>スワンプニンジャ</1>の巡回部隊が増えるが、その逆は起こらない。"
+}

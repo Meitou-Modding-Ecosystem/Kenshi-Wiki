@@ -1,0 +1,9 @@
+{
+ "The factions this faction has special relations towards, though they may not share the same opinion. For all others, it will use this faction’s default (0).": "この勢力が特別な関係を持つ勢力。ただし、相手も同じように思っているとは限らない。その他すべてに対しては、この勢力の初期値（0）が使われる。",
+ "(runs a shop)": "（店を営む）",
+ "The <1>University of Machinists</1> is an organization of scholars who have dedicated themselves to researching the history of the world, and recovering lost technologies to share with others in an effort to improve the lives of others. They put the information into <2>Books</2>, which allows them to spread the knowledge easily. They are based in the town of <3>World’s End</3>": "<1>マシニスト大学</1>は、世界の歴史を研究し、失われた技術を取り戻して人々と分かち合い、その暮らしをよくすることに身を捧げた学者の組織である。得た情報を<2>本</2>にまとめることで、知識を簡単に広められるようにしている。<3>ワールドエンド</3>の町を拠点としている",
+ "They are headed by <1>Finch</1>, a brilliant <2>Hive Prince</2> scientist. His assistant, a <3>Skeleton</3> named <4>Iyo</4>, deals with outsiders for the university, though he’s pretty intelligent in his own right. They have a close relation with the <5>Tech Hunters</5>. As the scientists are not usually capable of surviving the hostile world outside, they rely on the Tech Hunters to handle the dangerous tasks of collecting the artifacts and scouring the ruins.": "優秀な<2>ハイブプリンス</2>の科学者、<1>フィンチ</1>が率いている。助手である<4>イヨ</4>という名の<3>スケルトン</3>は、大学を代表して外部の者に応対するが、彼自身もかなり頭がよい。<5>テックハンター</5>と密接な関係にある。科学者たちはふつう、外の敵意に満ちた世界を生き延びられないため、アーティファクトを集め遺跡をくまなく探す危険な仕事は、テックハンターに頼っている。",
+ "Knocking Out the Machinist leader, <1>Finch</1> (-100 rep).": "マシニストの指導者<1>フィンチ</1>を気絶させる（関係 -100）。",
+ "Attacking Finch’s assistant, <1>Iyo</1>, unprovoked (-4).": "挑発されていないのに、フィンチの助手<1>イヨ</1>を攻撃する（-4）。",
+ "<1>Atticus</1>, <2>Idad</2>, <3>Sabina</3>, the authors of many lore books in the history of Kenshi, most probably are (or were) Machinists.": "Kenshi の歴史に関する多くの伝承の本の著者である<1>アティカス</1>、<2>イダッド</2>、<3>サビナ</3>は、おそらくマシニストである（あるいは、だった）。"
+}

@@ -1,0 +1,6 @@
+{
+ "NPCs": "NPC",
+ "Free Traders are a neutral <1>faction</1> that don’t own any towns but do have outposts northeast of <2>Black Scratch</2> and south of <3>Eyesocket</3>. Free Traders’ outpost are in a Outpost s-III and are part <4>Flophouse</4>, medical station and Trader in one.": "フリートレーダーは中立の<1>勢力</1>で、町は持っていないが、<2>ブラックスクラッチ</2>の北東と<3>アイソケット</3>の南にアウトポストを持っている。フリートレーダーのアウトポストは Outpost s-III の建物の中にあり、<4>フロップハウス</4>、医療所、商店を兼ねている。",
+ "Free Traders start with no negative relationships with anyone.": "フリートレーダーは、誰に対しても悪い関係を持たずに始まる。",
+ "Unlike other Flophouses in version 0.50, all the beds at a Free Traders outpost will function properly and characters will be able to sleep in them to recover.": "バージョン 0.50 の他のフロップハウスとは違い、フリートレーダーのアウトポストのベッドはすべてきちんと機能し、キャラクターが眠って回復できる。"
+}

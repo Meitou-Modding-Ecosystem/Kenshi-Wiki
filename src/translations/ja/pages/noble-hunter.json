@@ -1,0 +1,14 @@
+{
+ "Time to try out my new bow!": "新しい弓を試す時が来た！",
+ "This bad boy cost more than you could ever earn in a lifetime, you know.": "この逸品はな、お前が一生かかっても稼げぬほどの値がしたのだぞ。",
+ "Noble Manhunter": "貴族の人狩り",
+ "<1>Noble Hunters</1> are unnamed <2>United Cities</2> nobles with <3>Diplomatic Status</3>. They can be found patrolling with a <4>Noble Captain</4> and six <5>Hooded Empire Noble Guards</5>, along with a number of slaves.": "<1>貴族のハンター</1>は、<3>外交ステータス</3>を持つ、<2>都市連合</2>の名もなき貴族である。1人の<4>貴族の隊長</4>と 6人の<5>フードをかぶった帝国の近衛兵</5>、そして何人もの奴隷とともに巡回しているのが見つかる。",
+ "This character can spawn in <1>Stormgap Coast</1>, <2>The Great Desert</2>, and <3>The Hook</3>, as long as <4>Emperor Tengu</4> has not been killed or imprisoned.": "このキャラクターは、<4>皇帝テング</4>が殺害または投獄されていない限り、<1>ストームギャップ・コースト</1>、<2>グレート・デザート</2>、<3>フック</3>に出現することがある。",
+ "While Noble Hunters tend to hunt purely for sport, they seem to hold <1>Skeletons</1> as high value trophies, prompting unique dialogue when they fire on one.": "貴族のハンターは純粋に娯楽として狩りをする傾向があるが、<1>スケルトン</1>を価値の高い戦利品とみなしているようで、スケルトンを撃つときには固有の台詞がある。",
+ "Note that the slaves accompanying them will attack you should you decide to retaliate. Defeating the <1>Noble</1> and their guards before knocking down the slaves may result in them escaping or joining you.": "反撃すると、同行している奴隷にも攻撃されるので注意すること。奴隷を倒す前に<1>貴族</1>と護衛を倒すと、奴隷は逃げるか、仲間に加わることがある。",
+ "<1>Eagle's Cross</1>, <2>Longsword</2>": "<1>イーグルクロス</1>、<2>ロングソード</2>",
+ "These manhunters seem to decapitate their prize and mount their heads akin to animals. They start dialogue that implies this if their target is a female.": "この人狩りたちは、獲物の首を切り落とし、動物のように頭を壁に飾るようである。標的が女性の場合、それをほのめかす会話を始める。",
+ "When starting to hunt, they will brag about how their crossbow is made by the Skeleton Smiths or the Edgewalkers. In-game, however, crossbow grades are determined similar to armour grades instead of like weapons with manufacturers.": "狩りを始めるとき、自分のクロスボウはスケルトン鍛冶師やエッジウォーカーが作ったものだと自慢する。しかし、ゲーム内のクロスボウのグレードは、製造者のある武器とは違い、防具のグレードと同じように決まる。",
+ "The conditions for being attacked by a Noble Hunter, taken from the FCS, are as follows:": "FCS によると、貴族のハンターに攻撃される条件は次のとおり：",
+ "Target is not in combat, Noble Hunter is not in combat, Target is not imprisoned, Noble Hunter is not imprisoned, Noble Hunter is leader of his squad, Noble Hunter is not nearly KO’d, Noble Hunter is not outnumbered, Target is not unconscious, Noble Hunter is not a slave, Noble Hunter does not have broken arms, Noble Hunter’s squad is not downed, Noble Hunter does not have broken legs, Noble Hunter is not in an NPC town, Target is a player character, and lastly Player is not an ally of Trader’s Guild OR United Cities.": "対象が戦闘中でない、貴族のハンターが戦闘中でない、対象が投獄されていない、貴族のハンターが投獄されていない、貴族のハンターが部隊のリーダーである、貴族のハンターが気絶寸前でない、貴族のハンターが数で劣っていない、対象が気絶していない、貴族のハンターが奴隷でない、貴族のハンターの腕が折れていない、貴族のハンターの部隊が倒れていない、貴族のハンターの脚が折れていない、貴族のハンターが NPC の町にいない、対象がプレイヤーキャラクターである、そして最後に、プレイヤーがトレーダーズギルドまたは都市連合と同盟していない。"
+}
