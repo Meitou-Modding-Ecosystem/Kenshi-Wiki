@@ -1,0 +1,20 @@
+{
+ "Game Modifications": "Модификации игры",
+ "Adding Mods to Kenshi": "Как добавить моды в Kenshi",
+ "Subscribing to Mods on Steam": "Подписка на моды в Steam",
+ "Other ways": "Другие способы",
+ "Creating Mods": "Создание модов",
+ "Official Websites": "Официальные сайты",
+ "Lo-Fi Games Forum": "Форум Lo-Fi Games",
+ "Kenshi Mod Nexus": "Kenshi Mod Nexus",
+ "There are several types of modifications (or mods as they are popularly known), mods have a variety of effects, from adding one weapon to total overhauls of the game mechanics. You can also create your own modifications to your Kenshi game via the ‘Forgotten Construction Set’ located in your Kenshi directory.": "Есть несколько видов модификаций (их обычно называют модами): от одного нового оружия до полной переделки игры. Можно создавать и собственные модификации для Kenshi с помощью Forgotten Construction Set из папки игры.",
+ "Game Changing modifications can add many new things to the game from unique play styles, new areas, and even Immunity to death. Modifications can also be found listed <1>here</1> on the forums.": "Моды, меняющие игру, могут добавить много нового: особые стили игры, новые места и даже неуязвимость к смерти. Список модов есть и <1>здесь</1>, на форумах.",
+ "Mods can be located through Lo-Fi Games Forum, the Steam Workshop, Nexus Mods, or simply shared between friends. Players can add more mods to their game or remove the mods previously installed easily. After changing which mods are selected, always remember to import your game to avoid issues.": "Моды можно найти на форуме Lo-Fi Games, в Мастерской Steam, на Nexus Mods или просто получить от друзей. Добавить новые моды и убрать установленные легко. Поменяв набор модов, всегда импортируйте игру, чтобы избежать проблем.",
+ "This method is only available for players who have purchased their game through Steam.": "Этот способ доступен только тем, кто купил игру в Steam.",
+ "Players can create mods through the <1>Forgotten Construction Set</1> and the In-Game editor. Please read our related guides. For more specific questions, feel free to post in the <2>Wiki Forum</2>, the official Lo-Fi Games Forum, or the Kenshi Community Discord.": "Моды создают с помощью <1>Forgotten Construction Set</1> и внутриигрового редактора. Читайте наши руководства. С конкретными вопросами обращайтесь на <2>форум вики</2>, официальный форум Lo-Fi Games или в Discord сообщества Kenshi.",
+ "Articles": "Статьи",
+ "Modding Tutorials": "Уроки по моддингу",
+ "FCS Guides": "Руководства по FCS",
+ "<1>Note: Discussing Mods on the Wiki</1><2/>All wiki articles are intended to cover current, un-modded versions of Kenshi. Players can discuss mods through the comments or the forum, but should avoid writing about modded content in standard articles.": "<1>Примечание: обсуждение модов на вики</1><2/>Все статьи вики рассказывают о текущей версии Kenshi без модов. Обсуждать моды можно в комментариях и на форуме, но в обычных статьях писать о содержимом модов не стоит.",
+ "Creating Mods table": "Таблица: создание модов"
+}

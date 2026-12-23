@@ -1,0 +1,11 @@
+{
+ "Interiors.level": "Interiors.level",
+ "Leveldata.level": "Leveldata.level",
+ "<1>Leveldata</1> is where the information on the Kenshi worldspace is stored. Whenever you mod the Kenshi worldspace in-game, you generate leveldata. All leveldata files are able to be opened in the FCS, though it is recommended when initially starting to mod to stick with the in-game editor for world edits as it is more intuitive.": "<1>Leveldata</1> — место, где хранятся сведения о мире Kenshi. Каждый раз, когда вы меняете мир прямо в игре, создаются такие файлы. Все их можно открыть в FCS, но новичкам для правок мира советуют внутриигровой редактор: он понятнее.",
+ "There are three types of leveldata files that generate with two specific file types:": "Есть три вида файлов leveldata и два типа файлов:",
+ "Interiors.level is where all edits to the interiors of structures are stored.": "В Interiors.level хранятся все изменения внутри построек.",
+ "Leveldata.level is where all information on towns and their coordinates are stored.": "В Leveldata.level хранятся все сведения о городах и их координаты.",
+ "Zone.#.#.zone is where all information on buildings and structures are stored. These files generate anytime an edit is made to a specific zone.": "В Zone.#.#.zone хранятся все сведения о зданиях и постройках. Эти файлы создаются при каждой правке определённой зоны.",
+ "In Kenshi, zones are organized as grid tiles on the map, ranging from values of 0 to 63. The first numerical value is the horizontal or column position of a zone tile. The second numerical value is the vertical or row position of a zone tile.": "Зоны в Kenshi — это клетки сетки на карте с номерами от 0 до 63. Первое число — столбец (положение по горизонтали), второе — строка (положение по вертикали).",
+ "https://steamcommunity.com/app/233860/discussions/0/4356743502307270114/": "https://steamcommunity.com/app/233860/discussions/0/4356743502307270114/"
+}

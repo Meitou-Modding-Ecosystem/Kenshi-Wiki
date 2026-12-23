@@ -1877,7 +1877,11 @@
   "Damage vs <1>Animals</1>": "Урон по <1>животным</1>",
   "Damage vs <1>Humans</1>": "Урон по <1>людям</1>",
   "Damage vs <1>Robots</1>": "Урон по <1>роботам</1>",
-  "Damage vs Special": "Урон по особым целям"
+  "Damage vs Special": "Урон по особым целям",
+  "by Cattrina": "Автор: Cattrina",
+  "This page is a candidate for deletion.": "Эта страница предложена к удалению.",
+  "If you disagree with its deletion, please explain why at <1>Category talk:Candidates for deletion</1> or improve the page and remove the <2/> tag.": "Если вы не согласны, объясните почему на странице <1>Category talk:Candidates for deletion</1> или улучшите статью и уберите метку <2/>.",
+  "Remember to check what links here and <1>the page history</1> before deleting.": "Перед удалением проверьте, что сюда ссылается, и <1>историю страницы</1>."
  },
  "patterns": [
   [
