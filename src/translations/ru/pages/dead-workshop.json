@@ -1,0 +1,9 @@
+{
+ "This article is about the Dead Workshop. For the Deadland Workshop in Deadlands, see <1>Deadland Workshop</1>": "Эта статья о Старой мастерской. О мастерской в Гиблых землях см. <1>Мастерская в пустоши</1>",
+ "<1>Dead Workshop</1> is an <2>Ancient Location</2> in The Pits East. This workshop is a large, hangar-like structure.": "<1>Старая мастерская</1> — <2>древнее место</2> в зоне Восточные каньоны. Это большое здание, похожее на ангар.",
+ "This location is one of the few reliable places to obtain <1>Engineering Research</1>. Similar locations are the <2>Deadland Workshops</2>, <3>Post-Ancient Workshop</3>, and <4>Workshop Complex</4>. All of them can be marked by reading the <5>Engineers <6>Map</6></5>": "Это одно из немногих мест, где наверняка можно найти <1>Инженерные исследования</1>. Похожие места: <2>мастерские в пустоши</2>, <3>Не-древняя мастерская</3> и <4>Цеховый комплекс</4>. Все их можно отметить на карте, прочитав <5>Инженерную <6>карту</6></5>",
+ "There is a deep square pool in front of the workshop. It is big enough to be visible on the map but is partially covered by the workshop’s icon.": "Перед мастерской есть глубокий квадратный бассейн. Он такой большой, что виден на карте, хотя его частично закрывает значок мастерской.",
+ "This location can spawn 0 to 10 units named <1>Soldierbot</1>": "Здесь может появиться от 0 до 10 юнитов под названием <1>Солдабот</1>",
+ "Although their name is Soldierbot they are actually <1>Screamer MKI</1>s.": "Хотя их и зовут солдаботами, на самом деле это <1>Крикуны МкI</1>.",
+ "Workshop with 0 to 10 Soldierbots": "Мастерская, где от 0 до 10 солдаботов"
+}

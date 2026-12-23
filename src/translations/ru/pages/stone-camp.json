@@ -1,0 +1,12 @@
+{
+ "<1>Stone Camp</1> is a town in <2>The Great Desert</2> which is controlled by the <3>Slave Traders</3>. It lies directly on the path and nearly half-way between <4>Stoat</4> and <5>Sho-Battai</5>. Stone Camp is essentially a slave worker camp where slaves toil in many <6>Stone Mines</6>. This location is home to <7>Slave Master Haga</7>. It can be discovered by reading the <8>Map of the United Cities (Central Territories)</8>": "<1>Каменный лагерь</1> — город <3>Рабовладельцев</3> в зоне <2>Великая пустыня</2>. Он стоит прямо на дороге, почти на полпути между <4>Стоатом</4> и <5>Шо-Баттаи</5>. По сути это рабочий лагерь, где рабы трудятся во множестве <6>каменоломен</6>. Здесь живёт <7>хозяин Хага</7>. Лагерь можно открыть, прочитав <8>Карту Союзных Городов (Центр)</8>",
+ "This Slave Camp provides supply lines to <1>Stoat</1>, <2>Heng</2>, <3>Trader’s Edge</3>, and ostensibly some of the <4>northern Samurai Army</4>": "Этот рабский лагерь снабжает <1>Стоат</1>, <2>Хэн</2> и <3>Край Торговца</3>, а также, видимо, часть <4>северной армии самураев</4>",
+ "Despite featuring buildings labeled “<1>Slaver Bar</1>”, there is no vendor in these ‘bars’ and therefore <2>slave recruits</2> do not spawn.": "Здесь есть здания с названием <1>«Бар работорговцев»</1>, но торговца в этих «барах» нет, поэтому <2>рекруты-рабы</2> не появляются.",
+ "<1>Small Shack</1> x4 (Cages x3 and Power Station Small)": "<1>Сарайчик</1> x4 (клетки x3 и малая электростанция)",
+ "<1>Stone Processor</1> III x2": "<1>Обработка Камня</1> III x2",
+ "Wind Turbine": "Ветрогенератор",
+ "<1>Stone Mines</1> x10 (type I and IV)": "<1>Каменоломни</1> x10 (типов I и IV)",
+ "2 Iron Nodes outside the walls": "2 железные жилы за стенами",
+ "If <1>Slave Master Haga</1> is <2>killed or imprisoned</2>, the <3>Stone Camp</3> falls to ruins. All inhabitants are dead or missing in this override.": "Если <1>хозяин Хага</1> <2>убит или в тюрьме</2>, <3>Каменный лагерь</3> придёт в запустение. Все жители при этом погибнут или исчезнут.",
+ "<1>Bast (Zone)</1> and <2>The Great Desert</2> malnourished <3>Samurai Rogue</3> spawns are directly tied with <4>Slave Master Haga</4> and the Stone Camp he resides in.": "Появление голодающих <3>самураев-бандитов</3> в зонах <1>Мочалка</1> и <2>Великая пустыня</2> напрямую зависит от <4>хозяина Хаги</4> и Каменного лагеря, где он живёт."
+}

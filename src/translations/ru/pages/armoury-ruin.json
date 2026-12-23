@@ -1,0 +1,8 @@
+{
+ "Greyshelf (Northern Armoury Ruin)": "Серый шельф (северные развалины арсенала)",
+ "Greyshelf (Eastern Armoury Ruin)": "Серый шельф (восточные развалины арсенала)",
+ "<1>Armoury Ruins</1> are <2>Lost Armouries</2> which have been damaged and are no longer securely locked. They may still have some of the loot which Lost Armouries contain. They are not guarded by <3>Security Spiders</3> in the way which Lost Armouries are.": "<1>Развалины арсенала</1> — это повреждённые <2>затерянные арсеналы</2>, которые больше не заперты как следует. В них ещё может оставаться часть той же добычи. В отличие от затерянных арсеналов, <3>охранные пауки</3> их не сторожат.",
+ "<1>Greyshelf</1> (Northern Armoury Ruin)": "<1>Серый шельф</1> (северные развалины арсенала)",
+ "<1>Greyshelf</1> (Eastern Armoury Ruin)": "<1>Серый шельф</1> (восточные развалины арсенала)",
+ "Sometimes the items may not load in correctly which may lead to double the spawns (Double the items listed here) or nothing at all.": "Иногда вещи загружаются неправильно, и тогда их оказывается вдвое больше, чем указано здесь, или не оказывается вовсе."
+}

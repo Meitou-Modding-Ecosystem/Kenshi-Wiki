@@ -1,0 +1,9 @@
+{
+ "A skeleton, I see... If you want to join us, the doctor can cure you of your skinless ways. You'll need to speak to Savant. Savant is the greatest master of science in all the land, he has shown us the way, the truth of the evil skeleton and how we can undergo the skinning transformation in human's purest form.": "А, скелет… Если хочешь присоединиться, доктор излечит тебя от бескожести. Тебе нужно поговорить с Савантом. Савант — величайший учёный во всех землях, он показал нам путь: правду о злых скелетах и о том, как пройти превращение и обрести кожу, самую чистую форму человека.",
+ "Skin Bandit, if a <1>Skeleton</1> Player Character triggers dialogue": "Кожаный бандит, если диалог начинает <1>скелет</1> под управлением игрока",
+ "<1>Skinhouse</1> is a location controlled by the <2>Skin Bandits</2>. These locations include <3>Peeler Machines</3>": "<1>Дома кожи</1> принадлежат <2>Кожаным бандитам</2>. В них стоят <3>шелушильни</3>",
+ "5x Skin House (1) (8 ~ 12 <1>Skin Bandits</1>": "5x Skin House (1) (8 ~ 12 <1>бандитов</1>",
+ "<1>Items</1> in relative order of likelihood:": "<1>Вещи</1> примерно в порядке вероятности:",
+ "<1>Skinhouses</1> can be affected by multiple <2>World States</2> to produce the following <3>Town Overrides</3>": "На <1>Дома кожи</1> влияют несколько <2>состояний мира</2>, которые вызывают следующие <3>изменения города</3>",
+ "The “destroyed” overrides of <1>Skinhouses</1> and the <2>Skinhouse HQ</2> are the only <3>FCS</3> items of type “Town” in use which are not assigned to any faction. In practice, though, the game treats them as if they still belonged to the <4>Skin Bandits</4>": "«Разрушенные» варианты <1>Домов кожи</1> и <2>штаба Дома Кожи</2> — единственные используемые записи <3>FCS</3> типа «Town», у которых не указана фракция. Но на деле игра обращается с ними так, будто они всё ещё принадлежат <4>Кожаным бандитам</4>"
+}
