@@ -1,0 +1,22 @@
+{
+ "Rrrrh... Kill... Eyegore... Kill! Rrrrrrh!": "Р-р-рх... Убить... Вырвиглаз... Убить! Р-р-р-рх!",
+ "<1>Eyegore’s Assault</1> (also shown in-game as “Eyegore Assault” instead) is an <2>Event</2> that can trigger if the player has killed or kidnapped <3>Emperor Tengu</3>, <4>Longen</4>, or as a retaliation for defeating the <5>Elite Hunter Assault</5> event.": "<1>«Атака Вырвиглаза»</1> (в игре встречается и как «Eyegore Assault») — <2>событие</2>, которое может произойти, если игрок убил или похитил персонажа <3>Император Тэньгу</3> или <4>Лонген</4>, либо как месть за победу в событии <5>«Атака элитных охотников»</5>.",
+ "50-200% chance": "шанс 50–200%",
+ "11,000-99,999 meters": "11 000–99 999 метров",
+ "5,000-99,999 meters": "5 000–99 999 метров",
+ "<1>Elite Hunter Assault</1> 24-72 hours, 0-40% chance": "<1>«Атака элитных охотников»</1> через 24–72 часа, шанс 0–40%",
+ "In the scenario of a Tengu trigger, it will have a 200% chance to trigger each day anywhere on the map, as its range is more than 3x the size of the map.": "Если причина — Тэньгу, шанс 200% в день в любом месте карты: дальность события больше чем втрое превышает размер карты.",
+ "For a Longen trigger, it will have a 50% chance to trigger within 5,000 meters, and the chance will scale down with distance until it reaches a 0% chance at 11,000 meters.": "Если причина — Лонген, шанс 50% в пределах 5 000 метров; с расстоянием он снижается и на 11 000 метров падает до 0%.",
+ "Killing or capturing <1>Eyegore</1> will stop the events from being triggered. In addition, killing or capturing <2>Tengu</2>, <3>Inaba</3>, <4>Nagata</4>, <5>Yoshinaga</5>, <6>Sanda</6>, <7>Tsugi</7> will stop the Longen or Tengu triggered variants.": "Если <1>Вырвиглаз</1> убит или схвачен, эти события прекращаются. Варианты за Лонгена и Тэньгу прекращаются и тогда, когда убиты или схвачены все: <2>Тэньгу</2>, <3>Инаба</3>, <4>Нагата</4>, <5>Йошинага</5>, <6>Санда</6>, <7>Суги</7>.",
+ "Once triggered, the <1>United Cities</1> or <2>Traders Guild</2> will launch an assault on the player’s base. The forces making up the assault will differ drastically depending on the trigger.": "Когда событие началось, <1>Союзные Города</1> или <2>Гильдия Торговцев</2> нападают на базу игрока. Состав нападающих сильно зависит от причины.",
+ "Tengu triggered assault will consist of 3-9 squads (80 individuals set).": "За Тэньгу приходят 3–9 отрядов (задано 80 человек).",
+ "Longen triggered assault will consist of 2 squads (20 individuals set)": "За Лонгена приходят 2 отряда (задано 20 человек)",
+ "Retaliation trigger will consist of 2-4 squads. (35 individuals set)": "В качестве мести приходят 2–4 отряда (задано 35 человек)",
+ "The squad composition will have": "Состав отряда:",
+ "<1>Eyegore</1>, 1 <2>Samurai Captain</2>, 2 <3>Samurai Sergeants</3>, 3 <4>Samurai Heavies</4>, 1 <5>Samurai Scout</5>, 10 <6>Samurai</6>": "<1>Вырвиглаз</1>, <2>самурай-капитан</2> (1), <3>самураи-сержанты</3> (2), <4>крепкие самураи</4> (3), <5>самурай-скаут</5> (1), <6>самураи</6> (10)",
+ "The remaining squads have two possible variants they can spawn as. With the 1st one spawning more frequently than the latter.": "У остальных отрядов два возможных варианта; первый встречается чаще второго.",
+ "<1>Samurai Sergeant</1>, 1-3 <2>Samurai Scouts</2>, 10-15 <3>Samurai</3>, 8-20 <4>Samurai Conscripts</4>": "<1>самурай-сержант</1>, <2>самураи-скауты</2> (1–3), <3>самураи</3> (10–15), <4>самураи-призывники</4> (8–20)",
+ "<1>Samurai Sergeant</1>, 1-3 <2>Samurai Scouts</2>, 5-8 <3>Samurai</3>, 1-4 <4>Samurai Conscripts</4>": "<1>самурай-сержант</1>, <2>самураи-скауты</2> (1–3), <3>самураи</3> (5–8), <4>самураи-призывники</4> (1–4)",
+ "Once the assault arrives Eyegore and his Samurai will have a short conversation, usually differing depending on the trigger source or faction relations. And then Eyegore and his soldiers will attack.": "Прибыв, Вырвиглаз и его самураи коротко переговариваются; слова обычно зависят от причины события и отношений фракций. Затем Вырвиглаз и его солдаты атакуют.",
+ "If victorious, the assault should leave the base shortly afterward. If defeated and it was a Longen or Tengu trigger, there will be a 40% chance to trigger an <1>Elite Hunter Assault</1> in 24-72 hours. If it was a retaliation trigger, nothing else will trigger.": "Победив, нападающие вскоре должны уйти с базы. Если они побеждены, а причиной были Лонген или Тэньгу, с шансом 40% через 24–72 часа начнётся событие <1>«Атака элитных охотников»</1>. Если это была месть, больше ничего не последует."
+}
