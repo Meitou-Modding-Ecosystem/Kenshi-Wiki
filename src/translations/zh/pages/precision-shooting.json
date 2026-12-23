@@ -1,0 +1,10 @@
+{
+ "Values": "数值",
+ "-Ranged-": "- 远程 -",
+ "-Friendly fire avoidance": "-避免误伤友军",
+ "-Accidentally shooting your friends": "-不小心射中自己的朋友",
+ "<1>Description:</1><2/>When using ranged weapons, this is your ability to avoid accidentally shooting your allies. Nothing worse than accidentally getting shot in the back by your own friends. It's adversely affected when you have injuries, however.": "<1>描述：</1><2/>使用远程武器时，这是你避免误射盟友的能力。没有什么比被自己的朋友不小心从背后射中更糟的了。不过，受伤时它会受到不利影响。",
+ "<1>Precision Shooting</1> is a <2>stat</2> which is used during ranged combat. Using <3>Crossbows</3> and <4>Turrets</4> can train this skill.": "<1>精准射击</1>是远程战斗中使用的<2>属性</2>。使用<3>十字弩</3>和<4>炮塔</4>可以训练这项技能。",
+ "Affects friendly fire avoidance at 1.5% per one point of Precision Shooting. It’s affected by armor that modifies the “crossbows” stat.": "每 1 点精准射击使避免误伤友军的能力提高 1.5%。它受修改“十字弩”属性的铠甲影响。",
+ "Keep in mind, Precision Shooting is reduced during <1>Duststorms</1>, with head injuries and while firing in the dark.": "请记住，在<1>沙尘暴</1>期间、头部受伤时以及在黑暗中射击时，精准射击会降低。"
+}

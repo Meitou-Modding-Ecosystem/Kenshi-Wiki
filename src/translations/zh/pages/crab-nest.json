@@ -1,0 +1,5 @@
+{
+ "<1>Crab Nests</1> are randomly spawning animal <2>Nests</2>. They can spawn in <3>Greenbeach</3>, <4>Howler Maze</4>, and <5>The Unwanted Zone</5>": "<1>螃蟹巢穴</1>是随机刷新的动物<2>巢穴</2>。它们可以在<3>绿色海岸</3>、<4>咆哮迷宫岛</4>和<5>厌恶区域</5>刷新",
+ "This squad can contain 5 to 30 <1>Crabs</1>. They spawn with age multipliers between 0.15x and 0.4x.": "该小队可包含 5 到 30 只<1>螃蟹</1>。它们刷新时的年龄倍率在 0.15x 到 0.4x 之间。",
+ "Nests have a habit of (For whatever reason) spawning in the minimum population a decent percent of the time.": "（出于某种原因）巢穴常常以最少数量刷新。"
+}

@@ -1,0 +1,4 @@
+{
+ "Waystations": "中继站",
+ "<1>Adventurer Mechanical Shop</1> is a shop which sells all crops except for <2>Riceweed</2> and construction materials. This shop is also capable of spawning <3>Artifacts</3>, as such it may spawn items not in the list. These items, however, will not respawn when the shop restocks. Towns marked with an asterisk (*) will have the shop spawn artifacts.": "<1>冒险者机械商店</1>是一家出售除<2>水稻</2>以外所有作物以及建筑材料的商店。这家商店还能刷新<3>文物</3>，因此可能刷新列表之外的物品。不过，这些物品在商店补货时不会再次刷新。带星号 (*) 的城镇中，该商店会刷新文物。"
+}

@@ -1,0 +1,15 @@
+{
+ "Fog prince squad (5 in Fog Islands/3 otherwise)": "Fog prince squad (5 in Fog Islands/3 otherwise)",
+ "Fog hive nest (25)": "Fog hive nest (25)",
+ "Invasions": "入侵",
+ "<1>Fog Deathyards</1> are randomly spawning camps, similar to animal <2>Nests</2>. They can spawn in the <3>Fog Islands</3>. They consist of a series of <4>Torch Posts</4>, stakes decorated with bones, and <5>Prisoner Poles</5>": "<1>雾人死亡场</1>是随机刷新的营地，类似于动物<2>巢穴</2>。它们可以在<3>雾岛</3>刷新。它们由一系列<4>火把柱</4>、饰有骨头的木桩和<5>囚犯杆</5>组成",
+ "Humanoids knocked unconscious near enough to a Deathyard are brought to the Prisoner Poles and worshipped by some Fogmen and eaten by others, often at the same time. <1>Fog Princes</1> are often attracted to prisoners and can be found eating the captive.": "在离死亡场足够近的地方被打昏的类人生物会被带到囚犯杆上，被一些雾人崇拜，又被另一些雾人吃掉，往往同时发生。<1>雾人王子</1>常常被囚犯吸引，可以看到他们在吃俘虏。",
+ "There are actually 3 types of Fog Deathyards, one type is found in Fog Islands, one type starts spawning after The Queen’s Death, and the other starts spawning after Phoenix’s death. The latter two are functionally the same but with different conditions, but the one in Fog Islands has more chance to have Fog Prince squads.": "雾人死亡场实际上有 3 种，一种位于雾岛，一种在女王死后开始刷新，另一种在菲尼克斯死后开始刷新。后两种功能相同但条件不同，而雾岛的那种有更大几率出现雾人王子小队。",
+ "This squad contains a <1>Fog Prince</1> and 3 to 5 <2>Fog Heavies</2>": "该小队包含一名<1>雾人王子</1>和 3 到 5 名<2>重雾人</2>",
+ "This squad can contain from 13 to 25 <1>Fogman</1> characters.": "该小队可包含 13 到 25 名<1>雾人</1>角色。",
+ "No items spawn at a Fog Deathyard.": "雾人死亡场不会刷新物品。",
+ "After certain faction leaders are killed or captured, Fog Deathyards can spawn in their territory.": "某些派系领袖被杀死或抓获后，雾人死亡场可能在其领土上刷新。",
+ "A Fog Deathyard Invasion occurs after <1>The Queen</1> is harmed. This invasion spawns in <2>Dreg</2>, <3>Okran’s Gulf</3>, and <4>Vain</4>": "<1>女王</1>受到伤害后会发生雾人死亡场入侵。这种入侵在<2>渣滓</2>、<3>奥克兰之湾</3>和<4>虚荣谷</4>刷新",
+ "A Fogman Nest Invasion spawns in <1>Okran’s Gulf</1> after the <2>Holy Lord Phoenix</2> is harmed.": "<2>圣主菲尼克斯</2>受到伤害后，雾人巢穴入侵会在<1>奥克兰之湾</1>刷新。",
+ "It is possible for both The Queen and Phoenix’s death to overlap with each other at Okran’s Gulf, although given that both weights are exceedingly high, it wouldn’t make much difference in proportion or frequency.": "女王之死和菲尼克斯之死的效果有可能在奥克兰之湾重叠，不过由于两者的权重都极高，在比例或频率上不会有太大差别。"
+}

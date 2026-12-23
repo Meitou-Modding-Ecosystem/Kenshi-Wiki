@@ -1,0 +1,12 @@
+{
+ "These <1>Unique Recruits</1> spawn as a member of this race.": "这些<1>特殊可招募角色</1>以该种族的成员刷新。",
+ "<1>Skeleton</1> is a <2>Race</2> in Kenshi. It is a subrace of <3>Skeleton</3> and the primary race for <4>Skeleton</4> <5>Playable Characters</5>": "<1>骨人</1>是 Kenshi 中的一个<2>种族</2>。它是<3>骨人</3>的亚种族，也是<4>骨人</4><5>可玩角色</5>的主要种族",
+ "Skeletons do not need to eat, making these characters great for Outpost defense. Skeletons also do not need to use the <1>Swimming</1> statistic as they will always move at 30 units (6.711mph) under water.": "骨人不需要进食，因此这些角色非常适合防守前哨站。骨人也不需要使用<1>游泳</1>属性，因为他们在水下总是以 30 单位（6.711mph）的速度移动。",
+ "Basic skeletons have a healrate of 2, while the skeleton sub-races have a healrate of 3. As healrate is tied to maximum health this means that (Assuming no wear damage) a Skeleton will heal stun damage 4x faster than a Greenlander. Additionally, they have a much lower chance of being hit in the Stomach relative to human and shek characters (but not hivers whose stomach hit chance is even lower).": "基础骨人的治疗速度为 2，而骨人亚种族的治疗速度为 3。由于治疗速度与最大生命值挂钩，这意味着（假设没有磨损损伤）骨人恢复眩晕伤害的速度是绿原之子的 4 倍。此外，与人类和沙克族角色相比，他们腹部被击中的几率要低得多（但不及蜂巢族，后者腹部被击中的几率更低）。",
+ "<1>Disheartened Skeleton</1> (not guaranteed to spawn)": "<1>灰心的骨人</1>（不保证刷新）",
+ "Note: <1>Agnu</1> is a unique skeleton recruit, but technically he is of another race (<2>Soldierbot</2>": "注意：<1>阿格努</1>是一名特殊的骨人可招募角色，但严格来说他属于另一个种族（<2>骨人战士</2>",
+ "The Holy Nation has a racial distrust for the Skeletons due to their religious beliefs and will attack Skeletons on sight.": "圣国因其宗教信仰而对骨人怀有种族不信任，见到骨人就会攻击。",
+ "Interestingly The Holy Nation has a neutral faction relation with the Skeletons faction. Of course, they will still attack them on sight due to their race.": "有趣的是，圣国与骨人派系的派系关系为中立。当然，由于种族的缘故，他们仍会见到就攻击。",
+ "The “Skeleton (Race)” is somewhat a misnomer as it refers to a subrace of <1>Skeletons</1>, a sentient race that contains many other different mechanic subraces, including the one that is the subject of this article. While it is the “default” skeleton race from the player’s point of view, it deserves a name of its own within lore to avoid confusion with the others.": "“骨人（种族）”这一名称有些不准确，因为它指的是<1>骨人</1>的一个亚种族，而骨人是一个有感知的种族，包含许多其他不同的机械亚种族，包括本文的主题。虽然从玩家的角度看它是“默认”的骨人种族，但在传说中它应当有自己的名称，以避免与其他种族混淆。",
+ "Interestingly, this particular subrace of Skeleton’s head-type is the only one not found on any of the MkII/MKII variant of Skeletons.": "有趣的是，这一骨人亚种族的头部类型是唯一没有出现在任何 Mk2 骨人变体上的。"
+}
