@@ -1,0 +1,5 @@
+{
+ "A <1>Grog Machine</1> converts <2>Wheatstraw</2> and <3>Water</3> into <4>Grog</4>. It can be constructed after researching <5>Grog Distillation</5> at Tech Level 2. It requires a worker to operate.": "<1>Апарат для грогу</1> перетворює <2>пшеничну солому</2> і <3>воду</3> на <4>грог</4>. Його можна збудувати після дослідження <5>перегонки грогу</5> на технологічному рівні 2. Для роботи потрібен працівник.",
+ "It uses 20 <1>Wheatstraw</1> and 1 <2>Water</2> per unit of <3>Grog</3>. Using the Grog Machine trains the <4>Cooking</4> stat and is affected by the cooking time reduction multiplier that a higher Cooking level brings.": "На одиницю <3>грогу</3> він витрачає 20 <1>пшеничної соломи</1> і 1 <2>воду</2>. Користування апаратом для грогу тренує навичку <4>куховарство</4>, і на нього діє множник скорочення часу готування від вищого рівня куховарства.",
+ "Be aware, for most settlements assigning your chef to make Grog as an automatic job will swiftly drain your supplies of Wheatstraw.": "Зважте: у більшості поселень, якщо доручити кухарю робити грог як автоматичну роботу, він швидко вичерпає ваші запаси пшеничної соломи."
+}

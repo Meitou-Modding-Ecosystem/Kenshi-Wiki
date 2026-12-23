@@ -1,0 +1,11 @@
+{
+ "A wheat farm produces <1>Wheatstraw</1>, it can be farmed in Arid <2>Environments</2> at 60% efficiency and green biomes at 100% efficiency. It takes ten wheatstraw to make one strawflour, if you’re going to survive on bread then you will need to make it a priority to get a lot of wheat farms up and running.": "Пшенична ферма вирощує <1>пшеничну солому</1>; її можна вирощувати в посушливих <2>середовищах</2> з ефективністю 60% і в зелених біомах з ефективністю 100%. На одне солом'яне борошно йде десять пшеничної соломи, тож якщо збираєтеся жити на хлібі, вам слід першочергово налагодити багато пшеничних ферм.",
+ "Costs 10 Wheatstraw to build": "Для будівництва потрібно 10 пшеничної соломи",
+ "Takes 24 in game hours to fully grow at 100% fertility": "Повністю виростає за 24 ігрові години при 100% родючості",
+ "Must be harvested within 48 in game hours": "Треба зібрати протягом 48 ігрових годин",
+ "Costs 25 Wheatstraw to build, 15 to upgrade from Wheat Farm S": "Для будівництва потрібно 25 пшеничної соломи, 15 для покращення з пшеничної ферми S",
+ "Costs 40 Wheatstraw to build, 15 to upgrade from Wheat Farm M": "Для будівництва потрібно 40 пшеничної соломи, 15 для покращення з пшеничної ферми M",
+ "Costs 60 Wheatstraw to build, 20 to upgrade from Wheat Farm L": "Для будівництва потрібно 60 пшеничної соломи, 20 для покращення з пшеничної ферми L",
+ "Takes 24 (25?) in game hours to fully grow": "Повністю виростає за 24 (25?) ігрові години",
+ "Takes ~2.4 in game minutes for each plant to harvest, so ~4 hours for a full farm, not considering moving of the farmer": "Збір кожної рослини триває ~2,4 ігрової хвилини, тож ~4 години на всю ферму, не враховуючи переходів фермера"
+}

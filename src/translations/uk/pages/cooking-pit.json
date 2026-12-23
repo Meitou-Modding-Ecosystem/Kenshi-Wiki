@@ -1,0 +1,4 @@
+{
+ "<1>Cooking Pit</1> usually found in <2>Cannibals</2> camps, also with some of the Prisoner Pole beside it. The function of Cooking Pit is to cook the prisoner or the victim of cannibals, but it also functions as <3>Corpse Furnace</3>": "<1>Яма для готування</1> зазвичай трапляється в таборах <2>канібалів</2>, часто поруч зі стовпом для в'язнів. Яма для готування призначена готувати в'язня чи жертву канібалів, але вона також працює як <3>піч для трупів</3>",
+ "When disposing a corpse using the Cooking Pit, there will be a floating “Cooking” line as opposed to showing “Incinerating” when using a typical Corpse Furnace.": "Коли позбуваєтеся трупа в ямі для готування, над нею з'являється напис «Готування» замість «Спалювання», як у звичайній печі для трупів."
+}

@@ -1,0 +1,22 @@
+{
+ "Armour and Clothing Produced": "Броня й одяг, що виготовляються",
+ "The <1>Leather Armour Crafting Bench</1> is a crafting <2>building</2> type introduced in patch 0.50. This crafting station allows characters to craft both leather-based armour and clothing by hand. Prior to version 0.67.2 the Leather Armour Crafting Bench used <3>Fabric</3> rather than <4>Leather</4> to make armour.": "<1>Верстат для шкіряної броні</1> — тип <2>будівлі</2> виготовлення, доданий у патчі 0.50. На цій станції персонажі можуть вручну виготовляти і шкіряну броню, і одяг. До версії 0.67.2 верстат для шкіряної броні використовував для броні <3>тканини</3>, а не <4>шкіру</4>.",
+ "N.B. <1>Hack Stopper Jacket</1>, <2>Hack Stopper Pants</2> and <3>Sleeveless Dustcoat</3> are not possible to craft without modding.": "Зауважте: <1>куртку «Стоп-рубака»</1>, <2>штани «Стоп-рубака»</2> і <3>пиловик без рукавів</3> без модів виготовити не можна.",
+ "Armour Class": "Клас броні",
+ "Material Type": "Тип матеріалу",
+ "Resources needed to craft": "Ресурси для виготовлення",
+ "Crafting Time": "Час виготовлення",
+ "How to unlock": "Як відкрити",
+ "Assassins Rags": "Лахміття вбивці",
+ "2.125 Leather + 0.425 Fabrics": "2,125 шкіри + 0,425 тканин",
+ "Research needed.": "Потрібне дослідження.",
+ "5.95 Leather + 1.19 Fabrics": "5,95 шкіри + 1,19 тканин",
+ "4.3 Leather + 0.86 Fabrics": "4,3 шкіри + 0,86 тканин",
+ "Research or Blueprint needed.": "Потрібне дослідження чи креслення.",
+ "2.5 Leather + 0.5 Fabrics": "2,5 шкіри + 0,5 тканин",
+ "Available from start.": "Доступно від початку.",
+ "Traders Leathers": "Шкіри торговців",
+ "3.1 Leather + 0.62 Fabric": "3,1 шкіри + 0,62 тканини",
+ "0.6 leather and 0.12 fabric.": "0,6 шкіри й 0,12 тканини.",
+ "Armour and Clothing Produced table": "Таблиця броні й одягу, що виготовляються"
+}

@@ -1,0 +1,7 @@
+{
+ "Camping structures are temporary <1>buildings</1> that can be set up while out travelling. These buildings do not create a <2>player town</2> and therefore do not result in <3>events</3> being drawn to the player. All of the tents require blueprints to be built; the Campfire and Camp Bed do not.": "Табірні споруди — тимчасові <1>будівлі</1>, які можна ставити в дорозі. Ці будівлі не створюють <2>міста гравця</2>, тож не приваблюють до гравця <3>події</3>. Для всіх наметів потрібні креслення; для багаття й похідного ліжка — ні.",
+ "<1>Loading screen tip:</1> You can build a tent out of fabrics to protect yourself from acid rain out in the wilds": "<1>Порада з екрана завантаження:</1> Можна зробити намет із тканин, щоб захиститися від кислотного дощу в дикій місцевості",
+ "Picture": "Зображення",
+ "Materials cost": "Вартість матеріалів",
+ "A flat shelter commonly used on rooftops of the <1>United Cities</1>. Protects from the rain.": "Плаский навіс, який часто ставлять на дахах <1>Об'єднаних Міст</1>. Захищає від дощу."
+}

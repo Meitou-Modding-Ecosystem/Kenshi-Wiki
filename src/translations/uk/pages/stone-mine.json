@@ -1,0 +1,7 @@
+{
+ "Stone Mines are resource production buildings that generate the raw material <1>Raw Stone</1> and directly <2>Building Materials</2> at higher upgrade levels. Stone mines use and level up the <3>Labouring</3> skill of miners. The Hybrid Stone Mine II, at the end of the tech tree, completely removes the need for manual labour.": "Кам'яні шахти — будівлі видобутку ресурсів, що дають сировину <1>сирий камінь</1>, а на вищих рівнях покращення — одразу <2>будматеріали</2>. Кам'яні шахти використовують і прокачують навичку <3>фізична праця</3> шахтарів. Гібридна кам'яна шахта II у кінці дерева технологій повністю позбавляє потреби в ручній праці.",
+ "The amount and rate of stone gathered will be dependent on where the mine is built. A character should use <1>Prospecting</1> to find a suitable location.": "Кількість і швидкість видобутку каменю залежать від місця, де збудовано шахту. Щоб знайти вдале місце, персонажу варто скористатися <1>розвідкою надр</1>.",
+ "Required Research": "Потрібне дослідження",
+ "Maximum": "Максимум",
+ "Default Tech": "Базова технологія"
+}

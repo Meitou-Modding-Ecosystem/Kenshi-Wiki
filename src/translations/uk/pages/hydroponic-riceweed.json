@@ -1,0 +1,4 @@
+{
+ "<1>Hydroponic Vegetables</1> is a <2>Hydroponics</2> bay which grows <3>Riceweed</3>. It can be constructed after researching <4>Hydroponic Riceweed</4>. This building uses and levels characters’ <5>Farming</5> stat. It requires inputs of <6>Power</6> (10 used) and <7>Water</7> to grow.": "<1>Гідропонні овочі</1> — відсік <2>гідропоніки</2>, у якому росте <3>рисовий бур'ян</3>. Його можна збудувати після дослідження <4>гідропонного рисового бур'яну</4>. Ця будівля використовує й прокачує навичку <5>фермерство</5> персонажів. Для росту потрібні <6>енергія</6> (споживає 10) і <7>вода</7>.",
+ "Each growth cycle it produces 18 plants, but each plant harvests for 3 <1>Riceweed</1>, for a total of 54 <2>Riceweed</2> (assuming 100% harvest chance)as of v1.0.68": "За кожен цикл росту вона дає 18 рослин, але кожна рослина приносить 3 <1>рисового бур'яну</1>, загалом 54 <2>рисового бур'яну</2> (за 100% шансу збору) станом на v1.0.68"
+}

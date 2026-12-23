@@ -1,0 +1,9 @@
+{
+ "Automatic Grain Silo Construction Info": "Будівництво автоматичного зернового силосу",
+ "Automatic Grain Silo Building Info": "Відомості про автоматичний зерновий силос",
+ "Grain silos grind <1>Wheatstraw</1> to produce <2>Strawflour</2>, which is solely used to bake <3>Bread</3>. The non-automatic grain silo trains the <4>Farming</4> skill of the operator.": "Зернові силоси мелють <1>пшеничну солому</1> на <2>солом'яне борошно</2>, яке використовують лише для випікання <3>хліба</3>. Неавтоматичний зерновий силос тренує навичку <4>фермерство</4> оператора.",
+ "Requires <1>Automatic Flour Grinding</1> researched": "Потрібне дослідження <1>автоматичного подрібнення борошна</1>",
+ "Estimated Build Time - 6 Hours": "Орієнтовний час будівництва — 6 годин",
+ "Produces - <1>Strawflour</1>": "Виробляє — <1>солом'яне борошно</1>",
+ "Requires - <1>Wheatstraw</1>": "Потребує — <1>пшеничну солому</1>"
+}

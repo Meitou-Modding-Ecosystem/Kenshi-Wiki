@@ -1,0 +1,9 @@
+{
+ "Cactus Farms are <1>Buildings</1> for growing <2>Cactus</2>. Once built, they require water to grow, but no further manpower is needed until harvest time.": "Ферми кактусів — <1>будівлі</1> для вирощування <2>кактусів</2>. Збудовані, вони потребують води для росту, але більше жодної праці до часу збору не треба.",
+ "After harvesting, the farm will continue to produce as long as it has water.": "Після збору ферма вирощуватиме далі, доки має воду.",
+ "When upgrading a farm, any water that was in the farm will remain upon completion of the upgrade. Further, the cactus material cost will only increase by 10 per upgrade. The table shows the amount required to build a farm outright. The “time left to harvest” column only begins to tick down once the crops are ready for harvest.": "Під час покращення ферми вся вода, що була в ній, лишиться після завершення покращення. Крім того, вартість у кактусах за кожне покращення зростає лише на 10. Таблиця показує кількість, потрібну, щоб збудувати ферму з нуля. Стовпчик «час до збору» починає відлік лише тоді, коли врожай готовий до збору.",
+ "Research required - <1>Cactus Farming</1>": "Потрібне дослідження — <1>вирощування кактусів</1>",
+ "Building Upgrade": "Покращення будівлі",
+ "Materials Cost": "Вартість матеріалів",
+ "Produces": "Виробляє"
+}

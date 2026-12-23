@@ -1,0 +1,7 @@
+{
+ "<1>Fabric Loom (cotton)</1> is a <2>crafting</2> building which converts <3>cotton</3> into <4>fabrics</4>. A <5>fabric loom</5> produces <6>fabrics</6>, which can be used in the production of <7>armour</7>, <8>clothing</8>, and <9>weapons</9>. Players can construct this building after researching <10>Fabric Manufacture</10>": "<1>Ткацький верстат (бавовна)</1> — будівля <2>виготовлення</2>, що перетворює <3>бавовну</3> на <4>тканини</4>. <5>Ткацький верстат</5> виробляє <6>тканини</6>, з яких роблять <7>броню</7>, <8>одяг</8> і <9>зброю</9>. Гравці можуть збудувати цю будівлю після дослідження <10>виробництва тканин</10>",
+ "Using the Fabric Loom makes use of and improves the <1>labouring</1> stat.": "Ткацький верстат використовує й покращує навичку <1>фізична праця</1>.",
+ "Manufactures raw fabric from cotton.": "Виробляє сиру тканину з бавовни.",
+ "Fabric Loom (cotton) can be upgraded to Cotton Auto-Loom after researching <1>Automatic Loom (Cotton)</1>": "Ткацький верстат (бавовна) можна покращити до бавовняного автоверстата після дослідження <1>ткацького автоверстата (бавовна)</1>",
+ "There’s a similar building utilising a different plant - <1>Fabric Loom (hemp)</1>": "Є схожа будівля для іншої рослини — <1>ткацький верстат (коноплі)</1>"
+}

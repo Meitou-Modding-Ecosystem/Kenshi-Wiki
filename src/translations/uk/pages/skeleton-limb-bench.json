@@ -1,0 +1,11 @@
+{
+ "Skill Levels": "Рівні навички",
+ "​The <1>Skeleton Limb Bench</1> is a crafting <2>Building</2>. This crafting station allows players to craft <3>Robot Limbs</3> to replace any lost appendages. It is unlocked with the <4>Hiver Skeleton Legs</4> research.": "<1>Верстат для кінцівок скелетів</1> — <2>будівля</2> виготовлення. На цій станції гравці можуть виготовляти <3>роботизовані кінцівки</3>, щоб замінювати втрачені. Його відкриває дослідження <4>скелетних ніг вуликівців</4>.",
+ "Produces - <1>Robot Limbs</1>": "Виробляє — <1>роботизовані кінцівки</1>",
+ "Requires - Electrical Components, Iron Plate, Steel Bar, Robotic Component": "Потребує — електричні компоненти, залізну пластину, сталевий злиток, робототехнічний компонент",
+ "The quality outcome for any crafted limbs is based on crafter’s <1>robotics</1> level.": "Якість виготовлених кінцівок залежить від рівня <1>робототехніки</1> майстра.",
+ "Just like <1>armour and</1> <2>weapon smithing</2>, it is possible to crit a higher grade level. Although the chance does not display in the queue window.": "Як і під час <1>кування броні й</1> <2>зброї</2>, можна з критичним успіхом отримати вищий ґатунок. Хоча шанс у вікні черги не показано.",
+ "Skeleton Limb Grades by Level": "Ґатунки кінцівок скелетів за рівнем",
+ "The Skeleton Limb Bench was introduced in version 0.98.4X.": "Верстат для кінцівок скелетів з'явився у версії 0.98.4X.",
+ "Skeleton Limb Grades by Level table": "Таблиця ґатунків кінцівок скелетів за рівнем"
+}

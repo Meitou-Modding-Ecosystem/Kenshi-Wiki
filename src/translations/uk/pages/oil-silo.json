@@ -1,0 +1,4 @@
+{
+ "As of version 1.0.0 the <1>Oil Silo</1> is currently not implemented in the base game. It is however possible to access and build the <2>Oil Silo</2> by using the in-game editor (Shift + F12). This building can be found under the ‘Mining’ section in the build menu.": "Станом на версію 1.0.0 <1>нафтовий силос</1> не реалізовано в базовій грі. Утім, отримати доступ до <2>нафтового силосу</2> й збудувати його можна через внутрішньоігровий редактор (Shift + F12). Цю будівлю можна знайти в розділі «Видобуток» меню будівництва.",
+ "Although certain building types like the Generator require fuel, the <1>Oil Silo</1> is not used in the process.": "Хоча деякі типи будівель, як-от генератор, потребують палива, <1>нафтовий силос</1> у цьому процесі не використовується."
+}
