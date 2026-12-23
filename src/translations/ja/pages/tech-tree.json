@@ -1,0 +1,11 @@
+{
+ "Note": "注記",
+ "The research-tree diagram described in this article is missing from the imported copy. The authors’ notes and qualified totals are preserved below.": "この記事で説明されている研究の系統図は、取り込まれた写しには含まれていない。作者たちの注記と、条件付きの合計は、以下に残してある。",
+ "User:Skelliboi: I made up a quick tech tree based off of the wiki information as of 02/16/2020 I think it is accurate for 1.0.40 build if it is not I can try to edit it at a later date since I have been unable to find a tech tree myself in the 7 years I’ve played I got frustrated and did it myself. I don’t care if you spread it I’m not here for recognition I’m here as a lover of the game.": "User:Skelliboi：2020年2月16日時点の wiki の情報をもとに、簡単な技術ツリーを作った。1.0.40 のビルドには合っていると思う。違っていたら、後日編集してみる。遊んできた7年の間、技術ツリーをどこにも見つけられず、しびれを切らして自分で作った。広めてもらって構わない。名を売りたいわけじゃなく、このゲームを愛する者としてここにいる。",
+ "User:FrankieWuzTaken: Removed a few research which no longer exist. Fixed some typos… Quite shoddily to be honest but hey it gets the job done. Also moved Lockpicking 3 to Technology 4 section as well as listed all materials needed for each research. Lone researches with “,” after an item means it uses the two items listed. The lines show which research uses those materials. The Red lines just split up some materials to make it less confusing. Research with multiple “levels” like Advanced Battery Capacity show the materials in order. So the first one is for the first level shown and so on.": "User:FrankieWuzTaken：もう存在しない研究をいくつか削除した。誤字もいくつか直した…正直かなり雑だが、まあ用は足りる。それから、Lockpicking 3 を「技術 4」の節へ移し、各研究に必要な素材をすべて書き出した。単独の研究でアイテムの後に「,」があるものは、書かれている2つのアイテムを使うという意味である。線は、どの研究がその素材を使うかを示す。赤い線は、混乱しにくいようにいくつかの素材を分けているだけである。バッテリー容量(上級)のように複数の「レベル」がある研究は、素材を順番に示している。つまり最初のものが最初のレベルの分、という具合である。",
+ "Major props to Skelliboi for making this in the first place.": "そもそもこれを作ってくれた Skelliboi に、大きな拍手を。",
+ "Counting the amount of books, ancient science books, engineering research and AI cores showed in the tech tree (Not sure if i counted right) are:": "技術ツリーに示されている本、古代の科学書、工学研究書、AIコアの数を数えると（正しく数えられたかは分からない）、次のようになる：",
+ "Engineering Researches": "工学研究書",
+ "For adding you need these extra items:": "加えて、次のアイテムが余分に必要になる：",
+ "2x RiceWeed": "稲 2個"
+}

@@ -1,0 +1,8 @@
+{
+ "Deadhive Prince": "デッドハイブ・プリンス",
+ "-Building things<1/>-Repairing things": "-物を建てる<1/>-物を修理する",
+ "<1>Description:</1><2/>The skill at building and repairing structures.": "<1>説明：</1><2/>建造物を建て、修理する技能。",
+ "-Sciences-": "-科学-",
+ "The <1>Engineering</1> skill affects the time it takes to construct buildings and objects. Constructing objects and buildings increases this skill. The <2>construction</2> page has more information on how the engineer skill is used in-game.": "<1>エンジニア</1>の技能は、建物や物を建てるのに掛かる時間に影響する。物や建物を建てると、この技能が上がる。エンジニアの技能がゲーム内でどう使われるかについては、<2>建設</2>のページに詳しい情報がある",
+ "Experience for this skill can be gained by building things, repairing buildings, and by producing <1>Copper Alloy Plates</1> at the <2>Copper Alloy Bench</2>": "この技能の経験値は、物を建てること、建物を修理すること、そして<2>銅合金の作業台</2>で<1>銅合金板</1>を作ることで得られる"
+}

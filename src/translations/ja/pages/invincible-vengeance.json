@@ -1,0 +1,18 @@
+{
+ "Hundred Guardians": "シェク百人衆",
+ "You defeated our leader, and denied her death in battle. You dishonor Sheks, you Dishonor all Sheks!": "お前は我らの指導者を倒し、しかも戦いの中での死を与えなかった。お前はシェクを侮辱した、すべてのシェクを侮辱したのだ！",
+ "<1>The Five Invincibles</1> War Leader (Esata captured but not killed)": "<1>不敗の5人</1>の War Leader（エサタが捕らえられ、殺されてはいない場合）",
+ "<1>Invincible Vengeance</1> <2>Event</2> occurs when <3>Esata the Stone Golem</3> is killed/imprisoned, and the player’s outpost is in vicinity of a <4>Shek Kingdom</4> settlement.": "<1>不敗の報復</1>の<2>イベント</2>は、<3>ストーンゴレムのエサタ</3>が殺されるか投獄され、プレイヤーのアウトポストが<4>シェク王国</4>の集落の近くにあると起こる。",
+ "<1>Enemy Hunt</1> 72-150 hours, 80% chance<2/><3>Shek Revenge</3> 72-150 hours, 20-60% chance": "<1>不敗の敵狩り</1> 72～150 時間、確率 80%<2/><3>シェクの復讐</3> 72～150 時間、確率 20～60%",
+ "The campaign has a maximum chance of triggering of 50% within 2,500 meters, which scales down with distance until it hits 0% at 9,000 meters away.": "2,500 m 以内なら最大 50% の確率で発生し、距離とともに下がって 9,000 m 離れると 0% になる。",
+ "The assault’s forces will consist of 4-6 squads each made up of (up to 20 individuals in total):": "襲撃隊は 4～6 つの部隊からなり、それぞれの構成は次のとおり（合計で最大 20 人）。",
+ "The Five Invincible": "不敗の5人",
+ "Amusingly, this can result in more than five members of the <1>Five Invincibles</1> assaulting your base at the same time.": "面白いことに、このため<1>不敗の5人</1>が 5 人よりも多く、同時に拠点を襲ってくることがある。",
+ "Once the assault arrives at your base, the War Leader will give a short speech that changes depending on various factors including the War Leader’s personality, the exact world states, triggered, and player faction size. Then the assault will attack the player’s base, and hunt down any characters within.": "襲撃隊が拠点に到着すると、War Leader が短い演説をする。内容は、War Leader の性格、実際のワールドステート、きっかけ、プレイヤーの勢力の規模など、さまざまな要因で変わる。その後、襲撃隊はプレイヤーの拠点を攻撃し、中にいるキャラクターを狩り出す。",
+ "If the raid is victorious, they will leave shortly after defeating all your characters.": "襲撃隊が勝つと、すべてのキャラクターを倒した後まもなく去る。",
+ "If the raid is defeated, there is a chance to trigger (80%) <1>Enemy Hunt</1> or (20%) <2>Shek Revenge</2> in 72-150 hours.": "撃退すると、72～150 時間後に<1>不敗の敵狩り</1>（80%）か<2>シェクの復讐</2>（20%）が発生することがある。",
+ "If the player is somehow not hostile with the <1>Shek Kingdom</1> despite taking down <2>Esata</2> and fending off this attack, there will be a 60% chance for the <3>Shek Revenge</3> event in 72-150 hours, and 40% chance of no retaliation.": "<2>エサタ</2>を倒してこの攻撃を退けたのに、何らかの理由でプレイヤーが<1>シェク王国</1>と敵対していない場合、72～150 時間後に<3>シェクの復讐</3>のイベントが 60% の確率で発生し、40% の確率で報復はない。",
+ "This event is known as “Shek 5 Invincible Esata killed/ caged” in <1>FCS</1>": "このイベントは「Shek 5 Invincible Esata killed/ caged」という名前になっている（出典：<1>FCS</1>）",
+ "This event has almost the exact same squad composition as <1>Stone Golem’s Revenge</1>": "このイベントの部隊の構成は、次のものとほぼまったく同じである：<1>ストーンゴレムの復讐</1>",
+ "Ironically, despite being the highest-tier level of assaults that Shek Kingdom could field, this assault is notably downsized by around half as compared to <1>Shek Revenge</1>": "皮肉なことに、シェク王国が送り出せる最高の段階の襲撃であるのに、規模は次のものと比べて目立って小さく、約半分である：<1>シェクの復讐</1>"
+}

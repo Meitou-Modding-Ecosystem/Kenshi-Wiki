@@ -1,0 +1,10 @@
+{
+ "Values": "値",
+ "-Ranged-": "-射撃-",
+ "-Friendly fire avoidance": "-味方への誤射の回避",
+ "-Accidentally shooting your friends": "-うっかり味方を撃ってしまう",
+ "<1>Description:</1><2/>When using ranged weapons, this is your ability to avoid accidentally shooting your allies. Nothing worse than accidentally getting shot in the back by your own friends. It's adversely affected when you have injuries, however.": "<1>説明：</1><2/>遠距離武器を使うときに、うっかり味方を撃つのを避ける能力。自分の仲間に後ろから誤って撃たれることほど、ひどいことはない。ただし、負傷していると悪い影響を受ける。",
+ "<1>Precision Shooting</1> is a <2>stat</2> which is used during ranged combat. Using <3>Crossbows</3> and <4>Turrets</4> can train this skill.": "<1>高精度射撃</1>は、遠距離戦で使われる<2>ステータス</2>である。<3>クロスボウ</3>や<4>砲台</4>を使うと、この技能を鍛えられる。",
+ "Affects friendly fire avoidance at 1.5% per one point of Precision Shooting. It’s affected by armor that modifies the “crossbows” stat.": "高精度射撃 1 につき、味方への誤射の回避に 1.5% 影響する。「クロスボウ」のステータスを変える防具の影響を受ける。",
+ "Keep in mind, Precision Shooting is reduced during <1>Duststorms</1>, with head injuries and while firing in the dark.": "高精度射撃は、<1>砂嵐</1>の間、頭を負傷しているとき、暗い中で撃つときに下がることに注意しよう。"
+}

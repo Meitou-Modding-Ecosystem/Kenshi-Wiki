@@ -1,0 +1,17 @@
+{
+ "If the raid is victorious, they will occupy the player’s base, patrolling around it, using the furniture, freeing captives, and imprisoning your characters.": "襲撃隊が勝つと、プレイヤーの拠点を占拠し、周りを巡回し、家具を使い、捕虜を解放し、あなたのキャラクターを投獄する。",
+ "Leave this land, unholy ones! The Lord of Light repels you!": "この地を去れ、不浄の者ども！ 光の主がお前たちを退ける！",
+ "Inquisitor War Leader": "審問官の War Leader",
+ "<1>Holy Nation Assault (Major)</1>, simply referred to as ‘Holy Nation Assault’ in-game, is an <2>event</2> that can occur if the player has defeated the <3>Holy Assault</3>, <4>Holy Nation Assault (Minor)</4>, or <5>Holy Nation Assault (Major)</5> events. It is closely related to, but not to be confused with, two other events of the same name, <6>Holy Nation Assault (Minor)</6>, and <7>Holy Nation Assault (Inquisitor)</7>": "<1>ホーリーネーションの襲撃（大）</1>（ゲーム内では単に「ホーリーネーションの襲撃」と呼ばれる）は、プレイヤーが<3>聖なる襲撃</3>、<4>ホーリーネーションの襲撃（小）</4>、<5>ホーリーネーションの襲撃（大）</5>のどれかのイベントを撃退すると起こることのある<2>イベント</2>である。同じ名前の次の 2 つのイベントと密接に関わるが、混同しないこと：<6>ホーリーネーションの襲撃（小）</6>、<7>ホーリーネーションの襲撃（審問官）</7>",
+ "<1>Holy Nation Assault (Major)</1> 72-200 hours, 30% chance<2/><3>Holy Nation Assault (Inquisitor)</3> 72-200 hours, 20-40% chance": "<1>ホーリーネーションの襲撃（大）</1> 72～200 時間、確率 30%<2/><3>ホーリーネーションの襲撃（審問官）</3> 72～200 時間、確率 20～40%",
+ "The event cannot trigger if the <1>Phoenix</1>, <2>Seta</2>, and <3>Valtena</3> are all killed or captured.": "<1>フェニックス</1>、<2>セタ</2>、<3>ヴァルテナ</3>の全員が殺されるか捕らえられていると、このイベントは発生しない。",
+ "If the requirements above are met, <1>The Holy Nation</1> will send an assault to the player’s outpost in": "上の条件が満たされると、<1>ホーリーネーション</1>がプレイヤーのアウトポストに襲撃隊を送る。それまでの時間は次のとおり",
+ "100-250 hours (~7.3 days) if it was triggered off of a <1>Holy Assault</1> event": "<1>聖なる襲撃</1>のイベントがきっかけなら 100～250 時間（約 7.3 日）",
+ "72-110 hours (~3.8 days) if it was trigger off of a <1>Holy Nation Assault (Minor)</1> event,": "<1>ホーリーネーションの襲撃（小）</1>のイベントがきっかけなら 72～110 時間（約 3.8 日）、",
+ "72-200 hours (~5.7 days) hours if it was triggered off of a <1>Holy Nation Assault (Major)</1> event.": "<1>ホーリーネーションの襲撃（大）</1>のイベントがきっかけなら 72～200 時間（約 5.7 日）。",
+ "The assault will consist of 10-12 <1>Paladins</1>, 1-2 <2>High Paladins</2>, and 4-9 <3>Holy Servants</3> being led by an <4>Inquisitor</4> (set number force of 15).": "襲撃隊は 10～12 人の<1>パラディン</1>、1～2 人の<2>高位のパラディン</2>、4～9 人の<3>ホーリーネーションの召使</3>からなり、<4>審問官</4>が率いる（人数は 15 に設定）。",
+ "After arriving at the outpost, the War Leader will order his men to attack the outpost and the player characters inside it.": "アウトポストに到着すると、War Leader は、アウトポストと中にいるプレイヤーキャラクターを攻撃するよう部下に命じる。",
+ "If the raid is defeated:": "襲撃を撃退した場合：",
+ "There is a 30% chance to trigger another <1>Holy Nation Assault (Major)</1> event in 72-200 hours (~5.7 days)": "30% の確率で、72～200 時間後（約 5.7 日後）にもう一度<1>ホーリーネーションの襲撃（大）</1>のイベントが発生する",
+ "and a 20% or 40% (depending on <1>Valtena’s</1> status, the latter if he is killed/captured) to trigger a <2>Holy Nation Assault (Inquisitor)</2> event in 72-200 hours (~5.7 days).": "そして 20% か 40% の確率で（<1>ヴァルテナの</1>状態による。殺されるか捕らえられていれば後者）、72～200 時間後（約 5.7 日後）に<2>ホーリーネーションの襲撃（審問官）</2>のイベントが発生する。"
+}

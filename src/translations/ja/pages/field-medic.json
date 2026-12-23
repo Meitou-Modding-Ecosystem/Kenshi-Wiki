@@ -1,0 +1,10 @@
+{
+ "-Sciences-": "-科学-",
+ "-First aid skills": "-応急手当の技能",
+ "-Healing people<1/>-Crafting medkits": "-人を治療する<1/>-医療キットを製作する",
+ "<1>Description:</1><2/>This skill saves lives and allows you to stop bleeding wounds and jury-rig critical injuries, allowing characters to continue fighting when they shouldn't. In the long-term however, major injuries require bed rest. A beginner will not only heal wounds more slowly, but will use up all their medkits really quickly.": "<1>説明：</1><2/>この技能は命を救う。出血している傷の血を止め、重傷に応急の処置を施して、本来なら戦えないはずのキャラクターを戦い続けさせることができる。ただし長い目で見れば、重傷にはベッドでの休息が必要である。初心者は傷の治療が遅いだけでなく、医療キットをあっという間に使い切ってしまう。",
+ "<1>Field Medic</1> is a very important <2>stat</2> that directly influences a characters effectiveness at <3>healing</3> and the use of <4>First Aid Kits and Splint Kits</4>. It also determines how effective you are using the advanced types of these items.": "<1>医療</1>はとても重要な<2>ステータス</2>で、キャラクターが行う<3>治療</3>と、<4>応急医療キットと添え木キット</4>の使用の効果に直接影響する。これらのアイテムの上級のものをどれだけ効果的に使えるかも、これで決まる。",
+ "Performing first aid or operating the <1>Medical Workbench</1> will level up a character’s Field Medic stat.": "応急手当を行うか、<1>医療品作業台</1>を使うと、キャラクターの医療のステータスが上がる。",
+ "It is possible to heal any downed enemy or friend. Healing hurt but conscious enemies is not always possible. Installing an <1>artificial limb</1> on a downed enemy will later open up an option to heal that enemy if they were to get hurt again. This option is normally not available when the enemy is still conscious.": "倒れている者は、敵でも味方でも治療できる。負傷していても意識のある敵は、必ずしも治療できるとは限らない。倒れている敵に<1>義肢</1>を取り付けると、その敵が再び負傷したときに、治療する選択肢が出るようになる。この選択肢は、敵に意識がある間は、普通は出ない。",
+ "<1>Loading screen tip:</1> Pressing the MEDIC button will order the selected characters to automatically heal all of their squad. If you shift-click the button he will be assigned to a permanent medic role.": "<1>ロード画面のヒント：</1>「医療士」ボタンを押すと、選んでいるキャラクターは、部隊の全員を自動で治療するようになります。ボタンを Shift キーを押しながらクリックすると、そのキャラクターは常に医療士の役目を受け持ちます。"
+}

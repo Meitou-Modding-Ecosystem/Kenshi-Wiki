@@ -1,0 +1,6 @@
+{
+ "+15 Power to <1>Generator II</1>": "<1>発電機II</1>の電力 +15",
+ "A further 15kw upgrade to all generators.": "すべての発電機を、さらに 15kw 強化する。",
+ "<1>Amplified Generators</1> are <2>Electrics Tech</2> which instantly upgrades <3>Power</3> generators for all of the player’s outposts.": "<1>出電力が増幅された発電機</1>は<2>電機の技術</2>で、プレイヤーのすべてのアウトポストの<3>電力</3>の発電機を即座に改良する。",
+ "Contrary to the description, this upgrade only applies towards the 2nd version of fuel generator.": "説明とは違い、この改良が適用されるのは、燃料発電機の 2 番目のものだけである。"
+}

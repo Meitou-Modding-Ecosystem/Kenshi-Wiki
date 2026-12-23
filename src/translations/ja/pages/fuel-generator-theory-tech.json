@@ -1,0 +1,6 @@
+{
+ "This article has been updated for Kenshi version 0.99.00 (Experimental).": "この記事は Kenshi バージョン 0.99.00（実験版）に合わせて更新されている。",
+ "Small Generator": "小型発電機",
+ "<1>Fuel Generator Theory</1> is <2>Electrics Tech</2> which unlocks the ability to construct <3>Small Generators</3>. Generators consume <4>Fuel</4> to create <5>Power</5>": "<1>火力発電の理論</1>は<2>電機の技術</2>で、<3>小型発電機</3>を建てられるようになる。発電機は<4>燃料</4>を消費して<5>電力</5>を生み出す",
+ "<1>Upgraded Small Generators</1>, <2>Heavy Generator Theory</2>, <3>Amplified Generators</3>": "<1>小型発電機の改良</1>、<2>大型火力発電</2>、<3>出電力が増幅された発電機</3>"
+}

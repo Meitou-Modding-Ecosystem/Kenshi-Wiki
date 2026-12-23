@@ -1,0 +1,20 @@
+{
+ "Hundred Guardian War Leader": "シェク百人衆の War Leader",
+ "Shek Warriors": "シェクの戦士",
+ "Hundred Guardians": "シェク百人衆",
+ "Respect, enemy. Your reputation precedes you... And every Shek warrior wants their turn battling you. But now the turn is mine!": "敬意を表するぞ、敵よ。お前の評判は聞いている... どのシェクの戦士も、お前と戦う番を待っているのだ。だが、今は俺の番だ！",
+ "The <1>Shek Revenge</1> is a recurring base assault <2>event</2> that can occur if you defeat any of the following and is <3>not</3> an ally of the <4>Shek Kingdom</4>": "<1>シェクの復讐</1>は繰り返し起こる拠点への襲撃の<2>イベント</2>で、次のどれかを撃退し、かつ次の勢力の同盟者で<3>ない</3>と起こることがある：<4>シェク王国</4>",
+ "<1>Shek Challengers (Shek Kingdom)</1> 72-200 hours, 60% chance<2/><3>Shek Revenge</3> 72-200 hours, 40-60% chance": "<1>シェクの挑戦者（シェク王国）</1> 72～200 時間、確率 60%<2/><3>シェクの復讐</3> 72～200 時間、確率 40～60%",
+ "<1>Shek Revenge</1> (40%/60%, 72 ~ 200 hours) (~5.7 days)": "<1>シェクの復讐</1>（40%/60%、72～200 時間）（約 5.7 日）",
+ "<1>Enemy Hunt</1> (50%, 72 ~ 150 hours) (~9.25 days)": "<1>不敗の敵狩り</1>（50%、72～150 時間）（約 9.25 日）",
+ "<1>Shek Challengers</1> (100%, 72 ~ 150 hours) (~9.25 days)": "<1>シェクの挑戦者</1>（100%、72～150 時間）（約 9.25 日）",
+ "<1>Invincible Vengeance</1> (20%/60%, 72 ~ 150 hours) (~9.25 days)": "<1>不敗の報復</1>（20%/60%、72～150 時間）（約 9.25 日）",
+ "<1>Stone Golem’s Revenge</1> (30%, 72 ~ 150 hours) (~9.25 days)": "<1>ストーンゴレムの復讐</1>（30%、72～150 時間）（約 9.25 日）",
+ "Once the conditions are met, the <1>Shek Kingdom</1> will launch an assault on the player’s base. This assault will consist of 5 ~ 9 squads each composed of (up to 40 individuals):": "条件が満たされると、<1>シェク王国</1>がプレイヤーの拠点に襲撃を仕掛ける。この襲撃隊は 5～9 つの部隊からなり、それぞれの構成は次のとおり（最大 40 人）。",
+ "Once the squads arrive, the leader will make a short speech before proceeding their attack. If victorious, the assault forces will leave shortly after.": "部隊が到着すると、リーダーが短い演説をしてから攻撃に移る。襲撃隊が勝つと、その後まもなく去る。",
+ "If defeated, there is a 60% chance for the <1>Shek Challengers</1> event to trigger in 72-200 hours. And if possible, another 40% chance to trigger another <2>Shek Revenge</2> event in the same amount of time.": "撃退すると、60% の確率で、72～200 時間後に<1>シェクの挑戦者</1>のイベントが発生する。また、可能な場合は、同じ時間のうちに 40% の確率でもう一度<2>シェクの復讐</2>のイベントが発生する。",
+ "If the conditions for <1>Shek Challengers</1> are not valid, then the <2>Shek Revenge</2> event will have a 60% chance of restarting instead.": "<1>シェクの挑戦者</1>の条件が満たされていない場合は、代わりに<2>シェクの復讐</2>のイベントが 60% の確率で再び起こる。",
+ "This event is known as “Shek Assault Big (loss trigger)” in <1>FCS</1>": "このイベントは「Shek Assault Big (loss trigger)」という名前になっている（出典：<1>FCS</1>）",
+ "Of all assaults that Shek Kingdom launches towards the player, this raid is the most powerful of a standard assault that can be launched without taking down leaders.": "シェク王国がプレイヤーに仕掛けるすべての襲撃の中で、指導者を倒さずに起こる標準の襲撃としては、これが最も強力である。",
+ "This assault is roughly 5x the size of <1>Enemy Hunt</1>": "この襲撃の規模は、次のもののおよそ 5 倍である：<1>不敗の敵狩り</1>"
+}

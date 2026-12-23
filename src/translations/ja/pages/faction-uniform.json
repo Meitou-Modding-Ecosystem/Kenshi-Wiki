@@ -1,0 +1,20 @@
+{
+ "Black Dragon Genin": "ブラックドラゴン下忍",
+ "Empire Noble Guard": "帝国の近衛兵",
+ "High Paladin": "高位のパラディン",
+ "Samurai Captain": "サムライ隊長",
+ "Samurai Heavy": "サムライ重装兵",
+ "Samurai Police": "サムライ憲兵",
+ "Slaver Guard": "奴隷屋の衛兵",
+ "A <1>Faction Uniform</1> is specific <2>Equipment</2> which members of certain <3>Factions</3> wear. Not every faction has a uniform.": "<1>勢力の制服</1>とは、特定の<3>勢力</3>の構成員が着る、特定の<2>装備</2>である。すべての勢力に制服があるわけではない。",
+ "An <1>armour</1> is considered a Faction Uniform if the clothing is _tagge_d as being a uniform of a set faction. Player Characters wearing Faction Uniforms will be considered “<2>in Disguise</2>” and may be arrested by police for <3>Uniform Theft</3>": "<1>防具</1>は、決まった勢力の制服だというタグが衣類に付いていると、勢力の制服とみなされる。勢力の制服を着たプレイヤーキャラクターは「<2>変装中</2>」とみなされ、憲兵に逮捕されることがある。その罪は<3>制服の窃盗</3>である",
+ "Your characters may be allowed to wear a Faction Uniform if you are allied with that particular faction.": "その勢力と同盟していれば、勢力の制服を着ることを許される場合がある。",
+ "Faction Uniforms have a 70% price reduction - for example, a regular <1>Crab Helmet’s</1> base price is c.3,956, but as a faction uniform it is worth only c.1,186.": "勢力の制服は、価格が 70% 下がる。たとえば、普通の<1>クラブヘルメット</1>の基本価格は 3,956 キャットだが、勢力の制服だと約 1,186 キャットの価値しかない。",
+ "These <1>Characters</1> wear Faction Uniforms:": "次の<1>キャラクター</1>が勢力の制服を着ている：",
+ "Flotsam Smith (Not in game)": "浮浪者の鍛冶師（ゲームには登場しない）",
+ "High Servant (Not in game)": "高位の召使（ゲームには登場しない）",
+ "Lord Commander Epson (Not in game)": "司令官エプソン（ゲームには登場しない）",
+ "<1>Police Sergeant</1> (Not in game)": "<1>憲兵軍曹</1>（ゲームには登場しない）",
+ "<1>White Eyebrow</1> (Not in game)": "<1>ホワイトアイブロウ</1>（ゲームには登場しない）",
+ "<1>White Eyebrow Grunt</1> (Not in game)": "<1>ホワイトアイブロウ・グラント</1>（ゲームには登場しない）"
+}

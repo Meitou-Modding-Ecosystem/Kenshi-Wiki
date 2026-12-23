@@ -1,0 +1,5 @@
+{
+ "Smaller lighter generators would work better in environments with low wind, or provide more consistent power where weather is erratic.": "小さくて軽い発電機のほうが、風の弱い環境ではよく働くだろうし、天候の変わりやすい所でも、より安定した電力が得られるだろう。",
+ "<1>Light Wind Generator Theory</1> is <2>Electrics Tech</2> which allows the player to construct <3>Small Wind Generators</3>": "<1>小型風力発電機の理論</1>は<2>電機の技術</2>で、<3>小型風力発電機</3>を建てられるようになる",
+ "Wind generators rely on weather. Players should <1>prospect</1> their surroundings before constructing a wind generator in their <2>Outpost</2> or on the roof of a <3>Player-Owned Building in Town</3>": "風力発電機は天候に左右される。<2>アウトポスト</2>や、<3>町にあるプレイヤーの建物</3>の屋上に風力発電機を建てる前に、周囲を<1>資源調査</1>しておくべきである"
+}

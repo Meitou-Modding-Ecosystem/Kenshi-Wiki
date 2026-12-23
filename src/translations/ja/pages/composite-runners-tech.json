@@ -1,0 +1,7 @@
+{
+ "Bugs": "バグ",
+ "Using a lower friction material for the slide of a crossbow could increase the power by another 5%": "クロスボウの滑走部に摩擦の少ない素材を使えば、威力をさらに 5% 高められるかもしれない",
+ "+5% power to <1>Mounted Crossbow</1> and <2>Mounted Crossbow mkII</2>": "<1>クロスボウ砲台</1>と<2>クロスボウ砲台MkII</2>の威力 +5%",
+ "This research is currently bugged and will not add an additional 5% damage to Mounted Crossbows or Mounted Crossbow MkII if done after <1>Crossbow Turret Strings (Tech)</1>. If done prior to the 10% research, it will be overwritten by it later. If not after the Crossbow Turret Strings research, it will override the 10% bonus with the 5% one until you save/load the game at which point the Crossbow Turret Strings (Tech) multiplier of 1.1x will be used again making this research useless.": "この研究には現在バグがあり、<1>クロスボウ砲台の弦（技術）</1>の後に行うと、クロスボウ砲台にもクロスボウ砲台MkIIにも追加の 5% のダメージは加わらない。10% の研究より先に行うと、後でそちらに上書きされる。クロスボウ砲台の弦の研究の後に行うと、10% のボーナスが 5% のものに置き換わり、セーブして読み込み直すと、クロスボウ砲台の弦（技術）の倍率 1.1x が再び使われるため、この研究は無意味になる。",
+ "Attempts at modding this research to give 1.15x instead of 1.05x will result in the same overwrite of 1.1x after reloading.": "この研究を 1.05x ではなく 1.15x になるよう MOD で変えようとしても、読み込み直した後は同じように 1.1x に上書きされる。"
+}
