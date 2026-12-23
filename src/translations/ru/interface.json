@@ -1425,7 +1425,25 @@
   "World State Routes": "Маршруты по состоянию мира",
   "Harpoon Turrets (Tech)": "Гарпун-турели (технология)",
   "Outpost Type (Tech)": "Тип форпоста (технология)",
-  "Wells (Tech)": "Колодцы (технология)"
+  "Wells (Tech)": "Колодцы (технология)",
+  "TIPS & FACTS": "СОВЕТЫ И ФАКТЫ",
+  "Speed table": "Таблица скорости",
+  "Show/Hide Info": "Показать/скрыть",
+  "(Capital City)": "(столица)",
+  "Find a Shop": "Найти магазин",
+  "Nesting, Roaming": "Гнездится, кочует",
+  "Ability to Research": "Возможность исследовать",
+  "Put Down Character in Bed": "Уложить персонажа в кровать",
+  "Display settings table": "Таблица настроек изображения",
+  "Artifact": "Артефакт",
+  "The Queen of the Western Hive is alive and free": "Королева Западного Улья жива и на свободе",
+  "Allow Crafting Weapon Model:": "Разрешает ковать модель:",
+  "High to Extreme: Maximum": "От высокой до предельной: максимум",
+  "<1>Human</1>, <2>Shek</2>, <3>Hiver</3>": "<1>Человек</1>, <2>Шек</2>, <3>Ройщик</3>",
+  "Waystations": "Путевые станции",
+  "Toothpick": "Зубочистка",
+  "Modding with Meitou": "Моддинг с Meitou",
+  "Recorded portal data": "Записанные данные портала"
  },
  "patterns": [
   [
@@ -1443,6 +1461,250 @@
   [
    "(?:Steam|GOG|Humble Bundle|Nexus Mods|r/Kenshi|Discord|Lo-Fi Games|Facebook|Instagram|English|MeitouClient|Meitou|WebFCS|FCS|Kenshi|Kenshi Wiki)",
    "="
+  ],
+  [
+   "([+-]\\d+ [^,]+), ([+-]\\d+ [^,]+), ([+-]\\d+ [^,]+?)\\.?",
+   "$1, $2, $3"
+  ],
+  [
+   "c\\. ?(\\d[\\d,.]*)",
+   "$1 к."
+  ],
+  [
+   "([+-]\\d+) ([A-Z].+)",
+   "$1 $2"
+  ],
+  [
+   "([+-]\\d+) (<1>.+</1>)",
+   "$1 $2"
+  ],
+  [
+   "<1>(.+)</1> \\(rare, hostile\\)",
+   "<1>$1</1> (редко, враждебны)"
+  ],
+  [
+   "<1>(.+)</1> \\(hostile\\)",
+   "<1>$1</1> (враждебны)"
+  ],
+  [
+   "(\\d+)% chance of <1>(.+)</1>",
+   "<1>$2</1> (вероятность $1%)"
+  ],
+  [
+   "Adapted from <1>(.+)</1>, by <2>Kenshi Wiki’s Fandom contributors</2>, under <3>(.+)</3>",
+   "По материалу <1>$1?</1>, авторы — <2>участники Kenshi Wiki на Fandom</2>, лицензия <3>$2?</3>"
+  ],
+  [
+   "(.+) blueprint: (.+) hours? at tech level (\\d+); the blueprint is worth c\\. (.+)\\.",
+   "Чертёж «$1»: $2 ч на техническом уровне $3; чертёж стоит около $4."
+  ],
+  [
+   "<1>(.+)</1> research: (.+) hours? at tech level (\\d+); costs <2>(.+)</2>; needs <3>(.+)</3>",
+   "Исследование <1>«$1»</1>: $2 ч на техническом уровне $3; цена: <2>$4</2>; требуется <3>«$5»</3>"
+  ],
+  [
+   "<1>(.+)</1> research: (.+) hours? at tech level (\\d+); costs <2>(.+)</2>",
+   "Исследование <1>«$1»</1>: $2 ч на техническом уровне $3; цена: <2>$4</2>"
+  ],
+  [
+   "(\\d+) Engineering Research(?:es)?",
+   "Инженерные исследования: $1"
+  ],
+  [
+   "(\\d+) Ancient Science Books?",
+   "Древние научные книги: $1"
+  ],
+  [
+   "(\\d+) AI Cores?",
+   "Ядра ИИ: $1"
+  ],
+  [
+   "(\\d+) Books?",
+   "Книги: $1"
+  ],
+  [
+   "(.+) building properties",
+   "Свойства постройки: $1"
+  ],
+  [
+   "\\[Model # (.+)\\] - <1>(.+)</1>",
+   "[Модель № $1] — <1>$2</1>"
+  ],
+  [
+   "(.+) \\[Model # (.+)\\]",
+   "$1 [Модель № $2]"
+  ],
+  [
+   "(.+) \\[(Prototype|Shoddy|Standard|High|Specialist|Masterwork) Grade\\]",
+   "$1 [Класс «$2»]"
+  ],
+  [
+   "(.+) (?:have|has|a) a? ?blood colou?r of (.+) RGB\\.?",
+   "$1 — цвет крови: $2 RGB."
+  ],
+  [
+   "They wear \\[(Prototype|Shoddy|Standard|High|Specialist|Masterwork)\\] armour \\((.+) chance of \\[(Prototype|Shoddy|Standard|High|Specialist|Masterwork)\\]\\) and have weapons manufactured by (.+?)\\.?",
+   "Носят броню класса [$1] (вероятность класса [$3] — $2). Изготовитель оружия: $4"
+  ],
+  [
+   "They wear \\[(Prototype|Shoddy|Standard|High|Specialist|Masterwork)\\] armour \\((.+) chance of \\[(Prototype|Shoddy|Standard|High|Specialist|Masterwork)\\]\\)\\.?",
+   "Носят броню класса [$1] (вероятность класса [$3] — $2)."
+  ],
+  [
+   "x(\\d+|\\{#\\}) (.+)",
+   "$1 × $2"
+  ],
+  [
+   "(\\d+|\\{#\\})x (.+)",
+   "$1 × $2"
+  ],
+  [
+   "See also:? <1>(.+)</1>\\.?",
+   "См. также <1>$1</1>"
+  ],
+  [
+   "There are no locations which (?:the )?(.+) control\\.?",
+   "У этой фракции нет собственных поселений: $1."
+  ],
+  [
+   "Kill or imprison <1>(.+)</1>",
+   "Убить или посадить в тюрьму: <1>$1</1>"
+  ],
+  [
+   "Text of (?:the )?<1>(.+)</1>",
+   "Текст: <1>$1</1>"
+  ],
+  [
+   "(?:The )?(.+?) patrols can spawn in (.+?)\\.?",
+   "Где появляются патрули «$1»: $2"
+  ],
+  [
+   "You are allied with the (.+)",
+   "Союз с фракцией: $1"
+  ],
+  [
+   "You are not allied with the (.+)",
+   "Нет союза с фракцией: $1"
+  ],
+  [
+   "You are at war with the (.+)",
+   "Война с фракцией: $1"
+  ],
+  [
+   "You are not at war with the (.+)",
+   "Нет войны с фракцией: $1"
+  ],
+  [
+   "You have killed or captured (.+)",
+   "Вы убили или взяли в плен: $1"
+  ],
+  [
+   "You have not killed or captured (.+)",
+   "Вы не убили и не взяли в плен: $1"
+  ],
+  [
+   "(.+) is alive and free",
+   "$1: жив и на свободе"
+  ],
+  [
+   "\\(Requires (.+) to be alive and free\\)",
+   "(Условие: $1 — жив и на свободе)"
+  ],
+  [
+   "If they fail: <1>(.+)</1> in (.+) hours(.*)",
+   "В случае неудачи: <1>$1</1> через $2 ч$3"
+  ],
+  [
+   "<1>(.+)</1> - <2>(.+)</2>, living near the faction’s territory\\.",
+   "<1>$1</1> — <2>$2</2>, если вы живёте рядом с территорией фракции."
+  ],
+  [
+   "<1>(.+)</1> - <2>(.+)</2>, living near the faction’s territory, with (\\d+\\+) characters\\.",
+   "<1>$1</1> — <2>$2</2>, если вы живёте рядом с территорией фракции и персонажей $3."
+  ],
+  [
+   "Task (\\d+), shown as (.+)",
+   "Задача $1, в игре — «$2»"
+  ],
+  [
+   "<1>(.+)</1> \\((.+)\\) \\(For Sale: c\\.(.+)\\)",
+   "<1>$1</1> ($2) (продаётся: около $3)"
+  ],
+  [
+   "<1>(.+)</1> \\(For Sale: c\\.(.+)\\)",
+   "<1>$1</1> (продаётся: около $2)"
+  ],
+  [
+   "This container can hold a total of (.+)",
+   "Вместимость: $1"
+  ],
+  [
+   "Default Resident: (.+)",
+   "Обычные жители: $1"
+  ],
+  [
+   "The <1>(.+)</1> is a <2>storage</2> container which exclusively contains <3>(.+)</3>\\.?",
+   "<1>$1</1> — <2>хранилище</2>, в котором лежит только один вид предметов: <3>$2</3>"
+  ],
+  [
+   "(?:The )?<1>(.+)</1> is a <2>storage</2> container which exclusively contains <3>(.+)</3>\\. Players can construct this building after researching <4>(.+)</4>\\.?",
+   "<1>$1</1> — <2>хранилище</2>, в котором лежит только один вид предметов: <3>$2</3>. Для постройки нужно исследование <4>«$3»</4>"
+  ],
+  [
+   "<1>(.+)</1> can be affected by multiple <2>World States</2> to produce the following <3>Town Overrides</3>\\.?",
+   "<1>$1</1>: разные <2>состояния мира</2> приводят к следующим <3>изменениям города</3>"
+  ],
+  [
+   "The (.+) do not patrol any zones as Homeless Spawns\\.",
+   "$1: бродячих патрулей в зонах нет."
+  ],
+  [
+   "<1>(.+)</1>, leader of (?:the )?<2>(.+)</2>",
+   "<1>$1</1>, глава фракции «<2>$2</2>»"
+  ],
+  [
+   "With: (\\d+) × <1>(.+)</1>",
+   "Вместе с ними: $1 × <1>$2</1>"
+  ],
+  [
+   "<1>(.+)</1> ~(.+) items, (\\d+)hr refresh",
+   "<1>$1</1>: около $2 предметов, обновление раз в $3 ч"
+  ],
+  [
+   "<1>(.+)</1>: (\\d+)% Stealth increase",
+   "<1>$1</1>: скрытность +$2%"
+  ],
+  [
+   "(.+) \\(malnourished\\)",
+   "$1 (голод)"
+  ],
+  [
+   "(.+) \\(coexistence\\)",
+   "$1 (сосуществование)"
+  ],
+  [
+   "(.+) \\(roaming\\)",
+   "$1 (кочует)"
+  ],
+  [
+   "(.+) \\(left\\)",
+   "$1 (левая)"
+  ],
+  [
+   "(.+) \\(right\\)",
+   "$1 (правая)"
+  ],
+  [
+   "(.+) \\(HQ Variant\\)",
+   "$1 (вариант из штаба)"
+  ],
+  [
+   "(.+) (\\{#\\}|\\d+)-(\\{#\\}|\\d+) [Hh]ours, (\\{#\\}|\\d+)% [Cc]hance",
+   "$1: $2–$3 ч, вероятность $4%"
+  ],
+  [
+   "(<1>.+</1>) (?:and|or) (<2>.+</2>)",
+   "$1, $2"
   ],
   [
    "Work on this page · (\\d+) open tasks?",
