@@ -1,0 +1,23 @@
+{
+ "Calculating Encumbrance": "Обчислення обтяження",
+ "States of Encumbrance": "Стани обтяження",
+ "Penalties": "Штрафи",
+ "<1>Encumbrance</1> is the term used to define the amount of weight you can carry, and at what speed you can do so. Every <2>item</2> in the game has a weight value which contributes to your encumbrance. Encumbrance is defined by multiple factors, such as <3>Strength</3> and location of the items in your inventory. Penalties for exceeding your carry weight include loss of movement speed, combat speed, martial arts, dodge and increased Hunger Rate.": "<1>Обтяження</1> — термін, що описує, скільки ваги ви можете нести й з якою швидкістю. Кожен <2>предмет</2> у грі має вагу, що додається до обтяження. Обтяження залежить від багатьох чинників, як-от <3>Сили</3> й місця предметів в інвентарі. Перевищення ваги, яку можна нести, штрафує швидкість руху, швидкість бою, бойові мистецтва, ухилення й підвищує швидкість голоду.",
+ "There are a few factors to consider when calculating encumbrance, but the main things to consider are:": "Під час обчислення обтяження слід зважати на кілька чинників, але головні такі:",
+ "Strength directly affects your carry weight at a ratio of 1:1.": "Сила прямо впливає на вагу, яку можна нести, у співвідношенні 1:1.",
+ "When worn, items in your <1>backpack</1> weigh less depending on the backpack. However, for a majority of them this comes at a reduction in combat skills and combat speed.": "Предмети в <1>рюкзаку</1>, коли його вдягнено, важать менше залежно від рюкзака. Проте для більшості з них це коштує зниження бойових навичок і швидкості бою.",
+ "<1>Equipment</1> counts against your carry weight.": "<1>Спорядження</1> враховується у вазі, яку ви несете.",
+ "Carrying a body adds 30 weight to a character.": "Перенесення тіла додає персонажеві 30 ваги.",
+ "To calculate base carry weight use this formula.": "Базову вагу, яку можна нести, обчислюють за цією формулою.",
+ "There are multiple different states of encumbrance, each which affect your character’s performance.": "Є кілька станів обтяження, і кожен по-різному впливає на дії персонажа.",
+ "Weightless - Anything less than 120% of your maximum carry weight is considered Weightless.": "Невагомо — усе менше за 120% найбільшої ваги, яку можна нести, вважається невагомим.",
+ "Lightweight - Anything between 120% and 150% of your maximum carry weight is considered Lightweight.": "Легко — усе між 120% і 150% найбільшої ваги вважається легким.",
+ "Moderate - Anything between 150% and 200% of your maximum carry weight is considered Moderate.": "Помірно — усе між 150% і 200% найбільшої ваги вважається помірним.",
+ "Heavy -": "Важко -",
+ "Overloaded - 90%+ encumbrance": "Перевантажено — обтяження 90%+",
+ "Dodge = Reduced by 1% per 1% Encumbrance. Max Penalty achieved once at 60% Encumbrance for a total of -60% Dodge.": "Ухилення = знижується на 1% за кожен 1% обтяження. Найбільший штраф досягається на 60% обтяження: загалом -60% ухилення.",
+ "Movement Speed = Reduced by 1% per 1% Encumbrance. Max Penalty achieved once at 100% Encumbrance for a total of -100% movement speed (Shown speed is 2mph at this point)": "Швидкість руху = знижується на 1% за кожен 1% обтяження. Найбільший штраф досягається на 100% обтяження: загалом -100% швидкості руху (показана швидкість тоді 2 милі на годину)",
+ "Hunger Rate = Increased by 0.007 per 1% Encumbrance. Max Penalty achieved once at 100% Encumbrance for a total of +0.7x Hunger Rate.": "Швидкість голоду = зростає на 0,007 за кожен 1% обтяження. Найбільший штраф досягається на 100% обтяження: загалом +0,7x швидкості голоду.",
+ "Martial Arts = Reduced by 0.8% per 1% Encumbrance. Max Penalty achieved once at 100% Encumbrance for a total of -80% Martial Arts.": "Бойові мистецтва = знижуються на 0,8% за кожен 1% обтяження. Найбільший штраф досягається на 100% обтяження: загалом -80% бойових мистецтв.",
+ "Combat Speed = Reduced by 0.235% per 1% Encumbrance. Max Penalty achieved once at 100% Encumbrance for a total of -23.5% Combat Speed. (In other words, 0.765x Combat speed)": "Швидкість бою = знижується на 0,235% за кожен 1% обтяження. Найбільший штраф досягається на 100% обтяження: загалом -23,5% швидкості бою. (Тобто швидкість бою 0,765x)"
+}
