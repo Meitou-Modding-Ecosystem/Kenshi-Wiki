@@ -1,0 +1,18 @@
+{
+ "<1>Shem</1> is a sandy oasis area. It is home to <2>Nomads</2> as well as Smugglers from the <3>Grayflayers</3> gang.": "<1>Шем</1> — піщана оаза. Тут живуть <2>кочівники</2>, а також контрабандисти з банди <3>Сірі Здирники</3>.",
+ "This is a rather isolated and underpopulated area is mostly filled with <1>Dust Bandits</1>, <2>Starving Bandits</2> and <3>Nomads</3>, as well as <4>Beak Things</4> and <5>Bloodspiders</5>, likely wandered in from the neighboring <6>Venge</6> or <7>The Burning Forest</7>": "Ця досить відокремлена й малонаселена місцевість здебільшого заповнена <1>пиловими бандитами</1>, <2>голодуючими бандитами</2> і <3>кочівниками</3>, а також <4>дзьобатими тварюками</4> і <5>кривавими павуками</5>, що, ймовірно, забрели із сусіднього <6>Венжу</6> чи <7>Палаючого лісу</7>",
+ "Smugglers Bar is a location worth remembering, especially for players travelling through nearby <1>Venge</1>. There are numerous Beds and, short of kidnapping <2>Big Gray</2>, there isn’t any reason for the Grayflayers to be hostile to the player.": "Бар контрабандистів — локація, яку варто запам'ятати, особливо гравцям, що подорожують сусіднім <1>Венжем</1>. Тут багато ліжок, і якщо не викрадати <2>Великого Сірого</2>, у Сірих Здирників немає причин ворогувати з гравцем.",
+ "There are no <1>Major Towns</1> or Ancient Locations in Shem. This zone does not spawn <2>Nests</2>": "У Шемі немає <1>великих міст</1> чи стародавніх локацій. У цій зоні не з'являються <2>гнізда</2>",
+ "These are temporary locations which can spawn randomly. They usually spawn with <1>Camp Beds</1> which are free to use. This zone has a max number nest of 5.": "Це тимчасові локації, що можуть з'являтися випадково. Зазвичай вони з'являються з <1>похідними ліжками</1>, якими можна користуватися безкоштовно. У цій зоні максимум 5 гнізд.",
+ "Dust Bandit Squad {7}": "Загін пилових бандитів {7}",
+ "Starving Bandit Mob {1}": "Натовп голодуючих бандитів {1}",
+ "Starving Bandit Big Mob {1}": "Великий натовп голодуючих бандитів {1}",
+ "Starving Bandit Giant Mob {1}": "Величезний натовп голодуючих бандитів {1}",
+ "Small Blood Spiders {1}": "Малі криваві павуки {1}",
+ "Nomads {1}": "Кочівники {1}",
+ "Drifter (<1>Tech Hunters</1>": "Мандрівник (<1>Техномисливці</1>",
+ "Drifter Solo {1}": "Мандрівник-одинак {1}",
+ "Slaver Caravan {1} (<1>Longen</1> alive, <2>Tinfist</2> dead)": "Караван работорговців {1} (<1>Лонген</1> живий, <2>Бляшаний Кулак</2> мертвий)",
+ "Clear times SHORT hot 0.5": "Clear times SHORT hot 0.5",
+ "Shem is a <1>popular location for player outposts</1> given its central location, lack of tax-collecting factions, and relatively flat ground.": "Шем — <1>популярне місце для аванпостів гравців</1> завдяки центральному розташуванню, відсутності фракцій, що збирають податки, і відносно рівній місцевості."
+}

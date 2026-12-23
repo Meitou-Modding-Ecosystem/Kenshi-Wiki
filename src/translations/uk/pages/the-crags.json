@@ -1,0 +1,17 @@
+{
+ "<1>The Crags</1> is the home of the <2>Skeleton Bandits</2>, alongside their leader, <3>Elder</3>. <4>Reavers</4> and <5>Crab Raiders</5> will also appear here and can often be seen skirmishing with one another around these regions. If Elder is imprisoned or killed, groups of <6>Skin Bandits</6> and the <7>Southern Hive</7> will appear in the zone as well.": "<1>Скелі</1> — дім <2>Скелетів-бандитів</2> разом з їхнім лідером <3>Старійшиною</3>. Тут також з'являються <4>Спустошувачі</4> і <5>Крабові рейдери</5>, яких часто можна побачити в сутичках одне з одним у цих краях. Якщо Старійшину ув'язнено чи вбито, в зоні також з'являться групи <6>Бандитів-шкуродерів</6> і <7>Південного вулика</7>.",
+ "Groups of <1>Drifters</1> from <2>Stobe’s Gamble</2> can be seen here but won’t always be friendly, as some of these groups attack strangers on sight.": "Тут можна побачити групи <1>мандрівників</1> з <2>Ризику Стоуба</2>, але вони не завжди дружні, бо деякі групи нападають на чужинців, щойно побачать.",
+ "There are no <1>Major Towns</1> in The Crags. This zone does not spawn <2>Nests</2> or Camps.": "У Скелях немає <1>великих міст</1>. У цій зоні не з'являються <2>гнізда</2> чи табори.",
+ "Skeleton Bandits Patrol (1 <1>Upgraded Skeleton Bandit</1>, 10 ~ 15 <2>Skeleton Bandits</2>) {15} (<3>Elder</3> alive)": "Патруль Скелетів-бандитів (1 <1>покращений скелет-бандит</1>, 10–15 <2>скелетів-бандитів</2>) {15} (<3>Старійшина</3> живий)",
+ "Skeleton Bandits Patrol (Broken) (1 ~ 5 <1>Broken Skeleton Bandits</1>) {7} (<2>Elder</2> dead)": "Патруль Скелетів-бандитів (розбитий) (1–5 <1>зламаних скелетів-бандитів</1>) {7} (<2>Старійшина</2> мертвий)",
+ "Reaver Patrol (1 <1>Reaver Ironclad</1>, 4 ~ 7 <2>Reaver Bloodeds</2>, 1 ~ 6 <3>Reaver Slaves</3>) {6} (<4>Valamon</4> alive)": "Патруль Спустошувачів (1 <1>броньований спустошувач</1>, 4–7 <2>кривавих спустошувачів</2>, 1–6 <3>рабів спустошувачів</3>) {6} (<4>Валамон</4> живий)",
+ "Crab Raiders Patrol (8 ~ 14 <1>Crab Raiders</1>, 4 ~ 10 <2>Crabs</2> aged 80) {4} (<3>Crab Queen</3> alive)": "Патруль Крабових рейдерів (8–14 <1>крабових рейдерів</1>, 4–10 <2>крабів</2> віком 80) {4} (<3>Крабова королева</3> жива)",
+ "Landbat Squad {5}": "Загін земляних кажанів {5}",
+ "Treasure Hunters {1} (3 ~ 13 <1>Drifters</1>": "Шукачі скарбів {1} (3–13 <1>мандрівників</1>",
+ "Gorrillos Blue {1}": "Сині горило {1}",
+ "<1>Skin Bandits</1> - If <2>Savant</2> is alive and <3>Elder</3> is dead. {4}": "<1>Бандити-шкуродери</1> — якщо <2>Вчений</2> живий, а <3>Старійшина</3> мертвий. {4}",
+ "<1>Southern Hive</1> - If <2>Queen of the South</2> is alive and Elder is dead. {10}": "<1>Південний вулик</1> — якщо <2>Королева Півдня</2> жива, а Старійшина мертвий. {10}",
+ "Desert-dust-swirls WEATHER": "ПОГОДА: пустельні пилові вихори",
+ "Heavy Rain deadlands": "Сильний дощ Мертвих земель",
+ "Crab Raiders Scout (1 ~ 2 <1>Crab Raiders</1>, 1 <2>Crab</2> aged 100) {2} (<3>Crab Queen</3> alive)": "Розвідка Крабових рейдерів (1–2 <1>крабові рейдери</1>, 1 <2>краб</2> віком 100) {2} (<3>Крабова королева</3> жива)"
+}

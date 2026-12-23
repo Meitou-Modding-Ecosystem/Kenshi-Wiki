@@ -1,0 +1,22 @@
+{
+ "Oh man, I forgot that thing is still here.": "Ох, я й забув, що ця штука досі тут.",
+ "You can see it in the distance there": "Її видно он там, вдалині",
+ "It's still chugging away even now.": "Вона й досі пихкає.",
+ "<1>The Eye</1> is a region surrounding a central structure. When the player gets close enough to the structure, an ally will begin to talk about it. The central structure appears to be a fallen satellite in the shape of a ring whose visibility is heavily obstructed by the sandstorm/duststorm around the structure.": "<1>Око</1> — регіон навколо центральної споруди. Коли гравець підходить досить близько до споруди, хтось із союзників починає про неї говорити. Центральна споруда схожа на впалий супутник у формі кільця, який дуже погано видно через піщану/пилову бурю навколо нього.",
+ "A Skeleton party member may imply that a second, functioning Eye satellite is responsible for the laser beams that plague the region of <1>Venge</1> during daylight, referring to “the other one” when traversing the said area.": "Член загону-скелет може натякнути, що за лазерні промені, які вдень терзають регіон <1>Венж</1>, відповідає другий, робочий супутник «Око»: проходячи тією місцевістю, він згадує «інший».",
+ "The region itself is a wilderness with neither towns nor outposts, sparsely populated by <1>Skimmers</1> and <2>Bonedogs</2>, alongside various groups of bandits.": "Сам регіон — дика місцевість без міст і аванпостів, рідко заселена <1>скімерами</1> і <2>кістепсами</2>, а також різними групами бандитів.",
+ "There are no <1>Major Towns</1>, <2>Minor Outposts</2>, or Ancient Locations in The Eye. This zone does not spawn Camps.": "В Оці немає <1>великих міст</1>, <2>малих аванпостів</2> чи стародавніх локацій. У цій зоні не з'являються табори.",
+ "are temporary locations which can spawn randomly and typically belong to <1>Animals</1>. This zone has a maximum number nest of 3.": "— тимчасові локації, що можуть з'являтися випадково й зазвичай належать <1>тваринам</1>. У цій зоні максимум 3 гнізда.",
+ "Wolf Pack Patrol Day (1 ~ 7 <1>Bonedogs</1> aged 70) {100}": "Денний патруль вовчої зграї (1–7 <1>кістепсів</1> віком 70) {100}",
+ "Skimmer Hunter Solo 24hr (1 <1>Skimmer</1> aged 100) {100}": "Скімер-мисливець одинак 24 год (1 <1>скімер</1> віком 100) {100}",
+ "Blood Bandits (3 ~ 11 <1>Bloodraiders</1>": "Криваві бандити (3–11 <1>кривавих рейдерів</1>",
+ "Straw Pirate Patrol (1 <1>Straw Lieutenant</1>, 5 ~ 12 <2>Grass Pirates</2>": "Патруль солом'яних піратів (1 <1>солом'яний лейтенант</1>, 5–12 <2>трав'яних піратів</2>",
+ "Manhunter Patrol (5 ~ 14 <1>Manhunters</1>": "Патруль людоловів (5–14 <1>людоловів</1>",
+ "Empire Slave Escapees (1 ~ 5 Empire Escaped Slaves) {5}": "Раби-втікачі Імперії (1–5 рабів-утікачів Імперії) {5}",
+ "Venge Thralls {1} (2 ~ 22 <1>Weak Thralls</1>) (if at least <2>Ponk</2> or <3>Screamer</3> is alive)": "Невільники Венжу {1} (2–22 <1>слабких невільників</1>) (якщо живий хоча б <2>Понк</2> чи <3>Крикун</3>)",
+ "Reaver Patrol (1 <1>Reaver Ironclad</1>, 4 ~ 7 <2>Reaver Blooded</2>, 1 ~ 6 <3>Reaver Slaves</3>) {30} (<4>Valamon</4> alive, <5>Tsugi</5> dead)": "Патруль Спустошувачів (1 <1>броньований спустошувач</1>, 4–7 <2>кривавих спустошувачів</2>, 1–6 <3>рабів спустошувачів</3>) {30} (<4>Валамон</4> живий, <5>Цуґі</5> мертвий)",
+ "Empire Guard Bandits (Diaspora) (4 ~ 13 <1>Samurai Rogues</1>) {10} (<2>Inaba</2>, <3>Yoshinaga</3>, <4>Nagata</4>, <5>Sanda</5>, <6>Tengu</6> all dead)": "Бандити-гвардійці Імперії (діаспора) (4–13 <1>самураїв-відступників</1>) {10} (<2>Інаба</2>, <3>Йошінага</3>, <4>Наґата</4>, <5>Санда</5>, <6>Тенгу</6> усі мертві)",
+ "Empire Guard Bandits (Diaspora) (Malnourished S) (4 ~ 13 <1>Samurai Rogues</1>) {10} (<2>Tengu</2> alive, <3>Ren</3> and <4>Ruben</4> dead)": "Бандити-гвардійці Імперії (діаспора) (голодні S) (4–13 <1>самураїв-відступників</1>) {10} (<2>Тенгу</2> живий, <3>Рен</3> і <4>Рубен</4> мертві)",
+ "Despite the “Eye” chugging out a large amount of dust/sand, it does not count as a Duststorm <1>weather</1> effect.": "Хоча «Око» вивергає багато пилу й піску, це не вважається <1>погодним</1> ефектом пилової бурі.",
+ "This zone has the ‘grey desert’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "Ця зона має сезон «сіра пустеля». Сезони можуть спричиняти шкідливі <1>погодні ефекти</1> або бути суто декоративними."
+}

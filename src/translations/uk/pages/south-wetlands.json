@@ -1,0 +1,18 @@
+{
+ "The <1>South Wetlands</1> is a swampy area easily recognized by the large lake in the middle. The most notable aspect of this zone is the <2>slave market</2> located on the eastern side.": "<1>Південні мокрі землі</1> — болотиста місцевість, яку легко впізнати за великим озером посередині. Найпримітніше в цій зоні — <2>ринок рабів</2> на східному боці.",
+ "This area is also where the HQ of <1>Swamp Ninjas</1> can be found as well as their patrols, often times in skirmish with their rival <2>Red Sabres</2>": "Тут також штаб <1>Болотяних ніндзя</1> та їхні патрулі, що часто сходяться в сутичках зі своїми суперниками <2>Червоними Шаблями</2>",
+ "There are no <1>Major Towns</1> in the South Wetlands. This zone does not spawn Camps.": "У Південних мокрих землях немає <1>великих міст</1>. У цій зоні не з'являються табори.",
+ "These are squads which spawn without being tied to a location, camp, or nest. This list is in order of likelihood. (<1>1.2x</1> multiplier}": "Це загони, що з'являються без прив'язки до локації, табору чи гнізда. Список у порядку ймовірності. (множник <1>1,2x</1>}",
+ "Swamp Turtle Squad (1 ~ 3 <1>Swamp Turtles</1> aged 70) {2}": "Загін болотяних черепах (1–3 <1>болотяні черепахи</1> віком 70) {2}",
+ "Swamp Turtle Herd (5 ~ 12 <1>Swamp Turtles</1> aged 80, 0 ~ 3 <2>Swamp Turtles</2> aged 35) {2}": "Стадо болотяних черепах (5–12 <1>болотяних черепах</1> віком 80, 0–3 <2>болотяні черепахи</2> віком 35) {2}",
+ "Swamp Ninja Genins (1 <1>Swamp Ninja Chunin</1>, 5 ~ 10 <2>Swamp Ninja Genins</2>) {2} (<3>Shade</3> alive)": "Геніни болотяних ніндзя (1 <1>чунін болотяних ніндзя</1>, 5–10 <2>генінів болотяних ніндзя</2>) {2} (<3>Тінь</3> жива)",
+ "Water Clan Squad {2} (7 ~ 11 <1>Red Sabres</1>) (<2>Red Sabre Boss</2> alive)": "Загін Водяного клану {2} (7–11 <1>Червоних Шабель</1>) (<2>Бос Червоних Шабель</2> живий)",
+ "Water Clan Weakened {1} (2 ~ 6 <1>Red Sabres</1>) (<2>Red Sabre Boss</2> dead)": "Ослаблений Водяний клан {1} (2–6 <1>Червоних Шабель</1>) (<2>Бос Червоних Шабель</2> мертвий)",
+ "Spider Squad Mini Swamp (1 ~ 10 <1>Blood Spiders</1> aged 90) {1}": "Малий болотяний загін павуків (1–10 <1>кривавих павуків</1> віком 90) {1}",
+ "This zone has the ‘wetlands south’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "Ця зона має сезон «південні мокрі землі». Сезони можуть спричиняти шкідливі <1>погодні ефекти</1> або бути суто декоративними.",
+ "Great place to practice <1>swimming</1>": "Чудове місце, щоб тренувати <1>плавання</1>",
+ "It’s advised that you practice swimming in the river going from the Wetlands to <1>Clownsteady</1> instead of inside the wetlands, as Blood Spiders are known to traverse the area.": "Плавання радимо тренувати в річці, що тече від Мокрих земель до <1>Клаунстеді</1>, а не в самих мокрих землях, бо тут, як відомо, ходять криваві павуки.",
+ "Swamp Turtles can be found traveling in larger groups here than in The Swamp.": "Болотяні черепахи тут мандрують більшими групами, ніж на Болоті.",
+ "Be careful setting up an outpost here unless you can handle herds of swamp raptors going after crops.": "Обережно з аванпостом тут, якщо не можете впоратися зі зграями болотяних рапторів, що нападають на врожай.",
+ "Practical place to build a water fortress. Have some land for production/else, and a building shell with crossbows/guys indoors for a big fight.": "Зручне місце для водної фортеці. Майте трохи землі для виробництва тощо, а також каркас будівлі з арбалетами й людьми всередині для великого бою."
+}
