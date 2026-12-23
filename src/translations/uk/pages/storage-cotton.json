@@ -1,0 +1,4 @@
+{
+ "This container can hold a total of 100 <1>Cotton</1>": "Цей контейнер вміщує загалом 100 <1>бавовни</1>",
+ "<1>Note: Auto-Haul <2>Jobs</2></1><3/> The characters will auto-haul into the storage when they assigned to care for a farm. Make sure when you set multiple tasks for a character, hauling into the storage is the last thing on their list, or at least hauling into storage is after they put the material into machines. Otherwise, they will go back-and-forth between the two buildings.": "<1>Примітка: автоперенесення (<2>роботи</2>)</1><3/> Персонажі самі відносять урожай у сховище, коли їм доручено доглядати ферму. Якщо даєте персонажу кілька завдань, переконайтеся, що перенесення в сховище останнє в його списку або принаймні йде після завантаження матеріалу в машини. Інакше він ходитиме туди-сюди між двома будівлями."
+}

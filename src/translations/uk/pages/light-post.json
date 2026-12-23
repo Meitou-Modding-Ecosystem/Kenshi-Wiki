@@ -1,0 +1,5 @@
+{
+ "<1>Light Post</1> is a <2>Lighting</2> building which can be constructed by the player. It is unlocked through research of <3>Light Post</3>": "<1>Ліхтарний стовп</1> — будівля <2>освітлення</2>, яку гравець може збудувати. Її відкриває дослідження <3>ліхтарного стовпа</3>",
+ "There are Light Posts type I and III. Since they are found in a list BUILD menu, similar to Walls, Type III might be easy to miss as a viable <1>construction</1> option.": "Є ліхтарні стовпи типу I і III. Оскільки в меню BUILD вони в списку, як і стіни, тип III легко пропустити як можливий варіант для <1>будівництва</1>.",
+ "Power Usage -4": "Споживання енергії -4"
+}

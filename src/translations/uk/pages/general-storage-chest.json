@@ -1,0 +1,5 @@
+{
+ "NOTE: Characters will pick up food from the container when they are hungry but wont leave the chest afterwards. [V 0.93.5]": "ПРИМІТКА: персонажі братимуть їжу з контейнера, коли голодні, але потім не відходитимуть від скрині. [V 0.93.5]",
+ "The <1>General Storage Chest</1> is a container for storing any item. Players can construct this building after researching <2>Item Storage</2>": "<1>Скриня загального сховища</1> — контейнер для зберігання будь-яких предметів. Гравці можуть збудувати цю будівлю після дослідження <2>сховища предметів</2>",
+ "This chest has a storage space of 18 x 18 squares and a stacking multiplier of 5.": "Місткість цієї скрині — 18 x 18 клітинок, множник стосів 5."
+}

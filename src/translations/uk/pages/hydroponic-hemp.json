@@ -1,0 +1,6 @@
+{
+ "<1>Hydroponic Hemp</1> is a farming building which grows <2>Hemp</2>. It can be constructed after researching <3>Hydroponic Hemp</3>. This building uses and levels characters’ <4>Farming</4> stat. It requires inputs of <5>Power</5> (10 used) and <6>Water</6> to grow.": "<1>Гідропонні коноплі</1> — фермерська будівля, у якій ростуть <2>коноплі</2>. Її можна збудувати після дослідження <3>гідропонних конопель</3>. Ця будівля використовує й прокачує навичку <4>фермерство</4> персонажів. Для росту потрібні <5>енергія</5> (споживає 10) і <6>вода</6>.",
+ "Despite being an “indoor only” placement, <1>Hydroponics</1> can be placed on the roofs of buildings.": "Попри позначку «лише в приміщенні», <1>гідропоніку</1> можна ставити на дахи будівель.",
+ "Hydroponic Hemp farms can be found inside the buildings in <1>Secret Drug Farm</1>": "Ферми гідропонних конопель можна знайти в будівлях <1>Таємної наркоферми</1>",
+ "If used to create <1>biofuel</1>, it can be grown self-sufficiently.": "Якщо використовувати їх для виробництва <1>біопалива</1>, їх можна вирощувати самодостатньо."
+}

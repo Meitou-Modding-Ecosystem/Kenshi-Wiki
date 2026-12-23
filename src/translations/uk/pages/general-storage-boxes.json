@@ -1,0 +1,9 @@
+{
+ "Info": "Відомості",
+ "NOTE: Characters will not pick up food from the container when they are hungry. [V 0.93.5]": "ПРИМІТКА: персонажі не братимуть їжу з контейнера, коли голодні. [V 0.93.5]",
+ "<1>General Storage Boxes</1> are a basic <2>storage</2> container.": "<1>Ящики загального сховища</1> — базовий <2>контейнер для зберігання</2>.",
+ "Players can construct this building after researching <1>Item Storage</1>. It has the same storage capacity as a <2>General Storage Chest</2> and requires more space, making it a less attractive option unless the appearance is preferred.": "Гравці можуть збудувати цю будівлю після дослідження <1>сховища предметів</1>. Вона має таку саму місткість, як <2>скриня загального сховища</2>, але займає більше місця, тож вона менш привабливий варіант, хіба що вам більше подобається її вигляд.",
+ "grid size 18x18": "розмір сітки 18x18",
+ "stacking storage": "зберігання стосами",
+ "Subsections of Info": "Підрозділи «Відомості»"
+}

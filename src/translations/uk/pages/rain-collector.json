@@ -1,0 +1,11 @@
+{
+ "Differences to the well": "Відмінності від колодязя",
+ "The <1>Rain Collector</1> is a building which collects <2>Water</2> when it is raining. It can be constructed after researching <3>Rain Collector</3>": "<1>Збирач дощу</1> — будівля, що збирає <2>воду</2>, коли йде дощ. Його можна збудувати після дослідження <3>збирача дощу</3>",
+ "It cannot convert <1>Acid Rain</1> into useable Water. Despite the red-hued rain of <2>Vain</2> being understandably dubious, it is harmless and can be collected whereas places like the <3>Deadlands</3> or <4>The Unwanted Zone</4>’s Acid Rain is hazardous and uncollectable. The Litmus test should be “Is the colored/acid rain deadly to an unprotected Human?” If no, harvestable. If yes, uncollectable.": "Він не може перетворювати <1>кислотний дощ</1> на придатну воду. Хоча червонуватий дощ <2>Вейну</2> цілком зрозуміло викликає сумніви, він нешкідливий і його можна збирати, тоді як кислотний дощ у таких місцях, як <3>Мертві землі</3> чи <4>Небажана зона</4>, небезпечний і не збирається. Лакмусовий тест: «Чи смертельний кольоровий/кислотний дощ для незахищеної людини?» Якщо ні — збирається. Якщо так — ні.",
+ "Rain Collectors are the only water source which can be built in <1>Player-Owned Buildings in Town</1>. This building is fully automated and does not require any workers nor use any power.": "Збирачі дощу — єдине джерело води, яке можна збудувати в <1>будівлях гравця в місті</1>. Ця будівля повністю автоматизована, не потребує працівників і не споживає енергії.",
+ "Material cost": "Вартість матеріалів",
+ "Max. 10 <1>Water Barrels</1>": "Макс. 10 <1>бочок води</1>",
+ "Not based on the water table (prospecting water value), but rather a hidden rain value": "Залежить не від рівня ґрунтових вод (значення води в розвідці надр), а від прихованого значення дощу",
+ "No upgraded version": "Немає покращеної версії",
+ "Does not use power": "Не споживає енергії"
+}

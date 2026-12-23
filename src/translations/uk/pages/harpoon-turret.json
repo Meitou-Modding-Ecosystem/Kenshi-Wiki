@@ -1,0 +1,11 @@
+{
+ "Harpoon Turret MkII [light] Details": "Відомості про гарпунну турель MkII [зі світлом]",
+ "The <1>Harpoon Turret</1> is a building under the Defence category. It requires the <2>Harpoon Turrets tech</2> line to build.": "<1>Гарпунна турель</1> — будівля з категорії «Оборона». Для будівництва потрібна гілка <2>технологій гарпунних турелей</2>.",
+ "Like the <1>Mounted Crossbow</1> it is primarily used to guard an outpost or a building. It can be attached on the edges of buildings and walls at certain nodes or placed freely.": "Як і <1>станковий арбалет</1>, вона здебільшого охороняє форпост чи будівлю. Її можна кріпити до країв будівель і стін у певних точках або ставити вільно.",
+ "They train a user’s <1>Perception</1> and <2>Turrets</2> skill when used. Reloading trains <3>Dexterity</3> and shooting an ally trains their <4>Precision Shooting</4>": "Користування нею тренує навички <1>сприйняття</1> й <2>турелі</2>. Перезаряджання тренує <3>спритність</3>, а постріл у союзника тренує його <4>точну стрільбу</4>",
+ "The range, accuracy, and speed of a turret is modified by the operator’s related skills. The previously mentioned attributes as well as damage is affected based off the height difference between the turret and its target. Turrets will be more effective if fired from above, and less effective when fired from below.": "Дальність, точність і швидкість турелі залежать від відповідних навичок оператора. На ці характеристики, а також на шкоду впливає різниця висот між туреллю і ціллю. Турелі ефективніші, якщо стріляють згори, і менш ефективні, якщо стріляють знизу.",
+ "Pierce: 75": "Колюча: 75",
+ "Upgrades to Harpoon Turret MkII": "Покращується до гарпунної турелі MkII",
+ "The <1>Harpoon Turret MkII</1> is the upgrade to the Harpoon Turret. It is stronger and can be outfitted with a spotlight for night-time raids. The stats for an unlighted Harpoon Turret are the same as a lighted one, disregarding the negative effects of working in darkness.": "<1>Гарпунна турель MkII</1> — покращення гарпунної турелі. Вона сильніша, і її можна оснастити прожектором для нічних нападів. Характеристики гарпунної турелі без світла такі самі, як і зі світлом, якщо не зважати на погіршення від роботи в темряві.",
+ "Upgrades to Harpoon Turret MkII [light]": "Покращується до гарпунної турелі MkII [зі світлом]"
+}

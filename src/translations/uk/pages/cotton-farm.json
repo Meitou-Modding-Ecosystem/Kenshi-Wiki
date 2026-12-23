@@ -1,0 +1,18 @@
+{
+ "Farming Plots": "Ділянки ферм",
+ "A Cotton Farm produces <1>cotton</1>, which can be used to make <2>fabric</2>. It can be farmed most efficiently in areas with the Green <3>Environment</3>": "Бавовняна ферма вирощує <1>бавовну</1>, з якої можна робити <2>тканину</2>. Найефективніше її вирощувати в місцевостях із зеленим <3>середовищем</3>",
+ "Contrary to the description, cotton can also be grown inside an Arid or Swamp environment, as long as there is more than 0% of Green environment there as well.": "Усупереч опису, бавовну можна вирощувати й у посушливому чи болотяному середовищі, якщо там є понад 0% зеленого середовища.",
+ "2 cotton and 2 books": "2 бавовни й 2 книги",
+ "Requires 10 crops to build": "Для будівництва потрібно 10 врожаю",
+ "Produces 30 crops": "Дає 30 врожаю",
+ "Takes 30 in game hours to fully grow at 100% fertility": "Повністю виростає за 30 ігрових годин при 100% родючості",
+ "Must be harvested within 20 in-game hours": "Треба зібрати протягом 20 ігрових годин",
+ "Uses 6 buckets of water per day, assuming no rain.": "Витрачає 6 відер води на день, якщо немає дощу.",
+ "Requires 25 crops to build": "Для будівництва потрібно 25 врожаю",
+ "Produces 56 crops": "Дає 56 врожаю",
+ "Takes 30 in-game hours to fully grow at 100% fertility": "Повністю виростає за 30 ігрових годин при 100% родючості",
+ "Requires 40 crops to build": "Для будівництва потрібно 40 врожаю",
+ "Produces 90 crops": "Дає 90 врожаю",
+ "Requires 60 crops to build": "Для будівництва потрібно 60 врожаю",
+ "Produces 121 crops": "Дає 121 врожаю"
+}
