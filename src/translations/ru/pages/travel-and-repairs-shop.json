@@ -1,0 +1,8 @@
+{
+ "Need any supplies? I got some skeleton repair beds upstairs too if you need 'em.": "Нужны припасы? Наверху есть и ремкровати для скелетов, если надо.",
+ "<1>Travel and Repairs Shop</1> is a <2>Tech Hunters</2> shop which sells travel items and <3>Robot Limbs</3>. This location also sells many <4>Maps</4>. The second floor of this building will contain <5>Skeleton Repair Beds</5>. The shop inventory is similar to the <6>Travel Gear</6> vendor, additionally selling <7>Robot Limbs</7>, but no <8>Bolts</8>": "<1>Дорожный магазин и ремонт</1> — магазин фракции <2>Техохотники</2>, где продают дорожные вещи и <3>протезы</3>, а ещё много <4>карт</4>. На втором этаже стоят <5>ремкровати</5>. Ассортимент похож на магазин <6>Походное снаряжение</6>, но есть ещё <7>протезы</7>, зато нет <8>болтов</8>",
+ "Adventure shop adv w/repair": "Adventure shop adv w/repair",
+ "Depending on certain <1>World States</1>, this vendor might spawn in:": "При некоторых <1>состояниях мира</1> этот магазин может появиться в таких местах:",
+ "This shop is capable of spawning <1>Artifacts</1>, as such it may spawn items not in the list. These items, however, will not respawn when the shop restocks. Towns marked with an asterisk will have the shop spawn artifacts.": "В этом магазине могут появляться <1>артефакты</1>, то есть предметы, которых нет в списке. Но при пополнении запасов они не возвращаются. Города, где магазин получает артефакты, отмечены звёздочкой.",
+ "like all of em": "практически все"
+}

@@ -1,0 +1,15 @@
+{
+ "Miscellaneous NPCs": "Прочие NPC",
+ "Well I can’t believe it. This place is real after all. Here, one gets what one worked for. No nobles who were born lucky breathing down the necks of workers and asking for taxes. No priests claiming they’re the ones who got everything figured out and using people’s ignorance to steal from them. The only law here is that of nature: strongest gets it all…": "Глазам не верю. Это место и правда есть. Здесь каждый получает то, что заработал. Никаких дворян, которым повезло родиться, они не дышат рабочим в затылок и не требуют налогов. Никаких жрецов, которые твердят, что всё уже поняли, и пользуются людским невежеством, чтобы обирать. Закон здесь один, закон природы: всё достаётся сильнейшему...",
+ "Letter from a Swamp resident": "Письмо жителя Болота",
+ "The <1>Swampers</1> faction comprises the denizens of <2>The Swamp</2>, often not aligned to any one gang in particular. A collection of outcasts, outlaws, exiles, and criminals, their society has a very violent dog-eat-dog nature. Street fights are not uncommon, breaking out over even trivial slights or offences.": "Фракция <1>Болотники</1> — это обитатели зоны <2>Болото</2>, часто не связанные ни с какой бандой. Это сборище отверженных, изгоев, изгнанников и преступников, где каждый сам за себя. Уличные драки здесь обычны и вспыхивают даже из-за мелких обид.",
+ "They are run by a set of five gang clans, the <1>Twinblades</1>, <2>Grayflayers</2>, <3>Stone Rats</3>, <4>Blackshifters</4> and the <5>Hounds</5>. Each gang is led by one of the “Big Bosses” and generally stick to their own kinds of activities ranging from smuggling to extortion to kidnapping. They often compete for power within the hierarchy, and currently the gangs are led by <6>Big Grim</6> from the <7>Hounds</7> gang.": "Правят ими пять банд: <1>Два клинка</1>, <2>Серодёры</2>, <3>Каменные крысы</3>, <4>Черновёртыши</4> and the <5>Гончие</5>. Во главе каждой стоит один из «Тузов», и каждая обычно занимается своим делом, от контрабанды до вымогательства и похищений. Банды часто борются за власть между собой. Сейчас над ними стоит <6>Туз Злюка</6>, банда <7>Гончие</7>.",
+ "Their traders typically deal in fish and hashish.": "Их торговцы обычно продают рыбу и гашиш.",
+ "The <1>Swampers</1> faction only has generic NPCs. All notable characters belong to the gang clans.": "Во фракции <1>Болотники</1> только обычные NPC. Все заметные персонажи состоят в бандах.",
+ "The generic NPCs who can be attributed to this faction.": "Обычные NPC, которых можно отнести к этой фракции.",
+ "Swamper Non-Gang weaker": "Swamper Non-Gang weaker",
+ "Marked-up goods": "Товары с наценкой",
+ "The traders that can be spawned in this faction's towns.": "Торговцы, которые могут появиться в городах этой фракции.",
+ "Items that have a special status to this faction. Such as having a lower/higher price, or being Illegal.": "Предметы, к которым у этой фракции особое отношение: они дешевле, дороже или запрещены.",
+ "Swamper Residents can also be found in <1>Rot</1> and <2>Stone Rat Village</2>": "Жителей-болотников можно найти и в местах <1>Гниль</1> и <2>Деревня Каменных Крыс</2>"
+}

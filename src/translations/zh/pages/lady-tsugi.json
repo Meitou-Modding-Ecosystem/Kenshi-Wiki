@@ -1,0 +1,12 @@
+{
+ "Then you got Tsugi holding the border south at Stormgap.": "然后还有津义，在南边的风暴口守着边境。",
+ "<1>Lady Tsugi</1> is one of the diplomatic leaders of the <2>United Cities</2>. She can be found in the city of <3>Brink</3> with 5 <4>Hooded Empire Noble Guards</4>. She lives in a <5>Noble House</5>": "<1>津义夫人</1>是<2>联合城</2>的外交领袖之一。可以在<3>边缘镇</3>城找到她，身边有5名<4>帝国兜帽贵族警卫</4>。她住在<5>贵族住宅</5>",
+ "She has a Traitorous <1>Personality</1>": "她的<1>性格</1>为“叛逆”",
+ "The death or Imprisonment of <1>Lady Tsugi</1> will cause town override states to be applied to <2>Brink.</2>": "<1>津义夫人</1>死亡或被囚禁会使<2>边缘镇</2>发生城镇变化。",
+ "If <1>Lady Tsugi</1> is killed or imprisoned, then <2>Brink</2> is taken over by <3>Reavers</3>. Alternatively, if <4>Valamon</4> is also dead or imprisoned then <5>Brink</5> falls to ruins.": "如果<1>津义夫人</1>被杀或被囚禁，<2>边缘镇</2>会被<3>掠夺者</3>占领。或者，如果<4>瓦拉姆</4>也已死亡或被囚禁，<5>边缘镇</5>会沦为废墟。",
+ "Her death will decrease frequency of Samurai patrols in the <1>Stormgap Coast</1>": "她的死会降低武士巡逻队在<1>风暴口海岸</1>出现的频率",
+ "Her death/imprisonment would cause Reavers patrols to start spawning at <1>Stormgap Coast</1> and <2>The Eye</2> if Valamon is alive and free, as well as <3>Heng</3> if Yoshinaga is also killed.": "如果瓦拉姆活着且自由，她的死亡/被囚禁会使掠夺者巡逻队开始在<1>风暴口海岸</1>和<2>目之地</2>刷新；如果吉永也被杀，还会在<3>恒城</3>刷新。",
+ "Alternatively, if Lady Tsugi and Valamon are both either killed/imprisoned while <1>Crab Queen</1> is alive and free then <2>Crab Raiders</2> would start spawning at Stormgap Coast, as well as <3>Heng</3> if Yoshinaga is also killed.": "或者，如果津义夫人和瓦拉姆都被杀/被囚禁，而<1>螃蟹女王</1>活着且自由，<2>螃蟹掠夺者</2>会开始在风暴口海岸刷新；如果吉永也被杀，还会在<3>恒城</3>刷新。",
+ "<1>Lady Tsugi</1> and <2>Lady Sanda</2> both use <3>Long Cleaver</3> as their choice of weapon.": "<1>津义夫人</1>和<2>三田夫人</2>都选用<3>长砍刀</3>作为武器。",
+ "<1>Lady Tsugi</1> and <2>Lady Merin</2> have the exact same base stats": "<1>津义夫人</1>和<2>梅林夫人</2>的基础属性完全相同"
+}

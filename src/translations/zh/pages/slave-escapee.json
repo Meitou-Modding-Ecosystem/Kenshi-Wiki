@@ -1,0 +1,8 @@
+{
+ "Any": "任意",
+ "Escape slave Empire": "Escape slave Empire",
+ "... Guess you're gonna be wanting to report me to the slavers, huh? I'm just a pitiful slave after all, ain't I?... Well, you're not sending me back there, roamer. I won't let you live to report me!... [They grab their weapon]...": "……我猜你是想向奴隶主告发我吧，嗯？毕竟我不过是个可怜的奴隶，不是吗？……好吧，你别想把我送回那里，流浪者。我不会让你活着去告发我！……[他们抓起了武器]……",
+ "<1>Slave Escapee</1> is a randomly named <2>Generic Recruit</2>. They are a member of the <3>Slaves</3> faction. If found alone, they can be spoken to for a chance to join the player faction.": "<1>逃亡奴隶</1>是一名随机命名的<2>普通可招募角色</2>。他们是<3>奴隶</3>派系的成员。如果发现其独自一人，可以与之交谈，有机会让其加入玩家派系。",
+ "They can be found in <1>Bast</1> and <2>The Eye</2> in squads of 1 to 5 characters.": "他们以1到5人的小队出现在<1>巴斯特城</1>和<2>目之地</2>。",
+ "They commonly have a Smart or Brave <1>Personality</1> and after recruited have the “Player CIVILIAN” Dialogue Package.": "他们的<1>性格</1>通常为“聪明”或“勇敢”，被招募后拥有“Player CIVILIAN”对话包。"
+}

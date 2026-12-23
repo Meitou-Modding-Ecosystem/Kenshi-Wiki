@@ -1,0 +1,16 @@
+{
+ "Equipping Weapons": "装备武器",
+ "Melee Weapons": "近战武器",
+ "Ranged Weapons": "远程武器",
+ "Oh if I had a penny for every rusty piece of crap sword I see sheathed on the back of a clueless wanderer...": "哦，要是我每看到一把生锈的破剑插在无知流浪者背后就能得到一分钱……",
+ "Combat is a primary part of Kenshi, and all combat except for martial arts is done with weapons. Weapons are <1>items</1> that are split into multiple categories, each dealing different types and amounts of damage. <2>Armour</2> is designed to reduce damage and can be slightly penetrated by using certain weapons. Weapons can be looted, purchased from a <3>Weapons Trader</3>, or crafted by the player.": "战斗是 Kenshi 的主要内容，除武术外，所有战斗都使用武器。武器是分为多个类别的<1>物品</1>，每类造成不同类型和数量的伤害。<2>铠甲</2>用于减少伤害，使用某些武器可以略微穿透它。武器可以搜刮、从<3>武器商人</3>处购买，或由玩家制作。",
+ "Characters in Kenshi have two weapon slots: Weapon I (primary slot) and Weapon II (secondary slot). All weapons can be equipped in the primary slot; however, weapons may only be equipped in the secondary slot if they possess no larger than an Inventory Height of 1 and an Inventory Width of 7. Characters will typically use what is equipped in Weapon I over Weapon II unless penalties are applied, such as the left arm being unusable or using certain weapons indoors. If the right arm is unusable, the character will not use equipped weapons. Multiple weapons may be equipped within Weapon I, but the character will only use the topmost weapon in that slot in combat. The bonus stats (and debuffs) will only apply for the weapon currently being used.": "Kenshi 中的角色有两个武器栏位：武器 I（主栏位）和武器 II（副栏位）。所有武器都可以装备在主栏位；但只有物品栏高度不超过 1、宽度不超过 7 的武器才能装备在副栏位。角色通常优先使用武器 I 而不是武器 II，除非有惩罚生效，例如左臂无法使用或在室内使用某些武器。如果右臂无法使用，角色不会使用装备的武器。武器 I 中可以装备多把武器，但角色在战斗中只使用该栏位最上面的那把。属性加成（和减益）只对当前使用的武器生效。",
+ "These are weapons which make use and train a character’s <1>Melee Attack</1> and <2>Melee Defense</2> stats, as well as the specific melee weapon skill associated with the weapon type.": "这些武器使用并训练角色的<1>近战攻击</1>和<2>近战防御</2>属性，以及与该武器类型相关的特定近战武器技能。",
+ "Weapon Classes": "武器类别",
+ "Weapon Damage Comparisons": "武器伤害比较",
+ "Weapon Modifier Comparisons": "武器修正比较",
+ "These are weapons which make use and train a character’s <1>Precision Shooting</1> and <2>Perception</2> stats, as well as the specific ranged weapon skill associated with the weapon type.": "这些武器使用并训练角色的<1>精准射击</1>和<2>知觉</2>属性，以及与该武器类型相关的特定远程武器技能。",
+ "<1>Crossbows</1> are ranged weapons which are equipped in a character’s primary weapon slot. These weapons require ammunition. Crossbow grades are more similar to <2>Armour</2> grades than to Melee Weapon grades.": "<1>十字弩</1>是装备在角色主武器栏位的远程武器，需要弹药。与近战武器等级相比，十字弩的等级更类似于<2>铠甲</2>等级。",
+ "<1>Turrets</1> are defensive buildings which have unlimited ammunition.": "<1>炮塔</1>是弹药无限的防御建筑。",
+ "Subsections of Ranged Weapons": "“远程武器”的子章节"
+}

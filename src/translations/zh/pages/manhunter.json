@@ -1,0 +1,7 @@
+{
+ "They will not target the player if the player is allied with either <1>United Cities</1> or <2>Traders Guild</2>, if there are any police nearby, if they are inside an NPC town, or if they are lesser in number than the player’s squad. Although if the character in question IS indeed an escaped slave, they will still try to recapture them, nonetheless.": "如果玩家与<1>联合城</1>或<2>商人行会</2>结盟、附近有警察、身处 NPC 城镇内，或者他们的人数少于玩家小队，他们就不会以玩家为目标。不过，如果该角色确实是逃亡奴隶，他们仍会试图重新抓捕。",
+ "These ones kinda look like escaped slaves, don't you think?": "这些家伙看起来有点像逃跑的奴隶，你不觉得吗？",
+ "Manhunter considering an attack": "猎人帮成员正在考虑攻击",
+ "<1>Manhunters</1> are the sole members of the <2>Manhunters</2> faction. They roam and patrol around <3>United Cities</3> territories in groups of 5-14, hoping to capture any slave they find.": "<1>猎人帮成员</1>是<2>猎人帮</2>派系仅有的成员。他们以5-14人为一组，在<3>联合城</3>领土一带游荡巡逻，希望抓住遇到的任何奴隶。",
+ "Occasionally, if there are no witnesses, they will attempt to attack and capture freemen to pass them off as escaped slaves even if doing so is clearly a very bad idea. In these situations, fighting back in self-defense will not incur a <1>bounty</1>, however losing may result in some or all of your involved characters being captured as <2>slaves</2>": "有时，如果没有目击者，他们会试图攻击并抓捕自由人，冒充成逃跑的奴隶，即使这样做显然是个非常糟糕的主意。在这种情况下，自卫反击不会招致<1>悬赏</1>，但如果失败，可能会使部分或全部参战角色沦为<2>奴隶</2>"
+}

@@ -1,0 +1,11 @@
+{
+ "Heavy Rain": "大雨",
+ "<1>The Iron Trail</1> is a narrow flatland with sparse vegetation leading from the <2>Cannibal Plains</2> to the east and all the way to the western sea. Numerous inactive and active <3>iron spiders</3> will be seen along its sapphire-colored glassy ground up until an island on the tip of the trail.": "<1>铁之径</1>是一片植被稀疏的狭长平地，从东边的<2>食人族平原</2>一直延伸到西边的大海。沿着其蓝宝石色的玻璃状地面，直到小径尽头的岛屿，都能看到许多不活动和活动的<3>铁之蜘蛛</3>。",
+ "There are no <1>Major Towns</1> or <2>Minor Outposts</2> in The Iron Trail. This zone does not spawn <3>Nests</3> or Camps.": "铁之径没有<1>主要城镇</1>或<2>小型前哨站</2>。该区域不会刷新<3>巢穴</3>或营地。",
+ "Robot Spiders Static (1 ~ 2 <1>Iron Spiders</1> aged 100) {10}": "Robot Spiders Static（1 ~ 2只年龄 100 的<1>铁之蜘蛛</1>）{10}",
+ "The Iron Trail has fertility of up to 75% but water for well construction is scarce and there are raw mineral resources within the vicinity.": "铁之径的肥沃度最高可达 75%，但用于建井的水很稀缺，附近有原始矿产资源。",
+ "The Iron Trail is full of passive iron spiders and there isn’t other fauna that can be farmed for sustenance, although Garru might stumble upon the region and be attacked by iron spiders. Farming is still primarily recommended as it can be a rare occurrence.": "铁之径到处都是不主动攻击的铁之蜘蛛，没有其他可以饲养来维持生计的动物，不过加鲁兽可能会误入该地区并遭到铁之蜘蛛攻击。由于这种情况可能很少发生，仍主要推荐种植农作物。",
+ "The Iron Trail island can be a good location for an isolated base, far from many civilization centers.": "铁之径岛屿可以是建立偏僻基地的好地点，远离许多文明中心。",
+ "The isolated base can greatly benefit from <1>small wind generator technology</1> as the iron spiders drop electronic components upon being defeated/killed, creating a straightforward path towards acquiring electrical power far from civilization.": "偏僻基地可以从<1>小型风力发电机技术</1>中获益匪浅，因为铁之蜘蛛在被击败/杀死时会掉落电子元件，为在远离文明的地方获得电力提供了一条直接的途径。",
+ "This zone has the highest homeless spawn rate than any other zone, a total of 4x.": "该区域的无家可归者刷新率是所有区域中最高的，总计 4x。"
+}

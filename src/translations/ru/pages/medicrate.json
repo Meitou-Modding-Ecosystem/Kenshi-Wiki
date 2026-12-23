@@ -1,0 +1,5 @@
+{
+ "The <1>Medicrate</1> is a <2>storage</2> container for <3>Medical Items</3> such as First Aid Kits and Splint Kits. Items stored in the Medicrate can be stacked in groups of five. The ability to construct this building is unlocked after researching <4>Basic First Aid Kits</4>": "<1>Медикоробка</1> — <2>хранилище</2> для <3>медицинских предметов</3>, например аптечек и наборов шин. Они складываются здесь в стопки по пять. Её можно построить после исследования <4>«Простые аптечки»</4>",
+ "This container does not store Skeleton Repair Kits.": "Ремкомплекты скелета сюда не положить.",
+ "A safe place to store your medikits.": "Надёжное место для аптечек."
+}

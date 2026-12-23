@@ -1,0 +1,18 @@
+{
+ "I hope I'm not too forward speaking to you, brother. But you're from the outside, right? I'm looking for work outside of the city.": "希望我这样和你说话不算太冒昧，兄弟。你是从外面来的，对吧？我想在城外找份工作。",
+ "Talking to a Male character, not Maniacal, Dumb or Traitorous": "与男性角色交谈，性格不为疯狂、愚笨或叛逆",
+ "<1>Holy Nation Female Recruit</1> is a <2>Generic Recruit</2> found in <3>The Holy Nation</3>. She can spawn in all Major Towns (<4>Blister Hill</4>, <5>Stack</5>, <6>Bad Teeth</6>). She is a woman looking for work outside of The Holy Nation. She can be hired for c.3,000.": "<1>圣国女性可招募者</1>是在<3>圣国</3>找到的<2>普通可招募角色</2>。她可能刷新在所有主要城镇（<4>水泡山丘</4>、<5>斯塔克镇</5>、<6>坏牙镇</6>）。她是一位想在圣国之外找工作的女性。可以用3,000开币雇佣她。",
+ "Except for being female and wearing a shirt, this recruit is almost identical to <1>Holy Nation Male Recruit</1>": "除了是女性并且穿着衬衫之外，该可招募角色与<1>圣国男性可招募者</1>几乎完全相同",
+ "She has a random <1>Personality</1> (which determines initial recruitment dialogue) and after recruited has the “Player TOUGH Merc” Dialogue Package.": "她的<1>性格</1>是随机的（决定最初的招募对话），被招募后拥有“Player TOUGH Merc”对话包。",
+ "Sword for hire Holy Nation female": "受雇剑客 圣国女性",
+ "... Well... It- it's more appropriate of me if I keep my distance from you, holy brother. I wouldn't want to offend you... I guess you're from outside, huh?... I'm looking for work outside...": "……嗯……我——我还是和你保持距离比较得体，神圣的兄弟。我不想冒犯你……我猜你是从外面来的吧？……我想在外面找份工作……",
+ "not Brave, Dumb, or Maniacal Personality, to male Player Characters": "性格不为勇敢、愚笨或疯狂，对男性玩家角色",
+ "not Maniacal, Dumb, or Traitorous, to male Player Characters": "不为疯狂、愚笨或叛逆，对男性玩家角色",
+ "Can I be of assistance, holy brother?": "我能帮上什么忙吗，神圣的兄弟？",
+ "not Fearful, Traitorous, or Maniacal Personality, to male Player Characters": "性格不为胆小、叛逆或疯狂，对男性玩家角色",
+ "Sister, I'm looking for work, need a hireling?": "姐妹，我在找工作，需要雇人吗？",
+ "not Brave, Maniacal, or Traitorous Personality, to female Player Characters": "性格不为勇敢、疯狂或叛逆，对女性玩家角色",
+ "It's not easy being a woman in this town, huh outlander?": "在这座城里做女人可不容易，对吧，外乡人？",
+ "Sister, need a merc? We women need to stick together, stick it to those self-righteous bucket brains.": "姐妹，需要佣兵吗？我们女人得团结起来，给那些自以为是的木桶脑袋一点颜色看看。",
+ "not Dumb, Smart, or Fearful Personality, to female Player Characters": "性格不为愚笨、聪明或胆小，对女性玩家角色"
+}

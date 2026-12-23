@@ -1,0 +1,21 @@
+{
+ "Gate Guards and Patrols": "城门守卫与巡逻队",
+ "FCS Values (priority)": "FCS 数值（优先级）",
+ "x2 Holy Gate Guards (9 <1>Holy Sentinels</1>": "x2 Holy Gate Guards（9名<1>圣国哨兵</1>",
+ "Subsections of FCS Values (priority)": "“FCS 数值（优先级）”的子章节",
+ "<1>Okran’s Shield</1> is a heavily fortified settlement meant to guard the eastern approach to Holy Nation territory. It is bisected by a fortified chokepoint that cuts the town into two parts. It’s possible to sneak past the settlement through a narrow mountain pass to the north, or by traveling through the dangerous Iron Valleys to the south.": "<1>奥克兰之盾</1>是一处重兵设防的定居点，用于守卫进入圣国领土的东部通道。一道设防的咽喉要道将城镇一分为二。可以通过北面狭窄的山口，或穿过南面危险的铁之谷，悄悄绕过这处定居点。",
+ "Holy Nation patrols often pass through the Okran’s Shield in both directions. <1>High Inquisitor Valtena</1> can be found in the Barracks at this location. Killing or kidnapping him results in a <2>Town Override</2> of this location.": "圣国巡逻队经常从两个方向穿过奥克兰之盾。<1>高级审判官瓦尔特纳</1>可以在该地点的兵营中找到。杀死或绑架他会导致该地点发生<2>城镇变化</2>。",
+ "In the ‘middle’ of this military post, a ‘bridge’ can be seen mounted with several Crossbows, likely built as a defensive position to prevent enemy forces (predominantly <1>United Cities</1>) to capture this military hardpoint with ease.": "在这处军事据点的“中间”，可以看到一座架设了数座弩炮的“桥”，很可能是作为防御阵地而建，以防敌军（主要是<1>联合城</1>）轻易夺取这一军事要点。",
+ "There are at least 3 Holy Army Patrols found as bar squads in this area.": "在该区域可以找到至少3支作为酒吧小队的 Holy Army Patrol。",
+ "At the right side of this military headquarters, (when looking towards the Eastern direction) a <1>Holy Hospital</1> can be seen, presumably built to tend to and heal the wounded and/or sick soldiers. Several incinerators can be seen on both sides, likely built for the purpose of incinerating corpses of fallen soldiers from either side.": "在这处军事总部的右侧（面向东方时）可以看到一座<1>圣国医疗站</1>，大概是为照料和治疗伤病士兵而建。两侧都可以看到数座焚化炉，很可能是用来焚烧双方阵亡士兵的尸体。",
+ "Border between <1>Skinner's Roam</1>, <2>Iron Valleys</2> and <3>Arm of Okran</3>": "<1>剥皮人的漫游</1>、<2>铁之谷</2>与<3>奥克兰之臂</3>的交界处",
+ "Ruined <1>Small Shack</1> x3": "损毁的<1>小棚屋</1> x3",
+ "Ruined <1>Stormhouse</1> x2": "损毁的<1>风暴屋</1> x2",
+ "x1 Inquisitorium (<1>Valtena</1>": "x1 审判庭（<1>瓦尔特纳</1>",
+ "<1>Okran’s Shield</1> can be affected by multiple <2>World States</2> to produce the following <3>Town Overrides</3>. If all override condition can be achieved at the same time, it goes from Empire > Destroyed > Shek Kingdom > Reavers.": "<1>奥克兰之盾</1>会受到多种<2>世界状态</2>的影响，产生以下<3>城镇变化</3>。如果所有变化的条件同时满足，优先顺序为 帝国 > 被摧毁 > 沙克王国 > 掠夺者。",
+ "Prospecting reveals that this town is built in ‘NONE’ zone.": "勘探显示这座城镇建在“NONE”区域。",
+ "If the <1>Shek Kingdom</1> takes over Okran’s Shield (being allied to the player) and then <2>Emperor Tengu</2> is killed or imprisoned, the location switches to the <3>Destroyed</3> override since it is not tied <4>Esata</4>’s <5>world state</5>": "如果<1>沙克王国</1>占领了奥克兰之盾（且与玩家结盟），随后<2>天狗皇帝</2>被杀或被囚禁，该地点会切换为<3>被摧毁</3>变化，因为它与<4>艾萨塔</4>的<5>世界状态</5>无关",
+ "This could be reasonably explained that after <1>United Cities</1> is destroyed, the Shek don’t need to prevent the Empire’s infiltration into the grasslands anymore or have no one else to properly raid, and abandoned this region as a result.": "对此可以合理地解释为：<1>联合城</1>被摧毁后，沙克族不再需要阻止帝国渗入草原，或者没有其他值得袭击的对象，因此放弃了该地区。",
+ "The Shek Kingdom override likely forgot to check about the state of either <1>Phoenix</1> or <2>Seta</2>, since SK forces shouldn’t be able to capture Okran’s Shield without first at least penetrating HN’s Southern border.": "沙克王国变化很可能忘了检查<1>菲尼克斯</1>或<2>塞塔</2>的状况，因为沙克王国军队若不先突破圣国南部边境，就不应该能够占领奥克兰之盾。",
+ "It is possible to do some limited level of penetration in cases of <1>Seto</1> or <2>Esata’s</2> death, but it would require them to significantly strain their population going to the point of <3>depopulation</3> or the <4>brink of extinction</4>": "在<1>濑户</1>或<2>艾萨塔</2>死亡的情况下，进行某种有限程度的突破是可能的，但这会使他们的人口严重吃紧，直至<3>人口锐减</3>或<4>濒临灭绝</4>"
+}

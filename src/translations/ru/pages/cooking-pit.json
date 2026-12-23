@@ -1,0 +1,4 @@
+{
+ "<1>Cooking Pit</1> usually found in <2>Cannibals</2> camps, also with some of the Prisoner Pole beside it. The function of Cooking Pit is to cook the prisoner or the victim of cannibals, but it also functions as <3>Corpse Furnace</3>": "<1>Земляная печь</1> обычно стоит в лагерях фракции <2>Людоеды</2>, а рядом с ней — шесты для пленных. В ней готовят пленников и других жертв, но работает она и как <3>крематорий</3>",
+ "When disposing a corpse using the Cooking Pit, there will be a floating “Cooking” line as opposed to showing “Incinerating” when using a typical Corpse Furnace.": "Когда труп сжигают в земляной печи, над ней всплывает надпись “Cooking”, а не “Incinerating”, как у обычного крематория."
+}

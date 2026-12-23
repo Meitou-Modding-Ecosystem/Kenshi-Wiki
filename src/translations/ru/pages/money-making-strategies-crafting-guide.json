@@ -1,0 +1,14 @@
+{
+ "Crafting Machines": "Верстаки",
+ "Summary": "Итог",
+ "Crafting is considered one of the lowest risk strategies for making <1>money</1>. This guide aims to be a helpful way to understand the profit margins for each item, and how to best use your time when crafting.": "Ремесло считается одним из наименее рискованных способов заработать <1>деньги</1>. Это руководство помогает понять, сколько прибыли приносит каждая вещь и как лучше тратить время за верстаком.",
+ "The profitability of the Crafting Machines is dependent on the corresponding skill that is required for that machine. Seen below are results of an experiment, in which the skill level remained at the following trade skills levels:": "Прибыль от верстаков зависит от навыка, который для них нужен. Ниже приведены результаты опыта, в котором навыки были постоянными:",
+ "For the Clothing Bench the most profitable item to craft is the Bandana.": "На швейном верстаке выгоднее всего делать банданы.",
+ "Time (hrs)": "Время (ч)",
+ "<1>Fabric</1> Cost": "Расход <1>ткани</1>",
+ "<1>Fabric</1> Average Cost": "Средняя цена <1>ткани</1>",
+ "Cost per Unit": "Себестоимость штуки",
+ "Profit / unit": "Прибыль с штуки",
+ "Profit / hr": "Прибыль в час",
+ "<1>Bandana</1> (Colored as well)": "<1>Бандана</1> (и цветная)"
+}

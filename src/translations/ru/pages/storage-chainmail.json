@@ -1,0 +1,5 @@
+{
+ "<1>Storage: Chainmail</1> is a <2>storage</2> container which exclusively contains <3>Chainmail Sheets</3>. Players can construct this building after researching <4>Storage Boxes: Crafting</4>. It is the only type of storage of industrial materials that must be placed <5>inside</5> a building. This is perhaps an oversight or a tribute to the delicate nature of the chainmail.": "<1>Хранение: кольчуга</1> — <2>хранилище</2> только для <3>кольчужных полотен</3>. Его можно построить после исследования <4>«Ящики под ремесло»</4>. Это единственное хранилище производственных материалов, которое ставится только <5>внутри</5> здания. Возможно, это недосмотр, а может, дань хрупкости кольчуги.",
+ "This container can hold a total of 25 <1>Chainmail Sheets</1>": "Сюда помещается до 25 <1>кольчужных полотен</1>",
+ "This storage container was introduced in version 0.67.0. It shares the exact same model in-game as <1>Storage: Armour Plate</1>. When it was added, <2>Storage: Leather</2> also shared the same model.": "Это хранилище появилось в версии 0.67.0. Модель у него точно такая же, как у <1>хранения лат</1>. Сначала такой же была и модель <2>хранения кожи</2>."
+}

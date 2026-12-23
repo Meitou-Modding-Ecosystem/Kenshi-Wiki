@@ -1,0 +1,7 @@
+{
+ "Oil Drill Construction Info": "О постройке нефтяной скважины",
+ "Related Buildings": "Связанные постройки",
+ "As of version 0.62.0 the <1>Manual Oil Drill</1> is currently not implemented in the base game. It is however possible to access and build the <2>Manual Oil Drill</2> by using the in-game editor (Shift + F12). This building can be found under the ‘Mining’ section of buildings.": "В версии 0.62.0 <1>ручной нефтяной скважины</1> в обычной игре нет. Но <2>ручную нефтяную скважину</2> можно построить в игровом редакторе (Shift + F12). Она находится в разделе «Горное дело».",
+ "Though currently not part of the game, it has been said that certain building types like the Generator will require fuel in the future. The <1>Manual Oil Drill</1> will most likely be used to draw up fuel or some other form of crude oil from the ground. Since there is also an <2>Oil Drill</2> this will most likely be a character operated building.": "Хотя сейчас её в игре нет, говорилось, что некоторым постройкам, например генератору, в будущем понадобится топливо. Скорее всего, <1>ручная нефтяная скважина</1> будет добывать из земли топливо или сырую нефть. Поскольку есть и <2>нефтяной бур</2>, на скважине, вероятно, должен работать персонаж.",
+ "Estimated Build Time - 1 Hours": "Примерное время постройки — 1 час"
+}

@@ -1,0 +1,14 @@
+{
+ "Outlands Fishing Village": "Рыбацкая деревня в Дальних землях",
+ "Northern Coast Fishing Village": "Рыбацкая деревня на Северном берегу",
+ "There are two locations called <1>Fishing Village</1> in Kenshi.": "В Kenshi есть два места под названием <1>Рыбацкая деревня</1>.",
+ "There is one Fishing Village North of <1>World’s End</1> in <2>Northern Coast</2> which is a quaint town with piers and shacks by the sea side. The town is owned by the <3>Deadcat</3> faction. Small herds of <4>goats</4> can usually be found nearby. Residents complain of nearby <5>Cannibals</5>. <6>Tech Hunters</6> and <7>Flotsam Ninjas</7> can often be found in the nearby area. The town contains a bar as well as a general item trader shop and a fish salesmen.": "Одна Рыбацкая деревня стоит к северу от <1>Края Мира</1>, в зоне <2>Северный берег</2>. Это живописный посёлок у моря с причалами и хижинами. Он принадлежит фракции <3>Дохлокот</3>. Рядом обычно пасутся небольшие стада <4>козлов</4>. Жители жалуются на соседей-<5>людоедов</5>. В округе часто встречаются <6>Техохотники</6> и <7>Ниндзя отщепенцы</7>. В посёлке есть бар, магазин разных товаров и торговец рыбой.",
+ "The other Fishing Village is walled village in <1>The Outlands</1> East of <2>Black Scratch</2>. It is also owned by the <3>Deadcat</3> faction. This town is threatened by <4>Grass Pirates</4> and <5>Reavers</5>. The only service this town contains is a <6>bar</6> and two fish shops.": "Другая Рыбацкая деревня обнесена стеной и стоит в зоне <1>Дальние земли</1> к востоку от <2>Чёрной Ссадины</2>. Она тоже принадлежит фракции <3>Дохлокот</3>. Ей угрожают <4>Луговые пираты</4> и <5>Разбойники</5>. Из заведений здесь только <6>бар</6> и два рыбных магазина.",
+ "<1>Green Finger</1>, <2>Hobbs</2>, <3>Horse</3> and <4>Soman</4> could be recruited in a fishing village.": "В Рыбацкой деревне можно завербовать <1>Зелёного пальца</1>, <2>Хоббса</2>, <3>Коня</3> и <4>Соман</4>.",
+ "Deadcat Civilian": "Deadcat Civilian",
+ "Deadcat Fish Shop": "Deadcat Fish Shop",
+ "Both towns will be <1>taken over</1> by the <2>Slave Traders</2> if <3>Tinfist</3> is killed (<4>Fishing Village, Slave Traders</4>": "Обе деревни <1>захватят</1> <2>Рабовладельцы</2>, если убит <3>Жестькулак</3> (<4>Рыбацкая деревня, Рабовладельцы</4>",
+ "There appears to be an override bug with the The Outlands Fishing Village, as technically it is supposed to belong to the <1>United Cities</1> faction according to its FCS data. The mod, <2><3>Fixed Fishing Village</3></2>, resolves this issue.": "Похоже, с изменением Рыбацкой деревни в Дальних землях связана ошибка: по данным FCS она должна принадлежать фракции <1>Союзные Города</1>. Эту проблему решает мод <2><3>Fixed Fishing Village</3></2>.",
+ "~hidden": "~hidden",
+ "Northern Coast Fishing Village facts": "Факты о Рыбацкой деревне на Северном берегу"
+}

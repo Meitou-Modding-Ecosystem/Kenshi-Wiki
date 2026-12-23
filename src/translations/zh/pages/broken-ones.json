@@ -1,0 +1,10 @@
+{
+ "Defend the Master": "保卫主人",
+ "The <1>Broken Ones</1> are a <2>Faction</2> of broken <3>Soldierbots</3>. They can be found in the <4>Reprogramming Workshop</4> located in the north-east section of the <5>Deadlands</5>. Currently, this faction can only be found in this workshop.": "<1>破损者</1>是由破损的<3>骨人战士</3>组成的<2>派系</2>。他们位于<5>死亡之地</5>东北部的<4>重新编程车间</4>中。目前，该派系只能在这座车间里找到。",
+ "Initially, some players may assume these characters to be hostile, since most <1>Broken Skeletons</1> are. However, if a player character enters this workshop, all skeletons will automatically become allies with that character. This results in the skeletons to have the ‘Following’ goal indefinitely for that character.": "起初，一些玩家可能会认为这些角色怀有敌意，因为大多数<1>破损的骨人</1>都是如此。然而，如果玩家角色进入这座车间，所有骨人都会自动成为该角色的盟友。结果是，这些骨人会无限期地以“跟随”该角色为目标。",
+ "Since they are allies, the skeletons will attempt to protect the player character during combat. However, these skeletons fail to differentiate whether foreign squads are hostile towards the player and will attack anyone they encounter, including non-player allies and shopkeepers. If attacked by the player, they will not initiate combat and will attempt to flee.": "作为盟友，这些骨人会在战斗中努力保护玩家角色。然而，他们无法分辨外来小队是否对玩家怀有敌意，会攻击遇到的任何人，包括非玩家盟友和店主。如果遭到玩家攻击，他们不会还手，而是会设法逃跑。",
+ "Despite having some basic dialogue and the option to chat, the player cannot interact with this faction and any attempt at communication will result in an “Error.” response.": "尽管有一些基本对话和聊天选项，玩家却无法与该派系互动，任何交流尝试都只会得到“错误。”的回应。",
+ "It is possible for them to be lured out of their building by iron spiders and other enemies and in this case some of them may die.": "他们有可能被铁蜘蛛和其他敌人引出建筑，在这种情况下，其中一些可能会死亡。",
+ "Upon discovery, the characters of this faction will become temporary allies with the discovering player character.": "被发现后，该派系的角色会成为发现他们的玩家角色的临时盟友。",
+ "|| Error Code 0xFFFFFF ||": "|| 错误代码 0xFFFFFF ||"
+}

@@ -1,0 +1,13 @@
+{
+ "Psh. You know... stole a few greenfruits, picked a few pockets. Tell me, do I deserve Tengu's hell Vault, brother? Lady luck doesn't sink any lower than this....": "啧。你知道的……偷了几个绿果，掏了几个口袋。告诉我，兄弟，我就该进天狗那地狱般的地牢吗？幸运女神再也不能把我害得比这更惨了……",
+ "<1>Yabuta of the Sands</1> is a prisoner in <2>Tengu’s Vault</2>. Releasing him and letting him escape alive will cause the creation of the <3>Yabuta Outlaws</3>": "<1>砂之薮田</1>是<2>天狗的地牢</2>中的一名囚犯。释放他并让他活着逃走，会促成<3>薮田逃犯团</3>的成立",
+ "Yabuta has a Crazy <1>Personality</1>. They wear [Shoddy] armour (5% chance of [Standard]).": "薮田的<1>性格</1>为“疯狂”。他穿戴[赝品]铠甲（5%的几率为[标准]）。",
+ "If <1>Yabuta of the Sands</1> is freed from Tengu’s Vault and successfully escaped, several World States will trigger.": "如果<1>砂之薮田</1>从天狗的地牢获释并成功逃脱，将触发若干世界状态。",
+ "His release will cause the <1>Yabuta Outlaws</1> faction to appear.": "他获释后，<1>薮田逃犯团</1>派系将会出现。",
+ "If <1>Fort Simion</1> is still under <2>Rebel Farmers</2> control it will be turned into <3>Fort Yabuta</3> provided the player is not allied with <4>Rebel Farmers.</4>": "如果<1>西蒙堡</1>仍由<2>农民反抗团</2>控制，它将变为<3>薮田堡</3>，前提是玩家未与<4>农民反抗团</4>结盟。",
+ "<1>Stoat</1> will also fall under <2>Yabuta Outlaws</2> control if it is under the control of <3>Tech Hunters</3>": "如果<1>白鼬镇</1>由<3>科技猎人</3>控制，也会转归<2>薮田逃犯团</2>控制",
+ "<1>Cannibals</1> patrols in <2>The Great Desert</2> will cease to spawn after Yabuta is freed if the conditions for them to spawn there are already achieved beforehand.": "如果<1>食人族</1>在<2>大沙漠</2>巡逻的刷新条件此前已经达成，那么薮田获释后，这些巡逻队将不再刷新。",
+ "His release will also cause Rebel Farmers patrols in <1>Heng</1> to become less frequent.": "他获释后，反抗团农民在<1>恒城</1>的巡逻也会变得不那么频繁。",
+ "<1>Yabuta Outlaws</1> will start patrolling in <2>Bast</2>, <3>Grey Desert</3>, <4>Heng</4>, <5>Sinkuun</5>, <6>Skimsands</6>, <7>The Great Desert</7>, and <8>The Hook</8>": "<1>薮田逃犯团</1>会开始在<2>巴斯特城</2>、<3>灰色沙漠</3>、<4>恒城</4>、<5>辛昆半岛</5>、<6>飞掠沙漠</6>、<7>大沙漠</7>和<8>钩子海滨</8>巡逻",
+ "The name Yabuta is a derivative of Yabu (藪) and Ta (田) which means “a field of bushes” which is also has a same phrases as Yabutta (破った) which mean “broke” as in “breaking the promise”": "“薮田”（Yabuta）这个名字由“薮”（藪，Yabu）和“田”（Ta）构成，意为“灌木丛生的田地”，它还与“破った”（Yabutta）谐音，后者意为“打破”，如“打破承诺”"
+}

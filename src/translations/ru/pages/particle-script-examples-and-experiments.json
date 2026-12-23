@@ -1,0 +1,23 @@
+{
+ "Scripts that are working as is": "Скрипты, которые работают",
+ "Scripts that have failed": "Скрипты, которые не получились",
+ "You can edit vanilla .pu scripts to see the code, they are located in the kenshi/data/particles/scripts folder. Please do not save over vanilla scripts.": "Код можно посмотреть в стандартных скриптах .pu, они лежат в папке kenshi/data/particles/scripts. Пожалуйста, не сохраняйте изменения поверх стандартных скриптов.",
+ "Click expand to see code": "Нажмите «развернуть», чтобы увидеть код",
+ "Working Examples": "Рабочие примеры",
+ "Ridiculously Large Corpse FireFlies": "Невероятно крупные светлячки над трупом",
+ "row2 title": "row2 title",
+ "Code 2 title": "Code 2 title",
+ "row3 title": "row3 title",
+ "Code 3 title": "Code 3 title",
+ "Random Experiments": "Разные опыты",
+ "Multiple Flames Per Object": "Несколько языков пламени на предмет",
+ "Multiple Flames from single source failed, cause apparently Kenshi does not allow resizing particles when they are far from the source. I tried this even with a circle emitter. In this image I have two effects set to the torch; the vanilla original (center) and my multi-particle flame script. Better result comes just adding multiple building parts to the torch, each having one effect. This way we can reduce physics clutter, but keep the multiple flames.": "Несколько языков пламени из одного источника не получились: похоже, Kenshi не позволяет менять размер частиц вдали от источника. Я пробовала даже круговой излучатель. На этой картинке у факела два эффекта: обычный из игры (в центре) и мой скрипт с несколькими языками. Лучше просто добавить к факелу несколько частей здания, каждую со своим эффектом. Так мы не перегружаем физику, но сохраняем несколько языков пламени.",
+ "⧼visualeditor-table-caption⧽": "⧼visualeditor-table-caption⧽",
+ "Header cell": "Header cell",
+ "Content cell": "Content cell",
+ "Working Examples table": "Таблица: рабочие примеры",
+ "Particle Script Examples and Experiments code example 1": "Примеры скриптов частиц: пример кода 1",
+ "Random Experiments table": "Таблица: разные опыты",
+ "Particle Script Examples and Experiments code example 2": "Примеры скриптов частиц: пример кода 2",
+ "⧼visualeditor-table-caption⧽ table": "⧼visualeditor-table-caption⧽ table"
+}

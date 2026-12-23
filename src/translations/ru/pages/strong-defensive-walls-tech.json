@@ -1,0 +1,5 @@
+{
+ "Allows you to build the Tier IV walls and gates.": "Позволяет строить стены и ворота IV уровня.",
+ "Note that you will not be able to <1>Upgrade</1> existing <2>Defensive Walls</2> to subsequent higher levels; you will have to dismantle your existing walls and replace them.": "Учтите, что <1>улучшить</1> уже стоящие стены (<2>Защитные стены</2>) до следующих уровней нельзя: их придётся разобрать и построить заново.",
+ "<1>Defensive Gate IV</1>, <2>Defensive Wall IV</2>, <3>Defensive Wall Ramp IV</3>": "<1>Защитные ворота IV</1>, <2>Защитная стена IV</2>, <3>Рампа защитной стены IV</3>"
+}

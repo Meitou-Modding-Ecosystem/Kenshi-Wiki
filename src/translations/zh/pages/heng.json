@@ -1,0 +1,17 @@
+{
+ "x1 <1>Empire Lord Yoshinaga</1>": "x1 <1>Empire Lord Yoshinaga</1>",
+ "x1 <1>Empire Clothes Shop</1>": "x1 <1>Empire Clothes Shop</1>",
+ "This article is about the city. For the zone, see <1>Heng (Zone)</1>": "本文介绍城市。关于区域，见 <1>恒城（区域）</1>",
+ "<1>Heng</1> is a <2>United Cities</2> settlement built on top of a rocky plateau, located southwest of <3>Heft</3> and east of <4>Tengu’s Vault</4>. Heng is connected to its satellite-city, the <5>Trader’s Edge</5>, by a metal bridge, giving access to the <6>Traders Guild HQ</6>. This makes it the main trading town for the <7>Empire</7> and therefore well defended. You can find Heng simply through exploration or by acquiring and reading the <8><9>Map</9> of the United Cities (Central Territories)</8>": "<1>恒城</1>是<2>联合城</2>的一处定居点，建在岩石高原之上，位于<3>赫夫特城</3>西南、<4>天狗的地牢</4>以东。恒城通过一座金属桥与其卫星城<5>商人边境</5>相连，可由此前往<6>商人行会总部</6>。这使它成为<7>帝国</7>的主要贸易城镇，因此防守严密。你可以通过探索，或获取并阅读<8>联合城市<9>地图</9>（中心领域）</8>找到恒城",
+ "It relies upon shipments from <1>Stone Camp</1>, <2>South Stone Camp</2> and <3>Eyesocket</3>. Therefore, it is supported by more slave camps than any other Major UC town, making it the town with the most stable local economy in the UC.": "它依靠来自<1>石头营地</1>、<2>南部石头营地</2>和<3>眼窝镇</3>的货物。因此，支持它的奴隶营地比联合城市任何其他主要城镇都多，使它成为联合城市本地经济最稳定的城镇。",
+ "<1>Lord Yoshinaga</1> can be found in the Noble House, being in it is considered trespassing. He is protected by many <2>Hooded Empire Noble Guards</2>": "<1>吉永大人</1>可以在贵族住宅中找到，待在里面会被视为擅自闯入。他由许多<2>帝国兜帽贵族警卫</2>保护",
+ "This town is noteworthy for having a <1>Thieves Guild</1> where the player could buy equipment for sneaking, and a <2>Robotics Workshop</2> where characters in need of robotic repairs and replacements can go to.": "这座城镇值得注意之处在于有一家<1>盗贼行会</1>，玩家可以在那里购买潜行装备；还有一家<2>机器人技术车间</2>，需要修理和更换机器人部件的角色可以前往。",
+ "The player can often time encounter <1>Harmothoe</1>’s trade caravan in Heng or its neighboring city, Trader’s Edge.": "玩家经常可以在恒城或邻近的商人边境遇到<1>哈莫托娥</1>的贸易商队。",
+ "There is a true wonder of the Desert region found in the mountainous area just East of Heng - a small and beautiful lake.": "在恒城正东方的山区有沙漠地区的一处真正奇观——一座美丽的小湖。",
+ "<1>Bar</1> x2 (<2>Empire Big Bar</2> and <3>Empire Bar</3>": "<1>酒吧</1> x2（<2>帝国大酒吧</2>和<3>帝国酒吧</3>",
+ "Previously, neither bars spawned any NPCs other than the barkeeper, disallowing any recruitment in Heng. This has been fixed in <1>patch 1.0.51</1>": "以前，两间酒吧除了酒保之外都不会刷新任何 NPC，因此无法在恒城招募。这已在<1>补丁 1.0.51</1> 中修复",
+ "Heng can be considered to be the 3rd largest of all 6 northern UC towns given the overall patrol spawn value of <1>Yoshinaga</1>": "从<1>吉永</1>的总体巡逻刷新值来看，恒城可以算是联合城市北部6座城镇中的第3大城镇",
+ "Heng is the only northern town in UC that doesn’t have any “camp bed slums” present.": "恒城是联合城市北部唯一一座没有任何“露营床贫民窟”的城镇。",
+ "Heng is the only northern town in UC that can’t have both malnourished <1>and</1> half-destroyed override at the same time, as the malnourished override is effecively the same as half-destroyed override.": "恒城是联合城市北部唯一一座不能同时拥有饥荒<1>和</1>半毁变化的城镇，因为饥荒变化实际上与半毁变化相同。",
+ "When Yoshinaga's spawn value is adjusted x5 to be the same as Inaba forces against Valtena, and a further x10 for the Bast -> The Great Desert conversion, the Yoshinaga's homeless spawn individual value is \"1800\"": "当吉永的刷新值乘以5，与对抗瓦尔特纳的稻羽部队相同，再按巴斯特 -> 大沙漠的换算乘以10时，吉永的无家可归者刷新值为“1800”人"
+}

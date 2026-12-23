@@ -1,0 +1,6 @@
+{
+ "Footwear includes any piece of equipment of any armour class that is meant to cover the feet in the footwear slot. The only races which can equip them are <1>Shek</1> and <2>Humans</2>. However, if both original legs have been severed from their body, the slot for footwear will become unavailable.": "Обувь — любое снаряжение любого класса брони, которое надевается на ноги. Носить её могут только <1>шеки</1> и <2>люди</2>. Но если потеряны обе живые ноги, место для обуви становится недоступно.",
+ "The following values assume [Standard] quality if the item has different qualities.": "Если у вещи есть качества, значения указаны для качества [Стандартный].",
+ "Leg Protection": "Защита ног",
+ "Effect": "Эффект"
+}

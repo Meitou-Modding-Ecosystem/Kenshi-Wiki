@@ -1,0 +1,17 @@
+{
+ "'Ey, what's with those rags, you're wearing anyway? Look like you've been chewed on by a gutter...": "喂，你身上穿的那堆破布是怎么回事？看起来像被喙嘴兽嚼过一样……",
+ "<1>Catun</1> Bar Patron": "<1>开顿城</1>酒吧客人",
+ "<1>Clothing</1> is any <2>equipment</2> which can be equipped in an armour slot but gives no defensive bonus and does not fall into the <3>Light</3>, <4>Medium</4>, or <5>Heavy</5> armour class. Many serve no purpose beyond decreasing your “looks like a slave” rating when escaping <6>Slavery</6>. Clothing tends to be found as starting gear on new recruits. Some clothing may provide bonuses to <7>Athletics</7>, <8>Combat Speed</8>, <9>Stealth</9>, or <10>Martial Arts</10>": "<1>服装</1>是可以装备在铠甲栏位、但不提供防御加成，也不属于<3>轻甲</3>、<4>中甲</4>或<5>重甲</5>类别的任何<2>装备</2>。许多服装除了在逃离<6>奴役</6>时降低“看起来像奴隶”的评级之外没有其他用途。新成员的初始装备往往是服装。有些服装可能对<7>奔跑</7>、<8>战斗速度</8>、<9>潜行</9>或<10>武术</10>有加成",
+ "While clothing items give no stats bonus depending on their quality, the player-crafted high-quality items are still identifiable by a slight change in the worded description. Such items are described as “high quality armour”, followed by a generic description that cites the creator’s name. Only the <1>smiths</1> that are able to regularly craft “Specialist” level gear make clothing with this special description.": "虽然服装不会因品质而提供属性加成，但玩家制作的高品质物品仍可从描述文字的细微变化辨认出来。这类物品被描述为“高品质铠甲”，后面是注明制作者名字的通用描述。只有能够经常制作“专家”级装备的<1>工匠</1>才能做出带有这种特殊描述的服装。",
+ "There are eight Clothing <1>Headgear</1> options.": "服装类<1>头饰</1>共有八种。",
+ "Sell Price": "售价",
+ "Crafting Table": "制作台",
+ "Sandagosa": "Sandagosa",
+ "There are six Clothing <1>Shirt</1> options.": "服装类<1>衬衫</1>共有六种。",
+ "There are ten Clothing <1>Legwear</1> options.": "服装类<1>腿部装备</1>共有十种。",
+ "*There are colored/dyed versions of these items": "*这些物品有彩色/染色的版本",
+ "There are five Clothing <1>Body Armour</1> options.": "服装类<1>躯干铠甲</1>共有五种。",
+ "*It’s considered Heavy Armour by the FCS.": "*在 FCS 中被视为重甲。",
+ "There are two Clothing <1>Footwear</1> option.": "服装类<1>鞋类</1>共有两种。",
+ "*It’s considered Medium Armour by the FCS.": "*在 FCS 中被视为中甲。"
+}

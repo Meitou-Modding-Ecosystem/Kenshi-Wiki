@@ -1,0 +1,6 @@
+{
+ "You'll never make it alone, I tell ya, I've seen some ugly sights around here. We can handle anything though, you're safe with us. Do the right thing and hire yourself some mercs...": "你一个人绝对走不下去，我告诉你，我在这附近见过一些可怕的景象。不过我们什么都应付得了，跟着我们你就安全了。做个正确的决定，给自己雇些佣兵吧……",
+ "<1>Black Dog Bodyguards</1> are members of the <2>Black Dog</2> faction. They spawn with randomized names and can have either Traitorous, Brave, or Crazy <3>Personalities</3>": "<1>黑狗保镖</1>是<2>黑狗</2>派系的成员。他们以随机名字刷新，<3>性格</3>可能为“叛逆”、“勇敢”或“疯狂”",
+ "The <1>Black Dog Bodyguards</1> can randomly extort the player when they get close. They will ask for c.2,500 to bodyguard the player for a day. Refusing usually leads to an attack. Once the contract is over, they will talk to the player again, where they will ask for an extra c.700. Refusing, of course, leads to an attack.": "当玩家靠近时，<1>黑狗保镖</1>可能会随机敲诈玩家。他们会索要2,500开币，为玩家提供一天的护卫。拒绝通常会招致攻击。合同结束后，他们会再次与玩家交谈，额外索要700开币。当然，拒绝会招致攻击。",
+ "They will also show up to a player base to ask for protection money of c.4,000. The player can get this down to c.3,000. Refusal causes them to come back later to ransack the base.": "他们还会来到玩家基地，索要4,000开币的保护费。玩家可以将其还价到3,000开币。如果拒绝，他们之后会回来洗劫基地。"
+}

@@ -1,0 +1,5 @@
+{
+ "<1>Bread</1> is a <2>food</2> item purchased from <3>bars and bakeries</3> or created in a <4>Bread Oven</4>. The item can be stored in <5>Bread Baskets</5> in high quantities.": "<1>Хлеб</1> — <2>еда</2>, которую покупают в <3>барах и пекарнях</3> или пекут в <4>хлебной печи</4>. Много хлеба помещается в <5>хлебные корзины</5>.",
+ "Bread is one of the most water-efficient one-ingredient food in the game, tied with <1>Chewsticks</1>. 1 water = 20 Wheatstraw = 2 Wheatflour, meaning .5=10=1, each Bread requires .25 water to cook, making each unit, 30nu cost .75 water.": "Хлеб — одна из самых экономных по воде видов еды с одним ингредиентом, наравне с <1>жевательными палочками</1>. 1 вода = 20 пшеницы = 2 муки, то есть 0,5=10=1; на выпечку каждого хлеба уходит 0,25 воды, поэтому единица хлеба на 30 сытости стоит 0,75 воды.",
+ "Bread is an ingredient in the following recipes:": "Хлеб входит в такие рецепты:"
+}

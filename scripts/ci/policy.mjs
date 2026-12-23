@@ -18,7 +18,7 @@ export function articleContext() {
 export function selectChecks({changes,mode='routine',articles=[],tests=inventory()}) {
   if(!['routine','audit','release'].includes(mode))throw Error('Unknown CI mode');
   const selected = new Set(),reasons=[],byFile=new Map(articles.map(a=>[a.file,a]));
-  let kind='documentation',audit=mode!=='routine',editing=false;
+  let translations=false,kind='documentation',audit=mode!=='routine',editing=false;
   const broad=(why)=>{kind='broad';/* Exhaustive work is an explicit separate workflow. */editing=true;reasons.push(why);};
   if(mode!=='routine')broad('Explicit '+mode);
   if(!changes?.length)broad('No reliable changed-file set');
@@ -31,6 +31,9 @@ export function selectChecks({changes,mode='routine',articles=[],tests=inventory
       if(!article||!article.families.length){broad('Unmapped article presentation: '+path);continue;}
       selected.add(article.id);if(kind==='documentation')kind='content';
       for(const family of article.families)reasons.push('Article family: '+family);
+    }else if(/^src\/translations\/[a-z]+\/.+\.json$/.test(path)){
+      // Translated text cannot change an English page.
+      translations=true;if(kind==='documentation')kind='content';reasons.push('Translated text');
     }else if(preservation(path)){broad('Validation, schema or preservation dependency: '+path);}
     else if(/^(src\/|public\/)/.test(path)){broad('Shared rendering, navigation, data or assets: '+path);}
     else broad('Unclassified dependency: '+path);
@@ -38,10 +41,11 @@ export function selectChecks({changes,mode='routine',articles=[],tests=inventory
   let browser=[],catalog=structural.filter(f=>tests.catalog.includes(f));
   if(kind==='content'){
     const names=new Set(articles.filter(a=>selected.has(a.id)).flatMap(a=>a.families));
-    names.add('addressing');names.add('bookmarks');
+    if(selected.size){names.add('addressing');names.add('bookmarks');}
+    if(translations)names.add('translations');
     if(names.has('crafting'))names.add('technology');
     browser=tests.browser.filter(f=>names.has(f.slice(6,-9)));
-    catalog=[...new Set([...catalog,...tests.catalog.filter(f=>[...names].some(n=>f==='tests/'+n.replace(/s$/,'')+'-format.test.mjs'))])];
+    catalog=[...new Set([...catalog,...(translations?['tests/translations.test.mjs']:[]),...tests.catalog.filter(f=>[...names].some(n=>f==='tests/'+n.replace(/s$/,'')+'-format.test.mjs'))])];
   }
   if(kind==='broad'){
     browser=tests.browser.filter(f=>audit||f!=='tests/gap-report.spec.mjs');

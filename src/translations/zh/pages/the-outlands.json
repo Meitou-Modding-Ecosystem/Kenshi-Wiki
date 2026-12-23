@@ -1,0 +1,13 @@
+{
+ "This zone has the ‘Boneyard dry times’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "该区域使用“Boneyard dry times”季节。季节可能带来有害的<1>天气效果</1>，也可能只是视觉效果。",
+ "<1>The Outlands</1> is a rugged Zone which is home to the minor Faction <2>Black Dog</2>. It is the location of a <3>Tech Hunters</3> controlled Major Town: <4>Black Scratch</4>. Black Scratch is notable for having <5>The Great Library</5> and the <6>Anti-Slaver</6> Unique Recruit <7>Bo</7>": "<1>偏远之地</1>是一个崎岖的区域，是小派系<2>黑狗</2>的家园。这里有一座由<3>科技猎人</3>控制的主要城镇：<4>黑色抓痕</4>。黑色抓痕因拥有<5>大图书馆</5>以及<6>反奴隶主联盟成员</6>的特殊可招募角色<7>玻</7>而著名",
+ "Players should be mindful of the Encumbrance percentage of their characters in this area. Being weighed down only makes it harder to run from the very common <1>Reavers</1> patrols. If characters are KO’d by the Reavers, there is a high chance that they will be <2>enslaved</2> and their items will be stolen from them. It would also be helpful to bring a splint kit to outrun attacks from them should a character have their legs injured.": "在该地区，玩家应留意自己角色的负重百分比。负重过度只会让你更难逃离非常常见的<1>掠夺者</1>巡逻队。如果角色被掠夺者打昏，他们很有可能会被<2>奴役</2>，物品也会被抢走。带上夹板包也会有帮助，以便在角色腿部受伤时能跑赢他们的攻击。",
+ "There are no Ancient Locations in The Outlands. This zone does not spawn <1>Nests</1> or Camps.": "偏远之地没有古代地点。该区域不会刷新<1>巢穴</1>或营地。",
+ "These are squads which spawn without being tied to a location, camp, or nest. This list is in order of likelihood. This zone has a homeless spawn rate of 1x.": "这些小队的刷新不与地点、营地或巢穴绑定。列表按可能性排序。该区域的无家可归者刷新率为 1x。",
+ "Reaver Patrol (1 <1>Reaver Ironclad</1>, 4 ~ 7 <2>Reaver Bloodeds</2>, 1 ~ 6 <3>Reaver Slaves</3>) {20} (<4>Valamon</4> alive)": "Reaver Patrol（1名<1>铁甲掠夺者</1>，4 ~ 7名<2>流血掠夺者</2>，1 ~ 6名<3>掠夺者奴隶</3>）{20}（<4>瓦拉姆</4>存活）",
+ "Straw Pirate Patrol {10} (1 <1>Straw Lieutenant</1>, 5 ~ 12 <2>Grass Pirates</2>": "Straw Pirate Patrol {10}（1名<1>稻草警官</1>，5 ~ 12名<2>草之海盗</2>",
+ "Black Dog Extortionists (4 ~ 6 <1>Blackdog Bodyguards</1>": "Black Dog Extortionists（4 ~ 6名<1>黑狗保镖</1>",
+ "Scavengers (3 ~ 20 <1>Scavengers</1>) (<2>Gutterhead</2> alive) {1}": "Scavengers（3 ~ 20名<1>食腐者</1>）（<2>喙嘴兽首</2>存活）{1}",
+ "Empire Bandits Diaspora (4 ~ 13 <1>Samurai Rogues</1>) (<2>Tengu</2>, <3>Sanda</3>, <4>Nagata</4>, <5>Inaba</5>, <6>Yoshinaga</6> dead) {3}": "Empire Bandits Diaspora（4 ~ 13名<1>强盗武士</1>）（<2>天狗</2>、<3>三田</3>、<4>永田</4>、<5>稻羽</5>、<6>吉永</6>死亡）{3}",
+ "Slaver Caravan (<1>Tinfist</1> dead, <2>Longen</2> alive) {3}": "Slaver Caravan（<1>锡拳</1>死亡，<2>龙恩</2>存活）{3}"
+}

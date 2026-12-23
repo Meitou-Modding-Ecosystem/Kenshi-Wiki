@@ -1,0 +1,15 @@
+{
+ "Stobe’s Garden Reaver Camp": "Лагерь Разбойников в Саду Стоба",
+ "Reaver Camp Near Crags": "Лагерь Разбойников у Утёсов",
+ "Outlands Reaver Camp": "Лагерь Разбойников в Дальних землях",
+ "<1>Stobe’s Garden</1>, near <2>The Crags</2>": "<1>Сад Стоба</1>, рядом с зоной <2>Утёсы</2>",
+ "<1>Reaver Camps</1> are locations controlled by the <2>Reavers</2>. There are three locations called <3>Reaver Camp</3> in Kenshi: One is in <4>The Outlands</4> while the other two are located in <5>Stobe’s Garden</5>, one of them just bordering <6>The Crags</6>": "<1>Лагеря Разбойников</1> принадлежат <2>Разбойникам</2>. В Kenshi три места под названием <3>Лагерь Разбойников</3>: одно в зоне <4>Дальние земли</4>, два других — в зоне <5>Сад Стоба</5>, причём одно из них у самой границы с зоной <6>Утёсы</6>",
+ "Players enslaved by the Reavers will likely be taken to one of these camps.": "Персонажей, которых поработили Разбойники, скорее всего, отведут в один из этих лагерей.",
+ "These locations can contain 4 to 6 <1>Reaver Whelp</1> characters, 2 to 12 <2>Reaver Slave</2> characters, 4 <3>Reaver Ironclad</3>, 11 to 17 <4>Reaver Blooded</4>, and 2 to 4 <5>Reaver Neophyte</5> characters.": "Здесь может быть от 4 до 6 <1>щенков</1>, от 2 до 12 <2>рабов Разбойников</2>, 4 <3>броненосца</3>, от 11 до 17 <4>окроплённых</4> и от 2 до 4 <5>неофитов</5>.",
+ "<1>Corpse Furnace</1> x1 (not in The Outlands camp)": "<1>Крематорий</1> x1 (кроме лагеря в Дальних землях)",
+ "<1>Swamp Dome</1> x1 (only in the Stobe’s Garden camp)": "<1>Болотный купол</1> x1 (только в лагере в Саду Стоба)",
+ "Wallhouses": "Железные дома",
+ "All items have the same relative chance of spawning in this location except for <1>Trader’s Wooden Backpack</1> and <2>Medium Backpack</2>, which spawn about half as often.": "Шанс появления у всех вещей здесь одинаковый, только <1>деревянный рюкзак торговца</1> и <2>рюкзак</2> появляются примерно вдвое реже.",
+ "<1>Reaver Camps</1> can be affected by multiple <2>World States</2> to produce the following <3>Town Overrides</3>": "На <1>лагеря Разбойников</1> влияют несколько <2>состояний мира</2>, которые вызывают следующие <3>изменения города</3>",
+ "Outlands Reaver Camp facts": "Факты о лагере Разбойников в Дальних землях"
+}

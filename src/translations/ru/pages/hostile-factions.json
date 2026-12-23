@@ -1,0 +1,15 @@
+{
+ "Semi-Aggressive Factions": "Полувраждебные фракции",
+ "Minor Factions": "Небольшие фракции",
+ "Weak Factions": "Слабые фракции",
+ "Dangerous Factions": "Опасные фракции",
+ "<1>Hostile Factions</1> are factions which will attack the player character on sight. Some factions will be neutral towards the player at first and later become hostile. Some factions may wait to attack the player faction until the player is a worthy opponent.": "<1>Враждебные фракции</1> нападают на персонажей игрока, как только их увидят. Некоторые фракции сначала нейтральны, а потом становятся враждебными. А некоторые ждут, пока игрок не станет достойным противником.",
+ "All factions can become hostile towards the player if the player attacks unprovoked. The most consistent way to make an enemy out of a faction is by attacking or imprisoning their leader.": "Любая фракция может стать враждебной, если напасть на неё без причины. Вернее всего нажить врага можно, напав на её главу или посадив его в тюрьму.",
+ "These factions may only become hostile towards the player if the player fails to pacify them during dialogue options.": "Эти фракции становятся враждебными, только если игрок не сумел успокоить их в диалоге.",
+ "These factions are hostile factions; however they are only found in very specific locations and conflict with them can easily be avoided.": "Эти фракции враждебны, но встречаются только в очень определённых местах, и столкновений с ними легко избежать.",
+ "These factions make for less stressful battles in the early game and 10 second fights in the late game.": "С этими фракциями бои в начале игры не слишком напряжённые, а в конце длятся 10 секунд.",
+ "Starving Vagrants": "Голодные бродяги",
+ "These factions contain either high-level characters or are roaming in groups with overwhelming numbers. They will kick your shins in at low levels.": "У этих фракций либо персонажи высокого уровня, либо подавляющая численность. На низких уровнях они сделают из вас отбивную.",
+ "<1>Noble Hunter</1>’s roaming group": "Бродячая группа, которую составляют <1>Благородные охотники</1>",
+ "<1>Drifters</1> (<2>The Pits</2> and <3>The Crags</3>": "<1>Скитальцы</1> (<2>Каньоны</2> и <3>Утёсы</3>"
+}

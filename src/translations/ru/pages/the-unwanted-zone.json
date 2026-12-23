@@ -1,0 +1,18 @@
+{
+ "<1>The Unwanted Zone</1> fully lives up to its name, unless players have very skilled fighters and are in need of <2>Animal Skins</2> or <3>Raw Meat</3>. It is densely populated by <4>Beak Things</4> and <5>Crabs</5>, and they often come into conflicts with one another. There are many Nests in this Zone, making it a good source of <6>Crab Eggs</6> and <7>Beak Thing Eggs</7>": "<1>Ненужная зона</1> полностью оправдывает своё имя — если только у вас нет очень умелых бойцов и вам не нужны <2>шкуры животных</2> или <3>сырое мясо</3>. Здесь очень много таких зверей, как <4>клювастые твари</4> и <5>крабы</5>, и они часто дерутся между собой. Гнёзд в зоне много, так что это хороший источник, где есть <6>яйца крабов</6> и <7>яйца клювастых тварей</7>",
+ "Players hoping for a good path from <1>Stobe’s Gamble</1> (home to the <2>Anti-Slavers</2>) to <3>The Outlands</3> (home of Anti-Slaver recruit <4>Bo</4>) are recommended to go around this Zone or have a member capable of using a <5>Falling Sun</5> or other anti-Beak Thing weaponry to deal with the abundant and fast-running <6>Gutters</6> in these areas.": "Если вы ищете хороший путь из зоны <1>Авантюра Стоба</1> (где живут <2>Противники рабства</2>) в зону <3>Дальние земли</3> (где ждёт рекрут из Противников рабства <4>Бо</4>), советуем обойти эту зону или взять бойца, который владеет таким оружием, как <5>падающее солнце</5>, или другим против клювастых тварей: здесь полно быстроногих <6>живоглотов</6>.",
+ "Alternatively, the players could venture through the neighboring <1>Venge</1>, albeit they are recommended to wear <2>Dustcoat</2> or travel at night to not be burnt.": "Можно пройти и через соседнюю зону <1>Мщение</1>, но тогда советуем надеть <2>пыльник</2> или идти ночью, чтобы не обгореть.",
+ "There are no <1>Major Towns</1>, <2>Minor Outposts</2>, or Ancient Locations in The Unwanted Zone. This zone does not spawn Camps.": "В Ненужной зоне нет ни <1>крупных городов</1>, ни <2>малых форпостов</2>, ни древних мест. Лагеря в этой зоне не появляются.",
+ "are temporary locations which can spawn randomly and typically belong to <1>Animals</1>. The zone has a max number nest of 22.": "— это временные места, которые появляются случайно и обычно принадлежат <1>животным</1>. В этой зоне может быть не больше 22 гнёзд.",
+ "These are squads which spawn without being tied to a location, camp, or nest. This list is in order of likelihood. <1>(1.5x</1> multiplier**)**": "Это отряды, которые появляются без привязки к месту, лагерю или гнезду. Список идёт в порядке вероятности. <1>(Множитель 1.5x</1>**)**",
+ "Crab Wander Solo (1 <1>Crab</1> aged 90) {3}": "Crab Wander Solo (1 <1>краб</1> возраста 90) {3}",
+ "Crab Wander Group (5 ~ 10 <1>Crabs</1> aged 60) {3}": "Crab Wander Group (5 ~ 10 <1>крабов</1> возраста 60) {3}",
+ "Swamp Duck Small Mobs Aggressive (3 ~ 12 <1>Swamp Raptors</1> aged 80) {3}": "Swamp Duck Small Mobs Aggressive (3 ~ 12 <1>болотных ящеров</1> возраста 80) {3}",
+ "Wild Pack Beast Family {1}": "Wild Pack Beast Family {1}",
+ "Wild Pack Beast Herd {1}": "Wild Pack Beast Herd {1}",
+ "Wild Goats {1}": "Wild Goats {1}",
+ "Gorillos {1}": "Gorillos {1}",
+ "Swamp Turtle Squad {1}": "Swamp Turtle Squad {1}",
+ "This zone has the ‘royal valley’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "В этой зоне действует сезон «royal valley». Сезоны могут приносить вредные <1>погодные эффекты</1> или быть чисто декоративными.",
+ "Given the density of Beak Things in this area, it is possible that some of the Beak Things found in the neighboring Venge were migrated away from this area.": "Клювастых тварей здесь так много, что часть тех, кто водится в соседней зоне Мщение, могла прийти отсюда."
+}

@@ -1,0 +1,19 @@
+{
+ "If <1>Longen</1> and <2>Tengu</2> are both <3>killed or imprisoned</3>, <4>Heng</4> will be <5>overtaken</5> by <6>Empire Peasants</6>, with two different overrides depending on whether <7>Tinfist</7> is alive or not. The town is set to be roughly 1/3rd destroyed": "Если <1>Лонген</1> и <2>Тэньгу</2> <3>убиты или в тюрьме</3>, <4>Хэн</4> <5>захватят</5> <6>Имперские селяне</6>. Вариантов два, смотря по тому, жив ли <7>Жестькулак</7>. Город разрушен примерно на треть",
+ "There are no further possible overrides for this settlement after achieving either of the version of this override.": "Когда наступил любой из них, других вариантов у этого поселения уже не будет.",
+ "<1>Tinfist</1> alive)": "<1>Жестькулак</1> жив)",
+ "x2 Outlaw Barracks {5}": "x2 Outlaw Barracks {5}",
+ "x1 Outlaw Gate Guard {5}": "x1 Outlaw Gate Guard {5}",
+ "x1 Thieves Guild {4}": "x1 Thieves Guild {4}",
+ "x1 Robotics Workshop {3}": "x1 Robotics Workshop {3}",
+ "x1 Ronin Armor Shop {3}": "x1 Ronin Armor Shop {3}",
+ "x2 Independent Bars {2}": "x2 Independent Bars {2}",
+ "x2 Civilian Family {2}": "x2 Civilian Family {2}",
+ "<1>Tinfist</1> dead)": "<1>Жестькулак</1> мёртв)",
+ "x1 Outlaw Barracks {5}": "x1 Outlaw Barracks {5}",
+ "x1 Outlaw Gateguard {5}": "x1 Outlaw Gateguard {5}",
+ "x3 Squatters {4}": "x3 Squatters {4}",
+ "x4 Thieves Guild {3}": "x4 Thieves Guild {3}",
+ "x1 Bar Blackmarket {3}": "x1 Bar Blackmarket {3}",
+ "Of the 19 buildings set to spawn inside this town, 7 are destroyed.": "Из 19 зданий, которые должны появиться в этом городе, 7 разрушены."
+}

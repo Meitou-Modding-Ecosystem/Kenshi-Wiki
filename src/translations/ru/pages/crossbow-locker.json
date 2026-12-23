@@ -1,0 +1,5 @@
+{
+ "The <1>Crossbow Locker</1> is as <2>Storage</2> container visually identical to the <3>Weapon Cabinet</3>. The crossbow locker can only be used to store <4>Crossbows</4>": "<1>Арбалетный шкаф</1> — <2>хранилище</2>, которое выглядит точно так же, как <3>оружейный шкаф</3>. Хранить в нём можно только <4>арбалеты</4>",
+ "This container has a storage space of <1>18x18</1> squares.": "Внутри у него <1>18x18</1> клеток.",
+ "As of patch 1.0.19, a bug exists with the crossbow locker allowing any item to be placed inside. Additionally, removes the stolen tag from any item placed inside.": "В обновлении 1.0.19 из-за ошибки в арбалетный шкаф можно положить что угодно. Кроме того, краденые вещи в нём перестают считаться крадеными."
+}

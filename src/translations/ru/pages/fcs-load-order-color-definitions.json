@@ -1,0 +1,8 @@
+{
+ "When editing a mod with the “<1><2>Forgotten Construction Set</2></1>” you may encounter one of these colour properties": "Изменяя мод в <1><2>Forgotten Construction Set</2></1>, вы можете встретить такие цвета свойств",
+ "<1>Red</1>: item has been deleted in a previous mod": "<1>Красный</1>: предмет удалён одним из предыдущих модов",
+ "<1>Blue</1>: the <2>active</2> mod in <3>FCS</3> has changed the item": "<1>Синий</1>: предмет изменён <2>активным</2> в <3>FCS</3> модом",
+ "<1>Green</1>: a new item the <2>active</2> mod in <3>FCS</3> has added": "<1>Зелёный</1>: новый предмет, добавленный <2>активным</2> в <3>FCS</3> модом",
+ "<1>Orange</1>: an item added by a <2>later</2> mod in the load order": "<1>Оранжевый</1>: предмет, добавленный модом, который стоит <2>позже</2> в порядке загрузки",
+ "<1>Grey</1>: a previously added item that has been deleted by the <2>FCS</2> <3>active</3> mod": "<1>Серый</1>: ранее добавленный предмет, удалённый <3>активным</3> в <2>FCS</2> модом"
+}

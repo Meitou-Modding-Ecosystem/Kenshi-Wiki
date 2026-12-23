@@ -1,0 +1,6 @@
+{
+ "<1>Hydroponic Hemp</1> is a farming building which grows <2>Hemp</2>. It can be constructed after researching <3>Hydroponic Hemp</3>. This building uses and levels characters’ <4>Farming</4> stat. It requires inputs of <5>Power</5> (10 used) and <6>Water</6> to grow.": "<1>Парник для пеньки</1> — фермерская постройка, в которой растёт <2>пенька</2>. Его можно построить после исследования <3>«Парник для пеньки»</3>. Здесь нужен и растёт навык <4>«Фермерство»</4>. Для роста требуются <5>энергия</5> (10) и <6>вода</6>.",
+ "Despite being an “indoor only” placement, <1>Hydroponics</1> can be placed on the roofs of buildings.": "Хотя <1>гидропоника</1> отмечена «только в помещении», её можно ставить на крышах зданий.",
+ "Hydroponic Hemp farms can be found inside the buildings in <1>Secret Drug Farm</1>": "Парники для пеньки есть в зданиях места <1>Тайная наркоферма</1>",
+ "If used to create <1>biofuel</1>, it can be grown self-sufficiently.": "Если делать из неё <1>биотопливо</1>, парник сам себя обеспечивает энергией."
+}

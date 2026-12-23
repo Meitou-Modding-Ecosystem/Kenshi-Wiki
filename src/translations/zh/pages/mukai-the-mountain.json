@@ -1,0 +1,17 @@
+{
+ "<1>Fragment Axe</1> (<2>Meitou</2>": "<1>分段斧</1>（<2>Meitou</2>",
+ "<1>Mukai The Mountain</1> is an influential <2>Shek</2> warrior, and potentially the leader of the <3>Shek Kingdom</3> if <4>Esata the Stone Golem</4> is killed or captured.": "<1>大山穆凯</1>是一位有影响力的<2>沙克族</2>战士，如果<4>艾萨塔，石魔</4>被杀或被俘，他可能成为<3>沙克王国</3>的领袖。",
+ "The overwhelming vast majority<1/> of <2>Shek Warriors</2> went <3>Kamikaze</3> after <4>Esata</4> was defeated, <5>completely depopulating Admag</5>": "在<4>艾萨塔</4>被击败后，绝大多数<1/><2>沙克族战士</2>加入了<3>神风突击队队员</3>，<5>使阿德马克人口完全消失</5>",
+ "Mukai takes over the Shek Kingdom, becoming the next <1>Invincible</1> in Esata’s place, the headquarters are then relocated to the much smaller town of <2>Squin</2>, where he holds influence over the token Kamikaze squad inside <3>Stenn Desert</3>": "穆凯接管沙克王国，取代艾萨塔成为下一位<1>无敌者</1>，之后总部迁往小得多的城镇<2>斯昆镇</2>，在那里他对<3>斯坦沙漠</3>内象征性的神风突击队小队拥有影响力。",
+ "If he is killed, <1>Squin</1> will be taken over by <2>Kral’s Chosen</2> (if <3>Flying Bull’s</3> alive) or <4>Berserkers</4> otherwise.": "如果他被杀，<1>斯昆镇</1>会被<2>克拉尔之选</2>占领（如果<3>飞牛</3>活着），否则会被<4>狂战士</4>占领。",
+ "He carries a <1>Meitou</1>-level <2>Fragment Axe</2>": "他携带一把<1>Meitou</1>级的<2>分段斧</2>",
+ "If Mukai The Mountain is killed/imprisoned there are some World States that would trigger.": "如果大山穆凯被杀/被囚禁，会触发一些世界状态。",
+ "<1>Squin</1> will fall under <2>Kral’s Chosen</2> rule if <3>Flying Bull</3> is alive and free, if <4>Flying Bull</4> is killed/imprisoned as well, Squin will fall under <5>Berserkers</5> rule.": "如果<3>飞牛</3>活着且自由，<1>斯昆镇</1>会落入<2>克拉尔之选</2>的统治之下；如果<4>飞牛</4>也被杀/被囚禁，斯昆镇会落入<5>狂战士</5>的统治之下。",
+ "<1>Kamikaze</1> patrols will cease to spawn in <2>Stenn Desert</2> provided that <3>Esata</3> is also killed/imprisoned (which would automatically be the case since Mukai only spawns when that condition is achieved).": "如果<3>艾萨塔</3>也被杀/被囚禁，<1>神风突击队队员</1>巡逻队将不再在<2>斯坦沙漠</2>刷新（由于穆凯只有在满足该条件时才会刷新，这一点自然成立）。",
+ "In Japanese, his name could be interpreted as「向い」<1>(mukai)</1>, which means “opposing”, “facing”, or even “confront” or “defy”. This could represent how he wants to confront <2>The Holy Nation</2> forces by kamikazeing into them as tensions flare up from a cold war stalemate to the previous total war <3>similar to under Shager</3>": "在日语中，他的名字可以理解为「向い」<1>（mukai）</1>，意为“相对”、“面向”，甚至“对抗”或“反抗”。这可能代表他想以神风式攻击对抗<2>圣国</2>的部队，紧张局势从冷战僵局升级为以前那种<3>类似沙格尔时期</3>的全面战争",
+ "「向井」<1>(mukai)</1> is also a common Japanese surname.": "「向井」<1>（mukai）</1>也是一个常见的日本姓氏。",
+ "The town override with Mukai has a few weird instances and could be considered to be poorly done, these include:": "与穆凯有关的城镇变化有一些奇怪之处，可以说做得不好，包括：",
+ "When handing in <1>Phoenix</1> or <2>Bugmaster</2>, they will still refer you to <3>Bayan</3>, even though Bayan should be dead or missing in this scenario.": "上交<1>菲尼克斯</1>或<2>虫师</2>时，他们仍会让你去找<3>巴彦</3>，尽管在这种情况下巴彦应该已经死亡或失踪。",
+ "Calculations between different zones would suggest over 95% of Sheks went Kamikaze or otherwise depopulated themselves": "不同区域之间的计算表明，超过95%的沙克族加入了神风突击队，或以其他方式从人口中消失",
+ "The forces that Mukai has status over can be considered to be quite small, estimated to be around 1 ~ 1.5% of total Kamikaze forces": "穆凯的状态所影响的部队可以说相当少，估计约占神风突击队总兵力的1 ~ 1.5%"
+}

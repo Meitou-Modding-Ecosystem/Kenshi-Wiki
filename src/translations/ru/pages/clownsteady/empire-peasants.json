@@ -1,0 +1,10 @@
+{
+ "<1>Clownsteady, Empire Peasants</1> is a town controlled by <2>Empire Peasants</2>. It belonged to <3>United Cities</3> until <4>Slave Market Master</4> and <5>Slave Mistress Grace</5> were both killed. Be aware that Empire Peasants and United Cities share the same legal system.": "<1>Клаунстэди, Имперские селяне</1> — город, которым владеют <2>Имперские селяне</2>. Раньше им владели <3>Союзные Города</3>, пока <4>Хозяин рынка</4> и <5>Хозяйка Грэйс</5> не были убиты. Учтите: законы у Имперских селян и Союзных Городов общие.",
+ "<1>Empire Southwest Trade Culture</1> has been removed when the override occurred and since Empire Peasants have the <2>Empire Trade Culture</2> the value modifier of <3>Hashish</3> is 1,200% instead of 500%.": "В этом варианте <1>торговая культура юго-запада Империи</1> больше не действует. У Имперских селян <2>торговая культура Империи</2>, поэтому множитель цены на <3>Гашиш</3> — 1 200% вместо 500%.",
+ "<1>Small Empire Weapon Shop</1> (Free)": "<1>Маленький оружейный магазин Империи</1> (вольный)",
+ "Generators x2": "Генераторы x2",
+ "4x Adventurer Gate Guards (3)": "4x Adventurer Gate Guards (3)",
+ "1x Police Station Tower (free) (3)": "1x Police Station Tower (free) (3)",
+ "1x Empire Crossbow (2)": "1x Empire Crossbow (2)",
+ "3x Civilian Family (0)": "3x Civilian Family (0)"
+}

@@ -1,0 +1,5 @@
+{
+ "The <1>Steel Refinery</1> refines <2>Iron Plates</2> into <3>Steel Bars</3> for use in <4>weapon</4> and <5>armour</5> smithing. This machine uses and increases a character’s <6>Labouring</6> stat.": "<1>Обработка стали</1> превращает <2>железные листы</2> в <3>слитки стали</3>, из которых куют <4>оружие</4> и <5>броню</5>. Работнику нужен навык <6>«Работа»</6>, и здесь же он растёт.",
+ "Research Requirements": "Необходимые исследования",
+ "By default settings, Steel Refinery III requires 28 Kenshi minutes to produce 1 <1>Steel Bar</1>": "При стандартных настройках обработка стали III делает 1 <1>слиток стали</1> за 28 игровых минут"
+}

@@ -1,0 +1,12 @@
+{
+ "Skill Levels": "Уровни навыка",
+ "​The <1>Skeleton Limb Bench</1> is a crafting <2>Building</2>. This crafting station allows players to craft <3>Robot Limbs</3> to replace any lost appendages. It is unlocked with the <4>Hiver Skeleton Legs</4> research.": "​<1>Верстак для конечностей скелета</1> — <2>постройка</2> для производства. На нём делают <3>протезы</3> взамен потерянных рук и ног. Он открывается исследованием <4>«Скелетные ноги Роев»</4>.",
+ "Produces - <1>Robot Limbs</1>": "Производит — <1>протезы</1>",
+ "Requires - Electrical Components, Iron Plate, Steel Bar, Robotic Component": "Требует — электродетали, железный лист, слиток стали, часть робота",
+ "The quality outcome for any crafted limbs is based on crafter’s <1>robotics</1> level.": "Качество протеза зависит от уровня навыка <1>«Робототехника»</1> у мастера.",
+ "Just like <1>armour and</1> <2>weapon smithing</2>, it is possible to crit a higher grade level. Although the chance does not display in the queue window.": "Как и при <1>ковке доспехов и</1> <2>оружия</2>, при удаче может выйти протез лучшего качества. Правда, шанс в окне очереди не показан.",
+ "Level Range": "Диапазон уровней",
+ "Skeleton Limb Grades by Level": "Качество протезов по уровням",
+ "The Skeleton Limb Bench was introduced in version 0.98.4X.": "Верстак для конечностей скелета появился в версии 0.98.4X.",
+ "Skeleton Limb Grades by Level table": "Таблица качества протезов по уровням"
+}

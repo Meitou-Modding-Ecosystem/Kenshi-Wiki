@@ -1,0 +1,13 @@
+{
+ "Speed": "速度",
+ "-Max run speed": "- 最大奔跑速度",
+ "-Running fast, with a light inventory": "- 物品栏较轻时快速奔跑",
+ "<1>[Slightly affects muscle definition]</1><2/><3>Description:</3><4/>This is your ability to run faster. Very useful for thieves, scouts, and assassins. It is improved by doing lots of running, at full speed, without encumbrance from a heavy inventory.": "<1>[略微影响肌肉线条]</1><2/><3>描述：</3><4/>这是你跑得更快的能力。对小偷、侦察兵和刺客非常有用。在没有沉重物品栏造成负重的情况下全速大量奔跑可以提升。",
+ "-Athletics-": "- 奔跑 -",
+ "Athletics is one of Kenshi’s in-game <1>stats</1>, that in combination with <2>encumbrance</2>, affects your movement speed.": "奔跑是 Kenshi 的游戏内<1>属性</1>之一，它与<2>负重</2>共同影响你的移动速度。",
+ "Experience is gained for Athletics when moving on land. The amount of experience is multiplied by your racial XP multiplier for the skill as well as your Athletics XP % shown at the bottom left. The Athletics XP % is reduced by encumbrance, however in-return for being encumbered you will gain a strength percentage bonus as you move, for more information see the <1>strength</1> page. Important to add that changing your characters movement icon at the bottom right to anything but the running icon will reduce athletics XP. Your movement speed of your character does not factor in for XP.": "在陆地上移动时获得奔跑经验。经验量乘以种族对该技能的经验倍数，以及左下角显示的奔跑经验百分比。奔跑经验百分比因负重而降低，但作为回报，负重移动时会获得力量百分比加成，更多信息见<1>力量</1>页面。需要补充的是，把右下角的移动图标改成奔跑以外的任何图标都会减少奔跑经验。角色的移动速度不影响经验。",
+ "It is generally a good idea to train Athletics as much as possible early on, since running away from danger could prove to be difficult without a few levels.": "一般来说，尽早多训练奔跑是个好主意，因为没有几级的话，很难逃离危险。",
+ "The following table shows the maximum run speed for an unencumbered character of a certain race at milestone levels. These numbers are in Kenshi units per second. 1 Kenshi unit is 0.1 meters. To get the meters per second value, divide the Kenshi unit speed by 10. Then multiply that by 2.237 to get mph (or 3.6 for km/h). Round to nearest whole number to get the value shown in-game.": "下表显示某种族的无负重角色在关键等级时的最大奔跑速度。这些数字的单位是 Kenshi 单位每秒。1 个 Kenshi 单位为 0.1 米。要得到米每秒，把 Kenshi 单位速度除以 10。再乘以 2.237 得到 mph（或乘以 3.6 得到 km/h）。四舍五入到整数即为游戏中显示的数值。",
+ "The ranges of these values for humans when compared to our world’s running speeds, start from around 15+ mph - a speed that an average human can run with extensive training to nearly 27 mph - a current speed world record for a 100m sprint. Needless to say, people in Kenshi run very fast compared to Earth’s standards.": "与现实世界的奔跑速度相比，人类的这些数值从约 15+ mph（普通人经过大量训练能达到的速度）到近 27 mph（目前 100 米短跑的世界纪录速度）。不用说，与地球的标准相比，Kenshi 里的人跑得非常快。",
+ "Speed table": "速度表格"
+}

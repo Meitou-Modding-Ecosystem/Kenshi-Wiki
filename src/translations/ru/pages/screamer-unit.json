@@ -1,0 +1,6 @@
+{
+ "<1>Screamer Units</1> are members of the, now dead, <2>Second Empire</2>. They can be found in <3>Ashland Dome II</3>, protecting <4>Rhinobot</4>": "<1>Крикуны</1> принадлежат к исчезнувшей ныне <2>Второй империи</2>. Их можно найти в <3>Пепельном куполе II</3>, где они охраняют <4>Носорога</4>",
+ "They can also spawn as the members of <1>Skeleton Legion</1>, patrolling the <2>Ashlands</2>": "Они могут появиться и в рядах <1>Легиона скелетов</1>, патрулирующего <2>Пепельные земли</2>",
+ "Screamer Units have an unarmed stat set of 10, which overrides the Dexterity level they would otherwise have.": "Безоружный бой у Крикунов задан равным 10, и это значение заменяет ловкость, которая была бы у них иначе.",
+ "If they did not have this unarmed stat value set, their Dexterity would be 60, unarmed 6 and dodge 4.8.": "Если бы его не задали, ловкость была бы 60, безоружный бой 6, а уворот 4.8."
+}

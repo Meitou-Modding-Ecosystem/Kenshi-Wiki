@@ -1,4 +1,5 @@
 // The filter over every settings table (and the tables laid out like them): rows that match stay, with the headings above them.
+import { t } from './text.js';
 const form=document.querySelector('.settings-filter'),prose=form?.closest('.utility-article').querySelector('.utility-prose');
 if(prose){
   const what=form.dataset.rows ?? 'settings',input=form.querySelector('input'),output=form.querySelector('output');
@@ -14,7 +15,7 @@ if(prose){
       if(!level(el))return;
       for(const next of parts.slice(i+1)){if(level(next) && level(next)<=level(el))break;if(next.matches('.settings-table') && !next.hidden){el.hidden=false;break;}}
     });
-    output.value=active?(shown?`${shown} of ${rows.length} ${what}`:`No ${what} match.`):'';
+    output.value=active?(shown?t('{1} of {2} '+what,shown,rows.length):t('No '+what+' match.')):'';
   };
   // A link to a setting or section that the filter hides clears the filter.
   const showLinked=()=>{

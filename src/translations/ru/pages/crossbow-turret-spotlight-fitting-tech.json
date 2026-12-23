@@ -1,0 +1,5 @@
+{
+ "A spotlight that can be fitted to the mounted crossbow to help against night attacks.": "Прожектор, который ставится на арбалет-турель и помогает против ночных атак.",
+ "<1>Crossbow Turret Spotlight Fitting</1> is <2>Defense Tech</2> which allows the player to construct <3>Turrets</3> with <4>Lighting</4>": "<1>Фара на арбалет-турель</1> — исследование из ветки <2>«Технологии обороны»</2>. Оно позволяет игроку строить <3>турели</3>, у которых есть <4>освещение</4>",
+ "This research is helpful to players who rely on <1>Turrets</1> for base defence, as working in the dark can negatively affect ranged combat stats.": "Оно полезно тем, для кого главная защита базы — <1>турели</1>: темнота снижает навыки стрельбы."
+}

@@ -1,0 +1,16 @@
+{
+ "<1>Hive Trader Caravan</1> is a group of <2>Western Hive</2> exploring the world for trade. Talking to the <3>Boss</3> will allow you to purchase materials, food, and economy limbs.": "<1>Торговый караван улья</1> — отряд фракции <2>Западный Улей</2>, который ходит по миру и торгует. Поговорив с <3>главой каравана</3>, можно купить материалы, еду и дешёвые протезы.",
+ "Typically, the ranking of quantity of commodities from these 3 vendors from many to little would be:": "Обычно по количеству товара эти три торговца располагаются так (от большего к меньшему):",
+ "Food, First Aid & Repair Kits: Survival Items > Mats > Crops": "Еда, аптечки и ремкомплекты: предметы для выживания > материалы > урожай",
+ "Building Materials: Mats > Survival Items > Crops": "Стройматериалы: материалы > предметы для выживания > урожай",
+ "Farming Materials: Crops": "Материалы для фермы: урожай",
+ "Robotic Limbs: Survival Items > Mats": "Роботизированные протезы: предметы для выживания > материалы",
+ "A <1>Hive Caravan Boss</1> has three vendors list.": "У персонажа <1>Глава каравана</1> три списка товаров.",
+ "Hive Trader Caravan": "Торговый караван улья",
+ "Hiver Trader Caravan (survival items): a lot of food item, aid kit, repair kit and some <1>economy robot limbs</1>, <2>Building Materials</2> and <3>Iron Plates</3>": "Hiver Trader Caravan (survival items): много еды, аптечки, ремкомплекты и немного <1>дешёвых протезов</1>, <2>Стройматериалы</2> и <3>Железные листы</3>",
+ "Hiver Trader Caravan (mats): a lot of building materials and iron plates, some food item, aid kit and repair kit and few economy robot limbs.": "Hiver Trader Caravan (mats): много стройматериалов и железных листов, немного еды, аптечек и ремкомплектов, несколько дешёвых протезов.",
+ "Hiver Trader Caravan (crops): a lot of <1>Wheatstraw</1> and <2>Cactus</2>, some <3>Hemp</3> and few <4>Cotton</4>. Few food items, a basic first aid kit a fuel barrel, few “authentic” repair kits, a couple of electrical components, a couple of research books, some building materials and iron plates.": "Hiver Trader Caravan (crops): много товаров <1>Пшеница</1> и <2>Кактус</2>, немного товара <3>Пенька</3> и совсем мало товара <4>Хлопок</4>. Чуть-чуть еды, простая аптечка, бочка топлива, несколько «настоящих» ремкомплектов, пара электродеталей, пара научных книг, немного стройматериалов и железных листов.",
+ "Hiver Trader Caravan (survival items) patrols can spawn at <1>Flats Lagoon</1>, <2>Heng</2>, <3>The Great Desert</3> and <4>Vain</4>": "Патрули Hiver Trader Caravan (survival items) могут появляться в местах <1>Ровная лагуна</1>, <2>Хэн</2>, <3>Великая пустыня</3> и <4>Тщета</4>",
+ "Hiver Trader Caravan (crops) & Hiver Trader Caravan (mats) patrols can spawn at <1>Flats Lagoon</1> and <2>Stenn Desert</2>": "Патрули Hiver Trader Caravan (crops) и Hiver Trader Caravan (mats) могут появляться в местах <1>Ровная лагуна</1> и <2>Пустыня Стэнн</2>",
+ "Hive Trader Caravan facts": "Торговый караван улья: сведения"
+}

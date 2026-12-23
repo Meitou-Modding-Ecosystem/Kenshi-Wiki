@@ -1,0 +1,14 @@
+{
+ "Surrender your food!": "把食物交出来！",
+ "For the Empire!": "为了帝国！",
+ "-Samurai Rogue attacking": "——强盗武士发起攻击",
+ "<1>Samurai Rogues</1> are members of the <2>United Cities</2>. They appear to be ex-<3>Samurai Sergeants</3> turned to banditry after the <4>Noble Circle</4> that employed them was incapacitated.": "<1>强盗武士</1>是<2>联合城</2>的成员。他们似乎曾是<3>武士警长</3>，在雇佣他们的<4>贵族圈</4>瘫痪后沦为土匪。",
+ "Alternatively, they may be bandits employed by the government to rob wanderers for emergency provisions needed by the government after the loss of food supplies from now-destroyed slave camps.": "或者，他们可能是受政府雇佣的土匪，在现已被毁的奴隶营地不再供应食物之后，为政府抢劫流浪者以获取急需的物资。",
+ "They spawn in groups of 4 ~ 13.": "他们以4 ~ 13人的小队刷新。",
+ "Only when specific nobles with the <1>Noble Circle</1> perishes will they start to spawn at specific location:": "只有当<1>贵族圈</1>中的特定贵族死去后，他们才会开始在特定地点刷新：",
+ "The deaths of <1>Sanda</1>, <2>Inaba</2>, <3>Nagata</3>, <4>Yoshinaga</4> and <5>Tengu</5> cause them to start spawning in the <6>Northern Coast</6>, <7>Sinkuun</7>, <8>Skimsands</8>, <9>Stormgap Coast</9>, <10>The Eye</10>, <11>The Great Desert</11>, and <12>The Outlands</12>": "<1>三田</1>、<2>稻羽</2>、<3>永田</3>、<4>吉永</4>和<5>天狗</5>死亡后，他们会开始在<6>北部海岸</6>、<7>辛昆半岛</7>、<8>飞掠沙漠</8>、<9>风暴口海岸</9>、<10>目之地</10>、<11>大沙漠</11>和<12>偏远之地</12>刷新",
+ "The following will trigger if <1>Tengu</1> is still alive:": "如果<1>天狗</1>还活着，会触发以下情况：",
+ "The deaths of <1>Ren</1> and <2>Haga</2> cause them to start spawning malnourished in <3>Bast</3> and <4>The Great Desert</4>": "<1>莲</1>和<2>哈加</2>死亡后，处于饥饿状态的强盗武士会开始在<3>巴斯特城</3>和<4>大沙漠</4>刷新",
+ "The deaths of <1>Ren</1> and <2>Ruben</2> cause them to start spawning malnourished in <3>Heng</3>, <4>Skimsands</4> and <5>The Eye</5>": "<1>莲</1>和<2>鲁宾</2>死亡后，处于饥饿状态的强盗武士会开始在<3>恒城</3>、<4>飞掠沙漠</4>和<5>目之地</5>刷新",
+ "They are likely to have a Maniacal, Brave, or Traitorous <1>Personality</1>": "他们的<1>性格</1>很可能为“疯狂”、“勇敢”或“叛逆”"
+}

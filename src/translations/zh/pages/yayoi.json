@@ -1,0 +1,11 @@
+{
+ "Didn't think we'd let you face the Holy Nation without us, did you?": "你该不会以为我们会让你独自面对圣国吧？",
+ "We fight together, or we die together...": "我们要么并肩作战，要么一同赴死……",
+ "Good luck, my friends.": "祝你们好运，朋友们。",
+ "<1>Yayoi</1> is a member of the <2>Flotsam Ninjas</2>": "<1>弥生</1>是<2>浪忍团</2>的成员",
+ "She is intended to be the leader of an Ally Reinforcements <1>Event</1>, arriving at the player’s Outpost with 4-10 <2>Flotsam Ninja</2> characters to protect the player from base assaults by <3>The Holy Nation</3>, including <4>Wrath of God</4>. However, she does not actually spawn in game.": "她本应是“盟友增援”<1>事件</1>的带队者，率领4-10名<2>浪忍团</2>角色抵达玩家的前哨站，保护玩家免受<3>圣国</3>的基地进攻，包括<4>上帝之怒</4>。然而，她在游戏中实际上不会刷新。",
+ "Her event is set to not trigger if <1>Moll</1> is <2>killed or imprisoned</2> or if the player is allied with the <3>Shek Kingdom</3>": "她的事件被设定为：如果<1>莫尔</1>已经<2>被杀或被囚禁</2>，或玩家与<3>沙克王国</3>结盟，则不会触发",
+ "She has a c.30,000 Bounty from <1>The Holy Nation</1>. They wear [Specialist] armour (5% chance of [Masterwork]) and have weapons manufactured by <2>Skeleton Smiths</2>. She has a Brave <3>Personality</3> and no unique dialogue aside from announcement dialogue when she arrives at the player’s Outpost.": "她被<1>圣国</1>悬赏30,000开币。她穿戴[专家]铠甲（5%的几率为[杰作]），武器由<2>骨人铁匠</2>制造。她的<3>性格</3>为“勇敢”，除了抵达玩家前哨站时的通告对话外，没有特殊对话。",
+ "The issue regarding Yayoi not spawning appears to be due to a missing squad template. The mod, <1>Yayoi Appears</1>, was made to fix this issue.": "弥生不刷新的问题似乎是由于缺少小队模板。为修复这一问题，有人制作了模组<1>Yayoi Appears</1>。",
+ "This character shares the same name as someone listed in the <1>Credits</1> under Additional Translators.": "该角色与<1>制作团队</1>中“其他翻译人员”名单里的一人同名。"
+}

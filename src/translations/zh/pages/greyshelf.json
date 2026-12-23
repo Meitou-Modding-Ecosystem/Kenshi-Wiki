@@ -1,0 +1,13 @@
+{
+ "Stand guard for grievewraiths. They surely exist in the Forbidden Zone...": "守夜时要提防悲鸣幽灵。它们肯定存在于禁区之中……",
+ "<1>Shek</1> Player Characters": "<1>沙克族</1>玩家角色",
+ "<1>Greyshelf</1> is a zone in the southeast. It comprises the entirety of the highlands above <2>Stobe’s Gamble</2> and is separated from <3>Royal Valley</3> by a mountain range. It is primarily inhabited by the <4>Southern Hive</4>, with their heartlands to the south of this area.": "<1>灰色陆架</1>是位于东南部的一个区域。它包括<2>斯托伯的冒险</2>上方的整片高地，并由一条山脉与<3>皇家山谷</3>隔开。这里主要居住着<4>南部蜂巢族</4>，他们的腹地位于该区域以南。",
+ "It is notable for its abundance of <1>Gorillos</1> and <2>Black Gorillos</2>. Most locations that can be found here are <3>Armouries</3>, some of which have been <4>claimed</4> by the Southern Hive.": "它以大量的<1>喙嘴猩猩</1>和<2>黑色喙嘴猩猩</2>而著称。这里能找到的大多数地点是<3>军械库</3>，其中一些已被南部蜂巢族<4>占据</4>。",
+ "Care should be taken as Acid Rain weather effect can happen in this area.": "应当小心，因为该区域可能出现酸雨天气效果。",
+ "There are no <1>Major Towns</1> in Greyshelf. This zone does not spawn <2>Nests</2> or Camps.": "灰色陆架没有<1>主要城镇</1>。该区域不会刷新<2>巢穴</2>或营地。",
+ "South Hive Patrol (1 <1>Prince</1>, 8 <2>Droneguards</2>) {2} (<3>South Queen</3> alive)": "South Hive Patrol（1名<1>王子</1>，8名<2>工蜂警卫</2>）{2}（<3>南方女王</3>存活）",
+ "South Hive Scouts (4 <1>Droneguards</1>) {2} (<2>South Queen</2> alive)": "South Hive Scouts（4名<1>工蜂警卫</1>）{2}（<2>南方女王</2>存活）",
+ "Gorillos Blue (1 <1>Black Gorillo</1> aged 80) {1}": "Gorillos Blue（1只年龄 80 的<1>黑色喙嘴猩猩</1>）{1}",
+ "Gorillos (1 <1>Gorillo</1> aged 80) {1}": "Gorillos（1只年龄 80 的<1>喙嘴猩猩</1>）{1}",
+ "This zone has the ‘royal valley’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "该区域使用“royal valley”季节。季节可能带来有害的<1>天气效果</1>，也可能只是视觉效果。"
+}

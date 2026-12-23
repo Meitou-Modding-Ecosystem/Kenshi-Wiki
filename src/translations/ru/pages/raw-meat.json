@@ -1,0 +1,21 @@
+{
+ "<1>Raw Meat</1> is an ingredient used primarily in the crafting of <2>food</2> at a <3>Cooking Stove</3>. It can be bought from relevant <4>Traders</4> including those in <5>Hive Villages</5> or gathered from most <6>Fauna</6>": "<1>Сырое мясо</1> — ингредиент, из которого в основном готовят <2>еду</2> на <3>кухонной плите</3>. Его можно купить у <4>торговцев</4>, в том числе в <5>ульях</5>, или добыть с большинства <6>животных</6>",
+ "It is only edible to <1>hivers</1>, <2>scorchlanders</2> and <3>animals</3>. Despite its raw status, it retains the same nutritional value as <4>Dried Meat</4>. It does not spoil over time.": "Есть его могут только <1>ройщики</1>, <2>жженоземцы</2> и <3>животные</3>. Хоть оно и сырое, сытность у него такая же, как у <4>вяленого мяса</4>. Со временем оно не портится.",
+ "Special food": "Особая еда",
+ "Meat can be gathered from the following creatures.": "Мясо можно добыть с таких существ.",
+ "<1>Beak Things</1>, 5 meat per corpse (not counting 12 <2>Foul Raw Meat</2>": "<1>Клювастые твари</1>: 5 мяса с туши (не считая 12 <2>плохого сырого мяса</2>",
+ "<1>Bonedogs</1>, 3 meat per corpse.": "<1>Костепсы</1>: 3 мяса с туши.",
+ "<1>Boneyard Wolves</1>, 3 meat per corpse.": "<1>Костяные волки</1>: 3 мяса с туши.",
+ "<1>Crabs</1>, 6 meat per corpse (not counting 1 <2>Foul Raw Meat</2>": "<1>Крабы</1>: 6 мяса с туши (не считая 1 <2>плохого сырого мяса</2>",
+ "<1>Garru</1>, 10 meat per corpse.": "<1>Гарру</1>: 10 мяса с туши.",
+ "<1>Goats</1>, 7 meat per corpse.": "<1>Козлы</1>: 7 мяса с туши.",
+ "<1>Landbats</1>, 2 meat per corpse (not counting 3 <2>Foul Raw Meat</2>": "<1>Ползучие мыши</1>: 2 мяса с туши (не считая 3 <2>плохого сырого мяса</2>",
+ "<1>Swamp Turtles</1>, 14 meat per corpse.": "<1>Болотные черепахи</1>: 14 мяса с туши.",
+ "<1>Skimmers</1>, 2 meat per corpse (not counting 8 <2>Foul Raw Meat</2>": "<1>Рвачи</1>: 2 мяса с туши (не считая 8 <2>плохого сырого мяса</2>",
+ "<1>Wild Bulls</1>, 10 meat per corpse.": "<1>Дикие быки</1>: 10 мяса с туши.",
+ "<1>Domesticated Bulls</1>, 20 meat per corpse.": "<1>Домашние быки</1>: 20 мяса с туши.",
+ "The safest way to acquire meat is by hunting swamp turtles in the <1>South Wetlands</1>, though weaker unit should be escorted by 30s characters to deal with the other dangers. Swamp turtles can also be found in <2>The Swamp</2>. Garrus and Goats can be found nearly anywhere in the world, but since they do not have nests, they are hard to track down.": "Безопаснее всего добывать мясо охотой на болотных черепах в зоне <1>Южные болота</1>, но слабым бойцам нужно сопровождение с показателями около 30, чтобы справиться с другими опасностями. Болотные черепахи водятся и в зоне <2>Болото</2>. Гарру и козлы встречаются почти везде, но гнёзд у них нет, поэтому выследить их трудно.",
+ "Battle-hardened adventurer groups can also hunt for creatures in the Bonefields, <1>Flats Lagoon (Zone)</1> or <2>High Bonefields</2>, where many of the more dangerous animals roam in large packs. Beak things can also be hunted in many other areas, but requires groups with 40-50 stats to do some until a decent amounts can be acquired.": "Закалённые в боях отряды могут охотиться и на Полях костей, в зонах <1>Ровная лагуна (зона)</1> или <2>Верхние поля костей</2>, где большими стаями бродит много опасных животных. На клювастых тварей можно охотиться и во многих других местах, но, чтобы добыть приличное количество, нужен отряд с показателями 40-50.",
+ "If players can ignore potential lore ramifications, raw meat can be looted in large quantities from <1>Cannibal Villages</1>, especially <2>First Village</2>": "Если вас не смущает, как это выглядит с точки зрения сюжета, много сырого мяса можно найти в <1>деревнях людоедов</1>, особенно в месте <2>Первая деревня</2>",
+ "Raw Meat initially had an icon which looked vaguely similar to the old icon for <1>Copper</1>": "Изначально значок сырого мяса отдалённо напоминал старый значок <1>меди</1>"
+}

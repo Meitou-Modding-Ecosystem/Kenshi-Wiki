@@ -1,0 +1,7 @@
+{
+ "To make a character invisible, just turn all mesh faces inside out (flip).": "Чтобы сделать персонажа невидимым, просто выверните все грани модели наизнанку (flip).",
+ "Uses for invisible characters": "Зачем нужны невидимые персонажи",
+ "A phantom leader can lead cavalry units without being seen (patrol function requires a leader and that to work the leader cannot be carried)": "Невидимый командир может вести конный отряд, оставаясь незамеченным (для патрулирования нужен командир, и чтобы это работало, его нельзя нести)",
+ "You can make ghosts (although you cannot have them wear visible clothes, it seems)": "Можно сделать призраков (правда, видимой одежды на них, похоже, не наденешь)",
+ "A NPC can serve as an interactive console or device": "Персонаж может служить пультом или устройством, с которым взаимодействует игрок"
+}

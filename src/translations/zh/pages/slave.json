@@ -1,0 +1,11 @@
+{
+ "Civilian": "Civilian",
+ "Ronin": "Ronin",
+ "Warrior": "Warrior",
+ "Tough": "Tough",
+ "There are 6 separate <1>Slave</1> characters in Kenshi. All of them have randomized names and the same stats. They all belong to the <2>Outlaw</2> Faction and are typically enslaved by the <3>Slave Traders</3>": "Kenshi中有6个不同的<1>奴隶</1>角色。他们全都有随机名字和相同的属性。他们都属于<2>逃犯</2>派系，通常被<3>奴隶商人</3>奴役",
+ "They can also spawn with the <1>Noble Hunter</1>. In that instance they will be slaves of the <2>United Cities</2>": "他们也可能与<1>贵族猎人</1>一起刷新。在这种情况下，他们是<2>联合城</2>的奴隶。",
+ "There are many different Dialogue Packages which slaves can have which are assigned to them by their respective character.": "奴隶可能拥有许多不同的对话包，由其各自的角色分配。",
+ "The respective character of the slave determines the relative chance for the slave to spawn as a particular race, and the relative chance for the slave to spawn as a particular personality. Whether or not a slave joins the player faction is more determined by their <1>Personality</1> rather than by their race, but in some cases both race and personality affects the chance of joining.": "奴隶所属的角色决定了该奴隶以特定种族刷新的相对几率，以及以特定性格刷新的相对几率。奴隶是否加入玩家派系更多取决于其<1>性格</1>而非种族，但在某些情况下，种族和性格都会影响加入的几率。",
+ "Tough (not Hiver)": "强悍（非蜂巢族）"
+}

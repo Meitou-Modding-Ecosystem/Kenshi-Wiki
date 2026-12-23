@@ -1,0 +1,8 @@
+{
+ "Beak Squad Small": "Beak Squad Small",
+ "Beak Squad -Nest": "Beak Squad -Nest",
+ "Run.": "Бегите.",
+ "<1>Nests of Beak Things</1> are randomly spawning animal <2>Nests</2>. They can spawn in the <3>Bonefields</3>, <4>Cannibal Plains</4>, <5>Gut</5>, <6>High Bonefields</6>, <7>Leviathan Coast</7>, <8>The Crater</8>, <9>The Unwanted Zone</9>, and <10>Vain</10>": "<1>Гнёзда клювастых</1> — это случайно возникающие <2>гнёзда</2> животных. Они могут появляться в таких зонах: <3>Поля костей</3>, <4>Равнины людоедов</4>, <5>Кишка</5>, <6>Верхние поля костей</6>, <7>Берег левиафанов</7>, <8>Кратер</8>, <9>Ненужная зона</9> и <10>Тщета</10>",
+ "This squad can contain 1 to 3 <1>Beak Things</1>. They spawn with age multipliers between 0.6x and 0.85x.": "В этом отряде может быть от 1 до 3 <1>клювастых тварей</1>. Множитель возраста — от 0.6x до 0.85x.",
+ "This squad can contain from 1 to 5 <1>Beak Things</1>. One to three of the Beak Things spawn with age multipliers between 0.6x and 0.85x., the rest will be spawn with age multipliers between 0.15x to 0.4x.": "В этом отряде может быть от 1 до 5 <1>клювастых тварей</1>. У одной, двух или трёх множитель возраста от 0.6x до 0.85x, у остальных — от 0.15x до 0.4x."
+}

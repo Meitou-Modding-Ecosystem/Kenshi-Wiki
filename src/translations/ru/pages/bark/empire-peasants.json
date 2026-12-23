@@ -1,0 +1,17 @@
+{
+ "<1>Bark</1> is taken over by <2>Empire Peasants</2> if either:": "<1>Барк</1> захватят <2>Имперские селяне</2>, если выполнено одно из условий:",
+ "Bark (override prosperous), Bark (override prosperous) 2": "Bark (override prosperous), Bark (override prosperous) 2",
+ "<1>Tengu</1> and <2>Sanda</2> are both killed.": "<1>Тэньгу</1> и <2>Санда</2> убиты.",
+ "Sanda, <1>Wada</1> and <2>Kana</2> are killed (and Bark <3>isn’t</3> <4>half-destroyed</4>": "Санда, <1>Вада</1> и <2>Кана</2> убиты (и Барк <3>не</3> <4>полуразрушен</4>",
+ "<1>Rebel Swordsmen</1> squads, and those inside the barracks and <2>Empire Peasants</2> are malnourished in this area.": "Отряды фракции <1>Мятежные мечники</1>, те, кто в бараках, и <2>Имперские селяне</2> здесь голодают.",
+ "In <1>FCS</1> there is two kinds of prosperous Bark, however it’s the same Bark only the conditions to reach the world states are different. However, there is still a slight difference since more <2>Generic Recruits</2> could be found if the override occurs with the Tengu’s death.": "В <1>FCS</1> есть два процветающих Барка. На деле это один и тот же Барк, разные только условия, при которых он наступает. Но небольшая разница есть: если вариант наступил из-за смерти Тэньгу, здесь встречается больше обычных рекрутов (<2>Обычный рекрут</2>).",
+ "<1>Izumi</1> and <2>Jewel</2> still hang in bars and <3>Hobbs</3> may hang there too.": "<1>Изуми</1> и <2>Самоцвет</2> по-прежнему сидят в барах, и там же может оказаться <3>Хоббс</3>.",
+ "Empire Peasants run some shops along <1>Free Traders</1> and <2>Tech Hunters</2> and <3>Rebel Swordsmen</3> protect the town. <4>Anti-Slavers</4> are settled in the noble house if <5>Tinfist</5> is alive and free.": "Часть магазинов держат Имперские селяне вместе с фракциями <1>Вольные купцы</1> и <2>Техохотники</2>, а город защищают <3>Мятежные мечники</3>. В дворянском доме поселились <4>Противники рабства</4>, если <5>Жестькулак</5> жив и на свободе.",
+ "<1>Empire Trade Culture</1> still applies here since Empire Peasants and United Cities share the same trade culture.": "Здесь по-прежнему действует <1>торговая культура Империи</1>: у Имперских селян и Союзных Городов она общая.",
+ "Generators x2": "Генераторы x2",
+ "<1>Fish Shop</1> x2 (named Bark Fish Shop in FCS but it’s same)": "<1>Рыбный магазин</1> x2 (в FCS называется Bark Fish Shop, но это то же самое)",
+ "Outlaw Barracks": "Бараки изгоев",
+ "<1>Small Shack</1> x3 (For Sale: c.4,000)": "<1>Сарайчик</1> x3 (продаются: 4 000 к.)",
+ "<1>Storm House</1> x2 (For Sale: c.12,800)": "<1>Крепкий дом</1> x2 (продаются: 12 800 к.)",
+ "<1>Swamp Shack</1> x3 (For Sale: c.4,000)": "<1>Болотная хижина</1> x3 (продаются: 4 000 к.)"
+}

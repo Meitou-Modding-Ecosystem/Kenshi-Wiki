@@ -1,0 +1,9 @@
+{
+ "Building Upgrades": "Улучшения постройки",
+ "Thief Training Boxes are a <1>training</1> objects that can be built inside of player <2>constructed</2> buildings after researching the appropriate <3>technology</3>. The Thief Training Box’s primary purpose is to improve the character’s <4>Thievery</4> statistic, without the dangers of practicing on the belongings of others.": "Тренировка вора — <1>тренажёр</1>, который ставят в <2>построенных</2> игроком зданиях, исследовав нужную <3>технологию</3>. Главное его назначение — прокачать <4>воровство</4>, не рискуя на чужом добре.",
+ "Similarly to other training equipment, a character may train only to a certain level, beyond which your character will still “train”, but no progress will be made to the next level. It is suggested to never waste time building these boxes as you can simply “steal” from bandits who are playing dead to reach high levels of thievery in seconds.": "Как и на других тренажёрах, учиться здесь можно только до определённого уровня: дальше персонаж будет «тренироваться», но опыта не получит. Советуем вообще не тратить на них время: достаточно «красть» у бандитов, которые притворяются мёртвыми, и воровство за секунды вырастет до высокого уровня.",
+ "Estimated Build Time": "Примерное время постройки",
+ "Technology Needed": "Нужная технология",
+ "1 hr": "1 ч",
+ "Building Upgrades table": "Таблица улучшений постройки"
+}

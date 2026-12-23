@@ -1,0 +1,20 @@
+{
+ "Human and Shek Shirts": "Рубашки для людей и шеков",
+ "Hiver Shirts": "Рубашки для ройщиков",
+ "<1>Shirts</1> include any piece of <2>equipment</2> of any armour class that is meant to cover the torso in the shirt slot.": "<1>Рубашки</1> — любое <2>снаряжение</2> любого класса брони, которое закрывает торс и надевается в место для рубашки.",
+ "These shirts can be worn by <1>Human</1> and <2>Shek</2> characters. They can be purchased at clothing shops and looted from certain places.": "Эти рубашки могут носить <1>люди</1> и <2>шеки</2>. Их продают в лавках одежды и можно найти среди добычи.",
+ "Worn by": "Кто носит",
+ "<1>Bounty Hunters</1>, <2>Empire Noble Guards</2>, <3>Hooded Empire Noble Guards</3>, <4>Shinobi Guard</4>, <5>Vigilante Chief</5>": "<1>Охотники за наградой</1>, <2>Стража имперской знати</2>, <3>Стража имперской знати в капюшонах</3>, <4>Стражник шиноби</4>, <5>Глава дружины</5>",
+ "<1>Crab Man</1>, <2>Crab Raider Citizen</2>, <3>Flying Bull</3>, <4>Lagoon Barman</4>, <5>Ninja</5>, <6>Samurai Police</6>, <7>Slave Monger</7>, <8>Valamon</8>": "<1>Крабовый человек</1>, <2>Житель Крабовых налётчиков</2>, <3>Летящий Бык</3>, <4>Бармен лагуны</4>, <5>Ниндзя</5>, <6>Самурай-полицейский</6>, <7>Торговец рабами</7>, <8>Валамон</8>",
+ "<1>Upgraded Skeleton Bandit</1>, <2>Upgraded Skeleton Guard</2>, <3>Empire Noble Guard</3>, <4>Hooded Empire Noble Guard</4>, <5>High Overseer</5>, <6>High Paladin</6>, <7>Protector of the Flame</7>": "<1>Улучшенный скелетный бандит</1>, <2>Улучшенный скелетный стражник</2>, <3>Стража имперской знати</3>, <4>Стража имперской знати в капюшонах</4>, <5>Старший надзиратель</5>, <6>Старший паладин</6>, <7>Защитник Пламени</7>",
+ "<1>Barfly</1>, <2>Doctor Chung</2>": "<1>Завсегдатай бара</1>, <2>Доктор Чон</2>",
+ "<1>Lady Sanda</1>, <2>Lady Merin</2>, <3>Swamp Ninja Jonins</3>, <4>Ex-Servant</4>, <5>Holy Priests</5>": "<1>Леди Санда</1>, <2>Леди Мэрин</2>, <3>Йонины Болотных ниндзя</3>, <4>Экс-слуга</4>, <5>Жрецы</5>",
+ "<1>Anti-Slaver Jonins</1>, <2>Bounty Hunters</2>, <3>Caravan Trader Bosses</3>, <4>Deadcat Fishermans</4>, <5>Drifters</5>, <6>Empire Mercenaries</6>, <7>Holy Sentinels</7>, <8>Hounds</8>": "<1>Йонины Противников рабства</1>, <2>Охотники за наградой</2>, <3>Главы торговых караванов</3>, <4>Рыбаки Дохлокота</4>, <5>Скитальцы</5>, <6>Имперские наёмники</6>, <7>Святые часовые</7>, <8>Гончие</8>",
+ "<1>Shek Warrior</1>, <2>Hundred Guardians</2>": "<1>Воин шеков</1>, <2>Стражи Сотни</2>",
+ "<1>Skeleton Bandits</1>, <2>Broken Skeleton Bandit</2>, <3>Crabsmith</3>, <4>Moon Guardians</4>": "<1>Скелетные бандиты</1>, <2>Сломанный скелетный бандит</2>, <3>Крабовый кузнец</3>, <4>Лунные стражи</4>",
+ "<1>Miu</1>, <2>Izumi</2>, <3>Lumi</3>, <4>Rebel farmers</4>, <5>Holy Citizens</5>, <6>Empire Peasants</6>, <7>City Heros</7>": "<1>Мью</1>, <2>Изуми</2>, <3>Луми</3>, <4>Мятежные фермеры</4>, <5>Жители Святой Нации</5>, <6>Имперские селяне</6>, <7>Герои городов</7>",
+ "These shirts are the only options available for <1>Hive</1> characters to wear in the shirt slot. Their <2>Blueprints</2> can be purchased at <3>Hive Villages</3> as well as some shirts ranging from prototype to high grade.": "Только эти рубашки могут носить персонажи <1>Улья</1>. Их <2>чертежи</2> продаются в <3>ульях</3>, как и сами рубашки качеством от «Прото» до «Высокий».",
+ "<1>Tech Hunter</1> Gate Guard": "Охранник ворот <1>Техохотников</1>",
+ "Human and Shek Shirts table": "Таблица рубашек для людей и шеков",
+ "Hiver Shirts table": "Таблица рубашек для ройщиков"
+}

@@ -1,0 +1,7 @@
+{
+ "The monetary unit used in Kenshi is known as <1>Cats</1>. These can be acquired by the player from selling looted junk to merchants. They are found in their item form by looting enemies such as nobles or in containers within ancient ruins such as barrels.": "Kenshi 使用的货币单位称为<1>开币</1>。玩家可以把搜刮来的杂物卖给商人来获得开币。搜刮贵族等敌人，或搜刮古代遗迹中的木桶等容器，可以找到物品形式的开币。",
+ "Although Cats do exist as their item-form within containers or within the inventories of some enemies, when looted the Cats will automatically be added to the players total Cats and the item will be deleted.": "虽然容器和某些敌人的物品栏里确实有物品形式的开币，但搜刮时它们会自动加入玩家的开币总额，物品随即消失。",
+ "Cats are used to buy <1>Items</1>, <2>Armour</2>, <3>Weapons</3> and hire recruits or mercenaries. The number of Cats which the player starts out with is dependent on the <4>Game Start</4> that the player has chosen (e.g. Wanderer starts out with c.1,000).": "开币用于购买<1>物品</1>、<2>铠甲</2>、<3>武器</3>，以及雇用新成员或雇佣兵。玩家初始的开币数量取决于所选的<4>游戏开局</4>（例如流浪者开局有 1,000 开币）。",
+ "Cats previously were described as being short for “Catan Credits” and named after the town of <1>Catan</1>, later known as <2>Catun</2>. This has changed since the Southeast quarter of the map was released, and now Cats are named after the former emperor of the Second Empire, <3>Cat-Lon</3>": "开币（Cats）以前被描述为“Catan Credits”（卡坦信用点）的缩写，得名于 <1>Catan</1> 镇，即后来的<2>开顿城</2>。地图东南部发布后设定改变，如今开币以第二帝国的前皇帝<3>卡特龙</3>命名",
+ "Dust Bandits may still demand the player hand over their “Catan Credits” in vanilla.": "在原版中，砂之土匪仍可能要求玩家交出他们的“Catan Credits”。"
+}

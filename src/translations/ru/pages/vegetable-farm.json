@@ -1,0 +1,15 @@
+{
+ "Farm Info & Building Requirements": "О ферме и требованиях к постройке",
+ "A <1>Vegetable Farm</1> produces <2>Greenfruit</2><3/> It can be farmed most efficiently in areas with the Green <4>Environment</4>. Greenfruit can also be grown inside an Arid or Swamp environment, as long as there is more than 0% of Green environment there as well. This building requires no research in order to construct it.": "На <1>овощной ферме</1> растёт <2>зеленофрукт</2><3/> Лучше всего он растёт там, где <4>местность</4> «зелёная». Можно выращивать его и на засушливой, и на болотистой местности, если там есть хоть сколько-то «зелёной». Исследовать для этой постройки ничего не нужно.",
+ "There are three different sizes of Vegetable Farm, Vegetable Farm S, Vegetable Farm M, and Vegetable Farm L. Each level of Vegetable Farm can be upgraded to the next without having to remove and replant the field. You will, however, lose all growth progress on the current crop.": "Овощные фермы бывают трёх размеров: S, M и L. Каждую можно улучшить до следующей, не убирая и не засаживая поле заново. Но весь рост нынешнего урожая пропадёт.",
+ "There are currently no building options for a Vegetable Farm XL.": "Овощной фермы XL сейчас нет.",
+ "Costs 10 greenfruit to build": "Стоимость постройки — 10 зеленофруктов",
+ "Takes 23.33 in-game hours to fully grow at 100% fertility": "При плодородии 100% полностью вырастает за 23,33 игрового часа",
+ "Must be harvested within 18 in-game hours of reaching 100% growth": "Урожай нужно собрать за 18 игровых часов после полного созревания",
+ "Uses 10 buckets of <1>Water</1> per day, assuming no rain and default usage multiplier.": "Требует 10 вёдер <1>воды</1> в день, если нет дождя, а множитель расхода стандартный.",
+ "Upgrade cost from Vegetable Farm S is 15 greenfruit": "Улучшение с овощной фермы S стоит 15 зеленофруктов",
+ "Costs 25 greenfruit to build.": "Стоимость постройки — 25 зеленофруктов.",
+ "Takes 23.33 in game hours to fully grow at 100% fertility": "При плодородии 100% полностью вырастает за 23,33 игрового часа",
+ "Upgrade cost from Vegetable Farm M is 15 greenfruit": "Улучшение с овощной фермы M стоит 15 зеленофруктов",
+ "Costs 40 greenfruit to build": "Стоимость постройки — 40 зеленофруктов"
+}

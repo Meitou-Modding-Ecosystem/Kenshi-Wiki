@@ -1,0 +1,17 @@
+{
+ "It's begun. With the devil child purged, the nest has been riled and the Golem's forces have already started warring in the holy plains. I pray for the southern cities... but the capital's defences are down at least. Our forces are on their way to Stenn. We can destroy the horned barbarians once and for all. The devil war will finally come to an end and we'll see peace again after hundreds of years...": "Началось. Дьявольское дитя изгнано, гнездо разворошено, и силы Голема уже воюют на святых равнинах. Я молюсь за южные города... но хотя бы оборона столицы ослабла. Наши войска идут к Стэнну. Мы сможем уничтожить рогатых варваров раз и навсегда. Дьявольская война наконец закончится, и мы снова увидим мир спустя сотни лет...",
+ "If <1>Seto</1> is killed, <2>Admag</2> will have a notable lack of military population to reflect the increased <3>Shek Kingdom</3>’s patrols around <4>Okran’s Gulf</4> and <5>Okran’s Pride</5>. Indicating that they’ve weakened themselves after throwing out most of their warriors against HN forces.": "Если <1>Сэто</1> убита, в городе <2>Адмаг</2> становится заметно меньше военных: фракция <3>Королевство шеков</3> усиливает патрули в зонах <4>Окранов залив</4> и <5>Окранова гордость</5>. Значит, она ослабила себя, бросив большую часть воинов против Святой Нации.",
+ "Notably, these are the most significant changes": "Вот самые заметные перемены",
+ "Shek HQ will only have 1 <1>Five Invincible</1> now instead of 4 (decrease of 75%).": "В штабе шеков остаётся только 1 персонаж из группы <1>Пять несокрушимых</1> вместо 4 (на 75% меньше).",
+ "<1>Police Stations</1> will only have 2 ~ 3 <2>Hundred Guardians</2> instead of 5 ~ 7 (decrease of ~60%).": "В здании <1>Полицейский участок</1> будет только 2–3 персонажа <2>Страж Сотни</2> вместо 5–7 (примерно на 60% меньше).",
+ "<1>Note</1>: Some bugs may cause the town’s overall population to <2>increase</2> in the town interface icon, contrary to the lore.": "<1>Примечание</1>: из-за ошибок общая численность населения на значке города может, наоборот, <2>вырасти</2>, хотя по сюжету должно быть иначе.",
+ "x2 Shek Gate Guards {2}": "x2 Shek Gate Guards {2}",
+ "x2 Shek Bar {2}": "x2 Shek Bar {2}",
+ "x1 General Shop {2}": "x1 General Shop {2}",
+ "x1 Shek Weapon Shop {1}": "x1 Shek Weapon Shop {1}",
+ "x1 Shek Armor Shop {1}": "x1 Shek Armor Shop {1}",
+ "x1 Travel Gear {1}": "x1 Travel Gear {1}",
+ "x1 Shek Storage {1}": "x1 Shek Storage {1}",
+ "x1 Thieves Guild {1}": "x1 Thieves Guild {1}",
+ "x1 Adventurer Mechanical Shop {0}": "x1 Adventurer Mechanical Shop {0}"
+}

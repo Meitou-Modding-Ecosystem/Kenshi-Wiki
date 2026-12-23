@@ -1,0 +1,5 @@
+{
+ "NOTE: Characters will pick up food from the container when they are hungry but wont leave the chest afterwards. [V 0.93.5]": "ПРИМЕЧАНИЕ: голодные персонажи берут отсюда еду, но потом не отходят от сундука. [V 0.93.5]",
+ "The <1>General Storage Chest</1> is a container for storing any item. Players can construct this building after researching <2>Item Storage</2>": "<1>Складской сундук</1> — хранилище для любых предметов. Его можно построить после исследования <2>«Хранение вещей»</2>",
+ "This chest has a storage space of 18 x 18 squares and a stacking multiplier of 5.": "Внутри у сундука 18 x 18 клеток, множитель стопки — 5."
+}

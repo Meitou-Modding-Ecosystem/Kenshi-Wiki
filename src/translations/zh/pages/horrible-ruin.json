@@ -1,0 +1,10 @@
+{
+ "The <1>Horrible Ruin</1> is a dilapidated village found in the eastern part of <2>Cheaters Run</2>": "<1>可怕的废墟</1>是位于<2>骗子捷径</2>东部的一座破败村庄",
+ "It’s labelled as a location that belongs to the <1>Deadcat</1> faction despite being inhabited solely by <2>Skin Bandits</2>": "它被标记为属于<1>死猫村</1>派系的地点，尽管里面只居住着<2>人皮土匪帮</2>",
+ "Initially, when the player sees this location in the distance, the name for it is “Nice Ruin.” Upon closer inspection, they realize this is not the case.": "最初，当玩家从远处看到该地点时，它的名字是“漂亮的废墟”。走近查看后，就会发现事实并非如此。",
+ "If you are seen by the inhabitants of this ruin one of the Skin Bandits will begin to speak to you.": "如果你被这处废墟的居民看到，其中一名人皮土匪会开始与你说话。",
+ "After the Skin Bandit finishes its dialogue all nearby Skin Bandits are drawn to your location. They will not be drawn to your location if you are already hostile to Skin Bandits or attack before the dialogue is over. This is the only location where this happens outside of the nearby <1>Police Barracks</1>": "人皮土匪说完对话后，附近所有的人皮土匪都会被引到你所在的位置。如果你已经与人皮土匪敌对，或在对话结束前发起攻击，他们就不会被引过来。除了附近的<1>警察兵营</1>之外，这是唯一会发生这种情况的地点。",
+ "This location is technically still controlled by Deadcat, meaning that Skin Harvests will never originate from this location.": "该地点名义上仍由死猫村控制，这意味着人皮丰收绝不会从该地点发起。",
+ "This ruin is the only location that Skin Bandits own where they do not use the AI goal to “kill random prisoner” and will not attempt to put a robotic prisoner who escaped back into a peeler.": "这处废墟是人皮土匪唯一不会使用“kill random prisoner”AI 目标的地点，他们也不会试图把逃脱的机器人囚犯放回剥皮机里。",
+ "In other words, this ruin can be used to lose your limbs “safely” and consistently as a solo robotic character.": "换句话说，单独行动的机器人角色可以利用这处废墟“安全”而稳定地失去四肢。"
+}

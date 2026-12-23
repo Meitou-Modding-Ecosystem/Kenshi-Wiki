@@ -1,0 +1,12 @@
+{
+ "A wheat farm produces <1>Wheatstraw</1>, it can be farmed in Arid <2>Environments</2> at 60% efficiency and green biomes at 100% efficiency. It takes ten wheatstraw to make one strawflour, if you’re going to survive on bread then you will need to make it a priority to get a lot of wheat farms up and running.": "На пшеничной ферме растёт <1>пшеница</1>. На засушливой <2>местности</2> отдача 60%, на «зелёной» — 100%. На одну муку уходит десять пшеницы, поэтому, если вы собираетесь жить на хлебе, первым делом заведите побольше пшеничных ферм.",
+ "Research Requirements": "Необходимые исследования",
+ "Costs 10 Wheatstraw to build": "Стоимость постройки — 10 пшеницы",
+ "Takes 24 in game hours to fully grow at 100% fertility": "При плодородии 100% полностью вырастает за 24 игровых часа",
+ "Must be harvested within 48 in game hours": "Урожай нужно собрать за 48 игровых часов",
+ "Costs 25 Wheatstraw to build, 15 to upgrade from Wheat Farm S": "Стоимость постройки — 25 пшеницы, улучшения с пшеничной фермы S — 15",
+ "Costs 40 Wheatstraw to build, 15 to upgrade from Wheat Farm M": "Стоимость постройки — 40 пшеницы, улучшения с пшеничной фермы M — 15",
+ "Costs 60 Wheatstraw to build, 20 to upgrade from Wheat Farm L": "Стоимость постройки — 60 пшеницы, улучшения с пшеничной фермы L — 20",
+ "Takes 24 (25?) in game hours to fully grow": "Полностью вырастает за 24 (25?) игровых часа",
+ "Takes ~2.4 in game minutes for each plant to harvest, so ~4 hours for a full farm, not considering moving of the farmer": "На сбор одного растения уходит около 2,4 игровой минуты, то есть на всю ферму — около 4 часов, не считая ходьбы"
+}

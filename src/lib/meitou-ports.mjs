@@ -13,14 +13,14 @@ export function portsHtml({updated,mods}){
   const table=$('<table><thead><tr><th scope="col">RE_Kenshi mod</th><th scope="col">Status</th><th scope="col">Meitou version</th><th scope="col">Ported by</th></tr></thead><tbody></tbody></table>');
   const anchors=(cell,urls,label)=>urls.forEach((url,i)=>{if(i)cell.append(', ');cell.append($('<a>').attr('href',url).text(label(url,i)));});
   for(const mod of mods){
-    const row=$('<tr>'),name=$('<th scope="row">'),port=$('<td>');
+    const row=$('<tr>'),name=$('<th scope="row" translate="no">'),port=$('<td>');
     if(mod.original.length){name.append($('<a>').attr('href',mod.original[0]).text(mod.name));if(mod.original.length>1){name.append(' (');anchors(name,mod.original.slice(1),(_,i)=>'link '+(i+2));name.append(')');}}
     else name.text(mod.name);
     if(mod.status==='Built in')port.text('Not needed');
     else if(mod.port.length)anchors(port,mod.port,(url,i)=>host(url)+(mod.port.length>1?' '+(i+1):''));
     else port.text('No link in the sheet');
     if(mod.note)port.append($('<span class="ports-note">').append($('<a>').attr('href',sheetUrl).text('See sheet note')));
-    row.append(name,$('<td>').text(mod.status),port,$('<td>').text(mod.by||'—'));table.find('tbody').append(row);
+    row.append(name,$('<td>').text(mod.status),port,$('<td translate="no">').text(mod.by||'—'));table.find('tbody').append(row);
   }
   box.append($('<div class="table-scroll ports-table" role="region" tabindex="0" aria-label="Ported and built-in RE_Kenshi mods table"></div>').append(table));
   return $.html();

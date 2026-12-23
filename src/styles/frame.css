@@ -39,7 +39,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 .sites-row { gap: 10px; padding: 0 10px }
 .site-band { flex: 1; min-width: 0; display: flex; align-items: center; gap: 4px }
 .chip-line { display: flex; gap: 4px; min-width: 0; overflow: clip }
-.site-chip, .site-more summary, .small-tools summary {
+.site-chip, .site-more summary, .languages summary, .small-tools summary {
   display: inline-flex; flex: none; align-items: center; justify-content: center; min-height: 28px;
   border: 1px solid var(--edge); border-radius: 3px; background: var(--cell); padding: 3px 8px;
   line-height: 18px; white-space: nowrap; color: var(--link); text-decoration: none;
@@ -63,6 +63,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 }
 .site-more[data-align=end] .menu-list { left: auto; right: 0 }
 .menu-list a, .menu-list button { display: block; width: 100%; border: 0; border-radius: 0; padding: 6px 8px; text-align: left; background: transparent; color: var(--link); text-decoration: none; font: inherit; white-space: nowrap }
+.languages .menu-list { left: auto; right: 0 }
+.languages [aria-current] { color: var(--text); font-weight: 650 }
 .small-tools { display: none; margin-left: auto }
 .small-tools .menu-list { align-items: stretch; flex-direction: column; left: auto; right: 0 }
 .context-row > .tab, .revisions a { display: flex; align-items: center; justify-content: center; align-self: stretch; padding: 0 11px; border: 0; border-right: 1px solid var(--edge); border-radius: 0; color: var(--link); text-decoration: none; font: inherit; background: transparent; white-space: nowrap }
@@ -160,6 +162,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
   .top { position: sticky; top: 0; z-index: 14 }
   .sites-row { padding: 0 9px; gap: 8px }
   .small-tools { display: block }
+  .language-name { display: none }
   .wide-tools, .revisions { display: none }
   .context-row .tab { padding-inline: 9px }
   .search { flex: 1; height: 32px; margin: 0 7px }
@@ -204,3 +207,5 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 .small-tools .edit-file > summary { text-align: left }
 .small-tools .edit-panel { position: static; width: min(18rem, 68vw); box-shadow: none }
 .small-tools .edit-panel button { width: auto }
+.translation-note { margin: 8px 0 14px; color: var(--quiet); font-size: 13px }
+html[data-language] .directory a { hyphens: auto }

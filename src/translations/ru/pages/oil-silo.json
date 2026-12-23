@@ -1,0 +1,6 @@
+{
+ "Oil Drill Construction Info": "О постройке нефтяной скважины",
+ "As of version 1.0.0 the <1>Oil Silo</1> is currently not implemented in the base game. It is however possible to access and build the <2>Oil Silo</2> by using the in-game editor (Shift + F12). This building can be found under the ‘Mining’ section in the build menu.": "В версии 1.0.0 <1>нефтяного резервуара</1> в обычной игре нет. Но <2>нефтяной резервуар</2> можно построить в игровом редакторе (Shift + F12). Он находится в меню строительства в разделе «Горное дело».",
+ "Although certain building types like the Generator require fuel, the <1>Oil Silo</1> is not used in the process.": "Хотя некоторым постройкам, например генератору, нужно топливо, <1>нефтяной резервуар</1> в этом не участвует.",
+ "Estimated Build Time - 1 Hours": "Примерное время постройки — 1 час"
+}

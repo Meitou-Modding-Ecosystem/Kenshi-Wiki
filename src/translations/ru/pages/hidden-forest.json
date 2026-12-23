@@ -1,0 +1,15 @@
+{
+ "This is it. We've finally travelled beyond the holy lands.": "Вот и всё. Мы наконец вышли за пределы святых земель.",
+ "I've heard stories that the mouth of the abyss lies ahead past these hills, the lands ravaged with demons and unholy monsters from the underworld...": "Я слышал, что за этими холмами лежит пасть бездны, а земли там разоряют демоны и нечестивые чудовища преисподней...",
+ "<1>Hidden Forest</1> is a zone dominated by sparse, rocky forests. <2>Prospecting</2> reveals little to no natural resources besides some water with no fertility to the South, but high water and fertility near the North coast, as well as in the southwestern transition to Floodlands. The Northern Coast has large <3>river raptor</3> packs.": "<1>Скрытый лес</1> — зона редких каменистых лесов. <2>Геологоразведка</2> почти не находит природных богатств, кроме небольшого количества воды без плодородной земли на юге. Зато у северного берега и на юго-западе, где начинается Пойма, много воды и плодородной земли. На северном берегу большими стаями ходят <3>речные ящеры</3>.",
+ "It is notable for being the location of the hideout and HQ of <1>Flotsam Ninjas</1>, as well as the significant presence of <2>Cannibals</2> in this region.": "Известна зона тем, что здесь прячутся и держат свой штаб <1>Ниндзя отщепенцы</1>, а также тем, что здесь много <2>людоедов</2>.",
+ "<1>Arm of Okran</1>, <2>Northern Coast</2>, <3>Cannibal Plains</3> <4>Floodlands</4>, <5>Wend</5>": "<1>Рука Окрана</1>, <2>Северный берег</2>, <3>Равнины людоедов</3>, <4>Пойма</4>, <5>Путь</5>",
+ "There are no <1>Major Towns</1> or Ancient Locations in the Hidden Forest.": "В Скрытом лесу нет ни <1>крупных городов</1>, ни древних мест.",
+ "are temporary locations which can spawn randomly and typically belong to <1>Animals</1>. This zone has a max number nests of 8.": "— это временные места, которые появляются случайно и обычно принадлежат <1>животным</1>. В этой зоне может быть не больше 8 гнёзд.",
+ "Wild Goats (1 ~ 12 <1>Goats</1> aged 80, 0 ~ 2 <2>Goats</2> aged 3) {10}": "Wild Goats (1 ~ 12 <1>козлов</1> возраста 80, 0 ~ 2 <2>козла</2> возраста 3) {10}",
+ "Flotsam Patrol (4 ~ 10 <1>Flotsam Ninjas</1>": "Flotsam Patrol (4 ~ 10 <1>ниндзя отщепенцев</1>",
+ "Cannibal Hunter Bar Squad (5 ~ 7 <1>Cannibal Hunters</1>": "Cannibal Hunter Bar Squad (5 ~ 7 <1>охотников на людоедов</1>",
+ "Merchant Nomads {3}": "Merchant Nomads {3}",
+ "This zone has the ‘fertile green, occasional rain’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "В этой зоне действует сезон «fertile green, occasional rain». Сезоны могут приносить вредные <1>погодные эффекты</1> или быть чисто декоративными.",
+ "The <1>Holy Lord Phoenix</1> refers to this territory as the “land of monstrosities” - likely referring to the pathfinding around this zone and the bordering zones of <2>Rebirth</2>, <3>Arm of Okran</3>, and <4>Wend</4>": "<1>Святой Лорд Феникс</1> называет эту землю «краем чудовищ» — вероятно, из-за того, как трудно найти путь в этой зоне и в соседних: <2>Возрождение</2>, <3>Рука Окрана</3> и <4>Путь</4>"
+}

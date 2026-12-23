@@ -1,0 +1,5 @@
+{
+ "<1>Small Generator</1> is a <2>building</2> which turns <3>Fuel</3> into <4>power</4>. It can be constructed after researching <5>Fuel Generator Theory</5> and upgraded through research into <6>Upgraded Small Generators</6>. This upgrade can be repeated for a total output of 70.": "<1>Малый генератор</1> — <2>постройка</2>, которая превращает <3>топливо</3> в <4>энергию</4>. Его можно построить после исследования <5>«Топливные генераторы»</5> и улучшить исследованием <6>«Улучш. мал. генераторы»</6>. Улучшение можно повторить, и тогда генератор даёт 70.",
+ "Fuel can be made with a <1>Biofuel Distillery</1> (using Wheatstraw, Greenfruit, or Hemp) or found in some Construction Shops.": "Топливо делают в <1>перегоне биотоплива</1> (из пшеницы, зеленофрукта или пеньки) или покупают в некоторых магазинах стройматериалов.",
+ "Power output: 40": "Выработка энергии: 40"
+}

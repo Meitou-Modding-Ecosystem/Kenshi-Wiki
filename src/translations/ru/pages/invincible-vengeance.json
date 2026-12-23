@@ -1,0 +1,18 @@
+{
+ "You defeated our leader, and denied her death in battle. You dishonor Sheks, you Dishonor all Sheks!": "Ты победил нашу предводительницу и лишил её смерти в бою. Ты позоришь шеков, ты позоришь ВСЕХ шеков!",
+ "<1>The Five Invincibles</1> War Leader (Esata captured but not killed)": "<1>Пять несокрушимых</1>, военачальник (Эсата схвачена, но не убита)",
+ "<1>Invincible Vengeance</1> <2>Event</2> occurs when <3>Esata the Stone Golem</3> is killed/imprisoned, and the player’s outpost is in vicinity of a <4>Shek Kingdom</4> settlement.": "<1>«Мщение несокрушимых»</1> — <2>событие</2>, которое бывает, если <3>Каменный Голем Эсата</3> убита или в тюрьме, а форпост игрока недалеко от поселения фракции <4>Королевство шеков</4>.",
+ "<1>Enemy Hunt</1> 72-150 hours, 80% chance<2/><3>Shek Revenge</3> 72-150 hours, 20-60% chance": "<1>«Охота на врагов»</1> через 72–150 часов, шанс 80%<2/><3>«Месть Шеков»</3> через 72–150 часов, шанс 20–60%",
+ "The campaign has a maximum chance of triggering of 50% within 2,500 meters, which scales down with distance until it hits 0% at 9,000 meters away.": "Наибольший шанс — 50% в пределах 2 500 метров; с расстоянием он снижается и на 9 000 метров падает до 0%.",
+ "The assault’s forces will consist of 4-6 squads each made up of (up to 20 individuals in total):": "Нападают 4–6 отрядов, в каждом (всего до 20 человек):",
+ "The Five Invincible": "Пять несокрушимых",
+ "Hundred Guardians": "Стражи Сотни",
+ "Amusingly, this can result in more than five members of the <1>Five Invincibles</1> assaulting your base at the same time.": "Забавно, что из-за этого на базу могут напасть сразу больше пяти членов отряда <1>Пять несокрушимых</1>.",
+ "Once the assault arrives at your base, the War Leader will give a short speech that changes depending on various factors including the War Leader’s personality, the exact world states, triggered, and player faction size. Then the assault will attack the player’s base, and hunt down any characters within.": "Прибыв на базу, военачальник произносит короткую речь. Она зависит от его характера, состояний мира, причины события и размера фракции игрока. Затем шеки атакуют базу и охотятся на персонажей внутри.",
+ "If the raid is victorious, they will leave shortly after defeating all your characters.": "Если победили нападающие, они уходят вскоре после того, как одолели всех ваших персонажей.",
+ "If the raid is defeated, there is a chance to trigger (80%) <1>Enemy Hunt</1> or (20%) <2>Shek Revenge</2> in 72-150 hours.": "Если нападающие побеждены, через 72–150 часов может начаться событие <1>«Охота на врагов»</1> (80%) или <2>«Месть Шеков»</2> (20%).",
+ "If the player is somehow not hostile with the <1>Shek Kingdom</1> despite taking down <2>Esata</2> and fending off this attack, there will be a 60% chance for the <3>Shek Revenge</3> event in 72-150 hours, and 40% chance of no retaliation.": "Если <1>Королевство шеков</1> почему-то не враждует с игроком, хотя <2>Эсата</2> побеждена и нападение отбито, с шансом 60% через 72–150 часов начнётся событие <3>«Месть Шеков»</3>, а с шансом 40% мести не будет.",
+ "This event is known as “Shek 5 Invincible Esata killed/ caged” in <1>FCS</1>": "В <1>FCS</1> это событие называется “Shek 5 Invincible Esata killed/ caged”",
+ "This event has almost the exact same squad composition as <1>Stone Golem’s Revenge</1>": "Состав отрядов здесь почти тот же, что в событии <1>«Месть Каменного голема»</1>",
+ "Ironically, despite being the highest-tier level of assaults that Shek Kingdom could field, this assault is notably downsized by around half as compared to <1>Shek Revenge</1>": "По иронии судьбы, хотя это нападение высшего уровня из доступных Королевству шеков, оно примерно вдвое меньше, чем <1>«Месть Шеков»</1>"
+}

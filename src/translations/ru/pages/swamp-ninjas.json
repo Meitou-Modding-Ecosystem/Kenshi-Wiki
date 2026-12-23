@@ -1,0 +1,12 @@
+{
+ "Faction Leader": "Вожак фракции",
+ "And take only what you need. No more junky trinkets clogging our chest!": "И бери только нужное. Хватит забивать наш сундук хламом!",
+ "The <1>Swamp Ninjas</1> are a bandit faction from <2>The Swamp</2>. They are the rivals of the <3>Red Sabres</3> and can often be found fighting them. Nothing much is known about their history.": "<1>Болотные ниндзя</1> — банда с <2>Болота</2>. Они соперничают с <3>Красными саблями</3>, и их часто можно застать за дракой. Об их прошлом почти ничего не известно.",
+ "The Swamp Ninjas can also be found in the <1>Swamp Ninja Base</1> which is in the <2>South Wetlands</2>. This is where their boss <3>Shade</3> can be found.": "Ещё Болотных ниндзя можно найти на <1>Базе Болотных Ниндзя</1> в зоне <2>Южные болота</2>. Там же сидит их главарь, <3>Тень</3>.",
+ "The Swamp Ninja uniform includes Dyed <1>Rag Shirts</1>, <2>Turtlenecks</2>, <3>Cargopants</3>, and <4>Swamp Ninja Masks</4>. They are armed with <5>Ninja Blades</5>, <6>Guardless Katanas</6> and sometimes <7>Tooth Picks</7>": "Форма Болотных ниндзя: крашеные <1>рваные рубахи</1>, <2>водолазки</2>, <3>брюки карго</3> и <4>маски Болотного Ниндзя</4>. Вооружены они <5>клинками ниндзя</5>, <6>катанами без цубы</6>, а иногда и <7>зубочистками</7>",
+ "This faction is always hostile when approaching the player.": "Приближаясь к игроку, эта фракция всегда враждебна.",
+ "Swamp Ninja patrols can spawn in <1>South Wetlands</1> and <2>The Swamp</2>": "Патрули Болотных ниндзя могут появляться в зонах <1>Южные болота</1> и <2>Болото</2>",
+ "Killing or imprisoning <1>Shade</1> results in smaller squads for Swamp Ninja patrols.": "Если <1>Тень</1> убит или в тюрьме, патрули Болотных ниндзя становятся меньше.",
+ "Killing or imprisoning the <1>Red Sabre Boss</1> results in Swamp Ninja Squads increasing and <2>Swamp Ninja Jonin</2> will join patrols.": "Если убит или в тюрьме <1>Главарь</1> Красных сабель, отряды Болотных ниндзя растут, и в патрули приходят <2>йонины</2>.",
+ "Depending on <1>World States</1>, this location can be controlled by this faction if <2>Big Grim</2> and <3>Big Al</3> are dead and <4>Shade</4> is alive.": "При некоторых <1>состояниях мира</1> это место может перейти к этой фракции, если <2>Туз Злюка</2> и <3>Туз Эл</3> мертвы, а <4>Тень</4> жив."
+}

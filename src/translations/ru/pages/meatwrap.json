@@ -1,0 +1,5 @@
+{
+ "<1>Meatwrap</1> is a <2>food</2> item. It can be purchased from relevant <3>traders</3>, typically in <4>Bars</4>. Players can cook Meatwraps on a <5>Cooking Stove</5> after researching <6>Advanced Cooking</6>": "<1>Шаурма</1> — <2>еда</2>. Её можно купить у <3>торговцев</3>, обычно в <4>барах</4>. Готовят её на <5>кухонной плите</5>, исследовав <6>«Поварское дело»</6>",
+ "The Meatwrap is a very situational food that is hardly useful even in the early games when <1>technology</1> or resources are limited. It is the result of combining <2>Raw Meat</2>, 15nu, and <3>Bread</3>, 30nu, resulting in the Meatwrap for 50nu, granting a very slight supplement of 5nu to the finished product.": "Шаурма пригождается редко, даже в начале игры, когда <1>технологий</1> и ресурсов мало. Её делают из <2>сырого мяса</2> (15 сытости) и <3>хлеба</3> (30 сытости), а сытность готовой шаурмы — 50, то есть выигрыш составляет всего 5 единиц.",
+ "It is absolutely outshined by almost any other type of food but can be made if no other options are available.": "Почти любая другая еда намного лучше, но шаурму можно готовить, если других вариантов нет."
+}

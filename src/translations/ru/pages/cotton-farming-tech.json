@@ -1,0 +1,6 @@
+{
+ "<1>Cotton Farming</1> is <2>Farming Tech</2> which allows the player to construct <3>Cotton</3> farms.": "<1>Выращивание хлопка</1> — исследование из ветки <2>«Технологии фермерства»</2>. Оно позволяет игроку строить фермы, где растёт <3>Хлопок</3>.",
+ "This technology is good for players who have an outpost in a Zone which has a Green <1>Environment</1>. Cotton is a legal alternative to <2>Hemp</2>, and is used in the creation of <3>Fabrics</3>": "Технология хороша для тех, чей форпост стоит в зоне, где <1>окружающая среда</1> зелёная. Хлопок — законная замена культуре <2>Пенька</2>, и из него делают <3>Ткани</3>",
+ "<1>Cotton</1>, 2 <2>Books</2>": "<1>Хлопок</1>, <2>книги</2> (2)",
+ "<1>Cotton Farms S, M, L, and XL</1>, <2>Storage: Cotton</2>": "<1>Хлопковые фермы S, M, L и XL</1>, <2>Хранение: хлопок</2>"
+}

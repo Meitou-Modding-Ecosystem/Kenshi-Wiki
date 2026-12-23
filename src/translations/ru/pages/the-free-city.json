@@ -1,0 +1,17 @@
+{
+ "<1>The Free City</1> is a <2>Town Override</2> which can occur at <3>Free Settlement</3> if <4>Tinfist</4> is alive while <5>Longen</5> and <6>Tengu</6> are dead, it is controlled by the <7>Anti Slavers</7>. The Free City will remain under the control of the Anti-slavers even if Tinfist is subsequently imprisoned or killed.": "<1>Свободный город</1> — <2>изменение города</2> <3>Свободное селение</3>. Оно наступает, если <4>Жестькулак</4> жив, а <5>Лонген</5> и <6>Тэньгу</6> мертвы. Город принадлежит <7>Противникам рабства</7> и останется за ними, даже если Жестькулака потом убьют или посадят в тюрьму.",
+ "Although this settlement appears to be a “Town” type in the icon, it resembles more of a small <1>Waystation</1> due to its low population and tech hunter shops.": "Хотя на карте это поселение отмечено как город, оно больше похоже на маленькую <1>путевую станцию</1>: жителей мало, а магазины принадлежат Техохотникам.",
+ "Since there are no power generators that work here, Hydroponics and Power Stations don’t actually work in this location unless the player deliberately installs some.": "Генераторов здесь нет, поэтому парники и электростанции не работают, пока игрок сам не построит источник энергии.",
+ "Since this override condition directly coincides with another override at <1>Trader’s Edge (Anti-Slaver takeover)</1>, it could be inferred that this is a jumping point for Anti-Slavers to expand their operations <2>into</2> <3>the</3> <4>desert</4>": "Это изменение наступает одновременно с другим, в <1>Крае Торговца (захват Противниками рабства)</1>. Можно предположить, что отсюда Противники рабства продвигаются <2>дальше</2> <3>в</3> <4>пустыню</4>",
+ "A significant portion of buildings are completely empty.": "Значительная часть зданий совершенно пуста.",
+ "As well as four purchasable buildings:": "А также четыре здания, которые можно купить:",
+ "2x Old <1>Storm House</1> (c.32.000)": "2x старый <1>крепкий дом</1> (32.000 к.)",
+ "x1 Anti-Slaver Gate Guard {3}": "x1 Anti-Slaver Gate Guard {3}",
+ "x1 Generators {3}": "x1 Generators {3}",
+ "x1 Adventurer Gate Guard {2}": "x1 Adventurer Gate Guard {2}",
+ "x1 Super Adventure Shop {2}": "x1 Super Adventure Shop {2}",
+ "x1 Hydroponic {2}": "x1 Hydroponic {2}",
+ "x1 Adventurer Mechanical Shop {2}": "x1 Adventurer Mechanical Shop {2}",
+ "x1 Adventurer Bar {2}": "x1 Adventurer Bar {2}",
+ "x4 Anti-Slaver Recruit {1}": "x4 Anti-Slaver Recruit {1}"
+}

@@ -1,0 +1,7 @@
+{
+ "<1>Ancient Nutri-Rations</1> are a unique type of <2>Food</2> which exclusively spawns in <3>Old Empire Supply Outposts</3>, “controlled” by the <4>Second Empire</4>": "<1>Древний пищ-паёк</1> — уникальная <2>еда</2>, которая появляется только в местах <3>Форпост снабжения старой империи</3>, «принадлежащих» <4>Второй империи</4>",
+ "Despite being <1>Skeleton</1>-dominated, the Second Empire was still capable of producing some of the most nutritious food still available for humans and their subspecies.": "Хотя во Второй империи всем заправляли <1>скелеты</1>, она всё же умела делать одну из самых питательных пищ для людей и их разновидностей, какие ещё остались.",
+ "A more common equivalent to this item is the <1>Ration Pack</1>": "Более распространённый аналог этого предмета — <1>сухой паёк</1>",
+ "Ancient Nutri-Rations are not included in the, “_all food” VENDOR_LIST, therefor they have no mark up applied to them.": "Древний пищ-паёк не входит в список торговцев (VENDOR_LIST) «_all food», поэтому наценки на него нет.",
+ "This means that the value/nut will never change.": "Значит, цена за единицу сытости никогда не меняется."
+}

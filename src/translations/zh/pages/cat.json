@@ -1,0 +1,7 @@
+{
+ "Backstory": "背景故事",
+ "Oh, hey a new guy! ...Wanna chat? I get so excited when I get visitors to talk to. Not much to do in here see. Sometimes I like to count flies. I call this one Chubbs, because she’s a bit overweight. She's the only friend I have in here.": "哦，嘿，新来的！……想聊聊吗？有客人来和我说话，我就特别兴奋。你看，这里没什么事可做。有时候我喜欢数苍蝇。这只我叫她胖胖，因为她有点超重。她是我在这里唯一的朋友。",
+ "<1>Cat</1> is a <2>Unique Recruit</2> who is a little unhinged. He’s a decent medic, but currently a prisoner of the <3>Dust King</3> in his <4>Tower</4>. He has a Dumb <5>Personality</5>": "<1>阿猫</1>是一位有点精神失常的<2>特殊可招募角色</2>。他是一名不错的医生，但目前是<3>砂之王</3>的囚犯，被关在其<4>塔</4>中。他的<5>性格</5>为“愚笨”",
+ "A <1>United Cities</1> citizen, Cat was dressed very nicely on his way to a date when he was mistaken for a rich person because of his nice clothes. He got caught by the <2>Dust Bandits</2>. They wanted a ransom for him because they thought he was someone important, but no one showed up, so he was left in prison in the <3>Dust King Tower</3>. The <4>UC</4> nobles don’t even know him.": "阿猫是<1>联合城</1>的市民，他穿着考究去赴约时，因为漂亮的衣服而被误认为是有钱人。他被<2>砂之土匪帮</2>抓住了。他们以为他是什么重要人物，想用他换赎金，但没有人出现，于是他就被留在了<3>砂之王之塔</3>的牢里。<4>联合城</4>的贵族甚至不认识他。",
+ "A bug existed in some <1>game versions</1> prior to the 1.0 release that prevented unique prisoners like <2>Agnu</2> and Cat to spawn if the game was imported in the past. Importing again without “Dead NPCs” fixed the problem.": "在1.0版发布之前的一些<1>游戏版本</1>中存在一个漏洞，如果曾经导入过游戏，<2>阿格努</2>和阿猫等独特囚犯就无法刷新。再次导入且不勾选“死亡 NPC”可以解决该问题。"
+}

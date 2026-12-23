@@ -1,0 +1,20 @@
+{
+ "Holy Nation robot": "圣国机器人",
+ "I have to go... before the paladins come for me...": "我得走了……趁圣骑士还没来抓我……",
+ "<1>Holy Nation Robots</1> are randomly named possible recruits found patrolling <2>Northern Coast</2>, <3>Okran’s Valley</3>, and <4>Wend</4> in squads of 1-4. They are members of the <5>Skeletons</5> faction": "<1>圣国机器人</1>是名字随机的可能新成员，以1-4人的小队在<2>北部海岸</2>、<3>奥克兰之谷</3>和<4>温德河</4>巡逻。他们是<5>骨人</5>派系的成员",
+ "They have a 20% chance of having a bounty of c.2,000. They wear [Shoddy] armour (5% chance of [Standard]) and have weapons manufactured by <1>Skeleton Smiths</1>. They have a unique recruitment dialogue that may become available when they see a player character and the following conditions are met:": "他们有20%的几率带有2,000开币的悬赏。他们穿戴[赝品]铠甲（5%的几率为[标准]），武器由<1>骨人铁匠</1>制造。他们有一段独特的招募对话，当他们看到玩家角色并满足以下条件时可能会出现：",
+ "They are in a squad consisting only of themselves (meaning, they spawned alone and without followers).": "他们所在的小队只有自己一人（也就是说，他们单独刷新，没有随从）。",
+ "They have never seen the player before.": "他们以前从未见过玩家。",
+ "They are not imprisoned.": "他们没有被囚禁。",
+ "The player is not imprisoned.": "玩家没有被囚禁。",
+ "The player is within talking range.": "玩家在交谈范围内。",
+ "The player is not inside a non-player town.": "玩家不在非玩家城镇内。",
+ "The player is not the same race as them (meaning, not a Skeleton).": "玩家与他们不是同一种族（也就是说，不是骨人）。",
+ "The player is not in combat and": "玩家不在战斗中，并且",
+ "Their Strength, Dexterity, Melee Attack, Melee Defence, Martial Arts, and Dodge are all less than 25 or the cumulative total of these statistics is less than 75. (In FCS this condition is named DC_IS_RECRUITABLE).": "他们的力量、灵巧性、近战攻击、近战防御、武术和躲闪都低于25，或者这些属性的总和低于75。（在 FCS 中，这个条件名为 DC_IS_RECRUITABLE）。",
+ "This is a rare occurrence given their base statistics, which often causes them to exceed the recruitable threshold. If all the triggering conditions are met however and they see the player, they will say aloud “He/She saw me …” followed by “… Do what you will, human …” At that point, they can be clicked on to initiate further dialogue, just like when other NPCs make announcements. Offering to help them repair their damage in this dialogue (regardless of whether they actually have any injuries) and proclaiming defiance of the Holy Nation will result in recruitment. Stating that you just like helping people and have no hidden agenda though will result in the dialogue ending without recruitment.": "鉴于他们的基础属性常常使其超过可招募的门槛，这种情况很少见。不过，如果满足所有触发条件并且他们看到了玩家，他们会大声说“他/她看到我了……”，接着说“……想做什么就做吧，人类……”这时可以点击他们展开进一步对话，就像其他 NPC 发表宣言时一样。在这段对话中提出帮他们修复损伤（无论他们是否真的受伤）并宣称反抗圣国，就会成功招募。而如果说自己只是喜欢助人、没有别的目的，对话则会结束，无法招募。",
+ "There is a 48 internal hour cooldown after the Holy nation robot dialogue is triggered. If the dialogue “He/they saw me …” was played and criteria was not met, the interaction path to recruitment cannot occur and the player needs to wait the timer before trying to interact with another potential holy nation robot recruit.": "圣国机器人对话触发后，有48个游戏内小时的冷却时间。如果播放了对话“他/他们看到我了……”而条件没有满足，招募的互动路径就无法发生，玩家需要等计时结束，才能尝试与另一个可能的圣国机器人新成员互动。",
+ "The dialogue to recruit these skeletons can only occur once per game/import, even if the skeleton in question meets all the recruitment criteria.": "招募这些骨人的对话每次游戏/导入只能发生一次，即使该骨人满足所有招募条件。",
+ "They are found roaming through <1>Wend</1>": "可以发现他们在<1>温德河</1>游荡",
+ "You can try to recruit these (and many other) characters through a <1>Slave Recruit</1> exploit. If successful, the price to free a Holy Nation Robot from Slavers is c.20,000.": "你可以尝试通过<1>奴隶新成员</1>漏洞招募他们（以及许多其他角色）。如果成功，从奴隶主手中赎出一个圣国机器人的价格为20,000开币。"
+}

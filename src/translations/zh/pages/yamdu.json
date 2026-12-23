@@ -1,0 +1,10 @@
+{
+ "Can I help you, sir?": "有什么能为您效劳的吗，先生？",
+ "At your service for all membership enquiries!": "随时为您解答一切入会咨询！",
+ "<1>Yamdu</1> is Noble Squire Supreme under his master <2>Longen</2>. He has a Fearful <3>Personality</3>": "<1>亚穆杜</1>是其主人<2>龙恩</2>手下的至尊贵族侍从。他的<3>性格</3>为“胆小”",
+ "If you talk to him he will give an offer to make an alliance with the <1>Traders Guild</1> for c.100,000. If you have an outpost the price will be at a discount for c. 75,000. Players can also talk to Yamdu about which war will best profit the Traders Guild.": "与他交谈时，他会提出以100,000开币与<1>商人行会</1>结盟。如果你拥有前哨站，价格会优惠至75,000开币。玩家还可以与亚穆杜讨论哪场战争最能让商人行会获利。",
+ "If the player is enemies with <1>Slave Traders</1>, or allies with <2>Anti-Slavers</2>, or killed either <3>Tengu</3> or <4>Longen</4>, the dialogue with <5>Yamdu</5> will be locked.": "如果玩家与<1>奴隶商人</1>为敌、与<2>反奴隶主联盟</2>结盟，或杀死了<3>天狗</3>或<4>龙恩</4>，与<5>亚穆杜</5>的对话就会被锁定。",
+ "After defeating <1>Tinfist</1>, players can talk to Longen. Longen will then tell Yamdu to “take good care” of the player character, after which Yamdu will join the player faction.": "击败<1>锡拳</1>后，玩家可以与龙恩交谈。龙恩随后会吩咐亚穆杜“好好照顾”玩家角色，之后亚穆杜就会加入玩家派系。",
+ "Because Yamdu is not marked as a Unique character, Yamdu will respawn if the player leaves <1>Trader’s Edge</1> and returns. This results in the possibility of controlling an army of Yamdus.": "由于亚穆杜没有被标记为特殊角色，玩家离开<1>商人边境</1>再返回时，他会重新刷新。因此有可能控制一支由亚穆杜组成的大军。",
+ "Yamdu does not have any special dialogue as a player character. They wear [Shoddy] armour (5% chance of [Standard]).": "亚穆杜成为玩家角色后没有任何特殊对话。他穿戴[赝品]铠甲（5%的几率为[标准]）。"
+}

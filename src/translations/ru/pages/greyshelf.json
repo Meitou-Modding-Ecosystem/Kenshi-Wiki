@@ -1,0 +1,11 @@
+{
+ "Stand guard for grievewraiths. They surely exist in the Forbidden Zone...": "Берегитесь мрачнодухов. В Запретной зоне они наверняка есть...",
+ "<1>Shek</1> Player Characters": "Персонажи игрока: <1>шеки</1>",
+ "<1>Greyshelf</1> is a zone in the southeast. It comprises the entirety of the highlands above <2>Stobe’s Gamble</2> and is separated from <3>Royal Valley</3> by a mountain range. It is primarily inhabited by the <4>Southern Hive</4>, with their heartlands to the south of this area.": "<1>Серый шельф</1> — зона на юго-востоке. Она занимает всё нагорье над зоной <2>Авантюра Стоба</2>, а от зоны <3>Царская долина</3> её отделяет горный хребет. Живёт здесь в основном <4>Южный улей</4>, коренные земли которого лежат южнее.",
+ "It is notable for its abundance of <1>Gorillos</1> and <2>Black Gorillos</2>. Most locations that can be found here are <3>Armouries</3>, some of which have been <4>claimed</4> by the Southern Hive.": "Зона известна тем, что здесь в изобилии водятся <1>горилло</1> и <2>чёрные горилло</2>. Большинство здешних мест — <3>арсеналы</3>, и некоторые из них <4>занял</4> Южный улей.",
+ "Care should be taken as Acid Rain weather effect can happen in this area.": "Будьте осторожны: здесь бывает кислотный дождь.",
+ "There are no <1>Major Towns</1> in Greyshelf. This zone does not spawn <2>Nests</2> or Camps.": "В зоне Серый шельф нет <1>крупных городов</1>. Ни <2>гнёзда</2>, ни лагеря в этой зоне не появляются.",
+ "South Hive Patrol (1 <1>Prince</1>, 8 <2>Droneguards</2>) {2} (<3>South Queen</3> alive)": "South Hive Patrol (1 <1>принц</1>, 8 <2>трутнестражей</2>) {2} (<3>Королева Юга</3> жива)",
+ "South Hive Scouts (4 <1>Droneguards</1>) {2} (<2>South Queen</2> alive)": "South Hive Scouts (4 <1>трутнестража</1>) {2} (<2>Королева Юга</2> жива)",
+ "Gorillos (1 <1>Gorillo</1> aged 80) {1}": "Gorillos (1 <1>горилло</1> возраста 80) {1}"
+}

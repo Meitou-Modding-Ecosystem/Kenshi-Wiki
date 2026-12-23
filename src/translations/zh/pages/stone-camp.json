@@ -1,0 +1,12 @@
+{
+ "<1>Stone Camp</1> is a town in <2>The Great Desert</2> which is controlled by the <3>Slave Traders</3>. It lies directly on the path and nearly half-way between <4>Stoat</4> and <5>Sho-Battai</5>. Stone Camp is essentially a slave worker camp where slaves toil in many <6>Stone Mines</6>. This location is home to <7>Slave Master Haga</7>. It can be discovered by reading the <8>Map of the United Cities (Central Territories)</8>": "<1>石头营地</1>是<2>大沙漠</2>的一座城镇，由<3>奴隶商人</3>控制。它正好位于<4>白鼬镇</4>与<5>肖巴泰</5>之间的路上，几乎在正中间。石头营地本质上是一座奴隶劳工营，奴隶在众多<6>石矿</6>中辛勤劳作。该地点是<7>奴隶主哈加</7>的家。阅读<8>联合城市地图（中心领域）</8>可以发现它",
+ "This Slave Camp provides supply lines to <1>Stoat</1>, <2>Heng</2>, <3>Trader’s Edge</3>, and ostensibly some of the <4>northern Samurai Army</4>": "这座奴隶营地为<1>白鼬镇</1>、<2>恒城</2>和<3>商人边境</3>提供补给线，表面上还包括部分<4>北部武士军队</4>",
+ "Despite featuring buildings labeled “<1>Slaver Bar</1>”, there is no vendor in these ‘bars’ and therefore <2>slave recruits</2> do not spawn.": "尽管有标为“<1>奴隶主酒吧</1>”的建筑，但这些“酒吧”里没有商贩，因此<2>奴隶可招募者</2>不会刷新。",
+ "<1>Small Shack</1> x4 (Cages x3 and Power Station Small)": "<1>小棚屋</1> x4（笼子 x3 和小型发电站）",
+ "<1>Stone Processor</1> III x2": "3级<1>石材加工器</1> x2",
+ "Wind Turbine": "风力涡轮机",
+ "<1>Stone Mines</1> x10 (type I and IV)": "<1>石矿</1> x10（1级和4级）",
+ "2 Iron Nodes outside the walls": "城墙外有2处铁矿点",
+ "If <1>Slave Master Haga</1> is <2>killed or imprisoned</2>, the <3>Stone Camp</3> falls to ruins. All inhabitants are dead or missing in this override.": "如果<1>奴隶主哈加</1><2>被杀或被囚禁</2>，<3>石头营地</3>会沦为废墟。在这一变化中，所有居民都已死亡或失踪。",
+ "<1>Bast (Zone)</1> and <2>The Great Desert</2> malnourished <3>Samurai Rogue</3> spawns are directly tied with <4>Slave Master Haga</4> and the Stone Camp he resides in.": "<1>巴斯特城（区域）</1>和<2>大沙漠</2>的饥饿<3>强盗武士</3>刷新与<4>奴隶主哈加</4>及其所在的石头营地直接相关。"
+}

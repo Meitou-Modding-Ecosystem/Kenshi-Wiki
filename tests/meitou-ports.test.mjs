@@ -25,9 +25,16 @@ test('sheet text cannot add markup to the page',()=>{
  const $=load(portsHtml({updated:'2026-12-21',mods:[{name:'<img src=x onerror=alert(1)>',status:'Ported',original:[],port:[steam(1)],by:'<b>x</b>',note:false}]}));
  assert.equal($('img,b').length,0);assert.equal($('tbody th').text(),'<img src=x onerror=alert(1)>');
 });
-test('the saved list is valid and the daily job updates both branches then publishes them',()=>{
+test('the saved list is valid and the daily job proposes it to beta, never pushing to a protected branch',()=>{
  const saved=JSON.parse(fs.readFileSync('src/data/meitou-ports.json','utf8'));assert.ok(saved.mods.length);
  for(const mod of saved.mods){assert.ok(['Ported','Built in'].includes(mod.status));for(const url of [...mod.original,...mod.port])assert.deepEqual(links(url),[url]);}
  const flow=parse(fs.readFileSync('.github/workflows/meitou-ports.yml','utf8'));assert.equal(flow.on.schedule.length,1);assert.equal(flow.on.pull_request,undefined);
- assert.match(flow.jobs.update.strategy.matrix.branch,/\["main","beta"\]/);assert.match(flow.jobs.update.steps.at(-1).run,/gh workflow run release\.yml --ref "\$BRANCH"/);
+ assert.deepEqual(flow.permissions,{contents:'read'});
+ const {env,steps}=flow.jobs.update,commands=steps.map(s=>s.run??'').join('\n');
+ assert.equal(steps[0].with.ref,'beta');assert.equal(steps[0].with['persist-credentials'],false);assert.ok(!['main','beta'].includes(env.BRANCH));
+ assert.deepEqual(commands.match(/git push .*/g),['git push --force origin "HEAD:refs/heads/$BRANCH"']);
+ assert.match(commands,/gh pr create --head "\$BRANCH" --base beta /);assert.match(commands,/gh pr merge "\$BRANCH" --auto --merge /);
+ // The sheet is read before the bot's key is used, and only the last step gets its token.
+ const read=steps.findIndex(s=>s.id==='sheet'),bot=steps.findIndex(s=>s.id==='bot');assert.ok(read>0&&read<bot);
+ assert.deepEqual(steps.filter(s=>JSON.stringify(s).includes('steps.bot.outputs.token')),[steps.at(-1)]);
 });

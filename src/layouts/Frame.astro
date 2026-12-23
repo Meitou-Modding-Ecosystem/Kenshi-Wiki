@@ -1,4 +1,5 @@
 ---
+import {languageLinks} from '../lib/languages.mjs';
 import {utilityStage} from '../lib/utility-routes.mjs';
 import '../styles/search.css';
 import Header from '../components/Header.astro';
@@ -14,6 +15,8 @@ const branch = import.meta.env.WIKI_EDIT_BRANCH?.trim();
 const edit = editableSource(editableFile, branch);
 const recent = repo + '/commits/' + (branch || 'main') + '/';
 const path=Astro.props.publicPath ?? '/';
+const translations=languageLinks(path);
+const alternates=translations.filter(l=>l.translated);
 const siteData={'@context':'https://schema.org','@type':'WebSite',name:'Kenshi Wiki',alternateName:'kenshiwiki.com',url:origin+'/'};
 ---
 <!doctype html><html lang="en"><head>
@@ -21,7 +24,7 @@ const siteData={'@context':'https://schema.org','@type':'WebSite',name:'Kenshi W
   <link rel="icon" href="/favicon.ico" type="image/x-icon"/>
   <title>{kind==='home'?title:title+' · Kenshi Wiki'}</title><meta name="description" content={description}/>
   {Astro.props.noindex && <meta name="robots" content="noindex,follow"/>}
-  {Astro.props.canonical!==false && <link rel="canonical" href={origin+path}/>}{kind==='home' && <script type="application/ld+json" set:html={JSON.stringify(siteData)}/>}
+  {Astro.props.canonical!==false && <link rel="canonical" href={origin+path}/>}{Astro.props.canonical!==false && alternates.length>0 && [{tag:'en',href:path},...alternates,{tag:'x-default',href:path}].map(l=><link rel="alternate" hreflang={l.tag} href={origin+l.href}/>)}{kind==='home' && <script type="application/ld+json" set:html={JSON.stringify(siteData)}/>}
   <script is:inline>
     let palette=new URLSearchParams(location.search).get('theme');
     try {palette ||= localStorage.getItem('wiki-theme')} catch {}
@@ -30,7 +33,7 @@ const siteData={'@context':'https://schema.org','@type':'WebSite',name:'Kenshi W
 </head><body>
 <a class="skip-to" href="#reading">Skip to wiki content</a>
 <div class="frame" id="frame">
-  <Header {kind} {title} {categories} {href} {edit} {history} {recent}/>
+  <Header {kind} {title} {categories} {href} {edit} {history} {recent} {translations} {path}/>
   <Sidebar {kind} {outline} {href}/>
   <button type="button" class="scrim" id="scrim" tabindex="-1" aria-label="Dismiss navigation" hidden></button>
   <main id="reading" class:list={['reading',kind+'-reading']} tabindex="-1" aria-label="Wiki content"><slot/></main>

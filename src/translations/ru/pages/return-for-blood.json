@@ -1,0 +1,12 @@
+{
+ "I'm back for battle! So let's see if you've got the skills to match your bark, mutt!": "Я вернулся за битвой! Поглядим, хватит ли тебе умения на твой лай, шавка!",
+ "<1>Return for Blood</1> is an event that can trigger if you refuse to pay tribute during the <2>Tribute Round</2> or <3>Return for Tribute</3> events.": "<1>«Жажда крови»</1> — событие, которое может произойти, если вы отказались давать дань в событиях <2>«Сбор подношений»</2> или <3>«Возврат за подношениями»</3>.",
+ "<1>Shek Challengers</1> 120-180 hours, 100% chance": "<1>«Претенденты-шеки»</1> через 120–180 часов, шанс 100%",
+ "It also requires that <1>Esata</1>, <2>Bugmaster</2>, <3>Phoenix</3>, <4>Seto</4>, <5>Bayan</5> to all not be killed or captured, and that the player is <6>not</6> allied to the <7>Shek Kingdom</7>": "Кроме того, никто из этих персонажей не должен быть убит или схвачен: <1>Эсата</1>, <2>Хозяин жуков</2>, <3>Феникс</3>, <4>Сэто</4>, <5>Баян</5>, а игрок <6>не</6> должен состоять в союзе с фракцией <7>Королевство шеков</7>",
+ "If all the conditions are met, the <1>Shek Kingdom</1> will trigger an assault on the player’s base.": "Когда все условия выполнены, <1>Королевство шеков</1> нападает на базу игрока.",
+ "This assault will consist of 1 ~ 2 squads, each made up of (set to 8 individuals):": "Приходят 1–2 отряда (задано 8 человек), в каждом:",
+ "<1>Shek Scouts</1> and 6 ~ 9 <2>Shek Warriors</2>": "<1>разведчики-шеки</1> и <2>воины-шеки</2> (6–9)",
+ "Once the assault arrives the leader will taunt the player in a short speech, then attack the player’s base and characters.": "Прибыв, командир дразнит игрока в короткой речи, а затем шеки атакуют базу и персонажей.",
+ "If the assault is victorious, they’ll leave the player’s base shortly after, and <1>Return for Tribute</1> will trigger in 72 ~ 150 hours (~4.6 days).": "Победив, они вскоре уходят с базы, а через 72–150 часов (~4,6 дня) начинается событие <1>«Возврат за подношениями»</1>.",
+ "If the assault is defeated, <1>Shek Challengers</1> will trigger in 120 ~ 180 hours (~6.25 days)": "Если они побеждены, через 120–180 часов (~6,25 дня) начинается событие <1>«Претенденты-шеки»</1>"
+}

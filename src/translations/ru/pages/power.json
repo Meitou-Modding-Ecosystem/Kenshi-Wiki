@@ -1,0 +1,4 @@
+{
+ "<1>Power</1> is the amount of electricity required to run and operate many buildings. It is necessary for most if not all automated production buildings as well as most research benches. Various <2>Technologies</2> can be researched to improve the production and <3>Storage</3> capacity of this resource.": "<1>Энергия</1> — электричество, на котором работают многие здания: почти все автоматические производства и большинство исследовательских столов. Производство и <3>запас</3> энергии можно увеличить, изучая <2>технологии</2>.",
+ "<1>Power:</1> generating / required. <2>Battery charge:</2> current charge / maximum charge.": "<1>Энергия:</1> производится / требуется. <2>Заряд батарей:</2> текущий / наибольший."
+}

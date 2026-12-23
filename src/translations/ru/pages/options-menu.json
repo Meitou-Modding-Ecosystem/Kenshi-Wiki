@@ -1,0 +1,4 @@
+{
+ "The <1>Options Menu</1> is a <2>User Interface</2> which can be used to change settings for the game.": "<1>Меню настроек</1> — это часть <2>пользовательского интерфейса</2>, где можно менять настройки игры.",
+ "Allows you to change a variety of things including Font Size, and modify settings that have to do with the game graphically and audibly. Also includes a subsection that allows you see what mods you currently have enabled, which can be useful to avoid save-file corruption or overlaps.": "Там можно изменить самые разные вещи, в том числе размер шрифта, а также настройки графики и звука. Есть и раздел, где видно, какие моды сейчас включены: это помогает избежать повреждения сохранений и конфликтов."
+}

@@ -1,0 +1,22 @@
+{
+ "Base Events": "基地事件",
+ "It will also allow <1>Stone Golem’s Revenge</1> to be launched provided that the player isn’t allied to <2>Shek Kingdom</2>": "如果玩家没有与<2>沙克王国</2>结盟，它还会使<1>石魔的复仇</1>得以发动",
+ "I am Seto, heir to Kral's Kingdom. I will be the devil you fear.": "我是濑户，克拉尔王国的继承人。我将成为你所畏惧的恶魔。",
+ "<1>Seto</1> is a <2>Unique Recruit</2> and the daughter of the <3>Shek Kingdom’s</3> ruler, Queen <4>Esata the Stone Golem</4>": "<1>濑户</1>是一位<2>特殊可招募角色</2>，也是<3>沙克王国</3>的统治者——女王<4>艾萨塔，石魔</4>的女儿",
+ "She can be given to the player provided the player has over 35 relations <1>and</1> imprisoned/killed either the <2>Bugmaster</2> or <3>Holy Lord Phoenix</3>, or alternatively if the player has 80 relations. They can then speak to Esata, which will boost the relations by a further +60 (if the condition achieved was the former), and then:": "如果玩家的关系超过35<1>并且</1>囚禁/杀死了<2>虫师</2>或<3>圣主菲尼克斯</3>，或者玩家的关系达到80，就可以得到她。之后可以与艾萨塔交谈，这会使关系再提升60（如果满足的是前一个条件），然后：",
+ "Summons squad for cheering and gives +10 relation": "召集小队欢呼，关系+10",
+ "Adds a further +20 relations, at a cost of -15 relations with <1>The Holy Nation</1>": "关系再+20，代价是与<1>圣国</1>的关系-15",
+ "Once the cheering and war cries are done, Esata will grant Seto to your squad.": "欢呼和战吼结束后，艾萨塔会把濑户交给你的小队。",
+ "<1>Seto</1> has a c.20,000 <2>Bounty</2> from <3>The Holy Nation</3>": "<1>濑户</1>被<3>圣国</3><2>悬赏</2>20,000开币",
+ "If the player is allied to <1>the Holy Nation</1>, <2>Slave Traders</2>, <3>Traders Guild</3>, or <4>United Cities</4>, Esata’s dialog for awarding her to the player will be locked off, making her impossible to recruit. This doesn’t apply when she is already recruited, however.": "如果玩家与<1>圣国</1>、<2>奴隶商人</2>、<3>商人行会</3>或<4>联合城</4>结盟，艾萨塔将她赏赐给玩家的对话会被锁定，从而无法招募她。不过，如果已经招募了她，则不受影响。",
+ "She has an Honorable <1>Personality</1>": "她的<1>性格</1>为“高尚”",
+ "When Seto is turned into The Holy Nation it will grant the following effects:": "把濑户交给圣国会产生以下效果：",
+ "(Not allied to <1>Shek Kingdom</1>": "（未与<1>沙克王国</1>结盟",
+ "If Seto is killed/imprisoned there are several World States that would trigger:": "如果濑户被杀/被囚禁，会触发若干世界状态：",
+ "<1>Admag</1> would have a <2>Town Override</2> under Shek Kingdom rule with a notable lack of military population.": "<1>阿德马克</1>会在沙克王国统治下发生<2>城镇变化</2>，军事人口明显不足。",
+ "<1>Hundred Guardian</1> and <2>Shek Warrior</2> patrols will start invading <3>Okran’s Gulf</3> and <4>Okran’s Pride</4> regions if <5>Esata</5> is alive and free.": "如果<5>艾萨塔</5>活着且自由，<1>百团守卫</1>和<2>沙克族战士</2>的巡逻队会开始入侵<3>奥克兰之湾</3>和<4>奥克兰之傲</4>地区。",
+ "If <1>Holy Lord Phoenix</1> is alive and free, <2>The Holy Nation</2> will start spawning counter-attack patrols at the <3>Stenn Desert</3> and <4>Border Zone</4> regions.": "如果<1>圣主菲尼克斯</1>活着且自由，<2>圣国</2>会开始在<3>斯坦沙漠</3>和<4>边境之地</4>地区刷新反击巡逻队。",
+ "<1>Seto’s</1> death/imprisonment prevents <2>Tribute Round</2>, <3>Return For Blood</3>, <4>Return for Tribute</4>, <5>Shek Challengers</5> from being launched.": "<1>濑户</1>的死亡/被囚禁会使<2>祭品回合</2>、<3>血之回归</3>、<4>祭品之回归</4>、<5>沙克族挑战者</5>无法发动。",
+ "Seto’s state governing Shek Kingdom assaults into The Holy Nation persist even as part of your squad, and is completely irrelevant to who caused her death/imprisonment.": "即使濑户已是你小队的一员，决定沙克王国是否进攻圣国的濑户状态依然存在，而且与谁造成了她的死亡/被囚禁完全无关。",
+ "This means that <1>Esata</1> will launch assaults into The Holy Nation once Seto is killed/imprisoned <2>even</2> if her demise has nothing to do with the latter (this is unlike <3>Stone Golem’s Revenge</3> assaults against the player which checks conditions and only launches if the player is not allied).": "这意味着一旦濑户被杀/被囚禁，<2>即使</2>她的死与圣国毫无关系，<1>艾萨塔</1>也会对圣国发动进攻（这与针对玩家的<3>石魔的复仇</3>进攻不同，后者会检查条件，只有在玩家没有结盟时才会发动）。"
+}

@@ -1,0 +1,5 @@
+{
+ "Stores": "Хранит",
+ "The <1>Animal Feeder</1> can store <2>food</2> items so if <3>animal</3> player characters are nearby they can get their <4>food</4> automatically. Non-animal player characters will also eat from the Animal Feeder if it is nearby. This building has an <5>18x18</5> size inventory.": "В <1>кормушку для животных</1> кладут <2>еду</2>, чтобы <3>животные</3> игрока поблизости сами утоляли <4>голод</4>. Остальные персонажи игрока тоже едят из неё, если она рядом. Размер инвентаря — <5>18x18</5>.",
+ "This building also has the same function as a <1>Food Store</1>. It will be used to store food if it is closer than a proper Food Store. This building is, however, less efficient as a <2>storage</2> building than the proper Food Store because it does not stack identical food items.": "Работает она и как <1>хранение еды</1>: если она ближе настоящего хранилища, еду понесут сюда. Но как <2>хранилище</2> она хуже, потому что одинаковая еда здесь не складывается в стопки."
+}

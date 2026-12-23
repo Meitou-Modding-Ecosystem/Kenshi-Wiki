@@ -1,0 +1,8 @@
+{
+ "Greyshelf (Northern Armoury Ruin)": "灰色陆架（北部军械库废墟）",
+ "Greyshelf (Eastern Armoury Ruin)": "灰色陆架（东部军械库废墟）",
+ "<1>Armoury Ruins</1> are <2>Lost Armouries</2> which have been damaged and are no longer securely locked. They may still have some of the loot which Lost Armouries contain. They are not guarded by <3>Security Spiders</3> in the way which Lost Armouries are.": "<1>军械库废墟</1>是已经损坏、不再牢固上锁的<2>失落的军械库</2>。里面可能仍有失落的军械库中的部分战利品。它们不像失落的军械库那样由<3>安全蜘蛛</3>守卫。",
+ "<1>Greyshelf</1> (Northern Armoury Ruin)": "<1>灰色陆架</1>（北部军械库废墟）",
+ "<1>Greyshelf</1> (Eastern Armoury Ruin)": "<1>灰色陆架</1>（东部军械库废墟）",
+ "Sometimes the items may not load in correctly which may lead to double the spawns (Double the items listed here) or nothing at all.": "有时物品可能无法正确加载，导致刷新数量翻倍（为此处所列物品的两倍）或什么都没有。"
+}

@@ -1,0 +1,11 @@
+{
+ "Rebel Farmers Patrol": "Rebel Farmers Patrol",
+ "<1>Raider Camps</1> are randomly spawning camps. They can spawn in <2>The Great Desert</2> and <3>Heng</3>": "<1>Лагеря налётчиков</1> — это случайно возникающие лагеря. Они могут появляться в зонах <2>Великая пустыня</2> и <3>Хэн</3>",
+ "This location spawns <1>Camp Beds</1> which the player can use for free, however since <2>Rebel Farmers</2> tend to be aggressive without allying with them it is not advised to use the beds before taking care of the threat.": "Здесь есть <1>спальники</1>, которыми можно пользоваться бесплатно. Но <2>Мятежные фермеры</2> обычно враждебны ко всем, кто с ними не в союзе, так что сначала лучше разобраться с угрозой.",
+ "However, due to their relatively high population, they can be an easy way to quickly level up <1>Stealth</1> if you are not allied to them.": "Зато народу в них довольно много, и если вы не в союзе с хозяевами, здесь можно легко и быстро развить навык <1>Скрытность</1>.",
+ "As a result of the <1>Rebel Farmers</1>’ hostility towards neutral factions and their poor combat abilities, their camps are often wiped out by roaming <2>Garru</2> herds.": "<1>Мятежные фермеры</1> враждебны к нейтральным фракциям и плохо дерутся, поэтому их лагеря часто уничтожают бродячие стада животных <2>Гарру</2>.",
+ "x2": "x2",
+ "These items will spawn randomly with a min of 0 and a max of 10 total in each Raider camp, with the following relative chance. Data is from FCS.": "Эти предметы появляются случайно, всего от 0 до 10 в каждом лагере налётчиков, с такими относительными шансами. Данные из FCS.",
+ "It can also spawn up to 1 <1>Trade Good</1>": "Ещё здесь может появиться до 1 предмета из группы <1>торговые товары</1>",
+ "If <1>Emperor Tengu</1> is killed/imprisoned, <2>Raider Camps</2> will become under the control of <3>Rebel Swordsmen</3> instead of <4>Rebel Farmers</4>": "Если <1>Император Тэньгу</1> убит или в тюрьме, <2>лагерями налётчиков</2> будут владеть <3>Мятежные мечники</3>, а не <4>Мятежные фермеры</4>"
+}

@@ -1,0 +1,8 @@
+{
+ "<1>Copper</1> is a material found across the land used to make anything electrical and much more. Presently it can only be mined from copper outcrops by using the <2>Labouring</2> skill. Large deposits are also found <3>underground</3>, but it is impossible to reach them.": "<1>铜</1>是遍布各地的一种材料，用于制造一切电器以及许多其他东西。目前只能用<2>劳动</2>技能从露头的铜矿开采。<3>地下</3>也有大型矿藏，但无法到达。",
+ "<1>Arrow Making Bench</1> - to make <2>Spring Steel</2> (by combining it with <3>Raw Iron</3>": "<1>箭矢制作工作台</1> - 制作<2>春之钢</2>（与<3>铁原料</3>合成",
+ "<1>Construction</1> - used to construct <2>Small Generator</2>, <3>Skeleton Repair Bed</3>, <4>Wind Generator</4>": "<1>建造</1> - 用于建造<2>小型发电机</2>、<3>骨人修理床</3>、<4>风力发电机</4>",
+ "<1>Copper Alloy Bench</1> - to make <2>Copper Alloy Plates</2> (by combining it with <3>Iron Plates</3>": "<1>铜合金工作台</1> - 制作<2>铜合金板</2>（与<3>铁板</3>合成",
+ "<1>Electrical Workbench</1> - to make <2>Electrical Components</2>": "<1>电子工作台</1> - 制作<2>电气元件</2>",
+ "This item was previously named “Raw Copper” in the same way as <1>Raw Iron</1> is.": "该物品以前名为“Raw Copper”（铜原料），与<1>铁原料</1>的命名方式相同。"
+}

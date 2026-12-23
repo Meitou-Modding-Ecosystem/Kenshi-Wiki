@@ -1,0 +1,6 @@
+{
+ "Compatible items": "Что можно хранить",
+ "<1>Storage: Robotics</1> is a <2>Storage</2> container mainly for storing <3>Robotics</3> and <4>Technology</4> items. Players can construct this building after researching <5>Robotics (Tech)</5>": "<1>Хранение: роботехника</1> — <2>хранилище</2>. В основном здесь держат <3>Робототехника</3> и <4>Технологии</4>. Его можно построить после исследования <5>«Робототехника»</5>",
+ "This chest has a storage space of <1>12x12</1> squares and a stacking multiplier of 5, which is the same as <2>General Storage Chest</2>. As such, the main use case for this storage box is for robotics crafting jobs.": "Внутри у него <1>12x12</1> клеток, а множитель стопки — 5, как у <2>складского сундука</2>. Поэтому нужнее всего оно для производства робототехники.",
+ "Notably, robotic trade junk like <1>CPU Units</1> or <2>Power Cores</2> are not compatible.": "А вот механический хлам на продажу, например <1>ЦПУ</1> или <2>энергоядра</2>, сюда не положить."
+}

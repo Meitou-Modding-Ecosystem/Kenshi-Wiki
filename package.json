@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "node scripts/check-articles.mjs && astro build && node scripts/search.mjs && node scripts/package.mjs && node scripts/report.mjs",
+    "build": "node scripts/check-articles.mjs && astro build && node scripts/translations/build.mjs && node scripts/search.mjs && node scripts/package.mjs && node scripts/report.mjs",
     "preview": "node scripts/preview.mjs",
     "test": "playwright test",
     "test:catalog": "node scripts/ci/catalog.mjs",

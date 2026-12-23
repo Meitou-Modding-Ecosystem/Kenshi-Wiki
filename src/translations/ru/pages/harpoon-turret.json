@@ -1,0 +1,13 @@
+{
+ "Harpoon Turret MkII [light] Details": "О гарпун-турели MкII [свет]",
+ "-Rotation speed:": "-Скорость поворота:",
+ "The <1>Harpoon Turret</1> is a building under the Defence category. It requires the <2>Harpoon Turrets tech</2> line to build.": "<1>Гарпун-турель</1> — постройка из раздела «Оборона». Для неё нужны исследования линии <2>«Гарпун-турели»</2>.",
+ "Like the <1>Mounted Crossbow</1> it is primarily used to guard an outpost or a building. It can be attached on the edges of buildings and walls at certain nodes or placed freely.": "Как и <1>арбалет-турель</1>, она в основном охраняет форпост или здание. Её можно закрепить в определённых точках на краях зданий и стен или поставить отдельно.",
+ "They train a user’s <1>Perception</1> and <2>Turrets</2> skill when used. Reloading trains <3>Dexterity</3> and shooting an ally trains their <4>Precision Shooting</4>": "Она тренирует <1>восприятие</1> и навык <2>«Турели»</2>. Перезарядка тренирует <3>ловкость</3>, а попадание в своих — навык <4>«Точная стрельба»</4>",
+ "The range, accuracy, and speed of a turret is modified by the operator’s related skills. The previously mentioned attributes as well as damage is affected based off the height difference between the turret and its target. Turrets will be more effective if fired from above, and less effective when fired from below.": "Дальность, точность и скорость турели зависят от навыков стрелка. На них, как и на урон, влияет разница высот между турелью и целью. Сверху турель стреляет лучше, снизу — хуже.",
+ "Pierce: 75": "Пробитие: 75",
+ "Upgrades to Harpoon Turret MkII": "Улучшается до гарпун-турели MкII",
+ "The <1>Harpoon Turret MkII</1> is the upgrade to the Harpoon Turret. It is stronger and can be outfitted with a spotlight for night-time raids. The stats for an unlighted Harpoon Turret are the same as a lighted one, disregarding the negative effects of working in darkness.": "<1>Гарпун-турель MкII</1> — улучшение гарпун-турели. Она мощнее, и на неё можно поставить фару для ночных налётов. Показатели с фарой и без неё одинаковы, если не считать штрафов за темноту.",
+ "Upgrades to Harpoon Turret MkII [light]": "Улучшается до гарпун-турели MкII [свет]",
+ "Estimated Build Time: 16 hours": "Примерное время постройки: 16 часов"
+}

@@ -11,5 +11,5 @@ export function utilitySource(definition, editableFile, branch='main') {
   return definition.provenance==='original' ? recordedSource(editableFile,branch) : recordedSource(definition.sourceFile,snapshot.revision);
 }
 export const historicalSourceRedirects=[{from:'/sources/outland.css.txt',to:'https://github.com/Meitou-Modding-Ecosystem/Kenshi-Wiki/blob/'+snapshot.revision+'/src/styles/global.css',status:301},{from:'/sources/wiki-header.css.txt',to:'https://github.com/Meitou-Modding-Ecosystem/Kenshi-Wiki/blob/'+snapshot.revision+'/src/styles/wiki-header.css',status:301}];
-export function isIndexablePath(path){return !['/search','/random','/404','/404.html'].includes(path)&&!path.startsWith('/pages-needing-work/');}
-export function isGeneratedUtilityPath(path){return path.startsWith('/api/')||path==='/404'||path==='/404.html'||path==='/pagefind'||path.startsWith('/pagefind/');}
+export function isIndexablePath(path){path=path.replace(/^\/(?:ru|zh|ja)(?=\/)/,'');return !['/search','/random','/404','/404.html'].includes(path)&&!path.startsWith('/pages-needing-work/');}
+export function isGeneratedUtilityPath(path){return /^\/(?:ru|zh|ja)(?:\/|$)/.test(path)||path.startsWith('/api/')||path==='/404'||path==='/404.html'||path==='/pagefind'||path.startsWith('/pagefind/');}

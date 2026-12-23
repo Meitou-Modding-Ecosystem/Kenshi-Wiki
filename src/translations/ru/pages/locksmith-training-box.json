@@ -1,0 +1,8 @@
+{
+ "Lock Box Upgrades": "Улучшения сундука",
+ "<1>Locksmith Training Boxes</1> are <2>training</2> buildings. Players can construct this building after researching <3>Lockpick Training</3>. The Locksmith Training Box’s primary purpose is to improve the character’s <4>Lockpicking</4> statistic, without the dangers of practicing on the belongings of others.": "<1>Запертые сундуки</1> — <2>тренажёры</2>. Их можно построить после исследования <3>«Обучение взлому»</3>. Главное назначение — прокачать <4>взлом</4>, не рискуя на чужом добре.",
+ "Similarly to other training equipment, a character may train only to a certain level, beyond which your character will still “train”, but no progress will be made to the next level.": "Как и на других тренажёрах, учиться здесь можно только до определённого уровня: дальше персонаж будет «тренироваться», но опыта не получит.",
+ "Estimated Build Time": "Примерное время постройки",
+ "1 hr": "1 ч",
+ "Lock Box Upgrades table": "Таблица улучшений сундука"
+}

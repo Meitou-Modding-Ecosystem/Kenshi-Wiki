@@ -1,0 +1,17 @@
+{
+ "Locations & Residents": "Места и жители",
+ "Drifter’s Last²": "Выдержка Скитальца²",
+ "Sho-Battai¹": "Шо-Баттаи¹",
+ "Catun²": "Катун²",
+ "Heng³": "Хэн³",
+ "{{{string id}}}A <1>Noble House</1> is a building in <2>United Cities</2> and <3>Slave Traders</3> locations. This is the home of Nobles and their guards. Often there will be guards standing outside the doors. Nobles lead their lives of luxury inside these palace-like residences. A lucky thief may profit from the riches stored inside.": "{{{string id}}}<1>Дворянский дом</1> — это здание в местах, которыми владеют <2>Союзные Города</2> и <3>Рабовладельцы</3>. В нём живут знать и её стража. Часто стражники стоят и снаружи у дверей. В этих похожих на дворцы домах знать живёт в роскоши. Удачливый вор может поживиться богатствами, которые хранятся внутри.",
+ "Be aware though, being caught committing theft inside a Noble House will incur a <1>Noble’s Wrath</1> on the players outpost.": "Но учтите: если вас поймают на краже в дворянском доме, на форпост игрока обрушится <1>«Дворянский гнев»</1>.",
+ "varied": "разное",
+ "1. The Noble House here spawns as a <1>Bughouse</1>": "1. Дворянский дом здесь — это <1>жукодом</1>",
+ "As the characters here are tied to <1>World States</1> that affect the town they are in, they will, of course, not remain in the town if they have been taken out, as such they will almost never reappear in malnourished, half-destroyed, destroyed, or takeover versions of the town.": "Эти персонажи связаны с <1>состояниями мира</1>, от которых зависит их город. Если персонажа устранить, в городе его, конечно, больше не будет, поэтому в голодающих, полуразрушенных, разрушенных и захваченных вариантах города их почти никогда нет.",
+ "Exceptions are made for United Cities towns turned into a malnourished or half-destroyed state via elimination of the surrounding slave masters or <1>Tengu</1>. These UC Nobles can still remain if only these external nobles are eliminated.": "Исключение — города Союзных Городов, которые начали голодать или полуразрушены из-за устранения окрестных хозяев рабов или императора <1>Тэньгу</1>. Если устранена только эта посторонняя знать, местная остаётся.",
+ "2. These UC towns have no exterior nobles that can influence it, as such only the death or imprisonment of the noble inside can affect it.": "2. На эти города СГ посторонняя знать не влияет: важна только смерть или заключение той, что живёт внутри.",
+ "3. Heng is not affected at all by the state of Yoshinaga. As it is connected to <1>Trader’s Edge</1>, it is instead <2>Longen</2>’s wellbeing that is taken into account.": "3. На Хэн судьба Йошинаги никак не влияет. Этот город связан с местом <1>Край Торговца</1>, поэтому важно, жив ли <2>Лонген</2>.",
+ "All items have the same relative chance. These locations also have a possibility of spawning money in the form of <1>Cats</1> or <2>String of Cats</2> items.": "У всех предметов одинаковый относительный шанс. Здесь могут появиться и деньги: предметы <1>каты</1> или <2>нитка с катами</2>.",
+ "c.?": "? к."
+}

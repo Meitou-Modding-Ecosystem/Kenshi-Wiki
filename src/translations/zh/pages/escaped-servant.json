@@ -1,0 +1,14 @@
+{
+ "I just want to live... I... need... food!": "我只是想活下去……我……需要……食物！",
+ "desperate Servant attacks": "绝望的仆人发动攻击",
+ "<1>Escaped Servants</1> are members of the <2>Holy Nation Outlaws</2>. As their name and faction implies, they are escaped criminals such as <3>Lower Servants</3> and <4>Rebirth Slaves</4> who originated from the <5>Holy Nation</5>": "<1>逃跑的仆人</1>是<2>圣国逃犯</2>的成员。正如其名称和派系所示，他们是从<5>圣国</5>逃出来的罪犯，例如<3>下等仆人</3>和<4>重生镇奴隶</4>",
+ "They spawn in groups of 1 to 8. They can infrequently to rarely spawn in the <1>Border Zone</1>, <2>Cannibal Plains</2>, <3>Dreg</3>, <4>Fog Islands</4>, <5>Okran’s Gulf</5>, <6>Okran’s Pride</6>, <7>Okran’s Valley</7>, <8>Skinner’s Roam</8>, and <9>Vain</9> as homeless spawns. The Hub’s is controlled by the <10>Holy Nation Outlaws</10>, so they may also spawn as a patrol squad from <11>The Hub</11> and patrol near it.": "他们以1到8人为一组刷新。他们会作为无家可归者，不常或很少刷新在<1>边境之地</1>、<2>食人族平原</2>、<3>渣滓</3>、<4>雾岛</4>、<5>奥克兰之湾</5>、<6>奥克兰之傲</6>、<7>奥克兰之谷</7>、<8>剥皮人的漫游</8>和<9>虚荣谷</9>。枢纽城由<10>圣国逃犯</10>控制，因此他们也可能作为巡逻小队从<11>枢纽城</11>刷新，并在附近巡逻。",
+ "An Escaped Servant will likely attack any nearby squad, although less likely compared to a <1>Hungry Bandit</1>. If they find unconscious characters, they search them and loot any <2>food</2> items. As well as butcher any animal.": "逃跑的仆人很可能会攻击附近的任何小队，不过可能性比<1>饥饿土匪</1>低。如果发现昏迷的角色，他们会搜身并拿走任何<2>食物</2>，还会屠宰任何动物。",
+ "Help! Help me, please!": "救命！请救救我！",
+ "I'm hurt, I need aid...": "我受伤了，我需要帮助……",
+ "I can barely walk... The dogs will eat me alive if you leave me out here!": "我几乎走不动了……如果你把我丢在这里，狗会把我活活吃掉的！",
+ "Take me with you, please... don't leave me like this...": "请带上我吧……不要就这样丢下我……",
+ "I've been through too much to die alone like this...": "我经历了那么多，不能就这样孤零零地死去……",
+ "An <1>Escaped Servant</1>, if alone in the squad and is wounded, can initiate dialogue with the player nearby. Selecting the right choices will allow the player to recruit them.": "如果<1>逃跑的仆人</1>在小队中独自一人且受了伤，可能会与附近的玩家发起对话。选择正确的选项可以招募他们。",
+ "Holy Nation Outlaws were introduced in the v0.90 beta update.": "圣国逃犯在 v0.90 测试版更新中加入。"
+}

@@ -1,0 +1,17 @@
+{
+ "You are now a slave.": "你现在是奴隶了。",
+ "I am taking your possessions": "我要拿走你的财物",
+ "I am taking your name.": "我要拿走你的名字。",
+ "You are property. Follow the orders of your master and you will be treated well.": "你是财产。听从主人的命令，你就会得到善待。",
+ "Forget your place and you will be punished.": "忘记自己的身份，你就会受到惩罚。",
+ "Try to escape and you will be disposed of.": "试图逃跑，你就会被处理掉。",
+ "Slavemonger reciting slaver mantra.": "奴隶贩子在背诵奴隶主的信条。",
+ "<1>Slavemongers</1> are foot-soldiers of the <2>Slave Traders</2>, tasked with finding new slaves. They can be found roaming the <3>Border Zone</3> and many other places. If Slavemongers encounter unconscious characters, they will enslave them. If they find an escaped slave, they will attempt to capture them as well.": "<1>奴隶贩子</1>是<2>奴隶商人</2>的步兵，负责寻找新的奴隶。可以发现他们在<3>边境之地</3>和许多其他地方游荡。如果奴隶贩子遇到昏迷的角色，就会将其奴役。如果发现逃跑的奴隶，他们也会试图将其抓获。",
+ "In the base game (and specifically in FCS), Slavemongers have their squad named as <1>“Slave Hunters——”</1>, with the dashes indicating that they may not have been intended to appear at all and is supposed to be a cut content.": "在基础游戏中（特别是在 FCS 中），奴隶贩子的小队名为 <1>“Slave Hunters——”</1>，其中的破折号表明他们可能原本不打算出现，应属被删减的内容。",
+ "Slavemongers will steal weapons from unconscious characters, including ones from the player’s squad.": "奴隶贩子会从昏迷的角色身上偷走武器，包括玩家小队的成员。",
+ "They are similar to <1>Manhunters</1> and <2>Slave Hunters</2>, but rather than being middlemen, they are directly employed by the Slavers Guild. Unlike Manhunters and Slave Hunters, Slavemongers won’t engage in opportunistic attacks on players to sell them into slavery. They will, however, still enslave them if they are knocked unconscious by a third party.": "他们与<1>猎人帮</1>和<2>奴隶猎人</2>类似，但并非中间人，而是由奴隶主行会直接雇佣。与猎人帮和奴隶猎人不同，奴隶贩子不会伺机攻击玩家并将其卖为奴隶。不过，如果玩家被第三方打晕，他们仍会将其奴役。",
+ "If you follow Slavemongers long enough, they will end up at <1>Rebirth</1>": "如果你跟随奴隶贩子足够久，他们最终会到达<1>重生镇</1>",
+ "Often times the Slavemonger squad leader’s AI will break once they reach Rebirth, resulting in their goal changing to Aimless, allowing the player to simply run away. (Provided you do not attempt to unlock your shackles in front of them)": "奴隶贩子小队队长的 AI 在到达重生镇后往往会失灵，其目标会变为 Aimless（漫无目的），玩家便可以直接逃走。（前提是你没有试图在他们面前打开枷锁）",
+ "If certain town NPCs are knocked down and slavemongers pass by, they will enslave them and may result in conflict with the town guards.": "如果某些城镇 NPC 被击倒而奴隶贩子恰好路过，他们会将其奴役，这可能引发与城镇守卫的冲突。",
+ "The dashes indicating cut content is similar to <1>Sanda’s Noble Guard</1>": "这种表示删减内容的破折号与<1>三田的贵族警卫</1>类似"
+}

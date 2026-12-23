@@ -1,0 +1,12 @@
+{
+ "I'm surrounded by psychopaths... Oh god I'm surrounded by psychopaths...": "我身边全是疯子……奥克兰啊，我身边全是疯子……",
+ "Meatshield": "肉盾",
+ "<1>Reaver Slaves</1> are the unreliable <2>whelps</2> of the <3>Reavers</3>. Reaver Slaves are members of the <4>Vagrants</4> faction. They can be found in small groups accompanying squads of <5>Blooded</5> and <6>Ironclads</6>, serving as their meat shields during fights, or locked in cages within <7>Reaver Camps</7> or <8>Ark</8>": "<1>掠夺者奴隶</1>是<3>掠夺者</3>手下不可靠的<2>幼兽</2>。他们是<4>流浪者</4>派系的成员。他们会结成小队，跟随<5>流血掠夺者</5>和<6>铁甲掠夺者</6>的队伍，在战斗中充当肉盾，也会被锁在<7>掠夺者营地</7>或<8>方舟</8>的笼子里",
+ "Like other slaves, Reaver Slaves can become <1>Slave Recruits</1> if they are freed from their <2>Prisoner Shackles</2> and/or <3>Prisoner Cage</3>. During a fight, if one is able to defeat their masters before killing the slaves, they will also have a chance to join the player, just take care not to accidentally attack them after the fight.": "与其他奴隶一样，掠夺者奴隶如果被解开<2>囚犯枷锁</2>和/或从<3>囚犯笼</3>中放出，就可以成为<1>奴隶可招募者</1>。在战斗中，如果能赶在主人杀死奴隶之前击败他们，奴隶也有机会加入玩家；只是战斗结束后要小心，别误伤了他们。",
+ "Short Cleaver": "环首直刃刀",
+ "They are referred to as “whelps” by the Reavers, though this is also <1>another rank</1> entirely.": "掠夺者称他们为“幼兽”，不过这也是完全不同的<1>另一个阶级</1>。",
+ "Due to a bug(?) it is much harder to recruit this slave type (though not unique to this slave) when attempting to free them from their cages.": "由于一个漏洞(?)，从笼中释放这类奴隶时要招募他们困难得多（不过这并非这类奴隶独有）。",
+ "The bug causes slaves of Maniacal personality to be stuck in their cages without attempting to join. As such, only Honorable or Smart personality slaves can join the player.": "这个漏洞会使“疯狂”性格的奴隶卡在笼子里，不会尝试加入。因此，只有“高尚”或“聪明”性格的奴隶才能加入玩家。",
+ "The ‘bandit types’ personality these slaves possess never allows them to be Honorable, and only be rarely Smart, with every other personality having an equal chance of appearing. Because of this, it is very hard to recruit them from the reaver camps.": "这些奴隶使用的“bandit types”性格类型使他们永远不会是“高尚”，只有极少数会是“聪明”，其他各种性格出现的几率相同。因此，很难从掠夺者营地招募到他们。",
+ "Slaves freed by killing their patrolling reaver masters are unaffected.": "通过杀死巡逻的掠夺者主人而获释的奴隶不受影响。"
+}

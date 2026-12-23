@@ -1,0 +1,9 @@
+{
+ "Welcome, customer, what can I do for you?": "Добро пожаловать, что желаете?",
+ "Barman greeting": "Приветствие трактирщика",
+ "<1>Waystation Barmen</1> are named shopkeepers of the <2>Tech Hunters</2> and <3>Anti-Slavers</3> found manning <4>Adventurer Bars</4>": "<1>Трактирщики путевых станций</1> — торговцы <2>Техохотников</2> и <3>Противников рабства</3> с собственным именем. Они работают в <4>барах искателей приключений</4>",
+ "Despite their name, the bars they sell their wares in can be found in cities belonging to the Tech Hunters or Anti-Slavers, not just in Waystations.": "Несмотря на название, их бары есть не только на путевых станциях, но и в городах Техохотников и Противников рабства.",
+ "<1>Tech Hunters</1>; <2>Anti-Slavers</2> for spawns in <3>Spring</3> and <4>The Free City</4>": "<1>Техохотники</1>; <2>Противники рабства</2>, если появился в <3>Скачке</3> или <4>Свободном городе</4>",
+ "Barman waystation": "Barman waystation",
+ "From the squads that place this character in the game data of vanilla Kenshi 1.0.68. Waystation bars were saved as Tech Hunters in the checked saves from the original game. The Anti-Slavers spawns in Spring and The Free City (a world-state version of Free Settlement) come from the data and did not occur in those saves. Script, record IDs and save check: <1>kenshi-test-data</1>. Retrieved December 1, 2026.": "По отрядам, в которых этот персонаж задан в данных исходной Kenshi 1.0.68. В проверенных сохранениях оригинальной игры бары путевых станций записаны за Техохотниками. Появление у Противников рабства в Скачке и Свободном городе (вариант Свободного селения при определённом состоянии мира) следует из данных, в этих сохранениях его не было. Скрипт, идентификаторы записей и проверка сохранений: <1>kenshi-test-data</1>. Проверено 1 декабря 2026 года."
+}

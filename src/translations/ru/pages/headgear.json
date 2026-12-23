@@ -1,0 +1,15 @@
+{
+ "Headgear includes any piece of <1>equipment</1> of any armour class that is meant to cover the head in the helmet slot.": "Головные уборы — любое <1>снаряжение</1> любого класса брони, которое надевается на голову, в место для шлема.",
+ "Robots and Hive Soldier Drone variants are unable to equip anything in the HEAD slot. The other <1>Hive</1> races which allow headgear typically also have additional restrictions on which headgear can be worn, with Hive Worker Drones having the most restrictions. Sheks also have a few helmets they are not able to wear.": "Роботы и трутни-солдаты Улья ничего не могут надеть на голову. Другим расам <1>Улья</1> подходят не все головные уборы, меньше всего — рабочим трутням. Несколько шлемов не подходят и шекам.",
+ "For damage and resistance calculations, see <1>Damage</1> and <2>Resistances</2>. For Headgear category see <3>Category:Headgear</3>": "Как считаются урон и сопротивления, рассказано в статьях <1>«Урон»</1> и <2>«Сопротивления»</2>. Категория — <3>«Головные уборы»</3>.",
+ "These armors provide no protection.": "Эти вещи не защищают.",
+ "These armours offer very little protection.": "Эти вещи почти не защищают.",
+ "These armours offer a small amount of protection but make up for it by weighing little and having no stat penalties.": "Эти вещи защищают слабо, зато мало весят и не снижают характеристик.",
+ "These armours have decent protection but have small penalties to some skills, although some may still provide bonuses.": "Эти вещи защищают неплохо, но немного снижают некоторые навыки, хотя бывают и с бонусами.",
+ "Melee defense": "Защита в ближнем бою",
+ "These armours provide the most protection, although they severely hamper some stats.": "Эти вещи защищают лучше всего, но сильно снижают некоторые характеристики.",
+ "Melee attack -2": "Атака -2",
+ "¹ Dyeable.": "¹ Можно покрасить.",
+ "² Has a dyeable variant marked by (coloured) name.": "² Есть вариант, который можно покрасить, с пометкой (цвет) в названии.",
+ "³ Values improve with higher grade.": "³ Чем выше качество, тем лучше значения."
+}

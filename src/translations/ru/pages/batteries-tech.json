@@ -1,0 +1,5 @@
+{
+ "In-game quote": "Цитата из игры",
+ "<1>Batteries</1> is <2>Electrics Tech</2> which unlocks the ability to construct <3>Battery Banks</3>. There are many research paths to upgrade these buildings after.": "<1>Батареи</1> — исследование из ветки <2>«Технологии электрики»</2>. Оно позволяет строить <3>Блоки аккумуляторов</3>. После него есть много исследований, которые их улучшают.",
+ "Batteries are not built fully charged and need a power source as input.": "Новые батареи не заряжены: им нужен источник электричества."
+}

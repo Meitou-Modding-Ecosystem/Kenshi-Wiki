@@ -1,0 +1,18 @@
+{
+ "<1>Body Armour</1> includes any piece of equipment of any armour class that is meant to cover the torso in the chest armour slot.": "<1>Броня для тела</1> — любое снаряжение любого класса, которое закрывает торс и надевается в место для брони.",
+ "Characters of all humanoid <1>races</1> can equip body armour in the armour slot.": "Броню для тела могут носить персонажи всех человекоподобных <1>рас</1>.",
+ "For damage and resistance calculations, see <1>Damage</1> and <2>Resistances</2>": "Как считаются урон и сопротивления, рассказано в статьях <1>«Урон»</1> и <2>«Сопротивления»</2>.",
+ "These armors provide no protection. Gi provides a 2 <1>Martial Arts</1> bonus while Ninja Gi provides a 1.10x <2>Stealth</2> bonus. Hive Prisoner Shackles are shackles meant for <3>Hives</3>, <4>Skeletons</4>, or characters without both legs, as the normal shackles cannot be equipped on them.": "Эти вещи не защищают. Ги даёт +2 к <1>боевым искусствам</1>, а Ги ниндзя — 1.10x к <2>скрытности</2>. Кандалы узника Улья предназначены для <3>ройщиков</3>, <4>скелетов</4> и персонажей без обеих ног, которым обычные не подходят.",
+ "These armours offer very little protection. They are commonly found being worn by citizens, slaves, or bandits. <1>Monk Robes</1> and <2>Dyed Robes</2> however, can also be found on <3>Holy Nation</3> priests and <4>United Cities</4> nobles respectively.": "Эти вещи почти не защищают. Обычно их носят жители, рабы и бандиты. Но <1>Рясу монаха</1> можно встретить на жрецах <3>Святой Нации</3>, а <2>Крашеную робу</2> — на знати <4>Союзных Городов</4>.",
+ "These armours offer a small amount of protection but make up for it by weighing little and having a number of bonuses to stats. They are commonly found being worn by adventurers, bandits, drifters, ninjas, and swampers.": "Эти вещи защищают слабо, зато мало весят и дают разные бонусы. Обычно их носят искатели приключений, бандиты, скитальцы, ниндзя и болотники.",
+ "<1>Combat speed</1> 1.10x": "<1>Скорость боя</1> 1.10x",
+ "<1>Attack damage</1> 1.05x": "<1>Урон атаки</1> 1.05x",
+ "These armours have decent protection but have small penalties to some skills, although some may still provide bonuses. They are commonly worn by adventurers, guards, mercenaries, and richer bandits.": "Эти вещи защищают неплохо, но немного снижают некоторые навыки, хотя бывают и с бонусами. Обычно их носят искатели приключений, стража, наёмники и бандиты побогаче.",
+ "<1>Combat speed</1> 0.98x": "<1>Скорость боя</1> 0.98x",
+ "These armours provide the most protection, although they severely hamper some stats. Commonly worn by heavy guards, elite soldiers and elite bandits.": "Эти вещи защищают лучше всего, но сильно снижают некоторые характеристики. Обычно их носят тяжёлая стража, отборные солдаты и бандиты.",
+ "<1>Attack damage</1> 0.85x": "<1>Урон атаки</1> 0.85x",
+ "<1>Stealth</1> 0.06x³": "<1>Скрытность</1> 0.06x³",
+ "<1>Attack Damage</1> 0.85x": "<1>Урон атаки</1> 0.85x",
+ "<1>Stealth</1> 0.04x³": "<1>Скрытность</1> 0.04x³",
+ "³ Values are impacted by quality.": "³ Значения зависят от качества."
+}

@@ -1,0 +1,11 @@
+{
+ "The factions this faction has special relations with. Most others will use the default (0), bandits use (-100).": "与该派系有特殊关系的派系。其他大多数派系使用默认值（0），土匪使用（-100）。",
+ "These ones better have more loot on 'em than the last lot o' schmucks... Cut 'em down!": "这帮人身上的战利品最好比上一帮蠢货多……砍倒他们！",
+ "The <1>Red Sabres</1> are a bandit group from <2>The Swamp</2> led by their leader, <3>Red Sabre Boss</3>. The <4>Red Sabres</4> can be found roaming in <5>The Swamp</5> and the <6>South Wetlands</6>. They also reside at their base, <7>Red Sabre Hideout</7>, located southwest in <8>the Swamp</8> with their leader.": "<1>赤色剑客团</1>是来自<2>沼泽地</2>的土匪团体，由其首领<3>赤色剑客团老大</3>领导。可以发现<4>赤色剑客团</4>在<5>沼泽地</5>和<6>南方湿地</6>游荡。他们也与首领一起住在位于<8>沼泽地</8>西南部的基地<7>赤色剑客团藏身处</7>。",
+ "True to their name, their choice of clothing is red while their weapon of choice are Sabres. They are constantly in a power struggle with their rivals, the <1>Swamp Ninjas</1>": "人如其名，他们选择红色的衣物，而惯用的武器是军刀。他们与对手<1>沼泽忍者</1>不断争夺权力",
+ "This faction is always hostile when approaching the player.": "该派系在接近玩家时始终怀有敌意。",
+ "Killing or imprisoning the Red Sabre Boss results in smaller squads for Red Sabre patrols.": "杀死或囚禁赤色剑客团老大会使赤色剑客团的巡逻小队规模变小。",
+ "Originally was called “Water Clan”, seen in the <1>FCS</1>": "最初名为“Water Clan”（水之氏族），可在<1>FCS</1>中看到",
+ "It’s possible that the name “Red Sabres” is a reference to <1>The Red Rebellion</1>. Interestingly, the rogues mentioned in the book and the Red Sabre’s both have presence in the <2>Southern Plains</2>": "“赤色剑客团”这个名字可能是对<1>《红色叛乱》</1>的影射。有趣的是，书中提到的暴徒和赤色剑客团都出现在<2>南部平原</2>",
+ "While <1>Swamp Ninjas</1> patrols will increase if the leader of the Red Sabres is down, it is not the same vice-versa.": "虽然赤色剑客团首领倒下后<1>沼泽忍者</1>的巡逻队会增加，但反过来则不然。"
+}

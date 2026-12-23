@@ -1,0 +1,4 @@
+{
+ "<1>Metal Chest</1> is a <2>Storage</2> container for storing any item. Players can construct this building after researching <3>Item Storage (Tech)</3>": "<1>Железный сундук</1> — <2>хранилище</2> для любых предметов. Его можно построить после исследования <3>«Хранение вещей»</3>",
+ "This chest has a storage space of <1>12x12</1> squares. Unlike <2>General Storage Chest</2>, it does not have stacking capabilities.": "Внутри у сундука <1>12x12</1> клеток. В отличие от <2>складского сундука</2>, вещи здесь не складываются в стопки."
+}

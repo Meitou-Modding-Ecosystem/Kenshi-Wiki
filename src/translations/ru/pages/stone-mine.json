@@ -1,0 +1,10 @@
+{
+ "Stone Mines are resource production buildings that generate the raw material <1>Raw Stone</1> and directly <2>Building Materials</2> at higher upgrade levels. Stone mines use and level up the <3>Labouring</3> skill of miners. The Hybrid Stone Mine II, at the end of the tech tree, completely removes the need for manual labour.": "Каменоломни добывают <1>камень</1>, а на высоких уровнях сразу делают <2>стройматериалы</2>. Рабочим нужен навык <3>«Работа»</3>, и здесь же он растёт. Гибридной каменоломне II, последней в цепочке технологий, рабочие не нужны совсем.",
+ "The amount and rate of stone gathered will be dependent on where the mine is built. A character should use <1>Prospecting</1> to find a suitable location.": "Количество камня и скорость добычи зависят от места. Подходящее место ищут с помощью <1>геологоразведки</1>.",
+ "Required Research": "Нужное исследование",
+ "Number of Workers": "Число рабочих",
+ "Building Cost": "Стоимость постройки",
+ "Resource Produced": "Что даёт",
+ "Maximum": "Максимум",
+ "Default Tech": "Открыта с начала"
+}

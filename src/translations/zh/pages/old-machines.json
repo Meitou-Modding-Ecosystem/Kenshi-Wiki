@@ -1,0 +1,6 @@
+{
+ "<1>Old Machines</1> are a faction of hostile robots that wander some of the more dangerous areas of the world, usually locations where lost ruins and similar places are prevalent. Some things indicate some of them may be malfunctioning or perhaps following ancient programming. Regardless, they are hostile and will attack nearly anyone on sight.": "<1>旧机器</1>是一个由敌对机器人组成的派系，它们在世界上一些较危险的地区游荡，通常是失落的废墟等地点较多的地方。种种迹象表明，其中一些可能出现了故障，或者在遵循古老的程序。无论如何，它们怀有敌意，几乎会攻击视线内的任何人。",
+ "The factions this faction has special relations towards, though they may not share the same opinion. For all others, it will use this faction’s default ().": "该派系与之有特殊关系的派系，不过对方不一定抱有相同看法。对于所有其他派系，则使用该派系的默认值（）。",
+ "This faction will be hostile on sight.": "该派系一见面就会敌对。",
+ "|| ErrorCode 0x000000 ||": "|| ErrorCode 0x000000 ||"
+}

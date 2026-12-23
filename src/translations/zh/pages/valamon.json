@@ -1,0 +1,17 @@
+{
+ "<1>Longsword</1> (<2>Meitou</2>": "<1>长剑</1>（<2>Meitou</2>",
+ "What's this?!.. A new conscript? Well, my sister, today is your lucky day!": "这是什么？！……一个新兵？好吧，我的姐妹，今天是你的幸运日！",
+ "<1>Valamon</1> is the leader of the <2>Reavers</2>. He can be found in the capital of Reavers, <3>Ark</3>": "<1>瓦拉姆</1>是<2>掠夺者</2>的领袖。可以在掠夺者的首都<3>方舟</3>找到他",
+ "He is only wanted by the <1>United Cities</1>": "他只被<1>联合城</1>通缉",
+ "Description: Tall, muscular, grey-skinned": "描述：高大，肌肉发达，灰色皮肤",
+ "Warlord and leader of the Reaver bandits notorious from the Forbidden Zone. Wanted for robbery, murder, kidnapping and indoctrination of United Cities patrols and travelling citizens.": "军阀和禁区臭名昭著的掠夺者土匪的首领。因抢劫、谋杀、绑架和向联合城巡逻队和旅行公民灌输思想而被通缉。",
+ "WARNING: Organised, armed and dangerous.": "警告：有组织，有武装，十分危险。",
+ "If <1>Valamon</1> is killed or kidnapped, some of the locations controlled by the Reavers will be <2>overtaken</2> by other factions:": "如果<1>瓦拉姆</1>被杀或被绑架，掠夺者控制的一些地点会被其他派系<2>占领</2>：",
+ "<1>Ark</1> becomes overtaken by the <2>Crab Raiders</2> if the <3>Crab Queen</3> is alive. If she is also killed or kidnapped, it becomes inhabited by a bunch of <4>squatters</4>": "如果<3>螃蟹女王</3>活着，<1>方舟</1>会被<2>螃蟹掠夺者</2>占领。如果她也被杀或被绑架，那里会住进一群<4>擅自占用者</4>",
+ "<1>Reaver Camps</1> will be overtaken by the <2>Southern Hive</2> if the <3>Queen of the South</3> is alive and free, if she is also killed or kidnapped, all Reaver Camps will become <4>ruins</4>": "如果<3>南部蜂巢女王</3>活着且自由，<1>掠夺者营地</1>会被<2>南部蜂巢族</2>占领；如果她也被杀或被绑架，所有掠夺者营地都会变成<4>废墟</4>",
+ "If <1>Valamon</1> is killed or kidnapped, The <2>Blooded Raid</2> event will also cease to trigger.": "如果<1>瓦拉姆</1>被杀或被绑架，<2>血之偷袭</2>事件也不会再触发。",
+ "<1>The Eye</1> and <2>Heng</2> if the world states for them to spawn there were already achieved beforehand. Crab Raider patrols will start spawning in Stormgap Coast and Heng if the Crab Queen is alive.": "<1>目之地</1>和<2>恒城</2>（如果事先已达成使其在那里刷新的世界状态）。如果螃蟹女王活着，螃蟹掠夺者巡逻队会开始在风暴口海岸和恒城刷新。",
+ "If <1>Tsugi</1> is dead, <2>Reavers</2> will take over <3>Brink</3> and start patrolling <4>Stormgap Coast</4> and <5>The Eye</5>. If <6>Yoshinaga</6> is also killed, they will start patrolling <7>Heng</7>": "如果<1>津义</1>已死，<2>掠夺者</2>会占领<3>边缘镇</3>，并开始在<4>风暴口海岸</4>和<5>目之地</5>巡逻。如果<6>吉永</6>也被杀，他们会开始在<7>恒城</7>巡逻",
+ "If <1>Crab Queen</1> is dead, Reavers will take over <2>Crab Village</2>": "如果<1>螃蟹女王</1>已死，掠夺者会占领<2>螃蟹村</2>",
+ "If <1>Tsugi</1>, <2>Tengu</2> and <3>Valtena</3> are all dead, Reavers <4>will take over Okran’s Shield</4>": "如果<1>津义</1>、<2>天狗</2>和<3>瓦尔特纳</3>全部死亡，掠夺者<4>会占领奥克兰之盾</4>"
+}

@@ -1,0 +1,13 @@
+{
+ "A <1>Faction Uniform</1> is specific <2>Equipment</2> which members of certain <3>Factions</3> wear. Not every faction has a uniform.": "<1>Униформа фракции</1> — это определённое <2>снаряжение</2>, которое носят члены некоторых <3>фракций</3>. Униформа есть не у всех.",
+ "An <1>armour</1> is considered a Faction Uniform if the clothing is _tagge_d as being a uniform of a set faction. Player Characters wearing Faction Uniforms will be considered “<2>in Disguise</2>” and may be arrested by police for <3>Uniform Theft</3>": "<1>Броня</1> считается униформой, если у неё есть пометка, что это форма определённой фракции. Персонажи игрока в чужой униформе считаются <2>замаскированными</2>, и полиция может арестовать их за <3>кражу униформы</3>",
+ "Your characters may be allowed to wear a Faction Uniform if you are allied with that particular faction.": "Если вы в союзе с фракцией, вашим персонажам могут разрешить носить её униформу.",
+ "Faction Uniforms have a 70% price reduction - for example, a regular <1>Crab Helmet’s</1> base price is c.3,956, but as a faction uniform it is worth only c.1,186.": "Униформа фракции стоит на 70% дешевле. Например, базовая цена обычной вещи <1>Крабовый шлем</1> — 3 956 к., а как униформа она стоит всего 1 186 к.",
+ "These <1>Characters</1> wear Faction Uniforms:": "Униформу носят такие <1>персонажи</1>:",
+ "Flotsam Smith (Not in game)": "Кузнец Отщепенцев (нет в игре)",
+ "High Servant (Not in game)": "Старший слуга (нет в игре)",
+ "Lord Commander Epson (Not in game)": "Лорд-командующий Эпсон (нет в игре)",
+ "<1>Police Sergeant</1> (Not in game)": "<1>Сержант полиции</1> (нет в игре)",
+ "<1>White Eyebrow</1> (Not in game)": "<1>Белая бровь</1> (нет в игре)",
+ "<1>White Eyebrow Grunt</1> (Not in game)": "<1>Рядовой Белой Брови</1> (нет в игре)"
+}

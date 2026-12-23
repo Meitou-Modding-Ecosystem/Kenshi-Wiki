@@ -1,0 +1,17 @@
+{
+ "You are now a slave.": "Теперь ты раб.",
+ "I am taking your possessions": "Я забираю твои вещи.",
+ "I am taking your name.": "Я забираю твоё имя.",
+ "You are property. Follow the orders of your master and you will be treated well.": "Ты собственность. Выполняй приказы хозяина, и с тобой будут хорошо обращаться.",
+ "Forget your place and you will be punished.": "Забудешь своё место — будешь наказан.",
+ "Try to escape and you will be disposed of.": "Попробуешь сбежать — от тебя избавятся.",
+ "Slavemonger reciting slaver mantra.": "Работорговец читает свою мантру.",
+ "<1>Slavemongers</1> are foot-soldiers of the <2>Slave Traders</2>, tasked with finding new slaves. They can be found roaming the <3>Border Zone</3> and many other places. If Slavemongers encounter unconscious characters, they will enslave them. If they find an escaped slave, they will attempt to capture them as well.": "<1>Работорговцы</1> — рядовые <2>Рабовладельцев</2>, которые ищут новых рабов. Они бродят в зоне <3>Пограничная зона</3> и во многих других местах. Встретив персонажа без сознания, они обращают его в рабство. Беглого раба они тоже пытаются схватить.",
+ "In the base game (and specifically in FCS), Slavemongers have their squad named as <1>“Slave Hunters——”</1>, with the dashes indicating that they may not have been intended to appear at all and is supposed to be a cut content.": "В исходной игре (точнее, в FCS) отряд работорговцев называется <1>\"Slave Hunters——\"</1>. Тире намекают, что их, возможно, собирались вырезать и вообще не показывать в игре.",
+ "Slavemongers will steal weapons from unconscious characters, including ones from the player’s squad.": "Работорговцы забирают оружие у персонажей без сознания, в том числе из отряда игрока.",
+ "They are similar to <1>Manhunters</1> and <2>Slave Hunters</2>, but rather than being middlemen, they are directly employed by the Slavers Guild. Unlike Manhunters and Slave Hunters, Slavemongers won’t engage in opportunistic attacks on players to sell them into slavery. They will, however, still enslave them if they are knocked unconscious by a third party.": "Они похожи на <1>Охотников на людей</1> и <2>Охотников на рабов</2>, но это не посредники: они работают прямо на гильдию рабовладельцев. В отличие от тех двоих, работорговцы не нападают на игрока при случае, чтобы продать его в рабство. Но если кто-то другой вырубит вас, они всё равно вас поработят.",
+ "If you follow Slavemongers long enough, they will end up at <1>Rebirth</1>": "Если долго идти за работорговцами, они приведут в <1>Возрождение</1>",
+ "Often times the Slavemonger squad leader’s AI will break once they reach Rebirth, resulting in their goal changing to Aimless, allowing the player to simply run away. (Provided you do not attempt to unlock your shackles in front of them)": "Часто у командира отряда работорговцев по прибытии в Возрождение ломается ИИ: его цель меняется на «Aimless», и игрок может просто убежать (если не пытается вскрыть кандалы у них на глазах)",
+ "If certain town NPCs are knocked down and slavemongers pass by, they will enslave them and may result in conflict with the town guards.": "Если какие-то NPC города сбиты с ног, а мимо идут работорговцы, они их поработят, и из-за этого может начаться стычка со стражей города.",
+ "The dashes indicating cut content is similar to <1>Sanda’s Noble Guard</1>": "Такие же тире, признак вырезанного содержимого, есть у <1>стражи дворян Санды</1>"
+}
