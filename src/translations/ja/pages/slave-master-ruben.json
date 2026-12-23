@@ -1,0 +1,15 @@
+{
+ "Longsword": "ロングソード",
+ "<1>Slave Master ‘Sly’ Ruben</1> is a noble member of the <2>Traders Guild</2>. They can be found at <3>South Stone Camp</3> in <4>Heng</4>": "<1>奴隷マスター「スライ」ルーベン</1>は、<2>トレーダーズギルド</2>に属する貴族である。<4>ヘング</4>の<3>サウスストーンキャンプ</3>で見つかる",
+ "This character has a Traitorous <1>Personality</1>": "このキャラクターは「裏切り」の<1>性格</1>を持つ",
+ "As with the other TG Nobles, Ruben lives in a <1>Noble House</1> and is guarded by 4 <2>Hooded Empire Noble Guard</2> characters and 4 <3>Samurai Heavy</3> characters.": "他のトレーダーズギルドの貴族と同じく、ルーベンは<1>貴族の家</1>に住み、4人の<2>帝国の近衛兵（フード）</2>と 4人の<3>サムライ重装兵</3>に守られている。",
+ "<1>Killing or imprisoning</1> Slave Master Ruben results in South Stone Camp falling to ruins.": "奴隷マスター・ルーベンを<1>殺害または投獄</1>すると、サウスストーンキャンプは廃墟になる。",
+ "If <1>Haga</1> and <2>Grande</2> are all also killed, <3>Heng</3> will fall into a malnourished state if still being under <4>United Cities</4> rule.": "<1>ハガ</1>と<2>グランデ</2>も全員殺されると、<3>ヘング</3>は、まだ<4>都市連合</4>の支配下にあれば食料不足になる。",
+ "If <1>Wada</1> is also killed, <2>Heft</2> will become malnourished if still being under <3>United Cities</3> rule.": "<1>ワダ</1>も殺されると、<2>ヘフト</2>は、まだ<3>都市連合</3>の支配下にあれば食料不足になる。",
+ "If <1>Ren</1> is also killed while <2>Tengu</2> is alive and free. Patrols of malnourished <3>Samurai Rogues</3> ranging from 4-13 individuals to start spawning in <4>Heng</4>, <5>Skimsands</5> and <6>The Eye</6>": "<2>テング</2>が生きていて自由なうちに<1>レン</1>も殺されると、4～13 人の食料不足の<3>悪徒サムライ</3>の巡回部隊が<4>ヘング</4>、<5>スキムサンド</5>、<6>ジ・アイ</6>に出現し始める",
+ "If <1>Ren</1> is also killed while <2>Tinfist</2> is alive and free, patrols of <3>Anti-Slavers</3> will spawn in <4>Heng</4>": "<2>ティンフィスト</2>が生きていて自由なうちに<1>レン</1>も殺されると、<3>反奴隷主義者</3>の巡回部隊が<4>ヘング</4>に出現する",
+ "<1>Slave Trader</1> and <2>Manhunter</2> patrol will decrease in frequency moderately at <3>Heng</3>, provided <4>Ren</4> wasn’t already killed beforehand (which provides the same effect).": "<1>奴隷トレーダー</1>と<2>人狩り</2>の巡回部隊の頻度は、<3>ヘング</3>で中程度に下がる。ただし、（同じ効果をもたらす）<4>レン</4>がその前に殺されていない場合に限る。",
+ "<1>Slave Master Ruben</1> is considered to be one of the Northern Slave Masters/Mistresses alongside with <2>Longen</2>, <3>Lady Kana</3>, <4>Slave Master Haga</4>, <5>Slave Master Wada</5>, <6>Slave Mistress Ren</6> and <7>Slave Master Grande</7>. Killing or imprisoning them all will completely remove <8>Manhunter</8> and <9>Slave Hunter</9> patrols.": "<1>奴隷マスター・ルーベン</1>は、<2>ロンゲン</2>、<3>レディー・カナ</3>、<4>奴隷マスター・ハガ</4>、<5>奴隷マスター・ワダ</5>、<6>奴隷ミストレス・レン</6>、<7>奴隷マスター・グランデ</7>と並んで、北部の奴隷マスター/ミストレスの1人とみなされている。全員を殺害または投獄すると、<8>人狩り</8>と<9>奴隷狩り</9>の巡回部隊が完全にいなくなる。",
+ "Out of all TG Nobles, <1>Slave Master Ruben</1> is the only character with a chance to spawn as both male or female.": "すべてのトレーダーズギルドの貴族の中で、<1>奴隷マスター・ルーベン</1>は、男性としても女性としても出現する可能性がある唯一のキャラクターである。",
+ "In the <1>FCS</1>, they are referred to as “noble stone boss/ Sly” in reference to their squad.": "<1>FCS</1>では、部隊に関して「noble stone boss/ Sly」と呼ばれている。"
+}

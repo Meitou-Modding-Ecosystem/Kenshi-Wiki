@@ -1,0 +1,6 @@
+{
+ "You'll never make it alone, I tell ya, I've seen some ugly sights around here. We can handle anything though, you're safe with us. Do the right thing and hire yourself some mercs...": "言っとくが、一人じゃ絶対に無理だぞ。このあたりじゃ、ひどいもんをいろいろ見てきた。だが俺たちなら何が来ても平気だ、俺たちといれば安全さ。悪いことは言わん、傭兵を雇っておけ……",
+ "<1>Black Dog Bodyguards</1> are members of the <2>Black Dog</2> faction. They spawn with randomized names and can have either Traitorous, Brave, or Crazy <3>Personalities</3>": "<1>ブラックドッグのボディガード</1>は、<2>ブラックドッグ</2>の勢力のメンバーである。無作為な名前で出現し、<3>性格</3>は「裏切り」、「勇敢」、「狂気」のいずれかである",
+ "The <1>Black Dog Bodyguards</1> can randomly extort the player when they get close. They will ask for c.2,500 to bodyguard the player for a day. Refusing usually leads to an attack. Once the contract is over, they will talk to the player again, where they will ask for an extra c.700. Refusing, of course, leads to an attack.": "<1>ブラックドッグのボディガード</1>は、プレイヤーが近づくと、無作為にゆすりをかけてくることがある。2,500 キャットで1日プレイヤーを護衛すると持ちかける。断ると、たいてい攻撃してくる。契約が終わると再び話しかけてきて、さらに 700 キャットを要求する。断れば、もちろん攻撃してくる。",
+ "They will also show up to a player base to ask for protection money of c.4,000. The player can get this down to c.3,000. Refusal causes them to come back later to ransack the base.": "プレイヤーの拠点にも現れ、みかじめ料として 4,000 キャットを要求する。3,000 キャットまで値切ることができる。断ると、後で戻ってきて拠点を荒らす。"
+}

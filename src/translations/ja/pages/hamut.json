@@ -1,0 +1,14 @@
+{
+ "Backstory": "生い立ち",
+ "<1>Hamut</1> is a <2>unique recruit</2> whose wife was taken by slavers. He can rarely be found in a bar in <3>Clownsteady</3>, <4>Drifter’s Last</4>, or more commonly in <5>Shark</5>. He is a potential recruit, costing nothing provided the interacting character opposes slavery. He can also spawn in other <6>UC</6> bars.": "<1>ハムート</1>は、妻を奴隷屋にさらわれた<2>ユニークな仲間</2>である。まれに<3>クラウンステディ</3>や<4>ドリフターズラスト</4>の、より多くは<5>シャーク</5>のバーで見つかる。話しかけるキャラクターが奴隷制に反対していれば、無料で仲間にできる可能性がある。<6>都市連合</6>の他のバーにも出現することがある。",
+ "He will spawn with the Honorable <1>Personality</1>": "「高潔」の<1>性格</1>を持って出現する",
+ "Hamut does not appear to track the player’s stance on slavery after recruitment and does not attack slavers unprovoked.": "仲間にした後、ハムートがプレイヤーの奴隷制に対する立場を気にしている様子はなく、挑発されずに奴隷屋を攻撃することもない。",
+ "<1>Drifters</1> (until recruited)": "<1>放浪者</1>（仲間にするまで）",
+ "Hamut’s opposition to slavery stems from his wife being taken as a slave. He has apparently contacted the Anti-Slavery Guild named <1>Spring</1>, who failed to save his wife, and refused to recruit Hamut. Depending on the conversation choices, Hamut can state that he knows his wife is dead or imply that he believes she can still be saved. It is unclear which statement is true. Hamut does not refer to the site of his wife’s incarceration by name- only mentioning that it is a mine.": "ハムートが奴隷制に反対するのは、妻が奴隷にされたためである。どうやら<1>スプリング</1>という反奴隷主義のギルドに連絡を取ったが、妻を救えず、ハムートを仲間に入れることも断られたようである。会話の選択によって、妻が死んでいることは知っていると言うことも、まだ救えると信じていることをほのめかすこともある。どちらが真実なのかは不明である。ハムートは、妻が囚われている場所を名前では呼ばず、鉱山だとだけ述べる。",
+ "When Hamut is traveling with <1>Miu</1>, he might say:": "ハムートが<1>ミウ</1>と旅をしていると、次のように話すことがある：",
+ "Hamut: This scent… it reminds me of her…": "ハムート：この香り……彼女を思い出す……",
+ "Miu: I’m sorry about your wife, Hamut. Slavers, they’re the scum of the earth.": "ミウ：奥さんのこと、お気の毒に、ハムート。奴隷屋なんて、この世のくずよ。",
+ "Hamut: And I’m sorry about your time in the mines… I won’t let them take you again": "ハムート：君こそ、鉱山での日々は気の毒だった……二度と連れて行かせはしない",
+ "Miu: We’ll take them down one day, Hamut. You and me, together.": "ミウ：いつか奴らを倒しましょう、ハムート。あなたと私、一緒に。",
+ "From the squads that place this character in the game data of vanilla Kenshi 1.0.68. His squad was saved as Drifters in the checked saves from the original game. Script, record IDs and save check: <1>kenshi-test-data</1>. Retrieved December 1, 2026.": "バニラの Kenshi 1.0.68 のゲームデータで、このキャラクターを配置している部隊より。確認した元のゲームのセーブでは、彼の部隊は Drifters として保存されていた。スクリプト、レコード ID、セーブの確認：<1>kenshi-test-data</1>。2026年12月1日取得。"
+}

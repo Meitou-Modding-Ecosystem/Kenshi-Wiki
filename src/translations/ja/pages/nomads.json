@@ -1,0 +1,13 @@
+{
+ "Wild Bull": "野生のブル",
+ "(runs a shop)": "（店を営む）",
+ "Need an animal, Townie? Y'need a good pack animal if you wanna survive the travelling life.": "動物が要るかい、町の人？旅暮らしを生き延びたいなら、いい荷運びの動物が要るよ。",
+ "<1>Nomads</1> are a faction of <2>Human</2> wanderers and animal herders. Neutral and generally content to just tend to their animals.": "<1>遊牧民</1>は、放浪し、動物を放牧する<2>人間</2>の勢力である。中立で、おおむね動物の世話をしているだけで満足している。",
+ "The region that they are most present in can be roughly divided into two areas:": "彼らが最も多くいる地方は、大まかに2つの地域に分けられる：",
+ "Southwestern areas of <1>Stenn Desert</1>, <2>Border Zone</2>, <3>Shem</3>, <4>Okran’s Gulf</4> and <5>Dreg</5>": "南西の地域：<1>ステンデザート</1>、<2>ボーダーゾーン</2>、<3>シェム</3>、<4>オクラン・ガルフ</4>、<5>ドレッグ</5>",
+ "Northeastern areas of <1>Hidden Forest</1>, <2>Northern Coast</2>, <3>Darkfinger</3>, <4>Sinkuun</4>, <5>The Great Desert</5>, <6>Heng</6>, <7>Grey Desert</7>": "北東の地域：<1>ヒドゥン・フォレスト</1>、<2>ノーザンコースト</2>、<3>ダークフィンガー</3>、<4>シンクーン</4>、<5>グレート・デザート</5>、<6>ヘング</6>、<7>グレイ・デザート</7>",
+ "They own several camps, which are free for the player to use, usually containing shelter from rain, a <1>campfire</1>, and a <2>Camp bed</2>. They travel with a small pack of <3>Goats</3> and a <4>Pack Beast</4> which provides light.": "プレイヤーが無料で使えるキャンプをいくつか持っており、ふつう雨よけ、<1>焚き火</1>、<2>キャンプベッド</2>がある。<3>Goats</3>の小さな群れと、明かりとなる<4>パックビースト</4>を連れて旅をする。",
+ "If your character is starving and inside an NPC town, they might rarely give you some <1>Cooked Vegetables</1>": "キャラクターが飢えていて NPC の町の中にいると、まれに<1>野菜料理</1>をくれることがある",
+ "These regions of Kenshi can potentially spawn a squad of Nomads or Merchant Nomads:": "Kenshi の次の地方では、遊牧民または遊牧民の商人の部隊が出現する可能性がある：",
+ "<1>Goat Herder's Camps</1> can spawn in <2>Darkfinger</2>, <3>Dreg</3>, <4>Hidden Forest</4>, <5>Northern Coast</5>, <6>Shem</6>, and <7>Sinkuun</7>": "<1>ヤギ追いのキャンプ</1>は、<2>ダークフィンガー</2>、<3>ドレッグ</3>、<4>ヒドゥン・フォレスト</4>、<5>ノーザンコースト</5>、<6>シェム</6>、<7>シンクーン</7>に出現することがある"
+}

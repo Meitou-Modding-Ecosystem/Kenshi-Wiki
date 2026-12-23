@@ -1,0 +1,21 @@
+{
+ "Skeleton Repair Kit": "スケルトン修理キット",
+ "Holy Nation robot": "ホーリーネーションのロボット",
+ "I have to go... before the paladins come for me...": "行かなければ……パラディンたちが私を捕らえに来る前に……",
+ "<1>Holy Nation Robots</1> are randomly named possible recruits found patrolling <2>Northern Coast</2>, <3>Okran’s Valley</3>, and <4>Wend</4> in squads of 1-4. They are members of the <5>Skeletons</5> faction": "<1>ホーリーネーションのロボット</1>は、<2>ノーザンコースト</2>、<3>オクラン・バレー</3>、<4>ウェンド</4>を 1～4 人の部隊で巡回している、名前が無作為に決まる、仲間になる可能性のあるキャラクターである。<5>スケルトン</5>の勢力の一員である",
+ "They have a 20% chance of having a bounty of c.2,000. They wear [Shoddy] armour (5% chance of [Standard]) and have weapons manufactured by <1>Skeleton Smiths</1>. They have a unique recruitment dialogue that may become available when they see a player character and the following conditions are met:": "20% の確率で 2,000 キャットの懸賞金がかけられている。[Shoddy]（見掛け倒し）の防具を着け（5% の確率で [Standard]（普通））、<1>スケルトン鍛冶師</1>の武器を持つ。仲間になる固有の会話があり、プレイヤーキャラクターを見かけ、次の条件を満たすと発生することがある：",
+ "They are in a squad consisting only of themselves (meaning, they spawned alone and without followers).": "部隊に自分しかいない（つまり、供を連れずに1人で出現した）。",
+ "They have never seen the player before.": "これまでプレイヤーを見たことがない。",
+ "They are not imprisoned.": "投獄されていない。",
+ "The player is not imprisoned.": "プレイヤーが投獄されていない。",
+ "The player is within talking range.": "プレイヤーが会話できる距離にいる。",
+ "The player is not inside a non-player town.": "プレイヤーが、プレイヤーのものではない町の中にいない。",
+ "The player is not the same race as them (meaning, not a Skeleton).": "プレイヤーが自分と同じ種族ではない（つまり、スケルトンではない）。",
+ "The player is not in combat and": "プレイヤーが戦闘中ではない。そして",
+ "Their Strength, Dexterity, Melee Attack, Melee Defence, Martial Arts, and Dodge are all less than 25 or the cumulative total of these statistics is less than 75. (In FCS this condition is named DC_IS_RECRUITABLE).": "自分の筋力、器用さ、近接攻撃、近接防御、武術、回避がすべて 25 未満であるか、これらのステータスの合計が 75 未満である。（FCS では、この条件は DC_IS_RECRUITABLE という名前である）。",
+ "This is a rare occurrence given their base statistics, which often causes them to exceed the recruitable threshold. If all the triggering conditions are met however and they see the player, they will say aloud “He/She saw me …” followed by “… Do what you will, human …” At that point, they can be clicked on to initiate further dialogue, just like when other NPCs make announcements. Offering to help them repair their damage in this dialogue (regardless of whether they actually have any injuries) and proclaiming defiance of the Holy Nation will result in recruitment. Stating that you just like helping people and have no hidden agenda though will result in the dialogue ending without recruitment.": "基本ステータスのために仲間にできる基準を超えることが多いので、これはまれにしか起こらない。ただし、すべての条件が満たされていて、プレイヤーを見かけると、「見られた……」と声に出し、続いて「……好きにするがいい、人間……」と言う。その時点で、他の NPC が何かを告げたときと同じように、クリックしてさらに会話を始められる。この会話で（実際に負傷しているかどうかにかかわらず）損傷の修理を手伝うと申し出て、ホーリーネーションへの反抗を宣言すると、仲間になる。しかし、人助けが好きなだけで下心はないと言うと、仲間にならずに会話が終わる。",
+ "There is a 48 internal hour cooldown after the Holy nation robot dialogue is triggered. If the dialogue “He/they saw me …” was played and criteria was not met, the interaction path to recruitment cannot occur and the player needs to wait the timer before trying to interact with another potential holy nation robot recruit.": "ホーリーネーションのロボットの会話が発生した後は、内部で 48 時間の待ち時間がある。「見られた……」の台詞が流れても条件を満たしていなかった場合、仲間にする流れにはならず、別のホーリーネーションのロボットに話しかけてみる前に、その時間が過ぎるのを待つ必要がある。",
+ "The dialogue to recruit these skeletons can only occur once per game/import, even if the skeleton in question meets all the recruitment criteria.": "こうしたスケルトンを仲間にする会話は、そのスケルトンがすべての条件を満たしていても、1回のゲーム/インポートにつき1度しか起こらない。",
+ "They are found roaming through <1>Wend</1>": "<1>ウェンド</1>をうろついているのが見つかる",
+ "You can try to recruit these (and many other) characters through a <1>Slave Recruit</1> exploit. If successful, the price to free a Holy Nation Robot from Slavers is c.20,000.": "<1>奴隷を仲間にする</1>裏技を使って、これら（および他の多く）のキャラクターを仲間にすることも試せる。成功した場合、ホーリーネーションのロボットを奴隷屋から解放する値段は 20,000 キャットである。"
+}

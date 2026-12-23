@@ -1,0 +1,21 @@
+{
+ "Mud Town": "マッドタウン",
+ "Restrictions": "制限",
+ "<1>Pacifiers</1> are characters found in various locations that can repair <2>relations</2> with their parent <3>faction</3> if the player has gotten on their bad side, for a price. They have a variable fee, demanding more for their services the worse the player’s relations are, ranging from c.15,000 to c.100,000. Some particularly bad instances may require multiple payments, as they have a limit to how much they can fix at a time.": "<1>調停者</1>は、さまざまな場所で見つかるキャラクターで、プレイヤーがその親となる<3>勢力</3>に嫌われた場合、金を払えば<2>関係</2>を修復してくれる。料金は一定ではなく、プレイヤーの関係が悪いほど高くなり、15,000 キャットから 100,000 キャットの間である。一度に修復できる量には限りがあるため、特にひどい場合は何度も払う必要がある。",
+ "There are also sometimes restrictions in place that will prevent the player from fixing their relations with certain factions. These generally involve things like being allied with their enemies, or the <1>killing/imprisonment</1> of important characters from their faction. The Pacifier will explain why he is refusing to provide service to the player if he does though, providing a clue as to what might be done to rectify the situation.": "特定の勢力との関係を修復できない制限がある場合もある。ふつう、敵と同盟していること、その勢力の重要なキャラクターを<1>殺害/投獄</1>したことなどが関わる。ただし、断る場合、調停者は理由を説明するため、どうすれば状況を正せるかの手がかりになる。",
+ "The list of the various pacifiers and their locations. If a chance is not specified at a location, it is a guaranteed spawn.": "さまざまな調停者とその場所の一覧。場所に確率が書かれていなければ、必ず出現する。",
+ "<1>Holy Nation</1> - <2>Shark</2>, <3>Waystations</3> (25% chance)": "<1>ホーリーネーション</1> - <2>シャーク</2>、<3>ウェイステーション</3>（確率 25%）",
+ "<1>Shek Kingdom</1> - <2>World’s End</2>, <3>Waystations</3> (25% chance)": "<1>シェク王国</1> - <2>ワールドエンド</2>、<3>ウェイステーション</3>（確率 25%）",
+ "<1>Traders Guild</1> - <2>Blister Hill</2>, <3>Waystations</3> (25% chance)": "<1>トレーダーズギルド</1> - <2>ブリスターヒル</2>、<3>ウェイステーション</3>（確率 25%）",
+ "<1>United Cities</1> - <2>Flats Lagoon</2>, <3>Waystations</3> (25% chance)": "<1>都市連合</1> - <2>フラットラグーン</2>、<3>ウェイステーション</3>（確率 25%）",
+ "These are the various restrictions that will prevent the use of the respective pacifier’s services.": "次のさまざまな制限に当てはまると、それぞれの調停者を利用できない。",
+ "Be allied with the <1>Traders Guild</1>": "<1>トレーダーズギルド</1>と同盟している",
+ "Be allied with the <1>United Cities</1>": "<1>都市連合</1>と同盟している",
+ "Be allied with <1>The Holy Nation</1>": "<1>ホーリーネーション</1>と同盟している",
+ "Be allied with the <1>Holy Nation</1>": "<1>ホーリーネーション</1>と同盟している",
+ "Be allied with the <1>Flotsam Ninjas</1>": "<1>浮浪ニンジャ</1>と同盟している",
+ "Be allied with the <1>Anti-Slavers</1>": "<1>反奴隷主義者</1>と同盟している",
+ "Be enemies with the <1>Traders Guild</1>": "<1>トレーダーズギルド</1>と敵対している",
+ "Be enemies with the <1>United Cities</1>": "<1>都市連合</1>と敵対している",
+ "Subsections of Restrictions": "「制限」の小見出し"
+}

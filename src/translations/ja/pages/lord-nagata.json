@@ -1,0 +1,17 @@
+{
+ "He has the Fearful <1>Personality</1>": "「臆病」の<1>性格</1>を持つ",
+ "Your stench of poverty sickens me, peasant!": "貴様の貧乏臭さには虫唾が走るわ、百姓！",
+ "Grovel for my forgiveness!": "這いつくばって許しを請え！",
+ "<1>Lord Nagata</1> is a noble of the <2>United Cities</2>. He can be found in <3>Sho-Battai</3> inside the <4>Noble House</4>, accompanied by 4 <5>Hooded Empire Noble Guards</5>. Nagata is probably the noble lord responsible for the player’s ruination in the backstory for the <6>Empire Citizen</6> start, where he deprived them of employment and sequestered their property.": "<1>ロード・ナガタ</1>は、<2>都市連合</2>の貴族である。<3>ショーバタイ</3>の<4>貴族の家</4>の中で、4人の<5>フードをかぶった帝国の近衛兵</5>とともに見つかる。「<6>帝国の市民</6>」の開始の生い立ちで、プレイヤーから職を奪い、財産を差し押さえて破滅に追い込んだ貴族は、おそらくナガタである。",
+ "He appears to be the governor of <1>Sho-Battai</1> and also has influence over <2>Port North</2>. He is a Scorchlander with unusually light skin.": "<1>ショーバタイ</1>の総督のようで、<2>ポート・ノース</2>にも影響力を持っている。肌が異様に明るいスコーチランド人である。",
+ "If Nagata is killed, Sho-Battai to become half-destroyed. If <1>Tengu</1> is also killed or imprisoned, then Sho-Battai falls under the control of <2>Empire Peasants</2>": "ナガタが殺されると、ショーバタイは半壊する。<1>テング</1>も殺害または投獄されていると、ショーバタイは<2>帝国の百姓</2>の支配下に入る",
+ "Alternatively, if Nagata, Tengu and <1>Boss Simion</1> have all been killed or imprisoned then <2>Sho-Battai is overrun by Cannibals</2>": "あるいは、ナガタ、テング、<1>ボス・シミオン</1>が全員殺害または投獄されると、<2>ショーバタイはカニバルに制圧される</2>",
+ "If Nagata, Tengu and <1>Lady Kana</1> are all killed or imprisoned while <2>Simion</2> is alive, then Port North becomes controlled by <3>Empire Peasants</3>": "<2>シミオン</2>が生きているうちに、ナガタ、テング、<1>レディー・カナ</1>が全員殺害または投獄されると、ポート・ノースは<3>帝国の百姓</3>の支配下に入る",
+ "Samurais will decrease frequency in <1>Heng</1>": "サムライの頻度が<1>ヘング</1>で下がる",
+ "If he is killed or imprisoned alongside with <1>Inaba</1>, <2>Yoshinaga</2>, <3>Sanda</3> and <4>Tengu</4> patrols of 4 to 13 <5>Samurai Rogues</5> start spawning in the following regions: <6>Northern Coast</6>, <7>Sinkuun</7>, <8>Skimsands</8>, <9>Stormgap Coast</9>, <10>The Eye</10>, <11>The Great Desert</11>, and <12>The Outlands</12>": "彼が、<1>イナバ</1>、<2>ヨシナガ</2>、<3>サンダ</3>、<4>テング</4>とともに殺害または投獄されると、4～13 人の<5>悪徒サムライ</5>の巡回部隊が次の地域に出現し始める：<6>ノーザンコースト</6>、<7>シンクーン</7>、<8>スキムサンド</8>、<9>ストームギャップ・コースト</9>、<10>ジ・アイ</10>、<11>グレート・デザート</11>、<12>アウトランド</12>",
+ "Nagata, <1>Sanda</1> and <2>Yoshinaga</2> all use the same army squads.": "ナガタ、<1>サンダ</1>、<2>ヨシナガ</2>は、いずれも同じ軍の部隊を使う。",
+ "Nagata, Inaba and Yoshinaga all use <1>Wakizashi</1> as their choice of weapon.": "ナガタ、イナバ、ヨシナガは、いずれも武器に<1>脇差</1>を使う。",
+ "Lord Nagata and <1>Lord Shiro</1> are the only nobles in UC that has 4 Hooded Empire Noble Guards instead of 5.": "都市連合の貴族の中で、フードをかぶった帝国の近衛兵が 5人ではなく 4人なのは、ロード・ナガタと<1>ロード・シロ</1>だけである。",
+ "The half-destroyed override of Sho-Battai won’t be triggered if just Tengu being dead while Nagata is alive, but if Kana is killed as well, it will switch to half-destroyed and malnourished.": "ナガタが生きているうちにテングだけが死んでも、ショーバタイの半壊のオーバーライドは起こらない。しかしカナも殺されると、半壊して食料不足の状態に切り替わる。",
+ "Out of all Nobles of the United Cities, <1>Lord Nagata</1> has the weakest combat skills.": "都市連合のすべての貴族の中で、<1>ロード・ナガタ</1>は戦闘の技能が最も低い。"
+}

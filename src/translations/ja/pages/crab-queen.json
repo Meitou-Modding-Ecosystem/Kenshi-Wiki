@@ -1,0 +1,15 @@
+{
+ "We crabbed are open minded people. Prove yourself. We have enemies in The Pits. Prove your loyalty to the crabs, and they will do so in return.": "我らクラブの民は心が広い。力を示すがいい。ザ・ピットには敵がいる。クラブへの忠誠を示せば、クラブもそれに応えよう。",
+ "The <1>Crab Queen</1> is the leader of the <2>Crab Raiders</2>. She can be found in the <3>Palace of the Crab Queen</3> in <4>Crab Town</4>. She has a bounty of c.40,000 from the <5>United Cities</5>, despite not having a bounty poster for her unlike the other pit gang leaders.": "<1>クラブクイーン</1>は、<2>クラブレイダー</2>の指導者である。<4>クラブの町</4>の<3>クラブクイーンの宮殿</3>で見つかる。ピットの他のギャングの指導者とは違って手配書はないが、<5>都市連合</5>から 40,000 キャットの懸賞金がかけられている。",
+ "This character can colour armour and clothing due to a <1>colour scheme</1> attached. The colour is different from her faction’s color as it is attached to this character rather than the faction.": "このキャラクターは、付随する<1>配色</1>により、防具や衣類に色を付けられる。勢力ではなくこのキャラクターに付いているため、勢力の色とは異なる。",
+ "The <1>Crab Queen</1> can be spoken to in order to secure an alliance with the Crab Raiders. This is done by declaring a positive opinion of <2>Crabs</2> when prompted.": "<1>クラブクイーン</1>と話すと、クラブレイダーと同盟を結べる。尋ねられたときに、<2>クラブ</2>に好意的な意見を述べればよい。",
+ "Saying that <1>Crabs</1> are dumb, or that you like eating them will lock you out of an alliance though you can still become allied through the <2>Crab Tournament</2>": "<1>クラブ</1>は馬鹿だとか、食べるのが好きだとか言うと、同盟を結べなくなる。ただし、<2>クラブトーナメント</2>を通じて同盟することはできる",
+ "If the Crab Queen is killed or imprisoned, Crab Town falls to the <1>Fishmen</1>": "クラブクイーンが殺害または投獄されると、クラブの町は<1>フィッシュマン</1>の手に落ちる",
+ "<1>Crab Village</1> falls to the <2>Reavers</2> if <3>Valamon</3> is alive, or <4>ruined</4> otherwise.": "<1>クラブの村</1>は、<3>バラモン</3>が生きていれば<2>リーバー</2>の手に落ち、そうでなければ<4>廃墟になる</4>。",
+ "Crab Raider patrols will cease to spawn in <1>Sniper Valley</1> and breakdown in <2>Greenbeach</2>, <3>Stobe’s Garden</3>, <4>The Crags</4>, <5>The Pits East</5>": "クラブレイダーの巡回部隊は<1>スナイパーバレー</1>に出現しなくなり、<2>グリーンビーチ</2>、<3>ストーブガーデン</3>、<4>クラッグ</4>、<5>ザ・ピット(東)</5>では散り散りになる",
+ "Patrols of Crab Raiders consisting of 8-14 <1>Crab Raiders</1> and 4-10 <2>Crabs</2> and a separate scouting force of 1-2 Crab Raiders and a Crab stop spawning, being replaced by a broken, malnourished squad of 1 Crab Raider with 3-5 slightly younger Crabs. The <3>Crab Tournaments</3> and the <4>Crabbed Ones</4> events will also cease to trigger.": "<1>クラブレイダー</1> 8～14 人と<2>クラブ</2> 4～10 匹からなる巡回部隊と、クラブレイダー 1～2 人とクラブ 1 匹の偵察隊は出現しなくなり、クラブレイダー 1 人とやや若いクラブ 3～5 匹の、散り散りになった食料不足の部隊に置き換わる。<3>クラブトーナメント</3>と<4>クラブの襲撃</4>のイベントも起こらなくなる。",
+ "(Requires Crab Queen to be alive)": "（クラブクイーンが生きている必要がある）",
+ "If <1>Valamon</1> is killed, <2>Ark</2> becomes overtaken by the <3>Crab Raiders</3> if the <4>Crab Queen</4> is alive.": "<1>バラモン</1>が殺されると、<4>クラブクイーン</4>が生きていれば、<2>アーク</2>は<3>クラブレイダー</3>に乗っ取られる。",
+ "If <1>Tsugi</1> is also killed, <2>Crab Raiders</2> will start spawning in <3>Stormgap Coast</3>": "<1>ツギ</1>も殺されると、<2>クラブレイダー</2>が<3>ストームギャップ・コースト</3>に出現し始める",
+ "If <1>Yoshinaga</1> is also killed, <2>Crab Raiders</2> will start spawning in <3>Heng</3>": "<1>ヨシナガ</1>も殺されると、<2>クラブレイダー</2>が<3>ヘング</3>に出現し始める"
+}

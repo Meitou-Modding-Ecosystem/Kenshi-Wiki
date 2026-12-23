@@ -1,0 +1,11 @@
+{
+ "Interaction": "やり取り",
+ "All visitors need to be checked for contraband before entry into town, outlander. I need to check your inventory.": "町に入る前に、訪問者は全員、禁制品の検査を受けてもらう。よそ者、所持品を見せてもらうぞ。",
+ "Sergeant performing a check.": "検査を行う軍曹。",
+ "<1>Samurai Gate Sergeants</1> are well-equipped static sentries for the <2>United Cities</2> that protect the entrances to their towns and lead the <3>Samurai Gate Guards</3> stationed there. They sometimes stop travelers to check for contraband.": "<1>サムライ門衛軍曹</1>は、<2>都市連合</2>の装備の整った動かない歩哨で、町の入り口を守り、そこに配置された<3>サムライ門衛</3>を率いている。旅人を呼び止めて禁制品を調べることがある。",
+ "It is likely that they are former <1>Samurai Sergeants</1> that earned the rank to be a gate guard given their title and similar but slightly stronger stats.": "その肩書きと、よく似ているがわずかに高いステータスからすると、門衛の地位を得た元<1>サムライ軍曹</1>と思われる。",
+ "There will always be 1 sergeant guarding the gate for major towns and small villages of the United Cities, regardless of if it is impoverished. There is also a sergeant guarding the gate to <1>Tengu’s Vault</1>": "都市連合の主要な町と小さな村では、貧しい状態かどうかにかかわらず、必ず 1人の軍曹が門を守っている。<1>テング収監所</1>の門を守る軍曹もいる",
+ "Occasionally a Samurai Gate Sergeant may attempt to stop the player in order to check their bags for illegal goods, usually they can be bribed unless the SGS has an Honorable <1>Personality</1>. If the Sergeant has a Dumb Personality, it is possible to bribe with smaller amount of money compared to other types. Conversely, if the guard has a Traitorous Personality, then the Sergeant will frame you if you don’t have any illegal goods.": "サムライ門衛軍曹が、違法な品がないか荷物を調べるため、プレイヤーを呼び止めようとすることがある。「高潔」の<1>性格</1>を持っていない限り、たいていは賄賂が効く。「愚か」の性格の軍曹には、他の性格よりも少ない金で賄賂が通る。逆に「裏切り」の性格の場合、違法な品を何も持っていなくても、濡れ衣を着せられる。",
+ "If one of the player’s characters is starving, the Sergeants will attempt to arrest them unless the player has at least 500 cats in their possession. It’s also possible to speak your way through the gates by choosing the right dialogue option if the guard has an Honorable Personality.": "プレイヤーのキャラクターの1人が飢えていると、少なくとも 500 キャットを持っていない限り、軍曹に逮捕されそうになる。軍曹が「高潔」の性格を持っていれば、正しい会話の選択肢を選んで、話して門を通してもらうこともできる。",
+ "If you reach a set negative reputation with UC, guards that don’t have Honorable or Dumb <1>Personality</1> will frame you.": "都市連合との関係が決まった値まで下がると、「高潔」や「愚か」の<1>性格</1>を持たない衛兵に濡れ衣を着せられる。"
+}

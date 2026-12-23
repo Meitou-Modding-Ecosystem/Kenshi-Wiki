@@ -1,0 +1,13 @@
+{
+ "This faction is always hostile when approaching the player.": "この勢力は、プレイヤーに近づくと常に敵対する。",
+ "The factions this faction has special relations with. Most others will use the default (0), bandits use (-100).": "この勢力が特別な関係を持つ勢力。それ以外のほとんどは初期値（0）を使い、盗賊は（-100）を使う。",
+ "Faction Leader": "勢力の指導者",
+ "And take only what you need. No more junky trinkets clogging our chest!": "必要な分だけ取るんだ。これ以上、がらくたの小物で俺たちの箱を詰まらせるな！",
+ "The <1>Swamp Ninjas</1> are a bandit faction from <2>The Swamp</2>. They are the rivals of the <3>Red Sabres</3> and can often be found fighting them. Nothing much is known about their history.": "<1>スワンプニンジャ</1>は、<2>スワンプ</2>の盗賊の勢力である。<3>レッドサーベル</3>のライバルで、戦っているのがよく見られる。その歴史についてはあまり知られていない。",
+ "The Swamp Ninjas can also be found in the <1>Swamp Ninja Base</1> which is in the <2>South Wetlands</2>. This is where their boss <3>Shade</3> can be found.": "スワンプニンジャは、<2>サウス・ウェットランド</2>にある<1>スワンプニンジャの基地</1>でも見られる。ここには、ボスの<3>シェード</3>がいる。",
+ "The Swamp Ninja uniform includes Dyed <1>Rag Shirts</1>, <2>Turtlenecks</2>, <3>Cargopants</3>, and <4>Swamp Ninja Masks</4>. They are armed with <5>Ninja Blades</5>, <6>Guardless Katanas</6> and sometimes <7>Tooth Picks</7>": "スワンプニンジャの制服は、染めた<1>ボロシャツ</1>、<2>タートルネック</2>、<3>カーゴパンツ</3>、<4>スワンプニンジャのマスク</4>などである。<5>ニンジャ刀</5>、<6>鍔無刀</6>、時には<7>つまようじ</7>で武装している",
+ "Swamp Ninja patrols can spawn in <1>South Wetlands</1> and <2>The Swamp</2>": "スワンプニンジャの巡回部隊は、<1>サウス・ウェットランド</1>と<2>スワンプ</2>に出現することがある",
+ "Killing or imprisoning <1>Shade</1> results in smaller squads for Swamp Ninja patrols.": "<1>シェード</1>を殺害または投獄すると、スワンプニンジャの巡回部隊が小さくなる。",
+ "Killing or imprisoning the <1>Red Sabre Boss</1> results in Swamp Ninja Squads increasing and <2>Swamp Ninja Jonin</2> will join patrols.": "<1>レッドサーベルのボス</1>を殺害または投獄すると、スワンプニンジャの部隊が増え、<2>スワンプニンジャ上忍</2>が巡回に加わる。",
+ "Depending on <1>World States</1>, this location can be controlled by this faction if <2>Big Grim</2> and <3>Big Al</3> are dead and <4>Shade</4> is alive.": "<1>ワールドステート</1>によっては、<2>ビッグ・グリム</2>と<3>ビッグ・アル</3>が死に、<4>シェード</4>が生きていると、この場所がこの勢力に支配されることがある。"
+}

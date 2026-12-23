@@ -21,13 +21,14 @@ test('a translation may reorder markup and keeps attributes, code and spaces aro
   assert.equal(html,'<div><p><code>x &lt; y</code> &amp; <a href="/x" id="a"><i>мясо</i> сырое</a></p><p>просто</p></div>');
 });
 test('a mark that stood after a text takes the form of the language',()=>{
-  const stops={'.':'。',':':'：'},after=(html,translation)=>{
+  const stops={'.':'。',':':'：',')':'）'},after=(html,translation)=>{
     const $=load(html,null,false),segments=[];eachSegment($.root()[0],segment=>segments.push(segment));
     replaceStop(segments[0],translation,stops);replaceSegment($,segments[0],translation);return $.html();
   };
   assert.equal(after('<p>See <a>Shek</a>.</p>','<1>シェク</1>を参照'),'<p><a>シェク</a>を参照。</p>');
   assert.equal(after('<p><b>Shek</b>: </p>','シェク'),'<p><b>シェク</b>：</p>');
   assert.equal(after('<p>Tall<sup>[1]</sup>.</p>','背が高い。'),'<p>背が高い。<sup>[1]</sup></p>');
+  assert.equal(after('<p>Bast (<a>Heng</a>).</p>','バスト（<1>ヘング</1>'),'<p>バスト（<a>ヘング</a>）。</p>');
   assert.equal(after('<p>Shek<br>.5</p>','シェク'),'<p>シェク<br>.5</p>');
 });
 test('a translation that loses markup or a number is refused',()=>{
