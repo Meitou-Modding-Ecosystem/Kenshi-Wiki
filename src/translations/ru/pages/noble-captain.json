@@ -1,0 +1,9 @@
+{
+ "COME NO CLOSER!": "БЛИЖЕ НИ ШАГУ!",
+ "APPROACH NOT THE NOBLE LORD!": "НЕ ПРИБЛИЖАТЬСЯ К БЛАГОРОДНОМУ ЛОРДУ!",
+ "Noble Captain leading procession": "Капитан во главе процессии",
+ "<1>Noble Captains</1> are elite members of the <2>United Cities</2>. Due to their title, it is unknown if they are in fact low-ranking nobles themselves, or simply veteran <3>Noble Guards</3>": "<1>Капитаны знати</1> — элитные бойцы <2>Союзных Городов</2>. Судя по титулу, неясно, сами ли они мелкие дворяне или просто опытные <3>стражники знати</3>",
+ "Regardless, they can be found in <1>Stormgap Coast</1>, <2>The Great Desert</2>, and <3>The Hook</3>, leading the entourage of <4>Noble Hunters</4>, shooting down any in their path.": "Так или иначе, их можно встретить в зонах <1>Берег грозового ущелья</1>, <2>Великая пустыня</2> и <3>Крюк</3>: они ведут свиту <4>Благородных охотников</4> и расстреливают всех на своём пути.",
+ "If a character gets too close and stops moving, the captains will consider them as terrorists and attack, if the Noble Hunter hasn’t already attacked them first.": "Если персонаж подойдёт слишком близко и остановится, капитаны сочтут его террористом и нападут, если Благородный охотник не нападёт первым.",
+ "Despite holding an arguably more important position within the UC’s hierarchy, Noble Captains are not as well equipped as <1>Samurai Captains</1> (with a 5% less chance of being equipped with better gear), though they are equally skilled in combat.": "Хотя капитан знати, пожалуй, занимает в иерархии Союзных Городов более важное место, снаряжён он хуже, чем <1>самурай-капитан</1> (шанс на снаряжение получше на 5% меньше), а в бою они одинаково умелы."
+}

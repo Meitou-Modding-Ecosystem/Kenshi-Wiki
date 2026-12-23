@@ -1,0 +1,8 @@
+{
+ "... Guess you're gonna be wanting to report me to the slavers, huh? I'm just a pitiful slave after all, ain't I?... Well, you're not sending me back there, roamer. I won't let you live to report me!... [They grab their weapon]...": "…Сейчас, небось, сдашь меня работорговцам, а? Я же всего лишь жалкий раб, верно?… Только обратно ты меня не отправишь, бродяга. Живым не уйдёшь, чтобы донести!… [Хватается за оружие]…",
+ "<1>Slave Escapee</1> is a randomly named <2>Generic Recruit</2>. They are a member of the <3>Slaves</3> faction. If found alone, they can be spoken to for a chance to join the player faction.": "<1>Беглый раб</1> — <2>обычный рекрут</2> со случайным именем. Принадлежит к фракции <3>Рабы</3>. Если он один, с ним можно поговорить: есть шанс, что он вступит во фракцию игрока.",
+ "They can be found in <1>Bast</1> and <2>The Eye</2> in squads of 1 to 5 characters.": "Они бродят в зонах <1>Мочалка</1> и <2>Глаз</2> отрядами от 1 до 5.",
+ "They commonly have a Smart or Brave <1>Personality</1> and after recruited have the “Player CIVILIAN” Dialogue Package.": "<1>Характер</1> чаще всего умный или храбрый, после вербовки используется диалоговый пакет \"Player CIVILIAN\".",
+ "Any": "Любой",
+ "Escape slave Empire": "Escape slave Empire"
+}

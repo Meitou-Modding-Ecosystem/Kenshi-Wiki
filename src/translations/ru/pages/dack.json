@@ -1,0 +1,8 @@
+{
+ "Exiles make me nervous, <1>Quin</1>. Why is he in the Black Desert?": "Не нравятся мне изгнанники, <1>Куин</1>. Что он делает в Чёрной пустыне?",
+ "Is he a spy for the humans? Did they hack his CPU?": "Он шпионит для людей? Они взломали его ЦПУ?",
+ "Dack, upon seeing a Skeleton Player Character": "Дак при виде персонажа-скелета",
+ "<1>Dack</1> is a member of the <2>Skeletons</2> faction. They can be found in <3>Scraphouse</3>": "<1>Дак</1> принадлежит к фракции <2>«Скелеты»</2>. Его можно найти в <3>Хламилище</3>",
+ "He has a tendency to hoard shiny items, to the annoyance of <1>Quin</1>": "Он тащит всё, что блестит, чем раздражает <1>Куина</1>",
+ "<1>Dack</1> doesn’t actually have a unique dialogue package, as the dialogues that trigger his comments are all assigned to <2>Quin</2> instead.": "Собственного диалогового пакета у <1>Дака</1> нет: диалоги, в которых звучат его реплики, привязаны к <2>Куину</2>."
+}

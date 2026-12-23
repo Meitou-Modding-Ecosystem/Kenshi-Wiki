@@ -1,0 +1,7 @@
+{
+ "Interaction": "Взаимодействие",
+ "<1>Vigilante Chiefs</1> are members of the <2>Rebel Swordsmen</2> faction. They act as the Police Chiefs for towns controlled by the <3>Empire Peasants</3> in the northeastern territories.": "<1>Главы дружины</1> принадлежат к <2>Мятежным мечникам</2>. В северо-восточных городах под властью <3>Имперских селян</3> они заменяют шефов полиции.",
+ "The Vigilante Chiefs use the dialogue of standard Police Chiefs. This means they can potentially have unique dialogues for turning in many same bounties as under the <1>United Cities</1> and use the same legal system as they do.": "Диалоги у них те же, что и у обычных шефов полиции. Поэтому при сдаче многих преступников могут звучать те же особые реплики, что и в <1>Союзных Городах</1>, и правовая система у них общая.",
+ "They spawn with a bounty ranging from c.2,500 to c.3,500. They wear [Standard] armour (5% chance of [High]) and have weapons manufactured by <1>Ancient</1>": "За них назначена награда от 2 500 до 3 500 к. Броня: [Стандартный] (шанс 5% на [Высокий]). Изготовитель оружия: <1>Древние</1>",
+ "<1>Vigilante Chiefs</1> act as <2>Police Chiefs</2> for Empire Peasant controlled towns. As such, bounties can be turned over to them.": "<1>Главы дружины</1> выполняют роль <2>шефов полиции</2> в городах Имперских селян. Поэтому преступников можно сдавать им."
+}

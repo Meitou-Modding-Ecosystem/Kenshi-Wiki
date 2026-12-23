@@ -1542,7 +1542,20 @@
   "EEEEEEEEEH!": "И-И-И-И-И-ИХ!",
   "Look a little short on bodyguards there, outlander. Place is crawling with bandits, make sure to be careful.": "Маловато у вас телохранителей, чужеземец. Тут всё кишит бандитами, будьте осторожны.",
   "Patrols of Samurai have a chance of talking to the player, where they will remark on the player being short on bodyguards. They will then offer to escort the player, and if accepted will bodyguard the player for 2 hours.": "Патруль самураев может заговорить с игроком и заметить, что у него мало телохранителей. Затем они предложат проводить его и, если согласиться, будут охранять 2 часа.",
-  "... You look half starved, outlander... You know poverty is illegal in United City land, correct?": "…Вы, похоже, умираете с голоду, чужеземец… Вы ведь знаете, что бедность на землях Союзных Городов вне закона?"
+  "... You look half starved, outlander... You know poverty is illegal in United City land, correct?": "…Вы, похоже, умираете с голоду, чужеземец… Вы ведь знаете, что бедность на землях Союзных Городов вне закона?",
+  "Noble guardsmen, outta the way!": "Благородные стражи, прочь с дороги!",
+  "You just need the raw Building Materials, or sometimes Iron Plates. You can't just plonk down anywhere though, you'll have to find a nice spot out in the wilds where you won't bother anyone, or maybe buy a building here in town.": "Нужны только стройматериалы, иногда железные листы. Но где попало не построишься: придётся найти хорошее местечко в глуши, где никому не помешаешь, или, может, купить дом здесь, в городе.",
+  "Trader answering an engineering question": "Торговец отвечает на вопрос о строительстве",
+  "empty": "пусто",
+  "Western regions of <1>Border Zone</1>, <2>Dreg</2>, <3>Flats Lagoon</3>, <4>Okran’s Pride</4>, <5>Okran’s Valley</5>, <6>Skinner’s Roam</6>, <7>Stenn Desert</7>, <8>The Swamp</8>, <9>Flats Lagoon</9>": "Западные зоны: <1>Пограничная зона</1>, <2>Обломки</2>, <3>Ровная лагуна</3>, <4>Окранова гордость</4>, <5>Окранова долина</5>, <6>Скорняков край</6>, <7>Пустыня Стэнн</7>, <8>Болото</8>, <9>Ровная лагуна</9>",
+  "Eastern Regions of <1>Sinkuun</1>, <2>The Great Desert</2>, <3>The Eye</3>": "Восточные зоны: <1>Синкаан</1>, <2>Великая пустыня</2>, <3>Глаз</3>",
+  "Looking to trade?": "Поторгуем?",
+  "Unique CPU": "Уникальный ЦПУ",
+  "They have a random <1>Personality</1> and after recruited have the “Player TOUGH Merc” Dialogue Package. They wear no armour and have weapons manufactured by <2>Ancient</2>": "<1>Характер</1> случайный, после вербовки используется диалоговый пакет \"Player TOUGH Merc\". Брони нет, изготовитель оружия: <2>Древние</2>",
+  "They have a random <1>Personality</1> and after recruited have the “Player TOUGH Merc” Dialogue Package.": "<1>Характер</1> случайный, после вербовки используется диалоговый пакет \"Player TOUGH Merc\".",
+  "Faction-based": "Зависит от фракции",
+  "Short Cleaver": "Короткий тесак",
+  "Shopkeeper greeting": "Приветствие лавочника"
  },
  "patterns": [
   [
