@@ -1,0 +1,23 @@
+{
+ "Stone Processing": "Обработка камня",
+ "Stone Mines": "Каменоломни",
+ "Stone Processors": "Обработка Камня (постройка)",
+ "Iron Refining": "Обработка железа",
+ "Ore Drills": "Буры для руды",
+ "Iron Refineries": "Постройки «Обработка железа»",
+ "Steel Refineries": "Постройки «Обработка стали»",
+ "Copper Refining": "Обработка меди",
+ "<1>Industry Buildings</1> are buildings which turn raw materials into refined items. These buildings do not require a crafting queue to be used by characters.": "<1>Промышленные постройки</1> превращают сырьё в готовые материалы. Очередь изготовления для работы в них не нужна.",
+ "Early game, most <1>Construction</1> requires Building Materials. These can be purchased from a Trader but can easily be researched and crafted inside a Player Outpost.": "В начале игры <1>строительство</1> чаще всего требует стройматериалов. Их можно купить у торговца, но легко исследовать и делать самому на форпосте.",
+ "<1>Raw Stone</1> can be mined from a <2>Stone Mine</2>. Stone Mines can be upgraded with the research.": "<1>Камень</1> даёт постройка <2>Каменоломня</2>. Её можно улучшить с помощью исследований.",
+ "Stone can be processed into <1>Building Materials</1> with a <2>Stone Processor</2>": "Из камня делают <1>стройматериалы</1>, для этого нужна постройка <2>Обработка Камня</2>",
+ "<1>Raw Iron</1> can be mined from an Iron Deposit in most Regions. These Deposits can be found through <2>Prospecting</2>": "<1>Железная руда</1> добывается из месторождений железа, которые есть почти везде. Найти их помогает <2>геологоразведка</2>",
+ "Characters can build an <1>Ore Drill</1> after researching <2>Ore Drill</2>. These Ore Drills can be built in areas away from Iron Deposits. After researching <3>Fully Automatic Ore Drill</3>, these Ore Drills no longer require workers.": "Персонажи могут построить <1>бур для руды</1>, исследовав технологию <2>«Бур для руды»</2>. Такие буры можно ставить вдали от месторождений железа. После исследования <3>«Полностью автоматический бур для руды»</3> работники им больше не нужны.",
+ "<1>Iron Plates</1> can be created by refining Raw Iron. After researching <2>Iron Plates</2>, characters can build an <3>Iron Refinery</3>": "<1>Железные листы</1> делают из железной руды. После исследования <2>«Железные листы»</2> можно построить <3>обработку железа</3>",
+ "<1>Steel Bars</1> can be created by further refining Iron Plates. After researching <2>Steel Bars</2>, characters can build a <3>Steel Refinery</3>": "<1>Слитки стали</1> делают из железных листов. После исследования <2>«Слитки стали»</2> можно построить <3>обработку стали</3>",
+ "<1>Raw Copper</1> can be mined from a Copper Deposit in most Regions. These Deposits can be found through <2>Prospecting</2>": "<1>Медная руда</1> добывается из месторождений меди, которые есть почти везде. Найти их помогает <2>геологоразведка</2>",
+ "At an <1>Electrical Workbench</1>, characters can turn <2>Raw Copper</2> into <3>Electrical Components</3>. This workstation trains the <4>Science</4> skill while in use.": "Там, где стоит <1>верстак для электрики</1>, <2>медная руда</2> превращается в <3>электродетали</3>. Работа за ним тренирует навык <4>Наука</4>.",
+ "This workbench can be built after researching <1>Electrical Crafting</1>": "Этот верстак можно построить после исследования <1>«Изготовление электрики»</1>",
+ "At a <1>Copper Alloy Bench</1>, characters can turn <2>Raw Copper</2> and <3>Iron Plates</3> into <4>Copper Alloy Plates</4>. This workstation trains the <5>Engineer</5> skill while in use.": "Там, где стоит <1>верстак для меди</1>, <2>медная руда</2> и <3>железные листы</3> превращаются в <4>пластины медного сплава</4>. Работа за ним тренирует навык <5>Инженер</5>.",
+ "This workbench can be built after researching <1>Copper Alloys</1>": "Этот верстак можно построить после исследования <1>«Медные сплавы»</1>"
+}
