@@ -1,0 +1,22 @@
+{
+ "Desert-dust-swirls WEATHER": "沙漠尘旋天气",
+ "The other one is still running here. Watch out for the sky.": "另一个还在这里运转。小心天空。",
+ "<1>Venge</1> consists of heated valleys and mountains. The most distinctive feature of Venge are the laser beams that damage anyone who is not wearing 100% <2>Burn resistance</2> armor (except the <3>Skeletons</3>) with cut damage.": "<1>复仇之谷</1>由灼热的山谷和山脉组成。复仇之谷最显著的特征是激光束，它会对任何没有穿戴 100% <2>灼烧抗性</2>铠甲的人（<3>骨人</3>除外）造成切割伤害。",
+ "Player characters may also comment that Venge is “where the gutters come to hunt for spiders.” Although <1>Beak Things</1> and <2>Blood Spiders</2> as well as <3>Iron Spiders</3> can spawn in this area, the primary dangers are large squads of <4>Weak Thralls</4> (likely originating from <5>Tower of Abuse</5>": "玩家角色也可能会评论说，复仇之谷是“喙嘴兽来猎捕蜘蛛的地方”。虽然<1>喙嘴兽</1>和<2>血之蜘蛛</2>以及<3>铁之蜘蛛</3>会在该地区刷新，但主要的危险是大批的<4>低等奴隶</4>（很可能来自<5>虐待之塔</5>",
+ "This place is also a biome where 3 control towers as well as a <1>Ruined Waystation</1> can be found.": "这里也是一个可以找到3座控制塔以及一座<1>废弃的中继站</1>的生态区。",
+ "Skeleton player characters will remark that this zone’s burning beams from above are a result of “The other Eye” which is “still running”, likely referring to the one in <1>The Eye</1> where it’s largely harmless.": "骨人玩家角色会说，该区域从上方射下的灼热光束来自“另一只眼”，它“仍在运转”，很可能指的是<1>目之地</1>里那座基本无害的装置。",
+ "There are no <1>Major Towns</1> in Venge. This zone does not spawn <2>Nests</2> or Camps.": "复仇之谷没有<1>主要城镇</1>。该区域不会刷新<2>巢穴</2>或营地。",
+ "<1>Weak Thralls</1>) {40} (If at least <2>Ponk</2> OR <3>Screamer</3> is alive) {40}": "<1>低等奴隶</1>）{40}（如果<2>庞克</2>或<3>尖叫者</3>中至少一人存活）{40}",
+ "Small Blood Spiders {2} (1 ~ 3 <1>Blood Spiders</1> aged 90) {2}": "Small Blood Spiders {2}（1 ~ 3只年龄 90 的<1>血之蜘蛛</1>）{2}",
+ "Robot Spiders Static {1 ~ 2 <1>Iron Spiders</1> aged 100) {1}": "Robot Spiders Static（1 ~ 2只年龄 100 的<1>铁之蜘蛛</1>）{1}",
+ "Though this area has some fertile land, the majority of the region sits at 0% fertility.": "虽然该地区有一些肥沃的土地，但大部分地区的肥沃度为 0%。",
+ "This zone has the ‘venge’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "该区域使用“venge”季节。季节可能带来有害的<1>天气效果</1>，也可能只是视觉效果。",
+ "Desert Calm hot 0.6": "沙漠平静，炎热 0.6",
+ "Venge beams": "复仇之谷光束",
+ "If you do not want to risk the lasers, it is best to venture this zone at night since the lasers only come on during the day. The best time to head into Venge would be 23:00, and the best time to find cover would be 05:00.": "如果你不想冒被激光击中的风险，最好在夜间前往该区域，因为激光只在白天出现。前往复仇之谷的最佳时间是 23:00，寻找掩体的最佳时间是 05:00。",
+ "When a character is inside of a building, they will not take damage from the beams. This includes being on the top floor. Care should be taken, though, when loading a save, as if a beam happens to spawn on top of a character, they <1>will</1> take damage for a short time until the game registers that the unit is indoors.": "当角色在建筑内部时，不会受到光束伤害。这也包括在顶层的时候。不过读取存档时应当小心，因为如果光束恰好在角色头顶刷新，他们<1>会</1>短暂受到伤害，直到游戏识别到该单位在室内。",
+ "This will deal a few hit points at most. It should not be lethal.": "这最多只会造成几点生命值的伤害，应该不会致命。",
+ "When building an outpost, you are not safe from dangers tied with other factions - Holy Nation and Reavers can summon a raid from the moment you build first shack. Sometimes beams will leave enemies unharmed - so it is advised to have at least one good athlete and evacuate the others in case of a raid. Bait enemies by running around in circles, while waiting for laser beams to appear and do the job of defending the base.": "建造前哨站时，你并不能免于与其他派系有关的危险——从你建起第一间棚屋的那一刻起，圣国和掠夺者就可能发动袭击。有时光束不会伤到敌人，因此建议至少有一名跑得快的角色，并在袭击发生时疏散其他人。绕圈奔跑引诱敌人，同时等待激光束出现，由它们来完成保卫基地的工作。",
+ "A partial remains of a Behemoth can be found at the southern part close to Stobe’s Gamble.": "在靠近斯托伯的冒险的南部，可以找到一具巨兽的部分残骸。",
+ "<1>Ponk</1> and <2>Screamer the False</2> influence <3>Weak Thrall</3> spawns.": "<1>庞克</1>和<2>虚伪尖叫者</2>会影响<3>低等奴隶</3>的刷新。"
+}

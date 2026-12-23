@@ -1,0 +1,19 @@
+{
+ "Treasure Hunters Aggressive (3 ~ 13 <1>Drifters</1>": "Treasure Hunters Aggressive（3 ~ 13名<1>漂流者</1>",
+ "Scavengers {1} (<1>Gutterhead</1> alive)": "Scavengers {1}（<1>喙嘴兽首</1>存活）",
+ "This zone has the ‘the pits’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "该区域使用“the pits”季节。季节可能带来有害的<1>天气效果</1>，也可能只是视觉效果。",
+ "<1>The Pits</1> is a zone in the Southeast quarter of the map, making it within the “Forbidden Zone”. It is frequently home to fights between the <2>Skeleton Bandits</2> and the <3>Crab Raiders</3>": "<1>极恶之地</1>是地图东南部的一个区域，因而位于“禁区”之内。<2>骨人土匪</2>和<3>螃蟹掠夺者</3>经常在这里交战",
+ "<1>Fishmen</1> from <2>Fishman Island</2> will appear in this zone and can sometimes be seen kidnaping organic characters from the frequent fighting in the area. If <3>Elder</3> is imprisoned or killed, the <4>Skin Bandits</4> will also take part in the kidnapping of organic characters.": "来自<2>鱼形人之岛</2>的<1>鱼形人</1>会出现在该区域，有时可以看到它们从该地区频繁的战斗中绑架有机体角色。如果<3>长者</3>被囚禁或被杀，<4>人皮土匪帮</4>也会参与绑架有机体角色。",
+ "<1>Drifters</1> from <2>Stobe’s Gamble</2> will also appear here but won’t always be friendly, as some of these groups will attack strangers on sight.": "来自<2>斯托伯的冒险</2>的<1>漂流者</1>也会出现在这里，但他们并不总是友好，因为其中一些团伙见到陌生人就会攻击。",
+ "There are no <1>Major Towns</1> in The Pits. This zone does not spawn <2>Nests</2> or Camps.": "极恶之地没有<1>主要城镇</1>。该区域不会刷新<2>巢穴</2>或营地。",
+ "Crab Raiders Patrol {20} (<1>Crab Queen</1> alive)": "Crab Raiders Patrol {20}（<1>螃蟹女王</1>存活）",
+ "Crab Raiders Broken {10} (<1>Crab Queen</1> dead)": "Crab Raiders Broken {10}（<1>螃蟹女王</1>死亡）",
+ "Skeleton Bandits Patrol {15} (<1>Elder</1> alive)": "Skeleton Bandits Patrol {15}（<1>长者</1>存活）",
+ "Skeleton Bandits Patrol Broken {5} (<1>Elder</1> dead)": "Skeleton Bandits Patrol Broken {5}（<1>长者</1>死亡）",
+ "Fishman Patrol {5} (<1>King Gurgler</1> alive)": "Fishman Patrol {5}（<1>鱼形人国王</1>存活）",
+ "Landbat Squad (1 ~ 10 <1>Landbats</1>": "Landbat Squad（1 ~ 10名<1>陆地蝙蝠</1>",
+ "Treasure Hunters (3 ~ 13 <1>Drifters</1>": "Treasure Hunters（3 ~ 13名<1>漂流者</1>",
+ "<1>Skin Bandits</1> - If <2>Elder</2> is dead and <3>Savant</3> is alive. {5}": "<1>人皮土匪帮</1> - 如果<2>长者</2>死亡而<3>学者</3>存活。{5}",
+ "Unlike the ones in Stobe’s Gamble, some Drifter groups will attack strangers on sight. Avoid them if you’re not strong enough": "与斯托伯的冒险的漂流者不同，一些漂流者团伙见到陌生人就会攻击。如果你不够强，请避开他们",
+ "Killing or imprisoning Elder makes this Zone even more dangerous if you’re not a Skeleton.": "如果你不是骨人，杀死或囚禁长者会使该区域更加危险。"
+}

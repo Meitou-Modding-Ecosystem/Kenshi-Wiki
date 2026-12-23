@@ -1,0 +1,15 @@
+{
+ "Gorillos {1}": "Gorillos {1}",
+ "Swamp Turtle Squad {1}": "Swamp Turtle Squad {1}",
+ "This zone has the ‘royal valley’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "该区域使用“royal valley”季节。季节可能带来有害的<1>天气效果</1>，也可能只是视觉效果。",
+ "<1>The Unwanted Zone</1> fully lives up to its name, unless players have very skilled fighters and are in need of <2>Animal Skins</2> or <3>Raw Meat</3>. It is densely populated by <4>Beak Things</4> and <5>Crabs</5>, and they often come into conflicts with one another. There are many Nests in this Zone, making it a good source of <6>Crab Eggs</6> and <7>Beak Thing Eggs</7>": "<1>厌恶区域</1>完全名副其实，除非玩家拥有非常熟练的战士，并且需要<2>动物皮毛</2>或<3>肉原料</3>。这里密集地栖息着<4>喙嘴兽</4>和<5>螃蟹</5>，它们经常互相冲突。该区域有许多巢穴，因此是<6>螃蟹卵</6>和<7>喙嘴兽蛋</7>的良好来源",
+ "Players hoping for a good path from <1>Stobe’s Gamble</1> (home to the <2>Anti-Slavers</2>) to <3>The Outlands</3> (home of Anti-Slaver recruit <4>Bo</4>) are recommended to go around this Zone or have a member capable of using a <5>Falling Sun</5> or other anti-Beak Thing weaponry to deal with the abundant and fast-running <6>Gutters</6> in these areas.": "如果玩家希望找到一条从<1>斯托伯的冒险</1>（<2>反奴隶主联盟</2>的所在地）前往<3>偏远之地</3>（反奴隶主联盟可招募角色<4>玻</4>的所在地）的好路线，建议绕过该区域，或者带上一名能使用<5>落日</5>或其他克制喙嘴兽武器的成员，以对付这些地区里数量众多、奔跑迅速的<6>喙嘴兽</6>。",
+ "Alternatively, the players could venture through the neighboring <1>Venge</1>, albeit they are recommended to wear <2>Dustcoat</2> or travel at night to not be burnt.": "或者，玩家也可以冒险穿过邻近的<1>复仇之谷</1>，不过建议穿上<2>防尘外衣</2>或在夜间行进，以免被灼烧。",
+ "There are no <1>Major Towns</1>, <2>Minor Outposts</2>, or Ancient Locations in The Unwanted Zone. This zone does not spawn Camps.": "厌恶区域没有<1>主要城镇</1>、<2>小型前哨站</2>或古代地点。该区域不会刷新营地。",
+ "are temporary locations which can spawn randomly and typically belong to <1>Animals</1>. The zone has a max number nest of 22.": "是可能随机刷新的临时地点，通常属于<1>动物</1>。该区域的巢穴上限为22个。",
+ "These are squads which spawn without being tied to a location, camp, or nest. This list is in order of likelihood. <1>(1.5x</1> multiplier**)**": "这些小队的刷新不与地点、营地或巢穴绑定。列表按可能性排序。<1>（1.5x</1> 倍率**）**",
+ "Crab Wander Solo (1 <1>Crab</1> aged 90) {3}": "Crab Wander Solo（1只年龄 90 的<1>螃蟹</1>）{3}",
+ "Crab Wander Group (5 ~ 10 <1>Crabs</1> aged 60) {3}": "Crab Wander Group（5 ~ 10只年龄 60 的<1>螃蟹</1>）{3}",
+ "Swamp Duck Small Mobs Aggressive (3 ~ 12 <1>Swamp Raptors</1> aged 80) {3}": "Swamp Duck Small Mobs Aggressive（3 ~ 12只年龄 80 的<1>沼泽速龙</1>）{3}",
+ "Given the density of Beak Things in this area, it is possible that some of the Beak Things found in the neighboring Venge were migrated away from this area.": "鉴于该地区喙嘴兽的密度，在邻近的复仇之谷中发现的一些喙嘴兽可能是从该地区迁徙过去的。"
+}

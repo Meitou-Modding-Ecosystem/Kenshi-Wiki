@@ -1,0 +1,13 @@
+{
+ "Robotic Side": "机器人一侧",
+ "Holy Nation Side": "圣国一侧",
+ "<1>Narko’s Trap</1> is a <2>Minor Outpost</2> controlled by <3>The Holy Nation</3>. Due to their hatred and fear of ancient technologies, the Holy Nation have set up a small military outpost around the only known ancient laboratory in their territory, to prevent would-be thieves and tech hunters from purloining the forbidden knowledge within.": "<1>娜尔可陷阱</1>是由<3>圣国</3>控制的<2>小型前哨站</2>。由于憎恨并恐惧古代科技，圣国在其领土内唯一已知的古代实验室周围设立了一处小型军事前哨，以防止盗贼和科技猎人窃取其中的禁忌知识。",
+ "This location can be discovered by travelling here or through reading the <1><2>Secret Holy Nation Documents</2></1>": "可以通过前往当地或阅读<1><2>机密圣国文件</2></1>来发现该地点",
+ "The location itself consists of two parts: the Holy Nation military base manned by <1>unique paladins</1>, who will immediately attack and remove any intruders and/or Agents of Narko from the premises, and, more importantly, an <2>Ancient Tech Lab</2> called <3>Narko’s Evil Tower</3>": "该地点本身由两部分组成：由<1>特殊圣骑士</1>驻守的圣国军事基地，他们会立即攻击并驱逐任何入侵者和/或娜尔可的爪牙；以及更重要的，一座名为<3>娜尔可的邪恶之塔</3>的<2>古代科技实验室</2>",
+ "The lab itself is walled in and is home to hostile <1>Security Spiders</1>, which can be defeated, snuck past, or left for any paladins in pursuit. Aside from the normal ancient lab loot, the tower has a high amount of possible <2>Research Artifacts</2>, including <3>AI Cores</3>, as well as a guaranteed <4>Map of the Ashlands</4>": "实验室本身有围墙环绕，里面有敌对的<1>安全蜘蛛</1>，可以击败它们、从旁潜行通过，或留给追来的圣骑士对付。除了普通的古代实验室战利品之外，塔内还可能有大量<2>研究文物</2>，包括<3>人工智能核心</3>，以及一张必定出现的<4>灰烬之地地图</4>",
+ "Note that due to the proximity of this location to the <1>Deadlands</1>, characters can get hit by acid rain if they accidentally move too far.": "请注意，由于该地点靠近<1>死亡之地</1>，角色如果不小心走得太远，可能会被酸雨淋到。",
+ "Border between <1>Skinner's Roam</1> and <2>Iron Valleys</2>": "<1>剥皮人的漫游</1>与<2>铁之谷</2>的交界处",
+ "If the player is allied with The Holy Nation (50+ relations), the players squad can get inside <1>Narko’s Evil Tower</1> without repercussions.": "如果玩家与圣国结盟（关系50以上），玩家的小队可以进入<1>娜尔可的邪恶之塔</1>而不会有任何后果。",
+ "This place is one of the few places (like <1>Watchtower</1>) of <2>The Holy Nation</2> that has no overrides, the inhabitants will stay the same regardless of the status <3>of</3> <4>their</4> <5>leaders</5>": "这里是<2>圣国</2>少数没有城镇变化的地点之一（如同<1>望楼</1>），无论他们<5>领袖</5><3>的</3><4>状况</4>如何，居民都保持不变",
+ "You can bypass the wall and avoid fighting the Paladins by placing a <1>Camp Bed</1> on the other side of the wall, as close to it as possible. Then lie down in the bed to pass through the wall. A good place to do this is near the ramp at <2>Narko’s Evil Tower</2>": "你可以在墙的另一侧尽可能靠近墙的地方放置一张<1>露营床</1>，从而绕过围墙并避免与圣骑士战斗。然后躺到床上，就能穿过围墙。在<2>娜尔可的邪恶之塔</2>的坡道附近做这件事很合适"
+}

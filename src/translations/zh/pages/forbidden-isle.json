@@ -1,0 +1,14 @@
+{
+ "Garrus": "加鲁兽",
+ "Located east of <1>Stormgap Coast</1>, the <2>Forbidden Isle</2> is a hostile and miserable place. Inhabited by legions of <3>Iron Spiders</3>, likely originating from the <4>Spider Factory</4> situated in the middle of the isle and aggressive <5>Tech Hunters</5> who wish to lay claim to the lost secrets, this small land mass should be explored by either the mad or the courageous.": "<2>禁岛</2>位于<1>风暴口海岸</1>以东，是一个充满敌意、令人痛苦的地方。这里盘踞着成群的<3>铁之蜘蛛</3>（很可能来自岛屿中央的<4>蜘蛛工厂</4>），以及想要占有失落秘密的具有攻击性的<5>科技猎人</5>，只有疯子或勇者才应该探索这片小陆地。",
+ "Aside from the hostile enemies, there is often a blanket of acid rain that covers the island making exploration even more perilous without the proper protective gear.": "除了敌对的敌人之外，岛上经常笼罩着酸雨，没有合适的防护装备，探索会更加危险。",
+ "There are no <1>Major Towns</1> or <2>Minor Outposts</2> in the Forbidden Isle. This zone does not spawn <3>Nests</3> or Camps.": "禁岛没有<1>主要城镇</1>或<2>小型前哨站</2>。该区域不会刷新<3>巢穴</3>或营地。",
+ "Robot Spider Army Forbidden {10} (4 ~ 12 <1>Iron Spiders</1> aged 100) (<2>Spider Foreman</2> alive)": "Robot Spider Army Forbidden {10}（4 ~ 12只年龄 100 的<1>铁之蜘蛛</1>）（<2>蜘蛛工头</2>存活）",
+ "Robot Spider Static Forbidden {10} (1 <1>Iron Spiders</1> aged 100) (<2>Spider Foreman</2> dead)": "Robot Spider Static Forbidden {10}（1只年龄 100 的<1>铁之蜘蛛</1>）（<2>蜘蛛工头</2>死亡）",
+ "Tech Hunter Ruins (1 ~ 5 <1>Tech Hunter Ruins</1>": "Tech Hunter Ruins（1 ~ 5名<1>科技猎人废墟</1>",
+ "Wild Goats Forbidden {10} (<1>Spider Foreman</1> dead)": "Wild Goats Forbidden {10}（<1>蜘蛛工头</1>死亡）",
+ "Wild Pack Beast Family Forbidden {4} (<1>Spider Foreman</1> dead)": "Wild Pack Beast Family Forbidden {4}（<1>蜘蛛工头</1>死亡）",
+ "This zone has the ‘random acid’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "该区域使用“random acid”季节。季节可能带来有害的<1>天气效果</1>，也可能只是视觉效果。",
+ "Light rain ACID": "小雨（酸性）",
+ "After the <1>Spider Foreman</1> is killed, wild goats and garru can become homeless spawns.": "<1>蜘蛛工头</1>被杀后，野生山羊和加鲁兽可能成为无家可归者刷新。"
+}

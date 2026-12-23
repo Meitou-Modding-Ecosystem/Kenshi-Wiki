@@ -1,0 +1,17 @@
+{
+ "I don't like this place, feels like I'm being watched.": "我不喜欢这地方，总觉得有人在盯着我。",
+ "These are squads which spawn without being tied to a location, camp, or nest. This list is in order of likelihood. Values listed are their relative chance to spawn.": "这些小队的刷新不与地点、营地或巢穴绑定。列表按可能性排序。所列数值是它们的相对刷新几率。",
+ "We should run.": "我们该跑了。",
+ "<1>Sniper Valley</1> is a zone in the southeastern corner of the continent, near the <2>Ashlands</2>": "<1>狙击手山谷</1>是位于大陆东南角、靠近<2>灰烬之地</2>的一个区域",
+ "It’s likely named after its frequent presence of <1>Sniperbots</1>. It’s also notable for being one of the few regions where <2>Leviathans</2> may be present.": "它很可能因经常出现的<1>骨人狙击手</1>而得名。它的另一个显著之处在于，它是少数可能出现<2>利维坦</2>的地区之一。",
+ "There are no <1>Major Towns</1> or <2>Minor Outposts</2> in Sniper Valley. This zone does not spawn <3>Nests</3> or Camps.": "狙击手山谷没有<1>主要城镇</1>或<2>小型前哨站</2>。该区域不会刷新<3>巢穴</3>或营地。",
+ "A single <1>Sniperbot</1>": "一名<1>骨人狙击手</1>",
+ "A single 0.7x to 0.8x age Black Gorillo.": "一只年龄 0.7x 到 0.8x 的黑色喙嘴猩猩。",
+ "1 to 12 0.7x to 0.9x age Goats, with 0 to 2 0.0 to 0.2x age Goats.": "1到12只年龄 0.7x 到 0.9x 的山羊，以及0到2只年龄 0.0 到 0.2x 的山羊。",
+ "3 to 20 Scavengers.": "3到20名食腐者。",
+ "A single 0.9x to 1.0x age Leviathan.": "一只年龄 0.9x 到 1.0x 的利维坦。",
+ "1 to 2 Crab Raiders, with a 0.9x to 1.1x age Crab.": "1到2名螃蟹掠夺者，带一只年龄 0.9x 到 1.1x 的螃蟹。",
+ "This zone has the ‘Volcano Zone’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "该区域使用“Volcano Zone”季节。季节可能带来有害的<1>天气效果</1>，也可能只是视觉效果。",
+ "Player characters who run linearly or are idling may be shot by a nearby, unnoticed Sniperbot. It is recommended to either micromanage constantly, wear heavy armour to reduce damage or keep an eye out for any bots that may be nearby to prevent their characters from being severely injured.": "直线奔跑或站着不动的玩家角色可能会被附近未被发现的骨人狙击手射中。建议要么持续进行微操，要么穿重甲以减少伤害，要么留意附近可能存在的骨人，以免角色受重伤。",
+ "If an NPC using a ranged weapon is not on screen they reload at a fraction of their normal speed. In many cases even after their weapon is loaded, they will not fire at all. By zooming in your camera and facing it down you can avoid sniper fire with ease. If doing so be wary not to run face first into the Skin Bandits from Sonorous Dark.": "如果使用远程武器的 NPC 不在屏幕上，他们的装填速度只有正常速度的一小部分。在许多情况下，即使他们的武器已经装填好，他们也根本不会开火。把镜头拉近并朝下，就可以轻松避开狙击火力。这样做时，请小心不要迎面撞上来自暗黑穹苍的人皮土匪。"
+}

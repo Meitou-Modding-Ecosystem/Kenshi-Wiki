@@ -1,0 +1,9 @@
+{
+ "And most importantly, stay away from the big crater with the torches all around it. You can see it from miles away, just give it a wide berth, okay?": "最重要的是，离那个周围插满火把的大坑远点。你从几英里外就能看到它，离它远远的就好，明白吗？",
+ "<1>Skinhouse HQ</1> is the headquarters of the <2>Skin Bandits</2> faction. <3>Savant</3>, leader of the Skin Bandits, can be found here.": "<1>人皮之屋总部</1>是<2>人皮土匪帮</2>派系的总部。人皮土匪的首领<3>学者</3>可以在这里找到。",
+ "<1>Humans</1> seen here are at risk of being attacked and skinned alive in a <2>Peeler Machine</2>. Skeletons, Shek and Hivers are safe to be seen and can even speak with Savant. Only Skeletons however can successfully ask to join. Although Sheks and Hivers will not be attacked by the Skin Bandits who reside in the Skinhouse HQ via dialogue, if they are knocked unconscious or are foolish enough to try to use one of the repair beds inside, they will be quickly picked up and placed into a Peeler Machine, just like a human would be.": "在这里被看到的<1>人类</1>有遭到攻击并在<2>剥皮机</2>中被活剥的危险。骨人、沙克族和蜂巢族可以安全露面，甚至可以与学者交谈。不过，只有骨人能成功请求加入。虽然住在人皮之屋总部的人皮土匪不会通过对话攻击沙克族和蜂巢族，但如果他们被打昏，或愚蠢到试图使用里面的修理床，就会像人类一样被迅速抱起并放进剥皮机。",
+ "1x Skin Bandit HQ (2) (1 Savant, 16 ~ 22 <1>Skin Bandits</1>": "1x Skin Bandit HQ (2)（1名学者，16 ~ 22名<1>人皮土匪帮</1>",
+ "5x Skin House (1) (8 ~ 12 <1>Skin Bandits</1>": "5x Skin House (1)（8 ~ 12名<1>人皮土匪帮</1>",
+ "If <1>Savant</1> is <2>killed or imprisoned</2>, the <3>Skinhouse HQ</3> falls into <4>ruins</4>. Any valuable loot left behind will then be removed.": "如果<1>学者</1><2>被杀或被囚禁</2>，<3>人皮之屋总部</3>会沦为<4>废墟</4>。留在那里的任何有价值的战利品随后都会被移除。",
+ "The “destroyed” overrides of <1>Skinhouses</1> and the <2>Skinhouse HQ</2> are the only <3>FCS</3> items of type “Town” in use which are not assigned to any faction. In practice, though, the game treats them as if they still belonged to the <4>Skin Bandits</4>": "<1>人皮之屋</1>和<2>人皮之屋总部</2>的“被摧毁”变化是正在使用的“Town”类型 <3>FCS</3> 项目中仅有的未分配给任何派系的项目。不过在实际中，游戏仍把它们当作属于<4>人皮土匪帮</4>来处理"
+}

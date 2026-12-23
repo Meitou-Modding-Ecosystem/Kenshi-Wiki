@@ -1,0 +1,21 @@
+{
+ "This is where the Bugmaster has lived for hundreds of years...": "这里是虫师生活了几百年的地方……",
+ "Nobody knows what he is or where he came from...": "没有人知道他是什么，也没有人知道他来自哪里……",
+ "But what we do know is.. those that do find him never come back.": "但我们知道的是……那些真的找到他的人，再也没有回来。",
+ "Skeleton Player Characters": "骨人玩家角色",
+ "<1>Arach</1> is the home of the <2>Bugmaster</2>. This is one of the most dangerous zones in Kenshi because of how frequently groups of <3>Skin Spiders</3> spawn.": "<1>阿拉克</1>是<2>虫师</2>的家园。由于成群的<3>人皮蜘蛛</3>刷新得非常频繁，这是 Kenshi 中最危险的区域之一。",
+ "Arach has no <1>Major Towns</1>. There are no <2>Nests</2> or Camps set to spawn in this area.": "阿拉克没有<1>主要城镇</1>。该区域没有设置会刷新的<2>巢穴</2>或营地。",
+ "These are squads which spawn without being tied to a location, camp, or nest. This list is in order of likelihood. Values listed are their relative chance to spawn.": "这些小队的刷新不与地点、营地或巢穴绑定。列表按可能性排序。所列数值是它们的相对刷新几率。",
+ "Spider squad {10} 1 ~ 10 <1>Skin Spiders</1> aged 0.9.": "Spider squad {10} 1 ~ 10只年龄 0.9 的<1>人皮蜘蛛</1>。",
+ "Spider swarm {2} 20 ~ 30 <1>Skin Spiders</1> aged 0.7.": "Spider swarm {2} 20 ~ 30只年龄 0.7 的<1>人皮蜘蛛</1>。",
+ "This zone has the Vain season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "该区域使用“Vain”季节。季节可能带来有害的<1>天气效果</1>，也可能只是视觉效果。",
+ "Red Rain (no acidic effect)": "红雨（无酸性效果）",
+ "Clear skies": "晴空",
+ "<1>Skeleton</1> characters cannot be eaten, so they are extremely useful here.": "<1>骨人</1>角色不会被吃掉，所以他们在这里极其有用。",
+ "Avoid <1>swimming</1>, as spiders can walk through water and attack your swimming characters.": "避免<1>游泳</1>，因为蜘蛛可以在水中行走并攻击你正在游泳的角色。",
+ "Weapons with racial bonuses against animals or spiders such as <1>Polearms</1> and <2>Desert Sabres</2> work extremely well here.": "对动物或蜘蛛有种族加成的武器，如<1>长柄刀</1>和<2>沙漠军刀</2>，在这里效果极佳。",
+ "Skin Spider are relatively slow, large creatures. Do not let yourself be surrounded. Use hit and run tactics to clear groups, or stealth to avoid conflict.": "人皮蜘蛛是相对较慢的大型生物。不要让自己被包围。使用打了就跑的战术清理蜘蛛群，或者用潜行避免冲突。",
+ "If you are brave enough and avoid getting surrounded, you can level up your stealth here extremely fast.": "如果你足够勇敢并能避免被包围，你可以在这里极快地提升潜行等级。",
+ "Throughout the area there are small wooden lookouts you can position ranged characters in and use the hold position command in order to safely snipe groups of spiders as they have trouble pathfinding up there. Without the need for melee one can clear areas of spiders while recovering health on said melee characters at the same time before pushing further inside.": "该地区各处有小型木制瞭望台，你可以把远程角色安置在上面，并使用坚守阵地指令，安全地狙击成群的蜘蛛，因为它们很难找到上去的路。由于不需要近战，你可以一边清理区域内的蜘蛛，一边让近战角色恢复生命值，然后再继续深入。",
+ "The name of this region comes from the Ancient Greek word for “spider” (ἀράχνη).": "该地区的名字来自古希腊语中表示“蜘蛛”的词（ἀράχνη）。"
+}

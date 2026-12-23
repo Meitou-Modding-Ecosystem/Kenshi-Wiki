@@ -1,0 +1,16 @@
+{
+ "These are squads which spawn without being tied to a location, camp, or nest. This list is in order of likelihood. Values listed are their relative chance to spawn.": "这些小队的刷新不与地点、营地或巢穴绑定。列表按可能性排序。所列数值是它们的相对刷新几率。",
+ "Robot spiders - 20": "Robot spiders - 20",
+ "Drifter solo skeleton": "Drifter solo skeleton",
+ "Cloud Ninjas": "云之忍者",
+ "Skeleton Killer - 4": "Skeleton Killer - 4",
+ "This zone has the ‘deadlands’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "该区域使用“deadlands”季节。季节可能带来有害的<1>天气效果</1>，也可能只是视觉效果。",
+ "<1>Iron Valleys</1> is an area located north of the <2>Deadlands</2>. Much like the <3>Deadlands</3>, Iron Valleys acts like an environmental barrier because of constant Acid Rain plaguing the area. The area is made harder to traverse because of the rocky valleys it’s named for, but there are some bridges connecting the top portions making it a little easier. The area is also patrolled by <4>Iron Spiders</4>": "<1>铁之谷</1>是位于<2>死亡之地</2>以北的一个区域。与<3>死亡之地</3>非常相似，铁之谷因持续不断的酸雨肆虐而起到环境屏障的作用。该区域因其得名的多岩山谷而更难穿越，不过有一些桥梁连接着顶部，使之稍微容易一些。该区域还有<4>铁之蜘蛛</4>巡逻",
+ "There are no <1>Major Towns</1> in the Iron Valleys. This zone does not spawn <2>Nests</2> or Camps.": "铁之谷没有<1>主要城镇</1>。该区域不会刷新<2>巢穴</2>或营地。",
+ "A single 0.9x age <1>Iron Spider</1>": "一只年龄 0.9x 的<1>铁之蜘蛛</1>",
+ "A single 70 combat stat <1>Tech Hunter</1> Skeleton.": "一名战斗属性 70 的<1>科技猎人</1>骨人。",
+ "A single 50 combat stat <1>Broken Skeleton</1>": "一名战斗属性 50 的<1>破损的骨人</1>",
+ "A single 70 combat stat <1>Skeleton</1> <2>Skeleton Drifter</2>": "一名战斗属性 70 的<1>骨人</1>，即<2>骨人漂流者</2>",
+ "The water here is acidic so <1>Human</1>, <2>Shek</2>, and most animal characters will be harmed if they attempt to swim. The ground here is 50% acidic, meaning that characters which are not immune to acid and are not wearing shoes will be hurt, but it will not be as severe as in other locations with acidic ground.": "这里的水是酸性的，所以如果<1>人类</1>、<2>沙克族</2>和大多数动物角色尝试游泳，就会受到伤害。这里的地面有 50% 酸性，这意味着对酸不免疫且没有穿鞋的角色会受伤，但不会像其他有酸性地面的地点那样严重。",
+ "Heavy rain deadlands": "Heavy rain deadlands"
+}

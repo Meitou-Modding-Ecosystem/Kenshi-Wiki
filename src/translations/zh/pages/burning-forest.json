@@ -1,0 +1,17 @@
+{
+ "These are squads which spawn without being tied to a location, camp, or nest. This list is in order of likelihood. Values listed are their relative chance to spawn.": "这些小队的刷新不与地点、营地或巢穴绑定。列表按可能性排序。所列数值是它们的相对刷新几率。",
+ "This zone has two seasons. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "该区域有两种季节。季节可能带来有害的<1>天气效果</1>，也可能只是视觉效果。",
+ "The <1>Burning Forest</1> is a swampy forest filled with <2>Blood Spiders</2>. It has its namesake from the <3>Acid Rain</3> which commonly occurs here.": "<1>燃烧森林</1>是一片充满<2>血之蜘蛛</2>的沼泽森林。它因这里经常出现的<3>酸雨</3>而得名。",
+ "An <1>Ancient Lab</1> can be found here containing both loot and <2>Security Spiders</2>, as well as a ruined farm affiliated with <3>United Cities</3>": "这里可以找到一处<1>古代实验室</1>，里面既有战利品也有<2>安全蜘蛛</2>，还有一座隶属于<3>联合城</3>的废弃农场",
+ "Players passing through this area without adequate Acid protection should consider learning the <1>Blueprints</1> for a camp tent. Tents can be used as a temporary shelter from Acid Rain and are much easier to construct than a full building. However, tents will not provide safety from <2>Blood Spiders</2> which are a danger in this Zone no matter the weather.": "在没有足够防酸能力的情况下经过该区域的玩家，应考虑学习露营帐篷的<1>蓝图</1>。帐篷可以作为躲避酸雨的临时庇护所，而且比完整的建筑容易建造得多。不过，帐篷无法防御<2>血之蜘蛛</2>，无论天气如何，它们都是该区域的危险。",
+ "There are no <1>Major Towns</1> or <2>Minor Outposts</2> in the Burning Forest. This zone does not spawn Camps.": "燃烧森林没有<1>主要城镇</1>或<2>小型前哨站</2>。该区域不会刷新营地。",
+ "are temporary locations which can spawn randomly and typically belong to <1>Animals</1>": "是可能随机刷新的临时地点，通常属于<1>动物</1>",
+ "Spider Squad Mini Swamp (1 ~ 10 <1>Blood Spiders</1> aged 90) {10}": "Spider Squad Mini Swamp（1 ~ 10只年龄 90 的<1>血之蜘蛛</1>）{10}",
+ "Spider Squad Mini Baby Swarm (14 ~ 30 <1>Blood Spiders</1> aged 20) {7}": "Spider Squad Mini Baby Swarm（14 ~ 30只年龄 20 的<1>血之蜘蛛</1>）{7}",
+ "Swamp Turtle Squad (1 ~ 3 <1>Swamp Turtles</1> aged 70) {5}": "Swamp Turtle Squad（1 ~ 3只年龄 70 的<1>沼泽乌龟</1>）{5}",
+ "Acid Forest: Heavy_Rain ACID and light rain": "Acid Forest：大雨（酸性）和小雨",
+ "Drifting-foliage: Desert Blaster (duststorm) and Drifting-foliage": "Drifting-foliage：Desert Blaster（沙尘暴）和飘飞的落叶",
+ "Having a member of the party that can spot spiders, like <1>Miu</1>, is advisable in this area.": "建议在该区域让队伍中有一名能发现蜘蛛的成员，例如<1>美羽</1>。",
+ "The Burning Forest is the only zone in Kenshi that has <1>acidic rain</1> and is not connected with any other adjacent zones that also have acidic properties (the closest zone with acid rain is <2>Deadlands</2>": "燃烧森林是 Kenshi 中唯一一个有<1>酸雨</1>、且不与任何其他同样具有酸性特征的相邻区域相连的区域（最近的有酸雨的区域是<2>死亡之地</2>",
+ "It could be speculated that the <1>Ancient Labs</1> located this zone may have been the cause of acidic properties, given that it doesn’t appear to have been spread from other areas.": "可以推测，位于该区域的<1>古代实验室</1>可能是酸性特征的起因，因为它似乎并不是从其他区域扩散而来的。"
+}

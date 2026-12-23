@@ -1,0 +1,14 @@
+{
+ "<1>Stone Rat village</1> is a village run by the <2>Stone Rats</2> <3>faction</3> within <4>the Swamp</4> and is home to leader of the <5>Stone Rats</5>, <6>Big Al</6>. It can be discovered by trudging through the swamp or by acquiring and reading the <7><8>Map</8> of the Swamps</7>": "<1>石鼠帮村庄</1>是<4>沼泽地</4>内由<2>石鼠团</2><3>派系</3>管理的村庄，也是<5>石鼠团</5>首领<6>大阿尔</6>的家。可以通过跋涉穿过沼泽，或获取并阅读<7>沼泽地<8>地图</8></7>来发现它",
+ "Residential building": "住宅建筑",
+ "Residential building (c.16,000)": "住宅建筑（16,000 开币）",
+ "Hideout buildings x2": "藏身处建筑 x2",
+ "Traveler’s Shop": "旅行者商店",
+ "Lookout towers x2": "瞭望塔 x2",
+ "Makeshift gates x2": "临时大门 x2",
+ "<1>Riceweed</1> farms x5": "<1>水稻</1>农场 x5",
+ "Hashish dealer": "大麻脂贩子",
+ "This location is affected by <1>world states</1>. And will go by the priority from <2>Big Al</2> -> <3>Big Grim</3> -> <4>Shade</4> depending on who is killed/imprisoned first.": "该地点受<1>世界状态</1>影响，优先顺序为<2>大阿尔</2> -> <3>大格琳</3> -> <4>影人</4>，取决于谁先被杀/被囚禁。",
+ "If <1>Big Al</1> is killed or kidnapped while <2>Big Grim</2> is alive and free, it will cause the Stone Rat Village to be taken over by the <3>Hounds</3>": "如果<1>大阿尔</1>被杀或被绑架，而<2>大格琳</2>活着且自由，石鼠帮村庄就会被<3>猎犬</3>占领",
+ "If <1>Big Grim</1> (together with Big Al) is also dead or kidnapped while <2>Shade</2> is alive and free, then this location will be taken over by the <3>Swamp Ninjas</3>": "如果<1>大格琳</1>（以及大阿尔）也死亡或被绑架，而<2>影人</2>活着且自由，该地点就会被<3>沼泽忍者</3>占领"
+}

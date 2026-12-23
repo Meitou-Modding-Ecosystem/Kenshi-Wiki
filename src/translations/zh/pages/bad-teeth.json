@@ -1,0 +1,12 @@
+{
+ "All heretics will burn in the flame of the Lord Okran!": "所有异教徒都将在奥克兰之主的火焰中燃烧！",
+ "<1>Bad Teeth</1> is a <2>Major Town</2> guarding a mountain pass between the fertile valley of <3>Okran’s Pride</3> and hostile wilderness of the <4>Skinner’s Roam</4>. Unlike <5>Stack</5> and <6>Blister Hill</6>, there are no buildings which are unique to this location.": "<1>坏牙镇</1>是一座<2>主要城镇</2>，守卫着<3>奥克兰之傲</3>肥沃山谷与<4>剥皮人的漫游</4>险恶荒野之间的山口。与<5>斯塔克镇</5>和<6>水泡山丘</6>不同，这里没有该地点独有的建筑。",
+ "Bad Teeth is one of the two locations for the “Holy Nation Citizen” <1>game start</1> (the other one is <2>Stack</2>). This town can be an advantageous starting location since the Gate Guards frequently kill roaming <3>River Raptors</3> which can easily be looted for profit. It can also be discovered via exploration or by reading the <4>Glorious Holy <5>Map</5></4>": "坏牙镇是“圣国市民”<1>游戏开局</1>的两个地点之一（另一个是<2>斯塔克镇</2>）。这座城镇可以是一个有利的起始地点，因为城门守卫经常杀死游荡的<3>河之沼泽速龙</3>，玩家可以轻松搜刮它们获利。也可以通过探索或阅读<4>光荣神圣<5>地图</5></4>发现它",
+ "In <1>older versions</1> of the game, the city was located on the eastern edge of the map and had a large number of barracks and not a single bar, looking more like a military outpost than an actual city.": "在游戏的<1>旧版本</1>中，这座城市位于地图东部边缘，有大量兵营却没有一间酒吧，看上去更像军事前哨而不是真正的城市。",
+ "<1>Bard</1> and <2>Griffin</2> could spawn here to be recruited.": "<1>巴德</1>和<2>格里芬</2>可能在此刷新并可被招募。",
+ "<1>Well</1> III": "3级<1>井</1>",
+ "<1>Longhouse</1> (Collapsed) (For Sale: c.7,200)": "<1>长型房屋</1>（倒塌）（待售：7,200 开币）",
+ "<1>Small Shack</1> x2 (For Sale: c.4,000)": "<1>小棚屋</1> x2（待售：4,000 开币）",
+ "This town completely uses Default Residents": "这座城镇完全使用默认居民",
+ "The Town Overrides below are listed in the order of priority, meaning that if a World State that can achieve both Town Overrides are present at the same time, then the town will have the override with the one that has the highest priority.": "以下城镇变化按优先级排列，也就是说，如果能触发两种城镇变化的世界状态同时存在，城镇将采用优先级最高的那一种。"
+}
