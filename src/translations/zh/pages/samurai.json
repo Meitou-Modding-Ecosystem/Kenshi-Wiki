@@ -1,0 +1,11 @@
+{
+ "Look a little short on bodyguards there, outlander. Place is crawling with bandits, make sure to be careful.": "你的保镖好像少了点啊，外乡人。这地方到处都是土匪，务必小心。",
+ "Patrols of Samurai have a chance of talking to the player, where they will remark on the player being short on bodyguards. They will then offer to escort the player, and if accepted will bodyguard the player for 2 hours.": "武士巡逻队有几率与玩家交谈，指出玩家缺少保镖，随后提出护送玩家。如果接受，他们会为玩家担任保镖2小时。",
+ "... You look half starved, outlander... You know poverty is illegal in United City land, correct?": "……你看起来快饿死了，外乡人……你知道在联合城的土地上贫穷是违法的吧？",
+ "Then, I'll help you out. Just pay me the fine, peasant, and I'll let you off the hook...": "那我就帮你一把。把罚金交给我，贱民，我就放你一马……",
+ "A Samurai, upon arresting a wanted criminal.": "一名武士在逮捕通缉犯时所说。",
+ "<1>Samurai</1> are warriors for the <2>United Cities</2>, coming from a variety of different <3>races</3>. The <4>Traders Guild</4> has also hired private Samurai to protect their headquarters in <5>Trader’s Edge</5>. Their usual patrol leaders are <6>Samurai Sergeants</6>": "<1>武士</1>是<2>联合城</2>的战士，来自各个不同的<3>种族</3>。<4>商人行会</4>也雇佣了私人武士来保护他们位于<5>商人边境</5>的总部。他们的巡逻队通常由<6>武士警长</6>率领",
+ "A patrolling Samurai.": "一名正在巡逻的武士。",
+ "A Samurai prepares to either feed or arrest a starving wanderer.": "一名武士准备给饥饿的流浪者食物，或是将其逮捕。",
+ "Patrols of Samurai may talk to the player while they are starving. If they have the Honorable <1>Personality</1> they will take pity on the character by giving them 1 <2>Bread</2>, 1 <3>Meatwrap</3>, and 1 <4>Greenfruit</4>. They may also instead attempt to arrest the player unless manages to bribe them with 2000 cats. Once convinced, they may offer the player a piece of <5>Bread</5> to last them until the nearest town.": "玩家处于饥饿状态时，武士巡逻队可能会与其交谈。如果他们的<1>性格</1>为“高尚”，就会可怜该角色，给予1个<2>面包</2>、1个<3>肉卷</3>和1个<4>绿果</4>。他们也可能转而试图逮捕玩家，除非玩家用2000开币贿赂他们。被说服后，他们可能会给玩家一块<5>面包</5>，让其撑到最近的城镇。"
+}

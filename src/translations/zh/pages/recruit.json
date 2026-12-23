@@ -1,0 +1,7 @@
+{
+ "Sword for hire": "受雇剑客",
+ "Need a sword? I can be your sword... or whatever else you want me to be...": "需要一把剑吗？我可以做你的剑……或者你想让我做的任何别的东西……",
+ "<1>Recruit</1> is a randomly named <2>Generic Recruit</2>. They are a person looking for work. They can be hired for c.3,000.": "<1>可招募者</1>是一名随机命名的<2>普通可招募角色</2>。他们是寻找工作的人。雇佣他们需要3,000开币。",
+ "They have a chance of spawning in any town controlled by the <1>United Cities</1>, including when the location is “malnourished”. They can be found in <2>Black Scratch</2>, <3>Eyesocket</3>, <4>Flats Lagoon</4>, <5>Slave Markets</5>, <6>Smugglers Bar</6>, any <7>Waystation</7>, <8>World’s End</8>, and, depending on certain <9>World States</9>, in <10>Bark</10>, <11>Blister Hill</11>, <12>Clownsteady</12>, or <13>Sho-Battai</13>. They can also be found in locations controlled by <14>Deadcat</14> or <15>Empire Peasants</15>": "他们有几率在<1>联合城</1>控制的任何城镇刷新，包括该地处于“饥荒”状态时。他们可以在<2>黑色抓痕</2>、<3>眼窝镇</3>、<4>洼地泻湖镇</4>、<5>奴隶市场</5>、<6>走私者酒吧</6>、任何<7>中继站</7>、<8>世界尽头</8>找到；根据特定的<9>世界状态</9>，还可能在<10>巴克镇</10>、<11>水泡山丘</11>、<12>科隆斯城</12>或<13>肖巴泰</13>找到。他们也会出现在<14>死猫村</14>或<15>帝国平民</15>控制的地点",
+ "Their race is randomly determined by the weighted race chances of their faction (<1>Drifters</1>). They have a random <2>Personality</2> and after recruited have the “Player TOUGH Merc” Dialogue Package.": "他们的种族由所属派系（<1>漂流者</1>）的加权种族几率随机决定。他们的<2>性格</2>随机，被招募后拥有“Player TOUGH Merc”对话包。"
+}

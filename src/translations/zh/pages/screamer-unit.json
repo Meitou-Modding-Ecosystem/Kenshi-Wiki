@@ -1,0 +1,6 @@
+{
+ "<1>Screamer Units</1> are members of the, now dead, <2>Second Empire</2>. They can be found in <3>Ashland Dome II</3>, protecting <4>Rhinobot</4>": "<1>尖叫者团</1>是现已灭亡的<2>第二帝国</2>的成员。他们可以在<3>灰烬之地穹顶 2</3>找到，在那里保护<4>犀牛机器人</4>",
+ "They can also spawn as the members of <1>Skeleton Legion</1>, patrolling the <2>Ashlands</2>": "他们也可能作为<1>骨人军团</1>的成员刷新，在<2>灰烬之地</2>巡逻",
+ "Screamer Units have an unarmed stat set of 10, which overrides the Dexterity level they would otherwise have.": "尖叫者团成员设定有10点徒手属性，它会覆盖其原本应有的灵巧性等级。",
+ "If they did not have this unarmed stat value set, their Dexterity would be 60, unarmed 6 and dodge 4.8.": "如果没有设定这一徒手属性值，他们的灵巧性将为60，徒手为6，躲闪为4.8。"
+}

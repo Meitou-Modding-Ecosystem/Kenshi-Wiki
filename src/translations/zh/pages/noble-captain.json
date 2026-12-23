@@ -1,0 +1,9 @@
+{
+ "COME NO CLOSER!": "不许再靠近！",
+ "APPROACH NOT THE NOBLE LORD!": "不得接近贵族大人！",
+ "Noble Captain leading procession": "贵族长官带领队伍时",
+ "<1>Noble Captains</1> are elite members of the <2>United Cities</2>. Due to their title, it is unknown if they are in fact low-ranking nobles themselves, or simply veteran <3>Noble Guards</3>": "<1>贵族长官</1>是<2>联合城</2>的精英成员。由于其头衔，不清楚他们究竟本身就是低级贵族，还是仅仅是资深的<3>贵族警卫</3>",
+ "Regardless, they can be found in <1>Stormgap Coast</1>, <2>The Great Desert</2>, and <3>The Hook</3>, leading the entourage of <4>Noble Hunters</4>, shooting down any in their path.": "不管怎样，他们可以在<1>风暴口海岸</1>、<2>大沙漠</2>和<3>钩子海滨</3>找到，率领<4>贵族猎人</4>的随从队伍，射杀任何挡路的人。",
+ "If a character gets too close and stops moving, the captains will consider them as terrorists and attack, if the Noble Hunter hasn’t already attacked them first.": "如果有角色靠得太近且停下不动，长官们会将其视为恐怖分子并发起攻击，前提是贵族猎人还没有抢先攻击。",
+ "Despite holding an arguably more important position within the UC’s hierarchy, Noble Captains are not as well equipped as <1>Samurai Captains</1> (with a 5% less chance of being equipped with better gear), though they are equally skilled in combat.": "尽管贵族长官在联合城等级体系中的地位可以说更为重要，但他们的装备不如<1>武士长官</1>（装备更好装备的几率低5%），不过战斗技能不相上下。"
+}
