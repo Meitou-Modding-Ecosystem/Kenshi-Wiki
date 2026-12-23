@@ -1744,7 +1744,20 @@
   "The best means of attack would be to man harpoons in front of your outposts main gate while having other characters repair the gate during conflict, unfortunately raiders may group too tightly in front of your gate and be forced through the gate so having trained soldiers behind your gate is also advised.": "Лучше всего поставить людей к гарпунам напротив главных ворот форпоста, а другие персонажи пусть чинят ворота во время боя. К сожалению, налётчики могут сбиться в толпу и протолкнуться сквозь ворота, поэтому держите за ними обученных бойцов.",
   "Roaming & nesting": "Бродят и гнездятся",
   "roaming, nesting": "бродят, гнездятся",
-  "roaming": "бродят"
+  "roaming": "бродят",
+  "<1>Loading screen tip:</1> If you set up base too near to other outposts, cannibal villages or bandit camps, be prepared for the consequences.": "<1>Совет с экрана загрузки:</1> Если вы ставите базу слишком близко к другим форпостам, деревням людоедов или лагерям бандитов, будьте готовы к последствиям.",
+  "Meat! Meat! MEAT!": "Мясо! Мясо! МЯСО!",
+  "Cannibal War Leader": "Людоед-военачальник",
+  "Hundred Guardian War Leader": "Страж Сотни, военачальник",
+  "Shek Warriors": "Воины-шеки",
+  "Hundred Guardians": "Стражи Сотни",
+  "When the conditions have been fulfilled, the event has a 10% chance each day to trigger if the player’s base is within 6,000 meters, this chance scales down with distance until it reaches 0% chance at 11,000 meters.": "Когда условия выполнены, шанс события — 10% в день, если база игрока не дальше 6 000 метров; с расстоянием он снижается и на 11 000 метров падает до 0%.",
+  "Once triggered, the <1>Western Hive</1> will send a caravan to the player’s base, consisting of 8-10 <2>Caravan Drones</2> and 2-3 <3>Pack Beasts</3>, led by a <4>Hive Caravan Boss</4>": "Когда событие началось, <1>Западный Улей</1> отправляет на базу игрока караван: <2>трутни каравана</2> (8–10) и <3>вьючные звери</3> (2–3), во главе — <4>глава каравана Улья</4>",
+  "When the caravan arrives, the leader will shout out asking the player to come trade. If the player does so, they will be met with a selection from the items below.": "Прибыв, глава каравана громко приглашает игрока торговать. Если подойти, на выбор предложат товары из списка ниже.",
+  "If the raid is victorious, they will occupy the player’s base, patrolling around it, using the furniture, freeing captives, and imprisoning your characters.": "Если победили нападающие, они занимают базу игрока: ходят по ней дозором, пользуются мебелью, освобождают пленных и сажают ваших персонажей под замок.",
+  "Shek Warrior War Leader": "Воин-шек, военачальник",
+  "The Five Invincible": "Пять несокрушимых",
+  "Ironically, despite being the highest-tier level of assaults that Shek Kingdom could field, this assault is notably downsized by around half as compared to <1>Shek Revenge</1>": "По иронии судьбы, хотя это нападение высшего уровня из доступных Королевству шеков, оно примерно вдвое меньше, чем <1>«Месть Шеков»</1>"
  },
  "patterns": [
   [

@@ -1,0 +1,16 @@
+{
+ "Well fought, enemy... Well fought. Rumour has it the last warriors to fight you are still licking their wounds... But I'll believe your strength only when I bleed from it with my own blood! So show me what you've got!": "Хороший бой, враг... Хороший. Говорят, воины, что сражались с тобой последними, до сих пор зализывают раны... Но я поверю в твою силу, только когда она пустит мне кровь! Так покажи, на что ты способен!",
+ "Shek Warrior War Leader": "Воин-шек, военачальник",
+ "<1>Shek Challengers</1> is an event that can trigger if you defeat any of the following events:": "<1>«Претенденты-шеки»</1> — событие, которое может произойти, если вы победили в одном из следующих событий:",
+ "<1>Return For Tribute</1> Instant, 100% chance": "<1>«Возврат за подношениями»</1> сразу, шанс 100%",
+ "<1>Enemy Hunt</1> (30%, 72 ~ 150 hours) (~4.6 days)": "<1>«Охота на врагов»</1> (30%, 72–150 часов) (~4,6 дня)",
+ "<1>Tribute Round</1> (100%, 6 ~ 12 hours) (~0.4 days)": "<1>«Сбор подношений»</1> (100%, 6–12 часов) (~0,4 дня)",
+ "<1>Return For Blood</1> (100%, 120 ~ 180 hours) (~6.3 days)": "<1>«Жажда крови»</1> (100%, 120–180 часов) (~6,3 дня)",
+ "<1>Return For Tribute</1> (100%, 48 ~ 72 hours) (~2.5 days)": "<1>«Возврат за подношениями»</1> (100%, 48–72 часа) (~2,5 дня)",
+ "<1>Shek Revenge</1> (60%, 200 ~ 272 hours) (~9.8 days)": "<1>«Месть Шеков»</1> (60%, 200–272 часа) (~9,8 дня)",
+ "It also requires that <1>Bayan</1>, <2>Esata</2>, <3>Seto</3>, <4>Bugmaster</4>, and <5>Phoenix</5> to all not be killed or captured and be <6>not</6> allied to <7>Shek Kingdom</7>": "Кроме того, никто из этих персонажей не должен быть убит или схвачен: <1>Баян</1>, <2>Эсата</2>, <3>Сэто</3>, <4>Хозяин жуков</4> и <5>Феникс</5>, а игрок <6>не</6> должен состоять в союзе с фракцией <7>Королевство шеков</7>",
+ "Once the conditions are met, the <1>Shek Kingdom</1> will launch an assault composed of 3 ~ 4 squads (an average of 20 individuals) composed of:": "Когда условия выполнены, <1>Королевство шеков</1> отправляет 3–4 отряда (в среднем 20 человек), в которых:",
+ "Once the assault arrives, the war leader will make a short speech about how they want to fight you, before launching their assault.": "Прибыв, военачальник произносит короткую речь о том, как они хотят с вами сразиться, и начинается атака.",
+ "If victorious, the assault will leave shortly after, and a <1>Return For Tribute</1> event will trigger almost instantly. If defeated, the <2>Shek Revenge</2> event will trigger in 72-150 hours.": "Победив, шеки вскоре уходят, и почти сразу начинается событие <1>«Возврат за подношениями»</1>. Если они побеждены, через 72–150 часов начнётся событие <2>«Месть Шеков»</2>.",
+ "This event is known as “Shek Assault (loss trigger)” in <1>FCS</1>": "В <1>FCS</1> это событие называется “Shek Assault (loss trigger)”"
+}

@@ -1,0 +1,20 @@
+{
+ "Respect, enemy. Your reputation precedes you... And every Shek warrior wants their turn battling you. But now the turn is mine!": "Уважаю, враг. Твоя слава бежит впереди тебя... И каждый воин-шек ждёт своей очереди сразиться с тобой. Но теперь очередь моя!",
+ "Hundred Guardian War Leader": "Страж Сотни, военачальник",
+ "The <1>Shek Revenge</1> is a recurring base assault <2>event</2> that can occur if you defeat any of the following and is <3>not</3> an ally of the <4>Shek Kingdom</4>": "<1>«Месть Шеков»</1> — повторяющееся <2>событие</2> с нападением на базу. Оно может произойти, если игрок <3>не</3> в союзе с фракцией <4>Королевство шеков</4> и победил в одном из следующих событий",
+ "<1>Shek Challengers (Shek Kingdom)</1> 72-200 hours, 60% chance<2/><3>Shek Revenge</3> 72-200 hours, 40-60% chance": "<1>«Претенденты-шеки» (Королевство шеков)</1> через 72–200 часов, шанс 60%<2/><3>«Месть Шеков»</3> через 72–200 часов, шанс 40–60%",
+ "<1>Shek Revenge</1> (40%/60%, 72 ~ 200 hours) (~5.7 days)": "<1>«Месть Шеков»</1> (40%/60%, 72–200 часов) (~5,7 дня)",
+ "<1>Enemy Hunt</1> (50%, 72 ~ 150 hours) (~9.25 days)": "<1>«Охота на врагов»</1> (50%, 72–150 часов) (~9,25 дня)",
+ "<1>Shek Challengers</1> (100%, 72 ~ 150 hours) (~9.25 days)": "<1>«Претенденты-шеки»</1> (100%, 72–150 часов) (~9,25 дня)",
+ "<1>Invincible Vengeance</1> (20%/60%, 72 ~ 150 hours) (~9.25 days)": "<1>«Мщение несокрушимых»</1> (20%/60%, 72–150 часов) (~9,25 дня)",
+ "<1>Stone Golem’s Revenge</1> (30%, 72 ~ 150 hours) (~9.25 days)": "<1>«Месть Каменного голема»</1> (30%, 72–150 часов) (~9,25 дня)",
+ "Once the conditions are met, the <1>Shek Kingdom</1> will launch an assault on the player’s base. This assault will consist of 5 ~ 9 squads each composed of (up to 40 individuals):": "Когда условия выполнены, <1>Королевство шеков</1> нападает на базу игрока. Приходят 5–9 отрядов, в каждом (всего до 40 человек):",
+ "Shek Warriors": "Воины-шеки",
+ "Hundred Guardians": "Стражи Сотни",
+ "Once the squads arrive, the leader will make a short speech before proceeding their attack. If victorious, the assault forces will leave shortly after.": "Прибыв, командир произносит короткую речь, и начинается атака. Победив, нападающие вскоре уходят.",
+ "If defeated, there is a 60% chance for the <1>Shek Challengers</1> event to trigger in 72-200 hours. And if possible, another 40% chance to trigger another <2>Shek Revenge</2> event in the same amount of time.": "Если они побеждены, с шансом 60% через 72–200 часов начнётся событие <1>«Претенденты-шеки»</1>. А если возможно, с шансом 40% через то же время повторится <2>«Месть Шеков»</2>.",
+ "If the conditions for <1>Shek Challengers</1> are not valid, then the <2>Shek Revenge</2> event will have a 60% chance of restarting instead.": "Если условия события <1>«Претенденты-шеки»</1> не выполнены, вместо него с шансом 60% повторится <2>«Месть Шеков»</2>.",
+ "This event is known as “Shek Assault Big (loss trigger)” in <1>FCS</1>": "В <1>FCS</1> это событие называется “Shek Assault Big (loss trigger)”",
+ "Of all assaults that Shek Kingdom launches towards the player, this raid is the most powerful of a standard assault that can be launched without taking down leaders.": "Из всех обычных нападений Королевства шеков на игрока, для которых не нужно убирать вождей, это самое мощное.",
+ "This assault is roughly 5x the size of <1>Enemy Hunt</1>": "Оно примерно в 5 раз больше, чем <1>«Охота на врагов»</1>"
+}
