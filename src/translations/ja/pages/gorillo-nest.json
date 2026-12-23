@@ -1,0 +1,12 @@
+{
+ "blue gorillo nest": "blue gorillo nest",
+ "gorillos blue": "gorillos blue",
+ "Longsword": "ロングソード",
+ "Mercenary Club": "傭兵の棍棒",
+ "This nest can also spawn low grade weapons. These weapons have a high chance of being made by <1>Unknown</1> and <2>Ancient</2>. There is a small chance that these weapons will spawn as <3>Catun Scrapmaster</3>": "この巣には低品質の武器も出現する。これらの武器は高い確率で<1>無銘</1>か<2>古代</2>の作である。低い確率で<3>カタンスクラップマスター</3>の作として出現する",
+ "<1>Gorillo Nests</1> are randomly spawning animal <2>Nests</2>. They can spawn absolutely nowhere.": "<1>ゴリロの巣</1>は、無作為に出現する動物の<2>巣</2>である。どこにもまったく出現しない。",
+ "This squad can contain 2 to 6 <1>Black Gorillos</1>. One to two of these will spawn with an age multiplier between 0.75x to 1.0x. The rest will be between 0.2x to 0.45x age.": "この部隊には、<1>ブラックゴリロー</1>が 2～6 匹いる。そのうち 1～2 匹は年齢の倍率 0.75x～1.0x で、残りは 0.2x～0.45x で出現する。",
+ "This nest does not actually spawn in any zone in game.": "この巣は、実際にはゲーム中のどの地域にも出現しない。",
+ "This squad can contain 1 <1>Black Gorillo</1>. This gorillo will spawn with an age multiplier between 0.7x to 0.8x.": "この部隊には、<1>ブラックゴリロー</1>が 1 匹いる。このゴリロは、年齢の倍率 0.7x～0.8x で出現する。",
+ "Attached to this nest, this squad does not spawn. However, this squad will spawn naturally in multiple zones in the more southeastern sections of the map.": "この巣に属するこの部隊は出現しない。ただし、地図の南東寄りの複数の地域では、この部隊が自然に出現する。"
+}

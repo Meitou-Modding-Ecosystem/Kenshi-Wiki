@@ -1,0 +1,11 @@
+{
+ "1x Inaba’s Noble House (malnourished) (5)": "1x Inaba’s Noble House (malnourished) (5)",
+ "1x Empire Barracks (malnourished) (2)": "1x Empire Barracks (malnourished) (2)",
+ "1x Civilian Family (malnourished) (1)": "1x Civilian Family (malnourished) (1)",
+ "2x Power Stations (0)": "2x Power Stations (0)",
+ "If <1>Slave Master Haga</1> and <2>Slave Mistress Ren</2> are <3>dead or imprisoned</3> while <4>Lord Inaba</4> or <5>Emperor Tengu</5> are still alive, a <6>civil war</6> breaks out in <7>Stoat</7> between the <8>Rebel Swordsmen</8> (mostly comprised of <9>Outlaw Farmers</9>) and the United Cities troops.": "<4>ロード・イナバ</4>か<5>皇帝テング</5>がまだ生きている間に<1>奴隷マスター・ハガ</1>と<2>奴隷ミストレス・レン</2>が<3>死亡または投獄される</3>と、<7>ストート</7>で、<8>反乱分子剣士</8>（主に<9>農民アウトロー</9>からなる）と都市連合の部隊との間に<6>内戦</6>が起こる。",
+ "This override can switch over to <1>Tech Hunters</1> and <2>Yabuta Outlaws</2>": "このオーバーライドは、<1>テックハンター</1>と<2>ヤブタ・アウトロー</2>の版に切り替わることがある",
+ "(Tengu dead, Inaba alive)": "（テングが死亡、イナバが生存）",
+ "3 groups of malnourished Empire Gate Guards": "食料不足の Empire Gate Guards の部隊 3つ",
+ "(Inaba dead, Tengu alive)": "（イナバが死亡、テングが生存）"
+}

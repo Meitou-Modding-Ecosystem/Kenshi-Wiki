@@ -1,0 +1,11 @@
+{
+ "Beak Squad Small": "Beak Squad Small",
+ "Beak Squad -Nest": "Beak Squad -Nest",
+ "This nest can also spawn low grade weapons. These weapons have a high chance of being made by <1>Unknown</1> and <2>Ancient</2>. There is a small chance that these weapons will spawn as <3>Catun Scrapmaster</3>": "この巣には低品質の武器も出現する。これらの武器は高い確率で<1>無銘</1>か<2>古代</2>の作である。低い確率で<3>カタンスクラップマスター</3>の作として出現する",
+ "Longsword": "ロングソード",
+ "Mercenary Club": "傭兵の棍棒",
+ "Run.": "逃げろ。",
+ "<1>Nests of Beak Things</1> are randomly spawning animal <2>Nests</2>. They can spawn in the <3>Bonefields</3>, <4>Cannibal Plains</4>, <5>Gut</5>, <6>High Bonefields</6>, <7>Leviathan Coast</7>, <8>The Crater</8>, <9>The Unwanted Zone</9>, and <10>Vain</10>": "<1>ビークシングの巣</1>は、無作為に出現する動物の<2>巣</2>である。<3>ボーンフィールド</3>、<4>カニバル・プレーン</4>、<5>ガット</5>、<6>ハイ・ボーンフィールド</6>、<7>リバイアサン・コースト</7>、<8>クレーター</8>、<9>アンウォンテッド・ゾーン</9>、<10>ヴェイン</10>に出現する",
+ "This squad can contain 1 to 3 <1>Beak Things</1>. They spawn with age multipliers between 0.6x and 0.85x.": "この部隊には、<1>ビークシング</1>が 1～3 匹いる。年齢の倍率 0.6x～0.85x で出現する。",
+ "This squad can contain from 1 to 5 <1>Beak Things</1>. One to three of the Beak Things spawn with age multipliers between 0.6x and 0.85x., the rest will be spawn with age multipliers between 0.15x to 0.4x.": "この部隊には、<1>ビークシング</1>が 1～5 匹いる。そのうち 1～3 匹は年齢の倍率 0.6x～0.85x で、残りは 0.15x～0.4x で出現する。"
+}

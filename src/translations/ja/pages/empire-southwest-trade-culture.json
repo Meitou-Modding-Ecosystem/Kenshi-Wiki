@@ -1,0 +1,12 @@
+{
+ "None.": "なし。",
+ "Manhunter Base": "人狩りの拠点",
+ "Slave Farm": "奴隷農場",
+ "Slave Markets": "奴隷マーケット",
+ "Tengu’s Vault": "テング収監所",
+ "Locations :": "場所：",
+ "<1>Empire Southwest Trade Culture</1> (named in the FCS <2>empire SW override</2>) is a <3>trade culture</3> which modifies the value of <4>Hemp</4> and <5>Hashish</5>. No one faction uses this trade culture, as it’s only applied at certain locations, which need particular <6>World States</6> to be active.": "<1>帝国南西部の交易文化</1>（FCS での名前は <2>empire SW override</2>）は、<4>麻</4>と<5>ハシシ</5>の価値を変える<3>交易文化</3>である。この交易文化を使う勢力はなく、特定の場所でだけ適用され、有効になるには特定の<6>ワールドステート</6>が必要である。",
+ "This trade culture could be complementary with a another one, like <1>Empire Trade Culture</1>. If it’s happens the value of <2>Hemp</2> and <3>Hashish</3> override the similar value of the other concern trade culture. This is the case for <4>Catun</4> (<5>Empire Trade Culture</5> (<6>United Cities</6>) & <7>Empire South West Trade Culture</7>), <8>Mourn</8> and <9>Flats Lagoon</9> (<10>Empire Lawless Trade Culture</10> (<11>Tech Hunters</11>) & <12>Empire South West Trade Culture</12>": "この交易文化は、<1>帝国の交易文化</1>のような別の交易文化を補完することがある。その場合、<2>麻</2>と<3>ハシシ</3>の価値は、もう一方の交易文化の同じ価値を上書きする。<4>カタン</4>（<6>都市連合</6>の<5>帝国の交易文化</5>と<7>帝国南西部の交易文化</7>）、そして<8>モウン</8>と<9>フラットラグーン</9>（<11>テックハンター</11>の<10>帝国の無法者の交易文化</10>と<12>帝国南西部の交易文化</12>",
+ "The purpose of this trade culture is only modifying the current value of <1>Hemp</1> and <2>Hashish</2> locally. That means it could be still illegal to sell it depending of the faction who controlled the location.": "この交易文化の目的は、その場所での<1>麻</1>と<2>ハシシ</2>の現在の価値を変えることだけである。つまり、その場所を支配する勢力によっては、売ることが違法である場合もある。",
+ "Trade prices": "取引価格"
+}

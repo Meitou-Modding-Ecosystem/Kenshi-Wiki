@@ -1,0 +1,11 @@
+{
+ "1x Adventure Shop (2)": "1x Adventure Shop (2)",
+ "1x Empire Weapon Shop Small (2)": "1x Empire Weapon Shop Small (2)",
+ "10x Ruined Buildings (1)": "10x Ruined Buildings (1)",
+ "1x Empire Crossbow Shop (1)": "1x Empire Crossbow Shop (1)",
+ "1x Empire Hat Shop (1)": "1x Empire Hat Shop (1)",
+ "1x Empire Storehouse (1)": "1x Empire Storehouse (1)",
+ "<1>Sho-Battai</1> will become Half-Destroyed if <2>Nagata</2> is killed/imprisoned while <3>Tengu</3> is alive and free.": "<3>テング</3>が生きていて自由な間に<2>ナガタ</2>が殺害/投獄されると、<1>ショーバタイ</1>は半壊する。",
+ "This override can switch to <1>malnourished + half-destroyed</1>, <2>Empire Peasants</2> or <3>Cannibal</3> variants.": "このオーバーライドは、<1>食料不足 + 半壊</1>、<2>帝国の百姓</2>、<3>カニバル</3>の版に切り替わることがある。",
+ "If <1>Lady Kana</1> is killed/imprisoned as well, it will trigger the Half-Destroyed and malnourished version instead, causing squads of <2>Peasant Farmers</2> to spawn and fight with the <3>Samurai</3>, both of whom are malnourished.": "<1>レディー・カナ</1>も殺害/投獄されると、代わりに半壊して食料不足の版になり、<2>農民</2>の部隊が出現して<3>サムライ重戦士</3>と戦う。どちらも食料不足である。"
+}

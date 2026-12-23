@@ -1,0 +1,22 @@
+{
+ "(Level) & Model": "（レベル）とモデル",
+ "<1>Homemade</1> weapons are weapons crafted by players using the <2>Weapon Smithing Bench</2>. The model made is determined by several factors:": "<1>自作</1>の武器は、プレイヤーが<2>武器製作用の作業台</2>を使って製作した武器である。製作されるモデルは、いくつかの要素で決まる：",
+ "The character’s <1>Weapon Smith</1> skill, with each model being unlocked in 5 or 10 level intervals. The skill also determines critical chance - the chance to create a weapon one model higher than normally allowed.": "キャラクターの<1>武器鍛冶</1>の技能。5 または 10 レベルごとに各モデルが解放される。この技能は、大成功の確率、つまり普通に作れるものより1つ上のモデルの武器ができる確率も決める。",
+ "The <1>Weapon Smithing Bench</1>. Barring criticals, a level 1 Bench will allow crafting until Refitted Blade quality, a level 2 Bench will allow until Catun No. 3 quality, and a level 3 Bench will allow the maximum researchable quality Edge Type 1.": "<1>武器製作用の作業台</1>。大成功を除くと、レベル 1 の作業台では「修理された刃」の品質まで、レベル 2 の作業台では「カタン No.3」の品質まで、レベル 3 の作業台では研究できる最高の品質である「エッジタイプ1」まで製作できる。",
+ "Unlocked Research. Each level of <1>Basic Weapon Grades</1> allows crafting weapons until Catun No. 1 quality. <2>Advanced Weapon Grades</2> is required for crafting models until Mk III quality, and <3>Edgewalkers</3> is required for the Edge Type 1 quality.": "解放した研究。<1>基礎的な武器グレード</1>の各レベルで、「カタン No.1」の品質までの武器を製作できる。Mk III の品質までのモデルを製作するには<2>武器グレード(上級)</2>が必要で、「エッジタイプ1」の品質には<3>エッジウォーカー</3>が必要である。",
+ "Any weapon made by the <1>player faction</1> will appear as created by this manufacturer, along with the name of the specific smith of player’s faction who made it (for example “Ruka of Nameless”). Playing with faction name and smith’s name can lead to interesting results such as “Weapon of Hunters” for a weapon made by a character named “Weapon” of the “Hunters” faction or “Side Blade of Archers” made by a character named “Side Blade” of the “Archers” faction. With a heavy reliance on the <2>Plastic Surgeon</2> this trick can be used to standardize the weapons and create uniform sets of weapons (and <3>armour</3>": "<1>プレイヤーの勢力</1>が作った武器はすべて、このメーカーが作ったものとして、実際に作った鍛冶師の名前とともに表示される（たとえば「Ruka of Nameless」）。勢力の名前と鍛冶師の名前で遊ぶと、面白い結果になることがある。たとえば、“Hunters” という勢力の “Weapon” という名前のキャラクターが作った武器は “Weapon of Hunters” に、“Archers” という勢力の “Side Blade” という名前のキャラクターが作った武器は “Side Blade of Archers” になる。<2>形成外科医</2>を多用すれば、この技を使って武器の名前を統一し、そろいの武器一式を作ることができる（<3>防具</3>も同じ",
+ "When compared to other manufacturers, Homemade weapons have no inherent bonus or penalty. As such, Homemade weapons are the standard for weapon values. In game, however, usually translates to Homemade weapons being slightly inferior to the equal model of another Manufacturer. For example, they have lesser blunt damage (but are lighter) than the <1>Catun Scrapmasters</1>’ weapons and lesser cut damage than the <2>Edgewalkers</2>’ weapons. The only case in which Homemade weapons are superior (damage wise) to normal Manufacturer weapons is at <3>Ancient</3> quality as they suffer from a 0.9x cut damage modifier. You are unable to (Even if you crit) smith Homemade Edge Type 3 weapons.": "他のメーカーと比べると、自作の武器には固有のボーナスもペナルティもない。そのため、自作の武器は武器の数値の基準になっている。しかしゲーム内では、普通、他のメーカーの同じモデルよりわずかに劣ることを意味する。たとえば、<1>カタンスクラップマスター</1>の武器より打撃ダメージが低く（ただし軽い）、<2>エッジウォーカー</2>の武器より斬撃ダメージが低い。自作の武器が普通のメーカーの武器より（ダメージの点で）優れている唯一の例は<3>古代</3>の品質で、こちらには斬撃ダメージに 0.9x の補正がかかるためである。自作のエッジタイプ3の武器は、（大成功しても）作ることができない。",
+ "(5) Rusted Junk": "(5) なまくら刀",
+ "(10) Rusting Blade": "(10) 錆びかけの刃",
+ "(15) Mid-Grade Salvage": "(15) 中級の回収品",
+ "(20) Old Refitted Blade": "(20) 古い修理された刃",
+ "(25) Refitted Blade": "(25) 修理された刃",
+ "(30) Catun No.1": "(30) カタン No.1",
+ "(35) Catun No.2": "(35) カタン No.2",
+ "(40) Catun No.3": "(40) カタン No.3",
+ "(50) Mk I": "(50) Mk I",
+ "(55) Mk II": "(55) Mk II",
+ "(60) Mk III": "(60) Mk III",
+ "(70) Edge Type 1": "(70) エッジタイプ1",
+ "(75) Edge Type 2": "(75) エッジタイプ2"
+}

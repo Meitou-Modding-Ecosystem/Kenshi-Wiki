@@ -1,0 +1,8 @@
+{
+ "This weapon is probably a few hundred years old, any indentifiable[sic] markings have long since rusted away.": "この武器はおそらく数百年前のもので、識別できる印はとうの昔に錆びて消えている。",
+ "<1>Unknown</1> weapons are weapons which have no identifiable manufacturers.": "<1>無銘</1>の武器とは、識別できるメーカーがない武器である。",
+ "Unknown weapons have no identifiable manufacturer due to being oxidized by nature and are particularly low-grade. Their quality is generally weak and very unsuitable for combat. But on the upside, they’re extremely cheap to buy. They deal less damage than any other manufacturer. Various bandit groups such as <1>Starving Bandits</1> and <2>Dust Bandits</2> often wield weapons made by this manufacturer.": "無銘の武器は、自然に酸化したためにメーカーを識別できず、特に品質が低い。全体に性能が弱く、戦闘にはまったく向かない。しかし利点として、とても安く買える。与えるダメージは、ほかのどのメーカーのものより少ない。<1>飢えた野盗</1>や<2>ダスト盗賊</2>など、さまざまな盗賊の集団が、このメーカーの武器をよく使っている。",
+ "Consider using weapons of this grade for training attack, dexterity and defense as at Rusted junk quality you’ll get more experience, on top of doing less damage when compared to the other manufacturers.": "攻撃、器用さ、防御の訓練には、この品質の武器を使うことを検討するとよい。なまくら刀の品質では、ほかのメーカーと比べて与えるダメージが少ないうえに、より多くの経験値が得られるからである。",
+ "Rusted Junk (Also has modifier of -1 attack as well as -1 defense)": "なまくら刀（さらに攻撃 -1、防御 -1 の補正が付く）",
+ "There was once a third grade of Unknown weapon below Rusted Junk called Totally Rusted Junk.": "かつては、なまくら刀より下の3つ目の無銘の品質として、「錆びた鉄屑」と呼ばれるものがあった。"
+}

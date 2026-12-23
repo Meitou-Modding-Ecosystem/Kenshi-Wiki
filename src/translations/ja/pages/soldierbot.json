@@ -1,0 +1,9 @@
+{
+ "Characters of this race gain experience in these Statistics at a slightly faster rate than normal.": "この種族のキャラクターは、次のステータスの経験値を普通より少し速く得る。",
+ "Characters of this race gain experience in these Statistics at a slightly slower rate than normal.": "この種族のキャラクターは、次のステータスの経験値を普通より少し遅く得る。",
+ "These <1>Unique Recruits</1> spawn as a member of this race.": "次の<1>ユニークな仲間</1>は、この種族の者として出現する。",
+ "<1>Soldierbots</1>, not to be confused with <2>Log-heads</2>, are a <3>Race</3> in Kenshi. They’re a specific model of <4>Skeleton</4>. The Soldierbot is the only guaranteed Skeleton <5>subrace</5> you can recruit (only <6>one character</6>). They have superior hit chances, (2) vision range multiplier as well as (3) heal rate when compared to a <7>Skeleton</7> who has a lower (1.25) vision range multiplier and (2) heal rate.": "<1>ソルジャーボット</1>は、Kenshi の<3>種族</3>である。<2>丸太頭</2>と混同しないこと。<4>スケルトン</4>の特定の型の1つである。ソルジャーボットは、必ず仲間にできる唯一のスケルトンの<5>亜種族</5>である（<6>1人のキャラクター</6>だけ）。視界の範囲の倍率が低く（1.25）治癒の速さが (2) の<7>スケルトン</7>と比べると、命中率に優れ、視界の範囲の倍率は (2)、治癒の速さは (3) である。",
+ "<1>Martial Arts</1> (-20%) <2>(Does not actually work as of 1.0.68, will only impact the stats that they spawn with originally)</2>": "<1>武術</1>（-20%）<2>（1.0.68 の時点では実際には機能せず、最初に出現するときのステータスにだけ影響する）</2>",
+ "The Soldierbot uses the Log-Head MKII head model, but with a body matching most MKI Skeleton sub-races.": "ソルジャーボットは、丸太頭MkIIの頭部のモデルを使うが、体はほとんどの MKI のスケルトンの亜種族と同じである。",
+ "It is possible that the <1>Second Empire</1> was unable to produce Soldierbots, as the <2>Hydraulic Knights</2>, <3>Police</3>, and <4>Skeleton Legion</4> are all made up of the lower-quality <5>Log-Head MKII</5> units - the ‘II’ may indicate a Second Empire design.": "<1>第二帝国</1>は、ソルジャーボットを製造できなかったのかもしれない。<2>油圧式の騎士</2>、<3>憲兵</3>、<4>スケルトン・レギオン</4>はすべて、より質の低い<5>丸太頭MkII</5>のユニットで構成されているからである。“II” は第二帝国の設計を示しているのかもしれない。"
+}

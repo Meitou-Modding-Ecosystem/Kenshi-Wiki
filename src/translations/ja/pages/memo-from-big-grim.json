@@ -1,0 +1,11 @@
+{
+ "<1>Memo From Big Grim</1> is a <2>book</2> <3>item</3> found in <4>The Swamp</4>": "<1>ビッグ・グリムのメモ</1>は、<4>スワンプ</4>で見つかる<2>本</2>の<3>アイテム</3>である",
+ "Unique if found in:": "次の場所で見つかった場合は固有：",
+ "Blackshifter HQ in overwritten Shark": "上書きされたシャークのブラックシフター本部",
+ "Greyflayer HQ in overwritten Shark": "上書きされたシャークのグレイフレーヤー本部",
+ "Hounds HQ in <1>Shark</1>": "<1>シャーク</1>のハウンズ本部",
+ "<1>Big Darkbrow</1>’s Hideout in <2>Shark</2>": "<2>シャーク</2>にある<1>ビッグ・ダークブロウ</1>の隠れ家",
+ "Not ‘unique’ if found in:": "次の場所で見つかった場合は「固有」ではない：",
+ "Hideout in <1>Rot</1>": "<1>ロット</1>の隠れ家",
+ "<1>Big Al</1>’s Hideout in <2>Stone Rat Village</2>": "<2>ストーンラット村</2>にある<1>ビッグ・アル</1>の隠れ家"
+}

@@ -1,0 +1,6 @@
+{
+ "Cactus Rum": "サボテンラム",
+ "Rice Bowl": "米料理",
+ "<1>Bakery</1> is essentially a <2>bar</2> found in a few <3>Town Overrides</3>. This is a different vendor from the other bakeries, <4>Holy Bakery</4> and <5>Empire Bakery</5>": "<1>パン屋</1>は、いくつかの<3>町のオーバーライド</3>で見つかる、実質的には<2>バー</2>である。他のパン屋である<4>ホーリーネーションのパン屋</4>や<5>帝国のパン屋</5>とは別の店である",
+ "Due to Trade Cultures, this vendor might have item restrictions depending on which location it is in.": "交易文化のため、この店は場所によって扱うアイテムに制限がかかることがある。"
+}

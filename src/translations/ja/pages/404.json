@@ -1,0 +1,8 @@
+{
+ "<1>Page:</1> Page not found": "<1>ページ：</1>ページが見つかりません",
+ "Page not found": "ページが見つかりません",
+ "Page: Page not found": "ページ：ページが見つかりません",
+ "This address has no page in Kenshi Wiki. It may be an old link, an incomplete import or a page that has not been written.": "このアドレスのページは Kenshi Wiki にありません。古いリンクか、取り込みが不完全なページか、まだ書かれていないページかもしれません。",
+ "Requested path: <1/>": "要求されたパス：<1/>",
+ "Search for the topic": "そのテーマを検索する"
+}

@@ -1,0 +1,18 @@
+{
+ "mw:Extension:Scribunto": "mw:Extension:Scribunto",
+ "wikipedia:Lua (programming language)": "wikipedia:Lua (programming language)",
+ "wikipedia:Project:Lua": "wikipedia:Project:Lua",
+ "mw:Extension:Scribunto/Lua reference manual": "mw:Extension:Scribunto/Lua reference manual",
+ "runescape:Lua/Modules": "runescape:Lua/Modules",
+ "runescape:Lua/Helper modules": "runescape:Lua/Helper modules",
+ "Historical wiki document: these Scribunto, Lua-module and template instructions describe the former MediaWiki/Fandom environment. The current Kenshi Wiki uses Git-backed articles and a static Astro build.": "過去の wiki の文書：これらの Scribunto、Lua モジュール、テンプレートの説明は、以前の MediaWiki/Fandom の環境についてのものである。現在の Kenshi Wiki は、Git で管理する記事と静的な Astro のビルドを使っている。",
+ "<1>Lua</1> is a programming language that is integrated into the <2>Kenshi</2> Wiki with <3>Scribunto</3>. Lua source code is run from Modules in their own namespace, and invoked with <4/>; this should done with a wrapper template. For example, if we have a module named “foo”, then we should have a template called “Template:Foo” consisting of <5/> to call the module, and use <6/> to use the module on pages.": "<1>Lua</1> はプログラミング言語で、<3>Scribunto</3> によって <2>Kenshi</2> Wiki に組み込まれている。Lua のソースコードは専用の名前空間にあるモジュールから実行され、<4/> で呼び出される。これは包み役のテンプレートを通して行うべきである。たとえば「foo」という名前のモジュールがあれば、モジュールを呼び出す <5/> からなる「Template:Foo」というテンプレートを用意し、ページでは <6/> を使ってそのモジュールを利用する。",
+ "For certain complex templates, Lua runs many times more efficiently than standard wikitext. It can also perform operations not available otherwise in wikitext. Unlike JavaScript, it is available to all readers, and does not need to be enabled. It is also run during parsing, rather than after.": "複雑なテンプレートの一部では、Lua は標準のウィキテキストより何倍も効率よく動く。また、ウィキテキストではできない処理も行える。JavaScript と違い、すべての読者が利用でき、有効にする必要もない。さらに、構文解析の後ではなく、その最中に実行される。",
+ "All templates that directly invoke modules should be marked with the {{Invokes}} template.": "モジュールを直接呼び出すテンプレートには、すべて {{Invokes}} テンプレートで印を付けるべきである。",
+ "<1>Wikipedia:Lua (programming language)</1> and <2>Wikipedia:Project:Lua</2>, for a more in-depth breakdown of the coding Language": "<1>Wikipedia:Lua (programming language)</1> と <2>Wikipedia:Project:Lua</2>：このプログラミング言語についてのより詳しい解説",
+ "<1>mw:Extension:Scribunto/Lua reference manual</1>, for the documentation of Lua as used by the Scribunto extension": "<1>mw:Extension:Scribunto/Lua reference manual</1>：Scribunto 拡張機能で使われる Lua の説明書",
+ "Special:PrefixIndex/Module:, for a list of all current modules": "Special:PrefixIndex/Module:：現在あるすべてのモジュールの一覧",
+ "<1>RuneScape:Lua/Modules</1>, for a list of all modules, excluding Exchange and miscellaneous data pages": "<1>RuneScape:Lua/Modules</1>：取引所とその他のデータのページを除く、すべてのモジュールの一覧",
+ "<1>RuneScape:Lua/Helper modules</1>, for a table of modules designed to facilitate writing other modules": "<1>RuneScape:Lua/Helper modules</1>：ほかのモジュールを書きやすくするためのモジュールの表",
+ "<1>Category:Lua-based templates</1>, for an index of templates that directly invoke Lua": "<1>カテゴリ：Lua を使ったテンプレート</1>：Lua を直接呼び出すテンプレートの索引"
+}

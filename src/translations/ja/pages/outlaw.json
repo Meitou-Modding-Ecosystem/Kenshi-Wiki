@@ -1,0 +1,10 @@
+{
+ "Generic": "一般",
+ "A comprehensive list of information regarding this faction. Click the button below each section to reveal its information.": "この勢力に関する情報の総合的な一覧。各欄の下にあるボタンをクリックすると、その情報が表示される。",
+ "Show/Hide Info": "情報の表示/非表示",
+ "-- The factions this faction has special relations towards, though they may not share the same opinion. For all others, it will use this faction’s default (0).": "-- この勢力が特別な関係を持つ勢力。ただし、相手も同じように思っているとは限らない。その他すべてに対しては、この勢力の初期設定（0）が使われる。",
+ "Similar to the <1>Drifters</1>, the <2>Outlaw</2> <3>faction</3> is comprised of various criminals with no allegiance to any other faction. Mostly used as the faction for various slaves. Their name would imply that they are criminals that are imprisoned and enslaved": "<1>放浪者</1>と同じように、<2>アウトロー</2>の<3>勢力</3>は、ほかのどの勢力にも忠誠を持たないさまざまな犯罪者からなる。主に、さまざまな奴隷の勢力として使われている。その名前からは、投獄されて奴隷にされた犯罪者であることがうかがえる",
+ "Not technically a unified faction but more of a loose category of bandits, deserters, and looters that share a common belligerence with the established powers of the land of Kenshi. Many outlaws are runaways from the mainstream society - usually oppressed by the status quo, stowaways from main worlds. Most outlaw rebels would hardly call themselves such, rather seeing themselves as challengers to the inept rule of The Holy Nation or the United Cities, seeking vengeance for the wrongs caused by such a misled and flawed society and taking what they can take through their thievery skills. Characters who are later enslaved by UC are usually kept in cages.": "厳密には統一された勢力ではなく、Kenshi の地の既存の権力に敵意を持つという点で共通する、盗賊、脱走兵、略奪者のゆるやかな分類である。アウトローの多くは主流の社会からの逃亡者で、たいていは現体制に虐げられた者や、主要な世界からの密航者である。アウトローの反逆者のほとんどは自分をそうは呼ばず、むしろホーリーネーションや都市連合の無能な支配に挑む者だと考えている。誤った方向に導かれた欠陥だらけの社会がもたらした不正への復讐を求め、盗みの技で奪えるものを奪っているのである。後に都市連合の奴隷にされたキャラクターは、普通は檻に入れられている。",
+ "Slaves can spawn with <1>Noble Hunters</1> in <2>Stormgap Coast</2>, <3>The Great Desert</3>, and <4>The Hook</4>": "<2>ストームギャップ・コースト</2>、<3>グレート・デザート</3>、<4>フック</4>では、奴隷が<1>貴族のハンター</1>とともに出現することがある",
+ "There are no locations which the Outlaws control.": "アウトローが支配する場所はない。"
+}

@@ -1,0 +1,9 @@
+{
+ "mini robot workshop adv": "mini robot workshop adv",
+ "Skeleton Repair Kit": "スケルトン修理キット",
+ "This is where skeletons can get their permanent injuries fixed up, probably not much use to you Humans...": "ここはスケルトンが一生ものの傷を直してもらえる場所だ。まあ、あんたら人間にはあまり用がないだろうがな……",
+ "...unless of course the fog men eat your legs off or something. Then I could fit you up with some nice new ones. Haha!": "……もちろん、霧の男どもに脚を食われたりしなけりゃの話だが。そのときは、立派な新しい脚を付けてやるよ。ハハ！",
+ "A <1>Robotics Workshop</1> is a store dealing in <2>Robot Limbs</2> and other necessities for <3>Skeletons</3>": "<1>ロボット工学ワークショップ</1>は、<2>義肢</2>など、<3>スケルトン</3>に必要なものを扱う店である",
+ "Robotics Workshops are located in <1>Small Shacks</1>. Only a <2>Skeleton Doctor</2> works in this shop. There is a Robotic Bed that will restore the “wear” damage that caps a Skeleton’s max condition. This bed is also usable by any humanoid with Robotic Limbs, and it will restore max condition to those limbs as well. In addition to restoring max condition, it increases the heal speed of Skeletons and Robotic Limbs just as sleeping in a normal bed helps organic parts.": "ロボット工学ワークショップは<1>小屋(小)</1>にある。この店で働いているのは<2>スケルトンの医療士</2>だけである。スケルトンの状態の最大値を制限する「摩耗」のダメージを回復できるロボット用のベッドがある。このベッドは義肢を付けた人型の者なら誰でも使え、その義肢の状態の最大値も回復する。状態の最大値を回復するだけでなく、普通のベッドで眠ると生身の部位が治りやすくなるのと同じように、スケルトンと義肢の治癒の速さも上がる。",
+ "There is a similar, larger shop in <1>Black Desert City</1> called <2>Robotics Shop</2>. There is an almost identical shop found <3>Robotics Workshop</3> in many other locations.": "<1>ブラックデザートシティ</1>には、<2>ロボット部品店</2>という、よく似たもっと大きな店がある。ほぼ同じ店である<3>ロボット工学ワークショップ</3>は、ほかの多くの場所にもある。"
+}

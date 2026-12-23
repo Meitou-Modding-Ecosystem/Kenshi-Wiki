@@ -1,0 +1,12 @@
+{
+ "weapon vendor UC big": "weapon vendor UC big",
+ "Guardless Katana": "鍔無刀",
+ "Longsword": "ロングソード",
+ "Mercenary Club": "傭兵の棍棒",
+ "Longswords": "長剣",
+ "Naginatas": "ナギナタ",
+ "Ringed Sabres": "九環刀",
+ "<1>Empire Weapon Shops</1> are <2>weapon shops</2> owned by the <3>Traders Guild</3> found in <4>United Cities</4>": "<1>帝国の武器屋</1>は、<4>都市連合</4>にある、<3>トレーダーズギルド</3>が所有する<2>武器屋</2>である",
+ "This shop is the larger version of <1>Small Empire Weapon Shop</1>, and therefore also contains a larger variety and quantities than it’s counterpart.": "この店は<1>帝国の小さな武器屋</1>を大きくしたもので、そのため品揃えの種類も数も多い。",
+ "In <1>Heng</1>, this shop is capable of spawning <2>Artifacts</2>, as such it may spawn items not in the list. These items, however, will not respawn when the shop restocks.": "<1>ヘング</1>では、この店に<2>アーティファクト</2>が出現することがあるため、一覧にないアイテムが並ぶことがある。ただし、それらのアイテムは店の補充時に再び出現することはない。"
+}

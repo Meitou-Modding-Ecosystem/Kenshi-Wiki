@@ -1,0 +1,8 @@
+{
+ "Holy Priest church": "Holy Priest church",
+ "High Paladin": "高位のパラディン",
+ "Special Items": "特別なアイテム",
+ "Let the Divine Flame’s light protect our holy people! Bless the Lord Okran.": "神聖なる炎の光が、我ら聖なる民を守らんことを！主オクランに祝福あれ。",
+ "<1>Temple</1> is a vendor found in <2>The Holy Nation</2>. This building is primarily a source of <3>lore</3>, alongside certain valuables that can be stolen and sold for profit. Temples are one of the few places where <4>Human Teeth</4> can be found. Oddly enough, <5>Book of Grace</5> and <6>Book of Sacrifice</6> can be found in the temple, despite them being mentioned to be illegal inside The Holy Nation.": "<1>神殿</1>は、<2>ホーリーネーション</2>にある店である。この建物は主に<3>設定</3>の情報源であり、盗んで売れば利益になる貴重品もいくつかある。神殿は、<4>人間の歯</4>が見つかる数少ない場所の1つである。奇妙なことに、『<5>恩寵の書</5>』と『<6>献身の書</6>』は、ホーリーネーションの中では違法だと述べられているにもかかわらず、神殿で見つかる。",
+ "Can only spawn in a Stephouse, as that is the only vanilla building with Temple interior layout.": "本体のゲームで神殿の内装を持つ建物はステップハウスだけであるため、ステップハウスにしか出現しない。"
+}

@@ -1,0 +1,17 @@
+{
+ "Related skill": "関連する技能",
+ "A Flat Topper is a <1>Hacker Class</1> weapon. It has a nice balance between cutting and blunt damage. Hackers are considered a thug’s weapon due to the fact that they require brute force rather than any skill, however this does make them easy to use.": "長剣（Flat Topper）は、<1>鉈武器</1>の区分の武器である。斬撃ダメージと打撃ダメージの釣り合いが良い。鉈武器は、技術よりも力任せに振るう必要があるため、ならず者の武器とみなされているが、そのぶん使いやすい。",
+ "Flat Toppers were removed from Kenshi when the map overhaul was released, and their niche was replaced with <1>Longswords</1>": "Flat Topper は、地図の全面改訂が公開されたときに Kenshi から取り除かれ、その役割は<1>長剣（Longsword）</1>に置き換えられた",
+ "Although the weapon has been removed from the game world and can no longer be found, the weapon’s model still exists in the game files and can be restored through a mod.": "この武器はゲームの世界から取り除かれ、もう見つけることはできないが、モデルは今もゲームのファイルに存在し、MOD で復元できる。",
+ "Inventory Height": "持ち物での高さ",
+ "Inventory Width": "持ち物での幅",
+ "The <1>Hacker</1> skill determines damage with weapons classified as Hackers.": "鉈武器に分類される武器のダメージは、<1>鉈武器</1>の技能で決まる。",
+ "All possible variations in an un-modded <1>Old World</1> game.": "MOD を入れていない<1>旧世界</1>のゲームでの、すべてのバリエーション。",
+ "Manufacturer(s)": "製造元",
+ "Cutting<1> Damage</1>": "斬撃<1>ダメージ</1>",
+ "Blunt<1> Damage</1>": "打撃<1>ダメージ</1>",
+ "Buy Value": "購入価格",
+ "Mk IV": "Mk IV",
+ "Mk V": "Mk V",
+ "Mk VI": "Mk VI"
+}

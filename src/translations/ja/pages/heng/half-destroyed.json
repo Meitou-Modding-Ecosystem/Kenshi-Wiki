@@ -1,0 +1,10 @@
+{
+ "x1 Farm Shop {3}": "x1 Farm Shop {3}",
+ "x1 Empire Barracks {3}": "x1 Empire Barracks {3}",
+ "x1 Empire Big Bar {2 if Tengu alive, 1 if Longen alive}": "x1 Empire Big Bar {2 if Tengu alive, 1 if Longen alive}",
+ "<1>Kidnapping or killing</1> <2>Longen</2> or <3>Emperor Tengu</3> results in <4>Heng</4> being <5>half-destroyed</5> and in a civil war.": "<2>ロンゲン</2>または<3>皇帝テング</3>を<1>誘拐するか殺す</1>と、<4>ヘング</4>は<5>半壊し</5>、内戦状態になる。",
+ "3 squads of <1>Rebel Swordsmen</1> each composed of (6 ~ 10 <2>Outlaw Farmers</2>, 2 ~ 4 <3>Rebel Swordsmen</3> and 0 ~ 1 <4>Bonedog</4>) will spawn in the town and engage in combat with townsfolk.": "それぞれ<2>農民アウトロー</2> 6 ～ 10 人、<3>反乱分子剣士</3> 2 ～ 4 人、<4>ボーンドッグ</4> 0 ～ 1 匹からなる<1>反乱分子剣士</1>の部隊が 3 つ町に出現し、町の人々と戦い始める。",
+ "x2 Power Generators": "発電機 x2",
+ "x1 Barrack": "兵舎 x1",
+ "x1 Resident": "住民 x1"
+}

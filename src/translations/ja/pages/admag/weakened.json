@@ -1,0 +1,17 @@
+{
+ "It's begun. With the devil child purged, the nest has been riled and the Golem's forces have already started warring in the holy plains. I pray for the southern cities... but the capital's defences are down at least. Our forces are on their way to Stenn. We can destroy the horned barbarians once and for all. The devil war will finally come to an end and we'll see peace again after hundreds of years...": "始まりました。悪魔の子が浄められ、巣は騒ぎ立ち、ゴーレムの軍勢はすでに聖なる平原で戦いを始めています。南の都市のために祈りましょう…しかし、少なくとも敵の都の守りは手薄です。私たちの軍はステンへ向かっています。角のある蛮族どもを、これを限りに滅ぼすことができるのです。悪魔との戦いはついに終わり、数百年ぶりに再び平和が訪れるでしょう…",
+ "x2 Shek Gate Guards {2}": "x2 Shek Gate Guards {2}",
+ "x2 Shek Bar {2}": "x2 Shek Bar {2}",
+ "x1 General Shop {2}": "x1 General Shop {2}",
+ "x1 Shek Weapon Shop {1}": "x1 Shek Weapon Shop {1}",
+ "x1 Shek Armor Shop {1}": "x1 Shek Armor Shop {1}",
+ "x1 Travel Gear {1}": "x1 Travel Gear {1}",
+ "x1 Shek Storage {1}": "x1 Shek Storage {1}",
+ "x1 Thieves Guild {1}": "x1 Thieves Guild {1}",
+ "x1 Adventurer Mechanical Shop {0}": "x1 Adventurer Mechanical Shop {0}",
+ "If <1>Seto</1> is killed, <2>Admag</2> will have a notable lack of military population to reflect the increased <3>Shek Kingdom</3>’s patrols around <4>Okran’s Gulf</4> and <5>Okran’s Pride</5>. Indicating that they’ve weakened themselves after throwing out most of their warriors against HN forces.": "<1>セト</1>が殺されると、<2>アドマグ</2>の軍の人口が目に見えて少なくなる。これは、<4>オクラン・ガルフ</4>と<5>オクラン・プライド</5>の周辺で<3>シェク王国</3>の巡回が増えたことを反映している。戦士の大半をホーリーネーションの軍勢にぶつけたことで、彼らが弱体化したことを示している。",
+ "Notably, these are the most significant changes": "特に大きな変化は次のとおりである",
+ "Shek HQ will only have 1 <1>Five Invincible</1> now instead of 4 (decrease of 75%).": "シェク本部には、<1>不敗の5人</1>が 4 人ではなく 1 人しかいなくなる（75% の減少）。",
+ "<1>Police Stations</1> will only have 2 ~ 3 <2>Hundred Guardians</2> instead of 5 ~ 7 (decrease of ~60%).": "<1>憲兵駐在所</1>には、<2>シェク百人衆</2>が 5 ~ 7 人ではなく 2 ~ 3 人しかいなくなる（約 60% の減少）。",
+ "<1>Note</1>: Some bugs may cause the town’s overall population to <2>increase</2> in the town interface icon, contrary to the lore.": "<1>注記</1>：いくつかの不具合により、設定とは逆に、町の画面のアイコンでは町全体の人口が<2>増える</2>ことがある。"
+}

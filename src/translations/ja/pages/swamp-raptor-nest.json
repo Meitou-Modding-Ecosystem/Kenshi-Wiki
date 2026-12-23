@@ -1,0 +1,6 @@
+{
+ "<1>Swamp Raptor Nests</1> are randomly spawning animal <2>Nests</2>. They can spawn in the <3>Burning Forest</3>, <4>Leviathan Coast</4>, <5>Raptor Island</5>, <6>South Wetlands</6>, <7>The Swamp</7>, and <8>The Unwanted Zone</8>": "<1>スワンプラプターの巣</1>は、無作為に出現する動物の<2>巣</2>である。<3>バーニング・フォレスト</3>、<4>リバイアサン・コースト</4>、<5>ラプターアイランド</5>、<6>サウス・ウェットランド</6>、<7>スワンプ</7>、<8>アンウォンテッド・ゾーン</8>に出現する",
+ "This squad can contain 3 to 12 <1>Swamp Raptors</1>. They spawn with an age multiplier between 0.7x to 0.9x. These are the standard squads which have a chance to spawn at this nest. More information about these squads can be found in <2>FCS</2>": "この部隊には、<1>スワンプラプター</1>が 3～12 匹いる。年齢の倍率 0.7x～0.9x で出現する。これらは、この巣に出現する可能性のある標準的な部隊である。これらの部隊についての詳しい情報は <2>FCS</2> で確認できる",
+ "No items spawn in Swamp Raptor Nests.": "スワンプラプターの巣にはアイテムが出現しない。",
+ "Unlike the similar <1>River Nest</1>, the Swamp Raptor Nest’s faction is the <2>Swamp Creatures</2> faction.": "よく似た<1>リバーラプターの巣</1>とは違い、スワンプラプターの巣の勢力は<2>スワンプの野生動物</2>である。"
+}
