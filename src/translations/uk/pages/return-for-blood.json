@@ -1,0 +1,12 @@
+{
+ "I'm back for battle! So let's see if you've got the skills to match your bark, mutt!": "Я повернувся по бій! Тож подивимось, чи вистачить тобі вміння, щоб відповідати своєму гавкоту, шавко!",
+ "<1>Return for Blood</1> is an event that can trigger if you refuse to pay tribute during the <2>Tribute Round</2> or <3>Return for Tribute</3> events.": "<1>Повернення по кров</1> — подія, що може статися, якщо ви відмовитеся платити данину під час подій <2>Раунд данини</2> чи <3>Повернення по данину</3>.",
+ "<1>Shek Challengers</1> 120-180 hours, 100% chance": "<1>Шекські суперники</1> 120-180 годин, шанс 100%",
+ "It also requires that <1>Esata</1>, <2>Bugmaster</2>, <3>Phoenix</3>, <4>Seto</4>, <5>Bayan</5> to all not be killed or captured, and that the player is <6>not</6> allied to the <7>Shek Kingdom</7>": "Також потрібно, щоб <1>Есату</1>, <2>Повелителя жуків</2>, <3>Фенікса</3>, <4>Сето</4>, <5>Баяна</5> не було вбито чи захоплено, а гравець <6>не</6> був у союзі з <7>Королівством Шеків</7>",
+ "If all the conditions are met, the <1>Shek Kingdom</1> will trigger an assault on the player’s base.": "Якщо всі умови виконано, <1>Королівство Шеків</1> почне штурм бази гравця.",
+ "This assault will consist of 1 ~ 2 squads, each made up of (set to 8 individuals):": "Штурм складатиметься з 1 ~ 2 загонів, кожен (задано 8 осіб):",
+ "<1>Shek Scouts</1> and 6 ~ 9 <2>Shek Warriors</2>": "<1>шеки-розвідники</1> і 6 ~ 9 <2>шеків-воїнів</2>",
+ "Once the assault arrives the leader will taunt the player in a short speech, then attack the player’s base and characters.": "Коли штурм прибуває, ватажок коротко глузує з гравця, а тоді атакує базу й персонажів гравця.",
+ "If the assault is victorious, they’ll leave the player’s base shortly after, and <1>Return for Tribute</1> will trigger in 72 ~ 150 hours (~4.6 days).": "Якщо штурм переможе, нападники невдовзі покинуть базу гравця, а за 72 ~ 150 годин (~4,6 дня) станеться подія <1>Повернення по данину</1>.",
+ "If the assault is defeated, <1>Shek Challengers</1> will trigger in 120 ~ 180 hours (~6.25 days)": "Якщо штурм відбито, за 120 ~ 180 годин (~6,25 дня) станеться подія <1>Шекські суперники</1>"
+}
