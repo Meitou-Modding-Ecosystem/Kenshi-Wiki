@@ -1,0 +1,9 @@
+{
+ "Need to hire a good medic? I've got plenty of experience.": "Не нужен хороший медик? Опыта у меня полно.",
+ "<1>Medic Recruit</1> is a randomly named <2>Generic Recruit</2>. They are a medic looking for work. They can be hired for c.6,000.": "<1>Рекрут-медик</1> — <2>обычный рекрут</2> со случайным именем, медик, который ищет работу. Стоит 6 000 к.",
+ "They can be found in <1>Eyesocket</1>, <2>Slave Markets</2>, <3>Black Scratch</3>, <4>Flats Lagoon</4>, <5>Smugglers Bar</5>, any <6>Waystation</6>, and <7>World’s End</7>. They can also be found in locations controlled by <8>Deadcat</8> or <9>Empire Peasants</9>. They have a chance of spawning in any town controlled by the <10>United Cities</10>, including when the location is “malnourished”.": "Встречается в <1>Глазнице</1>, на <2>Рабских рынках</2>, в <3>Чёрной Ссадине</3>, <4>Ровной лагуне</4>, <5>Баре контрабандистов</5>, на любой <6>Путевой станции</6> и в <7>Крае Мира</7>. Бывает и в местах под властью <8>Дохлокота</8> или <9>Имперских селян</9>. С некоторым шансом появляется в любом городе <10>Союзных Городов</10>, даже если тот голодает.",
+ "Their race is determined by their faction (<1>Drifters</1>). They commonly have a Smart <2>Personality</2> and after recruited have the “Player CIVILIAN” Dialogue Package.": "Раса зависит от фракции (<1>Скитальцы</1>). <2>Характер</2> чаще всего умный, после вербовки используется диалоговый пакет \"Player CIVILIAN\".",
+ "hire medic": "hire medic",
+ "*Grumbling*... Unfit for medicine, how stupid can they be... Not a one of 'em has seen what goes on in the field.": "*Ворчит*… Не гожусь я в медики, вот тупицы… Никто из них и не видел, что творится в поле.",
+ "The secret to fighting infection?... rub sand in the wound. That's our little secret okay, traveller? Need to hire a doctor?": "Секрет борьбы с заражением?… Втереть в рану песок. Только это между нами, ладно, путник? Не нужен врач?"
+}

@@ -1539,7 +1539,10 @@
   "He also functions as a regular <1>Inquisitor</1> and players can hand in <2>Bounty</2> to him.": "Он выполняет и обязанности обычного <1>инквизитора</1>: ему можно сдавать преступников за <2>награду</2>.",
   "It will also allow <1>Stone Golem’s Revenge</1> to be launched provided that the player isn’t allied to <2>Shek Kingdom</2>": "Кроме того, станет возможна <1>«Месть Каменного голема»</1>, если игрок не в союзе с <2>Королевством шеков</2>",
   "Base Events": "События на базе",
-  "EEEEEEEEEH!": "И-И-И-И-И-ИХ!"
+  "EEEEEEEEEH!": "И-И-И-И-И-ИХ!",
+  "Look a little short on bodyguards there, outlander. Place is crawling with bandits, make sure to be careful.": "Маловато у вас телохранителей, чужеземец. Тут всё кишит бандитами, будьте осторожны.",
+  "Patrols of Samurai have a chance of talking to the player, where they will remark on the player being short on bodyguards. They will then offer to escort the player, and if accepted will bodyguard the player for 2 hours.": "Патруль самураев может заговорить с игроком и заметить, что у него мало телохранителей. Затем они предложат проводить его и, если согласиться, будут охранять 2 часа.",
+  "... You look half starved, outlander... You know poverty is illegal in United City land, correct?": "…Вы, похоже, умираете с голоду, чужеземец… Вы ведь знаете, что бедность на землях Союзных Городов вне закона?"
  },
  "patterns": [
   [

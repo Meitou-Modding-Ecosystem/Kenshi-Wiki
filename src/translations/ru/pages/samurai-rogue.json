@@ -1,0 +1,14 @@
+{
+ "Surrender your food!": "Отдавайте еду!",
+ "For the Empire!": "За Империю!",
+ "-Samurai Rogue attacking": "— нападает самурай-бандит",
+ "<1>Samurai Rogues</1> are members of the <2>United Cities</2>. They appear to be ex-<3>Samurai Sergeants</3> turned to banditry after the <4>Noble Circle</4> that employed them was incapacitated.": "<1>Самураи-бандиты</1> принадлежат к <2>Союзным Городам</2>. Похоже, это бывшие <3>самураи-сержанты</3>, которые занялись разбоем, когда лишились нанимателей из <4>Круга знати</4>.",
+ "Alternatively, they may be bandits employed by the government to rob wanderers for emergency provisions needed by the government after the loss of food supplies from now-destroyed slave camps.": "А может быть, их нанимает правительство, чтобы отбирать у путников припасы, которых стало не хватать после разрушения рабских лагерей.",
+ "They spawn in groups of 4 ~ 13.": "Они появляются группами по 4–13.",
+ "Only when specific nobles with the <1>Noble Circle</1> perishes will they start to spawn at specific location:": "Они появляются в определённых местах, только когда гибнут определённые дворяне из <1>Круга знати</1>:",
+ "The deaths of <1>Sanda</1>, <2>Inaba</2>, <3>Nagata</3>, <4>Yoshinaga</4> and <5>Tengu</5> cause them to start spawning in the <6>Northern Coast</6>, <7>Sinkuun</7>, <8>Skimsands</8>, <9>Stormgap Coast</9>, <10>The Eye</10>, <11>The Great Desert</11>, and <12>The Outlands</12>": "После смерти <1>Санды</1>, <2>Инабы</2>, <3>Нагаты</3>, <4>Йошинаги</4> и <5>Тэньгу</5> они появляются в зонах <6>Северный берег</6>, <7>Синкаан</7>, <8>Рвущие пески</8>, <9>Берег грозового ущелья</9>, <10>Глаз</10>, <11>Великая пустыня</11> и <12>Дальние земли</12>",
+ "The following will trigger if <1>Tengu</1> is still alive:": "Следующее происходит, если <1>Тэньгу</1> ещё жив:",
+ "The deaths of <1>Ren</1> and <2>Haga</2> cause them to start spawning malnourished in <3>Bast</3> and <4>The Great Desert</4>": "После смерти <1>Рэн</1> и <2>Хаги</2> они появляются голодными в зонах <3>Мочалка</3> и <4>Великая пустыня</4>",
+ "The deaths of <1>Ren</1> and <2>Ruben</2> cause them to start spawning malnourished in <3>Heng</3>, <4>Skimsands</4> and <5>The Eye</5>": "После смерти <1>Рэн</1> и <2>Рубэна</2> они появляются голодными в зонах <3>Хэн</3>, <4>Рвущие пески</4> и <5>Глаз</5>",
+ "They are likely to have a Maniacal, Brave, or Traitorous <1>Personality</1>": "<1>Характер</1> чаще всего безумный, храбрый или вероломный"
+}

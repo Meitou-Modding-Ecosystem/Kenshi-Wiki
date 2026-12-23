@@ -1,0 +1,18 @@
+{
+ "I hope I'm not too forward speaking to you, brother. But you're from the outside, right? I'm looking for work outside of the city.": "Надеюсь, это не слишком дерзко — заговорить с тобой, брат. Но ты ведь издалека, да? Я ищу работу за пределами города.",
+ "Talking to a Male character, not Maniacal, Dumb or Traitorous": "В разговоре с мужчиной, если характер не безумный, не глупый и не вероломный",
+ "<1>Holy Nation Female Recruit</1> is a <2>Generic Recruit</2> found in <3>The Holy Nation</3>. She can spawn in all Major Towns (<4>Blister Hill</4>, <5>Stack</5>, <6>Bad Teeth</6>). She is a woman looking for work outside of The Holy Nation. She can be hired for c.3,000.": "<1>Женщина-рекрут Святой Нации</1> — <2>обычный рекрут</2> из <3>Святой Нации</3>. Она может появиться во всех крупных городах (<4>Бугристый Холм</4>, <5>Стопка</5>, <6>Плохие Зубы</6>). Это женщина, которая ищет работу за пределами Святой Нации. Стоит 3 000 к.",
+ "Except for being female and wearing a shirt, this recruit is almost identical to <1>Holy Nation Male Recruit</1>": "Если не считать пола и рубахи, она почти не отличается от <1>мужчины-рекрута Святой Нации</1>",
+ "She has a random <1>Personality</1> (which determines initial recruitment dialogue) and after recruited has the “Player TOUGH Merc” Dialogue Package.": "<1>Характер</1> случайный (от него зависит первый диалог найма), после вербовки используется диалоговый пакет \"Player TOUGH Merc\".",
+ "Sword for hire Holy Nation female": "Наёмная мечница Святой Нации",
+ "... Well... It- it's more appropriate of me if I keep my distance from you, holy brother. I wouldn't want to offend you... I guess you're from outside, huh?... I'm looking for work outside...": "…Ну… Мне… мне приличнее держаться от тебя подальше, святой брат. Не хотелось бы тебя оскорбить… Ты ведь издалека, да?… Я ищу работу за городом…",
+ "not Brave, Dumb, or Maniacal Personality, to male Player Characters": "характер не храбрый, не глупый и не безумный, мужчинам",
+ "not Maniacal, Dumb, or Traitorous, to male Player Characters": "характер не безумный, не глупый и не вероломный, мужчинам",
+ "Can I be of assistance, holy brother?": "Могу ли я чем-нибудь помочь, святой брат?",
+ "not Fearful, Traitorous, or Maniacal Personality, to male Player Characters": "характер не боязливый, не вероломный и не безумный, мужчинам",
+ "Sister, I'm looking for work, need a hireling?": "Сестра, я ищу работу, не нужна наёмница?",
+ "not Brave, Maniacal, or Traitorous Personality, to female Player Characters": "характер не храбрый, не безумный и не вероломный, женщинам",
+ "It's not easy being a woman in this town, huh outlander?": "Нелегко быть женщиной в этом городе, а, чужеземка?",
+ "Sister, need a merc? We women need to stick together, stick it to those self-righteous bucket brains.": "Сестра, нужна наёмница? Нам, женщинам, надо держаться вместе и показать этим самодовольным вёдрам на головах.",
+ "not Dumb, Smart, or Fearful Personality, to female Player Characters": "характер не глупый, не умный и не боязливый, женщинам"
+}
