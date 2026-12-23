@@ -1,0 +1,15 @@
+{
+ "By Cattrina": "作者：Cattrina",
+ "When making a new town you might want to spice it up with items, that the player can pick up/loot from it.": "制作新城镇时，你可能想用一些玩家可以拾取/搜刮的物品来增添趣味。",
+ "Your first initial might be to have a character spawn with the item, take it to a building and then drop the item. However the game has an auto-despawn to all dropped items upon a reload of the region and dropped items are never saved to a mod. What you need to do, is to make a placeable object of the item. Placeables are saved to mods.": "你最初的想法可能是让一个角色带着该物品刷新，把它带到建筑中，然后丢下。然而，游戏会在重新加载该区域时自动清除所有丢下的物品，而且丢下的物品永远不会保存到模组中。你需要做的是将该物品制作成可放置对象。可放置对象会保存到模组中。",
+ "Here’s a <1>step by step guide</1> how to make a placeable clothing item, but it applies to any item in general.": "以下是制作可放置服装物品的<1>分步指南</1>，但它适用于一般的任何物品。",
+ "You need a floor mesh for the item, so the player understands what it is. The base game just has this general bundle and the player will prob disregard it. So it has to be special for them to notice. It is preferred it uses the same texture as the garment.": "你需要为该物品制作一个地面网格，让玩家明白它是什么。基础游戏只有一个通用的包裹，玩家很可能会忽略它。因此它必须足够特别才能引起注意。最好使用与服装相同的贴图。",
+ "After you have created an armor/garment file in FCS for it:": "在 FCS 中为其创建铠甲/服装文件之后：",
+ "<1>Step 1)</1> create a <2>low-poly</2> mesh item to serve as a floor mesh for the garment and add that to your garment file. If you do not how, see this tutorial video series for basics; <3>Furniture Tutorial Basics</3>": "<1>步骤 1）</1>创建一个<2>低多边形</2>网格物品，作为服装的地面网格，并将其添加到服装文件中。如果你不知道怎么做，请观看此基础教程视频系列：<3>家具教程基础</3>",
+ "<1>Step 2)</1> Go to items, Placeable Groups in the FCS and create a new file": "<1>步骤 2）</1>在 FCS 中前往 items、Placeable Groups，创建一个新文件",
+ "<1>Step 3)</1> Add clothing and a link to your garment": "<1>步骤 3）</1>添加服装以及指向你的服装的链接",
+ "<1>Step 4)</1> Load a save of your town, move a char in the building you want the garment in, sift+12 edit interiors and Items": "<1>步骤 4）</1>加载你城镇的存档，将一名角色移动到你希望放置服装的建筑中，按 Shift+12 编辑室内和物品",
+ "<1>Step 5)</1> Find the name of your Placeable and use the ingame editor to place it carefully in the scene.": "<1>步骤 5）</1>找到你的可放置对象的名称，使用游戏内编辑器将其小心地放置在场景中。",
+ "<1>Step 6)</1> When you are happy of the location, save the interior layout to your mod. If you are just adding this item to already existing house you really need to make the house a custom interior layout following this guide (steps 4 and 5) so your item actually spawns along with the interior. <2>https://kenshi.fandom.com/wiki/Creating\\_New\\_Towns</2>": "<1>步骤 6）</1>对位置满意后，将室内布局保存到你的模组中。如果你只是将此物品添加到现有房屋，则确实需要按照此指南（步骤 4 和 5）将该房屋设为自定义室内布局，这样你的物品才会与室内一起刷新。<2>https://kenshi.fandom.com/wiki/Creating\\_New\\_Towns</2>",
+ "If the house is in ruins, I think it only has an exterior layout, I might be wrong. So in that case save as exterior layout.": "如果房屋已成废墟，我认为它只有外部布局，我也可能弄错。那样的话，请保存为外部布局。"
+}

@@ -1,0 +1,16 @@
+{
+ "1. Choose what parts you wish to color with color 1 OR which with color 2 by selecting only those UVs in Blender (choose the ones you find easier to select).": "1. 选择希望用颜色 1 着色的部分，或希望用颜色 2 着色的部分，方法是在 Blender 中只选中这些 UV（选择你觉得更容易选中的）。",
+ "Fig 1: Drifters 1 Plated Boots UVs show on the vanilla texture": "图 1：Drifters 1 甲片靴的 UV 显示在原版贴图上",
+ "Fig 2: Only Plates selected": "图 2：只选中甲片",
+ "Fig 3: Plates and straps selected": "图 3：选中甲片和绑带",
+ "Take a <1>screen capture</1> of this and paste it on your image editing software.": "对其进行<1>屏幕截图</1>，然后粘贴到你的图像编辑软件中。",
+ "2. In your image editing software, use the magic wand/fuzzy editing tool to select the black around the UVs.": "2. 在图像编辑软件中，使用魔棒/模糊选择工具选中 UV 周围的黑色。",
+ "3. Make a new layer, use the bucket tool to paint it &lt;255,0,0> red (color 1).": "3. 创建新图层，使用油漆桶工具将其涂成 &lt;255,0,0> 红色（颜色 1）。",
+ "4. Invert the selection and use the bucket tool to paint &lt;0,255,0> green (color 2).": "4. 反转选区，使用油漆桶工具涂成 &lt;0,255,0> 绿色（颜色 2）。",
+ "Fig 4: The color map. Color 1 chosen for everything else and color 2 chosen for plates and straps": "图 4：颜色贴图。其他所有部分选用颜色 1，甲片和绑带选用颜色 2",
+ "5. Scale the image down to as small it can be without causing fuzziness to the edges, 128x128, 256x256, 512x512 etc. DO NOT SOFTEN THE EDGES!": "5. 将图像缩小到不会使边缘模糊的最小尺寸，如 128x128、256x256、512x512 等。不要柔化边缘！",
+ "6. Export as .dds, DXT 1 + Mipmaps enabled, if your image editing software does not support .dds, open your image in Gimp for exporting.": "6. 导出为 .dds，启用 DXT 1 + Mipmap。如果你的图像编辑软件不支持 .dds，请在 Gimp 中打开图像进行导出。",
+ "7. In the FCS do these changes to your item file": "7. 在 FCS 中对你的物品文件进行以下更改",
+ "8. Put your color map .dds file inside your mod in a folder and set its link here.": "8. 将颜色贴图 .dds 文件放入模组内的文件夹中，并在此处设置其链接。",
+ "This page is a companion to: <1>How to make a color map for your armor</1>": "本页是以下页面的配套内容：<1>如何为你的铠甲制作颜色贴图</1>"
+}

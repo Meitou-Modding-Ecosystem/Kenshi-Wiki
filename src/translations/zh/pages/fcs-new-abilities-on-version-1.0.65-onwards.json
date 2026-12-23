@@ -1,0 +1,17 @@
+{
+ "Here’s a bulletin list of the new features added on 1.0.65 and its hot fixes February 2024. This list treats fixed abilities as new abilities, if the ability was previously impossible to use. This list excludes other fixes, such as word-swap auto capitalization.": "以下是 2024 年 2 月 1.0.65 及其热修复中新增功能的要点列表。如果某项功能以前无法使用，此列表会将修复后的功能视为新功能。此列表不包括其他修复，例如词语替换的自动大写。",
+ "<1>1.0.65 Full Patch Notes on Steam</1> and its <2>Hot Fix</2>": "<1>Steam 上的 1.0.65 完整更新说明</1>及其<2>热修复</2>",
+ "You are now able to add instances (nodes) to furniture etc. In the past you had to duplicate another piece with instances to utilize them.": "现在可以为家具等添加实例（节点）。过去必须复制另一件带有实例的物品才能利用它们。",
+ "You can now edit one value on multiple open files. Use this ability wisely. Should be able to fe. add an animation file to all races at once now. Select them all then right click (not open them) on one and select “<1>Set Field</1>”, this will let you edit that value on all the selected entries. This feature has actually been there the whole time, but it has been unknown to most modders before we had the proper documentation.": "现在可以在多个打开的文件上编辑同一个值。请明智地使用此功能。例如，现在应该可以一次性为所有种族添加动画文件。选中所有种族，然后右键点击（不要打开）其中一个，选择“<1>Set Field</1>”，即可在所有选中的条目上编辑该值。这一功能其实一直存在，但在我们有适当的文档之前，大多数模组作者都不知道。",
+ "Several added options in file, there is a button with … next to the drop down menu on files. You can copy data from other files etc.": "文件中新增了多个选项，文件的下拉菜单旁边有一个带 … 的按钮。你可以从其他文件复制数据等。",
+ "Find and replace works now": "查找和替换现在有效",
+ "In the new FCS 2.0.1 update you can search the everything category of the FCS now, which allows you to find hidden entries that previously could not be accessed or searched easily. This includes entries for conditions and effects, which you can track back to lines using the reference check. This allows you to search for lines by what condition or effect they have.": "在新的 FCS 2.0.1 更新中，你现在可以搜索 FCS 的 everything 类别，从而找到以前无法轻易访问或搜索的隐藏条目。其中包括条件和效果的条目，你可以使用引用检查将其追溯到相应的行。这使你可以按行所具有的条件或效果来搜索。",
+ "You can close all open windows using the thing under the main window x or the up right corner. This has also been there but previously commonly unknown.": "你可以使用主窗口右上角 x 下方的按钮关闭所有打开的窗口。这也一直存在，但以前不为人所熟知。",
+ "There’s shortcuts now:": "现在有快捷键：",
+ "F3 - Show game world window": "F3 - 显示 game world 窗口",
+ "CTRL+W - close window": "CTRL+W - 关闭窗口",
+ "CTRL + SHIFT + W - Close all windows": "CTRL + SHIFT + W - 关闭所有窗口",
+ "CTRL + SHIFT + O - Open any file": "CTRL + SHIFT + O - 打开任意文件",
+ "CTRL + F - Search and replace": "CTRL + F - 搜索和替换",
+ "Various additions and QOL improvements for translators": "为翻译人员提供的各种新增内容和易用性改进"
+}

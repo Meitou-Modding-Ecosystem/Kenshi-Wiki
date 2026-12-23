@@ -1,0 +1,16 @@
+{
+ "This is part of the mod patch series.": "本文是模组补丁系列的一部分。",
+ "Relevant; <1>How to move mods from Workshop to kenshi/mods</1>": "相关：<1>如何将模组从创意工坊移动到 kenshi/mods</1>",
+ "So, you want to make a multicharacter start using several characters from mods you did not originally make?": "那么，你想使用并非由你制作的模组中的多个角色来制作多角色开局？",
+ "Yes, this is possible. Do note though, if you want to publish the mod, the end user (the subscriber) will also need to sub to all those character/race mods to use your start. This is called <1>being dependent.</1>": "是的，这是可行的。不过请注意，如果你想发布该模组，最终用户（订阅者）也需要订阅所有这些角色/种族模组才能使用你的开局。这称为<1>依赖。</1>",
+ "Move all those character and race mods, that include all the necessary character data, to your kenshi/mods folder (see <1>the guide</1> how to do that) Make sure you get them all, hair mods, clothes mods, dialogue mods etc. IF the original modder did not include them all in their mod.": "将所有包含必要角色数据的角色和种族模组移动到你的 kenshi/mods 文件夹（方法参见<1>指南</1>）。如果原模组作者没有将其全部包含在自己的模组中，请确保你获取了全部内容，包括头发模组、服装模组、对话模组等。",
+ "Create a new mod, make sure all the dependency mods are selected, including the vanilla mods. You might have to open your mod a second time just to make sure it is last and active.": "创建新模组，确保选中了所有依赖模组，包括原版模组。你可能需要再次打开你的模组，以确保它位于最后并处于激活状态。",
+ "Create a new start (under the tab Game Start) or duplicate a vanilla start. For beginners we recommend duplicating a vanilla start, so you can see what things is needed for a start (right click).": "创建新开局（在 Game Start 标签页下）或复制原版开局。对于初学者，我们建议复制原版开局，以便了解开局需要哪些内容（右键点击）。",
+ "Duplicate also the start squad or make a new start squad.": "同时复制起始小队，或创建新的起始小队。",
+ "You can set the town here, but I do not recommend putting a dangerous town here, since you want to test your own start first to see if everyone spawns right.": "你可以在此设置城镇，但我不建议在这里设置危险的城镇，因为你首先需要测试自己的开局，看看每个人是否都正确刷新。",
+ "Make one character the leader. A squad does not need a leader though, you can set everyone as squad members if you want. But remember, a squad can only have one leader.": "让一名角色成为队长。不过小队并不需要队长，如果愿意，你可以将所有人都设为小队成员。但请记住，一支小队只能有一名队长。",
+ "If you do not remember all the character names you want to add, I recommend opening a secondary FCS for each character mod, so it is easier to find their names. Do not use the launcher, open the FCSs directly from inside the installation folder.": "如果你不记得想要添加的所有角色名称，我建议为每个角色模组打开第二个 FCS，这样更容易找到它们的名称。不要使用启动器，直接从安装文件夹中打开这些 FCS。",
+ "Then it is just adding each character to the squad. If you have more than 30 characters, also remember to set the global recruit limit up. Max squad size and max faction size. Max faction is 30 and squad is 20 by default.": "然后只需将每个角色添加到小队即可。如果你有超过 30 名角色，还要记得提高全局招募上限，即最大小队规模和最大派系规模。默认的最大派系为 30，小队为 20。",
+ "If you are satisfied with them being in their original gear, you are done. But if you want to make alternate gear for them, you must duplicate the character file, so you do not mess up the other possible starts that character is in.": "如果你对他们穿着原来的装备感到满意，就已经完成了。但如果你想为他们制作其他装备，就必须复制角色文件，以免搞乱该角色所在的其他开局。",
+ "And remember: if the character was not originally recruitable or playable, you need to also make them playable: *Make sure their race is set playable *Their race is added to a race group *They have a player dialogue pack": "请记住：如果该角色原本不可招募或不可游玩，你还需要使其可游玩：*确保其种族设为可游玩 *将其种族添加到种族组 *他们拥有玩家对话包"
+}

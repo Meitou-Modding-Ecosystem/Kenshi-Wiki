@@ -1,0 +1,23 @@
+{
+ "row2 title": "row2 title",
+ "Code 2 title": "Code 2 title",
+ "row3 title": "row3 title",
+ "Code 3 title": "Code 3 title",
+ "⧼visualeditor-table-caption⧽": "⧼visualeditor-table-caption⧽",
+ "Header cell": "Header cell",
+ "Content cell": "Content cell",
+ "⧼visualeditor-table-caption⧽ table": "⧼visualeditor-table-caption⧽ table",
+ "Scripts that are working as is": "按原样即可使用的脚本",
+ "Scripts that have failed": "失败的脚本",
+ "You can edit vanilla .pu scripts to see the code, they are located in the kenshi/data/particles/scripts folder. Please do not save over vanilla scripts.": "你可以编辑原版 .pu 脚本来查看代码，它们位于 kenshi/data/particles/scripts 文件夹中。请不要覆盖保存原版脚本。",
+ "Click expand to see code": "点击展开以查看代码",
+ "Working Examples": "可用示例",
+ "Ridiculously Large Corpse FireFlies": "大得离谱的尸体萤火虫",
+ "Random Experiments": "随机实验",
+ "Multiple Flames Per Object": "每个物体多团火焰",
+ "Multiple Flames from single source failed, cause apparently Kenshi does not allow resizing particles when they are far from the source. I tried this even with a circle emitter. In this image I have two effects set to the torch; the vanilla original (center) and my multi-particle flame script. Better result comes just adding multiple building parts to the torch, each having one effect. This way we can reduce physics clutter, but keep the multiple flames.": "从单一来源产生多团火焰失败了，因为显然当粒子远离来源时，Kenshi 不允许调整其大小。我甚至用圆形发射器试过。在此图中，我为火把设置了两个效果：原版效果（中央）和我的多粒子火焰脚本。更好的做法是直接为火把添加多个建筑部件，每个部件带有一个效果。这样既能减少物理上的杂乱，又能保留多团火焰。",
+ "Working Examples table": "“可用示例”表格",
+ "Particle Script Examples and Experiments code example 1": "粒子脚本示例与实验代码示例 1",
+ "Random Experiments table": "“随机实验”表格",
+ "Particle Script Examples and Experiments code example 2": "粒子脚本示例与实验代码示例 2"
+}

@@ -1,0 +1,15 @@
+{
+ "How to set up the campaign": "如何设置战役",
+ "You have two options for sending an AI campaign: territorial or dialogue.": "发起 AI 战役有两种方式：领土或对话。",
+ "<1>Territorial campaigns</1> trigger on their own based on the frequency and distance set in the trigger file (FACTION_CAMPAIGN).": "<1>领土战役</1>根据触发文件（FACTION_CAMPAIGN）中设置的频率和距离自行触发。",
+ "<1>Dialogue campaigns</1> trigger from a dialogue, usually PLAYER_TALK_TO_ME but they can be triggered from any of the dialogue events.": "<1>对话战役</1>由对话触发，通常是 PLAYER_TALK_TO_ME，但也可以由任何对话事件触发。",
+ "Both are set up exactly the same on the trigger file, but Territorial Campaigns require <1>a town set to that faction</1> somewhere in the world. The town does not need residents of buildings, just a town marker somewhere. Do note, that even TOWN_NULL will trigger a ‘Discovered": "两者在触发文件中的设置完全相同，但领土战役需要在世界某处有<1>设置为该派系的城镇</1>。该城镇不需要建筑中的居民，只需在某处有城镇标记即可。请注意，即使是 TOWN_NULL 也会触发向玩家显示的“Discovered",
+ "’ notification to the player. The faction must also have the campaign set to it for it to trigger and the squads used must have suitable AI packs, at least patrol map.": "”通知。该派系还必须设置了该战役才能触发，并且使用的小队必须具有合适的 AI 包，至少要有 patrol map。",
+ "Dialogue Campaigns require a <1>NPC of that faction</1> to trigger the campaign.": "对话战役需要<1>该派系的 NPC</1> 来触发战役。",
+ "There can be <1>only one campaign</1> coming/active from a faction at a time. So try not to make new campaigns for vanilla factions. If you do, make sure the world states prevent two campaigns to be possible at the same time. And this naturally means your mod is incompatible with other mods who add campaigns to the same faction.": "同一时间，一个派系<1>只能有一场战役</1>来袭/处于激活状态。因此，请尽量不要为原版派系创建新战役。如果要创建，请确保世界状态能防止两场战役同时发生。当然，这也意味着你的模组与其他为同一派系添加战役的模组不兼容。",
+ "Copy any of the vanilla campaigns, try to pick one closest to the type you are meaning to do: <1>trader, tax or attack</1>": "复制任意原版战役，尽量选择与你打算制作的类型最接近的：<1>贸易、税收或攻击</1>",
+ "Change the squads used or keep them": "更改使用的小队，或保留原有小队",
+ "<1>Victory Trigger:</1> what happens when this squad wins in the fight against the player, does it trigger a new campaign? The same campaign? Nothing? Does not trigger if the squad leaves peacefully.": "<1>Victory Trigger：</1>当该小队在与玩家的战斗中获胜时会发生什么，是否触发新战役？同一战役？什么都不发生？如果小队和平离开，则不会触发。",
+ "<1>Loss Trigger:</1> what happens when this squad loses in the fight against the player, does it trigger a new campaign? The same campaign? Nothing? Does not trigger if the squad leaves peacefully.": "<1>Loss Trigger：</1>当该小队在与玩家的战斗中失败时会发生什么，是否触发新战役？同一战役？什么都不发生？如果小队和平离开，则不会触发。",
+ "<1>Announcement</1>: very important, this makes or breaks your campaign. It is a monologue with interrupt to a PLAYER_TALK_TO_ME dialogue. It is up to you what you put in these dialogues, but the important bit is they need Dialogue Actions of DA_RETREAT_PHASE, DA_ASSAULT_PHASE or DA_VICTORY_PHASE. The latter triggers also the <2>Victory Trigger.</2>": "<1>公告</1>：非常重要，它决定你的战役成败。它是一段独白，带有通往 PLAYER_TALK_TO_ME 对话的中断。在这些对话中写什么由你决定，但重要的是，它们需要 DA_RETREAT_PHASE、DA_ASSAULT_PHASE 或 DA_VICTORY_PHASE 对话动作。后者还会触发 <2>Victory Trigger。</2>"
+}
