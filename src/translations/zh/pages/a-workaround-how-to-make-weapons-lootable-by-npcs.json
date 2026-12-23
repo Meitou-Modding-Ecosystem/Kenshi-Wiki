@@ -1,0 +1,13 @@
+{
+ "You can make weapons lootable by bandits by making Kenshi think the sword is bread.": "让 Kenshi 以为剑是面包，就能使武器可被土匪搜刮。",
+ "This information is from Boron and Lucius.": "本信息来自 Boron 和 Lucius。",
+ "“It’s dumb and should probably only be used for some random junk swords.”": "“这很蠢，大概只该用在一些随便的垃圾剑上。”",
+ "You can edit the fcs.def file with Visual Studio Community or Notepad++.": "你可以用 Visual Studio Community 或 Notepad++ 编辑 fcs.def 文件。",
+ "Add missing info to the base item category (ie where bread and bandages etc are) for weapons (eg sheath data, combat data)": "向基础物品类别（即面包和绷带等所在的类别）补充武器所缺少的信息（例如刀鞘数据、战斗数据）",
+ "Add a weapon but make it ITEM itemtype": "添加一件武器，但将其设为 ITEM 物品类型",
+ "Set the item function to FOOD_RESTRICTED. Now the sword is inedible bread": "将物品功能设为 FOOD_RESTRICTED。现在这把剑就是不可食用的面包了",
+ "Replace an NPC or Vendor’s weapon reference with the bread sword": "将 NPC 或商贩的武器引用替换为这把面包剑",
+ "For some reason when a sword is generated, the weapon manufacturer yeets a bunch of the information (like the “possibly edible” tag) and replaces it with weapon info. So now you’ve got an actual sword that Bandits think is a food item, and they’ll steal it": "出于某种原因，剑生成时，武器制造商会丢掉一大堆信息（比如“可能可食用”标签），并替换为武器信息。于是你就得到了一把真正的剑，而土匪以为它是食物，会把它偷走",
+ "Boron: <1>“You need the sword to be the base ITEM type, with function set to FOOD_RESTRICTED. You then need to copy a bunch of info from the [WEAPON] entry in fcs.def to the ITEM entry (can’t remember exactly what you need off hand), and make a new item entry, adding the data (eg sheath mesh, bare sword mesh, etc) to your item. Then that item needs to be added to an NPC as a weapon by changing weapon: WEAPON to weapon: ITEM</1>": "Boron：<1>“你需要让这把剑成为基础的 ITEM 类型，并将 function 设为 FOOD_RESTRICTED。然后你需要把 fcs.def 中 [WEAPON] 条目的一堆信息复制到 ITEM 条目（我一时想不起具体需要哪些），再创建一个新的物品条目，把数据（例如刀鞘网格、裸剑网格等）添加到你的物品中。之后需要将 weapon: WEAPON 改为 weapon: ITEM，把该物品作为武器添加给某个 NPC</1>",
+ "Type of thing idk if I’ll even use—if Ido it’ll be for some of the low level swords only because it’s not like a bandit looting it will trigger the stealing weapon dialogue. Don’t want the player to miss the fact that the bandit is taking their expensive sword, that’s lame. This only works with weapons, not armour. Or rather, it might work with armour, but you still have things like [Possibly edible] in the armour description; for some reason the weapon manufacturer data overrides a bunch of information in the UI tooltip”": "这种东西我都不知道自己会不会用——就算用，也只会用在一些低级剑上，因为土匪搜刮它时不会触发偷窃武器的对话。我可不想让玩家没注意到土匪正在拿走他们昂贵的剑，那就太逊了。这只对武器有效，对铠甲无效。或者说，也许对铠甲也有效，但铠甲描述中仍会有 [Possibly edible] 之类的内容；出于某种原因，武器制造商的数据会覆盖界面提示中的一堆信息”"
+}

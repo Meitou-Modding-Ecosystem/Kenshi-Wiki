@@ -1,0 +1,16 @@
+{
+ "by Cattrina": "作者：Cattrina",
+ "You know, sometimes you just want to restart the game but want to keep the world states. Usually one would go about it by importing the old save with dead characters. But what if that save file was corrupted? This is one way to create a start where all the uniques you want, become dead very shortly after game start.": "有时你只想重新开始游戏，但又想保留世界状态。通常可以通过导入包含已死角色的旧存档来实现。但如果该存档文件已损坏怎么办？这是创建一个开局的方法，使你想要的所有特殊角色在游戏开始后不久死亡。",
+ "Pick up a town/nest etc. for the player character(s) to spawn in. Technically this should work also if it is a nest very closeby the player spawn place.": "选择玩家角色刷新的城镇/巢穴等。从技术上讲，如果是非常靠近玩家刷新地点的巢穴，也应该有效。",
+ "Make the character-to-be-dead (fe. Seta) a resident of the town. Make sure there is a house they can spawn in (interior and exterior layouts match etc). Priority 5": "将要死亡的角色（例如塞塔）设为该城镇的居民。确保有他们可以刷新的房屋（室内和外部布局匹配等）。优先级 5",
+ "remove Seta’s squads, make him wounded, like +10 on head and legs but -80 or -100 on arms": "移除塞塔的小队，使他受伤，例如头部和腿部 +10，但手臂 -80 或 -100",
+ "remove their AI pack, create a new Ai for them to patrol town": "移除他们的 AI 包，为他们创建一个在城镇巡逻的新 AI",
+ "You can rename and regear them if you want to hide the fact from the player you are killing uniques": "如果你想向玩家隐瞒正在杀死特殊角色的事实，可以为他们重命名并更换装备",
+ "give Seta a food item as a death item": "给塞塔一件食物作为致死物品",
+ "Create a new faction and make all the CTBDs part of that faction.": "创建新派系，让所有将死的角色都属于该派系。",
+ "Create new faction for the muggers and a new squad for that faction, populate it, gear them up": "为行凶者创建新派系，并为该派系创建新小队，填充成员并为其配备装备",
+ "make them also residents of the town priority 5 and AI patrol town priority 0 + AI attack enemies priority 2": "同样将他们设为该城镇的居民，优先级 5，AI 城镇巡逻优先级 0 + AI 攻击敌人优先级 2",
+ "add them also the AI goal ‘Looting corpses and food’ and make it’s priority 5": "还要为他们添加 AI 目标“Looting corpses and food”，并将其优先级设为 5",
+ "make the new faction hate the First Faction": "让新派系憎恨第一个派系",
+ "These muggers will kill the CTBDs by looting their death item after mugging them unconscious. NOTE: these two squads cannot be housemates.": "这些行凶者会将将死的角色打晕，然后搜刮其致死物品，从而杀死他们。注意：这两支小队不能是室友。"
+}

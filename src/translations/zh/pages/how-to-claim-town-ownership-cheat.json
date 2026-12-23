@@ -1,0 +1,20 @@
+{
+ "Go to town you want to claim.": "前往你想要占据的城镇。",
+ "Select Town Placement and search for the name of the town you are in.": "选择 Town Placement，搜索你所在城镇的名称。",
+ "Click on the name of the town you are in and then the town marker statue should vanish.": "点击你所在城镇的名称，城镇标记雕像随后应当会消失。",
+ "Find “Your outpost” in the town placement menu and place it where the old town marker was.": "在 town placement 菜单中找到“Your outpost”，将其放置在旧城镇标记所在的位置。",
+ "Option 1: Mods": "选项 1：模组",
+ "Option 2: Using the in-game editor:": "选项 2：使用游戏内编辑器：",
+ "Option 3: FCS or save editing: Save Editing 101 By Shidan": "选项 3：FCS 或存档编辑：存档编辑入门，作者 Shidan",
+ "These are the three currently known methods to claim a town for the player faction.<1/> Do note that it was never intended for the player to gain ownership of towns, so all these are cheats and may cause unforeseen problems. Also, this is a “good” way to avoid raids, as the raiders get confused where your outpost is if you build another one besides the town.": "以下是目前已知的三种为玩家派系取得城镇归属的方法。<1/> 请注意，游戏从未打算让玩家取得城镇的所有权，因此这些都是作弊，可能会引发不可预见的问题。此外，这也是避免袭击的“好”方法，因为如果你在城镇旁边另建一座前哨站，袭击者会搞不清你的前哨站在哪里。",
+ "Fe. ‘Take Over the World’ allows you to fight for the ownership of a town.": "例如，“Take Over the World”让你可以为城镇的所有权而战。",
+ "Open in-game editor with “shift + F12”.": "按“shift + F12”打开游戏内编辑器。",
+ "Save and reload the save so that changes are applied.": "保存并重新加载存档，使更改生效。",
+ "Do note, that if the town marker change is not saved to a mod, it is very likely next time you import the town ownership goes back to original owner. Best used in unison with Option 3.": "请注意，如果城镇标记的更改没有保存到模组中，下次导入时城镇归属很可能会恢复为原来的所有者。最好与选项 3 配合使用。",
+ "Option 3: FCS or save editing: <1>Save Editing 101 By Shidan</1>": "选项 3：FCS 或存档编辑：<1>存档编辑入门，作者 Shidan</1>",
+ "Open FCS and create a new mod.": "打开 FCS，创建新模组。",
+ "Find the town you wish to own (in “Towns”) and open its file.": "找到你想拥有的城镇（在“Towns”中），打开其文件。",
+ "Change the faction ownership to the player faction (Nameless). Don’t forget to remove that previous owner.": "将派系归属更改为玩家派系（Nameless）。不要忘记移除之前的所有者。",
+ "Save the mod and load it next time you launch the game.": "保存模组，并在下次启动游戏时加载它。",
+ "There is talk on <1>Changing Town Ownership</1> that doing this without removing the old town marker will result to two markers in the town, which may cause more issues. So, you should do this in unison of Option 2.": "<1>更改城镇归属</1>页面中提到，如果在不移除旧城镇标记的情况下这样做，城镇中会出现两个标记，可能引发更多问题。因此，应与选项 2 配合进行。"
+}

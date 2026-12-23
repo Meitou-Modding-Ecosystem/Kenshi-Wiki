@@ -1,0 +1,18 @@
+{
+ "&lt;MyGUI type=“Resource” version=“1.1”> &lt;Resource type=“ResourceTrueTypeFont” name=“Kenshi_StandardFont_Small”>": "&lt;MyGUI type=“Resource” version=“1.1”> &lt;Resource type=“ResourceTrueTypeFont” name=“Kenshi_StandardFont_Small”>",
+ "How to make a translation mod": "如何制作翻译模组",
+ "A very handy 3rd party tool": "一款非常方便的第三方工具",
+ "How to be able to see special characters such as accents and tremas": "如何显示重音符和分音符等特殊字符",
+ "Translation mods are the only mod type that warrants taking a copy of the original mod. Otherwise translating will become even mightier task, when you cannot tell what text is vanilla game and what is new text the mod to be translated adds when every text is black.": "翻译模组是唯一有理由复制原始模组的模组类型。否则翻译将成为更加艰巨的任务，因为当所有文本都是黑色时，你无法分辨哪些文本来自原版游戏，哪些是待翻译模组新增的文本。",
+ "However, you must remember to remove all IP from the mod contents and FCS files. Leave only the actual mod and rename the mod file. Delete the info and the img files too. And naturally you mark the original mod as a dependency in Steam Workshop.": "不过，你必须记得从模组内容和 FCS 文件中移除所有知识产权内容。只保留实际的模组，并重命名模组文件。还要删除 info 和 img 文件。当然，你还应在 Steam 创意工坊中将原始模组标记为依赖项。",
+ "All item and armor files are fine to have a link to the original mod, just make sure you do not accidentally click on the link, if you do FCS will not allow you to pass along a link to another mod.": "所有物品和铠甲文件保留指向原始模组的链接都没有问题，只要确保不要意外点击该链接，否则 FCS 将不允许你继续传递指向另一个模组的链接。",
+ "Then you just open the changed list (top on FCS) and type in the search ‘dialogue_line’ translate everything that is green or blue.": "然后，你只需打开更改列表（FCS 顶部），在搜索中输入“dialogue_line”，翻译所有绿色或蓝色的内容。",
+ "I recently was shown this handy dandy translation helper tool. <1>https://kenshi-test.seesaa.net/article/500377546.html</1> Both the page and the tool are in Japanese, but fret not; Firefox and Chrome at least offer automatically to translate the page for you. The tool itself opens from the green ->->Please click here&lt;-&lt;- link top middle of the first page. And it can also be auto-translated by the browser. The tool works simply this way:": "最近有人向我展示了这款方便的翻译辅助工具。<1>https://kenshi-test.seesaa.net/article/500377546.html</1> 页面和工具都是日语的，但别担心，至少 Firefox 和 Chrome 会自动提供页面翻译。工具本身通过第一页顶部中央的绿色 ->->Please click here&lt;-&lt;- 链接打开。浏览器也可以自动翻译它。该工具的使用方法很简单：",
+ "Select what things you want to translate.": "选择你想翻译的内容。",
+ "Drag and drop your mod file (yes the actual .mod) on to the area marked with red dotted line.": "将你的模组文件（是的，实际的 .mod）拖放到红色虚线标记的区域。",
+ "Click the CVS option and the system will generate a table from the contents in CVS format, which you can translate using what method you want.": "点击 CVS 选项，系统将根据内容生成 CVS 格式的表格，你可以用任何想要的方法进行翻译。",
+ "For your mod’s end user you either need to give them instructions how to do this manually or set up Re_Kenshi to do this for them.": "对于模组的最终用户，你要么需要向他们提供手动操作的说明，要么设置 Re_Kenshi 为他们完成此操作。",
+ "This information is from the user Naeki and is especially about French, but will probably also work with other languages, however you might have to manually add new code ranges if your language has more special characters than French does.": "此信息来自用户 Naeki，专门针对法语，但可能也适用于其他语言，不过如果你的语言比法语有更多特殊字符，可能需要手动添加新的代码范围。",
+ "“Yes, a friend and I noticed there was an error in the official game translation, accented characters weren’t taken into account, whereas the game’s internal engine actually does support them.": "“是的，我和一位朋友注意到官方游戏翻译中存在一个错误，没有考虑到带重音的字符，而游戏的内部引擎实际上是支持它们的。",
+ "<1>The fix was to add every time that ASCII code was used.</1> So, you need to replace the contents of the kenshi_fonts.xml file located in Kenshi/locale/fr_FR/gui/fonts with:”": "<1>修复方法是在每次使用时都添加该 ASCII 代码。</1>因此，你需要将位于 Kenshi/locale/fr_FR/gui/fonts 中的 kenshi_fonts.xml 文件的内容替换为：”"
+}

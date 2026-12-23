@@ -1,0 +1,15 @@
+{
+ "Setting up the file in FCS": "在 FCS 中设置文件",
+ "If you know your way around Blender, you can make new robotic limbs for the characters. I’d start importing a vanilla limb on a human skeleton (use selected skeleton) and see how they are set up. If you do not see weights, you are probably using the wrong Blender and plugin version. At the time of writing this (11/2024) The correct version is Blender 4.0.": "如果你熟悉 Blender，就可以为角色制作新的机械义肢。我会先在人类骨架上导入一个原版义肢（使用所选骨架），看看它们是如何设置的。如果你看不到权重，很可能使用了错误的 Blender 和插件版本。撰写本文时（2024 年 11 月），正确的版本是 Blender 4.0。",
+ "Being robotic, they do not need to bend like organic limbs do, so often different parts should have 100% or 50% weights to a bone. A joint should have 50% weights to both bones.": "由于是机械制品，它们不需要像有机肢体那样弯曲，因此不同部分往往应对某根骨骼具有 100% 或 50% 的权重。关节应对两根骨骼各有 50% 的权重。",
+ "Export the limb as you would export any piece of armor.": "像导出任何铠甲一样导出义肢。",
+ "It is recommended to remove all other vertex groups from the mesh than what is absolutely needed.": "建议从网格中移除所有并非绝对必要的顶点组。",
+ "You can take a copy of your limb, mirror it, flip its normals and move it to the other side and you have both sides done with one meshwork.": "你可以复制一份义肢，将其镜像，翻转法线并移到另一侧，这样只需一次网格工作就能完成两侧。",
+ "When editing robotic limbs already in the game, import the male skeleton model into blender first, and then with the skeleton selected import the limb. Make sure “use selected skeleton” is checked on the right side of the menu. This will use the rigging already built into the limb": "编辑游戏中已有的机械义肢时，请先将男性骨架模型导入 blender，然后在选中骨架的情况下导入义肢。请确保勾选菜单右侧的“use selected skeleton”。这将使用义肢中已内置的绑定",
+ "In FCS, duplicate a limb file. Rename it and set the stats of the limb and link your mesh to it.": "在 FCS 中，复制一个义肢文件。将其重命名，设置义肢的属性，并将你的网格链接到它。",
+ "You can then put the limbs to any vendor lists or research you want. You can also just put it on a character and call it a day.": "然后，你可以将义肢放入任何想要的商贩列表或研究项目。你也可以直接将其安装到角色身上，就此收工。",
+ "Open the character": "打开角色",
+ "Click the top pull down menu, select robotic limbs": "点击顶部下拉菜单，选择 robotic limbs",
+ "Pick the limb(s) you want the character to spawn with": "选择你希望角色刷新时带有的义肢",
+ "The character can be an NPC or a player character, if a new game is started. Adding robot limbs to already existing characters require save editing.": "如果开始新游戏，该角色可以是 NPC 或玩家角色。为已有角色添加机械义肢则需要编辑存档。"
+}

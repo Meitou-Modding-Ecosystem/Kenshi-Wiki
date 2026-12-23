@@ -1,0 +1,15 @@
+{
+ "/YOURNAME/ - Display’s current target’s name": "/YOURNAME/ - 显示当前目标的名字",
+ "/TARGETFACTION/ - Displays current target’s faction": "/TARGETFACTION/ - 显示当前目标的派系",
+ "/COST/ - Displays value used in conditions for that dialogue line": "/COST/ - 显示该对话行条件中使用的数值",
+ "See also: <1>Simple Dialogue Modding Guide</1>": "另请参见：<1>简单的对话模组制作指南</1>",
+ "Use word swaps to give flare to your speaker.": "使用词语替换为你的说话者增色。",
+ "They can react to many conditions or the speaker may have specific personality. So instead everyone greeting ‘Hi’ make the grumpy ones say ‘What?’ and the kind ones say ’ Hi Hello, nice to meet you’. And maybe honorable ones say: ‘How can I serve?’ You can also make a list of greetings to be shuffled every time.": "他们可以对许多条件作出反应，或者说话者可以有特定的性格。因此，与其让每个人都用“嗨”打招呼，不如让脾气暴躁的人说“干嘛？”，让善良的人说“嗨，你好，很高兴认识你”。也许高尚的人会说：“有什么可以为您效劳？”你还可以制作一份每次都随机打乱的问候语列表。",
+ "It will also be convenient to you, as you do not have to make every (if speaker is kind, then say this) line for every personality in the main script, you can have just this one option with word swap taking care of the personalities. Keeps the tree cleaner and easier to bug hunt too.": "这对你也很方便，因为你不必在主脚本中为每种性格编写每一行（如果说话者善良，则说这个），只需这一个选项，由词语替换来处理各种性格。这样还能让对话树更整洁，更容易排查漏洞。",
+ "How to: Make a new word swap file, give it a name in caps fe. DRIFTERRECRUITGREETINGS. And whenever you want an option raffled in dialogue, you refer to it like this ‘’/DRIFTERRECRUITGREETINGS/, state your business’. Caps, because it makes it easier for you to later see it is a word swap.": "方法：创建新的词语替换文件，用大写字母命名，例如 DRIFTERRECRUITGREETINGS。每当你希望在对话中随机抽取一个选项时，就这样引用它：“/DRIFTERRECRUITGREETINGS/，说明你的来意”。使用大写字母是因为之后更容易看出它是词语替换。",
+ "These can also be very useful to have different lines play dependent on world states or etc. That way you do not need to branch your dialogue, but can just insert a line based on world state.": "它们还非常适合根据世界状态等播放不同的行。这样你就无需让对话分支，只需根据世界状态插入一行即可。",
+ "There are also couple of word swaps not listed anywhere, they are:": "还有几个未在任何地方列出的词语替换，它们是：",
+ "/MYNAME/ - Displays current speaker’s name (the player char or the host, not interjector)": "/MYNAME/ - 显示当前说话者的名字（玩家角色或主持者，而非插话者）",
+ "/PLAYERFACTION/ - (Fallback for /TARGETFACTION/) Display’s player’s faction name, use on passive monologues where the player has not clicked.": "/PLAYERFACTION/ -（/TARGETFACTION/ 的后备）显示玩家的派系名称，用于玩家没有点击的被动独白。",
+ "/CARRIEDPERSON/ - Displays the target’s carried person’s name. Must be a NPC character.": "/CARRIEDPERSON/ - 显示目标所扛之人的名字。必须是 NPC 角色。"
+}

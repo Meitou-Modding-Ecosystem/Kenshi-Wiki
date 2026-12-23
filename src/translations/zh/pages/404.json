@@ -1,0 +1,8 @@
+{
+ "<1>Page:</1> Page not found": "<1>页面：</1>找不到页面",
+ "Page not found": "找不到页面",
+ "Page: Page not found": "页面：找不到页面",
+ "This address has no page in Kenshi Wiki. It may be an old link, an incomplete import or a page that has not been written.": "该地址在 Kenshi Wiki 中没有对应页面。它可能是旧链接、未完整导入的内容，或尚未编写的页面。",
+ "Requested path: <1/>": "请求的路径：<1/>",
+ "Search for the topic": "搜索该主题"
+}

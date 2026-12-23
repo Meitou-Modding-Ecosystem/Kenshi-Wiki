@@ -1,0 +1,7 @@
+{
+ "To make a character invisible, just turn all mesh faces inside out (flip).": "要让角色隐形，只需将网格的所有面里外翻转即可。",
+ "Uses for invisible characters": "隐形角色的用途",
+ "A phantom leader can lead cavalry units without being seen (patrol function requires a leader and that to work the leader cannot be carried)": "幽灵队长可以在不被看到的情况下率领骑兵部队（巡逻功能需要一名队长，而且为使其正常运作，队长不能被驮载）",
+ "You can make ghosts (although you cannot have them wear visible clothes, it seems)": "你可以制作幽灵（不过似乎无法让它们穿着可见的衣服）",
+ "A NPC can serve as an interactive console or device": "NPC 可以充当交互式控制台或设备"
+}

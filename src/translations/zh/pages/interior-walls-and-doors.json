@@ -1,0 +1,20 @@
+{
+ "How to add interior walls and doors to your building": "如何为你的建筑添加内墙和门",
+ "What needs to be done:": "需要做什么：",
+ "FCS setup": "FCS 设置",
+ "Door opening values": "门的开启数值",
+ "By Cattrina May 15h 2023": "作者：Cattrina，2023 年 5 月 15 日",
+ "You can add interior walls and doors to vanilla buildings or to a building you made yourself. But if you want vanilla, I suggest you make a duplicate of the vanilla building, cause none of the vanilla prefab interior layouts will work with your new walls and doors.": "你可以为原版建筑或自己制作的建筑添加内墙和门。但如果你想使用原版建筑，我建议复制一份原版建筑，因为所有原版预制室内布局都无法与你的新墙和门配合使用。",
+ "ALSO NOTE: NPCs caught inside rooms like this will: a) vanish when the region is unloaded b) do not count as prisoners c) try to follow their leader constantly d) will run with unfathomable speed the second you have both the interior and the exterior door open at the same time.": "另请注意：像这样被困在房间内的 NPC：a) 在该地区卸载时会消失 b) 不算作囚犯 c) 会不断尝试跟随其队长 d) 一旦你同时打开内门和外门，就会以不可思议的速度跑走。",
+ "Sometimes when an old save is loaded on a running game the door collisions vanish. I think this is an inbuilt mechanic to allow NPCs to get trapped inside buildings (when not in a cage). The collision can be refreshed by opening and closing the door, or loading the save twice in a row.": "有时，在运行中的游戏里加载旧存档时，门的碰撞会消失。我认为这是一种内置机制，用于防止 NPC 被困在建筑内（不在笼子里时）。可以通过开关门或连续加载存档两次来刷新碰撞。",
+ "One mesh for all the walls per floor. Yes they need to be one mesh object. The origo of it at the crosshairs (making the walls offset from the center).": "每个楼层的所有墙壁使用一个网格。是的，它们必须是一个网格物体。其原点位于十字准星处（使墙壁偏离中心）。",
+ "One collision for the walls with doorways (no planes, all faces must be solid). Export as mesh collision shape.": "带有门洞的墙壁使用一个碰撞（不能是平面，所有面都必须是实心的）。导出为 mesh 碰撞形状。",
+ "One mesh for each door.": "每扇门一个网格。",
+ "One collision for each door, <1>collision shape box</1> (absolutely has to be, or the game will crash).": "每扇门一个碰撞，<1>碰撞形状为 box</1>（绝对必须如此，否则游戏会崩溃）。",
+ "Each mesh piece origo at the crosshairs.": "每个网格部件的原点都位于十字准星处。",
+ "Each collision piece origo in line with the wall (not crosshairs).": "每个碰撞部件的原点与墙壁对齐（而非十字准星）。",
+ "<1>Make sure none of the collisions of the house touch</1>. You can make the door collision slightly smaller than the doorway. Same goes with the interior walls, they need to NOT overlap with base collision.": "<1>确保房屋的所有碰撞互不接触</1>。你可以将门的碰撞做得比门洞稍小。内墙也是如此，它们绝不能与基础碰撞重叠。",
+ "This is experimental building technique, and we do not know if this messes up with AI pathfinding. So, try to not make these for NPC town, or if you do, I do not take any responsibility if you break something XD.": "这是实验性的建造技术，我们不知道它是否会扰乱 AI 寻路。因此，尽量不要将其用于 NPC 城镇，如果你这样做，弄坏了什么我概不负责 XD。",
+ "When you have done all your mesh and collision pieces, copy them to the buildings folder inside your mod and add them in FCS to the building’s file. Do not forget to remove the ‘shares interiors with’ -references. You do not need a script for the doors. Door building parts go under doors, and the interior walls go under interior.": "完成所有网格和碰撞部件后，将其复制到模组内的 buildings 文件夹，并在 FCS 中添加到建筑的文件。不要忘记移除“shares interiors with”引用。门不需要脚本。门的建筑部件放在 doors 下，内墙放在 interior 下。",
+ "Subsections of How to add interior walls and doors to your building": "“如何为你的建筑添加内墙和门”的子章节"
+}
