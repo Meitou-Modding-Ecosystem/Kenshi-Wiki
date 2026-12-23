@@ -1,0 +1,4 @@
+{
+ "<1>Fabric Manufacture</1> is <2>Crafting Tech</2> which unlocks a <3>Fabric Loom</3> that converts <4>Cotton</4> into <5>Fabrics</5>. This technology is not required for <6>Hemp-Based Fabric</6>, which unlocks the <7>Hemp</7> version of this building.": "<1>Производство ткани</1> — исследование из ветки <2>«Технологии ремесла»</2>. Оно открывает <3>Ткацкий станок</3>, где <4>Хлопок</4> превращается в <5>Ткани</5>. Для этого не нужно исследование <6>Пеньковая ткань</6>: там сырьё другое, <7>Пенька</7>.",
+ "Players planning on making cotton-based fabrics should construct their base in a Green <1>Environment</1>, as there is no <2>Hydroponics</2> building for Cotton.": "Если вы собираетесь делать ткань из хлопка, стройте базу там, где <1>окружающая среда</1> зелёная: <2>Гидропоника</2> не подходит, парника для хлопка нет."
+}

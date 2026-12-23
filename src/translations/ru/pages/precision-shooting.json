@@ -1,0 +1,10 @@
+{
+ "Values": "Значения",
+ "-Friendly fire avoidance": "-Защита от огня по своим",
+ "-Accidentally shooting your friends": "-Случайные выстрелы по своим",
+ "<1>Description:</1><2/>When using ranged weapons, this is your ability to avoid accidentally shooting your allies. Nothing worse than accidentally getting shot in the back by your own friends. It's adversely affected when you have injuries, however.": "<1>Описание:</1><2/>Ваше умение не попадать случайно в союзников, стреляя из дальнобойного оружия. Нет ничего хуже, чем получить в спину болт от собственных друзей. Однако ранения этому мешают.",
+ "-Ranged-": "-Дальний бой-",
+ "<1>Precision Shooting</1> is a <2>stat</2> which is used during ranged combat. Using <3>Crossbows</3> and <4>Turrets</4> can train this skill.": "<1>Точная стрельба</1> — <2>навык</2>, который действует в дальнем бою. Его тренируют <3>арбалеты</3> и <4>турели</4>.",
+ "Affects friendly fire avoidance at 1.5% per one point of Precision Shooting. It’s affected by armor that modifies the “crossbows” stat.": "Каждая единица точной стрельбы даёт 1.5% к защите от огня по своим. На неё действует броня, которая меняет характеристику «арбалеты».",
+ "Keep in mind, Precision Shooting is reduced during <1>Duststorms</1>, with head injuries and while firing in the dark.": "Помните, что точную стрельбу снижают <1>пыльные бури</1>, ранения головы и темнота."
+}

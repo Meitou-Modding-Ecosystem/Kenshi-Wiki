@@ -1382,7 +1382,7 @@
   "Storage Boxes: Farming (Tech)": "Ящики для хранения: фермерство (технология)",
   "Storage Boxes: Ore (Tech)": "Ящики для хранения: руда (технология)",
   "Storage Boxes (Tech)": "Ящики для хранения (технология)",
-  "Stronger Opponent Logic": "Логика выбора более сильного противника",
+  "Stronger Opponent Logic": "Логика сильного противника",
   "Swamp General Shop": "Болотный универсальный магазин",
   "Sword For Hire": "Меч внаём",
   "Tax Collector": "Сборщик налогов",
@@ -1757,7 +1757,18 @@
   "If the raid is victorious, they will occupy the player’s base, patrolling around it, using the furniture, freeing captives, and imprisoning your characters.": "Если победили нападающие, они занимают базу игрока: ходят по ней дозором, пользуются мебелью, освобождают пленных и сажают ваших персонажей под замок.",
   "Shek Warrior War Leader": "Воин-шек, военачальник",
   "The Five Invincible": "Пять несокрушимых",
-  "Ironically, despite being the highest-tier level of assaults that Shek Kingdom could field, this assault is notably downsized by around half as compared to <1>Shek Revenge</1>": "По иронии судьбы, хотя это нападение высшего уровня из доступных Королевству шеков, оно примерно вдвое меньше, чем <1>«Месть Шеков»</1>"
+  "Ironically, despite being the highest-tier level of assaults that Shek Kingdom could field, this assault is notably downsized by around half as compared to <1>Shek Revenge</1>": "По иронии судьбы, хотя это нападение высшего уровня из доступных Королевству шеков, оно примерно вдвое меньше, чем <1>«Месть Шеков»</1>",
+  "+10 Power to <1>Battery Bank</1>": "+10 мощности для постройки <1>Блок аккумуляторов</1>",
+  "In-game quote": "Цитата из игры",
+  "This article has been updated for Kenshi version 0.99.00 (Experimental).": "Эта статья обновлена для Kenshi версии 0.99.00 (экспериментальной).",
+  "Materials": "Материалы",
+  "Level Range": "Диапазон уровней",
+  "-Combat-": "-Бой-",
+  "-Sciences-": "-Науки-",
+  "- Research menu": "- Меню исследований",
+  "Note that you will not be able to <1>Upgrade</1> existing <2>Defensive Walls</2> to subsequent higher levels; you will have to dismantle your existing walls and replace them.": "Учтите, что <1>улучшить</1> уже стоящие стены (<2>Защитные стены</2>) до следующих уровней нельзя: их придётся разобрать и построить заново.",
+  "Critical Success Chance": "Шанс критического успеха",
+  "Name of Smith": "Имя кузнеца"
  },
  "patterns": [
   [
