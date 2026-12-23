@@ -1,0 +1,7 @@
+{
+ "<1>Old Machines</1> are a faction of hostile robots that wander some of the more dangerous areas of the world, usually locations where lost ruins and similar places are prevalent. Some things indicate some of them may be malfunctioning or perhaps following ancient programming. Regardless, they are hostile and will attack nearly anyone on sight.": "<1>Старые машины</1> — фракция враждебных роботов, которые бродят по самым опасным местам мира, обычно там, где много затерянных руин и тому подобного. Судя по некоторым признакам, одни из них неисправны, а другие, возможно, выполняют древние программы. Так или иначе, они враждебны и нападают почти на всех, кого увидят.",
+ "The factions this faction has special relations towards, though they may not share the same opinion. For all others, it will use this faction’s default ().": "Фракции, к которым у этой особое отношение, хотя сами они могут думать иначе. Ко всем остальным отношение по умолчанию ().",
+ "This faction will be hostile on sight.": "Эта фракция враждебна с первого взгляда.",
+ "Old Machines patrols can spawn in <1>Forbidden Isle</1>, <2>Deadlands</2>, <3>The Iron Trail</3>, <4>Iron Valleys</4>, <5>Ashlands</5> and <6>Cheaters Run</6>": "Патрули Старых машин могут появляться в зонах <1>Запретный остров</1>, <2>Гиблые земли</2>, <3>Железный шлейф</3>, <4>Железные долины</4>, <5>Пепельные земли</5> и <6>Тропа хитрецов</6>",
+ "|| ErrorCode 0x000000 ||": "|| Код ошибки 0x000000 ||"
+}
