@@ -1,0 +1,11 @@
+{
+ "Didn't think we'd let you face the Holy Nation without us, did you?": "Невже ти думав, що ми дамо тобі зустрітися зі Священною Нацією без нас?",
+ "We fight together, or we die together...": "Ми б'ємося разом або разом помираємо...",
+ "Good luck, my friends.": "Щасти вам, друзі.",
+ "<1>Yayoi</1> is a member of the <2>Flotsam Ninjas</2>": "<1>Яйой</1> — членкиня <2>Ніндзя Флотсам</2>",
+ "She is intended to be the leader of an Ally Reinforcements <1>Event</1>, arriving at the player’s Outpost with 4-10 <2>Flotsam Ninja</2> characters to protect the player from base assaults by <3>The Holy Nation</3>, including <4>Wrath of God</4>. However, she does not actually spawn in game.": "Задумано, що вона очолює <1>подію</1> підкріплення союзників: прибуває на аванпост гравця з 4–10 персонажами <2>ніндзя Флотсам</2>, щоб захистити гравця від нападів <3>Священної Нації</3> на базу, зокрема від <4>Гніву Божого</4>. Однак насправді в грі вона не з'являється.",
+ "Her event is set to not trigger if <1>Moll</1> is <2>killed or imprisoned</2> or if the player is allied with the <3>Shek Kingdom</3>": "Її подія налаштована не спрацьовувати, якщо <1>Молл</1> <2>вбито чи ув'язнено</2> або якщо гравець у союзі з <3>Королівством Шеків</3>",
+ "She has a c.30,000 Bounty from <1>The Holy Nation</1>. They wear [Specialist] armour (5% chance of [Masterwork]) and have weapons manufactured by <2>Skeleton Smiths</2>. She has a Brave <3>Personality</3> and no unique dialogue aside from announcement dialogue when she arrives at the player’s Outpost.": "За її голову <1>Священна Нація</1> призначила нагороду близько 30 000. Носять броню [Спеціаліст] (5% шансу [Майстерна робота]) і мають зброю виробника <2>Ковалі-скелети</2>. Має хоробру <3>особистість</3> і не має унікальних діалогів, окрім оголошення, коли прибуває на аванпост гравця.",
+ "The issue regarding Yayoi not spawning appears to be due to a missing squad template. The mod, <1>Yayoi Appears</1>, was made to fix this issue.": "Те, що Яйой не з'являється, схоже, спричинено відсутнім шаблоном загону. Щоб це виправити, створили мод <1>Yayoi Appears</1>.",
+ "This character shares the same name as someone listed in the <1>Credits</1> under Additional Translators.": "Цей персонаж має те саме ім'я, що й одна з людей, вказаних в <1>Авторах</1> у розділі «Додаткові перекладачі»."
+}

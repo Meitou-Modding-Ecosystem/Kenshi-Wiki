@@ -1,0 +1,14 @@
+{
+ "Surrender your food!": "Віддавайте харчі!",
+ "For the Empire!": "За Імперію!",
+ "-Samurai Rogue attacking": "— Самурай-відступник нападає",
+ "<1>Samurai Rogues</1> are members of the <2>United Cities</2>. They appear to be ex-<3>Samurai Sergeants</3> turned to banditry after the <4>Noble Circle</4> that employed them was incapacitated.": "<1>Самураї-відступники</1> — члени <2>Об'єднаних Міст</2>. Схоже, це колишні <3>самураї-сержанти</3>, що взялися до розбою після того, як <4>Шляхетне коло</4>, яке їх наймало, втратило силу.",
+ "Alternatively, they may be bandits employed by the government to rob wanderers for emergency provisions needed by the government after the loss of food supplies from now-destroyed slave camps.": "Або ж це можуть бути бандити, яких уряд найняв грабувати мандрівників заради запасів, потрібних уряду в надзвичайній ситуації після втрати харчів зі зруйнованих рабських таборів.",
+ "They spawn in groups of 4 ~ 13.": "Вони з'являються групами по 4–13.",
+ "Only when specific nobles with the <1>Noble Circle</1> perishes will they start to spawn at specific location:": "Вони почнуть з'являтися в певних місцях лише тоді, коли загинуть певні шляхтичі з <1>Шляхетного кола</1>:",
+ "The deaths of <1>Sanda</1>, <2>Inaba</2>, <3>Nagata</3>, <4>Yoshinaga</4> and <5>Tengu</5> cause them to start spawning in the <6>Northern Coast</6>, <7>Sinkuun</7>, <8>Skimsands</8>, <9>Stormgap Coast</9>, <10>The Eye</10>, <11>The Great Desert</11>, and <12>The Outlands</12>": "Смерть <1>Санди</1>, <2>Інаби</2>, <3>Наґати</3>, <4>Йошінаги</4> і <5>Тенгу</5> призводить до їхньої появи на <6>Північному узбережжі</6>, в <7>Сінкууні</7>, <8>Ковзких пісках</8>, на <9>Узбережжі Штормової ущелини</9>, в <10>Оці</10>, <11>Великій пустелі</11> і на <12>Окраїнах</12>",
+ "The following will trigger if <1>Tengu</1> is still alive:": "Наступне спрацює, якщо <1>Тенгу</1> ще живий:",
+ "The deaths of <1>Ren</1> and <2>Haga</2> cause them to start spawning malnourished in <3>Bast</3> and <4>The Great Desert</4>": "Смерть <1>Рен</1> і <2>Хаґи</2> призводить до їхньої появи голодними в <3>Лубі</3> і <4>Великій пустелі</4>",
+ "The deaths of <1>Ren</1> and <2>Ruben</2> cause them to start spawning malnourished in <3>Heng</3>, <4>Skimsands</4> and <5>The Eye</5>": "Смерть <1>Рен</1> і <2>Рубена</2> призводить до їхньої появи голодними в <3>Хенгу</3>, <4>Ковзких пісках</4> і <5>Оці</5>",
+ "They are likely to have a Maniacal, Brave, or Traitorous <1>Personality</1>": "Вони, ймовірно, матимуть маніакальну, хоробру чи зрадливу <1>особистість</1>"
+}
