@@ -1,0 +1,11 @@
+{
+ "Interaction": "互动",
+ "All visitors need to be checked for contraband before entry into town, outlander. I need to check your inventory.": "所有访客进城前都要检查是否携带违禁品，外乡人。我需要检查你的物品栏。",
+ "Sergeant performing a check.": "警长正在检查。",
+ "<1>Samurai Gate Sergeants</1> are well-equipped static sentries for the <2>United Cities</2> that protect the entrances to their towns and lead the <3>Samurai Gate Guards</3> stationed there. They sometimes stop travelers to check for contraband.": "<1>武士大门警长</1>是<2>联合城</2>装备精良的固定哨兵，负责保护其城镇入口，并领导驻守在那里的<3>武士大门警卫</3>。他们有时会拦下旅人检查违禁品。",
+ "It is likely that they are former <1>Samurai Sergeants</1> that earned the rank to be a gate guard given their title and similar but slightly stronger stats.": "从头衔以及相似但略强的属性来看，他们很可能是从前的<1>武士警长</1>，后来获得了大门警卫的职位。",
+ "There will always be 1 sergeant guarding the gate for major towns and small villages of the United Cities, regardless of if it is impoverished. There is also a sergeant guarding the gate to <1>Tengu’s Vault</1>": "无论是否贫困，联合城的主要城镇和小村庄的大门处总会有1名警长守卫。<1>天狗的地牢</1>的大门也有一名警长守卫",
+ "Occasionally a Samurai Gate Sergeant may attempt to stop the player in order to check their bags for illegal goods, usually they can be bribed unless the SGS has an Honorable <1>Personality</1>. If the Sergeant has a Dumb Personality, it is possible to bribe with smaller amount of money compared to other types. Conversely, if the guard has a Traitorous Personality, then the Sergeant will frame you if you don’t have any illegal goods.": "武士大门警长偶尔会试图拦住玩家，检查其背包里有没有非法物品。通常可以贿赂他们，除非该警长的<1>性格</1>为“高尚”。如果警长的性格为“愚笨”，则可以用比其他类型更少的钱来贿赂。相反，如果警卫的性格为“叛逆”，那么在你没有任何非法物品时，警长会栽赃你。",
+ "If one of the player’s characters is starving, the Sergeants will attempt to arrest them unless the player has at least 500 cats in their possession. It’s also possible to speak your way through the gates by choosing the right dialogue option if the guard has an Honorable Personality.": "如果玩家的某个角色正在挨饿，警长会试图逮捕他们，除非玩家身上至少有500开币。如果警卫的性格为“高尚”，也可以通过选择正确的对话选项说服他放你进门。",
+ "If you reach a set negative reputation with UC, guards that don’t have Honorable or Dumb <1>Personality</1> will frame you.": "如果你在联合城的负面声望达到一定程度，<1>性格</1>不为“高尚”或“愚笨”的警卫会栽赃你。"
+}

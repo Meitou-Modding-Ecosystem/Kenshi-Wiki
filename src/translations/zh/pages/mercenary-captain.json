@@ -1,0 +1,12 @@
+{
+ "Need a merc?": "需要佣兵吗？",
+ "Merc shop": "佣兵商店",
+ "<1>Mercenary Captains</1> are commanders within the <2>Mercenary Guild</2>. They can be found inside the bars in towns and waystations or wandering from town to town.": "<1>雇佣兵长官</1>是<2>雇佣兵行会</2>中的指挥官。可以在城镇和中继站的酒吧里找到他们，也可以看到他们在城镇之间往来。",
+ "<1>Mercenary Captains</1> are the representatives of their mercenary squad. Speaking to them allows you to hire them and whoever is following them as bodyguards (c.2,000 per day, max 2 days) or outpost protectors (c.1,000 per day, max 8 days).": "<1>雇佣兵长官</1>是其佣兵小队的代表。与他们交谈，可以雇佣他们及其随从担任护卫（每天2,000开币，最多2天）或前哨站保护者（每天1,000开币，最多8天）。",
+ "Job's finished, time to go.": "任务完成了，该走了。",
+ "Uhhh... guess you're not conscious... heh.": "呃……看来你昏过去了……呵。",
+ "...can't just leave you in the dirt...": "……总不能就这样把你丢在土里……",
+ "Fine, I'll guard you a little longer...": "好吧，我再守着你一会儿……",
+ "Mercenary Captain guarding downed client": "雇佣兵长官守护倒下的客户",
+ "<1>Mercenary Captains</1>, depending on <2>Personality</2>, may continue bodyguarding the lone (one person in squad) player for an additional 6 hours if the player is down when the contract expires. Honorable and Dumb personalities will always do this regardless of squad size, but Traitorous personalities never will.": "如果合同到期时玩家已倒下，<1>雇佣兵长官</1>可能会根据<2>性格</2>，继续为独自一人的玩家（小队中只有一人）护卫6小时。“高尚”和“愚笨”的长官无论小队人数多少总会这样做，而“叛逆”的长官绝不会。"
+}

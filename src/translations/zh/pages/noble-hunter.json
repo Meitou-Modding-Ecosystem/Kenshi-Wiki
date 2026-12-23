@@ -1,0 +1,13 @@
+{
+ "Time to try out my new bow!": "该试试我的新弓了！",
+ "This bad boy cost more than you could ever earn in a lifetime, you know.": "你要知道，这个宝贝比你一辈子能挣到的钱还贵。",
+ "Noble Manhunter": "贵族猎人",
+ "<1>Noble Hunters</1> are unnamed <2>United Cities</2> nobles with <3>Diplomatic Status</3>. They can be found patrolling with a <4>Noble Captain</4> and six <5>Hooded Empire Noble Guards</5>, along with a number of slaves.": "<1>贵族猎人</1>是拥有<3>外交身份</3>的<2>联合城</2>无名贵族。可以看到他们与一名<4>贵族长官</4>、六名<5>帝国兜帽贵族警卫</5>以及一些奴隶一起巡逻。",
+ "This character can spawn in <1>Stormgap Coast</1>, <2>The Great Desert</2>, and <3>The Hook</3>, as long as <4>Emperor Tengu</4> has not been killed or imprisoned.": "只要<4>天狗皇帝</4>没有被杀或被囚禁，该角色就可能刷新在<1>风暴口海岸</1>、<2>大沙漠</2>和<3>钩子海滨</3>。",
+ "While Noble Hunters tend to hunt purely for sport, they seem to hold <1>Skeletons</1> as high value trophies, prompting unique dialogue when they fire on one.": "虽然贵族猎人往往纯粹为了消遣而狩猎，但他们似乎把<1>骨人</1>视为高价值的战利品，向骨人开火时会触发独特的对话。",
+ "Note that the slaves accompanying them will attack you should you decide to retaliate. Defeating the <1>Noble</1> and their guards before knocking down the slaves may result in them escaping or joining you.": "注意，如果你决定还击，随行的奴隶会攻击你。如果在击倒奴隶之前先打败<1>贵族</1>及其守卫，可能会使奴隶逃跑或加入你。",
+ "These manhunters seem to decapitate their prize and mount their heads akin to animals. They start dialogue that implies this if their target is a female.": "这些猎人似乎会砍下猎物的头，像动物标本一样挂起来。如果目标是女性，他们会说出暗示这一点的对话。",
+ "When starting to hunt, they will brag about how their crossbow is made by the Skeleton Smiths or the Edgewalkers. In-game, however, crossbow grades are determined similar to armour grades instead of like weapons with manufacturers.": "开始狩猎时，他们会吹嘘自己的十字弩是骨人铁匠或刃行者制造的。然而在游戏中，十字弩的等级与铠甲等级类似，而不是像其他武器那样由制造商决定。",
+ "The conditions for being attacked by a Noble Hunter, taken from the FCS, are as follows:": "根据 FCS，遭到贵族猎人攻击的条件如下：",
+ "Target is not in combat, Noble Hunter is not in combat, Target is not imprisoned, Noble Hunter is not imprisoned, Noble Hunter is leader of his squad, Noble Hunter is not nearly KO’d, Noble Hunter is not outnumbered, Target is not unconscious, Noble Hunter is not a slave, Noble Hunter does not have broken arms, Noble Hunter’s squad is not downed, Noble Hunter does not have broken legs, Noble Hunter is not in an NPC town, Target is a player character, and lastly Player is not an ally of Trader’s Guild OR United Cities.": "目标不在战斗中，贵族猎人不在战斗中，目标没有被囚禁，贵族猎人没有被囚禁，贵族猎人是其小队的队长，贵族猎人没有濒临昏迷，贵族猎人在人数上不处于劣势，目标没有昏迷，贵族猎人不是奴隶，贵族猎人的手臂没有折断，贵族猎人的小队没有倒下，贵族猎人的腿没有折断，贵族猎人不在 NPC 城镇中，目标是玩家角色，最后，玩家不是商人行会或联合城的盟友。"
+}

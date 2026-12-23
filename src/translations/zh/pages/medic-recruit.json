@@ -1,0 +1,11 @@
+{
+ "hire medic": "hire medic",
+ "Maniacal Personality": "疯狂性格",
+ "Dumb Personality": "“愚笨”性格",
+ "Need to hire a good medic? I've got plenty of experience.": "需要雇一位好医生吗？我经验丰富。",
+ "<1>Medic Recruit</1> is a randomly named <2>Generic Recruit</2>. They are a medic looking for work. They can be hired for c.6,000.": "<1>医生可招募者</1>是一位名字随机的<2>普通可招募角色</2>。他们是正在找工作的医生。可以用6,000开币雇佣。",
+ "They can be found in <1>Eyesocket</1>, <2>Slave Markets</2>, <3>Black Scratch</3>, <4>Flats Lagoon</4>, <5>Smugglers Bar</5>, any <6>Waystation</6>, and <7>World’s End</7>. They can also be found in locations controlled by <8>Deadcat</8> or <9>Empire Peasants</9>. They have a chance of spawning in any town controlled by the <10>United Cities</10>, including when the location is “malnourished”.": "可以在<1>眼窝镇</1>、<2>奴隶市场</2>、<3>黑色抓痕</3>、<4>洼地泻湖镇</4>、<5>走私者酒吧</5>、任何<6>中继站</6>以及<7>世界尽头</7>找到他们。在由<8>死猫村</8>或<9>帝国平民</9>控制的地点也可以找到他们。他们有几率刷新在<10>联合城</10>控制的任何城镇，包括处于“饥荒”状态的地点。",
+ "Their race is determined by their faction (<1>Drifters</1>). They commonly have a Smart <2>Personality</2> and after recruited have the “Player CIVILIAN” Dialogue Package.": "他们的种族由所属派系（<1>漂流者</1>）决定。他们的<2>性格</2>通常为“聪明”，被招募后拥有“Player CIVILIAN”对话包。",
+ "*Grumbling*... Unfit for medicine, how stupid can they be... Not a one of 'em has seen what goes on in the field.": "*嘟囔*……不适合行医，他们怎么能这么蠢……他们没有一个人见过战场上是什么样子。",
+ "The secret to fighting infection?... rub sand in the wound. That's our little secret okay, traveller? Need to hire a doctor?": "对抗感染的秘诀？……往伤口上抹沙子。这是我们之间的小秘密，好吗，旅行者？需要雇医生吗？"
+}
