@@ -1,0 +1,8 @@
+{
+ "... Guess you're gonna be wanting to report me to the slavers, huh? I'm just a pitiful slave after all, ain't I?... Well, you're not sending me back there, roamer. I won't let you live to report me!... [They grab their weapon]...": "... Мабуть, захочеш здати мене работорговцям, га? Я ж лише жалюгідний раб, хіба ні?... Ну то ти мене туди не повернеш, мандрівнику. Я не дам тобі дожити, щоб донести на мене!... [Хапається за зброю]...",
+ "<1>Slave Escapee</1> is a randomly named <2>Generic Recruit</2>. They are a member of the <3>Slaves</3> faction. If found alone, they can be spoken to for a chance to join the player faction.": "<1>Утеклий раб</1> — <2>звичайний рекрут</2> з випадковим іменем. Це член фракції <3>Раби</3>. Якщо його знайти самого, з ним можна поговорити, і є шанс, що він приєднається до фракції гравця.",
+ "They can be found in <1>Bast</1> and <2>The Eye</2> in squads of 1 to 5 characters.": "Їх можна знайти в <1>Лубі</1> і в <2>Оці</2> загонами від 1 до 5 персонажів.",
+ "They commonly have a Smart or Brave <1>Personality</1> and after recruited have the “Player CIVILIAN” Dialogue Package.": "Зазвичай мають розумну чи хоробру <1>особистість</1>, а після вербування — пакет діалогів «Player CIVILIAN».",
+ "Any": "Будь-яка",
+ "Escape slave Empire": "Утеклий раб Імперія"
+}

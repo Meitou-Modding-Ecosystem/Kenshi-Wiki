@@ -1,0 +1,9 @@
+{
+ "Welcome, customer, what can I do for you?": "Ласкаво просимо, клієнте, чим можу допомогти?",
+ "Barman greeting": "Привітання бармена",
+ "<1>Waystation Barmen</1> are named shopkeepers of the <2>Tech Hunters</2> and <3>Anti-Slavers</3> found manning <4>Adventurer Bars</4>": "<1>Бармени придорожніх станцій</1> — іменовані крамарі <2>Техномисливців</2> і <3>Противників рабства</3>, що працюють у <4>барах шукачів пригод</4>",
+ "Despite their name, the bars they sell their wares in can be found in cities belonging to the Tech Hunters or Anti-Slavers, not just in Waystations.": "Попри назву, бари, де вони продають свій товар, можна знайти в містах Техномисливців чи Противників рабства, а не лише на придорожніх станціях.",
+ "<1>Tech Hunters</1>; <2>Anti-Slavers</2> for spawns in <3>Spring</3> and <4>The Free City</4>": "<1>Техномисливці</1>; <2>Противники рабства</2> для появ у <3>Пружині</3> і <4>Вільному місті</4>",
+ "Barman waystation": "Бармен придорожня станція",
+ "From the squads that place this character in the game data of vanilla Kenshi 1.0.68. Waystation bars were saved as Tech Hunters in the checked saves from the original game. The Anti-Slavers spawns in Spring and The Free City (a world-state version of Free Settlement) come from the data and did not occur in those saves. Script, record IDs and save check: <1>kenshi-test-data</1>. Retrieved December 1, 2026.": "За загонами, що розміщують цього персонажа в ігрових даних звичайного Kenshi 1.0.68. Бари придорожніх станцій зберігалися як Tech Hunters у перевірених збереженнях оригінальної гри. Появи Противників рабства в Пружині та Вільному місті (версії Вільного поселення для стану світу) беруться з даних і в тих збереженнях не траплялися. Скрипт, ідентифікатори записів і перевірка збережень: <1>kenshi-test-data</1>. Отримано 1 грудня 2026 р."
+}
