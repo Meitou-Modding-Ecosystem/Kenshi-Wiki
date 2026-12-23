@@ -1,0 +1,18 @@
+{
+ "Aggressive": "Агресивні",
+ "Domesticated": "Свійські",
+ "<1>Fauna</1> are organic <2>animals</2> found within Kenshi. Fauna can be found roaming in packs or alone. They can also be found in <3>Nests</3> or living in abandoned ruins. Nests often contain eggs and will send squads of their respective animals to attack the player’s outpost if they are within range.": "<1>Фауна</1> — органічні <2>тварини</2> Kenshi. Фауна блукає зграями чи поодинці. Її також можна знайти в <3>гніздах</3> або в покинутих руїнах. У гніздах часто є яйця, і вони посилають загони своїх тварин нападати на поселення гравця, якщо воно в межах досяжності.",
+ "There are many types of fauna which can be purchased and kept as an Animal Player Character. More information on this can be found on <1>Guide to Animals</1>": "Багатьох тварин можна купити й тримати як персонажа-тварину гравця. Більше про це — у <1>Посібнику з тварин</1>",
+ "Spawn Areas": "Місця появи",
+ "Spawn Area": "Місце появи",
+ "10x <1>Raw Meat</1> 3x <2>Animal Skin</2>": "10x <1>сире м'ясо</1> 3x <2>шкура тварини</2>",
+ "2x <1>Animal Skin</1> 7x <2>Raw Meat</2>": "2x <1>шкура тварини</1> 7x <2>сире м'ясо</2>",
+ "4x <1>Animal Skin</1> 10x <2>Raw Meat</2> 2x <3>Animal Horn</3>": "4x <1>шкура тварини</1> 10x <2>сире м'ясо</2> 2x <3>ріг тварини</3>",
+ "Spawn Area \\ (*) means an override is implied": "Місце появи \\ (*) означає, що мається на увазі заміна",
+ "Dog": "Пес",
+ "4x <1>Animal Skin</1> 20x <2>Raw Meat</2>": "4x <1>шкура тварини</1> 20x <2>сире м'ясо</2>",
+ "10x <1>Raw Meat</1> 4x <2>Animal Skin</2>": "10x <1>сире м'ясо</1> 4x <2>шкура тварини</2>",
+ "**Only with Caravans of <1>Nomads</1>, <2>Traders Guild</2>, <3>Western Hive</3>": "**Лише з караванами <1>Кочівників</1>, <2>Гільдії торговців</2>, <3>Західного вулика</3>",
+ "Aggressive table": "Таблиця агресивних",
+ "Domesticated table": "Таблиця свійських"
+}
