@@ -1,0 +1,8 @@
+{
+ "|| ErrorCode 0x000000 ||": "|| ErrorCode 0x000000 ||",
+ "POLICE!": "警察！",
+ "<1>ErrorCode 0x000000</1> are defective Skeletons. They can be found in <2>Dead Fishing Village</2> and <3>Police Barracks</3>. Upon seeing the player, they will attack the player whilst simultaneously shouting “police!”. They are members of the <4>Old Machines</4> faction.": "<1>ErrorCode 0x000000</1> 是有缺陷的骨人。可以在<2>荒废的渔村</2>和<3>警察兵营</3>找到他们。看到玩家后，他们会一边大喊“警察！”一边攻击玩家。他们是<4>旧机器</4>派系的成员。",
+ "000000 (Six Zeros) is the Hex Code for the color black.": "000000（六个零）是黑色的十六进制代码。",
+ "They appear to prioritize attacking the players faction over other squads.": "他们似乎会优先攻击玩家的派系，而不是其他小队。",
+ "They have an AI_Package which contains an Unloaded Func (regulating AI behavior when they are unloaded, aka <1>not loaded</1>) of upjob_travel_target_fast, which allows the ErrorCodes to chase after you when far away faster than they can actually move. Humorously, even if all ErrorCodes in a squad are crippled or even unconscious they can still rush across the map (watch them by keeping your map open and zoomed in a bit until their blip appears) at extremely fast speeds and once you get close enough for the units to load in, they will just be there still crippled/conscious in front of you.": "他们的 AI_Package 中包含一个 Unloaded Func（用于控制他们<1>未加载</1>时的 AI 行为），即 upjob_travel_target_fast，使 ErrorCode 在远处追赶你的速度比他们实际能移动的速度更快。有趣的是，即使小队中的所有 ErrorCode 都已残废甚至昏迷，他们仍能以极快的速度冲过整张地图（打开地图并稍微放大，观察直到他们的光点出现）；一旦你靠近到足以加载这些单位，他们就会依然残废/昏迷地出现在你面前。"
+}

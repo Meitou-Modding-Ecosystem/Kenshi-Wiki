@@ -1,0 +1,14 @@
+{
+ "Anybody ever disrespects you - I'll kill 'em!": "谁要是敢对你不敬，我就杀了他！",
+ "Maniacal Personality": "疯狂性格",
+ "<1>Drifters</1> are randomly-named members of several factions. Depending on their squad they can be part of the: <2>Drifters</2>, <3>Tech Hunters</3>, <4>Mongrel</4>, <5>Flotsam Ninjas</5>, <6>Holy Nation Outlaws</6>, and <7>Vagrants</7>. They can be found squatting in many towns as well as patrolling some zones. Their race is randomly determined by their faction.": "<1>漂流者</1>是若干派系中名字随机的成员。根据所在小队的不同，他们可能属于：<2>漂流者</2>、<3>科技猎人</3>、<4>蒙格勒</4>、<5>浪忍团</5>、<6>圣国逃犯</6>和<7>流浪者</7>。可以发现他们寄居在许多城镇中，也会在一些区域巡逻。他们的种族由所属派系随机决定。",
+ "Drifters that are members of the Tech Hunters can be recruited as bodyguards and outpost guards for the same rate as members of the <1>Mercenary Guild</1>": "属于科技猎人的漂流者可以作为保镖和前哨站守卫雇佣，价格与<1>雇佣兵行会</1>的成员相同",
+ "They have a 4% chance of having a bounty ranging from 1 to 4000 Cats.": "他们有4%的几率带有1到4000开币的悬赏。",
+ "Drifter characters have a chance of triggering recruitment dialogue if they are healed by the player. They have a random <1>Personality</1> but are more likely to be recruited if Honorable. After being recruited, they will have the “Player TOUGH Merc” dialogue package.": "漂流者角色如果被玩家治疗，有几率触发招募对话。他们的<1>性格</1>是随机的，但如果为“高尚”则更可能被招募。被招募后，他们会拥有“Player TOUGH Merc”对话包。",
+ "They have <1>NPC Shopping Behavior</1> and can potentially purchase <2>Basic First Aid Kit</2>, <3>Bread</3>, <4>Cactus Rum</4>, <5>Splint Kit</5>, and <6>Water</6> items.": "他们具有<1>NPC 购物行为</1>，可能会购买<2>基础急救包</2>、<3>面包</3>、<4>仙人掌朗姆酒</4>、<5>夹板包</5>和<6>水</6>等物品。",
+ "Drifter characters can potentially be residents of these locations:": "漂流者角色可能是以下地点的居民：",
+ "<1>Heng</1> - Empire Peasants": "<1>恒城</1> - 帝国平民",
+ "<1>Rebirth</1> - Holy Nation Outlaws": "<1>重生镇</1> - 圣国逃犯",
+ "<1>Stoat</1> - Empire Peasants": "<1>白鼬镇</1> - 帝国平民",
+ "Squads of Drifter characters have a chance at patrolling these zones:": "漂流者角色的小队有几率在以下区域巡逻："
+}

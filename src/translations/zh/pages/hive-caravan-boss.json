@@ -1,0 +1,16 @@
+{
+ "Stock up, human, you need all the supplies you can get...": "多备点货吧，人类，能弄到的补给品你都需要……",
+ "Hive Boss": "蜂巢族老大",
+ "<1>Hive Caravan Bosses</1> lead caravans for the <2>Western Hive</2> throughout the world, looking to trade goods. Their inventory typically consist of cheap <3>skeleton limbs</3>, materials, and food.": "<1>蜂巢商队老大</1>率领<2>西部蜂巢族</2>的商队走遍世界，寻找贸易机会。他们的库存通常包括便宜的<3>骨人肢体</3>、材料和食物。",
+ "Typically, the ranking of quantity of commodities from these 3 vendors from many to little would be:": "通常，这3种商人的商品数量由多到少的排名为：",
+ "Food, First Aid & Repair Kits: Survival Items > Mats > Crops": "食物、急救包和修理包：生存物品 > 材料 > 作物",
+ "Building Materials: Mats > Survival Items > Crops": "建筑材料：材料 > 生存物品 > 作物",
+ "Farming Materials: Crops": "农业材料：作物",
+ "Robotic Limbs: Survival Items > Mats": "机械肢体：生存物品 > 材料",
+ "A <1>Hive Caravan Boss</1> has three vendors lists:": "<1>蜂巢商队老大</1>有三种商人列表：",
+ "Hiver Trader Caravan (survival items): a lot of <1>food</1> items, aid kit, repair kit and some <2>economy robot limbs</2>, <3>building materials</3> and <4>iron plates</4>": "Hiver Trader Caravan (survival items)（生存物品）：大量<1>食物</1>、急救包、修理包以及一些<2>经济型机械肢体</2>、<3>建筑材料</3>和<4>铁板</4>",
+ "Hiver Trader Caravan (mats): a lot of <1>building materials</1> and <2>iron plates</2>, some food items, aid kit and repair kit and few economy robot limbs.": "Hiver Trader Caravan (mats)（材料）：大量<1>建筑材料</1>和<2>铁板</2>，一些食物、急救包和修理包，以及少量经济型机械肢体。",
+ "Hiver Trader Caravan (crops): a lot of <1>wheatstraw</1> and <2>cactus</2>, some <3>hemp</3> and few <4>cotton</4>. Few food items, aid kit, repair kit, building materials and iron plate.": "Hiver Trader Caravan (crops)（作物）：大量<1>麦秸</1>和<2>仙人掌</2>，一些<3>大麻</3>和少量<4>棉花</4>。少量食物、急救包、修理包、建筑材料和铁板。",
+ "Hiver Trader Caravan (survival items) patrols can spawn at <1>Flats Lagoon</1>, <2>Heng</2>, <3>The Great Desert</3> and <4>Vain</4>": "Hiver Trader Caravan (survival items) 巡逻队可能刷新在<1>洼地泻湖镇</1>、<2>恒城</2>、<3>大沙漠</3>和<4>虚荣谷</4>",
+ "Hiver Trader Caravan (crops) & Hiver Trader Caravan (mats) patrols can spawn at <1>Flats Lagoon</1> and <2>Stenn Desert</2>": "Hiver Trader Caravan (crops) 和 Hiver Trader Caravan (mats) 巡逻队可能刷新在<1>洼地泻湖镇</1>和<2>斯坦沙漠</2>"
+}

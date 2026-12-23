@@ -1,0 +1,22 @@
+{
+ "So you interrupted me, you invaded my nostrils with your odour for nothing? Dim. Do you know who else is dim? Slaves. Stick 'em in a cage and they'll live in their own droppings like brainless cattle...": "所以你打扰了我，让你的臭味侵入我的鼻孔，却什么事都没有？蠢货。你知道还有谁蠢吗？奴隶。把他们关进笼子，他们就会像没脑子的牲口一样活在自己的粪便里……",
+ "<1>Lady Kana</1> is a noble member of the <2>Traders Guild</2>, as well as an important associate of the <3>Slave Traders</3>. She can be found at <4>Port North</4> in <5>The Great Desert</5>": "<1>佳奈夫人</1>是<2>商人行会</2>的贵族成员，也是<3>奴隶商人</3>的重要合作伙伴。可以在<5>大沙漠</5>的<4>北部港口</4>找到她",
+ "As with the other TG Nobles, Kana lives in a <1>Noble House</1> and is guarded by 4 <2>Empire Noble Guard Hooded</2> characters and 4 <3>Samurai Heavy</3> characters.": "与商人行会的其他贵族一样，佳奈住在<1>贵族住宅</1>，由4名<2>帝国兜帽贵族警卫</2>和4名<3>武士打手</3>守卫。",
+ "In many <1>United Cities</1> Bars, characters will talk about being jealous of her skin.": "在许多<1>联合城</1>的酒吧里，角色们会谈论自己多么嫉妒她的皮肤。",
+ "She is the only NPC to wear a <1>Mask Type III</1> - Important to note that the blueprint for this item is possible to obtain so you may craft your own. She also wields a <2>Meitou</2>-grade <3>Wakizashi</3>": "她是唯一佩戴<1>面罩类型 3</1>的 NPC。值得注意的是，可以获得该物品的蓝图，因此你可以自己制作。她还使用一把<2>Meitou</2>级的<3>胁差</3>",
+ "She has a Maniacal <1>Personality</1>": "她具有“疯狂”<1>性格</1>",
+ "<1>Wakizashi</1> (<2>Meitou</2>": "<1>胁差</1>（<2>Meitou</2>",
+ "<1>Advanced First Aid Kit</1>, <2>Luxury Goods</2>, <3>Hashish</3> & <4>Grog</4>": "<1>高级急救包</1>、<2>奢侈品</2>、<3>大麻制剂</3>和<4>格洛格酒</4>",
+ "If Lady Kana is killed or imprisoned, then town overrides can apply to a number of locations.": "如果佳奈夫人被杀或被囚禁，许多地点可能会发生城镇变化。",
+ "<1>Port North</1> will become destroyed. Furthermore, it will be taken over by <2>Empire Peasants</2> if <3>Tengu</3> and <4>Nagata</4> are also dead or imprisoned.": "<1>北部港口</1>会被摧毁。此外，如果<3>天狗</3>和<4>永田</4>也已死亡或被囚禁，它会被<2>帝国平民</2>占领。",
+ "<1>Sho-Battai</1> will become malnourished if it’s still under <2>United Cities</2> rule.": "如果<1>肖巴泰</1>仍处于<2>联合城</2>统治之下，会陷入饥荒。",
+ "If <1>Wada</1> is also killed, <2>Bark</2> will become malnourished if it’s under UC rule. Furthermore, <3>Bark becomes controlled by Empire Peasants</3> if <4>Sanda</4> is also killed.": "如果<1>瓦达</1>也被杀，且<2>巴克镇</2>处于联合城统治之下，后者会陷入饥荒。此外，如果<4>三田</4>也被杀，<3>巴克镇会由帝国平民控制</3>。",
+ "<1>Slave Trader</1> and <2>Manhunter</2> patrol will decrease in frequency moderately at <3>The Great Desert</3>, provided <4>Haga</4> wasn’t already killed beforehand (which provides the same effect).": "<1>奴隶商人</1>和<2>猎人帮成员</2>的巡逻队在<3>大沙漠</3>出现的频率会适度降低，前提是<4>哈加</4>没有在此之前被杀（他的死有同样的效果）。",
+ "If <1>Tinfist</1> is alive, an <2>Anti-Slavers</2> patrol will start spawning in <3>The Great Desert</3>": "如果<1>锡拳</1>活着，<2>反奴隶主联盟</2>的巡逻队会开始在<3>大沙漠</3>刷新",
+ "If Kana and/or <1>Longen</1> are killed, the <2>Traders Guild Visit</2> should no longer trigger.": "如果佳奈和/或<1>龙恩</1>被杀，<2>商人行会来访</2>应该不会再触发。",
+ "Lady Kana is considered to be one of the Northern Slave Masters/Mistresses alongside with <1>Longen</1>, <2>Slave Master Haga</2>, <3>Slave Master Grande</3>, <4>Slave Master Ruben</4>, <5>Slave Master Wada</5>, and <6>Slave Mistress Ren</6>. Killing or imprisoning them all will completely remove <7>Manhunter</7> and <8>Slave Hunter</8> in <9>The Great Desert</9>, <10>Heng</10>, <11>Skimsands</11> and <12>The Eye</12>": "佳奈夫人与<1>龙恩</1>、<2>奴隶主哈加</2>、<3>奴隶主格莱德</3>、<4>奴隶主鲁宾</4>、<5>奴隶主瓦达</5>和<6>奴隶主莲</6>一同被视为北方的奴隶主。将他们全部杀死或囚禁，会使<7>猎人帮成员</7>和<8>搜寻奴隶的猎人</8>从<9>大沙漠</9>、<10>恒城</10>、<11>飞掠沙漠</11>和<12>目之地</12>彻底消失",
+ "If Kana is alive and free while <1>Tinfist</1> is killed/imprisoned, <2>Distant Hive Villages</2> will become trashed ruins under Slave Traders.": "如果佳奈活着且自由，而<1>锡拳</1>被杀/被囚禁，<2>偏远的蜂巢族之村</2>会在奴隶商人统治下变成一片废墟。",
+ "Lady Kana, <1>Slave Mistress Ren</1> and <2>Slave Mistress Grace</2> all use <3>Meitou</3>-grade <4>Wakizashi</4>": "佳奈夫人、<1>奴隶主莲</1>和<2>奴隶主格蕾丝</2>都使用<3>Meitou</3>级的<4>胁差</4>",
+ "Lady Kana is the only Traders Guild noble to use a UC Noble-style title in lieu of Slave Mistress.": "佳奈夫人是唯一使用联合城贵族式头衔、而不用“奴隶主”头衔的商人行会贵族。",
+ "Lady Kana, by herself, is listed in the FCS as part of the Slave Traders faction. Her noble squad, however, ultimately designates her as a Traders Guild member in game.": "在 FCS 中，佳奈夫人本人被列为奴隶商人派系的成员。不过，她的贵族小队最终使她在游戏中被认定为商人行会成员。"
+}

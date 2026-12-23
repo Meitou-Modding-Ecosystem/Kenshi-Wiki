@@ -1,0 +1,6 @@
+{
+ "Here's the deal, drifter, I'm a treasure hunter and I got a real juicy tip on a valuable looting spot. Thing is, my squad got killed off by those blasted cannibals, so here I am recuperating in this dusty old snore fest of a village...": "事情是这样的，漂流者，我是个寻宝者，得到了一个关于宝贵搜刮地点的绝佳情报。问题是，我的小队被那些该死的食人族干掉了，所以我就在这个灰扑扑、无聊透顶的老村子里养伤……",
+ "<1>Horse</1> is a <2>Unique Recruit</2> treasure hunter. He can be found in the Bar in <3>Fishing Village</3> in the <4>Northern Coast</4>. He needs 4,500 Cats to pay off his bill at the <5>Deadcat Bar</5>. He can be easily recognized with his facial red “war paint”, unseen on other Shek warriors and a legacy of the <6>region</6> he presumably travelled.": "<1>马</1>是一位寻宝者，也是一位<2>特殊可招募角色</2>。可以在<4>北部海岸</4>的<3>打渔村庄</3>的酒吧里找到他。他需要4,500开币来付清在<5>死猫村酒吧</5>的账单。他脸上的红色“战争彩绘”使其很容易辨认，这在其他沙克族战士身上从未见过，是他大概曾游历过的<6>地区</6>留下的印记。",
+ "He has a Traitorous <1>Personality</1> and his own unique player dialogue package, as well as 9 unique dialogue lines.": "他的<1>性格</1>为“叛逆”，拥有自己专属的玩家对话包，以及9句独特的台词。",
+ "Horse has a .bod assigned to him which is for a Greenlander. As he is set to spawn as a Shek this causes him to retain the facial hair of the Greenlander while still being a Shek.": "给马分配的 .bod 是绿原之子的。由于他被设置为以沙克族刷新，因此他保留了绿原之子的胡须，同时仍是沙克族。"
+}
