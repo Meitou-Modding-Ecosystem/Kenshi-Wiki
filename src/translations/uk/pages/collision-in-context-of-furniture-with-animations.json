@@ -1,0 +1,8 @@
+{
+ "Why is my character yeeted upwards when standing up?": "Чому мого персонажа підкидає вгору, коли він встає?",
+ "Kenshi does not like overlapping collisions or overlapping meshes. The yeeting happens when the two collisions expel each other.": "Kenshi не любить колізій чи мешів, що перекриваються. Підкидання стається, коли дві колізії виштовхують одна одну.",
+ "How to fix": "Як виправити",
+ "When you make the animation, make sure the Bip01 bone stays at center, but move all the other bones to the side. Make the mesh object to match the offset.": "Роблячи анімацію, стежте, щоб кістка Bip01 лишалася в центрі, а всі інші кістки зсуньте вбік. Зсуньте об'єкт мешу відповідно.",
+ "When you make the collision for the mesh object, move the origo to match the offset (result: animation and mesh origoes at center and mesh collision origo to the side), This way the collision origo and the animation origo do not overlap at animation end (when character is clicked to stand up) and the character will not be yeeted upwards.": "Роблячи колізію для об'єкта мешу, зсуньте початок координат відповідно до зсуву (результат: початки координат анімації й мешу в центрі, а початок координат колізії мешу збоку). Так початок координат колізії й анімації не перекриваються наприкінці анімації (коли персонажа клацають, щоб він встав), і персонажа не підкидає вгору.",
+ "See my youtube tutorial <1>Kenshi Furniture Tutorial: Custom Collision</1>": "Дивіться мій відеопосібник на YouTube <1>Kenshi Furniture Tutorial: Custom Collision</1>"
+}

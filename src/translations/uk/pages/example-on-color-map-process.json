@@ -1,0 +1,16 @@
+{
+ "1. Choose what parts you wish to color with color 1 OR which with color 2 by selecting only those UVs in Blender (choose the ones you find easier to select).": "1. Виберіть, які частини фарбувати кольором 1, а які кольором 2, виділивши лише ці UV у Blender (вибирайте ті, які легше виділити).",
+ "Fig 1: Drifters 1 Plated Boots UVs show on the vanilla texture": "Рис. 1: UV пластинчастих чобіт Мандрівників 1 на стандартній текстурі",
+ "Fig 2: Only Plates selected": "Рис. 2: виділено лише пластини",
+ "Fig 3: Plates and straps selected": "Рис. 3: виділено пластини й ремінці",
+ "Take a <1>screen capture</1> of this and paste it on your image editing software.": "Зробіть <1>знімок екрана</1> і вставте його в редактор зображень.",
+ "2. In your image editing software, use the magic wand/fuzzy editing tool to select the black around the UVs.": "2. У редакторі зображень інструментом «чарівна паличка» чи нечіткого виділення виділіть чорне довкола UV.",
+ "3. Make a new layer, use the bucket tool to paint it &lt;255,0,0> red (color 1).": "3. Створіть новий шар і інструментом «заливка» зафарбуйте його червоним &lt;255,0,0> (колір 1).",
+ "4. Invert the selection and use the bucket tool to paint &lt;0,255,0> green (color 2).": "4. Інвертуйте виділення й заливкою зафарбуйте зеленим &lt;0,255,0> (колір 2).",
+ "Fig 4: The color map. Color 1 chosen for everything else and color 2 chosen for plates and straps": "Рис. 4: карта кольору. Колір 1 вибрано для всього іншого, колір 2 — для пластин і ремінців",
+ "5. Scale the image down to as small it can be without causing fuzziness to the edges, 128x128, 256x256, 512x512 etc. DO NOT SOFTEN THE EDGES!": "5. Зменште зображення до найменшого розміру, за якого краї не розмиваються: 128x128, 256x256, 512x512 тощо. НЕ ЗГЛАДЖУЙТЕ КРАЇ!",
+ "6. Export as .dds, DXT 1 + Mipmaps enabled, if your image editing software does not support .dds, open your image in Gimp for exporting.": "6. Експортуйте як .dds, DXT 1 з увімкненими mipmap; якщо ваш редактор не підтримує .dds, відкрийте зображення в Gimp для експорту.",
+ "7. In the FCS do these changes to your item file": "7. У FCS зробіть такі зміни у файлі предмета",
+ "8. Put your color map .dds file inside your mod in a folder and set its link here.": "8. Покладіть файл карти кольору .dds у теку свого мода й вкажіть тут посилання на нього.",
+ "This page is a companion to: <1>How to make a color map for your armor</1>": "Ця сторінка доповнює статтю <1>«Як зробити карту кольору для броні»</1>"
+}
