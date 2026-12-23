@@ -1,0 +1,7 @@
+{
+ "<1>Holy Boot Shop</1> is a shop which sells <2>Footwear</2> and travel items. This location can potentially sell the blueprint for <3>Drifter’s Boots</3>. This vendor is different from the <4>Boot Shop</4> because it only spawns <5>human</5> characters and sells fewer items.": "<1>Святой магазин обуви</1> продаёт <2>обувь</2> и дорожные вещи. Здесь может оказаться чертёж предмета <3>Ботинки скитальца</3>. От обычного места <4>Магазин обуви</4> он отличается тем, что здесь есть только <5>люди</5>, а товаров меньше.",
+ "shop travel/boots holy": "shop travel/boots holy",
+ "Depending on certain <1>World States</1>, this vendor might be found in:": "При некоторых <1>состояниях мира</1> этот магазин может появиться в таких местах:",
+ "Scripture of Radiance Series": "Серия «Сиятельное Писание»",
+ "The Guiding Light Series": "Серия «Путеводный свет»"
+}

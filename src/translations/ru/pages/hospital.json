@@ -1,0 +1,4 @@
+{
+ "<1>Hospital</1> is a vendor found in <2>Town Overrides</2>. Hospitals sell <3>Medical Items</3>. By talking to the surgeon, players can open the <4>Character Customization</4> screen for their selected character for some amount of money. These vendors are essentially the exact same as <5>Holy Hospitals</5>": "<1>Больница</1> встречается там, где произошли <2>изменения города</2>. Там продают <3>медицинские предметы</3>. Если поговорить с хирургом, он за некоторую сумму откроет экран <4>настройки персонажа</4> для выбранного персонажа. По сути, это то же самое, что <5>Святая больница</5>",
+ "Depending on <1>World States</1>, this vendor might spawn in": "При некоторых <1>состояниях мира</1> эта больница может появиться в таких местах:"
+}

@@ -1,0 +1,11 @@
+{
+ "Humanoids": "Человекоподобные",
+ "<1>Robots</1> are forms of mechanical or synthetic life found in Kenshi. They are often relics of the <2>Old Empire</2> and the Second Empire. A majority of humanoid robots are <3>Skeleton</3> subraces, but not all.": "<1>Роботы</1> — механические или синтетические формы жизни в Kenshi. Часто это наследие фракции <2>Старая империя</2> и Второй империи. Большинство человекоподобных роботов — подрасы <3>скелетов</3>, но не все.",
+ "There are specific weapons which have damage modifiers which cause that weapon to do extra damage towards robots. Robotic Humanoids (Robotic Animals are unaffected by this) and Robotic limbs on any race take <1>wear damage</1> equal to 4% of damage taken. As an example, if a Skeleton is struck for 100 damage, their new max health is 196. Wear damage taken needs to be healed using a <2>Skeleton Repair bed</2> in order to reach max 200 health again.": "У некоторого оружия есть множитель урона, из-за которого оно сильнее бьёт по роботам. Человекоподобные роботы (роботов-животных это не касается) и протезы у любой расы получают <1>износ</1>, равный 4% полученного урона. Например, если скелету нанесли 100 урона, его наибольшее здоровье станет 196. Чтобы снова поднять его до 200, износ нужно лечить там, где есть <2>ремкровать</2>.",
+ "There are no playable robotic <1>animal</1> characters in Kenshi.": "Играбельных роботов-<1>животных</1> в Kenshi нет.",
+ "<1>King</1> (<2>Crimper</2>": "<1>Король</1> (<2>Обжимка</2>",
+ "There are <1>Playable Characters</1> which can spawn as a member of these races.": "К этим расам могут принадлежать и <1>персонажи игрока</1>.",
+ "<1>Skeleton (Race)</1> - Random <2>drifter</2> recruits, <3>Holy Nation Robots</3>, <4>Burn</4> and <5>Sadneil</5>": "<1>Скелет (раса)</1> — случайные рекруты-<2>скитальцы</2>, <3>Роботы Святой Нации</3>, <4>Ожог</4> и <5>Мрачный Нил</5>",
+ "<1>P4 Unit</1> - Random <2>drifter</2> recruits.": "<1>Серия P4</1> — случайные рекруты-<2>скитальцы</2>.",
+ "These races require <1>modding</1> to be used as a player character.": "Чтобы играть за эти расы, нужны <1>моды</1>."
+}

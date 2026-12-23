@@ -1,0 +1,7 @@
+{
+ "skimmer hunter solo 24hr": "skimmer hunter solo 24hr",
+ "<1>Skimmer Nests</1> are randomly spawning animal <2>Nests</2>. They can spawn in the <3>Skimsands</3> and <4>The Great Desert</4>. Non-patrolling Skimmers of these nests will sleep under the sand during the day and will only emerge from beneath the sand at night, or to attack any who get too close.": "<1>Гнёзда рвачей</1> — это случайно возникающие <2>гнёзда</2> животных. Они могут появляться в зонах <3>Рвущие пески</3> и <4>Великая пустыня</4>. Рвачи из этих гнёзд, которые не ходят в патруль, днём спят под песком и вылезают только ночью или чтобы напасть на тех, кто подошёл слишком близко.",
+ "This squad will contain 1 <1>Skimmer</1>. They spawn with age multipliers between 0.9x and 1.0x.": "В этом отряде 1 <1>рвач</1>. Множитель возраста — от 0.9x до 1.0x.",
+ "This squad can contain from 1 to 3 <1>Skimmers</1>. They spawn with age multipliers between 0.5x and 0.9x.": "В этом отряде может быть от 1 до 3 животных <1>рвач</1>. Множитель возраста — от 0.5x до 0.9x.",
+ "No items spawn at Skimmer Nests.": "Предметы в гнёздах рвачей не появляются."
+}

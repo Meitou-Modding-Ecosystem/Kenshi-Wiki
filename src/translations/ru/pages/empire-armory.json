@@ -1,0 +1,6 @@
+{
+ "<1>Empire Armory</1> is an Armory found in the <2>United Cities</2>. Armour-wise, this location has the same stock as <3>Empire Armour Shop</3>. This location cannot be purchased from.": "<1>Имперский арсенал</1> — это арсенал там, где правят <2>Союзные Города</2>. Броня здесь та же, что продаёт <3>Магазин брони Империи</3>. Купить здесь ничего нельзя.",
+ "armory UC": "armory UC",
+ "Depending on <1>World States</1>, this vendor might be available at the following location:": "При некоторых <1>состояниях мира</1> арсенал может появиться в таком месте:",
+ "Note: this list is incomplete and is missing the blueprints and weapons which can spawn in this vendor.": "Примечание: этот список неполный, в нём нет чертежей и оружия, которые могут здесь появиться."
+}

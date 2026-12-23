@@ -1,0 +1,7 @@
+{
+ "A <1>Farm Shop</1> is a <2>Free Traders</2> vendor located in some towns. As implied, it sells mostly farming supplies. The trader also sells animals as well as food for them.": "<1>Фермерский магазин</1> — магазин фракции <2>Вольные купцы</2>, который есть в некоторых городах. Как видно из названия, продаёт он в основном товары для фермы. Ещё у торговца есть животные и корм для них.",
+ "farm shop UC": "farm shop UC",
+ "<1>Garru</1> (1 to 2 at 40% adult age)": "<1>Гарру</1> (от 1 до 2, возраст 40% от взрослого)",
+ "<1>Bonedog</1> (1 at -10% adult age)": "<1>Костепёс</1> (1, возраст -10% от взрослого)",
+ "Hemp and Rice Bowl have been removed from this vendor because of the Free Traders’ Trade Culture.": "Пеньки и миски риса здесь нет из-за торговой культуры Вольных купцов."
+}

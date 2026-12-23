@@ -1,0 +1,5 @@
+{
+ "<1>Mongrel Clothes Shop</1> is a shop which sells <2>Clothing</2> and some <3>Armour</3> in <4>Mongrel</4>, it is also possible to buy some blueprints from this area.": "<1>Магазин одежды Безродного</1> продаёт <2>одежду</2> и кое-какую <3>броню</3> в городе <4>Безродный</4>. Можно здесь купить и некоторые чертежи.",
+ "Shop clothes": "Shop clothes",
+ "This shop is capable of spawning <1>Artifacts</1>, as such it may spawn items not in the list. These items, however, will not respawn when the shop restocks provided that they are purchased.": "В этом магазине могут появляться <1>артефакты</1>, то есть предметы, которых нет в списке. Но если их купить, при пополнении запасов они не возвращаются."
+}
