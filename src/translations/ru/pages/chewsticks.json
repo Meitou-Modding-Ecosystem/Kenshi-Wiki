@@ -1,0 +1,6 @@
+{
+ "<1>Chewsticks</1> are a <2>food</2> item purchased from relevant <3>traders</3>. Players can cook Chewsticks in a <4>Cooking Stove</4> after researching <5>Desert Cooking</5>": "<1>Жевательные палочки</1> — <2>еда</2>, которую покупают у <3>торговцев</3>. Их можно приготовить на <4>кухонной плите</4>, исследовав <5>«Готовка в пустыне»</5>",
+ "If <1>Water</1> is a rare commodity, Chewsticks are a very water-efficient food, with XL Cactus Fields producing 64 Cactus/24h for 2 Water +.25 per Chewstick = 8 per 4 water, 160nu/24h while <2>Rice Bowls</2> and <3>Cooked Vegetables</3> require massively more water to produce equivalent nutrition.": "Если <1>воды</1> мало, жевательные палочки — очень экономная еда: очень большие кактусовые грядки дают 64 кактуса за 24 часа на 2 воды, плюс 0,25 на палочку, то есть 8 палочек на 4 воды, 160 сытости за 24 часа. А <2>миске риса</2> и <3>варёным овощам</3> для той же сытости нужно намного больше воды.",
+ "A similar water-cost 1-ingredient food that provides similar nutrition would be Bread at 3.75 water per 150nu.": "Из еды с одним ингредиентом похоже тратит воду и насыщает хлеб: 3,75 воды на 150 сытости.",
+ "The lowest of all cultivated food is the <1>Dustwich</1>, costing 1 water per 70nu.": "Меньше всего воды из всей выращенной еды нужно <1>бутергробу</1>: 1 вода на 70 сытости."
+}

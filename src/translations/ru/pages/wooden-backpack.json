@@ -1,0 +1,6 @@
+{
+ "The <1>Wooden Backpack</1> is a piece of starting equipment when beginning the game as <2>The Freedom Seekers</2>": "<1>Деревянный рюкзак</1> входит в стартовое снаряжение, если начать игру за <2>«Искателей свободы»</2>",
+ "It is one of the few Backpacks which allows stacking of <1>Trade Goods</1>. It has a stackable bonus minimum of 3 and mult of 3 allowing items to stack up to 9x inside. (Items which already stack are stacked up 3x, so things like books will stack up to 12)": "Это один из немногих рюкзаков, где можно складывать в стопки <1>торговые товары</1>. Минимум и множитель стопки у него равны 3, поэтому предметы складываются внутри до 9 штук. (Предел тех, что и так складываются, утраивается, поэтому, например, книги складываются до 12)",
+ "Wooden Backpacks can be purchased from these vendors:": "Деревянные рюкзаки можно купить у таких торговцев:",
+ "It should be noted an alternate version of this backpack with a purely cosmetic sunshade, and slightly worse penalties also exists. And it is known as the <1>Trader’s Wooden Backpack</1>": "Стоит отметить, что есть и другая версия этого рюкзака — с чисто декоративным навесом от солнца и чуть большими штрафами. Она называется <1>«Деревянный рюкзак торговца»</1>"
+}

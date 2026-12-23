@@ -1,0 +1,5 @@
+{
+ "<1>Wheatstraw</1> is an inedible raw ingredient used to produce <2>Strawflour</2> in a <3>Grain Silo</3> or <4>Grog</4> with a <5>Grog Distillery</5>. Players can grow wheat at a <6>Wheat Farm</6> and store it in <7>Storage: Wheatstraw</7> after researching <8>Wheatstraw Farming</8>. It can be turned into fuel at a <9>Biofuel Distillery</9> and into <10>flour</10> at a <11>Grain Silo</11>": "<1>Пшеница</1> — несъедобное сырьё, из которого в <3>зерномолке</3> делают <2>муку</2>, а в <5>гроговой машине</5> — <4>грог</4>. Исследовав <8>«Выращивание пшеницы»</8>, её можно растить на <6>пшеничной ферме</6> и держать в <7>хранении: пшеница</7>. На <9>перегоне биотоплива</9> из неё получают топливо, а в <11>зерномолке</11> — <10>муку</10>",
+ "It can be purchased from <1>Trade Goods Traders</1> or <2>Holy Farm Leaders</2> in various settlements.": "Её можно купить у <1>торговцев товарами</1> и <2>глав святых ферм</2> в разных поселениях.",
+ "The “rum that makes you go blind” in its description refers to <1>Grog</1>, not <2>Cactus Rum</2>": "«Ром, от которого можно ослепнуть» в её описании — это <1>грог</1>, а не <2>кактусовый ром</2>"
+}

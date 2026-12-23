@@ -1,0 +1,11 @@
+{
+ "<1>Martial Artist Bindings</1> is a <2>shirt</2> which provides no armour protection and is therefore considered <3>clothing</3>": "<1>Повязки каратиста</1> — <2>рубаха</2>, которая не защищает и поэтому считается <3>одеждой</3>",
+ "Martial Artist Bindings are white cloth hand, abdominal, and foot wrappings on the character. The appearance is similar to what professional fighters wear to prevent injuries sustained from striking and being struck.": "Повязки каратиста — белые тканевые обмотки на кистях, животе и ступнях. Они похожи на бинты, которыми профессиональные бойцы защищаются от травм при ударах.",
+ "Female characters will have the bindings wrapped around their breasts instead of their abdomen, covering the original breasts wrappings in cloth of a whiter and cleaner material. As with males, the bindings also cover hands and feet.": "У женщин повязки обмотаны вокруг груди, а не живота, поверх обычной перевязи, и ткань белее и чище. Как и у мужчин, они закрывают и кисти, и ступни.",
+ "If the character that is wearing this clothing has prosthetics or is limbless, the MA bindings will not cover the limbless/prosthetic part (oddly, the effects of MA bindings will still apply nonetheless).": "Если у персонажа протез или нет конечности, повязки её не закрывают (как ни странно, их эффект всё равно действует).",
+ "It can be crafted at a <1>Clothing Bench</1> after researching <2>Clothing Manufacture</2>": "Их можно сделать на <1>швейном верстаке</1>, исследовав <2>«Производство одежды»</2>",
+ "The attack damage effect impacts Martial Arts and melee weapon damage.": "Бонус к урону действует на боевые искусства и оружие ближнего боя.",
+ "It has no impact on ranged weapons or turrets.": "На оружие дальнего боя и турели он не влияет.",
+ "As the attack damage effect is a multiplier it will stack with other bonuses like Sleeveless Dustcoat.": "Бонус к урону — множитель, поэтому он складывается с другими бонусами, например от пыльника-безрукавки.",
+ "Combined they grant 1.1025x damage. (1.05x1.05).": "Вместе они дают 1,1025x урона. (1,05x1,05)."
+}

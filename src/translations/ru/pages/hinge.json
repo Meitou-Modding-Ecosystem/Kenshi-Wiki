@@ -1,0 +1,5 @@
+{
+ "A <1>Hinge</1> is an <2>item</2> used in the construction of <3>Junkbows</3> and <4>Crossbow Parts</4>. The item is also used in constructing <5>Locksmith Training Boxes</5>": "<1>Шарнир</1> — <2>предмет</2>, из которого делают <3>хламбалеты</3> и <4>части арбалета</4>. Он нужен и для постройки <5>запертых сундуков</5>",
+ "They are made at the <1>Arrow Making Bench</1> and the <2>Robotics Bench</2>": "Шарниры делают на <1>стрелодельном верстаке</1> и <2>верстаке робототехники</2>",
+ "<1>Robotics Bench</1><2/><3>Arrow Making Bench </3><4/>Engineering Bench": "<1>Верстак робототехники</1><2/><3>Стрелодельный верстак </3><4/>Инженерный верстак"
+}

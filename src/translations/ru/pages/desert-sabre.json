@@ -1,0 +1,9 @@
+{
+ "The <1>Desert Sabre</1> is an excellent weapon for killing spiders. Because of this, the Bounty Hunters hunting the <2>Bugmaster</2> often carry these weapons.": "<1>Пустынная сабля</1> — отличное оружие против пауков. Поэтому её часто носят охотники за наградой, которые идут за персонажем <2>Хозяин жуков</2>.",
+ "In the item’s stats, “Spider” and “Small Spider” refer to the races of <1>Skin Spider</1> and <2>Blood Spider</2>, respectively.": "«Паук» и «Маленький паук» в показателях этого предмета — это расы <1>Кожаный паук</1> и <2>Кровавый паук</2> соответственно.",
+ "The <1>Meitou</1>-version of this weapon can be found on <2>Eyegore</2>, martial captain of <3>United Cities</3>": "Версию качества <1>Мейто</1> можно найти у персонажа <2>Вырвиглаз</2>, военачальника фракции <3>Союзные Города</3>",
+ "-Damage vs Spider": "-Урон по паукам",
+ "-Damage vs Small Spider": "-Урон по маленьким паукам",
+ "-Damage vs Bonedog": "-Урон по костепсам",
+ "-Damage vs Skimmer": "-Урон по рвачам"
+}

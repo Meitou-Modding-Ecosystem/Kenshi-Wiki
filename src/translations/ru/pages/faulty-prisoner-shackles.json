@@ -1,0 +1,5 @@
+{
+ "Appearances": "Где встречается",
+ "<1>Faulty Prisoner Shackles</1> is <2>Clothing</2> that is equipped in the <3>Footwear</3> slot. It has a Level 5 Lock and a Level 10 Strength, which is a lower level compared to the standard shackles. This item is part of the “slaver loot store” ITEM_PLACEMENT_GROUP which is not found in game, so it is impossible to obtain in an unmodded playthrough.": "<1>Разболтанные кандалы</1> — <2>одежда</2> для ячейки <3>обуви</3>. Уровень замка у них 5, а уровень силы — 10, меньше, чем у обычных кандалов. Этот предмет входит в группу размещения (ITEM_PLACEMENT_GROUP) «slaver loot store», которой в игре нет, поэтому без модов его не получить.",
+ "<1>Faulty Prisoner Shackles</1> are identical to <2>Prisoner Shackles</2> visually.": "На вид <1>разболтанные кандалы</1> ничем не отличаются от <2>кандалов узника</2>."
+}

@@ -1,0 +1,5 @@
+{
+ "<1>Small Backpack</1> is a lightweight <2>backpack</2> that is unable to stack <3>trade goods</3> and has comparatively little space, but hinders combatants only slightly.": "<1>Ранец</1> — лёгкий <2>рюкзак</2>, в котором нельзя складывать в стопки <3>товары</3>. Места в нём сравнительно мало, зато драться он почти не мешает.",
+ "Small Backpacks have an inventory size of <1>3x3</1>, making it the smallest of all backpacks. When equipped in the BACKPACK slot, this backpack adds a backpack inventory with a size of <2>8x8</2>": "Ранец занимает в инвентаре <1>3x3</1> — меньше всех рюкзаков. Надетый в ячейку рюкзака, он добавляет инвентарь размером <2>8x8</2>",
+ "Can be bought commonly from <1>Item Traders</1> or sometimes looted from <2>Wandering Traders</2> or <3>Slaver Caravan Guards</3>": "Его часто продают <1>торговцы предметами</1>, а иногда его можно снять с <2>бродячих торговцев</2> или <3>охранников каравана работорговцев</3>"
+}
