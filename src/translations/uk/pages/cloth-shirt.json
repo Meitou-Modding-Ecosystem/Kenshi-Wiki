@@ -1,0 +1,7 @@
+{
+ "The <1>Cloth Shirt</1> is Clothing that is equipped in the Shirt slot. There is a separate <2>Black Cloth Shirt</2> which is exactly the same. Unlike the latter, this item can be <3>dyed</3>": "<1>Сорочка</1> — одяг, що вдягається в слот сорочки. Є окрема <2>чорна сорочка</2>, яка цілком така сама. На відміну від неї, цей предмет можна <3>фарбувати</3>",
+ "The un-sleeved version of this is <1>White Vest</1>, while the fully sleeved version of this is <2>Turtleneck</2>": "Версія без рукавів — <1>білий жилет</1>, а з повними рукавами — <2>водолазка</2>",
+ "A plain, white cloth shirt.": "Проста біла сорочка.",
+ "Barfly": "П'яничка з бару",
+ "A blueprint for this item exists but is unneeded unless the player lacks the Book for the research.": "Креслення цього предмета існує, але потрібне, лише якщо гравцеві бракує книги для дослідження."
+}

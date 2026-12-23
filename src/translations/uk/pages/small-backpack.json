@@ -1,0 +1,5 @@
+{
+ "<1>Small Backpack</1> is a lightweight <2>backpack</2> that is unable to stack <3>trade goods</3> and has comparatively little space, but hinders combatants only slightly.": "<1>Малий рюкзак</1> — легкий <2>рюкзак</2>, у якому не можна складати <3>торгові товари</3> в стоси і який має порівняно мало місця, але лише трохи заважає в бою.",
+ "Small Backpacks have an inventory size of <1>3x3</1>, making it the smallest of all backpacks. When equipped in the BACKPACK slot, this backpack adds a backpack inventory with a size of <2>8x8</2>": "Малі рюкзаки мають розмір в інвентарі <1>3x3</1>, тож це найменший з усіх рюкзаків. Коли його вдягнуто в слот РЮКЗАКА, він додає інвентар рюкзака розміром <2>8x8</2>",
+ "Can be bought commonly from <1>Item Traders</1> or sometimes looted from <2>Wandering Traders</2> or <3>Slaver Caravan Guards</3>": "Його часто можна купити в <1>торговців предметами</1> чи іноді забрати в <2>мандрівних торговців</2> або <3>охоронців каравану работорговців</3>"
+}

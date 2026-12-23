@@ -1,0 +1,8 @@
+{
+ "<1>Dried Meat</1> is a <2>food</2> item purchased from relevant <3>traders</3>, typically Bars. Often, players can find dried meat through looting campfires found in the world.": "<1>В'ялене м'ясо</1> — <2>їжа</2>, яку купують у відповідних <3>торговців</3>, зазвичай у барах. Часто гравці можуть знайти в'ялене м'ясо, обшукуючи багаття у світі.",
+ "Dried Meat is made from <1>Raw Meat</1> at either a <2>Cooking Stove</2> or a <3>Campfire</3>": "В'ялене м'ясо роблять із <1>сирого м'яса</1> на <2>кухонній плиті</2> чи <3>багатті</3>",
+ "It is the most affordable vendor-bought food that grants the highest Nu-per-Cats value. This makes it a money-conscious pick-me-up when traveling, if caught out without food or before player farming is established.": "Це найдешевша їжа від торговців з найкращим співвідношенням поживності до кетів. Тож це вигідний перекус у дорозі, якщо їжа скінчилася чи власні ферми ще не налагоджено.",
+ "<1>Campfire</1><2/><3>Cooking Stove</3><4/>Invisible Campfire": "<1>Багаття</1><2/><3>Кухонна плита</3><4/>Невидиме багаття",
+ "_Default Start blueprint: 12 hours at tech level 0.": "Креслення для звичайного початку: 12 годин на технологічному рівні 0.",
+ "_Low Start blueprint: 12 hours at tech level 0.": "Креслення для складного початку: 12 годин на технологічному рівні 0."
+}

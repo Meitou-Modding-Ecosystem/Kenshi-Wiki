@@ -1,0 +1,11 @@
+{
+ "<1>Martial Artist Bindings</1> is a <2>shirt</2> which provides no armour protection and is therefore considered <3>clothing</3>": "<1>Обмотки бійця</1> — <2>сорочка</2>, що не дає броньового захисту, тож вважається <3>одягом</3>",
+ "Martial Artist Bindings are white cloth hand, abdominal, and foot wrappings on the character. The appearance is similar to what professional fighters wear to prevent injuries sustained from striking and being struck.": "Обмотки бійця — білі тканинні обмотки на кистях, животі й ступнях персонажа. Вони схожі на ті, що носять професійні бійці, щоб уберегтися від травм, коли б'ють і отримують удари.",
+ "Female characters will have the bindings wrapped around their breasts instead of their abdomen, covering the original breasts wrappings in cloth of a whiter and cleaner material. As with males, the bindings also cover hands and feet.": "У жіночих персонажів обмотки обгортають груди, а не живіт, покриваючи початкові нагрудні пов'язки білішою й чистішою тканиною. Як і в чоловіків, обмотки вкривають також кисті й ступні.",
+ "If the character that is wearing this clothing has prosthetics or is limbless, the MA bindings will not cover the limbless/prosthetic part (oddly, the effects of MA bindings will still apply nonetheless).": "Якщо персонаж у цьому одязі має протези чи не має кінцівок, обмотки не вкривають відсутню чи протезовану частину (утім, як не дивно, ефекти обмоток однаково діють).",
+ "It can be crafted at a <1>Clothing Bench</1> after researching <2>Clothing Manufacture</2>": "Їх можна виготовити на <1>швейному верстаті</1> після дослідження <2>виробництва одягу</2>",
+ "The attack damage effect impacts Martial Arts and melee weapon damage.": "Ефект шкоди атаки впливає на бойові мистецтва та шкоду зброї ближнього бою.",
+ "It has no impact on ranged weapons or turrets.": "На дальню зброю чи турелі він не впливає.",
+ "As the attack damage effect is a multiplier it will stack with other bonuses like Sleeveless Dustcoat.": "Оскільки ефект шкоди атаки — множник, він складається з іншими бонусами, як-от пиловика без рукавів.",
+ "Combined they grant 1.1025x damage. (1.05x1.05).": "Разом вони дають 1,1025x шкоди (1,05x1,05)."
+}

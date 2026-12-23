@@ -1,0 +1,10 @@
+{
+ "<1>Tools</1> are an <2>item</2> that can be bought and sold to make a very small profit. They are sold by <3>Trade Goods Traders</3>": "<1>Інструменти</1> — <2>предмет</2>, який можна купувати й продавати з дуже малою вигодою. Їх продають <3>торговці товарами</3>",
+ "They can also be used in the construction of <1>Thief Training Boxes</1> and to open locked containers without requiring the <2>Lockpicking</2> skill.": "Їх також можна використовувати для будівництва <1>тренувальних ящиків злодія</1> і щоб відкривати замкнені контейнери без навички <2>зламу замків</2>.",
+ "The higher your strength level the faster they work.": "Що вищий рівень сили, то швидше вони працюють.",
+ "Stacks in sizes of 4": "Складаються в стоси по 4",
+ "If you wait until the Tools almost break a lock and then cancel your action (R), you can then choose to break the lock using Strength so that the Tools are not consumed (as it weakens the lock STR wise).": "Якщо дочекатися, поки інструменти майже зламають замок, а потім скасувати дію (R), можна вирішити зламати замок силою, і інструменти не витратяться (бо вони вже послабили міцність замка).",
+ "Multiple characters can use Tools at the same time to speed up the process.": "Кілька персонажів можуть одночасно використовувати інструменти, щоб пришвидшити процес.",
+ "Tools and Hacksaw work identically to each other.": "Інструменти й ножівка працюють однаково.",
+ "Tools are required to be in your inventory to be used. Attempting to use one from inside a bag will not work.": "Щоб використати інструменти, вони мають бути в інвентарі. Спроба використати їх із сумки не спрацює."
+}
