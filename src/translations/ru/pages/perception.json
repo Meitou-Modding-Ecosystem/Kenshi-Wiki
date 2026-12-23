@@ -1,0 +1,9 @@
+{
+ "-Accuracy<1/>-Range": "-Точность<1/>-Дальность",
+ "-Using turrets and ranged weapons": "-Стрельба из турелей и дальнобойного оружия",
+ "<1>Description:</1><2/>Your perception affects your general accuracy with all ranged weapons, including your ability to hit far away or moving targets.": "<1>Описание:</1><2/>Восприятие влияет на общую точность со всем дальнобойным оружием, в том числе на умение попадать по далёким и движущимся целям.",
+ "<1>Perception</1> is the <2>Statistic</2> that determines how well a character will perceive things in their environment.": "<1>Восприятие</1> — <2>характеристика</2>, которая определяет, насколько хорошо персонаж замечает то, что его окружает.",
+ "Perception governs the characters accuracy with ranged weapons. It’s especially important for hitting far away or moving targets.": "От восприятия зависит точность персонажа с дальнобойным оружием. Особенно важно оно для далёких и движущихся целей.",
+ "Perception is reduced by up to -20% during <1>dust storms</1>, depending on the severity of the storm.": "<1>Пыльные бури</1> снижают восприятие на величину до -20%, смотря по силе бури.",
+ "There are a few <1>Headgear</1> items which boost a character’s Perception stat.": "Есть несколько <1>головных уборов</1>, которые повышают восприятие персонажа."
+}

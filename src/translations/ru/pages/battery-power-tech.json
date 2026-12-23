@@ -1,0 +1,5 @@
+{
+ "+10 Power to <1>Battery Bank</1>": "+10 мощности для постройки <1>Блок аккумуляторов</1>",
+ "<1>Battery Power</1> is <2>Electrics Tech</2> which allows the player to upgrade their <3>Battery Bank</3> buildings. This research does not require the buildings to be rebuilt and will be implemented instantaneously.": "<1>Мощность батарей</1> — исследование из ветки <2>«Технологии электрики»</2>. Оно улучшает постройку <3>Блок аккумуляторов</3>. Перестраивать её не нужно: улучшение действует сразу.",
+ "This research is good for players who have large bases or simply want to use more <1>power</1> without more generators.": "Исследование хорошо для тех, у кого большая база или кто просто хочет тратить больше <1>электричества</1> без новых генераторов."
+}

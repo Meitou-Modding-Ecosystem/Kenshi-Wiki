@@ -1,0 +1,6 @@
+{
+ "-Mining<1/>-Using machinery": "-Добыча<1/>-Работа с механизмами",
+ "<1>Description:</1><2/>Skill at general manual labour work such as mining and using simple machinery.": "<1>Описание:</1><2/>Умение выполнять обычную физическую работу: добывать руду и управлять простыми механизмами.",
+ "<1>Labouring</1> is the in-game skill that affects the character’s ability to mine and use industrial machinery.": "<1>Работа</1> — навык, от которого зависит, как персонаж добывает ресурсы и управляет промышленными механизмами.",
+ "Using a <1>Fabric Loom</1> improves the Labouring skill.": "Навык «Работа» повышает и <1>ткацкий станок</1>."
+}
