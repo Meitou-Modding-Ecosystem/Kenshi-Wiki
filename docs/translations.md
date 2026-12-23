@@ -8,7 +8,7 @@ text (tables, pictures, links, ids) comes from the English page, so a correction
 | --- | --- |
 | `pages/<path>.json` | The page's own text: `{"English text": "translation"}`. An empty `{}` is enough when the shared files cover the page. |
 | `interface.json` | `text`: menus, titles and labels many pages share. `patterns`: `"(.+) table"` -> `"Таблица: $1"`. `scripts`: what scripts show. |
-| `names.json` | The game's own translations, made by `scripts/translations/names.mjs` from an installed Kenshi. Not edited by hand. |
+| `names.json` | The game's own translations, made by `scripts/translations/names.mjs` from an installed Kenshi. Not edited by hand. Kenshi has no Ukrainian, so `uk/names.json` is translated by hand from the same English names. |
 
 - Languages are listed in `src/lib/languages.mjs`. A language appears in the header's menu once it has `pages/index.json`.
 - `marks` in that file gives a language's own punctuation for lists the build joins itself (Chinese `、` and `：`).

@@ -27,3 +27,8 @@ test('the Russian sitemap lists translated pages',async({request})=>{
   expect(await(await request.get('/sitemap-index.xml')).text()).toContain('https://kenshiwiki.com/sitemap-ru.xml');
   const xml=await(await request.get('/sitemap-ru.xml')).text();expect(xml).toContain('<loc>https://kenshiwiki.com/ru/catun</loc>');expect(xml).not.toContain('/ru/search<');
 });
+test('Ukrainian categories are listed by Ukrainian letters',async({page})=>{
+  await page.goto('/uk/category/locations');await expect(page.locator('html')).toHaveAttribute('lang','uk');
+  await expect(page.locator('[id="letter-Ґ"]')).toBeAttached();await expect(page.locator('[id="letter-Ї"]')).toBeAttached();
+  await expect(page.locator('.az-group',{has:page.locator('[id="letter-К"]')}).locator('a[href="/uk/catun"]')).toHaveText('Катун');
+});

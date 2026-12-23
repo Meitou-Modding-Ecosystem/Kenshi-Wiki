@@ -8,6 +8,7 @@ export const languages=[
   {code:'ru',tag:'ru',name:'Русский',pagefind:'ru',alphabet:'АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЭЮЯ'},
   {code:'zh',tag:'zh-Hans',name:'简体中文',pagefind:'zh',marks:{', ':'、',': ':'：'}},
   {code:'ja',tag:'ja',name:'日本語',pagefind:'ja',marks:{', ':'、',': ':'：'}},
+  {code:'uk',tag:'uk',name:'Українська',pagefind:'uk',alphabet:'АБВГҐДЕЄЖЗИІЇЙКЛМНОПРСТУФХЦЧШЩЮЯ'},
 ];
 export const translationsRoot='src/translations';
 export const pageFile=(code,path)=>join(translationsRoot,code,'pages',(path==='/'?'index':path.slice(1))+'.json').replaceAll('\\','/');
