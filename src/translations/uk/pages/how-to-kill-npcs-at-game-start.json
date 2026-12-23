@@ -1,0 +1,15 @@
+{
+ "You know, sometimes you just want to restart the game but want to keep the world states. Usually one would go about it by importing the old save with dead characters. But what if that save file was corrupted? This is one way to create a start where all the uniques you want, become dead very shortly after game start.": "Знаєте, іноді хочеться просто почати гру заново, але зберегти стани світу. Зазвичай для цього імпортують старе збереження з мертвими персонажами. Але що, як той файл збереження пошкоджений? Ось один спосіб зробити старт, де всі потрібні вам унікальні персонажі гинуть дуже скоро після початку гри.",
+ "Pick up a town/nest etc. for the player character(s) to spawn in. Technically this should work also if it is a nest very closeby the player spawn place.": "Виберіть місто, гніздо тощо, де з'являться персонажі гравця. Технічно це має працювати й тоді, коли гніздо зовсім поруч із місцем появи гравця.",
+ "Make the character-to-be-dead (fe. Seta) a resident of the town. Make sure there is a house they can spawn in (interior and exterior layouts match etc). Priority 5": "Зробіть персонажа, що має загинути (наприклад, Сету), мешканцем міста. Переконайтеся, що є будинок, де він може з'явитися (зовнішні й внутрішні макети збігаються тощо). Пріоритет 5",
+ "remove Seta’s squads, make him wounded, like +10 on head and legs but -80 or -100 on arms": "приберіть загони Сети, зробіть його пораненим, скажімо +10 на голові й ногах, але -80 чи -100 на руках",
+ "remove their AI pack, create a new Ai for them to patrol town": "приберіть їхній пакет ШІ, створіть новий ШІ для патрулювання міста",
+ "You can rename and regear them if you want to hide the fact from the player you are killing uniques": "Їх можна перейменувати й переодягнути, якщо хочете приховати від гравця, що вбиваєте унікальних персонажів",
+ "give Seta a food item as a death item": "дайте Сеті як предмет смерті якусь їжу",
+ "Create a new faction and make all the CTBDs part of that faction.": "Створіть нову фракцію й зробіть усіх приречених персонажів її частиною.",
+ "Create new faction for the muggers and a new squad for that faction, populate it, gear them up": "Створіть нову фракцію для грабіжників і новий загін для цієї фракції, заповніть його й спорядіть",
+ "make them also residents of the town priority 5 and AI patrol town priority 0 + AI attack enemies priority 2": "зробіть їх теж мешканцями міста з пріоритетом 5, з ШІ патрулювання міста з пріоритетом 0 + ШІ нападу на ворогів з пріоритетом 2",
+ "add them also the AI goal ‘Looting corpses and food’ and make it’s priority 5": "додайте їм також ціль ШІ «Looting corpses and food» і дайте їй пріоритет 5",
+ "make the new faction hate the First Faction": "зробіть так, щоб нова фракція ненавиділа першу фракцію",
+ "These muggers will kill the CTBDs by looting their death item after mugging them unconscious. NOTE: these two squads cannot be housemates.": "Ці грабіжники вб'ють приречених персонажів, забравши їхній предмет смерті, після того як оглушать їх. ПРИМІТКА: ці два загони не можуть жити в одному будинку."
+}

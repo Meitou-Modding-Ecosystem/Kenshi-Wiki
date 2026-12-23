@@ -1,0 +1,23 @@
+{
+ "Scripts that are working as is": "Скрипти, що працюють як є",
+ "Scripts that have failed": "Скрипти, що не спрацювали",
+ "You can edit vanilla .pu scripts to see the code, they are located in the kenshi/data/particles/scripts folder. Please do not save over vanilla scripts.": "Можна відкрити стандартні скрипти .pu, щоб подивитися код; вони лежать у теці kenshi/data/particles/scripts. Будь ласка, не перезаписуйте стандартні скрипти.",
+ "Click expand to see code": "Клацніть «розгорнути», щоб побачити код",
+ "Working Examples": "Робочі приклади",
+ "Ridiculously Large Corpse FireFlies": "Велетенські світлячки над трупами",
+ "row2 title": "row2 title",
+ "Code 2 title": "Code 2 title",
+ "row3 title": "row3 title",
+ "Code 3 title": "Code 3 title",
+ "Random Experiments": "Випадкові експерименти",
+ "Multiple Flames Per Object": "Кілька полум'їв на об'єкт",
+ "Multiple Flames from single source failed, cause apparently Kenshi does not allow resizing particles when they are far from the source. I tried this even with a circle emitter. In this image I have two effects set to the torch; the vanilla original (center) and my multi-particle flame script. Better result comes just adding multiple building parts to the torch, each having one effect. This way we can reduce physics clutter, but keep the multiple flames.": "Кілька полум'їв з одного джерела не вийшли, бо, схоже, Kenshi не дає змінювати розмір частинок, коли вони далеко від джерела. Я пробувала навіть з круговим випромінювачем. На цьому зображенні до смолоскипа прив'язано два ефекти: стандартний оригінал (у центрі) і мій скрипт полум'я з кількох частинок. Кращий результат дає додавання до смолоскипа кількох частин будівлі, кожна з одним ефектом. Так можна зменшити фізичне захаращення, але зберегти кілька полум'їв.",
+ "⧼visualeditor-table-caption⧽": "⧼visualeditor-table-caption⧽",
+ "Header cell": "Клітинка заголовка",
+ "Content cell": "Клітинка вмісту",
+ "Working Examples table": "Таблиця «Робочі приклади»",
+ "Particle Script Examples and Experiments code example 1": "Приклад коду 1 зі статті «Приклади й експерименти зі скриптами частинок»",
+ "Random Experiments table": "Таблиця «Випадкові експерименти»",
+ "Particle Script Examples and Experiments code example 2": "Приклад коду 2 зі статті «Приклади й експерименти зі скриптами частинок»",
+ "⧼visualeditor-table-caption⧽ table": "⧼visualeditor-table-caption⧽ table"
+}

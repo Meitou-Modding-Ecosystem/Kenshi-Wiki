@@ -1,0 +1,10 @@
+{
+ "How is the food nutrition value determined?": "Як визначається поживність їжі?",
+ "How is food value determined?": "Як визначається цінність їжі?",
+ "It is very simple: it is the charges of the item.": "Дуже просто: це заряди предмета.",
+ "Do note, there is a global multiplier of 0.5 that effectively makes all food item nut half of the charges value.": "Зауважте, є глобальний множник 0,5, через який поживність кожної їжі фактично дорівнює половині її зарядів.",
+ "Also, you cannot see the nutrition value correctly when you spawn the items directly to inventory. That is pure randomization by the game engine, rolling each time how many nu is left of the max charges.": "Також поживність не видно правильно, коли ви створюєте предмети прямо в інвентарі. Це чиста випадковість рушія гри, що щоразу визначає, скільки поживності лишилося від максимуму зарядів.",
+ "Food price/value is calculated by the value of its ingredients.": "Ціна чи вартість їжі обчислюється з вартості її інгредієнтів.",
+ "Do note, each time a new game begins the global prices get randomized.": "Зауважте, щоразу на початку нової гри глобальні ціни стають випадковими.",
+ "Fe. Food ingredients are in %, so 800 means 8. So, if your food takes 8 cactus (1 cat) and one riceweed (2 cats) to make, the item will then cost 10 cats. Adjusted by the quality of the item.": "Наприклад, інгредієнти їжі задаються у %, тож 800 означає 8. Тож якщо на вашу їжу йде 8 кактусів (1 кіт) і один рисовий бур'ян (2 коти), предмет коштуватиме 10 котів. З поправкою на якість предмета."
+}

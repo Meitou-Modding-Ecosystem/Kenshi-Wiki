@@ -1,0 +1,7 @@
+{
+ "To make a character invisible, just turn all mesh faces inside out (flip).": "Щоб зробити персонажа невидимим, просто виверніть усі грані мешу навиворіт (flip).",
+ "Uses for invisible characters": "Для чого невидимі персонажі",
+ "A phantom leader can lead cavalry units without being seen (patrol function requires a leader and that to work the leader cannot be carried)": "Фантомний ватажок може вести кавалерійські загони непомітно (функції патрулювання потрібен ватажок, і щоб вона працювала, ватажка не можна нести)",
+ "You can make ghosts (although you cannot have them wear visible clothes, it seems)": "Можна робити привидів (хоча, схоже, вдягнути на них видимий одяг не вийде)",
+ "A NPC can serve as an interactive console or device": "NPC може слугувати інтерактивним пультом чи пристроєм"
+}
