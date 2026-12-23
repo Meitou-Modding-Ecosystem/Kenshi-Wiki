@@ -1,0 +1,15 @@
+{
+ "Well fought, enemy... Well fought. Rumour has it the last warriors to fight you are still licking their wounds... But I'll believe your strength only when I bleed from it with my own blood! So show me what you've got!": "Добре бився, вороже... Добре бився. Кажуть, останні воїни, що билися з тобою, досі зализують рани... Але я повірю у твою силу, лише коли спливу власною кров'ю! Тож покажи, на що здатен!",
+ "<1>Shek Challengers</1> is an event that can trigger if you defeat any of the following events:": "<1>Шекські суперники</1> — подія, що може статися, якщо ви переможете будь-яку з цих подій:",
+ "<1>Return For Tribute</1> Instant, 100% chance": "<1>Повернення по данину</1> одразу, шанс 100%",
+ "<1>Enemy Hunt</1> (30%, 72 ~ 150 hours) (~4.6 days)": "<1>Полювання ворогів</1> (30%, 72 ~ 150 годин) (~4,6 дня)",
+ "<1>Tribute Round</1> (100%, 6 ~ 12 hours) (~0.4 days)": "<1>Раунд данини</1> (100%, 6 ~ 12 годин) (~0,4 дня)",
+ "<1>Return For Blood</1> (100%, 120 ~ 180 hours) (~6.3 days)": "<1>Повернення по кров</1> (100%, 120 ~ 180 годин) (~6,3 дня)",
+ "<1>Return For Tribute</1> (100%, 48 ~ 72 hours) (~2.5 days)": "<1>Повернення по данину</1> (100%, 48 ~ 72 години) (~2,5 дня)",
+ "<1>Shek Revenge</1> (60%, 200 ~ 272 hours) (~9.8 days)": "<1>Помста шеків</1> (60%, 200 ~ 272 години) (~9,8 дня)",
+ "It also requires that <1>Bayan</1>, <2>Esata</2>, <3>Seto</3>, <4>Bugmaster</4>, and <5>Phoenix</5> to all not be killed or captured and be <6>not</6> allied to <7>Shek Kingdom</7>": "Також потрібно, щоб <1>Баяна</1>, <2>Есату</2>, <3>Сето</3>, <4>Повелителя жуків</4> і <5>Фенікса</5> не було вбито чи захоплено, а гравець <6>не</6> був у союзі з <7>Королівством Шеків</7>",
+ "Once the conditions are met, the <1>Shek Kingdom</1> will launch an assault composed of 3 ~ 4 squads (an average of 20 individuals) composed of:": "Коли умови виконано, <1>Королівство Шеків</1> почне штурм із 3 ~ 4 загонів (у середньому 20 осіб), до яких входять:",
+ "Once the assault arrives, the war leader will make a short speech about how they want to fight you, before launching their assault.": "Коли штурм прибуває, воєвода коротко промовляє про те, що вони хочуть з вами битися, а тоді починає штурм.",
+ "If victorious, the assault will leave shortly after, and a <1>Return For Tribute</1> event will trigger almost instantly. If defeated, the <2>Shek Revenge</2> event will trigger in 72-150 hours.": "Якщо штурм переможе, нападники невдовзі підуть, а майже одразу станеться подія <1>Повернення по данину</1>. Якщо його відбито, за 72-150 годин станеться подія <2>Помста шеків</2>.",
+ "This event is known as “Shek Assault (loss trigger)” in <1>FCS</1>": "У <1>FCS</1> ця подія відома як «Shek Assault (loss trigger)»"
+}

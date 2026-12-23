@@ -1,0 +1,8 @@
+{
+ "'ey, hairbrusher. Yer in my spot.": "Агов, патлатий. Ти на моєму місці.",
+ "<1>Bar Thugs</1> is a <2>faction</2> which can only be found in <3>The Swamp</3>. Despite there being many different type of bar thug characters in Kenshi, this Bar Thugs “faction” only contains one of them.": "<1>Громили з бару</1> — <2>фракція</2>, яку можна зустріти лише на <3>Болоті</3>. Хоча в Kenshi багато різних типів персонажів-барних громил, ця «фракція» Громили з бару містить лише одного з них.",
+ "The only character which can spawn as part of this faction is the <1>Swamper Bar Thug</1>. Swamper Bar Thug is a <2>randomly named</2> character. They are not unique.": "Єдиний персонаж, що може з'явитися як член цієї фракції, — <1>барний громила-болотяник</1>. Барний громила-болотяник — персонаж із <2>випадковим ім'ям</2>. Він не унікальний.",
+ "This faction cannot be allied with, nor is there any dialogue which specifically effects player relations with this faction.": "Із цією фракцією неможливий союз, і немає діалогів, що конкретно впливали б на стосунки гравця з нею.",
+ "Swamper Bar Thug can only be found in <1>Shark</1>": "Барного громилу-болотяника можна знайти лише в <1>Акулі</1>",
+ "If Shark is overridden, the Swamper Bar Thug will still spawn.": "Якщо Акулу захоплено, барний громила-болотяник однаково з'являтиметься."
+}
