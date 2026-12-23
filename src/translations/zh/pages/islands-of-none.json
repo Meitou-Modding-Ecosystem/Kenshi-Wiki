@@ -1,0 +1,12 @@
+{
+ "This zone has the ‘crabby island’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "该区域使用“crabby island”季节。季节可能带来有害的<1>天气效果</1>，也可能只是视觉效果。",
+ "The <1>Islands of None</1> are a set islands which are considered in the NONE zone. located to the east of <2>Howler Maze</2> and north of <3>Forbidden Isle</3>": "<1>虚无群岛</1>是一组被视为属于虚无区域的岛屿，位于<2>咆哮迷宫岛</2>以东、<3>禁岛</3>以北",
+ "The only way to access the islands is by <1>swimming</1> to them.": "到达这些岛屿的唯一方法是<1>游泳</1>过去。",
+ "There are several wandering patrols of single crabs that roam the area, with each island being separated by a path of shallow water. Overall, the land itself is quite limited, and the location is inconvenient for travel due to being surrounded by water. Don’t be mistaken by slightly darker brown areas on the map, they are under sea level. Only suitable place for building a base is on the two islands northeast that contain the necessary resources for a self-sustainable outpost. Lonely walking adult crabs are good training for your soldiers; nothing more disturbs you there.": "该区域有几支由单只螃蟹组成的游荡巡逻队，各个岛屿之间由浅水小径隔开。总的来说，陆地本身相当有限，而且由于四面环水，该地点不便通行。不要被地图上颜色略深的棕色区域误导，它们位于海平面以下。唯一适合建立基地的地方是东北方的两座岛，那里有自给自足的前哨站所需的资源。独自行走的成年螃蟹很适合训练你的士兵；除此之外，那里没有什么会打扰你。",
+ "There are no <1>Major Towns</1>, <2>Minor Outposts</2>, or <3>Ancient Locations</3> in None. This zone does not spawn <4>Nests</4> or Camps.": "虚无群岛没有<1>主要城镇</1>、<2>小型前哨站</2>或<3>古代地点</3>。该区域不会刷新<4>巢穴</4>或营地。",
+ "Wind Range (mph)": "风力范围（mph）",
+ "Wind Average": "平均风力",
+ "Rain (keg/hr)": "降雨（keg/hr）",
+ "Acid Rain %": "酸雨 %",
+ "Occasionally, roaming <1>Empire Peasants</1> with small bounties (c.2,000) might somehow make their way here from Howler’s Maze.": "偶尔，带有小额悬赏（2,000 开币）的游荡<1>帝国平民</1>可能不知怎么从咆哮迷宫岛来到这里。"
+}

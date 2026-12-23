@@ -1,0 +1,9 @@
+{
+ "5x Skin House (1) (8 ~ 12 <1>Skin Bandits</1>": "5x Skin House (1)（8 ~ 12名<1>人皮土匪帮</1>",
+ "The “destroyed” overrides of <1>Skinhouses</1> and the <2>Skinhouse HQ</2> are the only <3>FCS</3> items of type “Town” in use which are not assigned to any faction. In practice, though, the game treats them as if they still belonged to the <4>Skin Bandits</4>": "<1>人皮之屋</1>和<2>人皮之屋总部</2>的“被摧毁”变化是正在使用的“Town”类型 <3>FCS</3> 项目中仅有的未分配给任何派系的项目。不过在实际中，游戏仍把它们当作属于<4>人皮土匪帮</4>来处理",
+ "A skeleton, I see... If you want to join us, the doctor can cure you of your skinless ways. You'll need to speak to Savant. Savant is the greatest master of science in all the land, he has shown us the way, the truth of the evil skeleton and how we can undergo the skinning transformation in human's purest form.": "骨人，我明白了……如果你想加入我们，医生可以治好你没有皮肤的毛病。你需要和学者谈谈。学者是这片土地上最伟大的科学大师，他向我们指明了道路，揭示了邪恶骨人的真相，以及我们如何能以人类最纯粹的形态接受换皮转化。",
+ "Skin Bandit, if a <1>Skeleton</1> Player Character triggers dialogue": "人皮土匪，如果由<1>骨人</1>玩家角色触发对话",
+ "<1>Skinhouse</1> is a location controlled by the <2>Skin Bandits</2>. These locations include <3>Peeler Machines</3>": "<1>人皮之屋</1>是由<2>人皮土匪帮</2>控制的地点。这些地点有<3>剥皮机</3>",
+ "<1>Items</1> in relative order of likelihood:": "<1>物品</1>按相对可能性排序：",
+ "<1>Skinhouses</1> can be affected by multiple <2>World States</2> to produce the following <3>Town Overrides</3>": "<1>人皮之屋</1>会受到多种<2>世界状态</2>的影响，产生以下<3>城镇变化</3>"
+}

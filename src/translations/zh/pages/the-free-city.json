@@ -1,0 +1,17 @@
+{
+ "<1>The Free City</1> is a <2>Town Override</2> which can occur at <3>Free Settlement</3> if <4>Tinfist</4> is alive while <5>Longen</5> and <6>Tengu</6> are dead, it is controlled by the <7>Anti Slavers</7>. The Free City will remain under the control of the Anti-slavers even if Tinfist is subsequently imprisoned or killed.": "<1>自由城</1>是一种<2>城镇变化</2>，当<4>锡拳</4>活着而<5>龙恩</5>和<6>天狗</6>都已死亡时，可能在<3>自由定居地</3>发生，届时由<7>反蓄奴者</7>控制。即使锡拳随后被囚禁或被杀，自由城仍会由反奴隶主联盟控制。",
+ "Although this settlement appears to be a “Town” type in the icon, it resembles more of a small <1>Waystation</1> due to its low population and tech hunter shops.": "虽然这处定居点的图标显示为“城镇”类型，但由于人口少且有科技猎人商店，它更像一座小型<1>中继站</1>。",
+ "Since there are no power generators that work here, Hydroponics and Power Stations don’t actually work in this location unless the player deliberately installs some.": "由于这里没有能用的发电机，除非玩家特意安装，否则水培设施和发电站在该地点实际上无法工作。",
+ "Since this override condition directly coincides with another override at <1>Trader’s Edge (Anti-Slaver takeover)</1>, it could be inferred that this is a jumping point for Anti-Slavers to expand their operations <2>into</2> <3>the</3> <4>desert</4>": "由于这一变化的条件与<1>商人边境（反奴隶主联盟接管）</1>的另一变化完全一致，可以推断这里是反奴隶主联盟将行动扩展<2>到</2><3>这片</3><4>沙漠</4>的跳板",
+ "A significant portion of buildings are completely empty.": "相当一部分建筑完全是空的。",
+ "As well as four purchasable buildings:": "以及四座可购买的建筑：",
+ "2x Old <1>Storm House</1> (c.32.000)": "2x 旧<1>风暴屋</1>（32,000 开币）",
+ "x1 Anti-Slaver Gate Guard {3}": "x1 Anti-Slaver Gate Guard {3}",
+ "x1 Generators {3}": "x1 Generators {3}",
+ "x1 Adventurer Gate Guard {2}": "x1 Adventurer Gate Guard {2}",
+ "x1 Super Adventure Shop {2}": "x1 Super Adventure Shop {2}",
+ "x1 Hydroponic {2}": "x1 Hydroponic {2}",
+ "x1 Adventurer Mechanical Shop {2}": "x1 Adventurer Mechanical Shop {2}",
+ "x1 Adventurer Bar {2}": "x1 Adventurer Bar {2}",
+ "x4 Anti-Slaver Recruit {1}": "x4 Anti-Slaver Recruit {1}"
+}

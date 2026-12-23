@@ -1,0 +1,10 @@
+{
+ "<1>Deadhive Overrun</1> is a ruin of a town which has been overtaken by <2>Fogmen</2>. This location is at the edge of <3>Okran’s Gulf</3> zone, to the north near the <4>Fog Islands</4>. Aside from potentially a <5>Fog Prince Head</5>, there is no major loot here.": "<1>僵尸蜂巢族占领地</1>是一座被<2>雾人</2>占领的城镇废墟。该地点位于<3>奥克兰之湾</3>区域边缘，北面靠近<4>雾岛</4>。除了可能有的<5>雾人王子的头颅</5>之外，这里没有什么重要战利品。",
+ "Deadhive Overrun likely used to be a town controlled by <1>The Holy Nation</1>. It is unclear if this area was attacked and occupied by Fogmen, or was abandoned for other reasons, although the evidence available would suggest latter to be the case": "僵尸蜂巢族占领地以前很可能是由<1>圣国</1>控制的城镇。目前还不清楚该区域是遭到雾人攻击并占领，还是因其他原因被遗弃，不过现有证据表明应是后者",
+ "Considering the distance from other areas, this place may have been a minor frontier outpost that was abandoned for serving little purpose.": "考虑到它与其他区域的距离，这里可能是一处小型边境前哨站，因用处不大而被遗弃。",
+ "Hive villages can be turned into something similar to this if the faction’s Hive Queen is harmed.": "如果派系的蜂巢族女王受到伤害，蜂巢族村庄也会变成类似的样子。",
+ "This location can also spawn low grade weapons. These weapons have a chance of being made by <1>Unknown</1> and <2>Ancient</2>": "该地点还会刷新低品质武器。这些武器有几率由<1>未知</1>和<2>古人</2>制造",
+ "<1>Holy Military Bases</1> only get occupied by Fogmen if HN's military evacuates the area as a result of <2>Phoenix</2> taken out": "只有当<2>菲尼克斯</2>被除掉、圣国军队因此撤离该区域时，<1>神圣军队基地</1>才会被雾人占据",
+ "<1>Hive Queen's</1> death causes <2>Fog Deathyards</2> to spawn in <3>Okran's Gulf</3>, but it doesn't switch any of the settlements such as <4>Stack</4>, <5>Holy Mines</5>, <6>Holy Military Base</6> to be occupied by Fogmen.": "<1>蜂巢族女王</1>的死亡会使<2>雾人死亡场</2>在<3>奥克兰之湾</3>刷新，但不会使<4>斯塔克镇</4>、<5>神圣矿井</5>、<6>神圣军队基地</6>等任何定居点转为被雾人占据。",
+ "<1>Fog Deathyard</1> spawns only start infiltrating from <2>Fog Islands</2> if <3>Phoenix</3> is dead": "只有当<3>菲尼克斯</3>死亡时，<1>雾人死亡场</1>才会开始从<2>雾岛</2>渗透出来"
+}

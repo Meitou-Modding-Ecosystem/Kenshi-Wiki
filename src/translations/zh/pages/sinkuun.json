@@ -1,0 +1,23 @@
+{
+ "Cannibal Hunter Patrol (6 ~ 9 <1>Cannibal Hunters</1>, 0 ~ 2 <2>Mountain Dogs</2>": "Cannibal Hunter Patrol（6 ~ 9名<1>食人族猎人</1>，0 ~ 2只<2>山犬</2>",
+ "Hive Diaspora Lost (1 ~ 5 <1>Lost Hivers</1>": "Hive Diaspora Lost（1 ~ 5名<1>迷失的蜂巢族</1>",
+ "A lot of hungry people get pushed out of the Empire... And they end up in Sinkuun.": "许多饥饿的人被赶出帝国……最后他们都到了辛昆。",
+ "Last thing we need right now is a desperate mob of starvers raiding our pockets....": "我们现在最不需要的就是一群走投无路的饿鬼来洗劫我们的口袋……",
+ "<1>Sinkuun</1> is a large peninsula located north-west of the <2>The Great Desert</2>. The peninsula is infamous for being where the outcasts and bandits of the <3>United Cities</3> live.": "<1>辛昆半岛</1>是位于<2>大沙漠</2>西北方的一座大型半岛。这座半岛因<3>联合城</3>的弃民和土匪居住于此而臭名昭著。",
+ "It is also where a relatively isolated group of <1>Western Hivers</1> have settled at.": "这里也是一群相对孤立的<1>西部蜂巢族</1>定居的地方。",
+ "Despite bordering on the Cannibals territory of <1>Darkfinger</1>, the noticable presence of <2>Cannibal Hunters</2> in this region prevents their penetration into this area. The Cannibals instead go through <3>Northern Coast</3>, <4>Bast</4>, and ultimately <5>The Great Desert</5>": "尽管与食人族领地<1>黑暗之指</1>接壤，但该地区有大量的<2>食人族猎人</2>，阻止了食人族深入该区域。食人族转而经由<3>北部海岸</3>、<4>巴斯特城</4>，最终到达<5>大沙漠</5>",
+ "There are no <1>Major Towns</1> in Sinkuun. This zone does not spawn <2>Nests</2>": "辛昆没有<1>主要城镇</1>。该区域不会刷新<2>巢穴</2>",
+ "These are temporary locations which can spawn randomly. They usually spawn with <1>Camp Beds</1> which are free to use. This zone has a max number camp of 6.": "这些是可能随机刷新的临时地点。它们通常会刷新可以免费使用的<1>露营床</1>。该区域的营地上限为6个。",
+ "Empire Rebel Farmers (1 ~ 6 <1>Outlaw Swordsmen</1>, 3 ~ 10 <2>Outlaw Farmers</2>, 0 ~ 2 <3>Bonedogs</3>) {10} (<4>Simion</4> and <5>Tengu</5> alive)": "Empire Rebel Farmers（1 ~ 6名<1>剑客逃犯</1>，3 ~ 10名<2>农民逃犯</2>，0 ~ 2只<3>骨犬</3>）{10}（<4>西蒙</4>和<5>天狗</5>存活）",
+ "Empire Rebel Farmers Heavy (1 <1>Outlaw Swordsman Captain</1>, 0 ~ 3 <2>Outlaw Swordsmen</2>, 3 ~ 7 <3>Outlaw Heavies</3>, 0 ~ 2 <4>Bonedogs</4>) {10} (<5>Simion</5> and <6>Tengu</6> alive, Yabuta dead)": "Empire Rebel Farmers Heavy（1名<1>剑客长官逃犯</1>，0 ~ 3名<2>剑客逃犯</2>，3 ~ 7名<3>打手逃犯</3>，0 ~ 2只<4>骨犬</4>）{10}（<5>西蒙</5>和<6>天狗</6>存活，薮田死亡）",
+ "Empire Rebel Farmers Small (1 <1>Outlaw Swordsman</1>, 3 ~ 6 <2>Outlaw Farmers</2>) {10} (<3>Tengu</3> alive)": "Empire Rebel Farmers Small（1名<1>剑客逃犯</1>，3 ~ 6名<2>农民逃犯</2>）{10}（<3>天狗</3>存活）",
+ "Skimmer Hunter Solo 24hr (1 <1>Skimmer</1> aged 100) {10}": "Skimmer Hunter Solo 24hr（1只年龄 100 的<1>剪嘴鸥</1>）{10}",
+ "Goat Herder (1 <1>Goat Herder</1>, 4 ~ 14 <2>Goats</2> aged 100, 0 ~ 2 <3>Goats</3> aged 10) {10}": "Goat Herder（1名<1>牧羊人</1>，4 ~ 14只年龄 100 的<2>Goats</2>，0 ~ 2只年龄 10 的<3>Goats</3>）{10}",
+ "Wild Goats (1 ~ 12 <1>Goats</1> aged 80, 0~2 <2>Goats</2> at aged 3) {10}": "Wild Goats（1 ~ 12只年龄 80 的<1>Goats</1>，0 ~ 2只年龄 3 的<2>Goats</2>）{10}",
+ "Empire Rebel Farmers Heavy (1 <1>Rebel Captain</1>, 1 ~ 5 <2>Rebel Swordsmen</2>, 7 ~ 16 <3>Rebel Fighters</3>) {10} (<4>Tengu</4> dead)": "Empire Rebel Farmers Heavy（1名<1>反抗团长官</1>，1 ~ 5名<2>反抗团剑士</2>，7 ~ 16名<3>反抗团战士</3>）{10}（<4>天狗</4>死亡）",
+ "Empire Guard Bandits Diaspora (4 ~ 13 <1>Samurai Rogues</1>) {4} (<2>Tengu</2>, <3>Sanda</3>, <4>Nagata</4>, <5>Inaba</5>, <6>Yoshinaga</6> dead)": "Empire Guard Bandits Diaspora（4 ~ 13名<1>强盗武士</1>）{4}（<2>天狗</2>、<3>三田</3>、<4>永田</4>、<5>稻羽</5>、<6>吉永</6>死亡）",
+ "Slaver Caravan (1 <1>Slaver Caravan Boss</1>, 0 ~ 1 <2>Slaver Heavy Guard</2>, 7 ~ 14 <3>Slaver Caravan Guards</3>) {4} (<4>Tinfist</4> dead, <5>Longen</5> alive)": "Slaver Caravan（1名<1>奴隶主商队老大</1>，0 ~ 1名<2>奴隶主的保镖警卫</2>，7 ~ 14名<3>奴隶主商队警卫</3>）{4}（<4>锡拳</4>死亡，<5>龙恩</5>存活）",
+ "<1>Western Hive</1> if <2>The Queen</2> is dead:": "<1>西部蜂巢族</1>，如果<2>女王</2>死亡：",
+ "Hive Diaspora Bandits (1 <1>Hive Bandit Leader</1>, 4 ~ 6 <2>Hive Bandits</2>": "Hive Diaspora Bandits（1名<1>蜂巢土匪头头</1>，4 ~ 6名<2>蜂巢土匪</2>",
+ "Hive Diaspora Lost Prince (1 ~ 3 <1>Lost Princes</1>": "Hive Diaspora Lost Prince（1 ~ 3名<1>迷失的王子</1>"
+}

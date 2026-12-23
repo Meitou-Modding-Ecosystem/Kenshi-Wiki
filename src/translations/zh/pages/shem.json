@@ -1,0 +1,22 @@
+{
+ "Dust Bandit Squad {7}": "Dust Bandit Squad {7}",
+ "Starving Bandit Mob {1}": "Starving Bandit Mob {1}",
+ "Starving Bandit Big Mob {1}": "Starving Bandit Big Mob {1}",
+ "Starving Bandit Giant Mob {1}": "Starving Bandit Giant Mob {1}",
+ "Small Blood Spiders {1}": "Small Blood Spiders {1}",
+ "Nomads {1}": "Nomads {1}",
+ "Drifter Solo {1}": "Drifter Solo {1}",
+ "Ground sand": "Ground sand",
+ "<1>Shem</1> is a sandy oasis area. It is home to <2>Nomads</2> as well as Smugglers from the <3>Grayflayers</3> gang.": "<1>闪</1>是一片沙质绿洲区域。这里是<2>流浪者</2>以及来自<3>格雷剥皮人帮</3>的走私者的家园。",
+ "This is a rather isolated and underpopulated area is mostly filled with <1>Dust Bandits</1>, <2>Starving Bandits</2> and <3>Nomads</3>, as well as <4>Beak Things</4> and <5>Bloodspiders</5>, likely wandered in from the neighboring <6>Venge</6> or <7>The Burning Forest</7>": "这是一个相当偏僻、人口稀少的区域，大多是<1>砂之土匪帮</1>、<2>饥饿土匪帮</2>和<3>流浪者</3>，以及<4>喙嘴兽</4>和<5>血之蜘蛛</5>，它们很可能是从邻近的<6>复仇之谷</6>或<7>燃烧森林</7>游荡过来的",
+ "Smugglers Bar is a location worth remembering, especially for players travelling through nearby <1>Venge</1>. There are numerous Beds and, short of kidnapping <2>Big Gray</2>, there isn’t any reason for the Grayflayers to be hostile to the player.": "走私者酒吧是一个值得记住的地点，尤其是对于经过附近<1>复仇之谷</1>的玩家。那里有许多床，而且只要不绑架<2>大格雷</2>，格雷剥皮人帮就没有任何理由敌视玩家。",
+ "There are no <1>Major Towns</1> or Ancient Locations in Shem. This zone does not spawn <2>Nests</2>": "闪没有<1>主要城镇</1>或古代地点。该区域不会刷新<2>巢穴</2>",
+ "These are temporary locations which can spawn randomly. They usually spawn with <1>Camp Beds</1> which are free to use. This zone has a max number nest of 5.": "这些是可能随机刷新的临时地点。它们通常会刷新可以免费使用的<1>露营床</1>。该区域的营地上限为5个。",
+ "Band of Bones Squad {1} (<1>Tora</1> alive)": "Band of Bones Squad {1}（<1>托拉</1>存活）",
+ "Drifter (<1>Tech Hunters</1>": "Drifter（<1>科技猎人</1>",
+ "Slaver Caravan {1} (<1>Longen</1> alive, <2>Tinfist</2> dead)": "Slaver Caravan {1}（<1>龙恩</1>存活，<2>锡拳</2>死亡）",
+ "Desert -dust-swirls WEATHER": "Desert -dust-swirls WEATHER",
+ "Clear times SHORT hot 0.5": "Clear times SHORT hot 0.5",
+ "Desert Calm": "沙漠平静",
+ "Shem is a <1>popular location for player outposts</1> given its central location, lack of tax-collecting factions, and relatively flat ground.": "由于位置居中、没有征税的派系，而且地面相对平坦，闪是<1>玩家前哨站的热门地点</1>。"
+}

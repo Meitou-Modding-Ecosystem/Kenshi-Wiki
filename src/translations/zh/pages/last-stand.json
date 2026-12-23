@@ -1,0 +1,14 @@
+{
+ "1x Bar Last Stand (3)": "1x Bar Last Stand (3)",
+ "2x Shek Gate Guards (2)": "2x Shek Gate Guards (2)",
+ "6x Shek Fortress (1)": "6x Shek Fortress (1)",
+ "6x Shek Town Guard (0)": "6x Shek Town Guard (0)",
+ "5x Storage Shek (0)": "5x Storage Shek (0)",
+ "<1>Last Stand</1> is a <2>Shek</2> Fortress split up into 2 walled areas. The first area has two <3>Faction HQ</3> buildings, a <4>Bar</4>, a <5>Police Station</5> and a couple of ruined buildings. Its location can be revealed by reading the <6><7>Map</7> of the Shek Kingdom</6>": "<1>背水一战</1>是一座<2>沙克族</2>要塞，分为2个有围墙的区域。第一个区域有两座<3>派系总部</3>建筑、一间<4>酒吧</4>、一座<5>派出所</5>和几座损毁的建筑。阅读<6>沙克王国<7>地图</7></6>可以揭示它的位置",
+ "The other walled area has 4 <1>Police Stations</1>, a <2>Shek Weapon Shop</2>, a <3>Shek Armoury</3>, a <4>Faction HQ</4> and a couple of ruined buildings.": "另一个有围墙的区域有4座<1>派出所</1>、一家<2>沙克族武器店</2>、一家<3>沙克族军械库</3>、一座<4>派系总部</4>和几座损毁的建筑。",
+ "It is a place where older <1>Shek</1> go to prepare themselves for an honorable death against the <2>Bugmaster</2> (in the neighboring region <3>Arach</3>), this offers some unique dialog options with shek NPC’s inside the bar. If the Player returns to the bar after having defeated the Bugmaster the bartender will give the player a celebratory statement and a free grog.": "年长的<1>沙克族</1>会来到这里，为与<2>虫师</2>（位于邻近地区<3>阿拉克</3>）进行一场光荣的死战做准备，因此与酒吧内的沙克族 NPC 有一些独特的对话选项。如果玩家击败虫之主后回到酒吧，酒保会向玩家道贺并免费送上一杯格罗格酒。",
+ "There is also a chance for a player to encounter some <1>unique recruits</1> inside the bar here such as <2>Oron</2>, <3>Ruka</3>, <4>Rane the Giant</4> and <5>Kang</5>": "玩家还有机会在这里的酒吧里遇到一些<1>特殊可招募角色</1>，例如<2>奥伦</2>、<3>露卡</3>、<4>巨人瑞恩</4>和<5>康</5>",
+ "Last Stand and <1>Narko’s Trap</1> are the only two settlements with multiple walled areas.": "背水一战和<1>娜尔可陷阱</1>是仅有的两处拥有多个围墙区域的定居点。",
+ "Be careful if you are allied with opposing factions as entering the walled in area that contains the armoury will have guards that attack you unprovoked due to your affiliation with factions such as the Holy Nation. Going passive and blocking only will still give you a bounty as if you attacked. If you still intend to buy from the armoury you should prepare a disguise.": "如果你与对立派系结盟，请务必小心，因为进入包含军械库的围墙区域后，守卫会因为你与圣国等派系的关系而无故攻击你。即使切换为被动状态并只进行格挡，你仍会像主动攻击一样获得悬赏。如果你仍打算从军械库购买物品，应当准备伪装。",
+ "Despite this entire area being for the sole purpose of defeating <1>Bugmaster</1>, this place doesn’t cease to exist or change in scale if he is defeated.": "尽管整个区域只是为了击败<1>虫师</1>而存在，但即使他被击败，这里也不会消失或改变规模。"
+}
