@@ -1,0 +1,16 @@
+{
+ "'Ey, what's with those rags, you're wearing anyway? Look like you've been chewed on by a gutter...": "Агов, що це за лахміття на тобі? Ніби тебе стічний щур пожував...",
+ "<1>Catun</1> Bar Patron": "Відвідувач бару в <1>Катуні</1>",
+ "<1>Clothing</1> is any <2>equipment</2> which can be equipped in an armour slot but gives no defensive bonus and does not fall into the <3>Light</3>, <4>Medium</4>, or <5>Heavy</5> armour class. Many serve no purpose beyond decreasing your “looks like a slave” rating when escaping <6>Slavery</6>. Clothing tends to be found as starting gear on new recruits. Some clothing may provide bonuses to <7>Athletics</7>, <8>Combat Speed</8>, <9>Stealth</9>, or <10>Martial Arts</10>": "<1>Одяг</1> — будь-яке <2>спорядження</2>, що вдягається в слот броні, але не дає захисного бонусу й не належить до <3>легкої</3>, <4>середньої</4> чи <5>важкої</5> броні. Багато одягу не має іншої користі, крім зниження показника «схожий на раба» під час утечі з <6>рабства</6>. Одяг зазвичай є стартовим спорядженням нових новобранців. Деякий одяг дає бонуси до <7>атлетики</7>, <8>швидкості бою</8>, <9>скритності</9> чи <10>бойових мистецтв</10>",
+ "While clothing items give no stats bonus depending on their quality, the player-crafted high-quality items are still identifiable by a slight change in the worded description. Such items are described as “high quality armour”, followed by a generic description that cites the creator’s name. Only the <1>smiths</1> that are able to regularly craft “Specialist” level gear make clothing with this special description.": "Хоча одяг не дає бонусів до характеристик залежно від якості, високоякісні речі, виготовлені гравцем, усе ж можна впізнати за трохи зміненим описом. Їх описано як «високоякісна броня», а далі йде загальний опис з іменем творця. Такий особливий опис мають лише речі <1>ковалів</1>, здатних регулярно виготовляти спорядження рівня «Спеціаліст».",
+ "There are eight Clothing <1>Headgear</1> options.": "Є вісім варіантів <1>головних уборів</1> серед одягу.",
+ "Sell Price": "Ціна продажу",
+ "Sandagosa": "Сандагоса",
+ "There are six Clothing <1>Shirt</1> options.": "Є шість варіантів <1>сорочок</1> серед одягу.",
+ "There are ten Clothing <1>Legwear</1> options.": "Є десять варіантів <1>штанів</1> серед одягу.",
+ "*There are colored/dyed versions of these items": "*Ці предмети мають кольорові/фарбовані версії",
+ "There are five Clothing <1>Body Armour</1> options.": "Є п'ять варіантів <1>натільної броні</1> серед одягу.",
+ "*It’s considered Heavy Armour by the FCS.": "*У FCS вважається важкою бронею.",
+ "There are two Clothing <1>Footwear</1> option.": "Є два варіанти <1>взуття</1> серед одягу.",
+ "*It’s considered Medium Armour by the FCS.": "*У FCS вважається середньою бронею."
+}
