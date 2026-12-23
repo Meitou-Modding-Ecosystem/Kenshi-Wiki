@@ -1,0 +1,17 @@
+{
+ "1x Empire Noble Tsugi (5)": "1x Empire Noble Tsugi (5)",
+ "4x Destroyed Old Stormhouse (5)": "4x Destroyed Old Stormhouse (5)",
+ "7x UC farmer stormhouse (4)": "7x UC farmer stormhouse (4)",
+ "2x Farm Storage (4)": "2x Farm Storage (4)",
+ "2x Police Station Tower (2)": "2x Police Station Tower (2)",
+ "<1>Brink</1> is a <2>Major Town</2> controlled by the <3>United Cities</3>. Its economy relies solely on the supplies from <4>Eyesocket</4>. Brink is locally governed by <5>Lady Tsugi</5>. You can find it by exploration or by acquiring and reading the <6><7>Map</7> of the United Cities (Central Territories)</6>. It is not uncommon to see <8>Reavers</8> patrols near this town.": "<1>ブリンク</1>は、<3>都市連合</3>が支配する<2>主要な町</2>である。経済は<4>アイソケット</4>からの物資だけに頼っている。<5>レディー・ツギ</5>がこの地を治めている。探索するか、<6>都市連合の<7>地図</7>（中央領土）</6>を手に入れて読むと見つけられる。この町の近くでは、<8>リーバー</8>の巡回部隊を見かけることも珍しくない。",
+ "Old <1>Storm House</1> x4 (Collapsed)": "古い<1>ストームハウス</1> x4（倒壊）",
+ "Old <1>Storm House</1> x5": "古い<1>ストームハウス</1> x5",
+ "<1>Stephouse</1> (c.24,000)": "<1>ステップハウス</1>（24,000 キャット）",
+ "<1>Brink</1> can be <2>affected</2> by a few <3>World States</3>": "<1>ブリンク</1>は、いくつかの<3>ワールドステート</3>の<2>影響を受ける</2>",
+ "<1>Brink</1> was a town in the <2>alpha</2> version of the game where the player would start out.": "<1>ブリンク</1>は、ゲームの<2>アルファ</2>版で、プレイヤーの開始地点となる町だった。",
+ "Brink can be considered to be the 5th largest town of all 6 northern UC towns given the overall patrol spawn value of <1>Tsugi</1>": "<1>ツギ</1>の巡回部隊の出現の合計値から、ブリンクは都市連合の北部の6つの町の中で5番目に大きいとみなせる",
+ "The town’s name ‘Brink’ could be a reference that this town is “on the brink” of UC territory.": "「ブリンク（Brink、瀬戸際）」という町の名前は、この町が都市連合の領土の「瀬戸際」にあることにちなんだものかもしれない。",
+ "Alternatively, the name ‘Brink’ could come from the town being located right on the edge of the death lasers from the neighboring Venge.": "あるいは、隣のヴェンジから届く死のレーザーのちょうど縁に位置することから来ているのかもしれない。",
+ "Tsugi's homeless spawn value individuals is \"36\"": "ツギの、拠点を持たない部隊の出現の値は「36」人である"
+}

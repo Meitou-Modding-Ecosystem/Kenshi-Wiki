@@ -1,0 +1,14 @@
+{
+ "Northern Holy Military Base": "北のホーリーネーション軍基地",
+ "Southern Holy Military Base": "南のホーリーネーション軍基地",
+ "FCS values (priority)": "FCS の値（優先順位）",
+ "Gate Guards and Patrols": "門衛と巡回部隊",
+ "<1>Holy Military Bases</1> are military outposts controlled by <2>The Holy Nation</2>. There are two bases, both located on the western edges of <3>Okran’s Gulf</3>. Both of them can be noted on your world map by reading the <4>Glorious Holy <5>Map</5></4>": "<1>ホーリーネーション軍基地</1>は、<2>ホーリーネーション</2>が支配する軍のアウトポストである。基地は2つあり、どちらも<3>オクラン・ガルフ</3>の西の端に位置する。<4>栄光のホーリーネーションの<5>地図</5></4>を読むと、両方を世界地図に記すことができる",
+ "Judging by how close these <1>Holy Military Bases</1> are with the <2>Fog Islands</2>, and how <3>World States</3> show that when these military bases collapses they become overrun by <4>Fogmen</4> alongside with <5>Fogman Nest Invasion</5> starting at Okran’s Gulf, it is highly likely that these military bases were built to fortify the defensive position against the Fogmen who would’ve overrun the region from the western part<6/> otherwise.": "<1>ホーリーネーション軍基地</1>が<2>フォグ・アイランド</2>のすぐ近くにあること、また<3>ワールドステート</3>によって軍事基地が崩壊すると、オクラン・ガルフで<5>フォグマンの巣蔓延</5>が始まり、<4>フォグマン</4>に占拠されることから、これらの基地は、さもなければ西側からこの地方を席巻していたはず<6/>のフォグマンに対する守りを固めるために築かれた可能性が高い。",
+ "Some structures such as Holy Bakery, Hospital and Holy Armory can be traded with.": "ホーリーネーションのパン屋、病院、武具店など、一部の建物では取引ができる。",
+ "2x Holy Gate Guards (9 <1>Holy Sentinels</1>": "2x Holy Gate Guards（<1>ホーリーネーションの歩哨</1> 9人",
+ "2x Holy Army Patrol (1 <1>High Paladin</1>, 4 ~ 6 <2>Paladins</2>, 6 ~ 10 <3>Holy Servants</3>": "2x Holy Army Patrol（<1>高位のパラディン</1> 1人、<2>パラディン</2> 4～6人、<3>ホーリーネーションの召使</3> 6～10人",
+ "Destroyed (unused)": "破壊済み（未使用）",
+ "Another <1>Fog Deathyard</1> infestation can happen as a result of <2>The Queen</2> dying, which isn't correlated with Holy Military Base presence, ostensibly due to it coming from <3>Vain</3> and <4>Dreg</4> at south and southwest where the bases aren't located.": "<2>女王</2>が死亡した結果、別の<1>フォグ・デスヤード</1>が蔓延することがある。これはホーリーネーション軍基地の有無とは関係がない。基地のない南と南西の<3>ヴェイン</3>と<4>ドレッグ</4>から来るためとみられる。",
+ "Subsections of FCS values (priority)": "「FCS の値（優先順位）」の小見出し"
+}

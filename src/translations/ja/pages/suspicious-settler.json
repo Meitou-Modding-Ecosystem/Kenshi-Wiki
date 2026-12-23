@@ -1,0 +1,7 @@
+{
+ "<1>Suspicious Settler</1> lives in <2>Gatherer Village</2>, which is located to the west of <3>Mongrel</3> and is part of the <4>Deadcat</4> faction. He has 2 unique pets called <5>Beloved Goat</5> and <6>Settler’s Pup</6>": "<1>不審な定住者</1>は、<3>モングレル</3>の西にある<2>ギャザラーの村</2>に住んでおり、<4>デッドキャット</4>の勢力の一員である。<5>いとしのヤギ</5>と<6>定住者の子犬</6>という2匹のユニークなペットを飼っている",
+ "Talking to the Settler leads to him begging you not to attack. If you don’t, he will tell you how his home has been raided by bandits. If you offer him protection he will sell you his fish.": "話しかけると、攻撃しないでくれと懇願する。攻撃しなければ、家が野盗に襲われたことを話す。守ってやると申し出ると、魚を売ってくれる。",
+ "The player can alternatively choose to attack him. Attacking the Settler causes his pets to come to his defense. Nearby fishermen won’t attack, but they will try to rescue the <1>Settler</1> while shouting “SURRENDER!” while running away and carrying his body.": "代わりに攻撃することもできる。攻撃すると、ペットが守ろうと駆けつける。近くの漁師は攻撃してこないが、<1>定住者</1>を救い出そうとし、「降参だ！」と叫びながら、その体を抱えて逃げ去る。",
+ "Hostile actions through the dialogue will result in a <1>United Cities</1> relation loss. Robbing him will account for -3, attacking for -5. The reason behind this isn’t clear.": "会話を通じて敵対的な行動を取ると、<1>都市連合</1>との関係が下がる。奪うと -3、攻撃すると -5 になる。その理由は明らかではない。",
+ "<1>Worn-out Shorts</1>, <2>Halfpants</2> (ragged)": "<1>擦り切れた半ズボン</1>、<2>半ズボン</2>（ぼろぼろ）"
+}

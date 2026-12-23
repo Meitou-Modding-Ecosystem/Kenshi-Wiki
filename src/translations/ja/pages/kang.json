@@ -1,0 +1,7 @@
+{
+ "I change for no-one. You either hire me, or you walk away. And in the latter case you'll die a fool...": "俺は誰のためにも変わらん。雇うか、立ち去るかだ。立ち去るなら、お前は愚か者として死ぬ……",
+ "<1>Kang</1> is a <2>Unique Recruit</2> found in the <3>Shek Kingdom</3>. He spawns in <4>Admag</4>, <5>Squin</5> or <6>Last Stand</6>. He has a Maniacal <7>Personality</7>": "<1>カン</1>は、<3>シェク王国</3>にいる<2>ユニークな仲間</2>である。<4>アドマグ</4>、<5>スクイン</5>、<6>ラストスタンド</6>のいずれかに出現する。「狂気」の<7>性格</7>を持つ",
+ "He can be hired for c.6000 and should anyone bother you, he will “rip out their spines.” Aside from his recruitment dialogue, he has nothing unique to say.": "6000 キャットで雇え、誰かに手を出されたら「背骨を引っこ抜いてやる」と言う。勧誘の会話を除けば、固有の台詞はない。",
+ "<1>Shek Kingdom</1>; <2>Kral's Chosen</2> for spawns in <3>Kral's Chosen-controlled Squin</3> (both until recruited)": "<1>シェク王国</1>。<3>クラル戦士団が支配するスクイン</3>に出現する場合は<2>クラル戦士団</2>（いずれも仲間にするまで）",
+ "From the squads that place this character in the game data of vanilla Kenshi 1.0.68. His squad was saved as Shek Kingdom in the checked saves from the original game. The Kral's Chosen spawn in Kral's Chosen-controlled Squin, a world-state version of the town, comes from the data and did not occur in those saves. Script, record IDs and save check: <1>kenshi-test-data</1>. Retrieved December 1, 2026.": "バニラの Kenshi 1.0.68 のゲームデータで、このキャラクターを配置している部隊より。確認した元のゲームのセーブでは、彼の部隊は Shek Kingdom として保存されていた。ワールドステートで変化したスクイン、つまりクラル戦士団が支配するスクインにクラル戦士団として出現することは、データからわかるもので、それらのセーブでは起こらなかった。スクリプト、レコード ID、セーブの確認：<1>kenshi-test-data</1>。2026年12月1日取得。"
+}

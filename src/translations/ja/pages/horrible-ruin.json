@@ -1,0 +1,10 @@
+{
+ "The <1>Horrible Ruin</1> is a dilapidated village found in the eastern part of <2>Cheaters Run</2>": "<1>ヒドイ遺跡</1>は、<2>チーターズラン</2>の東部にある荒れ果てた村である",
+ "It’s labelled as a location that belongs to the <1>Deadcat</1> faction despite being inhabited solely by <2>Skin Bandits</2>": "<2>皮剥ぎ盗賊</2>しか棲みついていないのに、<1>デッドキャット</1>の勢力に属する場所と表示されている。",
+ "Initially, when the player sees this location in the distance, the name for it is “Nice Ruin.” Upon closer inspection, they realize this is not the case.": "当初、遠くからこの場所を見ると、名前は「ステキな遺跡」となっている。近づいてよく見ると、そうではないことがわかる。",
+ "If you are seen by the inhabitants of this ruin one of the Skin Bandits will begin to speak to you.": "この遺跡の住人に見られると、皮剥ぎ盗賊の1人が話しかけてくる。",
+ "After the Skin Bandit finishes its dialogue all nearby Skin Bandits are drawn to your location. They will not be drawn to your location if you are already hostile to Skin Bandits or attack before the dialogue is over. This is the only location where this happens outside of the nearby <1>Police Barracks</1>": "皮剥ぎ盗賊が話し終えると、近くのすべての皮剥ぎ盗賊が引き寄せられてくる。すでに皮剥ぎ盗賊と敵対している場合や、会話が終わる前に攻撃した場合は、引き寄せられない。近くの<1>憲兵兵舎</1>を除けば、これが起こるのはこの場所だけである。",
+ "This location is technically still controlled by Deadcat, meaning that Skin Harvests will never originate from this location.": "この場所は、厳密には今もデッドキャットが支配しているため、皮の収穫がここから始まることは決してない。",
+ "This ruin is the only location that Skin Bandits own where they do not use the AI goal to “kill random prisoner” and will not attempt to put a robotic prisoner who escaped back into a peeler.": "皮剥ぎ盗賊が所有する場所の中で、「無作為な囚人を殺す」という AI の目標を使わず、逃げ出したロボットの囚人を皮剥ぎ機に戻そうとしないのは、この遺跡だけである。",
+ "In other words, this ruin can be used to lose your limbs “safely” and consistently as a solo robotic character.": "つまり、単独のロボットのキャラクターなら、この遺跡を使って「安全に」、しかも確実に四肢を失うことができる。"
+}

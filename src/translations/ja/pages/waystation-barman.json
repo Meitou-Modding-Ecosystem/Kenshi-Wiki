@@ -1,0 +1,10 @@
+{
+ "<1>Trader's Leathers</1>, <2>Assassin's Rags</2>, <3>Dustcoat</3>, <4>Armoured Rags</4>, <5>Drifter's Leather Jacket</5>, <6>Plate Jacket</6>, <7>Mercenary Leather Armour</7>": "<1>トレーダーの革服</1>、<2>暗殺者の衣</2>、<3>ダスターコート</3>、<4>装甲付きボロ</4>、<5>放浪者の革ジャケット</5>、<6>プレートジャケット</6>、<7>傭兵の革鎧</7>",
+ "Barman waystation": "Barman waystation",
+ "Welcome, customer, what can I do for you?": "いらっしゃい、お客さん。何にします？",
+ "Barman greeting": "バーテンダーの挨拶",
+ "<1>Waystation Barmen</1> are named shopkeepers of the <2>Tech Hunters</2> and <3>Anti-Slavers</3> found manning <4>Adventurer Bars</4>": "<1>ウェイステーションのバーテンダー</1>は、<4>冒険者のバー</4>を切り盛りしている、<2>テックハンター</2>と<3>反奴隷主義者</3>の、名前のある店主である",
+ "Despite their name, the bars they sell their wares in can be found in cities belonging to the Tech Hunters or Anti-Slavers, not just in Waystations.": "その名前に反して、品物を売っているバーは、ウェイステーションだけでなく、テックハンターや反奴隷主義者の都市にもある。",
+ "<1>Tech Hunters</1>; <2>Anti-Slavers</2> for spawns in <3>Spring</3> and <4>The Free City</4>": "<1>テックハンター</1>。<3>スプリング</3>と<4>自由都市</4>に出現する者は<2>反奴隷主義者</2>",
+ "From the squads that place this character in the game data of vanilla Kenshi 1.0.68. Waystation bars were saved as Tech Hunters in the checked saves from the original game. The Anti-Slavers spawns in Spring and The Free City (a world-state version of Free Settlement) come from the data and did not occur in those saves. Script, record IDs and save check: <1>kenshi-test-data</1>. Retrieved December 1, 2026.": "vanilla Kenshi 1.0.68 のゲームデータで、このキャラクターを配置している部隊による。確認したオリジナルのゲームのセーブデータでは、ウェイステーションのバーは Tech Hunters として保存されていた。スプリングとザ・フリーシティ（自由定住地のワールドステート版）に出現する Anti-Slavers はデータによるもので、それらのセーブデータには現れなかった。スクリプト、レコード ID、セーブデータの確認：<1>kenshi-test-data</1>。2026年12月1日取得。"
+}

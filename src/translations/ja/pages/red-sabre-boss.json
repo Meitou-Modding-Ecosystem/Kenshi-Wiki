@@ -1,0 +1,14 @@
+{
+ "Those that enter the swamp, don't leave the swamp...": "沼に入った者は、沼から出られない……",
+ "Get 'em! And strip every last bit o' loot from their carcasses!": "やっちまえ！死骸から、お宝を最後の一つまで剥ぎ取れ！",
+ "-Red Sabre Boss attacking": "- 襲いかかるレッドサーベルのボス",
+ "<1>Red Sabre Boss</1>, or “The Red Bandit” is the boss of the <2>Red Sabres</2>. He resides in <3>Red Sabre Hideout</3> surrounded by 22 <4>Red Sabres</4>. Though he is named in his bounty letter, he is not given the name ‘The Red Bandit’ in-game.": "<1>レッドサーベルのボス</1>、別名「赤い盗賊」は、<2>レッドサーベル</2>のボスである。22人の<4>レッドサーベル</4>に囲まれて<3>レッドサーベルの隠れ家</3>に住んでいる。手配書には名前があるが、ゲーム内では「赤い盗賊」という名前は付いていない。",
+ "This character can colour armour and clothing due to a <1>colour scheme</1> attached to their faction. The colour is also separately attached to this character, although it is the same colour as the faction’s colour.": "このキャラクターは、勢力に<1>配色</1>が設定されているため、防具や衣類に色を付けることができる。色はこのキャラクター自身にも別に設定されているが、勢力の色と同じである。",
+ "<1>Horse Chopper</1> (<2>Meitou</2>": "<1>斬馬刀</1>（<2>Meitou</2>",
+ "Gender: Male Description: 'Ugly as a gutter and friggin' huge'": "性別：男性 特徴：「どぶのように醜く、とんでもなくでかい」",
+ "Wanted for arson, robbery and extortion. Now thought to be wreaking cruelties on lost travellers of the swamps as leader of the Red Sabres. Skilled and dangerous.": "放火、強盗、恐喝の罪で指名手配中。現在はレッドサーベルのリーダーとして、沼地で道に迷った旅人に残虐の限りを尽くしていると思われる。腕が立ち、危険。",
+ "He has a bounty of c.10,000 in the <1>United Cities</1> and the <2>Shek Kingdom</2>": "<1>都市連合</1>と<2>シェク王国</2>で、10,000 キャットの懸賞金がかけられている",
+ "The <1>Red Sabre Boss’s</1> capture or death will result in the roaming <2>Red Sabre</2> patrols in <3>The Swamp</3> and <4>South Wetlands</4> to decrease in numbers by 90% and 83%.": "<1>レッドサーベルのボス</1>が捕まるか死亡すると、<3>スワンプ</3>と<4>サウス・ウェットランド</4>をうろつく<2>レッドサーベル</2>の巡回部隊の数が、それぞれ 90% と 83% 減る。",
+ "If <1>Shade</1> is alive, the Boss’s capture or death will also cause the roaming <2>Swamp Ninja</2> patrols to increase in strength in <3>The Swamp</3>, roughly doubling their frequency and numbers by adding another squad of 5-7 Chunins, 4-6 Genins, and a possible <4>Swamp Ninja Jonin</4>": "<1>シェード</1>が生きていれば、ボスが捕まるか死亡することで、<3>スワンプ</3>をうろつく<2>スワンプニンジャ</2>の巡回部隊も強くなる。中忍5～7人、下忍4～6人に、<4>スワンプニンジャ上忍</4>が加わることもある部隊がもう1つ増え、頻度と人数がおよそ2倍になる",
+ "It will also stop the <1>Red Sabre Raid</1> from triggering.": "また、<1>レッドサーベルの襲撃</1>も発生しなくなる。"
+}

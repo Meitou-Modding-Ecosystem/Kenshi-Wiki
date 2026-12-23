@@ -1,0 +1,16 @@
+{
+ "Stock up, human, you need all the supplies you can get...": "買いだめしておけ、人間、物資はいくらあっても足りないぞ……",
+ "Hive Boss": "ハイブのボス",
+ "<1>Hive Caravan Bosses</1> lead caravans for the <2>Western Hive</2> throughout the world, looking to trade goods. Their inventory typically consist of cheap <3>skeleton limbs</3>, materials, and food.": "<1>ハイブキャラバンのボス</1>は、商品の取引を求めて世界を回る、<2>ウェスタンハイブ</2>のキャラバンを率いている。所持品は普通、安価な<3>義肢</3>、資材、食料である。",
+ "Typically, the ranking of quantity of commodities from these 3 vendors from many to little would be:": "3種類の販売者の商品の量は、多い順におおむね次のとおりである：",
+ "Food, First Aid & Repair Kits: Survival Items > Mats > Crops": "食料、応急処置キット、修理キット：生存用品 > 資材 > 作物",
+ "Building Materials: Mats > Survival Items > Crops": "建築資材：資材 > 生存用品 > 作物",
+ "Farming Materials: Crops": "農業の材料：作物",
+ "Robotic Limbs: Survival Items > Mats": "義肢：生存用品 > 資材",
+ "A <1>Hive Caravan Boss</1> has three vendors lists:": "<1>ハイブキャラバンのボス</1>には、3つの販売リストがある：",
+ "Hiver Trader Caravan (survival items): a lot of <1>food</1> items, aid kit, repair kit and some <2>economy robot limbs</2>, <3>building materials</3> and <4>iron plates</4>": "ハイブトレーダーのキャラバン（生存用品）：多くの<1>食料</1>、応急処置キット、修理キットと、いくらかの<2>エコノミー義肢</2>、<3>建築資材</3>、<4>鉄板</4>",
+ "Hiver Trader Caravan (mats): a lot of <1>building materials</1> and <2>iron plates</2>, some food items, aid kit and repair kit and few economy robot limbs.": "ハイブトレーダーのキャラバン（資材）：多くの<1>建築資材</1>と<2>鉄板</2>、いくらかの食料、応急処置キットと修理キット、わずかなエコノミー義肢。",
+ "Hiver Trader Caravan (crops): a lot of <1>wheatstraw</1> and <2>cactus</2>, some <3>hemp</3> and few <4>cotton</4>. Few food items, aid kit, repair kit, building materials and iron plate.": "ハイブトレーダーのキャラバン（作物）：多くの<1>麦</1>と<2>サボテン</2>、いくらかの<3>麻</3>、わずかな<4>綿花</4>。わずかな食料、応急処置キット、修理キット、建築資材、鉄板。",
+ "Hiver Trader Caravan (survival items) patrols can spawn at <1>Flats Lagoon</1>, <2>Heng</2>, <3>The Great Desert</3> and <4>Vain</4>": "ハイブトレーダーのキャラバン（生存用品）の巡回部隊は、<1>フラットラグーン</1>、<2>ヘング</2>、<3>グレート・デザート</3>、<4>ヴェイン</4>に出現することがある",
+ "Hiver Trader Caravan (crops) & Hiver Trader Caravan (mats) patrols can spawn at <1>Flats Lagoon</1> and <2>Stenn Desert</2>": "ハイブトレーダーのキャラバン（作物）とハイブトレーダーのキャラバン（資材）の巡回部隊は、<1>フラットラグーン</1>と<2>ステンデザート</2>に出現することがある"
+}

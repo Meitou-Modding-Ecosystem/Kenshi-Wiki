@@ -1,0 +1,8 @@
+{
+ "Any": "どれでも",
+ "Escape slave Empire": "Escape slave Empire",
+ "... Guess you're gonna be wanting to report me to the slavers, huh? I'm just a pitiful slave after all, ain't I?... Well, you're not sending me back there, roamer. I won't let you live to report me!... [They grab their weapon]...": "……俺を奴隷屋に突き出したいんだろう、え？どうせ俺は哀れな奴隷だもんな？……だがな、あそこには戻らないぞ、旅人。生かして通報なんかさせるものか！……［武器をつかむ］……",
+ "<1>Slave Escapee</1> is a randomly named <2>Generic Recruit</2>. They are a member of the <3>Slaves</3> faction. If found alone, they can be spoken to for a chance to join the player faction.": "<1>脱走した奴隷</1>は、無作為な名前の<2>一般の志願者</2>である。<3>奴隷</3>の勢力のメンバーである。1人でいるところを見つけると、話しかけて、プレイヤーの勢力に加えられることがある。",
+ "They can be found in <1>Bast</1> and <2>The Eye</2> in squads of 1 to 5 characters.": "1～5人の部隊で<1>バスト</1>と<2>ジ・アイ</2>にいる。",
+ "They commonly have a Smart or Brave <1>Personality</1> and after recruited have the “Player CIVILIAN” Dialogue Package.": "普通は「賢い」か「勇敢」の<1>性格</1>を持ち、仲間にすると「Player CIVILIAN」の会話パッケージを持つ。"
+}

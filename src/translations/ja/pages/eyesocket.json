@@ -1,0 +1,17 @@
+{
+ "x1 <1>Noble Slave Boss Grande</1>": "x1 <1>Noble Slave Boss Grande</1>",
+ "x1 Slaver Barracks {2}": "x1 Slaver Barracks {2}",
+ "x3 Work Camp Gate Guard {2}": "x3 Work Camp Gate Guard {2}",
+ "x1 Slave Platform Sales {2}": "x1 Slave Platform Sales {2}",
+ "x3 Slaver Shop {1}": "x3 Slaver Shop {1}",
+ "x3 Slave Clothing Shop {0}": "x3 Slave Clothing Shop {0}",
+ "The town of <1>Eyesocket</1> is located on a small hill, in the <2>Stormgap Coast</2> region. <3>Slave Master Grande</3> is in charge of this location. You can find it by exploration or by acquiring and reading the <4><5>Map</5> of the United Cities (Central Territories)</4>": "<1>アイソケット</1>の町は、<2>ストームギャップ・コースト</2>地方の小さな丘の上にある。<3>奴隷マスター・グランデ</3>がこの場所を取り仕切っている。探索するか、<4>都市連合の<5>地図</5>（中央領土）</4>を手に入れて読むと見つけられる",
+ "This Slave Camp provides supply lines to <1>Brink</1>, <2>Heng</2> and <3>Trader’s Edge</3>": "この奴隷キャンプは、<1>ブリンク</1>、<2>ヘング</2>、<3>トレイダーズエッジ</3>への補給線となっている",
+ "The <1>Unique Recruits</1> <2>Headshot</2>, <3>Ray</3>, named <4>Scarred Adventurer</4>, named <5>Soldier Drone Swordslinger</5> and named <6>Wall Man</6> can spawn here, as well as in the <7>Slave Markets</7>. The unique slave trader <8>Garret</8> can also spawn at this location.": "<1>ユニークな仲間</1>の<2>ヘッドショット</2>と<3>レイ</3>、名前の付いた<4>傷だらけの冒険者</4>、<5>剣士のドローン兵</5>、<6>ウォールマン</6>がここに出現することがあり、<7>奴隷マーケット</7>にも出現する。ユニークな奴隷トレーダーの<8>ギャレット</8>もここに出現することがある。",
+ "Slaver Platform": "奴隷の台",
+ "With Eyesocket destroyed, the Grey desert is looking all clear. Now we have an easy path for attack.": "アイソケットが破壊されて、グレイ・デザートは見通しがよくなった。これで攻撃への道が楽に開ける。",
+ "<1>Killing or kidnapping</1> <2>Slave Master Grande</2> causes Eyesocket to become ruined. All inhabitants are dead or missing in this override.": "<2>奴隷マスター・グランデ</2>を<1>殺害または誘拐</1>すると、アイソケットは廃墟になる。このオーバーライドでは、すべての住人が死亡または行方不明になっている。",
+ "<1>Eyesocket</1> used to be a town in the <2>Alpha</2> version of the game.": "<1>アイソケット</1>は、ゲームの<2>アルファ</2>版では町だった。",
+ "The naming of this area could be as a result of being on the edge of the neighboring zone, <1>The Eye</1>": "この場所の名前は、隣の地域である<1>ジ・アイ</1>の端にあることに由来するのかもしれない",
+ "Eyesocket could be considered to be the 4th most impactful labor camps of all 6, as it supplies both <1>Heng</1> and <2>Brink</2>, neccessary for taking over <3>Cult Village</3>, and blocks <4>Anti-Slaver</4> presence at <5>Stormgap Coast</5> and <6>Heng</6>": "アイソケットは、全6か所の労働キャンプの中で4番目に影響が大きいとみなせる。<1>ヘング</1>と<2>ブリンク</2>の両方に物資を供給し、<3>カルト村</3>の占領に必要で、<5>ストームギャップ・コースト</5>と<6>ヘング</6>での<4>反奴隷主義者</4>の活動を妨げているからである"
+}

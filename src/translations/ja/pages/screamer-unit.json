@@ -1,0 +1,6 @@
+{
+ "<1>Screamer Units</1> are members of the, now dead, <2>Second Empire</2>. They can be found in <3>Ashland Dome II</3>, protecting <4>Rhinobot</4>": "<1>スクリーマーユニット</1>は、今は滅びた<2>第二帝国</2>のメンバーである。<3>アッシュランド・ドームII</3>で<4>ライノボット</4>を守っている",
+ "They can also spawn as the members of <1>Skeleton Legion</1>, patrolling the <2>Ashlands</2>": "<1>スケルトン・レギオン</1>のメンバーとして出現し、<2>アッシュランド</2>を巡回していることもある",
+ "Screamer Units have an unarmed stat set of 10, which overrides the Dexterity level they would otherwise have.": "スクリーマーユニットは素手のステータスが 10 に設定されており、これは本来の器用さのレベルより優先される。",
+ "If they did not have this unarmed stat value set, their Dexterity would be 60, unarmed 6 and dodge 4.8.": "この素手のステータスの値が設定されていなければ、器用さは 60、素手は 6、回避は 4.8 になる。"
+}

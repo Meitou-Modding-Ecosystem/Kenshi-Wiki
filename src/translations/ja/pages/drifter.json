@@ -1,0 +1,16 @@
+{
+ "Manhunter Base": "人狩りの拠点",
+ "Ninja Mask": "ニンジャマスク",
+ "Anybody ever disrespects you - I'll kill 'em!": "誰かがあんたを馬鹿にしたら……俺がぶっ殺してやる！",
+ "Maniacal Personality": "「狂気」の性格",
+ "<1>Drifters</1> are randomly-named members of several factions. Depending on their squad they can be part of the: <2>Drifters</2>, <3>Tech Hunters</3>, <4>Mongrel</4>, <5>Flotsam Ninjas</5>, <6>Holy Nation Outlaws</6>, and <7>Vagrants</7>. They can be found squatting in many towns as well as patrolling some zones. Their race is randomly determined by their faction.": "<1>放浪者</1>は、いくつかの勢力に属する、無作為な名前のメンバーである。部隊によって、<2>放浪者</2>、<3>テックハンター</3>、<4>モングレル</4>、<5>浮浪ニンジャ</5>、<6>ホーリーネーションの追放者</6>、<7>放浪者</7>のいずれかに属する。多くの町に居着いているほか、一部の地域を巡回している。種族は、勢力に応じて無作為に決まる。",
+ "Drifters that are members of the Tech Hunters can be recruited as bodyguards and outpost guards for the same rate as members of the <1>Mercenary Guild</1>": "テックハンターのメンバーである放浪者は、<1>傭兵ギルド</1>のメンバーと同じ料金で、ボディガードやアウトポストの護衛として雇うことができる。",
+ "They have a 4% chance of having a bounty ranging from 1 to 4000 Cats.": "4% の確率で、1～4000 キャットの懸賞金がかけられている。",
+ "Drifter characters have a chance of triggering recruitment dialogue if they are healed by the player. They have a random <1>Personality</1> but are more likely to be recruited if Honorable. After being recruited, they will have the “Player TOUGH Merc” dialogue package.": "放浪者のキャラクターは、プレイヤーに治療されると、仲間になる会話が発生することがある。<1>性格</1>は無作為だが、「高潔」だと仲間になりやすい。仲間にすると、「Player TOUGH Merc」の会話パッケージを持つ。",
+ "They have <1>NPC Shopping Behavior</1> and can potentially purchase <2>Basic First Aid Kit</2>, <3>Bread</3>, <4>Cactus Rum</4>, <5>Splint Kit</5>, and <6>Water</6> items.": "彼らは<1>NPC の買い物の挙動</1>を持ち、<2>基本的な応急医療キット</2>、<3>パン</3>、<4>サボテンラム</4>、<5>添え木キット</5>、<6>水</6>を買うことがある。",
+ "Drifter characters can potentially be residents of these locations:": "放浪者のキャラクターは、次の場所の住人となっていることがある：",
+ "<1>Heng</1> - Empire Peasants": "<1>ヘング</1> - 帝国の百姓",
+ "<1>Rebirth</1> - Holy Nation Outlaws": "<1>リバース</1> - ホーリーネーションの追放者",
+ "<1>Stoat</1> - Empire Peasants": "<1>ストート</1> - 帝国の百姓",
+ "Squads of Drifter characters have a chance at patrolling these zones:": "放浪者のキャラクターの部隊は、次の地域を巡回していることがある："
+}
