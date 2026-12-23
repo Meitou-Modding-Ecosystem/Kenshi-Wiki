@@ -1,0 +1,16 @@
+{
+ "Inventory Height": "持ち物での高さ",
+ "Inventory Width": "持ち物での幅",
+ "All possible variations in an un-modded <1>Old World</1> game.": "MOD を入れていない<1>旧世界</1>のゲームでの、すべてのバリエーション。",
+ "Manufacturer(s)": "製造元",
+ "Buy Value": "購入価格",
+ "Mk IV": "Mk IV",
+ "Mk V": "Mk V",
+ "Mk VI": "Mk VI",
+ "Related Skill": "関連する技能",
+ "<1>Heavy Clubs</1> were weapons which could have been created by the player’s faction. Blueprints were not required, they are craftable as soon as a <2>Weapon Smith</2> is created, just like normal <3>Iron Clubs</3>": "<1>傭兵の棍棒</1>は、プレイヤーの勢力が製作できた武器である。青写真は必要なく、普通の<3>鉄棒</3>と同じく、<2>武器鍛冶</2>がいればすぐに製作できた。",
+ "Heavy Iron Clubs were considered part of the <1>Blunt</1> class, and were the heaviest weapons available, with the heaviest weighing in at a staggering 64 kilograms. They inflict massive blunt damage, but cause little bleeding and, unless their wielder is extremely strong, will be swung very slowly.": "傭兵の棍棒は<1>打撃武器</1>の区分に含まれ、手に入る中で最も重い武器だった。最も重いものは、なんと 64 キログラムもあった。非常に大きな打撃ダメージを与えるが、出血はほとんど起こさず、使い手の力がきわめて強くない限り、振る速さはとても遅い。",
+ "The <1>Blunt</1> skill determines the amount of damage a Heavy Club will inflict.": "傭兵の棍棒が与えるダメージの量は、<1>打撃武器</1>の技能で決まる。",
+ "Buy <1>Value</1>": "購入<1>価格</1>",
+ "When originally implemented <1>Heavy Iron Clubs</1> were classified as <2>Heavy Weapons</2>. This was fixed with version 0.90.0 when the <3>Blunt</3> class was implemented.": "最初に実装されたとき、<1>傭兵の棍棒</1>は<2>重武器</2>に分類されていた。これは、バージョン 0.90.0 で<3>打撃武器</3>の区分が実装されたときに修正された。"
+}

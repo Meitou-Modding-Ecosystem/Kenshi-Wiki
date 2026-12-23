@@ -1,0 +1,5 @@
+{
+ "<1>Crab Nests</1> are randomly spawning animal <2>Nests</2>. They can spawn in <3>Greenbeach</3>, <4>Howler Maze</4>, and <5>The Unwanted Zone</5>": "<1>クラブの巣</1>は、無作為に出現する動物の<2>巣</2>である。<3>グリーンビーチ</3>、<4>ハウラー・メーズ</4>、<5>アンウォンテッド・ゾーン</5>に出現する",
+ "This squad can contain 5 to 30 <1>Crabs</1>. They spawn with age multipliers between 0.15x and 0.4x.": "この部隊には、<1>クラブ</1>が 5～30 匹いる。年齢の倍率 0.15x～0.4x で出現する。",
+ "Nests have a habit of (For whatever reason) spawning in the minimum population a decent percent of the time.": "巣は（理由はわからないが）かなりの割合で、最小の数で出現する傾向がある。"
+}

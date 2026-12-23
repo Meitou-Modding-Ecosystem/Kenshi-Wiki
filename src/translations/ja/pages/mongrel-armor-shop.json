@@ -1,0 +1,10 @@
+{
+ "Shop armor Mongrel": "Shop armor Mongrel",
+ "Plate Jacket": "プレートジャケット",
+ "Skeleton Repair Kit": "スケルトン修理キット",
+ "Best armour you'll find in the city. Probably the best armour you'll see for the rest of your life, since you're stuck here.": "この街で手に入る最高の防具だ。たぶん、お前が残りの一生で目にする最高の防具だろうよ。ここから出られないんだからな。",
+ "<1>Mongrel Armour Shop</1> is an armour shop found in <2>Mongrel</2>": "<1>モングレルの防具屋</1>は、<2>モングレル</2>にある防具屋である",
+ "This shop is unique in the way that it has <1>Shek Warriors</1> as their guards rather than the standard <2>Shop Guard</2>": "この店は、標準的な<2>店舗警備員</2>ではなく<1>シェクの戦士</1>が衛兵を務めている点が独特である",
+ "This shop is capable of spawning <1>Artifacts</1>, as such it may spawn items not in the list. These items, however, will not respawn when the shop restocks.": "この店には<1>アーティファクト</1>が出現することがあるため、一覧にないアイテムが並ぶことがある。ただし、それらのアイテムは店の補充時に再び出現することはない。",
+ "Armour <1>Blueprints</1>": "防具の<1>青写真</1>"
+}

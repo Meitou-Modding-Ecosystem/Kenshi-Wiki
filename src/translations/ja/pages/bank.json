@@ -1,0 +1,5 @@
+{
+ "false": "false",
+ "<1>Bank</1> is a <2>Traders Guild</2> location found in <3>Trader’s Edge</3>. This location has a copy of the life-changing lore book <4>Money is Freedom</4>. Despite storing some valuable items such as <5>Leviathan Pearls</5>, this institution does not provide any banking services to the player.": "<1>銀行</1>は、<3>トレイダーズエッジ</3>にある<2>トレーダーズギルド</2>の施設である。ここには、人生を変える伝承の本『<4>お金は自由を意味する</4>』が1冊ある。<5>リバイアサンの真珠</5>などの貴重品を保管しているにもかかわらず、この施設はプレイヤーに銀行業務を一切提供しない。",
+ "This location has an item artifacts value of c.25,000, meaning it will spawn additional items through the <1>Artifacts</1> system.": "この場所のアイテムのアーティファクト値は 25,000 キャットで、<1>アーティファクト</1>のシステムによって追加のアイテムが出現する。"
+}

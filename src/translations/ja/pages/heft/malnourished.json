@@ -1,0 +1,13 @@
+{
+ "If <1>Slave Master Wada</1> along with either of <2>Slave Master Ruben</2>, <3>Longen</3> or <4>Slave Mistress Ren</4> are <5>killed or imprisoned</5>, <6>Heft</6> will become malnourished.": "<1>奴隷マスター・ワダ</1>に加えて、<2>奴隷マスター・ルーベン</2>、<3>ロンゲン</3>、または<4>奴隷ミストレス・レン</4>のいずれかが<5>殺害または投獄される</5>と、<6>ヘフト</6>は食料不足になる。",
+ "The town is plagued by rampant famine and poverty after all the slave camps of <1>Port South</1> and the strained supply lines of <2>Heng</2> as a result of <3>Trader’s Edge</3>/<4>South Stone Camp</4>/<5>Slave Farm</5> supplying this town have been destroyed and supply lines cut off, as a result the ensuing chaos has destroyed and killed a part of the town and its inhabitants.": "この町に物資を供給していた<1>ポート・サウス</1>の奴隷キャンプがすべて破壊され、<3>トレイダーズエッジ</3>/<4>サウスストーンキャンプ</4>/<5>奴隷農場</5>の影響で<2>ヘング</2>からの補給路も逼迫して断たれた後、町は深刻な飢饉と貧困に苦しんでいる。続いて起きた混乱の中で、町の一部が破壊され、住民の一部が殺された。",
+ "Technically, there are three different <1>Malnourished</1> <2>overrides</2> for Heft — depending on which specific character is killed or imprisoned along with Wada. In practice, though, every single one of these overrides produce the same result.": "厳密には、ヘフトには、ワダとともに殺害または投獄されたのが誰かによって、3種類の<1>食料不足</1>の<2>オーバーライド</2>がある。ただし実際には、どのオーバーライドも同じ結果になる。",
+ "Of the 27 buildings:": "27 棟の建物のうち：",
+ "4x Stormhouse (c.4,800)": "ストームハウス x4（4,800 キャット）",
+ "1x Watch Tower (c.21,000)": "監視塔 x1（21,000 キャット）",
+ "1x Snailhouse (c.12,000)": "スネイルハウス x1（12,000 キャット）",
+ "1x Outpost S-III (c.12,000)": "アウトポストs-III x1（12,000 キャット）",
+ "1x Outpost S-IV (c.18,000)": "アウトポストs-IV x1（18,000 キャット）",
+ "2x Power Stations": "発電所 x2",
+ "1x Armory Shop": "武器庫の店 x1"
+}

@@ -1,0 +1,9 @@
+{
+ "Shop trader UC bigger (free)": "Shop trader UC bigger (free)",
+ "Shop Weapons UC small (free)": "Shop Weapons UC small (free)",
+ "(runs a shop)": "（店を営む）",
+ "The <1>Free Traders</1> is a small faction that controls <2>Farm Shops</2> in <3>United Cities</3> towns. They also have a single trade caravan that wanders from town to town. This caravan is led by <4>Harmothoe</4> and can spawn in either <5>Trader’s Edge</5> or <6>Heng</6>": "<1>フリートレーダー</1>は、<3>都市連合</3>の町で<2>農作物店</2>を営む小さな勢力である。町から町へ渡り歩く交易のキャラバンも1つ持っている。このキャラバンは<4>ハーモトー</4>が率いており、<5>トレイダーズエッジ</5>か<6>ヘング</6>に出現する",
+ "The Free Traders do not tolerate anything connected to the production of Hemp and its related goods. This means that any <1>Biofuel Distillery (Hemp)</1> or <2>Hemp Farm</2> is illegal inside their territories. <3>Bloodrum</3>, <4>Hashish</4> and <5>Hemp</5> are also illegal to possess.": "フリートレーダーは、麻とその関連商品の生産につながるものを一切許さない。つまり、彼らの領土の中では、<1>バイオ燃料蒸留器(麻)</1>や<2>麻農地</2>はすべて違法である。<3>ブラッドラム</3>、<4>ハシシ</4>、<5>麻</5>も、所持することは違法である。",
+ "<1>Outpost Guard</1> - does not spawn": "<1>アウトポストの衛兵</1> - 出現しない",
+ "-- This faction has special relations towards these particular factions, though they may not share the same opinion. For all others, it will use this faction’s default (0).": "-- この勢力は、次の特定の勢力と特別な関係を持つ。ただし、相手も同じように思っているとは限らない。その他すべてに対しては、この勢力の初期設定（0）が使われる。"
+}

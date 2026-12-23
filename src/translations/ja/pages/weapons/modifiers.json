@@ -1,0 +1,16 @@
+{
+ "Iron Stick": "鉄の棒",
+ "Mercenary Club": "傭兵の棍棒",
+ "Guardless Katana": "鍔無刀",
+ "Longsword": "ロングソード",
+ "Primary Damage Type (At Cross Quality)": "主なダメージの種類（クロスの品質の場合）",
+ "Defense Bonus": "防御ボーナス",
+ "Indoor Bonus": "屋内ボーナス",
+ "Damage vs <1>Animals</1>": "対<1>動物</1>ダメージ",
+ "Damage vs <1>Humans</1>": "対<1>人間</1>ダメージ",
+ "Damage vs <1>Robots</1>": "対<1>ロボット</1>ダメージ",
+ "Damage vs Special": "対特殊ダメージ",
+ "100% vs <1>Spiders</1>, <2>Skimmer</2>": "100% 対<1>スパイダー</1>、<2>スキマー</2>",
+ "+50% vs <1>Small Spiders</1>": "+50% 対<1>スモールスパイダー</1>",
+ "+25% vs <1>Bonedog</1>": "+25% 対<1>ボーンドッグ</1>"
+}

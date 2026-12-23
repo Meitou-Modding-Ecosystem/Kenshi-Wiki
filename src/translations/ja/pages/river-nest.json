@@ -1,0 +1,5 @@
+{
+ "<1>River Nests</1> are randomly spawning animal <2>nests</2>. They can spawn in the <3>Darkfinger</3>, <4>Hidden Forest</4>, <5>Northern Coast</5>, and <6>Okran’s Pride</6>": "<1>リバーラプターの巣</1>は、無作為に出現する動物の<2>巣</2>である。<3>ダークフィンガー</3>、<4>ヒドゥン・フォレスト</4>、<5>ノーザンコースト</5>、<6>オクラン・プライド</6>に出現する",
+ "This squad can contain 3 to 12 <1>River Raptors</1>. They spawn with age multipliers between 0.5x and 0.7x.": "この部隊には、<1>リバーラプター</1>が 3～12 匹いる。年齢の倍率 0.5x～0.7x で出現する。",
+ "Despite River Nests being part of the <1>Wildlife</1> faction, all River Raptors spawned by it are part of the <2>Raptors</2> faction.": "リバーラプターの巣は<1>野生動物</1>の勢力に属しているが、そこから出現するリバーラプターはすべて<2>ラプター</2>の勢力に属している。"
+}

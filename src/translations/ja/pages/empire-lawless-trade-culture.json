@@ -1,0 +1,11 @@
+{
+ "Rice Bowl": "米料理",
+ "<1>Empire Lawless Trade Culture</1> is a <2>trade culture</2> which removes cultural items from <3>The Holy Nation</3> and several food items. It’s similar to the <4>Empire Trade Culture</4> with the notable exception there is no illegal buildings and goods.": "<1>帝国の無法者の交易文化</1>は、<3>ホーリーネーション</3>の文化に関するアイテムといくつかの食料のアイテムを取り除く<2>交易文化</2>である。<4>帝国の交易文化</4>に似ているが、違法な建物や品物がないという大きな違いがある。",
+ "Since there is no illegal goods in a territory ruled by this trade culture, <1>Hashish</1> and <2>Bloodrum</2> are sold without particular bonuses, except if a complementary trade culture applies locally like the <3>Empire Southwest Trade Culture</3>. It’s the case at the <4>Flats Lagoon</4> : <5>Tech Hunters</5> are tied to <6>Empire Lawless Trade Culture</6> but <7>Empire Southwest Trade Culture</7> is applied locally. That’s why <8>Tech Hunters</8> buy <9>Hemp</9> and <10>Hashish</10> at better prices at <11>Flats Lagoon</11> than <12>Black Scratch</12> despite the fact those two cities are ruled by the same faction.": "この交易文化が治める領土には違法な品物がないため、<3>帝国南西部の交易文化</3>のような補完的な交易文化がその場所で適用されない限り、<1>ハシシ</1>と<2>ブラッドラム</2>は特別な上乗せなしで売られる。<4>フラットラグーン</4>がその例で、<5>テックハンター</5>は<6>帝国の無法者の交易文化</6>に結び付いているが、その場所では<7>帝国南西部の交易文化</7>が適用される。そのため、2つの都市は同じ勢力が治めているにもかかわらず、<8>テックハンター</8>は<12>ブラックスクラッチ</12>よりも<11>フラットラグーン</11>で、<9>麻</9>と<10>ハシシ</10>をより良い値段で買い取る。",
+ "Factions :": "勢力：",
+ "Locations :": "場所：",
+ "All locations controlled by <1>Anti-Slavers</1>, potentially <2>The Free City</2> and <3>Trader’s Edge</3> depending on <4>World States</4>": "<1>反奴隷主義者</1>が支配するすべての場所。<4>ワールドステート</4>によっては、<2>自由都市</2>と<3>トレイダーズエッジ</3>も含まれる可能性がある",
+ "All locations controlled by <1>Tech Hunters</1>, potentially <2>Stoat</2> depending on World States.": "<1>テックハンター</1>が支配するすべての場所。ワールドステートによっては、<2>ストート</2>も含まれる可能性がある。",
+ "Illegal buildings (builds that are considered illegal and will trigger the dialogue event) :": "違法な建物（違法とみなされ、会話のイベントを引き起こす建物）：",
+ "Illegal goods (contraband) :": "違法な品物（禁制品）："
+}

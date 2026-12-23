@@ -1,0 +1,11 @@
+{
+ "The poorer, heavily taxed peasants of the <1>United Cities</1>. Many live in shacks on the edges of towns, working as farmers or servants for a little bit of money to survive, while others live in small camps in the wilderness, unable to get into the towns due to being too poor.": "<1>都市連合</1>の、重い税を課された貧しい農民たち。多くは町の外れの小屋に住み、生きていくためのわずかな金を得るために農民や召使として働いている。一方、貧しすぎて町に入れず、荒野の小さなキャンプで暮らす者もいる。",
+ "randomly named": "名前は無作為に決まる",
+ "<1>Escaped Slave</1> squads can spawn in <2>Heng</2>, <3>Howler Maze</3>, <4>Skimsands</4>, <5>The Great Desert</5>, and <6>The Hook</6>": "<1>逃亡奴隷</1>の部隊は、<2>ヘング</2>、<3>ハウラー・メーズ</3>、<4>スキムサンド</4>、<5>グレート・デザート</5>、<6>フック</6>に出現することがある",
+ "<1>Vagrant Camps</1> can spawn in <2>Heng</2> and <3>The Great Desert</3>": "<1>放浪者のキャンプ</1>は、<2>ヘング</2>と<3>グレート・デザート</3>に出現することがある",
+ "A comprehensive list of information regarding this faction. Click the button below each section to reveal its information.": "この勢力に関する情報の総合的な一覧。各欄の下にあるボタンをクリックすると、その情報が表示される。",
+ "Show/Hide Info": "情報の表示/非表示",
+ "-- The factions this faction has special relations towards, though they may not share the same opinion. For all others, it will use this faction’s default (0).": "-- この勢力が特別な関係を持つ勢力。ただし、相手も同じように思っているとは限らない。その他すべてに対しては、この勢力の初期設定（0）が使われる。",
+ "Their hatred towards The Holy Nation most likely has to do with the destruction of <1>Bast</1>, or propaganda made by United Cities.": "彼らがホーリーネーションを憎んでいるのは、おそらく<1>バスト</1>の破壊か、都市連合による宣伝工作のためである。",
+ "This faction is in coexistence with the Rebel Farmers. They can still fight, but will avoid targeting neutrals unprovoked, usually, and Rebels often infuriatedly call their Empire Peasants opponents “traitors” in combat.": "この勢力は、反乱分子農民と共存している。戦うことはあるが、普通は、挑発されない限り中立の相手を狙うことを避ける。反乱分子は戦闘中、敵である帝国の百姓をよく怒りを込めて「裏切り者」と呼ぶ。"
+}

@@ -1,0 +1,12 @@
+{
+ "Rebel Farmers Patrol": "Rebel Farmers Patrol",
+ "x2": "x2",
+ "Cactus Rum": "サボテンラム",
+ "<1>Raider Camps</1> are randomly spawning camps. They can spawn in <2>The Great Desert</2> and <3>Heng</3>": "<1>レイダーのキャンプ</1>は、無作為に出現するキャンプである。<2>グレート・デザート</2>と<3>ヘング</3>に出現する",
+ "This location spawns <1>Camp Beds</1> which the player can use for free, however since <2>Rebel Farmers</2> tend to be aggressive without allying with them it is not advised to use the beds before taking care of the threat.": "この場所には、プレイヤーが無料で使える<1>キャンプベッド</1>が出現する。ただし、<2>反乱分子農民</2>は同盟していないと攻撃的なことが多いため、脅威を片付ける前にベッドを使うのは勧められない。",
+ "However, due to their relatively high population, they can be an easy way to quickly level up <1>Stealth</1> if you are not allied to them.": "一方で、人数が比較的多いため、彼らと同盟していなければ、<1>隠密</1>を手早く上げる簡単な方法になる。",
+ "As a result of the <1>Rebel Farmers</1>’ hostility towards neutral factions and their poor combat abilities, their camps are often wiped out by roaming <2>Garru</2> herds.": "<1>反乱分子農民</1>は中立の勢力に敵対的なうえに戦闘能力が低いため、そのキャンプは、うろつく<2>ガル</2>の群れによって全滅させられることが多い。",
+ "These items will spawn randomly with a min of 0 and a max of 10 total in each Raider camp, with the following relative chance. Data is from FCS.": "各レイダーのキャンプには、次の相対確率で、合計で最低 0 個、最高 10 個のアイテムが無作為に出現する。データは FCS による。",
+ "It can also spawn up to 1 <1>Trade Good</1>": "<1>交易品</1>も最大 1 個出現することがある",
+ "If <1>Emperor Tengu</1> is killed/imprisoned, <2>Raider Camps</2> will become under the control of <3>Rebel Swordsmen</3> instead of <4>Rebel Farmers</4>": "<1>皇帝テング</1>が殺害または投獄されると、<2>レイダーのキャンプ</2>は<4>反乱分子農民</4>ではなく<3>反乱分子剣士</3>の支配下になる"
+}

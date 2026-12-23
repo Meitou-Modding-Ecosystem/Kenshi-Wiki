@@ -1,0 +1,10 @@
+{
+ "Movement Statistics": "移動に関するステータス",
+ "Nonsense, let me handle those fish men...": "くだらん、魚男どもは俺に任せろ……",
+ "I'm fluent in crustacean, you know.": "私は甲殻類の言葉が達者なんだ。",
+ "<1>Fishman</1> is a <2>Race</2> in Kenshi. This race is exclusively used for <3>Gurgler</3> characters. You can easily outrun them even if your athletics is low. They have the highest (5) swim speed multiplier in the game, however they are set to be unable to swim so they simply walk underwater at a speed of 6.711mph.": "<1>フィッシュマン</1>は、Kenshi の<2>種族</2>である。この種族は<3>ガーグラー</3>のキャラクターにだけ使われている。運動能力が低くても簡単に走って振り切れる。泳ぐ速さの倍率はゲーム中で最も高い（5）が、泳げない設定になっているため、ただ水中を 6.711 mph の速さで歩く。",
+ "Fishmen have a blood color of rgb 128 0 0, the same as <1>Greenlanders</1>": "フィッシュマンの血の色は RGB 128 0 0 で、<1>グリーンランド人</1>と同じである",
+ "Characters of this race are immune to these types of <1>Weather Effects</1>. It is recommended that they wear protection against the other types of weather if players are entering <2>Zones</2> in which this weather can occur.": "この種族のキャラクターは、次の種類の<1>天候の影響</1>に免疫を持つ。これらの天候が起こりうる<2>地域</2>に入る場合は、他の種類の天候を防ぐ装備を身に着けることを勧める。",
+ "Fishmen have a single gender, which can be seen in the <1>FCS</1>": "フィッシュマンの性別は1つだけで、これは<1>FCS</1> で確認できる",
+ "The Fishman race record was first made in the game’s oldest data file, gamedata.base, and its values there differ from the ones the game uses: marked not playable, with speed values of 70 to 120 (now 65 to 75), a swim speed multiplier of 1 (now 5), 100 health on every body part and no experience multipliers. The later data files give it the Fish Head and its present values.": "フィッシュマンの種族のレコードは、最初はゲームの最も古いデータファイル gamedata.base で作られ、そこでの値はゲームが使っている値と異なる：プレイ不可とされ、速さの値は 70～120（現在は 65～75）、泳ぐ速さの倍率は 1（現在は 5）、体の全部位の体力は 100 で、経験値の倍率はない。その後のデータファイルで、魚の頭と現在の値が与えられた。"
+}

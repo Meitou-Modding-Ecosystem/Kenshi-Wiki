@@ -1,0 +1,8 @@
+{
+ "Specific Nests": "それぞれの巣",
+ "<1>Nests</1> are locations that can spawn in the wilds of Kenshi. They are home to a variety of the world’s <2>Fauna</2> (with the exception of <3>Fogmen</3> and <4>Fishmen</4>), such as <5>Bonedogs</5>, <6>River Raptors</6> & <7>Beak Things</7> among others. Nests are recognizable on the map by a paw print mark. Nests have many bones and clutter. They can occasionally have loot such as <8>Animal Skins</8>, <9>Weapons</9>, or <10>Beak Thing Eggs</10> (found in <11>Beak Thing</11> nests). It is possible to wipe out the population of a nest. When this happens, a notification will appear and the nest will de-spawn after a certain time, before spawning new nests in replacement.": "<1>巣</1>は、Kenshi の荒野に出現する場所である。<5>ボーンドッグ</5>、<6>リバーラプター</6>、<7>ビークシング</7>など、世界のさまざまな<2>動物</2>のすみかである（<3>フォグマン</3>と<4>フィッシュマン</4>を除く）。巣は、地図では足跡の印で見分けられる。巣には多くの骨や散らかったものがある。<8>獣の皮</8>、<9>武器</9>、<10>ビークシングの卵</10>（<11>ビークシング</11>の巣にある）といった戦利品が見つかることもある。巣の住人を全滅させることもできる。そうすると通知が表示され、巣は一定の時間が経つと消え、代わりに新しい巣が出現する。",
+ "<1>Crab Nest</1> - 5 to 30 pup-aged <2>Crabs</2>": "<1>クラブの巣</1> - 子の年齢の<2>クラブ</2>が 5～30 匹",
+ "<1>Gorillo Nest</1> - Does not spawn in game": "<1>ゴリロの巣</1> - ゲーム内には出現しない",
+ "<1>River Nest</1> - 3 to 12 teen/adult-aged <2>River Raptors</2>": "<1>リバーラプターの巣</1> - 若者から成体の年齢の<2>リバーラプター</2>が 3～12 匹",
+ "<1>Swamp Raptor Nest</1> - 3 to 12 adult-aged <2>Swamp Raptors</2>": "<1>スワンプラプターの巣</1> - 成体の年齢の<2>スワンプラプター</2>が 3～12 匹"
+}

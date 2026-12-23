@@ -1,0 +1,8 @@
+{
+ "This faction is hostile to player no matter what.": "この勢力は、何があってもプレイヤーに敵対する。",
+ "<1>Yabuta Outlaws</1> is a minor <2>Hostile Faction</2>. The Yabuta Outlaws are created after the character <3>Yabuta of the Sands</3> is released from <4>Tengu’s Vault</4>. Despite ostensibly created under the leadership of Yabuta, he is nowhere to be found in this faction.": "<1>ヤブタ・アウトロー</1>は小さな<2>敵対勢力</2>である。ヤブタ・アウトローは、<3>砂漠のヤブタ</3>というキャラクターが<4>テング収監所</4>から解放された後に作られる。表向きはヤブタの指導のもとで作られたはずだが、この勢力の中に彼の姿はどこにもない。",
+ "This faction has no special relations with any factions. Their default relation is -100.": "この勢力は、どの勢力とも特別な関係を持たない。初期の友好度は -100 である。",
+ "If certain <1>World States</1> are achieved, this faction can be found patrolling <2>Bast</2>, <3>Grey Desert</3>, <4>Heng</4>, <5>Sinkuun</5>, <6>Skimsands</6>, <7>The Great Desert</7>, and <8>The Hook</8>": "特定の<1>ワールドステート</1>になると、この勢力が<2>バスト</2>、<3>グレイ・デザート</3>、<4>ヘング</4>、<5>シンクーン</5>、<6>スキムサンド</6>、<7>グレート・デザート</7>、<8>フック</8>を巡回していることがある",
+ "<1>Fort Yabuta</1> (initially named <2>Fort Simion</2>": "<1>ヤブタ砦</1>（最初の名前は<2>シミオン砦</2>",
+ "Despite the fact that this faction is created when Yabuta of the Sands is freed from <1>prison</1>, he never officially becomes a member of the Yabuta Outlaws, nor do the members of the faction recognize you as the one who rescued Yabuta.": "この勢力は砂漠のヤブタが<1>収監所</1>から解放されると作られるが、彼が正式にヤブタ・アウトローの一員になることはなく、勢力の者たちがあなたをヤブタの救出者と認めることもない。"
+}

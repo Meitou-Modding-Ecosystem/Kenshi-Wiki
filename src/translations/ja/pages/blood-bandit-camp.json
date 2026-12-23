@@ -1,0 +1,11 @@
+{
+ "Bloodraiders": "ブラッドレイダー",
+ "Blood Raider": "ブラッドレイダー",
+ "<1>Blood Bandit Camps</1>, or <2>Bloodraider Camps</2>, are randomly spawning camps belonging to the <3>Bloodraiders</3>. They can only spawn in <4>Spine Canyon</4>": "<1>ブラッド盗賊キャンプ</1>、または<2>ブラッドレイダーのキャンプ</2>は、<3>ブラッドレイダー</3>のものである、無作為に出現するキャンプである。<4>スパインキャニオン</4>にだけ出現する",
+ "This location spawns <1>Camp Beds</1> which the player can use for free. Looting items from the camp after its occupants have been defeated will wipe it off the map.": "この場所には、プレイヤーが無料で使える<1>キャンプベッド</1>が出現する。住人を倒した後にキャンプからアイテムを略奪すると、キャンプは地図から消える。",
+ "They are the only static locations belonging to the <1>Bloodraiders</1>, which imply that these temporary camps act as their headquarters.": "<1>ブラッドレイダー</1>の唯一の固定された拠点であり、この一時的なキャンプが彼らの本部の役割を果たしていることがうかがえる。",
+ "Bloodraider Patrol": "ブラッドレイダーの巡回部隊",
+ "These items will spawn randomly with a min of 2 and a max of 7 total in each bandit camp, with the following relative chance. Data is from FCS.": "各盗賊キャンプには、次の相対確率で、合計で最低 2 個、最高 7 個のアイテムが無作為に出現する。データは FCS による。",
+ "Cactus Rum (5)": "Cactus Rum（5）",
+ "Despite the fact that the Bloodraider Camp can spawn in the far north of <1>Spine Canyon</1>, <2>Bloodraider</2> patrols do not spawn in either <3>Skimsands</3> or <4>The Great Desert</4>; instead they only spawn in <5>Grey Desert</5> and <6>The Eye</6>. This makes any camps quite isolated from their area of most activity, which is unusual compared to other camped factions like <7>Dust Bandits</7> or the <8>Rebel Farmers</8>": "ブラッドレイダーのキャンプは<1>スパインキャニオン</1>のはるか北にも出現するが、<2>ブラッドレイダー</2>の巡回部隊は<3>スキムサンド</3>にも<4>グレート・デザート</4>にも出現せず、<5>グレイ・デザート</5>と<6>ジ・アイ</6>にだけ出現する。そのため、キャンプは彼らが最も活発に動く地域からかなり孤立している。これは、<7>ダスト盗賊</7>や<8>反乱分子農民</8>など、キャンプを持つ他の勢力と比べると珍しい"
+}

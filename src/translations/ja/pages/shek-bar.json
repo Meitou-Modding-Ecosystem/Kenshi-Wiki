@@ -1,0 +1,9 @@
+{
+ "Bar shek": "Bar shek",
+ "Shek Barman Admag": "アドマグのシェクのバーテンダー",
+ "Cactus Rum": "サボテンラム",
+ "[[File:{{{item}}}.png|frameless|center|75x50px|link={{{item}}}]]": "[[File:{{{item}}}.png|frameless|center|75x50px|link={{{item}}}]]",
+ "[[{{{item}}}|<1>{{{item}}}</1>": "[[{{{item}}}|<1>{{{item}}}</1>",
+ "{{{chance}}}": "{{{chance}}}",
+ "<1>Shek Bar</1> is a <2>bar</2> found in the <3>Shek Kingdom</3>. This variant is used in all Shek Kingdom towns which have a bar. The most distinct difference between this bar and ones found outside Shek Kingdom is that this bar’s residents are exclusively <4>Shek</4> races.": "<1>シェクのバー</1>は、<3>シェク王国</3>にある<2>バー</2>である。バーのあるシェク王国の町はすべてこの種類である。シェク王国の外のバーとの最もはっきりした違いは、このバーの住民が<4>シェク</4>の種族だけであることである。"
+}

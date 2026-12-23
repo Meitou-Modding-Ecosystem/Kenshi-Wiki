@@ -1,0 +1,11 @@
+{
+ "The <1>P4 Unit</1> is a subrace variant of a <2>Skeleton</2>. Presently, it is impossible to create a P4 Unit player character at the beginning of an unmodded game. Through random low chance players can still recruit one, as they can potentially spawn as a <3>Generic Recruit</3>. The subrace’s unique feature is the reduced 150 head HP (compared to 200 HP for the other playable Skeletons) as well as a Healrate of 3.0.": "<1>P4ユニット</1>は、<2>スケルトン</2>の亜種族の1つである。現在、MOD を入れていないゲームの開始時に、P4ユニットのプレイヤーキャラクターを作ることはできない。それでも、<3>一般の志願者</3>として出現する可能性があるため、低い確率で仲間にできることがある。この亜種族に固有の特徴は、頭部の HP が 150 と低いこと（他のプレイ可能なスケルトンは 200 HP）と、治癒の速さが 3.0 であることである。",
+ "Due to their increased experience rates, they are useful for crafting jobs.": "経験値の増え方が速いため、製作の仕事に役立つ。",
+ "The game also features the even more improved <1>P4 Mark II Units</1>, a presumed further improvement of the P4 Unit line.": "ゲームには、P4ユニットの系列をさらに改良したと思われる<1>P4 Mark II ユニット</1>も登場する。",
+ "<1>Reportedly</1>, it is possible to get a P4 recruit named Zill by setting squad size to 3 and then loading in Heft and Heng (this needs to be the first time entering these towns, otherwise it likely won’t work).": "<1>報告によれば</1>、部隊の人数を 3 に設定してからヘフトとヘングを読み込むと、ジルという名の P4 の志願者を得ることができる（これらの町に初めて入るときでなければならず、そうでなければおそらくうまくいかない）。",
+ "<1>Ancient Ruins</1> (<2>Broken Model 30</2>": "<1>古代遺跡</1>（<2>壊れたモデル30</2>",
+ "<1>Second Empire</1> (<2>Rhinobot</2>": "<1>第二帝国</1>（<2>ライノボット</2>",
+ "<1>Skeleton Bandits</1> (<2>Elder</2>": "<1>スケルトン盗賊</1>（<2>長老</2>",
+ "<1>Tech Hunters</1> (<2>Bookshop Trader</2>, <3>Iyo</3>": "<1>テックハンター</1>（<2>書店のトレーダー</2>、<3>イヨ</3>",
+ "Many high ranking skeletons found throughout the game are the P4 Units. This fact, their increased science and crafting skills, as well as their more delicate heads can lead to a speculation that this subrace of Skeletons was designed to be leaders and commanders.": "ゲーム中で見つかる地位の高いスケルトンの多くは、P4ユニットである。この事実と、科学や製作の技能の高さ、頭部のもろさから、この亜種族のスケルトンは指導者や指揮官として設計されたのではないかと推測できる。"
+}

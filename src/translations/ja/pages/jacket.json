@@ -1,0 +1,5 @@
+{
+ "The <1>Jacket</1> is armor in <2>Old World</2> that can be used as a <3>body armour</3> for the player. As of 0.50.1 it currently does not belong to any Armour Class and can only be purchased. Currently the only way to obtain the Jacket is to buy it from an <4>Armour Trader</4>": "<1>ジャケット</1>は、<2>旧世界</2>の防具で、プレイヤーの<3>胴体防具</3>として使える。0.50.1 の時点で、どの防具の区分にも属しておらず、購入することしかできない。現在、ジャケットを手に入れる唯一の方法は、<4>防具の商人</4>から買うことである",
+ "Additionally there is a graphic glitch for characters wearing a Jacket. The armour does not recognize the character’s right arm so the jacket’s sleeve hangs loose not following whatever action is being performed.": "さらに、ジャケットを着ているキャラクターには画像の不具合がある。防具がキャラクターの右腕を認識しないため、どんな動作をしていてもそれに合わせて動かず、ジャケットの袖がだらりと垂れ下がる。",
+ "The Jacket is a beige colored fabric jacket that has leather reinforcing patches just above the shoulder on both sides. The Jacket is held closed with a belt that wraps around the character’s waist.": "ジャケットは、両肩のすぐ上に革の補強の当て布が付いた、ベージュ色の布製の上着である。キャラクターの腰に巻いたベルトで前を閉じている。"
+}

@@ -1,0 +1,8 @@
+{
+ "1x Police Station Tower (free) (3)": "1x Police Station Tower (free) (3)",
+ "1x Empire Crossbow (2)": "1x Empire Crossbow (2)",
+ "Generators x2": "発電機 x2",
+ "<1>Clownsteady, Empire Peasants</1> is a town controlled by <2>Empire Peasants</2>. It belonged to <3>United Cities</3> until <4>Slave Market Master</4> and <5>Slave Mistress Grace</5> were both killed. Be aware that Empire Peasants and United Cities share the same legal system.": "<1>クラウンステディ（帝国の百姓）</1>は、<2>帝国の百姓</2>が支配する町である。<4>奴隷マーケットのマスター</4>と<5>奴隷ミストレス・グレース</5>がともに殺されるまでは、<3>都市連合</3>に属していた。帝国の百姓と都市連合は同じ法制度を持つので注意。",
+ "<1>Empire Southwest Trade Culture</1> has been removed when the override occurred and since Empire Peasants have the <2>Empire Trade Culture</2> the value modifier of <3>Hashish</3> is 1,200% instead of 500%.": "オーバーライドが起きると<1>帝国南西部の交易文化</1>は取り除かれる。帝国の百姓は<2>帝国の交易文化</2>を持つため、<3>ハシシ</3>の価値の補正は 500% ではなく 1,200% になる。",
+ "<1>Small Empire Weapon Shop</1> (Free)": "<1>帝国の小さな武器屋</1>（無料）"
+}

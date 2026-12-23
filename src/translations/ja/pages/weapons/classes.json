@@ -1,0 +1,20 @@
+{
+ "[Mk I]": "[Mk I]",
+ "[Mk II]": "[Mk II]",
+ "[Edge Type 2]": "[Edge Type 2]",
+ "[Edge Type 3]": "[Edge Type 3]",
+ "Different weapons deal <1>damage</1> in different ways.": "武器によって、<1>ダメージ</1>の与え方が異なる。",
+ "<1>Blunt Weapons</1> primarily deal stun damage, which does not require a first aid kit to heal.": "<1>打撃武器</1>は主に気絶ダメージを与える。気絶ダメージの回復に応急医療キットは必要ない。",
+ "<1>Hackers</1> are weapons which balance cutting and stun damage. Hackers deal additional damage against <2>Robots</2>, and have impressive armour penetration. Their drawback is that they are slightly less effective against <3>Animals</3>": "<1>鉈武器</1>は、斬撃ダメージと気絶ダメージの釣り合いが取れた武器である。<2>ロボット</2>に追加ダメージを与え、防具の貫通力も高い。欠点は、<3>動物</3>への効果がやや低いことである",
+ "<1>Heavy Weapons</1> are weapons which require large amounts of strength to properly wield, but reward the user with the ability to deal large amounts of damage in a wide arc.": "<1>重武器</1>は、使いこなすのに大きな筋力が必要だが、広い範囲に大きなダメージを与えられる武器である。",
+ "<1>Katanas</1> are weapons which specialize cutting damage. They have a unique double attack animation which can give them an edge in 1v1 fights. They usually have bonus damage against humans at the cost of being weak against armour and robots.": "<1>刀</1>は、斬撃ダメージに特化した武器である。独自の二段攻撃の動きがあり、1対1の戦いで優位に立てることがある。普通は人間へのダメージにボーナスがある代わりに、防具とロボットには弱い。",
+ "<1>Polearms</1> are long weapons which are very light. They usually deal additional damage against animals. Their drawback is their penalties when used indoors.": "<1>長柄武器</1>は、とても軽い、長い武器である。普通は動物に追加ダメージを与える。欠点は、屋内で使うとペナルティがあることである。",
+ "<1>Sabres</1> are weapons which deal both types of damage, however they are more centered around cutting damage.": "<1>サーベル</1>は両方の種類のダメージを与えるが、斬撃ダメージのほうに重点がある武器である。",
+ "Weapon quality is determined by the manufacturer. Shown below are the manufacturers, along with their weapon models.": "武器の品質はメーカーによって決まる。以下に、メーカーとその武器の型を示す。",
+ "<1>Unknown</1>: This weapon is probably a few hundred years old, any indentifiable markings have long since rusted away.": "<1>無銘</1>：この武器はおそらく数百年前のもので、識別できる印はとうの昔に錆びて消えている。",
+ "<1>Ancient</1>: This weapon dates back to the old empire. It’s not great, but it says something that it has lasted this long. It’s been re-fitted and sharpened in recent times, and still holds a good edge.": "<1>古代</1>：この武器は旧帝国の時代のものである。優れた品ではないが、これほど長くもったこと自体が大したものだ。最近になって修理され研ぎ直されていて、今もよく切れる。",
+ "<1>Skeleton Smiths</1>: Skeletons from the Black Desert City produce blades solely for personal use, however it’s inevitable that some eventually end up in circulation.": "<1>スケルトン鍛冶師</1>：ブラックデザートシティのスケルトンは、自分で使うためだけに刃を作るが、いくらかが世に出回るのは避けられない。",
+ "<1>Cross</1>: There was at some point in history a legendary master smith, of whom nothing is known except his (…her?) name from the blade inscriptions: “Cross”. The blades never rust or need sharpening, and are said to be unbreakable. There are only a handful in existence.": "<1>クロス</1>：歴史のある時期に、伝説の名匠がいた。刃に刻まれた「クロス」という名前のほかは、彼（……それとも彼女？）について何も知られていない。その刃は決して錆びず、研ぐ必要もなく、壊れることもないと言われている。この世にほんの数えるほどしか存在しない。",
+ "<1>Homemade</1>, the playermade weapons.": "<1>自作</1>：プレイヤーが作った武器。",
+ "All models included, except for <1>Meitou</1> and <2>Edge Type 3</2>": "<1>名刀</1>と<2>エッジタイプ3</2>を除く、すべての型を含む"
+}

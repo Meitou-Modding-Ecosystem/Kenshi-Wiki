@@ -1,0 +1,15 @@
+{
+ "1x Empire Noble Nagata (malnourished) (5)": "1x Empire Noble Nagata (malnourished) (5)",
+ "1x Empire Small Weapon Shop (malnourished (4)": "1x Empire Small Weapon Shop (malnourished (4)",
+ "4x Empire Gate Guard (malnourished) (3)": "4x Empire Gate Guard (malnourished) (3)",
+ "1x Empire Barracks (malnourished) (3)": "1x Empire Barracks (malnourished) (3)",
+ "1x Police Station Tower (malnourished) (3)": "1x Police Station Tower (malnourished) (3)",
+ "1x Empire Crossbow Shop (malnourished) (3)": "1x Empire Crossbow Shop (malnourished) (3)",
+ "1x Empire Storage (malnourished) (2)": "1x Empire Storage (malnourished) (2)",
+ "1x Adventure Shop (malnourished) (2)": "1x Adventure Shop (malnourished) (2)",
+ "2x Civilian Family (malnourished) (1)": "2x Civilian Family (malnourished) (1)",
+ "I can't go on like this... I need food...": "もうこんな暮らしは続けられない……食べ物が必要だ……",
+ "<1>Sho-Battai</1> will become malnourished if <2>Lady Kana</2> is killed or imprisoned while still under United Cities rule.": "まだ都市連合の支配下にある間に<2>レディー・カナ</2>が殺害または投獄されると、<1>ショーバタイ</1>は食料不足になる。",
+ "The town is plagued by rampant famine and poverty after the sole slave camp of <1>Port North</1> supplying this town had been <2>destroyed</2> and cut off, and the ensuing chaos has destroyed and killed a part of the town and its inhabitants.": "この町に物資を供給していた唯一の奴隷キャンプ、<1>ポート・ノース</1>が<2>破壊され</2>て供給が断たれた後、町は飢饉と貧困の蔓延に苦しんでいる。それに続く混乱で、町の一部が破壊され、住民の一部が死んだ。",
+ "If <1>Emperor Tengu</1> or <2>Lord Nagata</2> is killed/imprisoned as well, it will trigger the Half-Destroyed and malnourished version instead, causing squads of <3>Peasant Farmers</3> to spawn and fight with the <4>Samurai</4>": "<1>皇帝テング</1>か<2>ロード・ナガタ</2>も殺害/投獄されると、代わりに半壊して食料不足の版になり、<3>農民</3>の部隊が出現して<4>サムライ重戦士</4>と戦う"
+}
