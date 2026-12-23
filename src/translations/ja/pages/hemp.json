@@ -1,0 +1,9 @@
+{
+ "Fabric Loom (hemp)": "織機(麻)",
+ "<1>Eyesocket</1>, <2>Port North</2>, <3>Port South</3>, <4>Slave Markets</4>": "<1>アイソケット</1>、<2>ポート・ノース</2>、<3>ポート・サウス</3>、<4>奴隷マーケット</4>",
+ "<1>Mud Town</1>, <2>Shark</2>, <3>Swamp Village</3>": "<1>マッドタウン</1>、<2>シャーク</2>、<3>スワンプの村</3>",
+ "<1>Hemp</1> is a raw material harvested from <2>Hemp Farms</2> or <3>Hydroponic Hemp</3> stations and processed at a Fabric Loom (Hemp) to create <4>Fabrics</4>. It can be stored in the <5>Storage: Hemp</5> container. It can be also processed into <6>fuel</6> at a <7>Biofuel Distillery</7> or into a number of Medical Items.": "<1>麻</1>は、<2>麻農地L</2>または<3>水耕栽培(麻)</3>の設備で収穫し、織機(麻)で加工して<4>布地</4>を作る原材料である。<5>収納容器：麻</5>に保管できる。<7>バイオ燃料蒸留器</7>で<6>燃料</6>に加工することも、さまざまな医療アイテムに加工することもできる。",
+ "It is considered illegal by the <1>United Cities</1> due to its potential of being turned into <2>Hashish</2> at a <3>Hemp Processor</3>. It should not be assumed that it’s the same with <4>The Holy Nation</4> or <5>Shek Kingdom</5>, as neither of them outlaw Hemp despite banning Hashish.": "<3>ハシシ精製器</3>で<2>ハシシ</2>に変えられる可能性があるため、<1>都市連合</1>では違法とみなされている。<4>ホーリーネーション</4>や<5>シェク王国</5>でも同じだと考えてはならない。どちらもハシシを禁じているが、麻は違法としていないからである。",
+ "Can be bought from relevant <1>Traders</1> in non-<2>Holy Nation</2> settlements.": "<2>ホーリーネーション</2>以外の集落で、関連する<1>トレーダー</1>から買える。",
+ "Hemp and <1>Wheatstraw</1> both initially had icons which simply looked like bundles. Wheatstraw was a yellow version whereas Hemp was this green one.": "麻と<1>麦</1>は、どちらも当初は単なる束のように見えるアイコンだった。麦は黄色のもの、麻はこの緑色のものだった。"
+}

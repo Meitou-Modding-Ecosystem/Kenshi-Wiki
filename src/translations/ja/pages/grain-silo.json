@@ -1,0 +1,10 @@
+{
+ "Baking": "パン焼き技術",
+ "Automatic Grain Silo Construction Info": "自動サイロの建設の情報",
+ "Automatic Grain Silo Building Info": "自動サイロの建物の情報",
+ "Grain silos grind <1>Wheatstraw</1> to produce <2>Strawflour</2>, which is solely used to bake <3>Bread</3>. The non-automatic grain silo trains the <4>Farming</4> skill of the operator.": "サイロは<1>麦</1>を挽いて<2>小麦粉</2>を作る。小麦粉は<3>パン</3>を焼くためだけに使う。自動でないサイロは、操作する者の<4>農業</4>の技能を鍛える。",
+ "Requires <1>Automatic Flour Grinding</1> researched": "<1>自動製粉</1>の研究が必要",
+ "Estimated Build Time - 6 Hours": "建築時間の目安 - 6 時間",
+ "Produces - <1>Strawflour</1>": "生産物 - <1>小麦粉</1>",
+ "Requires - <1>Wheatstraw</1>": "必要なもの - <1>麦</1>"
+}

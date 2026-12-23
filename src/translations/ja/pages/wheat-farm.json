@@ -1,0 +1,15 @@
+{
+ "Research Requirements": "必要な研究",
+ "Wheatstraw Farming": "麦の栽培",
+ "A wheat farm produces <1>Wheatstraw</1>, it can be farmed in Arid <2>Environments</2> at 60% efficiency and green biomes at 100% efficiency. It takes ten wheatstraw to make one strawflour, if you’re going to survive on bread then you will need to make it a priority to get a lot of wheat farms up and running.": "麦農地は<1>麦</1>を生産する。乾燥帯の<2>環境</2>では 60% の効率で、グリーンのバイオームでは 100% の効率で育てられる。麦粉を 1 つ作るのに麦が 10 必要なので、パンで生きていくつもりなら、多くの麦農地を稼働させることを優先しなければならない。",
+ "Wheat Farm S": "麦農地S",
+ "Costs 10 Wheatstraw to build": "建てるのに麦が 10 必要",
+ "Takes 24 in game hours to fully grow at 100% fertility": "肥沃度 100% なら、完全に育つまでゲーム内時間で 24 時間掛かる",
+ "Must be harvested within 48 in game hours": "ゲーム内時間で 48 時間以内に収穫しなければならない",
+ "Costs 25 Wheatstraw to build, 15 to upgrade from Wheat Farm S": "建てるのに麦が 25 必要。麦農地Sからのアップグレードは 15",
+ "Costs 40 Wheatstraw to build, 15 to upgrade from Wheat Farm M": "建てるのに麦が 40 必要。麦農地Mからのアップグレードは 15",
+ "Costs 60 Wheatstraw to build, 20 to upgrade from Wheat Farm L": "建てるのに麦が 60 必要。麦農地Lからのアップグレードは 20",
+ "Takes 24 (25?) in game hours to fully grow": "完全に育つまでゲーム内時間で 24（25？）時間掛かる",
+ "Takes ~2.4 in game minutes for each plant to harvest, so ~4 hours for a full farm, not considering moving of the farmer": "収穫にはゲーム内時間で 1 株につき約 2.4 分掛かるため、農地全体では約 4 時間になる（農民の移動は考えない場合）",
+ "Wheat Farm S building properties": "麦農地Sの建物の特性"
+}

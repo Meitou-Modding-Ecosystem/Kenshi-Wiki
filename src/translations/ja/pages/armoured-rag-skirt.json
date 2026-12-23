@@ -1,0 +1,9 @@
+{
+ "The <1>Armoured Rag Skirt</1> is a Medium Armour equipped in the Legwear slot. By default, the rags are biege in color. However, a separate armor of the same name but with an added ‘(colored)’ exists. Together with the <2>Armoured Rags</2> it forms a set that can also be <3>dyed</3> different colors depending on the character it is equipped on first.": "<1>装甲付きボロスカート</1>は、脚部装備のスロットに装備する中装の防具である。初期状態では、ボロ布の色はベージュである。ただし、「(色付き)」の付いた同じ名前の別の防具も存在する。<2>装甲付きボロ</2>と合わせて一式になり、最初に装備したキャラクターに応じて、異なる色に<3>染める</3>こともできる。",
+ "This armour has inventory dimensions of <1>4x5</1>. Although in game the Specialist quality rags do not show an Athletics reduction it applies a 0.9775x Athetics effect.": "この防具の持ち物での大きさは <1>4x5</1> である。ゲーム内では、熟練の品質のボロに運動能力の低下は表示されないが、運動能力に 0.9775 倍の効果がかかる。",
+ "The <1>Armoured Rag Skirt</1> appears like shredded rags fashioned into a knee-length, open-front skirt. The rags are held up by a two thick leather belts with a large metal plate attached to the left hip.": "<1>装甲付きボロスカート</1>は、ちぎれたボロ布を膝丈の前開きのスカートに仕立てたように見える。ボロ布は2本の太い革のベルトで留められ、左の腰には大きな金属板が付いている。",
+ "<1>Cactus Den</1><2/><3>Tower Of Ninjas</3><4/><5/>This armour can also be found as loot via the <6>Artifacts</6> system.": "<1>カクタス・デン</1><2/><3>ニンジャの塔</3><4/><5/>この防具は<6>アーティファクト</6>の仕組みによって戦利品としても見つかる。",
+ "Locations (colored)": "場所（色付き）",
+ "This armour can be found as loot via the <1>Artifacts</1> system.": "この防具は<1>アーティファクト</1>の仕組みによって戦利品として見つかる。",
+ "<1>Note:</1> Although the blueprint exists, it is unneeded as the research to unlock the Smithy also unlocks this item.": "<1>注：</1>青写真は存在するが、鍛冶場を解放する研究でこのアイテムも解放されるため、必要ない。"
+}

@@ -1,0 +1,4 @@
+{
+ "<1>Water Tank</1> is a <2>storage</2> building that holds <3>Water</3>. It can be constructed after researching <4>Storage Boxes: Farming</4>. Although it is labeled “Exterior,” it can also be built indoors.": "<1>貯水タンク</1>は、<3>水</3>を入れる<2>収納容器</2>の建物である。<4>収納箱：農作物</4>を研究すると建てられる。「屋外」と表示されているが、屋内にも建てられる。",
+ "Stores up to 100x <1>water</1>": "最大で<1>水</1> 100 を保管する"
+}

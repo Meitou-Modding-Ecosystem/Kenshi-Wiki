@@ -1,0 +1,21 @@
+{
+ "roaming, nesting": "徘徊、巣",
+ "<1>Skimmers</1> are large, hostile insectoids native to desert and arid climates. They resemble antlion larvae with tall antenniform forelimbs and a fanged mouth which they use to feed on corpses.": "<1>スキマー</1>は、砂漠や乾燥した気候に住む、大型で敵対的な虫のような生き物である。アリジゴクに似ており、触角のような長い前脚と、死体を食べるための牙の生えた口を持つ。",
+ "They spawn primarily in <1>Skimsands</1>, as well as in the adjacent regions of <2>The Eye</2>, <3>Heng</3>, <4>The Great Desert</4>, <5>Bast</5>, with likely migrations to <6>Sinkuun</6> in the latter 2 cases. They are highly aggressive, making them a hazard for new characters starting in the <7>United Cities</7>": "主に<1>スキムサンド</1>に出現し、隣接する<2>ジ・アイ</2>、<3>ヘング</3>、<4>グレート・デザート</4>、<5>バスト</5>の地域にも出現する。後の 2 つからは<6>シンクーン</6>へも移動しているようである。非常に攻撃的なため、<7>都市連合</7>で始めたばかりのキャラクターにとって危険な存在である",
+ "<1>Samurai Gate Guards</1> can frequently be found battling the large pests, usually dispatching them with ease using their polearms. As Skimmers are generally slower than a player character, kiting them to gate guards can be an effective way to get food and cats in the very early game.": "<1>サムライ門衛</1>がこの大きな害虫と戦っている姿がよく見られ、たいていは長柄武器で難なく片付けている。スキマーはふつうプレイヤーキャラクターより遅いため、門衛のところまでおびき寄せるのは、ごく序盤に食料とキャットを手に入れるよい方法である。",
+ "Skimmers can spawn in <1>Skimmer Nests</1> and Small Skimmer Nests in <2>Heng</2>, <3>Skimsands</3>, and <4>The Great Desert</4>. While sleeping in a nest, Skimmers are buried in sand and hard to see, and may ambush an unwary passer-by. They can be detected by carefully looking for their white faceplates poking through the sand.": "スキマーは、<2>ヘング</2>、<3>スキムサンド</3>、<4>グレート・デザート</4>にある<1>スキマーの巣</1>や小さなスキマーの巣に出現することがある。巣で眠っている間は砂に埋まっていて見つけにくく、うっかり通り掛かった者に不意打ちを仕掛けることがある。砂から突き出た白い顔当てを注意深く探せば、見つけられる。",
+ "If one Skimmer spawns alone it will hunt without resting. However, Skimmers from nests and larger squads will conceal themselves under the ground to sleep from 6:00 to 23:00, only waking up before then if something walks too close. Once awoken (during the day) Skimmers will go back to sleep after wandering for around 140 in-game minutes, provided they are not in combat.": "単独で出現したスキマーは、休まずに狩りを続ける。しかし、巣やより大きな部隊のスキマーは、6:00 から 23:00 まで地面の下に隠れて眠り、その間は何かが近くを歩いたときだけ目を覚ます。（日中に）目を覚ましたスキマーは、戦闘中でなければ、ゲーム内で約 140 分うろついた後、再び眠りにつく。",
+ "Bodyparts of adults have around 200-250 HP. Their attacks damage a single target.": "成体の体の部位の HP は約 200～250 である。攻撃は 1体の標的にダメージを与える。",
+ "These values are for when striking a target with 0% damage resistance. Usually, animals can have one of three qualities for their “weapon”, but Skimmers are different. (Moving their position in a squad, saving and then reloading can change to another quality of the weapon) Their “weapon” provides them with 23 cut damage which is unaffected by stats.": "これらの値は、ダメージ耐性 0% の標的を攻撃したときのものである。ふつう、動物の「武器」には 3 つの品質のいずれかがあるが、スキマーは異なる。（部隊の中での位置を変え、セーブして読み込み直すと、武器の品質が変わることがある）スキマーの「武器」は、ステータスに左右されない 23 の斬撃ダメージを与える。",
+ "<1>Cut</1> = 23 + 0.84006 (Martial Arts + Dexterity)": "<1>斬撃</1> = 23 + 0.84006（武術 + 器用さ）",
+ "<1>Blunt</1> = Martial Arts (0.013) + Strength (0.039)": "<1>打撃</1> = 武術（0.013）+ 筋力（0.039）",
+ "<1>Cut</1> = 23 + 0.85332(Martial Arts + Dexterity)": "<1>斬撃</1> = 23 + 0.85332（武術 + 器用さ）",
+ "<1>Blunt</1> = Martial Arts (0.026) + Strength (0.078)": "<1>打撃</1> = 武術（0.026）+ 筋力（0.078）",
+ "The Skimsands are obviously named after Skimmers, but they appear across the Northeast: Bast, Grey Desert, Heng, Sinkuun, The Eye, and The Great Desert": "スキムサンドの名前は明らかにスキマーにちなむが、スキマーは北東部の各地に現れる：バスト、グレイ・デザート、ヘング、シンクーン、ジ・アイ、グレート・デザート",
+ "Skimmers are extremely vulnerable to <1>Desert Sabre</1>, making it a good weapon to defeat them.": "スキマーは<1>デザートサーベル</1>に極めて弱いため、倒すのによい武器である。",
+ "Skimmers are nocturnal animals.": "スキマーは夜行性の動物である。",
+ "When Skimmers are buried in the sand, they are actually sleeping.": "スキマーが砂に埋まっているとき、実際には眠っている。",
+ "Skimmers make the same sound as the <1>Spiders</1> do.": "スキマーは<1>スパイダー</1>と同じ音を立てる。",
+ "Skimmers are the only animal which use <1>unknown</1> quality weapons, meaning they only have 2 qualities.": "スキマーは、<1>無銘</1>の品質の武器を使う唯一の動物で、そのため品質は 2 つしかない。",
+ "A vast majority of most animal damage is from pierce damage which is not affected by quality so this is not that big of a deal.": "ほとんどの動物のダメージの大部分は、品質に左右されない貫通ダメージなので、これは大した問題ではない。"
+}

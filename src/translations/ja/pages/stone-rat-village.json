@@ -1,0 +1,14 @@
+{
+ "<1>Stone Rat village</1> is a village run by the <2>Stone Rats</2> <3>faction</3> within <4>the Swamp</4> and is home to leader of the <5>Stone Rats</5>, <6>Big Al</6>. It can be discovered by trudging through the swamp or by acquiring and reading the <7><8>Map</8> of the Swamps</7>": "<1>ストーンラット村</1>は、<4>スワンプ</4>の中にある、<2>ストーンラット</2>の<3>勢力</3>が取り仕切る村で、<5>ストーンラット</5>のリーダーである<6>ビッグ・アル</6>の本拠地である。沼地を歩き回るか、<7>スワンプの<8>地図</8></7>を手に入れて読むと発見できる",
+ "Residential building": "住居の建物",
+ "Residential building (c.16,000)": "住居の建物（16,000 キャット）",
+ "Hideout buildings x2": "隠れ家の建物 x2",
+ "Traveler’s Shop": "旅人の店",
+ "Lookout towers x2": "見張り塔 x2",
+ "Makeshift gates x2": "間に合わせの門 x2",
+ "<1>Riceweed</1> farms x5": "<1>稲</1>農場 x5",
+ "Hashish dealer": "ハシシの売人",
+ "This location is affected by <1>world states</1>. And will go by the priority from <2>Big Al</2> -> <3>Big Grim</3> -> <4>Shade</4> depending on who is killed/imprisoned first.": "この場所は<1>ワールドステート</1>の影響を受ける。誰が先に殺害/投獄されるかによって、<2>ビッグ・アル</2> -> <3>ビッグ・グリム</3> -> <4>シェード</4> の優先順位で変わる。",
+ "If <1>Big Al</1> is killed or kidnapped while <2>Big Grim</2> is alive and free, it will cause the Stone Rat Village to be taken over by the <3>Hounds</3>": "<2>ビッグ・グリム</2>が生きていて自由な間に<1>ビッグ・アル</1>が殺害または誘拐されると、ストーンラット村は<3>ハウンズ</3>に占領される",
+ "If <1>Big Grim</1> (together with Big Al) is also dead or kidnapped while <2>Shade</2> is alive and free, then this location will be taken over by the <3>Swamp Ninjas</3>": "<2>シェード</2>が生きていて自由な間に、（ビッグ・アルに加えて）<1>ビッグ・グリム</1>も死亡または誘拐されると、この場所は<3>スワンプニンジャ</3>に占領される"
+}

@@ -1,0 +1,6 @@
+{
+ "<1>Advanced First Aid Kits</1> are <2>medical</2> <3>items</3> used to heal cutting <4>damage</4> on organic body parts. Players can learn how to craft this item by researching <5>Advanced Medicine</5>. After researching, these kits can be crafted on a <6>Medical Workbench</6>": "<1>応急医療キット(上級)</1>は、有機体の部位の切り傷の<4>ダメージ</4>を治療する<2>医療</2><3>アイテム</3>である。<5>医療(上級)</5>を研究すると、このアイテムの作り方を学べる。研究後は、<6>医療品作業台</6>で作ることができる",
+ "This item is also equipped by high-level members of the <1>United Cities</1> (nearly all of the Nobles) and by <2>Holy Lord Phoenix</2> to preserve their precious lives. It can also be found on <3>Doctors</3> and <4>Surgeons</4> of <5>The Holy Nation</5>. Additionally, <6>Tinfist</6> also carries this item in their inventory.": "このアイテムは、<1>都市連合</1>の上位の者（ほぼすべての貴族）と<2>ホーリーロードフェニックス</2>も、貴重な命を守るために持っている。<5>ホーリーネーション</5>の<3>ドクター</3>と<4>外科医</4>も持っている。さらに、<6>ティンフィスト</6>も持ち物に入れている。",
+ "First aid kit": "応急医療キット",
+ "<1>Advanced Medicine</1> research (its level 2): 6 hours at tech level 4; costs <2>1 Ancient Science Book</2>; needs <3>Medicine</3>": "<1>医療(上級)</1>の研究（そのレベル2）：技術レベル4で6時間、費用は<2>古代の科学書 1冊</2>、<3>医療品</3>が必要"
+}

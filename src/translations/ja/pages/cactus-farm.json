@@ -1,0 +1,12 @@
+{
+ "Number of Workers": "働き手の数",
+ "Cactus Farms are <1>Buildings</1> for growing <2>Cactus</2>. Once built, they require water to grow, but no further manpower is needed until harvest time.": "サボテン農地は、<2>サボテン</2>を育てるための<1>建物</1>である。建てた後は、育つのに水が必要だが、収穫のときまで人手は要らない。",
+ "After harvesting, the farm will continue to produce as long as it has water.": "収穫の後も、水がある限り農地は生産を続ける。",
+ "When upgrading a farm, any water that was in the farm will remain upon completion of the upgrade. Further, the cactus material cost will only increase by 10 per upgrade. The table shows the amount required to build a farm outright. The “time left to harvest” column only begins to tick down once the crops are ready for harvest.": "農地をアップグレードするとき、農地に入っていた水は、アップグレードが終わってもそのまま残る。また、サボテンの材料費は、アップグレードごとに 10 増えるだけである。表は、農地を最初から建てるのに必要な量を示している。「収穫までの残り時間」の列は、作物が収穫できるようになってから減り始める。",
+ "Research required - <1>Cactus Farming</1>": "必要な研究 - <1>農業(サボテン)</1>",
+ "Building Upgrade": "建物のアップグレード",
+ "Materials Cost": "材料費",
+ "Estimated Build Time": "建築時間の目安",
+ "Produces": "生産物",
+ "Cactus Farm XL": "サボテン農地XL"
+}

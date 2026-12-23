@@ -1,0 +1,23 @@
+{
+ "Skinhouse HQ": "スキンハウス本部",
+ "Skeleton Legion Scouts (2 ~ 9 <1>Legion Scouts</1>": "Skeleton Legion Scouts（2 ~ 9人の<1>レギオンのスカウト</1>",
+ "Gorillos Blue (1 <1>Black Gorillo</1> aged 80) {1}": "Gorillos Blue（1匹の80歳の<1>ブラックゴリロー</1>）{1}",
+ "Well, we can't ignore the leviathan in the room now, can we?": "さて、目の前のリバイアサンを無視するわけにはいかないよな？",
+ "If the acid rain don't melt our skin off it'll be the dragons that finish us off.": "酸性雨に皮膚を溶かされなかったとしても、とどめを刺すのはドラゴンだろうな。",
+ "I don't even know who's idea it was to come here. I guess I'm the idiot for coming along...": "ここへ来ようなんて、誰が言い出したのかも知らない。ついて来た自分が馬鹿なんだろうな……",
+ "<1>Sonorous Dark</1> is the home of the <2>Skin Bandits</2>. It is the start of the peninsula which makes up the <3>Ashlands</3>. Organic characters from <4>The Pits</4> and <5>Sniper Valley</5> are sometimes kidnapped and <6>peeled</6> alive by Skin Bandits, due to the occasional skirmishes that occur near the zone’s border.": "<1>ソノラスダーク</1>は、<2>皮剥ぎ盗賊</2>の本拠地である。<3>アッシュランド</3>を成す半島の始まりに当たる。地域の境界の近くで時々起こる小競り合いのため、<4>ザ・ピット</4>と<5>スナイパーバレー</5>の有機体のキャラクターは、皮剥ぎ盗賊に誘拐され、生きたまま<6>皮を剥がれる</6>ことがある。",
+ "There are no <1>Major Towns</1> in Sonorous Dark. This zone does not spawn <2>Nests</2> or Camps.": "ソノラスダークには<1>主要な町</1>はない。この地域には<2>巣</2>もキャンプも出現しない。",
+ "Skin Bandit Patrol (8 ~ 20 <1>Skin Bandits</1>) {12} (<2>Savant</2> alive)": "Skin Bandit Patrol（8 ~ 20人の<1>皮剥ぎ盗賊</1>）{12}（<2>サヴァン</2>生存）",
+ "Robot Spider Group (4 ~ 18 <1>Iron Spiders</1>": "Robot Spider Group（4 ~ 18匹の<1>アイアンスパイダー</1>",
+ "Mad Sniper (1 <1>Sniperbot</1>": "Mad Sniper（1人の<1>スナイパーボット</1>",
+ "Southern Hive Patrol (1 <1>Prince</1>, 8 <2>Droneguards</2>) {8} (<3>Queen of the South</3> alive, <4>Savant</4> dead)": "Southern Hive Patrol（1人の<1>プリンス</1>、8人の<2>ドローンガード</2>）{8}（<3>南の女王</3>生存、<4>サヴァン</4>死亡）",
+ "This zone has the ‘sonorousdark’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "この地域には「sonorousdark」の季節がある。季節は有害な<1>天候の影響</1>をもたらすこともあれば、見た目だけのこともある。",
+ "Don’t let your organic characters get knocked out. If one does, prioritize picking them up.": "有機体のキャラクターを気絶させないこと。気絶した場合は、優先して抱え上げること。",
+ "Bring enough <1>Sleeping Bags</1> for around half of your squad.": "部隊のおよそ半分に行き渡るだけの<1>寝袋</1>を持って行くこと。",
+ "<1>Those are not humans, if you couldn’t already tell.</1> They are extremely dangerous, do not approach them, and go out of your way to avoid them. Any organic humanoid character without extremely high stats should not attempt to fight them": "<1>もう気づいていると思うが、あれは人間ではない。</1>極めて危険なので近づかず、遠回りをしてでも避けること。極めて高いステータスのない有機体の人型キャラクターは、戦おうとしてはならない",
+ "Do not stay in this zone for long.": "この地域に長居しないこと。",
+ "Although Acid protection is practically required, sacrificing conventional protection to attain 100% acid protection is not advised, 60-80% is good enough for those travelling through.": "酸への耐性は事実上必須だが、100% の耐酸性を得るために通常の防御を犠牲にするのは勧めない。通り抜けるだけなら 60～80% で十分である。",
+ "The <1>Crab Helmet</1> is the best helmet for any non-crossbow characters traveling through this zone, take or buy some in preparation.": "この地域を通る、クロスボウを使わないキャラクターには、<1>クラブヘルメット</1>が最も良い頭部装備品である。準備として、奪うか買うかしておくこと。",
+ "Consider bringing one fabric for a <1>Mercenary Tent</1> (one tent will protect ~30 characters from acid).": "<1>傭兵のテント</1>のために布を1つ持って行くことを検討すること（テント1つで約30人のキャラクターを酸から守れる）。",
+ "Consider equipping your squad with Hackers (especially the <1>Paladin’s Cross</1>), as they do bonus damage against the most common enemies in this area.": "部隊に鉈武器（特に<1>パラディン・クロス</1>）を装備させることを検討すること。この地域で最もよくいる敵に追加ダメージを与える。"
+}

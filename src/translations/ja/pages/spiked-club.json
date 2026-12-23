@@ -1,0 +1,10 @@
+{
+ "[Model # Mk I]": "[Model # Mk I]",
+ "[Model # Mk II]": "[Model # Mk II]",
+ "Unlike most <1>Blunt Weapons</1>, the <2>Spiked Club</2> has an extremely high bleed rate. However, due to its small cut damage this only leads to a small amount of bloodloss.": "ほとんどの<1>打撃武器</1>と違い、<2>狼牙棒</2>は出血の倍率が極めて高い。しかし斬撃ダメージが小さいため、実際の出血は少量にしかならない。",
+ "The ability to make these weapons can be learned by researching <1>Heavy Weapons</1>": "この武器を作る能力は、<1>重武器</1>を研究すると身に付く",
+ "There are no <1>Blueprints</1> for this item available in the game. To learn how to craft Spiked Club the <2>Heavy Weapons</2> must be researched.": "このアイテムの<1>青写真</1>はゲーム内に存在しない。狼牙棒の製作方法を覚えるには、<2>重武器</2>を研究しなければならない。",
+ "As the instant blood loss formula is, (Cut Damage Done x 0.2 x Bloodloss of Weapon x Racial Bleedrate of target hit), the Spiked club will not cause much blood loss due to its low cut damage. If using a Spiked Club to train your Attack, your Dexterity will be extremely low as well resulting in much lower cut damage than blunt.": "即時の出血の式は（与えた斬撃ダメージ x 0.2 x 武器の出血 x 当たった相手の種族の出血率）なので、斬撃ダメージの低い狼牙棒はあまり出血を起こさない。狼牙棒で攻撃を鍛える場合、器用さも非常に低くなり、その結果、斬撃ダメージは打撃よりずっと低くなる。",
+ "Spiked Club [Model # Mk I]": "狼牙棒 [Model # Mk I]",
+ "Spiked Club [Model # Mk II]": "狼牙棒 [Model # Mk II]"
+}

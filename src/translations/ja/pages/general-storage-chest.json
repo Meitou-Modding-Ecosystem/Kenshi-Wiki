@@ -1,0 +1,9 @@
+{
+ "General Storage Chest": "汎用収納チェスト",
+ "<1>Article:</1> General Storage Chest": "<1>記事：</1>汎用収納チェスト",
+ "Article: General Storage Chest": "記事：汎用収納チェスト",
+ "NOTE: Characters will pick up food from the container when they are hungry but wont leave the chest afterwards. [V 0.93.5]": "注：キャラクターは、空腹になるとこの容器から食料を取るが、その後チェストから離れない。[V 0.93.5]",
+ "The <1>General Storage Chest</1> is a container for storing any item. Players can construct this building after researching <2>Item Storage</2>": "<1>汎用収納チェスト</1>は、どんなアイテムでも保管できる容器である。この建物は、<2>アイテムの収納容器</2>を研究すると建てられる",
+ "This chest has a storage space of 18 x 18 squares and a stacking multiplier of 5.": "このチェストの収納の広さは 18 x 18 マスで、重ねられる数の倍率は 5 である。",
+ "General Storage Chest building properties": "汎用収納チェストの建物の特性"
+}

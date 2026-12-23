@@ -1,0 +1,6 @@
+{
+ "<1>Riceweed Farm</1> is a <2>farm</2> used to grow <3>Riceweed</3>. Players can construct all three sizes after researching <4>Riceweed Farming</4>": "<1>稲農地</1>は、<3>稲</3>を育てるのに使う<2>農地</2>である。<4>農業(稲)</4>を研究すると、3 つの大きさすべてを建てられる",
+ "Number of people - 4": "人数 - 4",
+ "Takes 14 in game hours to grow at 100% fertility": "肥沃度 100% なら、育つまでゲーム内時間で 14 時間掛かる",
+ "Must be harvested within 24 in game hours": "ゲーム内時間で 24 時間以内に収穫しなければならない"
+}

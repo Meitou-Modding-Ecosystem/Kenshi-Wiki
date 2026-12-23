@@ -1,0 +1,19 @@
+{
+ "Rice Bowl": "米料理",
+ "Cactus Rum": "サボテンラム",
+ "Stobe’s Garden Reaver Camp": "ストーブガーデンのリーバーキャンプ",
+ "Reaver Camp Near Crags": "クラッグ付近のリーバーキャンプ",
+ "Outlands Reaver Camp": "アウトランドのリーバーキャンプ",
+ "<1>Stobe’s Garden</1>, near <2>The Crags</2>": "<1>ストーブガーデン</1>、<2>クラッグ</2>の近く",
+ "<1>Reaver Camps</1> are locations controlled by the <2>Reavers</2>. There are three locations called <3>Reaver Camp</3> in Kenshi: One is in <4>The Outlands</4> while the other two are located in <5>Stobe’s Garden</5>, one of them just bordering <6>The Crags</6>": "<1>リーバーキャンプ</1>は、<2>リーバー</2>が支配する場所である。Kenshi には<3>リーバーキャンプ</3>と呼ばれる場所が3つある。1つは<4>アウトランド</4>に、残り2つは<5>ストーブガーデン</5>にあり、そのうちの1つは<6>クラッグ</6>とちょうど境を接している",
+ "Players enslaved by the Reavers will likely be taken to one of these camps.": "リーバーに奴隷にされたプレイヤーは、おそらくこれらのキャンプのどれかに連れて行かれる。",
+ "These locations can contain 4 to 6 <1>Reaver Whelp</1> characters, 2 to 12 <2>Reaver Slave</2> characters, 4 <3>Reaver Ironclad</3>, 11 to 17 <4>Reaver Blooded</4>, and 2 to 4 <5>Reaver Neophyte</5> characters.": "これらの場所には、<1>犬コロのリーバー</1> 4～6人、<2>奴隷のリーバー</2> 2～12人、<3>甲鉄のリーバー</3> 4人、<4>鮮血のリーバー</4> 11～17人、<5>見習いのリーバー</5> 2～4人がいることがある。",
+ "<1>Corpse Furnace</1> x1 (not in The Outlands camp)": "<1>火葬炉</1> x1（アウトランドのキャンプを除く）",
+ "<1>Swamp Dome</1> x1 (only in the Stobe’s Garden camp)": "<1>スワンプドーム</1> x1（ストーブガーデンのキャンプのみ）",
+ "Wallhouses": "ウォールハウス",
+ "All items have the same relative chance of spawning in this location except for <1>Trader’s Wooden Backpack</1> and <2>Medium Backpack</2>, which spawn about half as often.": "約半分の頻度で出現する<1>トレーダーの木製バックパック</1>と<2>中型バックパック</2>を除いて、この場所ではすべてのアイテムの出現する相対確率は同じである。",
+ "<1>Reaver Camps</1> can be affected by multiple <2>World States</2> to produce the following <3>Town Overrides</3>": "<1>リーバーキャンプ</1>は、複数の<2>ワールドステート</2>の影響を受けて、次の<3>町のオーバーライド</3>が起こることがある",
+ "Subsections of Stobe’s Garden Reaver Camp": "「ストーブガーデンのリーバーキャンプ」の小見出し",
+ "Subsections of Reaver Camp Near Crags": "「クラッグ付近のリーバーキャンプ」の小見出し",
+ "Outlands Reaver Camp facts": "アウトランドのリーバーキャンプの情報"
+}

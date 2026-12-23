@@ -1,0 +1,23 @@
+{
+ "Building and Shops": "建物と店",
+ "<1>Stephouse</1> (c.24,000)": "<1>ステップハウス</1>（24,000 キャット）",
+ "<1>Y-House</1> (c.28,000)": "<1>Y型ハウス</1>（28,000 キャット）",
+ "1x <1>Empire Clothing Shop</1>": "1x <1>Empire Clothing Shop</1>",
+ "1x Empire Trade Shop (4)": "1x Empire Trade Shop (4)",
+ "1x Slaver Shop (3)": "1x Slaver Shop (3)",
+ "Civil war": "内戦",
+ "<1>Stoat</1> is a <2>United Cities</2> town located in the south-west of <3>The Great Desert</3> region. The economy of this town relies on the supplies from both the <4>Stone Camp</4> and the <5>Slave Farm</5>. It is the last major town when heading east through the desert. It can be discovered by travelling or by acquiring and reading the <6><7>Map</7></6> <8>of the United Cities (Central Territories)</8>": "<1>ストート</1>は、<3>グレート・デザート</3>地方の南西にある<2>都市連合</2>の町である。この町の経済は、<4>ストーンキャンプ</4>と<5>奴隷農場</5>の両方からの物資に頼っている。砂漠を東へ進むときの最後の主要な町である。旅をするか、<8>都市連合の</8><6><7>地図</7>（中央領土）</6>を手に入れて読むと発見できる",
+ "At one of the corner of the town houses wind generators and a bunch of camp beds that are most likely slums for the homeless to sleep constructed by the government or <1>peasants</1> themselves.": "町の一角には、風力発電機と多くのキャンプベッドがある。おそらく、政府か<1>百姓</1>自身が作った、家のない者が眠るための貧民街である。",
+ "<1>Lord Inaba</1> governs from the Noble House in this town.": "<1>ロード・イナバ</1>が、この町の貴族の家から治めている。",
+ "The <1>Slave Traders</1> pacifier can be found in Stoat.": "<1>奴隷トレーダー</1>の調停者がストートにいる。",
+ "The town contains four <1>gates</1> and thus four sets of powerful <2>Samurai Gate Guards</2>, so beware.": "この町には4つの<1>門</1>があり、したがって強力な<2>サムライ門衛</2>も4組いるので注意すること。",
+ "Barrack": "兵舎",
+ "Old <1>Storm House</1> (c.16.000)": "古い<1>ストームハウス</1>（16.000 キャット）",
+ "1x <1>Inaba’s Noble House</1>": "1x <1>イナバの貴族の家</1>",
+ "This location is affected by the deaths/imprisonment of <1>Emperor Tengu</1>, <2>Lord Inaba</2>, <3>Slave Master Haga</3> and <4>Slave Mistress Ren</4>": "この場所は、<1>皇帝テング</1>、<2>ロード・イナバ</2>、<3>奴隷マスター・ハガ</3>、<4>奴隷ミストレス・レン</4>の死亡/投獄の影響を受ける",
+ "Out of all Northern Major Towns of UC (excluding Brink), <1>Stoat</1> is the only town without any World States that can be achieved to let <2>Empire Peasants</2> takeover.": "（ブリンクを除く）都市連合の北部の主要な町の中で、<1>ストート</1>は、<2>帝国の百姓</2>に占領されるワールドステートを起こせない唯一の町である。",
+ "This could be as a result of it being way farther from any supply camp and <1>Rebel Farmers</1>/<2>Swordsmen</2> influence, leaving the area mostly abandoned.": "これは、どの補給キャンプからも、また<1>反乱分子農民</1>/<2>剣士</2>の影響からもはるかに遠く、この地域がほぼ放棄されているためかもしれない。",
+ "<1>Stoat</1> can be considered to be the largest town besides <2>Heft</2>, as the forces it has stationed inside <3>Bast</3> tied with <4>Inaba</4><5/> has more individual values several times more than <6>Heng</6> (2.06x), <7>Sho-Battai</7> (30.9x), <8>Brink</8> (103x), <9>Bark</9> (154.4x).": "<1>ストート</1>は、<2>ヘフト</2>を除いて最大の町とみなせる。<4>イナバ</4>に結び付いた、<3>バスト</3>に駐留する戦力<5/>の個々の値が、<6>ヘング</6>（2.06 倍）、<7>ショーバタイ</7>（30.9 倍）、<8>ブリンク</8>（103 倍）、<9>バーク</9>（154.4 倍）より何倍も多いからである。",
+ "When adjusting to the weight value of x10 (Bast -> The Great Desert conversion as seen in Cannibal spawns), Inaba's homeless spawn value individuals is \"3225\"": "（カニバルの出現に見られるバスト -> グレート・デザートの換算で）重みの値を10倍に調整すると、イナバの、拠点を持たない部隊の出現人数の値は「3225」になる",
+ "Subsections of Building and Shops": "「建物と店」の小見出し"
+}

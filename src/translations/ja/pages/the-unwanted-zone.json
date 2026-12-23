@@ -1,0 +1,15 @@
+{
+ "Gorillos {1}": "Gorillos {1}",
+ "Swamp Turtle Squad {1}": "Swamp Turtle Squad {1}",
+ "This zone has the ‘royal valley’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "この地域には「royal valley」の季節がある。季節は有害な<1>天候の影響</1>をもたらすこともあれば、見た目だけのこともある。",
+ "<1>The Unwanted Zone</1> fully lives up to its name, unless players have very skilled fighters and are in need of <2>Animal Skins</2> or <3>Raw Meat</3>. It is densely populated by <4>Beak Things</4> and <5>Crabs</5>, and they often come into conflicts with one another. There are many Nests in this Zone, making it a good source of <6>Crab Eggs</6> and <7>Beak Thing Eggs</7>": "<1>アンウォンテッド・ゾーン</1>は、プレイヤーに非常に熟練した戦士がいて、<2>獣の皮</2>や<3>生肉</3>が必要な場合を除いて、その名（「望まれぬ地域」）のとおりの場所である。<4>ビークシング</4>と<5>クラブ</5>が密集しており、互いに争うことも多い。この地域には巣が多く、<6>クラブの卵</6>と<7>ビークシングの卵</7>の良い供給源である",
+ "Players hoping for a good path from <1>Stobe’s Gamble</1> (home to the <2>Anti-Slavers</2>) to <3>The Outlands</3> (home of Anti-Slaver recruit <4>Bo</4>) are recommended to go around this Zone or have a member capable of using a <5>Falling Sun</5> or other anti-Beak Thing weaponry to deal with the abundant and fast-running <6>Gutters</6> in these areas.": "<1>ストーブギャンブル</1>（<2>反奴隷主義者</2>の本拠地）から<3>アウトランド</3>（反奴隷主義者の仲間<4>ボー</4>がいる）への良い道を探しているプレイヤーには、この地域を迂回するか、この辺りに多い足の速い<6>ガッター</6>に対処するため、<5>フォーリング・サン</5>などのビークシングに有効な武器を使える仲間を連れて行くことを勧める。",
+ "Alternatively, the players could venture through the neighboring <1>Venge</1>, albeit they are recommended to wear <2>Dustcoat</2> or travel at night to not be burnt.": "あるいは、隣の<1>ヴェンジ</1>を通ることもできるが、焼かれないように<2>ダスターコート</2>を着るか、夜に移動することを勧める。",
+ "There are no <1>Major Towns</1>, <2>Minor Outposts</2>, or Ancient Locations in The Unwanted Zone. This zone does not spawn Camps.": "アンウォンテッド・ゾーンには<1>主要な町</1>、<2>小さなアウトポスト</2>、古代の場所はない。この地域にはキャンプは出現しない。",
+ "are temporary locations which can spawn randomly and typically belong to <1>Animals</1>. The zone has a max number nest of 22.": "は、無作為に出現することのある一時的な場所で、普通は<1>動物</1>のものである。この地域の巣の最大数は 22 である。",
+ "These are squads which spawn without being tied to a location, camp, or nest. This list is in order of likelihood. <1>(1.5x</1> multiplier**)**": "これらは、場所、キャンプ、巣に結び付かずに出現する部隊である。一覧は出やすい順に並んでいる。<1>（1.5 倍</1>の倍率）",
+ "Crab Wander Solo (1 <1>Crab</1> aged 90) {3}": "Crab Wander Solo（1匹の90歳の<1>クラブ</1>）{3}",
+ "Crab Wander Group (5 ~ 10 <1>Crabs</1> aged 60) {3}": "Crab Wander Group（5 ~ 10匹の60歳の<1>クラブ</1>）{3}",
+ "Swamp Duck Small Mobs Aggressive (3 ~ 12 <1>Swamp Raptors</1> aged 80) {3}": "Swamp Duck Small Mobs Aggressive（3 ~ 12匹の80歳の<1>スワンプラプター</1>）{3}",
+ "Given the density of Beak Things in this area, it is possible that some of the Beak Things found in the neighboring Venge were migrated away from this area.": "この地域のビークシングの密度を考えると、隣のヴェンジで見られるビークシングの一部は、この地域から移ってきたものかもしれない。"
+}

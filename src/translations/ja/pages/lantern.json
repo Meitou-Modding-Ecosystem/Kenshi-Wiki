@@ -1,0 +1,18 @@
+{
+ "<1>Lantern</1> is an item which can be equipped in the Belt slot. Unlike <2>Lanterns of Radiance</2>, regular Lantern items are not found in stores and must be looted from locations.": "<1>ランタン</1>は、ベルトのスロットに装備できるアイテムである。<2>光のランタン</2>と違い、普通のランタンは店では見つからず、各地の場所で奪わなければならない。",
+ "This item has a quality of 25, unlike the <1>Lanterns of Radiance</1>": "<1>光のランタン</1>と違い、このアイテムの品質は25である",
+ "It can be found in:": "次の場所で見つかる：",
+ "<1>Lady Sanda</1> not alive": "<1>レディー・サンダ</1>が生きていない",
+ "<1>Lord Shiro</1> not alive": "<1>ロード・シロ</1>が生きていない",
+ "<1>Crab Queen</1> not alive": "<1>クラブクイーン</1>が生きていない",
+ "<1>Crab Queen</1> is alive": "<1>クラブクイーン</1>が生きている",
+ "<1>Holy Lord Phoenix</1> not alive": "<1>ホーリーロードフェニックス</1>が生きていない",
+ "<1>High Inquisitor Valtena</1> not alive": "<1>高位審問官ヴァルテナ</1>が生きていない",
+ "<1>Emperor Tengu</1> not alive": "<1>皇帝テング</1>が生きていない",
+ "<1>Lord Nagata</1> not alive": "<1>ロード・ナガタ</1>が生きていない",
+ "<1>Boss Simion</1> not alive": "<1>ボス・シミオン</1>が生きていない",
+ "<1>Savant</1> not alive": "<1>サヴァン</1>が生きていない",
+ "<1>Queen of the South</1> is alive": "<1>南の女王</1>が生きている",
+ "<1>Lord Inaba</1> not alive": "<1>ロード・イナバ</1>が生きていない",
+ "<1>Yabuta of the Sands</1> is alive": "<1>砂漠のヤブタ</1>が生きている"
+}

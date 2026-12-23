@@ -1,0 +1,17 @@
+{
+ "[Model # Mk I]": "[Model # Mk I]",
+ "[Model # Mk II]": "[Model # Mk II]",
+ "The <1>Staff</1> is a long, relatively fast weapon with a short reach (For a Polearm). Please note that the “fast” part has to do with the animations assigned to all Polearms. Its moderate blunt damage and low cut damage means that it is the worst weapon to train Dexterity with. (Not including Jitte/Heavy Jitte which give 0 Dex for training with) It is often found as a weapon on farmers and various civilians.": "<1>杖</1>は、長く、比較的速い武器だが、（長柄武器としては）間合いが短い。「速い」というのは、すべての長柄武器に割り当てられた動作のことである点に注意。打撃ダメージがほどほどで斬撃ダメージが低いため、器用さを鍛えるには最も向かない武器である（鍛えても器用さが 0 しか得られない十手と重十手を除く）。農夫やさまざまな民間人の武器として見つかることが多い。",
+ "This weapon can primarily be found in shops in <1>The Swamp</1>. It is often the weapon of choice of <2>Rebel Farmers</2>. A <3>Meitou</3> grade staff is in the hands of <4>Spider Foreman</4> in <5>Spider Factory</5>": "この武器は主に<1>スワンプ</1>の店で見つかる。<2>反乱分子農民</2>がよく選ぶ武器である。<3>Meitou</3>の品質の杖は、<5>スパイダー工場</5>の<4>スパイダー工場長</4>が持っている",
+ "The staff is unique among the <1>Polearms</1> for not having a damage bonus against animals.": "杖は、動物へのダメージのボーナスがない点で、<1>長柄武器</1>の中で独特である。",
+ "The ability to make this weapon can be learned by researching <1>Basic Weapon Smithing</1>": "この武器を作る能力は、<1>基本的な武器の製作</1>を研究すると身に付く",
+ "There are no <1>Blueprints</1> for this item available in the game as it is learned when researching <2>Basic Weapon Smithing</2>": "<2>基本的な武器の製作</2>を研究すると覚えられるため、このアイテムの<1>青写真</1>はゲーム内に存在しない",
+ "The Staff has the lowest total damage of any Polearm of the same quality.": "同じ品質の長柄武器の中で、杖は合計ダメージが最も低い。",
+ "The Staff has the lowest range of all polearms.": "杖は、すべての長柄武器の中で間合いが最も短い。",
+ "The Staff has the same reach and blunt damage as a Paladin’s Cross but lacks Armour Penetration, Bonus Skeleton damage and has far less cut damage.": "杖は、パラディン・クロスと同じ間合いと打撃ダメージを持つが、防具貫通とスケルトンへの追加ダメージがなく、斬撃ダメージもずっと低い。",
+ "With the exception of Jitte/Heavy Jitte, the Staff has the lowest cut damage of all the weapons in Kenshi.": "十手と重十手を除くと、杖は Kenshi のすべての武器の中で斬撃ダメージが最も低い。",
+ "If all weapons had Cross quality variants and were wielded by a character with 100 in all stats, the Staff would have 85.748 damage.": "すべての武器にクロスの品質のものがあり、すべてのステータスが100のキャラクターが使ったとすると、杖のダメージは 85.748 になる。",
+ "This means the Staff features the 3rd lowest damage of all weapons, only beating Iron Stick by 2.652 damage and Ninja Blade by 4.108.": "つまり、杖のダメージはすべての武器の中で3番目に低く、鉄の棒を 2.652、ニンジャ刀を 4.108 上回るだけである。",
+ "Staff [Model # Mk I]": "杖 [Model # Mk I]",
+ "Staff [Model # Mk II]": "杖 [Model # Mk II]"
+}

@@ -1,0 +1,12 @@
+{
+ "Small Thieves Backpack": "盗賊用バックパック(小)",
+ "<1>Article:</1> Small Thieves Backpack": "<1>記事：</1>盗賊用バックパック(小)",
+ "Article: Small Thieves Backpack": "記事：盗賊用バックパック(小)",
+ "The <1>Small Thieves’ Backpack</1> is a small <2>backpack</2> that reduces encumbrance by 60% and does not hinder your stealth or combat abilities. It is a smaller version of the <3>Thieves Backpack</3>": "<1>盗賊用バックパック(小)</1>は、負荷を60%減らし、隠密や戦闘の能力を妨げない小さな<2>バックパック</2>である。<3>盗賊用バックパック(中)</3>を小さくしたものである",
+ "Small Thieves Backpacks have an inventory size of <1>4x4</1>, making it slightly larger than a <2>Small Backpack</2>. When equipped in the BACKPACK slot, this backpack adds a backpack inventory with a size of <3>8x8</3>": "盗賊用バックパック(小)の持ち物での大きさは <1>4x4</1> で、<2>小型バックパック</2>よりわずかに大きい。バックパックのスロットに装備すると、大きさ <3>8x8</3> のバックパックの持ち物が加わる",
+ "It can be purchased from General <1>Item Trader</1> at <2>World’s End</2> settlement, many backpack stores such as the one in <3>Heft</3> and <4>Sho-Battai</4> for c. 3,000, as well as <5>Shinobi Thief towers</5> for c. 1,500.": "<2>ワールドエンド</2>の集落の雑貨の<1>アイテムのトレーダー</1>や、<3>ヘフト</3>と<4>ショーバタイ</4>の店のような多くのバックパックの店で約 3,000 キャット、<5>シノビ盗賊の塔</5>で約 1,500 キャットで買える。",
+ "Small Thieves Backpack is the only Backpack which has no penalty for wearing.": "盗賊用バックパック(小)は、身に着けてもペナルティのない唯一のバックパックである。",
+ "If carrying just an Advanced First Aid Kit or Skeleton Repair Kit (both at 2 kg) you will have less encumbrance wearing this backpack as it only weighs 1 kg and reduces the weight of items held inside by 60%.": "応急医療キット(上級)かスケルトン修理キット（どちらも 2 kg）だけを運ぶ場合でも、このバックパックは重さが 1 kg しかなく、中のアイテムの重さを60%減らすため、身に着けた方が負荷が少なくなる。",
+ "If you wish to sneak but are wearing Heavy Armour you can fit your Armour, Pants and Shirt inside of the Small Thieves Backpack.": "重装の防具を着けているが隠密行動をしたい場合は、鎧、ズボン、シャツを盗賊用バックパック(小)の中に入れることができる。",
+ "Small Thieves Backpack facts": "盗賊用バックパック(小)の情報"
+}

@@ -1,0 +1,7 @@
+{
+ "<1>Thinfish</1> is a <2>food</2> item which can only be obtained through trading or thieving. <3>Fish and Drugs Sellers</3> sell Thinfish. Although <4>Dried Fish</4> is described to be made from Thinfish, players cannot cook this item.": "<1>細魚</1>は、取引か盗みでしか手に入らない<2>食料</2>アイテムである。<3>魚と薬物の売人</3>が細魚を売っている。<4>干し魚</4>は細魚から作られると説明されているが、プレイヤーはこのアイテムを料理できない。",
+ "The name originates from the fact that it’s simply thinner than the other type of fish, the <1>Grand Fish</1>": "英語名の Thinfish は、もう1種類の魚である<1>大魚</1>より単に細い（thin）ことに由来する",
+ "Thinfish is the most expensive food value/nutrient wise. It costs an average of c.36 for 1 nutrition.": "細魚は、栄養の面では最も高価な食料である。栄養1当たり平均で約 36 キャットかかる。",
+ "In the Fish Isles you can sometimes find clumps of fish called Camp Fish Pile. By putting a Thinfish inside of one it’ll turn it into a Thinfish.": "フィッシュ・アイランドでは、「キャンプ(魚の山)」と呼ばれる魚の塊が見つかることがある。その中に細魚を入れると、細魚になる。",
+ "This could be a bug/oversight. It might have been meant to turn into a <1>Dried Fish</1>. This would make sense as Dried Fish states that it is a Thinfish that’s been dried and salted.": "これはバグか見落としかもしれない。本来は<1>干し魚</1>になるはずだったのかもしれない。干し魚の説明には、細魚を干して塩漬けにしたものだと書かれているため、それなら筋が通る。"
+}

@@ -1,0 +1,7 @@
+{
+ "Skeleton Repair Kit": "スケルトン修理キット",
+ "Compatible items": "入れられるアイテム",
+ "<1>Storage: Robotics</1> is a <2>Storage</2> container mainly for storing <3>Robotics</3> and <4>Technology</4> items. Players can construct this building after researching <5>Robotics (Tech)</5>": "<1>収納容器：ロボット部品</1>は、主に<3>ロボット工学</3>と<4>技術</4>のアイテムを保管するための<2>収納容器</2>である。この建物は、<5>ロボット工学（技術）</5>を研究すると建てられる",
+ "This chest has a storage space of <1>12x12</1> squares and a stacking multiplier of 5, which is the same as <2>General Storage Chest</2>. As such, the main use case for this storage box is for robotics crafting jobs.": "このチェストの収納の広さは <1>12x12</1> マスで、重ねられる数の倍率は<2>汎用収納チェスト</2>と同じ 5 である。そのため、この収納箱の主な使い道は、ロボット工学の製作の仕事である。",
+ "Notably, robotic trade junk like <1>CPU Units</1> or <2>Power Cores</2> are not compatible.": "なお、<1>CPUユニット</1>や<2>パワーコア</2>のような、売買用のロボットのがらくたは入れられない。"
+}

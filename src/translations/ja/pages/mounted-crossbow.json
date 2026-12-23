@@ -1,0 +1,7 @@
+{
+ "-Rotation speed:": "-回転速度：",
+ "The <1>Mounted Crossbow</1> is a type of defensive turret. It can be built on the ground or on top of <2>Defensive Walls</2>. By researching <3>Crossbow Turret Strings</3> and <4>Composite Runners</4> you can increase the damage of your Mounted Crossbows.": "<1>クロスボウ砲台</1>は防衛用の砲台の一種である。地面にも、<2>防護壁</2>の上にも建てられる。<3>クロスボウ砲台の弦</3>と<4>クロスボウ用複合部品</4>を研究すると、クロスボウ砲台のダメージを増やせる。",
+ "The accuracy, and speed of reloading a turret is modified by the operator’s related skills and the height difference between the turret and its target impacts the accuracy, range and damage. Turrets will be more effective if fired from above, less effective if fired from below a target.": "砲台の命中精度と再装填の速さは、操作する者の関連する技能によって変わり、砲台と標的の高さの差は、命中精度、射程、ダメージに影響する。砲台は、標的より上から撃つと効果が高く、下から撃つと効果が低い。",
+ "This building cannot be upgraded to <1>Mounted Crossbow MkII</1>. In order to switch a mounted crossbow to an improved mounted crossbow, players must dismantle their existing mounted crossbow, then build the desired one.": "この建物は<1>クロスボウ砲台MkII</1>にアップグレードできない。クロスボウ砲台を改良されたものに替えるには、今あるクロスボウ砲台を解体してから、目当てのものを建てる必要がある。",
+ "This crossbow uses 0 power, except when upgraded with the light, which requires 4 more power.": "このクロスボウの消費電力は 0 だが、照明を付けてアップグレードすると、さらに 4 の電力が必要になる。"
+}

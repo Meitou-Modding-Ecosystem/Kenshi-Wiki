@@ -1,0 +1,8 @@
+{
+ "Estimated Build Time": "建築時間の目安",
+ "Lock Box Upgrades": "錠前箱のアップグレード",
+ "<1>Locksmith Training Boxes</1> are <2>training</2> buildings. Players can construct this building after researching <3>Lockpick Training</3>. The Locksmith Training Box’s primary purpose is to improve the character’s <4>Lockpicking</4> statistic, without the dangers of practicing on the belongings of others.": "<1>ピッキング・トレーニング用キット</1>は<2>トレーニング</2>用の建物である。この建物は、<3>ピッキング・トレーニング</3>を研究すると建てられる。ピッキング・トレーニング用キットの主な目的は、他人の持ち物で練習する危険を冒さずに、キャラクターの<4>ピッキング</4>のステータスを上げることである。",
+ "Similarly to other training equipment, a character may train only to a certain level, beyond which your character will still “train”, but no progress will be made to the next level.": "ほかの訓練用の設備と同じく、キャラクターは決まったレベルまでしか鍛えられない。それを超えても「訓練」は続けるが、次のレベルへは進まない。",
+ "1 hr": "1 時間",
+ "Lock Box Upgrades table": "錠前箱のアップグレードの表"
+}

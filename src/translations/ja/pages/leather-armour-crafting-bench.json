@@ -1,0 +1,23 @@
+{
+ "Ninja Mask": "ニンジャマスク",
+ "Assassins Rags": "暗殺者の衣",
+ "Traders Leathers": "トレーダーの革服",
+ "Armour and Clothing Produced": "作れる防具と衣類",
+ "The <1>Leather Armour Crafting Bench</1> is a crafting <2>building</2> type introduced in patch 0.50. This crafting station allows characters to craft both leather-based armour and clothing by hand. Prior to version 0.67.2 the Leather Armour Crafting Bench used <3>Fabric</3> rather than <4>Leather</4> to make armour.": "<1>革製防具を作製する作業台</1>は、パッチ 0.50 で導入された製作用の<2>建物</2>である。この作業台では、革を基にした防具と衣類の両方を手作業で作れる。バージョン 0.67.2 より前は、防具を作るのに<4>なめし革</4>ではなく<3>布地</3>を使っていた。",
+ "N.B. <1>Hack Stopper Jacket</1>, <2>Hack Stopper Pants</2> and <3>Sleeveless Dustcoat</3> are not possible to craft without modding.": "注：<1>耐刃ジャケット</1>、<2>耐刃ズボン</2>、<3>袖なしダスターコート</3>は、MOD なしでは製作できない。",
+ "Armour Class": "防具の重さの区分",
+ "Material Type": "素材の種類",
+ "Resources needed to craft": "製作に必要な資源",
+ "Crafting Time": "製作時間",
+ "How to unlock": "解禁の方法",
+ "2.125 Leather + 0.425 Fabrics": "なめし革 2.125 + 布地 0.425",
+ "Research needed.": "研究が必要。",
+ "5.95 Leather + 1.19 Fabrics": "なめし革 5.95 + 布地 1.19",
+ "4.3 Leather + 0.86 Fabrics": "なめし革 4.3 + 布地 0.86",
+ "Research or Blueprint needed.": "研究か青写真が必要。",
+ "2.5 Leather + 0.5 Fabrics": "なめし革 2.5 + 布地 0.5",
+ "Available from start.": "最初から作れる。",
+ "3.1 Leather + 0.62 Fabric": "なめし革 3.1 + 布地 0.62",
+ "0.6 leather and 0.12 fabric.": "なめし革 0.6 と布地 0.12。",
+ "Armour and Clothing Produced table": "作れる防具と衣類の表"
+}

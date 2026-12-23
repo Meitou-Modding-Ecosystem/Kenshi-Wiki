@@ -1,0 +1,14 @@
+{
+ "You think walls alone will keep me from hunting your hide, dog? I expected more of you, enemy! I expect a good battle from you. Let me show you the might of a TRUE warrior!": "壁さえあれば、俺がお前の皮を狩りに来ないとでも思ったか、犬め？ お前にはもっと期待していたぞ、敵よ！ いい戦いを見せてもらおう。真の戦士の力を見せてやる！",
+ "Hundred Guardian War Leader": "シェク百人衆の War Leader",
+ "<1>Enemy Hunt</1> is an <2>event</2> that occurs when the player is enemy of <3>Shek Kingdom</3>, and lives in vicinity of their settlements. Alternatively, it could be launched as a result of defeating <4>Invincible Vengeance</4>": "<1>不敗の敵狩り</1>は、プレイヤーが<3>シェク王国</3>の敵で、その集落の近くに住んでいると起こる<2>イベント</2>である。あるいは、次のものを撃退した結果として起こることもある：<4>不敗の報復</4>",
+ "<1>Shek Challengers</1> 72-150 hours, 30% chance. <2/><3>Shek Revenge</3> 72-150 hours, 50% chance. <4>Enemy Hunt</4> 72-150 hours, 20% chance.": "<1>シェクの挑戦者</1> 72～150 時間、確率 30%。<2/><3>シェクの復讐</3> 72～150 時間、確率 50%。<4>不敗の敵狩り</4> 72～150 時間、確率 20%。",
+ "It has a maximum of 50% chance to trigger each day if within 3,000 meters, scaling down to 0% at 9,000 meters away.": "3,000 m 以内なら毎日最大 50% の確率で発生し、9,000 m 離れると 0% まで下がる。",
+ "When viable, the <1>Shek Kingdom</1> will send an assault to the player’s base. The assault will consist of 1 squad (average of 5) made up of:": "条件が整うと、<1>シェク王国</1>がプレイヤーの拠点に襲撃隊を送る。襲撃隊は 1 つの部隊（平均 5 人）で、構成は次のとおり。",
+ "Shek Warriors": "シェクの戦士",
+ "Hundred Guardians": "シェク百人衆",
+ "When it arrives, the War Leader will call out the player, generally taunting them and calling them a coward. Amusingly, sometimes the War Leader will refer to themself as a member of the <1>Invincible Five</1>, despite the fact that they are a <2>Hundred Guardian</2>": "到着すると、War Leader がプレイヤーを名指しで呼び、たいてい挑発して臆病者と呼ぶ。面白いことに、War Leader は時々、自分を<1>不敗の5人</1>の一員だと言うが、実際には<2>シェク百人衆</2>",
+ "After the dialogue, the assault will attack the player’s base. If they are victorious, they will leave the base shortly.": "会話の後、襲撃隊はプレイヤーの拠点を攻撃する。勝つと、まもなく拠点を去る。",
+ "If they are defeated, there is a 30%/50%/20%to trigger the <1>Shek Challengers</1>/<2>Shek Revenge</2>/<3>Enemy Hunt</3> event in 72-150 hours (~4.6 days). The Enemy Hunt here in particular would only trigger if it’s a territorial trigger.": "撃退すると、72～150 時間後（約 4.6 日後）に、<1>シェクの挑戦者</1>/<2>シェクの復讐</2>/<3>不敗の敵狩り</3>のイベントが 30%/50%/20% の確率で発生する。このうち「不敗の敵狩り」が発生するのは、領土に関わるきっかけの場合だけである。",
+ "Despite clearly not having <1>Invincibles</1> in this assault, this event is still called “Shek 5 Invincible Enemy Hunt” in the <2>FCS</2>": "この襲撃には明らかに<1>不敗の者</1>がいないのに、このイベントは今も「Shek 5 Invincible Enemy Hunt」と呼ばれている（出典：<2>FCS</2>）"
+}

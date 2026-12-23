@@ -1,0 +1,16 @@
+{
+ "Stone Camp": "ストーンキャンプ",
+ "<1>Article:</1> Stone Camp": "<1>記事：</1>ストーンキャンプ",
+ "Article: Stone Camp": "記事：ストーンキャンプ",
+ "<1>Stone Camp</1> is a town in <2>The Great Desert</2> which is controlled by the <3>Slave Traders</3>. It lies directly on the path and nearly half-way between <4>Stoat</4> and <5>Sho-Battai</5>. Stone Camp is essentially a slave worker camp where slaves toil in many <6>Stone Mines</6>. This location is home to <7>Slave Master Haga</7>. It can be discovered by reading the <8>Map of the United Cities (Central Territories)</8>": "<1>ストーンキャンプ</1>は、<3>奴隷トレーダー</3>が支配する、<2>グレート・デザート</2>の町である。<4>ストート</4>と<5>ショーバタイ</5>を結ぶ道の途中、ほぼ中間地点にある。ストーンキャンプは実質的に、奴隷が多くの<6>石鉱山</6>で苦役に就く奴隷労働者のキャンプである。この場所には<7>奴隷マスター・ハガ</7>がいる。<8>都市連合の地図（中央領土）</8>を読むと発見できる",
+ "This Slave Camp provides supply lines to <1>Stoat</1>, <2>Heng</2>, <3>Trader’s Edge</3>, and ostensibly some of the <4>northern Samurai Army</4>": "この奴隷キャンプは、<1>ストート</1>、<2>ヘング</2>、<3>トレイダーズエッジ</3>、および表向きは<4>北部のサムライ軍</4>の一部への補給線となっている",
+ "Despite featuring buildings labeled “<1>Slaver Bar</1>”, there is no vendor in these ‘bars’ and therefore <2>slave recruits</2> do not spawn.": "「<1>奴隷屋のバー</1>」と表示された建物があるが、これらの「バー」に店主はおらず、したがって<2>奴隷の仲間</2>も出現しない。",
+ "<1>Small Shack</1> x4 (Cages x3 and Power Station Small)": "<1>小屋(小)</1> x4（檻 x3 と小さな発電所）",
+ "<1>Stone Processor</1> III x2": "<1>石材加工機</1> III x2",
+ "Wind Turbine": "風力タービン",
+ "<1>Stone Mines</1> x10 (type I and IV)": "<1>石鉱山</1> x10（種類 I および IV）",
+ "2 Iron Nodes outside the walls": "壁の外に鉄の鉱床 2つ",
+ "If <1>Slave Master Haga</1> is <2>killed or imprisoned</2>, the <3>Stone Camp</3> falls to ruins. All inhabitants are dead or missing in this override.": "<1>奴隷マスター・ハガ</1>が<2>殺害または投獄</2>されると、<3>ストーンキャンプ</3>は廃墟になる。このオーバーライドでは、すべての住人が死亡または行方不明になっている。",
+ "<1>Bast (Zone)</1> and <2>The Great Desert</2> malnourished <3>Samurai Rogue</3> spawns are directly tied with <4>Slave Master Haga</4> and the Stone Camp he resides in.": "<1>バスト（地域）</1>と<2>グレート・デザート</2>の飢えた<3>悪徒サムライ</3>の出現は、<4>奴隷マスター・ハガ</4>と、彼がいるストーンキャンプに直接結び付いている。",
+ "Stone Camp facts": "ストーンキャンプの情報"
+}

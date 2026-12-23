@@ -1,0 +1,10 @@
+{
+ "Ore Drill": "鉱石採掘機",
+ "Sources": "入手先",
+ "Stored In": "保管場所",
+ "<1>Raw Iron</1> is the base ingredient for many of the production chains in Kenshi. It’s mainly used in the production of iron plates, however it can also be used in its raw state in order to produce <2>Armour Plating</2> at a <3>Plate Beating Station</3> and at the <4>Arrow Making Bench</4> for producing <5>Spring Steel</5>": "<1>鉄鉱石</1>は、Kenshi の多くの生産の流れの基本となる材料である。主に鉄板の生産に使うが、そのままの状態で、<3>装甲板の加工台</3>で<2>装甲板</2>を生産したり、<4>ボルト製作作業台</4>で<5>ばね鋼</5>を生産したりするのにも使える",
+ "<1>Iron Plates</1> are, in turn, used to make more advanced materials, such as <2>Steel Bars</2>, weapons and armour.": "<1>鉄板</1>は、さらに<2>鋼鉄地金</2>、武器、防具などの、より高度な材料を作るのに使われる。",
+ "Raw iron can be extracted from the many iron resource nodes scattered throughout the world. An <1>Ore Drill</1> can later be constructed to further speed up and eventually automate the production of raw iron. Items which use Raw Iron as a material (anywhere along the crafting line) can be placed into an <2>Item Furnace</2> and smelted back into Raw Iron.": "鉄鉱石は、世界中に散らばる多くの鉄の資源の鉱脈から採掘できる。後に<1>鉱石採掘機</1>を建てれば、鉄鉱石の生産をさらに速め、やがて自動化できる。（製作の流れのどこかで）鉄鉱石を材料に使うアイテムは、<2>アイテム用の炉</2>に入れて溶かし、鉄鉱石に戻すことができる。",
+ "Iron Resource Node": "鉄の資源の鉱脈",
+ "0.2x <1>Copper</1> + 2x Raw Iron": "0.2x <1>銅</1> + 2x 鉄鉱石"
+}

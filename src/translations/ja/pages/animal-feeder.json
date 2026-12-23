@@ -1,0 +1,6 @@
+{
+ "Rice Bowl": "米料理",
+ "Stores": "保管できるもの",
+ "The <1>Animal Feeder</1> can store <2>food</2> items so if <3>animal</3> player characters are nearby they can get their <4>food</4> automatically. Non-animal player characters will also eat from the Animal Feeder if it is nearby. This building has an <5>18x18</5> size inventory.": "<1>餌やり器</1>は<2>食料</2>のアイテムを保管でき、近くにいる<3>動物</3>のプレイヤーキャラクターが自動で<4>食料</4>を取れるようにする。動物でないプレイヤーキャラクターも、近くにあれば餌やり器から食べる。この建物の持ち物の大きさは <5>18x18</5> である。",
+ "This building also has the same function as a <1>Food Store</1>. It will be used to store food if it is closer than a proper Food Store. This building is, however, less efficient as a <2>storage</2> building than the proper Food Store because it does not stack identical food items.": "この建物は<1>食料保管庫</1>と同じ働きもする。本来の食料保管庫より近ければ、食料の保管に使われる。ただし、同じ食料を重ねて置けないため、<2>収納容器</2>の建物としては本来の食料保管庫より効率が悪い。"
+}

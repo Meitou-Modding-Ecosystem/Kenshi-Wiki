@@ -1,0 +1,7 @@
+{
+ "-Rotation speed:": "-回転速度：",
+ "<1>Mounted Crossbow mkII</1> is a Defence building. Players can construct this building after researching <2>Mounted Crossbows II</2>. They can be built on the ground or on top of <3>Defensive Walls</3>": "<1>クロスボウ砲台MkII</1>は防衛の建物である。この建物は、<2>クロスボウ砲台II</2>を研究すると建てられる。地面にも、<3>防護壁</3>の上にも建てられる",
+ "The range, accuracy, and speed of a turret is modified by the operator’s related skills as well as the height difference between the turret and its target. The damage is also affected by height difference. Turrets will be more effective if fired from above, and less effective when fired from below.": "砲台の射程、命中精度、速さは、操作する者の関連する技能と、砲台と標的の高さの差によって変わる。ダメージも高さの差に影響される。砲台は、上から撃つと効果が高く、下から撃つと効果が低い。",
+ "Mounted Crossbow mkII can be upgraded to Mounted Crossbow mkII [light] after researching <1>Crossbow Turret Spotlight Fitting</1>. The stats for an unlighted Mounted Crossbow mkII are the same as a lighted one, disregarding the negative effects of working in darkness.": "クロスボウ砲台MkIIは、<1>クロスボウ砲台用スポットライト</1>を研究すると、照明付きのクロスボウ砲台MkIIにアップグレードできる。暗闇で操作するときの悪影響を除けば、照明のないものと照明付きのもののステータスは同じである。",
+ "This crossbow uses 0 power, except when upgraded with the light, which requires 4 power.": "このクロスボウの消費電力は 0 だが、照明を付けてアップグレードすると 4 の電力が必要になる。"
+}

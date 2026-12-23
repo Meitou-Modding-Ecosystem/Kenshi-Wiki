@@ -1,0 +1,11 @@
+{
+ "Fist injury": "拳の負傷",
+ "<1>Crab Armour</1> is a Heavy Armour that is equipped in the Body Armour slot. It is the body armour with the highest cut and harpoon resistance.": "<1>クラブアーマー</1>は、胴体防具のスロットに装備する重装の防具である。斬撃と銛への耐性が最も高い胴体防具である。",
+ "It can be crafted if a blueprint is bought from the <1>Crab Raiders</1> and is part of a Crab Armour “set” together with <2>Crab Helmet</2>, <3>Crab Trousers</3> and <4>Crab Shoes</4>": "<1>クラブレイダー</1>から青写真を買うと製作でき、<2>クラブヘルメット</2>、<3>クラブズボン</3>、<4>クラブシューズ</4>と合わせてクラブアーマーの「一式」の一部となる",
+ "This armour has inventory dimensions of <1>4x6.</1>": "この防具の持ち物での大きさは <1>4x6</1> である。",
+ "The <1>Crab Armour</1> looks like large pieces of brown scrap metal strapped over chainmail that covers the entire upper body. The chest portion is composed of a single, wide ridged plate. Two ridged plates connected to each other cover the stomach, with a smaller plate covering the crotch. A studded, rust-colored shawl covers the neck, shoulders, and upper chest.": "<1>クラブアーマー</1>は、上半身全体を覆う鎖帷子の上に、大きな茶色のくず鉄の板を留めたように見える。胸の部分は、1枚の幅広い畝のある板でできている。互いにつながった2枚の畝のある板が腹を覆い、小さな板が股を覆う。鋲を打った錆色のショールが、首、肩、胸の上部を覆っている。",
+ "Heavy Armour Class · Metal Plates": "重装の防具 · 金属板",
+ "The blueprint can be bought from a <1>Crabsmith</1>": "青写真は<1>クラブの鍛冶師</1>から買うことができる",
+ "90 is the most Cut Resistance an item can have. If this was not the case, then Crab Armour would have 90.75% Cut Resistance at Masterwork quality.": "アイテムの斬撃耐性の上限は 90 である。そうでなければ、傑作のクラブアーマーの斬撃耐性は 90.75% になっていた。",
+ "Although Crab Armour has insane damage mitigation, it comes at the cost of a crippling 50% Dexterity penalty, -10 attack as well as a combat speed penalty. It is suggested to use this armour only when training Assassination, Toughness, Attack, Defense or Dodge.": "クラブアーマーはダメージを極めて大きく軽減するが、その代償として、器用さが 50% 下がるという痛手に加え、攻撃 -10 と戦闘速度のペナルティがある。この防具は、暗殺、打たれ強さ、攻撃、防御、回避を訓練するときにだけ使うことを勧める。"
+}

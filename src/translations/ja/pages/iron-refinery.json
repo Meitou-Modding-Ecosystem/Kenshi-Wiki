@@ -1,0 +1,8 @@
+{
+ "Building Cost": "建築の費用",
+ "Refinery Upgrades": "精錬機のアップグレード",
+ "<1>Iron refineries</1> are necessary for the processing of <2>Raw Iron</2> into <3>Iron Plates</3>. A non-upgradable, unpowered <4>manual version</4> can be constructed after researching <5>Iron Plates.</5> All of the <6>Iron Refinery</6> buildings require electricity and can be constructed after research in Iron Plates II, Iron Plates III, etc.": "<1>鉄鋼石精錬機</1>は、<2>鉄鉱石</2>を<3>鉄板</3>に加工するのに必要である。アップグレードできない、電力の要らない<4>手動版</4>は、<5>鉄板</5>を研究すると建てられる。<6>鉄鋼石精錬機</6>の建物はどれも電気が必要で、鉄板II、鉄板IIIなどを研究すると建てられる。",
+ "<1>Iron Refinery III,</1> <2>Iron Refinery IV</2> buildings are not fully automated as you will still require at least one worker to keep load them with ore.": "<1>鉄鋼石精錬機III</1>と<2>鉄鉱石精錬機IV</2>の建物は完全には自動化されておらず、鉱石を入れ続けるために少なくとも 1 人の働き手が必要である。",
+ "Tech Needed": "必要な技術",
+ "Refinery Upgrades table": "精錬機のアップグレードの表"
+}

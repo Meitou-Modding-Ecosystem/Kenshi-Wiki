@@ -1,0 +1,8 @@
+{
+ "Despite being an “indoor only” placement, <1>Hydroponics</1> can be placed on the roofs of buildings.": "「屋内専用」とされているが、<1>水耕栽培</1>は建物の屋上にも置ける。",
+ "<1>Hydroponic Wheatstraw</1> is a <2>Hydroponics</2> bay which grows <3>Wheat</3>. It can be constructed after researching <4>Hydroponic Wheatstraw</4>. This building uses and levels characters’ <5>Farming</5> stat. It requires inputs of <6>Power</6> (10 used) and <7>Water</7> to grow.": "<1>水耕栽培(麦)</1>は、<3>麦</3>を育てる<2>水耕栽培</2>の設備である。<4>水耕栽培(麦)</4>を研究すると建てられる。この建物は、キャラクターの<5>農業</5>のステータスを使い、同時に鍛える。育てるには<6>電力</6>（10 使用）と<7>水</7>を送る必要がある。",
+ "Compared to normal wheat farms, output seems low at first glance. However, as each plant produces 2 crops on harvesting, potential output is doubled. Maturation time is less than in a normal farm, so output per in game time gets to roughly half of an XL farm. More important, harvesting is much quicker for the Hydroponic, combined with less plants/more yield per plant, this results in a highly more efficient labour/output relationship, so are definitely recommendable for mid/endgame, if power is not a significant bottleneck. If Generators/Biofuel has to be used to power them, efficiency might be inferior, but no testing is done for this so far.": "普通の麦農地と比べると、一見、生産量が少なく思える。しかし、収穫のとき 1 株から作物が 2 つ取れるため、見込める生産量は倍になる。成熟までの時間も普通の農地より短いので、ゲーム内時間あたりの生産量は XL の農地のほぼ半分になる。さらに重要なのは、水耕栽培のほうが収穫がずっと速いことである。株が少なく 1 株あたりの収量が多いことと合わせて、労力に対する生産量の効率がはるかに高くなる。そのため、電力が大きな障害にならなければ、中盤や終盤にはぜひ勧められる。発電機やバイオ燃料で電力をまかなう必要があるなら、効率は劣るかもしれないが、これはまだ検証されていない。",
+ "Plants Produced: 18 (note that each plant produces 2 Wheatstraw on harvesting)": "育つ株の数：18（収穫のとき、1 株から麦が 2 つ取れる）",
+ "Maturation Time: ~20 Hours": "成熟までの時間：約 20 時間",
+ "Harvest time: ~1.7 minutes per plant.": "収穫の時間：1 株あたり約 1.7 分。"
+}

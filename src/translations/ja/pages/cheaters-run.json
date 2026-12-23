@@ -1,0 +1,13 @@
+{
+ "<1>Cheaters Run</1> is the coastal area just south of the <2>Royal Valley</2>. Running through this zone can be an easy route to - and from - the <3>Ashlands</3>, without having to encounter the nearby <4>Southern Hive</4>": "<1>チーターズラン</1>は、<2>ロイヤルバレー</2>のすぐ南の海岸地域である。この地域を走り抜けると、近くの<4>サザンハイブ</4>に出会うことなく、<3>アッシュランド</3>に簡単に行き来できる。",
+ "Squads of Fishmen and Iron Spiders can be seen alongside the coast in this region.": "この地方の海岸沿いには、フィッシュマンとアイアンスパイダーの部隊が見られる。",
+ "There are no <1>Major Towns</1> in Cheater’s Run. This zone does not spawn <2>Nests</2> or Camps.": "チーターズランに<1>主要な町</1>はない。この地域には、<2>巣</2>もキャンプも出現しない。",
+ "These are squads which spawn without being tied to a location, camp, or nest. This list is in order of likelihood (1x multiplier).": "これらは、場所、キャンプ、巣に結び付かずに出現する部隊である。一覧は出やすい順に並んでいる（1 倍の倍率）。",
+ "Robot Spider Group (4 ~ 18 <1>Iron Spiders</1> aged 100) {10}": "Robot Spider Group（4 ~ 18匹の100歳の<1>アイアンスパイダー</1>）{10}",
+ "Robot Spider (1 <1>Iron Spider</1> aged 100) {10}": "Robot Spider（1匹の100歳の<1>アイアンスパイダー</1>）{10}",
+ "Robot Spider Light (1 <1>Iron Spider</1> aged 70) {10}": "Robot Spider Light（1匹の70歳の<1>アイアンスパイダー</1>）{10}",
+ "Fishman Patrol (20 ~ 40 <1>Gurglers</1>, 0 ~ 3 <2>Alpha Gurglers</2>) {1} (<3>King Gurgler</3> alive)": "Fishman Patrol（20 ~ 40人の<1>ガーグラー</1>、0 ~ 3人の<2>アルファ・ガーグラー</2>）{1}（<3>ガーグラーの王</3>生存）",
+ "This zone has the “random acid” season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "この地域には「random acid」の季節がある。季節は有害な<1>天候の影響</1>をもたらすこともあれば、見た目だけのこともある。",
+ "Heavy Rain ACID": "大雨（酸）",
+ "The name of this zone could be aptly named for adventurers wishing to cross to <1>Ashlands</1> without going through the risks of through the <2>Royal Valley</2> nor the <3>Sniper Valley</3>, as this zone is relatively safe and easy to traverse compared to other routes and methods to get to the Ashlands.": "この地域は、他の経路や方法に比べて比較的安全で通りやすいため、<2>ロイヤルバレー</2>や<3>スナイパーバレー</3>の危険を冒さずに<1>アッシュランド</1>へ渡りたい冒険者にとって、「チーターズ（ずるをする者たち）」という名前は的を射ているのかもしれない。"
+}

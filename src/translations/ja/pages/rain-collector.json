@@ -1,0 +1,11 @@
+{
+ "Differences to the well": "井戸との違い",
+ "The <1>Rain Collector</1> is a building which collects <2>Water</2> when it is raining. It can be constructed after researching <3>Rain Collector</3>": "<1>雨水採取装置</1>は、雨が降っているときに<2>水</2>を集める建物である。<3>雨水採取装置</3>を研究すると建てられる",
+ "It cannot convert <1>Acid Rain</1> into useable Water. Despite the red-hued rain of <2>Vain</2> being understandably dubious, it is harmless and can be collected whereas places like the <3>Deadlands</3> or <4>The Unwanted Zone</4>’s Acid Rain is hazardous and uncollectable. The Litmus test should be “Is the colored/acid rain deadly to an unprotected Human?” If no, harvestable. If yes, uncollectable.": "<1>酸性雨</1>を使える水に変えることはできない。<2>ヴェイン</2>の赤い雨は怪しく見えるのも無理はないが、無害で集められる。一方、<3>デッドランド</3>や<4>アンウォンテッド・ゾーン</4>などの酸性雨は有害で、集められない。見分ける基準は「この色付きの雨や酸性雨は、身を守っていない人間にとって致命的か」である。いいえなら集められ、はいなら集められない。",
+ "Rain Collectors are the only water source which can be built in <1>Player-Owned Buildings in Town</1>. This building is fully automated and does not require any workers nor use any power.": "雨水採取装置は、<1>町にあるプレイヤー所有の建物</1>に作れる唯一の水源である。この建物は完全に自動で、働き手も電力も要らない。",
+ "Material cost": "材料費",
+ "Max. 10 <1>Water Barrels</1>": "最大 <1>水の樽</1> 10 個分",
+ "Not based on the water table (prospecting water value), but rather a hidden rain value": "地下水（資源調査での水の値）ではなく、隠された雨の値に基づく",
+ "No upgraded version": "アップグレード版はない",
+ "Does not use power": "電力を使わない"
+}

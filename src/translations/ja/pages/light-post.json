@@ -1,0 +1,6 @@
+{
+ "Efficiency 100%": "効率 100%",
+ "<1>Light Post</1> is a <2>Lighting</2> building which can be constructed by the player. It is unlocked through research of <3>Light Post</3>": "<1>外灯柱</1>は、プレイヤーが建てられる<2>照明</2>の建物である。<3>外灯柱</3>の研究で解禁される",
+ "There are Light Posts type I and III. Since they are found in a list BUILD menu, similar to Walls, Type III might be easy to miss as a viable <1>construction</1> option.": "外灯柱には I 型と III 型がある。壁と同じように建築メニューの一覧に入っているため、III 型は<1>建築</1>できることを見落としやすい。",
+ "Power Usage -4": "消費電力 -4"
+}

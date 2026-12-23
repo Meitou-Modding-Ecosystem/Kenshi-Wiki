@@ -1,0 +1,19 @@
+{
+ "Treasure Hunters Aggressive (3 ~ 13 <1>Drifters</1>": "Treasure Hunters Aggressive（3 ~ 13人の<1>放浪者</1>",
+ "Scavengers {1} (<1>Gutterhead</1> alive)": "Scavengers {1}（<1>ガターヘッド</1>生存）",
+ "This zone has the ‘the pits’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "この地域には「the pits」の季節がある。季節は有害な<1>天候の影響</1>をもたらすこともあれば、見た目だけのこともある。",
+ "<1>The Pits</1> is a zone in the Southeast quarter of the map, making it within the “Forbidden Zone”. It is frequently home to fights between the <2>Skeleton Bandits</2> and the <3>Crab Raiders</3>": "<1>ザ・ピット</1>は、マップの南東の四分の一にある地域で、「禁断の地」の中にある。<2>スケルトン盗賊</2>と<3>クラブレイダー</3>の戦いの場になることが多い",
+ "<1>Fishmen</1> from <2>Fishman Island</2> will appear in this zone and can sometimes be seen kidnaping organic characters from the frequent fighting in the area. If <3>Elder</3> is imprisoned or killed, the <4>Skin Bandits</4> will also take part in the kidnapping of organic characters.": "<2>フィッシュマン・アイランド</2>の<1>フィッシュマン</1>がこの地域に現れ、頻繁に起こる戦いの中から有機体のキャラクターを誘拐しているのが見られることがある。<3>長老</3>が投獄されるか殺されると、<4>皮剥ぎ盗賊</4>も有機体のキャラクターの誘拐に加わる。",
+ "<1>Drifters</1> from <2>Stobe’s Gamble</2> will also appear here but won’t always be friendly, as some of these groups will attack strangers on sight.": "<2>ストーブギャンブル</2>から来た<1>放浪者</1>もここに現れるが、必ずしも友好的とは限らず、見知らぬ者を見るなり攻撃してくる集団もある。",
+ "There are no <1>Major Towns</1> in The Pits. This zone does not spawn <2>Nests</2> or Camps.": "ザ・ピットには<1>主要な町</1>はない。この地域には<2>巣</2>もキャンプも出現しない。",
+ "Crab Raiders Patrol {20} (<1>Crab Queen</1> alive)": "Crab Raiders Patrol {20}（<1>クラブクイーン</1>生存）",
+ "Crab Raiders Broken {10} (<1>Crab Queen</1> dead)": "Crab Raiders Broken {10}（<1>クラブクイーン</1>死亡）",
+ "Skeleton Bandits Patrol {15} (<1>Elder</1> alive)": "Skeleton Bandits Patrol {15}（<1>長老</1>生存）",
+ "Skeleton Bandits Patrol Broken {5} (<1>Elder</1> dead)": "Skeleton Bandits Patrol Broken {5}（<1>長老</1>死亡）",
+ "Fishman Patrol {5} (<1>King Gurgler</1> alive)": "Fishman Patrol {5}（<1>ガーグラーの王</1>生存）",
+ "Landbat Squad (1 ~ 10 <1>Landbats</1>": "Landbat Squad（1 ~ 10人の<1>ランドバット</1>",
+ "Treasure Hunters (3 ~ 13 <1>Drifters</1>": "Treasure Hunters（3 ~ 13人の<1>放浪者</1>",
+ "<1>Skin Bandits</1> - If <2>Elder</2> is dead and <3>Savant</3> is alive. {5}": "<1>皮剥ぎ盗賊</1> - <2>長老</2>が死亡し、<3>サヴァン</3>が生存している場合。{5}",
+ "Unlike the ones in Stobe’s Gamble, some Drifter groups will attack strangers on sight. Avoid them if you’re not strong enough": "ストーブギャンブルの放浪者と違い、一部の放浪者の集団は、見知らぬ者を見るなり攻撃してくる。十分に強くないなら避けること",
+ "Killing or imprisoning Elder makes this Zone even more dangerous if you’re not a Skeleton.": "長老を殺すか投獄すると、スケルトンでない限り、この地域はさらに危険になる。"
+}

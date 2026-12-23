@@ -1,0 +1,19 @@
+{
+ "Slave Markets": "奴隷マーケット",
+ "The <1>South Wetlands</1> is a swampy area easily recognized by the large lake in the middle. The most notable aspect of this zone is the <2>slave market</2> located on the eastern side.": "<1>サウス・ウェットランド</1>は湿地の地域で、中央にある大きな湖ですぐに見分けがつく。この地域で最も注目すべきものは、東側にある<2>奴隷市場</2>である。",
+ "This area is also where the HQ of <1>Swamp Ninjas</1> can be found as well as their patrols, often times in skirmish with their rival <2>Red Sabres</2>": "この地域には<1>スワンプニンジャ</1>の本部もあり、彼らの巡回部隊も見られ、敵対する<2>レッドサーベル</2>としばしば小競り合いをしている",
+ "There are no <1>Major Towns</1> in the South Wetlands. This zone does not spawn Camps.": "サウス・ウェットランドには<1>主要な町</1>はない。この地域にはキャンプは出現しない。",
+ "These are squads which spawn without being tied to a location, camp, or nest. This list is in order of likelihood. (<1>1.2x</1> multiplier}": "これらは、場所、キャンプ、巣に結び付かずに出現する部隊である。一覧は出やすい順に並んでいる。（<1>1.2 倍</1>の倍率）",
+ "Swamp Turtle Squad (1 ~ 3 <1>Swamp Turtles</1> aged 70) {2}": "Swamp Turtle Squad（1 ~ 3匹の70歳の<1>スワンプタートル</1>）{2}",
+ "Swamp Turtle Herd (5 ~ 12 <1>Swamp Turtles</1> aged 80, 0 ~ 3 <2>Swamp Turtles</2> aged 35) {2}": "Swamp Turtle Herd（5 ~ 12匹の80歳の<1>スワンプタートル</1>、0 ~ 3匹の35歳の<2>スワンプタートル</2>）{2}",
+ "Swamp Ninja Genins (1 <1>Swamp Ninja Chunin</1>, 5 ~ 10 <2>Swamp Ninja Genins</2>) {2} (<3>Shade</3> alive)": "Swamp Ninja Genins（1人の<1>スワンプニンジャ中忍</1>、5 ~ 10人の<2>スワンプニンジャ下忍</2>）{2}（<3>シェード</3>生存）",
+ "Water Clan Squad {2} (7 ~ 11 <1>Red Sabres</1>) (<2>Red Sabre Boss</2> alive)": "Water Clan Squad {2}（7 ~ 11人の<1>レッドサーベル</1>）（<2>レッドサーベルのボス</2>生存）",
+ "Water Clan Weakened {1} (2 ~ 6 <1>Red Sabres</1>) (<2>Red Sabre Boss</2> dead)": "Water Clan Weakened {1}（2 ~ 6人の<1>レッドサーベル</1>）（<2>レッドサーベルのボス</2>死亡）",
+ "Spider Squad Mini Swamp (1 ~ 10 <1>Blood Spiders</1> aged 90) {1}": "Spider Squad Mini Swamp（1 ~ 10匹の90歳の<1>ブラッドスパイダー</1>）{1}",
+ "This zone has the ‘wetlands south’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "この地域には「wetlands south」の季節がある。季節は有害な<1>天候の影響</1>をもたらすこともあれば、見た目だけのこともある。",
+ "Great place to practice <1>swimming</1>": "<1>水泳</1>の練習に最適な場所である",
+ "It’s advised that you practice swimming in the river going from the Wetlands to <1>Clownsteady</1> instead of inside the wetlands, as Blood Spiders are known to traverse the area.": "ブラッドスパイダーがこの地域を通ることが知られているので、水泳の練習は、湿地の中ではなく、湿地から<1>クラウンステディ</1>へ流れる川ですることを勧める。",
+ "Swamp Turtles can be found traveling in larger groups here than in The Swamp.": "ここでは、スワンプよりも大きな群れで移動するスワンプタートルが見られる。",
+ "Be careful setting up an outpost here unless you can handle herds of swamp raptors going after crops.": "作物を狙うスワンプラプターの群れに対処できるのでなければ、ここにアウトポストを築くときは注意すること。",
+ "Practical place to build a water fortress. Have some land for production/else, and a building shell with crossbows/guys indoors for a big fight.": "水上の要塞を築くのに実用的な場所である。生産などのための土地と、大きな戦いに備えて、クロスボウや人員を屋内に置いた建物を用意するとよい。"
+}

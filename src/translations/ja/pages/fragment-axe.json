@@ -1,0 +1,16 @@
+{
+ "[Model # Mk I]": "[Model # Mk I]",
+ "[Model # Mk II]": "[Model # Mk II]",
+ "wikipedia:Macuahuitl": "wikipedia:Macuahuitl",
+ "Truth Two-, Homemade, Skeleton Smiths, Unknown, Catun Scrapmaster, Edgewalkers, Ancient, Cross": "第二の真実、自作、スケルトン鍛冶師、無銘、カタンスクラップマスター、エッジウォーカー、古代、クロス",
+ "A <1>Fragment Axe</1> is a <2>Heavy Weapon</2> and as a result it takes a long time to swing and block if you lack the strength to properly use it. Very few men can stand up to such a mighty weapon.": "<1>フラグメントアックス</1>は<2>重武器</2>であり、そのため、正しく使うだけの筋力がないと、振ったり防いだりするのに時間がかかる。これほど強力な武器に立ち向かえる者は、ほとんどいない。",
+ "This weapon has inventory dimensions of <1>2x10,</1> meaning it can only be used as a primary weapon. Like other heavy weapons, this item will not fit into standard inventories. It must either be equipped or carried inside a backpack.": "この武器の持ち物での大きさは <1>2x10</1> なので、主武器としてしか使えない。他の重武器と同じく、このアイテムは普通の持ち物には収まらない。装備するか、バックパックに入れて運ばなければならない。",
+ "<1>Edgewalker</1> and above variants of the weapon are so absurdly heavy that it is impossible for character without robotic limbs to wield them without penalties. Even with robotics, a very high level of strength is needed in order to use the higher quality variants efficiently. The Cross variant requires a character to have 144 STR to use without their combat speed being reduced, which cannot be achieved without <2>Robotic Limbs</2>": "この武器の<1>エッジウォーカー</1>以上のものは途方もなく重く、義肢のないキャラクターがペナルティなしで振るうのは不可能である。義肢があっても、高品質のものを効率よく使うには非常に高い筋力が必要である。クロスのものを戦闘速度を落とさずに使うには筋力 144 が必要で、これは<2>義肢</2>なしには達成できない",
+ "This weapon is primarily found in <1>shops</1> in the <2>Shek Kingdom</2>. A unique version of the <3>Fragment Axe</3> (Which has Indoors -4 instead of -6) is wielded by the leader of Kral’s Chosen.": "この武器は主に、<2>シェク王国</2>の<1>店舗</1>で見つかる。クラル戦士団の指導者は、固有の版の<3>フラグメントアックス</3>（屋内のペナルティが -6 ではなく -4）を使う。",
+ "A <1>Meitou</1> quality of this weapon can be found on <2>Esata the Stone Golem</2> in <3>Admag</3> or on <4>Mukai the Mountain</4> in <5>Squin</5> after she has been killed.": "<1>Meitou</1>の品質のこの武器は、<3>アドマグ</3>の<2>ストーンゴレムのエサタ</2>か、<5>スクイン</5>の<4>ムカイ・マウンテン</4>（エサタが殺された後）が持っている。",
+ "Fragment Axe blueprint: 4 hours at tech level 2; needs <1>Heavy Weapons</1>; the blueprint is worth c. 8,000.": "フラグメントアックスの青写真：技術レベル2で4時間、<1>重武器</1>が必要。青写真の価値は約 8,000 キャット。",
+ "The Fragment Axe bears similarities to one of Aztec’s weapon in real life, the <1>Macuahuitl</1>": "フラグメントアックスは、現実世界のアステカの武器の1つである<1>マクアウィトル</1>に似ている",
+ "The Fragment Axe is the furthest reaching, heaviest and highest blunt damage dealing melee weapon in Kenshi.": "フラグメントアックスは、Kenshi の近接武器の中で、間合いが最も長く、最も重く、打撃ダメージが最も高い。",
+ "Fragment Axe [Model # Mk I]": "フラグメントアックス [Model # Mk I]",
+ "Fragment Axe [Model # Mk II]": "フラグメントアックス [Model # Mk II]"
+}

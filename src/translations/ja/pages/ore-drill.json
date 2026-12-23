@@ -1,0 +1,12 @@
+{
+ "Ore Drill": "鉱石採掘機",
+ "<1>Article:</1> Ore Drill": "<1>記事：</1>鉱石採掘機",
+ "Article: Ore Drill": "記事：鉱石採掘機",
+ "The <1>Ore Drill</1> produces <2>Raw Iron</2>. Efficiency and rate at which the ore is gathered depends on where it is built and <3>prospecting</3> should be used to find the best placement.": "<1>鉱石採掘機</1>は<2>鉄鉱石</2>を生産する。鉱石が採れる効率と速さは建てる場所によって決まるため、<3>調査中</3>を使って最もよい場所を見つけるとよい。",
+ "Player characters will go to the console which is not visible in the BUILD menu to operate the machine. It is located on the opposite end of the crane arm.": "プレイヤーキャラクターは、建築メニューでは見えない操作盤のところへ行って機械を動かす。操作盤はクレーンの腕の反対側の端にある。",
+ "Ore Drill II": "鉱石採掘機II",
+ "Ore Drill III": "鉱石採掘機III",
+ "(Automated)": "（自動）",
+ "Ore Drill building properties": "鉱石採掘機の建物の特性",
+ "Ore Drill table": "鉱石採掘機の表"
+}

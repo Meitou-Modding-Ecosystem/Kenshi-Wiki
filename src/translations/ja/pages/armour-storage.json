@@ -1,0 +1,7 @@
+{
+ "<1>Armour Storage</1> are containers that can be built inside player buildings (<2>constructed</2> or bought). They cannot be placed anywhere else, unlike some other forms of storage that can be constructed both inside and outside. They are used to store both <3>Armour</3> and <4>Clothing</4>": "<1>防具用収納庫</1>は、プレイヤーの建物（<2>建てた</2>ものでも買ったものでも）の中に作れる収納容器である。屋内にも屋外にも作れるほかの収納とは違い、それ以外の場所には置けない。<3>防具</3>と<4>衣類</4>の両方を保管するのに使う",
+ "When placing Armour Storage, consider that characters can get stuck in parallel rows of armour chests if they are placed as close as the BUILD mode allows. Experiment with placing these rows of chests so that they are apart by at least a length of a single individual chest, removing the possibility to get stuck.": "防具用収納庫を置くときは、建築モードで許される限り詰めて平行に並べると、その列の間にキャラクターが挟まって動けなくなることがある点に注意すること。列どうしを少なくとも収納庫 1 つ分の長さだけ離して置けば、挟まるおそれはなくなる。",
+ "Placing stolen items in the Armour Storage container will clear them of their “stolen” tag.": "盗んだアイテムを防具用収納庫に入れると、「盗品」の印が消える。",
+ "Storage - <1>Armour</1>, <2>Clothing</2>": "保管できるもの - <1>防具</1>、<2>衣類</2>",
+ "Storage Space - 22x18": "収納の広さ - 22x18"
+}

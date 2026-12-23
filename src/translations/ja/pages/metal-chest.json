@@ -1,0 +1,4 @@
+{
+ "<1>Metal Chest</1> is a <2>Storage</2> container for storing any item. Players can construct this building after researching <3>Item Storage (Tech)</3>": "<1>金属製のチェスト</1>は、どんなアイテムでも保管できる<2>収納容器</2>である。この建物は、<3>アイテムの収納容器（技術）</3>を研究すると建てられる",
+ "This chest has a storage space of <1>12x12</1> squares. Unlike <2>General Storage Chest</2>, it does not have stacking capabilities.": "このチェストの収納の広さは <1>12x12</1> マスである。<2>汎用収納チェスト</2>とは違い、アイテムを重ねることはできない。"
+}

@@ -1,0 +1,5 @@
+{
+ "The <1>Medicrate</1> is a <2>storage</2> container for <3>Medical Items</3> such as First Aid Kits and Splint Kits. Items stored in the Medicrate can be stacked in groups of five. The ability to construct this building is unlocked after researching <4>Basic First Aid Kits</4>": "<1>医療品収納容器</1>は、応急医療キットや添え木キットなどの<3>医療アイテム</3>のための<2>収納容器</2>である。医療品収納容器に入れたアイテムは、5 個ずつ重ねられる。この建物は、<4>基本的な応急医療キット</4>を研究すると建てられるようになる",
+ "This container does not store Skeleton Repair Kits.": "この容器にはスケルトン修理キットを入れられない。",
+ "A safe place to store your medikits.": "医療キットを安全に保管する場所。"
+}

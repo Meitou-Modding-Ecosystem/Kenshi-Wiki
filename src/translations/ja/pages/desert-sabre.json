@@ -1,0 +1,14 @@
+{
+ "Mud Town": "マッドタウン",
+ "[Model # Mk I]": "[Model # Mk I]",
+ "[Model # Mk II]": "[Model # Mk II]",
+ "The <1>Desert Sabre</1> is an excellent weapon for killing spiders. Because of this, the Bounty Hunters hunting the <2>Bugmaster</2> often carry these weapons.": "<1>デザートサーベル</1>は、スパイダーを殺すのに優れた武器である。そのため、<2>バグマスター</2>を狩る賞金稼ぎがよくこの武器を持っている。",
+ "In the item’s stats, “Spider” and “Small Spider” refer to the races of <1>Skin Spider</1> and <2>Blood Spider</2>, respectively.": "このアイテムのステータスの「スパイダー」と「スモールスパイダー」は、それぞれ<1>スキンスパイダー</1>と<2>ブラッドスパイダー</2>の種族を指す。",
+ "The <1>Meitou</1>-version of this weapon can be found on <2>Eyegore</2>, martial captain of <3>United Cities</3>": "この武器の<1>Meitou</1>版は、<3>都市連合</3>の武官の隊長である<2>アイゴア</2>が持っている",
+ "-Damage vs Spider": "-対スパイダーダメージ",
+ "-Damage vs Small Spider": "-対スモールスパイダーダメージ",
+ "-Damage vs Bonedog": "-対ボーンドッグダメージ",
+ "-Damage vs Skimmer": "-対スキマーダメージ",
+ "Desert Sabre [Model # Mk I]": "デザートサーベル [Model # Mk I]",
+ "Desert Sabre [Model # Mk II]": "デザートサーベル [Model # Mk II]"
+}

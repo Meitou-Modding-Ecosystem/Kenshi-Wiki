@@ -1,0 +1,5 @@
+{
+ "Compatible items": "入れられるアイテム",
+ "The <1>Storage: Crossbow Parts</1> is a <2>storage</2> container which exclusively contains <3>Crossbow Smithing</3> parts. Players can construct this building after researching <4>Crossbow Crafting (Tech)</4>": "<1>収納容器：クロスボウの部品</1>は、<3>クロスボウ鍛冶</3>の部品だけを入れる<2>収納容器</2>である。この建物は、<4>クロスボウの製作（技術）</4>を研究すると建てられる",
+ "This container has a storage space of <1>6x6</1> squares and a stacking multiplier of 25.": "この容器の収納の広さは <1>6x6</1> マスで、重ねられる数の倍率は 25 である。"
+}

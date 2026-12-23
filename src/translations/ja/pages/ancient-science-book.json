@@ -1,0 +1,19 @@
+{
+ "Artifact": "アーティファクト",
+ "Ancient Tech Labs": "古代の技術研究所",
+ "Where to obtain": "入手場所",
+ "See": "参照：",
+ "<1>Ancient Science Books</1> are needed for researching various <2>Technologies</2>. They are a fairly common item spawned using the <3>Artifacts</3> system.": "<1>古代の科学書</1>は、さまざまな<2>技術</2>の研究に必要である。<3>アーティファクト</3>の仕組みで出現する、かなり一般的なアイテムである。",
+ "This item is illegal in <1>The Holy Nation</1> faction, and thus caution is advised before entering their towns with one.": "このアイテムは<1>ホーリーネーション</1>の勢力では違法なので、持ったまま彼らの町に入る前には注意すること。",
+ "The technologies written about in these books are the base which formed the foundation of the <1>Second Empire</1>, a flourishing empire of archaeology and science dedicated to unearthing the remnants of the First Empire. Now, many centuries after their fall, the <2>Machinists</2> study these books and the remnants of both empires.": "これらの本に書かれた技術は、第一帝国の遺物の発掘に打ち込んだ、考古学と科学の栄えた帝国である<1>第二帝国</1>の基礎を成したものである。滅亡から何世紀も経った今、<2>マシニスト</2>がこれらの本と両帝国の遺物を研究している。",
+ "Ancient Science Books are spread out over the world. Some shops in the world do sell them, but very few. The shops which do have them for sale are the <1>Scraphouse</1>, and the <2>Travel and Repairs Shop</2> in World’s End and Flats Lagoon. As these books spawn as Artifacts, they do not restock once purchased.": "古代の科学書は世界中に散らばっている。販売している店もあるが、ごくわずかである。販売している店は、<1>スクラップハウス</1>と、ワールドエンドとフラットラグーンの<2>旅用品と修理店</2>である。これらの本はアーティファクトとして出現するため、一度買うと補充されない。",
+ "As the name tells you, they are ancient and the few books that are available to buy have probably been found by some brave adventurer. To find a larger quantity, you yourself have to go out and seek them out.": "名前のとおり古代のもので、購入できる数少ない本は、おそらく勇敢な冒険者が見つけたものだろう。もっと多く見つけるには、自分で探しに行かなければならない。",
+ "Locations they can be found:": "見つけられる場所：",
+ "Lost Libraries": "失われた図書館",
+ "And several other locations. Problem is that these locations are often heavily guarded by hostile enemies.": "その他いくつかの場所。問題は、これらの場所がしばしば敵に厳重に守られていることである。",
+ "You need a total of 154 Ancient Science Book to research everything.": "すべてを研究するには、合計で154冊の古代の科学書が必要である。",
+ "There are a few ruins which don’t have any strong hostile enemies as guards and can provide new players or weaker group some books early in the game:": "強い敵が守っていない遺跡もいくつかあり、新しいプレイヤーや弱い集団でも、序盤に何冊かの本を手に入れることができる：",
+ "<1>Workshop Complex</1> in <2>The Grid</2> is unguarded by any hostiles, but due to close proximity to <3>The Crater</3>, small stray bands of <4>Beak Things</4> (2-3) can be found patrolling the complex sometimes. Requires a skilled <5>lockpicker</5> or a few sets of <6>tools</6>": "<2>グリッド</2>の<1>ワークショップ・コンプレックス</1>は敵に守られていないが、<3>クレーター</3>のすぐ近くにあるため、時々<4>ビークシング</4>の小さな群れ（2～3匹）が辺りをうろついていることがある。熟練した<5>鍵開け</5>か、何組かの<6>工具</6>が必要である",
+ "<1>Leaning Tower</1> in the <2>Floodlands</2> is unguarded but only has a few books.": "<2>フラッドランド</2>の<1>傾いた塔</1>は守られていないが、本は数冊しかない。",
+ "The “bread crumb trail” made by <1>Cannibals</1> leading to the <2>Suspicious Lab</2> has a very low respawn rate of 1-2 days, making it the best sustainable source of Ancient Science Books and perhaps the best contribution of Cannibal tribes to society.": "<1>カニバル</1>が<2>怪しい研究所</2>へと続けて作った「パンくずの道」は、再出現までが1～2日と非常に短いため、古代の科学書を持続的に手に入れるのに最適な供給源であり、おそらくカニバルの部族が社会にした最大の貢献である。"
+}

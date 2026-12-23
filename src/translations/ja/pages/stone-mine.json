@@ -1,0 +1,13 @@
+{
+ "Number of Workers": "働き手の数",
+ "Building Cost": "建築の費用",
+ "Resource Produced": "生産する資源",
+ "Stone Mines are resource production buildings that generate the raw material <1>Raw Stone</1> and directly <2>Building Materials</2> at higher upgrade levels. Stone mines use and level up the <3>Labouring</3> skill of miners. The Hybrid Stone Mine II, at the end of the tech tree, completely removes the need for manual labour.": "石鉱山は資源を生産する建物で、原料の<1>石材</1>を生み、アップグレードの段階が上がると<2>建築資材</2>を直接生む。石鉱山は、採掘する者の<3>労働</3>の技能を使い、同時に鍛える。技術の系統の最後にあるハイブリッド石鉱山IIでは、手作業がまったく要らなくなる。",
+ "The amount and rate of stone gathered will be dependent on where the mine is built. A character should use <1>Prospecting</1> to find a suitable location.": "採れる石の量と速さは、鉱山を建てる場所によって決まる。適した場所を見つけるには<1>調査中</1>を使うとよい。",
+ "Required Research": "必要な研究",
+ "Maximum": "最大",
+ "Default Tech": "最初から使える技術",
+ "Improved Stone Mining": "石の採掘の改良",
+ "Improved Stone Mining 2": "石の採掘の改良 2",
+ "Improved Stone Mining 3": "石の採掘の改良 3"
+}

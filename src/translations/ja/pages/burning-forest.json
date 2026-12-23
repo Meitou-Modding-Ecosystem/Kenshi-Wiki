@@ -1,0 +1,17 @@
+{
+ "These are squads which spawn without being tied to a location, camp, or nest. This list is in order of likelihood. Values listed are their relative chance to spawn.": "これらは、場所、キャンプ、巣に結び付かずに出現する部隊である。一覧は出やすい順に並んでいる。示された値は、出現する相対確率である。",
+ "This zone has two seasons. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "この地域には2つの季節がある。季節は、有害な<1>天候の影響</1>をもたらすことも、純粋に見た目だけのこともある。",
+ "The <1>Burning Forest</1> is a swampy forest filled with <2>Blood Spiders</2>. It has its namesake from the <3>Acid Rain</3> which commonly occurs here.": "<1>バーニング・フォレスト</1>は、<2>ブラッドスパイダー</2>でいっぱいの湿った森である。名前は、ここでよく降る<3>酸性雨</3>に由来する。",
+ "An <1>Ancient Lab</1> can be found here containing both loot and <2>Security Spiders</2>, as well as a ruined farm affiliated with <3>United Cities</3>": "ここには、戦利品と<2>警備スパイダー</2>の両方がある<1>古代の研究所</1>や、<3>都市連合</3>に属する廃墟の農場がある",
+ "Players passing through this area without adequate Acid protection should consider learning the <1>Blueprints</1> for a camp tent. Tents can be used as a temporary shelter from Acid Rain and are much easier to construct than a full building. However, tents will not provide safety from <2>Blood Spiders</2> which are a danger in this Zone no matter the weather.": "酸を十分に防げずにこの地域を通るプレイヤーは、野営用テントの<1>青写真</1>を覚えることを検討すべきである。テントは、酸性雨をしのぐ一時的な避難所として使え、建物を丸ごと建てるよりはるかに簡単に作れる。ただし、天候にかかわらずこの地域の危険となっている<2>ブラッドスパイダー</2>からは守ってくれない。",
+ "There are no <1>Major Towns</1> or <2>Minor Outposts</2> in the Burning Forest. This zone does not spawn Camps.": "バーニング・フォレストには<1>主要な町</1>、<2>小さなアウトポスト</2>はない。この地域にはキャンプは出現しない。",
+ "are temporary locations which can spawn randomly and typically belong to <1>Animals</1>": "はランダムに出現する一時的な場所で、多くは<1>動物</1>のものである",
+ "Spider Squad Mini Swamp (1 ~ 10 <1>Blood Spiders</1> aged 90) {10}": "Spider Squad Mini Swamp（1 ~ 10匹の90歳の<1>ブラッドスパイダー</1>）{10}",
+ "Spider Squad Mini Baby Swarm (14 ~ 30 <1>Blood Spiders</1> aged 20) {7}": "Spider Squad Mini Baby Swarm（14 ~ 30匹の20歳の<1>ブラッドスパイダー</1>）{7}",
+ "Swamp Turtle Squad (1 ~ 3 <1>Swamp Turtles</1> aged 70) {5}": "Swamp Turtle Squad（1 ~ 3匹の70歳の<1>スワンプタートル</1>）{5}",
+ "Acid Forest: Heavy_Rain ACID and light rain": "Acid Forest：大雨（酸）と小雨",
+ "Drifting-foliage: Desert Blaster (duststorm) and Drifting-foliage": "Drifting-foliage：砂漠の突風（砂嵐）と舞う木の葉",
+ "Having a member of the party that can spot spiders, like <1>Miu</1>, is advisable in this area.": "この地域では、<1>ミウ</1>のように、スパイダーを見つけられるメンバーを一行に加えることが勧められる。",
+ "The Burning Forest is the only zone in Kenshi that has <1>acidic rain</1> and is not connected with any other adjacent zones that also have acidic properties (the closest zone with acid rain is <2>Deadlands</2>": "バーニング・フォレストは、Kenshi で唯一、<1>酸性雨</1>が降るのに、同じく酸の性質を持つ他の隣接する地域とつながっていない地域である（酸性雨の降る最も近い地域は<2>デッドランド</2>",
+ "It could be speculated that the <1>Ancient Labs</1> located this zone may have been the cause of acidic properties, given that it doesn’t appear to have been spread from other areas.": "酸の性質が他の地域から広がったようには見えないことから、この地域にある<1>古代の研究所</1>がその原因だったのではないかと推測できる。"
+}

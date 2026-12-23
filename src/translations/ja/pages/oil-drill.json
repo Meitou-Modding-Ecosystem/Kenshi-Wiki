@@ -1,0 +1,5 @@
+{
+ "Related Buildings": "関連する建物",
+ "As of version 1.0.10 the <1>Oil Drill</1> is currently not implemented in the base game (Except for one that appears in <2>Mongrel</2>). It is however possible to access and build the <3>Oil Drill</3> by using the in-game editor (Shift + F12). This building can be found under the ‘Mining’ section of buildings.": "バージョン 1.0.10 の時点では、<1>石油掘削機</1>は（<2>モングレル</2>にある 1 台を除いて）本体のゲームに実装されていない。ただし、ゲーム内エディター（Shift + F12）を使えば、<3>石油掘削機</3>を呼び出して建てることができる。この建物は、建物の「採掘」の項目にある。",
+ "Despite the fact that there is already at least one <1>Oil Drill</1> placed in the game, they are currently only a decoration. They do not produce <2>Fuel</2> or any other item.": "ゲームにはすでに少なくとも 1 台の<1>石油掘削機</1>が置かれているが、今のところただの飾りである。<2>燃料</2>もほかのアイテムも生産しない。"
+}

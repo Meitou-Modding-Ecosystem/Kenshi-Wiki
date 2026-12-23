@@ -1,0 +1,5 @@
+{
+ "A <1>Research Bench</1> is a work station where a <2>science</2> oriented party member can study new <3>technologies</3>. At each increase in <4>Tech Level</4> players gain access to a new level of research bench capable of researching higher technologies.": "<1>研究台</1>は、<2>科学</2>に向いた仲間が新しい<3>技術</3>を研究できる作業台である。<4>技術レベル</4>が上がるたびに、より高度な技術を研究できる、新しい段階の研究台が手に入る。",
+ "Any bench starting at level 2 and above can be upgraded to the next level by clicking and hitting upgrade button. There is no need to remove the old bench and build from scratch. Researching from multiple benches is possible and gives diminishing returns on the speed of research with every new bench used in the process.": "レベル 2 以上の研究台は、クリックしてアップグレードのボタンを押せば、次のレベルにアップグレードできる。古い研究台を取り除いて最初から建てる必要はない。複数の研究台で同時に研究することもできるが、使う研究台が増えるほど、1 台あたりの研究の速さの伸びは小さくなる。",
+ "10x <1>Iron Plate</1>": "<1>鉄板</1> 10x"
+}

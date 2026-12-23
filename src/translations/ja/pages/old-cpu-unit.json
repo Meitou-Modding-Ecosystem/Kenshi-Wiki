@@ -1,0 +1,6 @@
+{
+ "<1>Old</1> <2>CPU Unit</2> is an <3>item</3> which can only be found in a few locations. It serves no function outside of being worth a small amount of money.": "<1>古い</1><2>CPUユニット</2>は、ごく一部の場所でしか見つからない<3>アイテム</3>である。わずかな金になることのほかに、働きはない。",
+ "Found on:": "持っているのは：",
+ "In every case, removing this item will result in the immediate death of the skeleton which was holding it. Aspiring ninja/assassin can clear up <1>Skinhouse HQ</1> from patrolling <2>skin bandits</2> by <3>incapacitating</3> them, killing them by removing their CPUs and then kidnap <4>their leader</4> from his bed, all without a single skirmish.": "どの場合も、このアイテムを取り出すと、それを持っていたスケルトンは即死する。忍者や暗殺者を目指す者は、<1>スキンハウス本部</1>を巡回する<2>皮剥ぎ盗賊</2>を<3>気絶させ</3>、CPUを取り出して殺し、それから<4>彼らの指導者</4>をベッドからさらうことで、一度も小競り合いをせずに片付けられる。",
+ "It is possible to remove this item without killing the owner by placing them in a <1>Prisoner Cage</1> before retrieving the CPU.": "CPUを取り出す前に持ち主を<1>囚人の檻</1>に入れておけば、殺さずにこのアイテムを取り出すことができる。"
+}

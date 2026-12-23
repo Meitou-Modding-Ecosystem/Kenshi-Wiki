@@ -1,0 +1,9 @@
+{
+ "Flat Shelter": "フラットシェルター",
+ "Picture": "画像",
+ "Tents": "テント",
+ "Camping structures are temporary <1>buildings</1> that can be set up while out travelling. These buildings do not create a <2>player town</2> and therefore do not result in <3>events</3> being drawn to the player. All of the tents require blueprints to be built; the Campfire and Camp Bed do not.": "キャンプ用の建造物は、旅の途中に設置できる一時的な<1>建物</1>である。これらの建物を建てても<2>プレイヤーの町</2>は作られないため、プレイヤーに<3>イベント</3>が引き寄せられることもない。テントはどれも建てるのに青写真が必要だが、キャンプファイヤーとキャンプベッドには要らない。",
+ "<1>Loading screen tip:</1> You can build a tent out of fabrics to protect yourself from acid rain out in the wilds": "<1>ロード画面のヒント：</1>布地でテントを張れば、荒野で酸性雨から身を守ることができます",
+ "Materials cost": "材料費",
+ "A flat shelter commonly used on rooftops of the <1>United Cities</1>. Protects from the rain.": "<1>都市連合</1>の屋上でよく使われる平らな日よけ。雨を防ぐ。"
+}

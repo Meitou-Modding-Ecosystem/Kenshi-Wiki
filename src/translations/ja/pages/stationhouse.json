@@ -1,0 +1,15 @@
+{
+ "Stationhouse": "ステーションハウス",
+ "<1>Article:</1> Stationhouse": "<1>記事：</1>ステーションハウス",
+ "Article: Stationhouse": "記事：ステーションハウス",
+ "Defenses": "防御",
+ "Comparison to Snailhouse": "スネイルハウスとの比較",
+ "Stationhouse Building Info": "ステーションハウスの建物の情報",
+ "The <1>Stationhouse</1> is a big structure that requires <2>Large Building Shells</2> tech and 40 <3>Building Materials</3> to build, same as the <4>Snailhouse</4>. It provides the biggest amount of usable floor space out of the buildings shells which can be built by the player.": "<1>ステーションハウス</1>は大きな建物で、建てるには<4>スネイルハウス</4>と同じく<2>大型の建物の骨組み</2>の技術と<3>建築資材</3> 40 が必要である。プレイヤーが建てられる建物の中で、使える床が最も広い。",
+ "Stationhouses can usually be found in larger cities and commonly functions as HQ, for example for <1>Esata the Stone Golem</1> and <2>Holy Lord Phoenix</2>": "ステーションハウスはふつう大きな街で見られ、<1>ストーンゴレムのエサタ</1>や<2>ホーリーロードフェニックス</2>などの本部として使われていることが多い",
+ "While it may seem that the ramp leading to the entrance of the building could be useful as a defensible choke point, the Stationhouse has the same measly 16 door durability as a <1>Storm House</1>, severely reducing its use as a bunker. In fact, it is slightly less defensible than the Storm House, because the latter’s stairs somewhat restrict the number of enemies who simultaneously can bash at the door, while the Stationhouse provides a large platform for everyone to fit by the door.": "建物の入り口に続く傾斜路は、守りやすい要所として役立ちそうに見えるが、ステーションハウスの扉の耐久度は<1>ストームハウス</1>と同じわずか 16 なので、砦としての価値は大きく下がる。実際、守りやすさはストームハウスよりわずかに劣る。ストームハウスの階段は同時に扉を叩ける敵の数をいくらか制限するが、ステーションハウスには全員が扉のそばに立てる広い足場があるからである。",
+ "If the player is looking for a bunker-style building, <1>Outpost s-IV</1> is the only significant improvement over the regular buildings with its 50 door condition and turret points right over the door (<2>Outpost s-III</2> has 40 door condition but doesn’t allow shooting turrets from the inside).": "砦のような建物を求めているなら、普通の建物より目立って優れているのは<1>アウトポストs-IV</1>だけである。扉の耐久度が 50 で、扉の真上に砲台を置ける場所がある（<2>アウトポストs-III</2>は扉の耐久度が 40 だが、中から砲台を撃つことができない）。",
+ "Main article: <1>Snailhouse</1>": "メイン記事：<1>スネイルハウス</1>",
+ "Asides from being simply bigger, the Stationhouse is a much more standard and utilitarian building than the Snailhouse, but this has more to do with the limitations of the Snailhouse than Stationhouse having specific advantages.": "単に大きいことを除けば、ステーションハウスはスネイルハウスよりもずっと標準的で実用的な建物である。ただしこれは、ステーションハウスに特別な利点があるというより、スネイルハウスの制限によるところが大きい。",
+ "Stationhouse building properties": "ステーションハウスの建物の特性"
+}

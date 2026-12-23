@@ -1,0 +1,16 @@
+{
+ "These are squads which spawn without being tied to a location, camp, or nest. This list is in order of likelihood. Values listed are their relative chance to spawn.": "これらは、場所、キャンプ、巣に結び付かずに出現する部隊である。一覧は出やすい順に並んでいる。示された値は、出現する相対確率である。",
+ "Robot spiders - 20": "Robot spiders - 20",
+ "Drifter solo skeleton": "Drifter solo skeleton",
+ "Cloud Ninjas": "Cloud Ninjas",
+ "Skeleton Killer - 4": "Skeleton Killer - 4",
+ "This zone has the ‘deadlands’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "この地域には「deadlands」の季節がある。季節は有害な<1>天候の影響</1>をもたらすこともあれば、見た目だけのこともある。",
+ "Heavy rain deadlands": "Heavy rain deadlands",
+ "<1>Iron Valleys</1> is an area located north of the <2>Deadlands</2>. Much like the <3>Deadlands</3>, Iron Valleys acts like an environmental barrier because of constant Acid Rain plaguing the area. The area is made harder to traverse because of the rocky valleys it’s named for, but there are some bridges connecting the top portions making it a little easier. The area is also patrolled by <4>Iron Spiders</4>": "<1>アイアンバレー</1>は、<2>デッドランド</2>の北に位置する地域である。<3>デッドランド</3>と同じく、絶え間なく酸性雨が降るため、環境による障壁のような役割を果たしている。名前の由来となった岩だらけの谷のために通り抜けるのはさらに難しいが、上の部分をつなぐいくつかの橋があり、少し楽になっている。この地域は<4>アイアンスパイダー</4>も巡回している",
+ "There are no <1>Major Towns</1> in the Iron Valleys. This zone does not spawn <2>Nests</2> or Camps.": "アイアンバレーには<1>主要な町</1>はない。この地域には<2>巣</2>もキャンプも出現しない。",
+ "A single 0.9x age <1>Iron Spider</1>": "年齢 0.9 倍の<1>アイアンスパイダー</1> 1体",
+ "A single 70 combat stat <1>Tech Hunter</1> Skeleton.": "戦闘ステータス 70 の<1>テックハンター</1>のスケルトン 1体。",
+ "A single 50 combat stat <1>Broken Skeleton</1>": "戦闘ステータス 50 の<1>壊れたスケルトン</1> 1体",
+ "A single 70 combat stat <1>Skeleton</1> <2>Skeleton Drifter</2>": "戦闘ステータス 70 の<1>スケルトン</1>の<2>スケルトンの放浪者</2> 1体",
+ "The water here is acidic so <1>Human</1>, <2>Shek</2>, and most animal characters will be harmed if they attempt to swim. The ground here is 50% acidic, meaning that characters which are not immune to acid and are not wearing shoes will be hurt, but it will not be as severe as in other locations with acidic ground.": "ここの水は酸性なので、<1>人間</1>、<2>シェク</2>、ほとんどの動物のキャラクターは、泳ごうとすると傷つく。地面は 50% の酸性で、酸の影響を受け、靴を履いていないキャラクターは傷つくが、酸性の地面のある他の場所ほどひどくはない。"
+}

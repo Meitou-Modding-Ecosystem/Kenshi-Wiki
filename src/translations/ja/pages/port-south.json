@@ -1,0 +1,22 @@
+{
+ "1x Noble Slave Boss Wada (5)": "1x Noble Slave Boss Wada (5)",
+ "3x Work Camp Gate Guard (3)": "3x Work Camp Gate Guard (3)",
+ "3x Slave Shop Workers (2)": "3x Slave Shop Workers (2)",
+ "1x Stone Camp Shop (2)": "1x Stone Camp Shop (2)",
+ "1x Small Generator Shack (0)": "1x Small Generator Shack (0)",
+ "0x Slaver Storage Guard (0)": "0x Slaver Storage Guard (0)",
+ "<1>Noble House</1> (<2>Outpost s-III</2>": "<1>貴族の家</1>（<2>アウトポストs-III</2>",
+ "<1>L-House</1> (Slave Traders)": "<1>Lハウス</1>（奴隷トレーダー）",
+ "Power Station Small (Small Shack)": "小さな発電所（小屋(小)）",
+ "Quarry Mines (including outside the walls)": "採石場の鉱山（壁の外のものを含む）",
+ "<1>Port South</1> is a town controlled by <2>Slave Traders</2>. Despite being called a “port,” this town is essentially a <3>Stone Camp</3> because it contains many <4>stone mines</4> and is largely concentrated on producing raw stone and raw ore (alongside the fact that it doesn’t even have a harbor). <5>Slave Master Wada</5> lives here in a <6>Noble House</6>. You can find this town by venturing to “middle” of the eastern seashore of <7>the Great Desert</7> or by acquiring and reading the <8>Map</8> of the United Cities (Central Territories).": "<1>ポート・サウス</1>は、<2>奴隷トレーダー</2>が支配する町である。「ポート（港）」と呼ばれているが、多くの<4>石鉱山</4>があり、主に原石と鉱石の生産に集中しているため（港さえないことに加えて）、この町は実質的に<3>ストーンキャンプ</3>である。<5>奴隷マスター・ワダ</5>がここの<6>貴族の家</6>に住んでいる。この町は、<7>グレート・デザート</7>の東の海岸の「中ほど」へ行くか、都市連合の<8>地図</8>（中央領土）を手に入れて読むと見つけられる。",
+ "This Slave Camp provides supply lines to <1>Bark</1> and <2>Heft</2>": "この奴隷キャンプは、<1>バーク</1>と<2>ヘフト</2>への補給線となっている",
+ "Player can buy/free slaves from the multiple Slave Shops at this location. Players could also sell some captives to Slave Shops to earn a decent number of cats. <1>Skimmers</1> frequently attack this town.": "プレイヤーは、この場所にある複数の奴隷店から奴隷を買い、解放することができる。捕虜を奴隷店に売って、かなりのキャットを稼ぐこともできる。<1>スキマー</1>がこの町をよく襲う。",
+ "There is also another “port” in The Great Desert**,** called <1>Port North</1> and it is controlled by <2>Lady Kana</2>": "グレート・デザートには<1>ポート・ノース</1>というもう1つの「港」もあり、<2>レディー・カナ</2>が支配している",
+ "<1>Slaver Bar</1> (<2>Outpost s-IV</2>": "<1>奴隷屋のバー</1>（<2>アウトポストs-IV</2>",
+ "<1>Stone Mine</1> VI": "<1>石鉱山</1> VI",
+ "Note, that if you visit Port South after killing Wada, but before achieving the Empire Peasants/Prosperous prerequisites, Port South will remain permanently destroyed.": "ワダを殺害した後、帝国の百姓/繁栄の条件を満たす前にポート・サウスを訪れると、ポート・サウスは永久に破壊されたままになるので注意。",
+ "Despite being called a port, Port South is close to but does not have direct access to the sea.": "港と呼ばれているが、ポート・サウスは海に近いものの、直接海には出られない。",
+ "Engine limitations preventing ships being in game despite existing in the lore leaves many unanswered questions about this settlement. The presence of <1>Slave Traders</1> could imply that slaves are being imported from the <2>Slave Markets</2> via ship and then delivered via <3>Slaver Caravans</3>, but it is also possible that the name serves a ceremonial purpose rather than a practical one inherited from the times of <4>Kenshi 2</4>, when sea levels were increased and maritime technology was significantly more advanced, which would make it little more then a glorified <5>Stone Camp</5>": "伝承には船が存在するのに、エンジンの制約でゲーム内に登場しないため、この集落については多くの疑問が答えられないまま残っている。<1>奴隷トレーダー</1>がいることは、奴隷が<2>奴隷マーケット</2>から船で運び込まれ、その後<3>奴隷屋のキャラバン</3>で届けられていることをほのめかしているのかもしれない。しかし、海面が上昇し、海事技術がはるかに進んでいた <4>Kenshi 2</4> の時代から受け継いだ、実用ではなく儀礼的な名前である可能性もあり、その場合は、立派な名前の付いた<5>ストーンキャンプ</5>にすぎないことになる",
+ "<1>Port South</1> was a United Cities location in the <2>Alpha version</2> of the game.": "<1>ポート・サウス</1>は、ゲームの<2>アルファ版</2>では都市連合の場所だった。"
+}

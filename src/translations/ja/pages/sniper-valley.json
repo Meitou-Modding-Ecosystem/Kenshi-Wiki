@@ -1,0 +1,17 @@
+{
+ "I don't like this place, feels like I'm being watched.": "ここは嫌な感じだ、見られている気がする。",
+ "These are squads which spawn without being tied to a location, camp, or nest. This list is in order of likelihood. Values listed are their relative chance to spawn.": "これらは、場所、キャンプ、巣に結び付かずに出現する部隊である。一覧は出やすい順に並んでいる。示された値は、出現する相対確率である。",
+ "We should run.": "走ったほうがいい。",
+ "<1>Sniper Valley</1> is a zone in the southeastern corner of the continent, near the <2>Ashlands</2>": "<1>スナイパーバレー</1>は、大陸の南東の隅、<2>アッシュランド</2>の近くにある地域である",
+ "It’s likely named after its frequent presence of <1>Sniperbots</1>. It’s also notable for being one of the few regions where <2>Leviathans</2> may be present.": "その名前は、<1>スナイパーボット</1>が頻繁に現れることに由来すると思われる。また、<2>リバイアサン</2>がいる可能性のある数少ない地方の1つとしても知られる。",
+ "There are no <1>Major Towns</1> or <2>Minor Outposts</2> in Sniper Valley. This zone does not spawn <3>Nests</3> or Camps.": "スナイパーバレーには<1>主要な町</1>、<2>小さなアウトポスト</2>はない。この地域には<3>巣</3>もキャンプも出現しない。",
+ "A single <1>Sniperbot</1>": "<1>スナイパーボット</1> 1体",
+ "A single 0.7x to 0.8x age Black Gorillo.": "年齢 0.7～0.8 倍のブラックゴリロー 1匹。",
+ "1 to 12 0.7x to 0.9x age Goats, with 0 to 2 0.0 to 0.2x age Goats.": "年齢 0.7～0.9 倍のヤギ 1～12匹と、年齢 0.0～0.2 倍のヤギ 0～2匹。",
+ "3 to 20 Scavengers.": "スカベンジャー 3～20人。",
+ "A single 0.9x to 1.0x age Leviathan.": "年齢 0.9～1.0 倍のリバイアサン 1匹。",
+ "1 to 2 Crab Raiders, with a 0.9x to 1.1x age Crab.": "クラブレイダー 1～2人と、年齢 0.9～1.1 倍のクラブ 1匹。",
+ "This zone has the ‘Volcano Zone’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "この地域には「Volcano Zone」の季節がある。季節は有害な<1>天候の影響</1>をもたらすこともあれば、見た目だけのこともある。",
+ "Player characters who run linearly or are idling may be shot by a nearby, unnoticed Sniperbot. It is recommended to either micromanage constantly, wear heavy armour to reduce damage or keep an eye out for any bots that may be nearby to prevent their characters from being severely injured.": "まっすぐ走っているキャラクターや、じっとしているキャラクターは、近くにいる気づいていないスナイパーボットに撃たれることがある。キャラクターが重傷を負うのを防ぐため、常に細かく操作するか、重い防具を着けてダメージを減らすか、近くにボットがいないか目を配ることを勧める。",
+ "If an NPC using a ranged weapon is not on screen they reload at a fraction of their normal speed. In many cases even after their weapon is loaded, they will not fire at all. By zooming in your camera and facing it down you can avoid sniper fire with ease. If doing so be wary not to run face first into the Skin Bandits from Sonorous Dark.": "遠距離武器を使うNPCは、画面に映っていないと、通常の数分の一の速さでしか装填しない。多くの場合、装填が終わってもまったく撃ってこない。カメラを拡大して下に向ければ、狙撃を簡単に避けられる。ただし、そうするときは、ソノラスダークから来た皮剥ぎ盗賊に真正面から突っ込まないよう注意すること。"
+}

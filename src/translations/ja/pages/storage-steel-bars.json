@@ -1,0 +1,4 @@
+{
+ "This container can hold a total of 25 <1>Steel Bars</1>": "この容器には、合計 25 の<1>鋼鉄地金</1>を入れられる",
+ "This storage container was introduced in version 0.59.1 of Kenshi. Prior to that update the only way to store steel bars was to place them in a Storage Chest. This made automation of crafting more difficult because the player would have had to micromanage the input of steel bars or rely on the slow production of a <1>Steel Refinery</1>. Initially the description for Storage: Steel Bars was the same as for the <2>Storage: Ore</2>. Back in version 0.59.1 there was no maximum capacity of steel bars that could be stored, but it was introduced later.": "この収納容器は、Kenshi のバージョン 0.59.1 で導入された。それより前は、鋼鉄地金を保管するには収納チェストに入れるしかなかった。鋼鉄地金の投入を細かく管理するか、<1>製鋼機</1>の遅い生産に頼るしかなかったため、製作の自動化が難しかった。当初、鋼鉄地金の収納容器の説明は<2>収納容器：鉄鉱石</2>と同じだった。バージョン 0.59.1 の当時は、保管できる鋼鉄地金の数に上限がなかったが、後に導入された。"
+}

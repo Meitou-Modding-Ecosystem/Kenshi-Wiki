@@ -1,0 +1,13 @@
+{
+ "Anybody ever disrespects you - I'll kill 'em!": "Хто тебе зневажить — уб'ю!",
+ "<1>Drifters</1> are randomly-named members of several factions. Depending on their squad they can be part of the: <2>Drifters</2>, <3>Tech Hunters</3>, <4>Mongrel</4>, <5>Flotsam Ninjas</5>, <6>Holy Nation Outlaws</6>, and <7>Vagrants</7>. They can be found squatting in many towns as well as patrolling some zones. Their race is randomly determined by their faction.": "<1>Мандрівники</1> — члени кількох фракцій з випадковими іменами. Залежно від загону вони можуть належати до: <2>Мандрівників</2>, <3>Техномисливців</3>, <4>Монгрела</4>, <5>Ніндзя Флотсам</5>, <6>Вигнанців Священної Нації</6> і <7>Волоцюг</7>. Вони тиняються в багатьох містах і патрулюють деякі зони. Їхня раса випадково визначається фракцією.",
+ "Drifters that are members of the Tech Hunters can be recruited as bodyguards and outpost guards for the same rate as members of the <1>Mercenary Guild</1>": "Мандрівників, що належать до Техномисливців, можна найняти як охоронців і вартових аванпосту за ту саму ціну, що й членів <1>Гільдії найманців</1>",
+ "They have a 4% chance of having a bounty ranging from 1 to 4000 Cats.": "Вони мають 4% шансу мати нагороду від 1 до 4000 кетів.",
+ "Drifter characters have a chance of triggering recruitment dialogue if they are healed by the player. They have a random <1>Personality</1> but are more likely to be recruited if Honorable. After being recruited, they will have the “Player TOUGH Merc” dialogue package.": "Персонажі-мандрівники мають шанс почати діалог вербування, якщо гравець їх вилікує. Мають випадкову <1>особистість</1>, але їх імовірніше вдасться завербувати, якщо вона шляхетна. Після вербування матимуть пакет діалогів «Player TOUGH Merc».",
+ "They have <1>NPC Shopping Behavior</1> and can potentially purchase <2>Basic First Aid Kit</2>, <3>Bread</3>, <4>Cactus Rum</4>, <5>Splint Kit</5>, and <6>Water</6> items.": "Вони мають <1>поведінку NPC у покупках</1> і можуть купувати <2>прості аптечки</2>, <3>хліб</3>, <4>кактусовий ром</4>, <5>набори шин</5> і <6>воду</6>.",
+ "Drifter characters can potentially be residents of these locations:": "Персонажі-мандрівники можуть бути жителями цих місць:",
+ "<1>Heng</1> - Empire Peasants": "<1>Хенг</1> — Селяни Імперії",
+ "<1>Rebirth</1> - Holy Nation Outlaws": "<1>Відродження</1> — Вигнанці Священної Нації",
+ "<1>Stoat</1> - Empire Peasants": "<1>Горностай</1> — Селяни Імперії",
+ "Squads of Drifter characters have a chance at patrolling these zones:": "Загони персонажів-мандрівників мають шанс патрулювати ці зони:"
+}

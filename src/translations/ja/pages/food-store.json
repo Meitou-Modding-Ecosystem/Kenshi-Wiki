@@ -1,0 +1,11 @@
+{
+ "Food Store": "食料保管庫",
+ "<1>Article:</1> Food Store": "<1>記事：</1>食料保管庫",
+ "Article: Food Store": "記事：食料保管庫",
+ "The <1>Food Store</1> is a <2>storage</2> container which exclusively contains <3>Food</3> items. Players can construct this building after researching <4>Item Storage (Tech)</4>. It can be used to automate the <5>Hunger</5> management of the units inside a <6>player-owned outpost</6> or <7>building in town</7>": "<1>食料保管庫</1>は、<3>食料</3>のアイテムだけを入れる<2>収納容器</2>である。この建物は、<4>アイテムの収納容器（技術）</4>を研究すると建てられる。<6>プレイヤーのアウトポスト</6>や<7>町の建物</7>の中にいるユニットの<5>空腹</5>の管理を自動化するのに使える",
+ "This container has a storage space of <1>18x18</1> squares and a stacking multiplier of 4.": "この容器の収納の広さは <1>18x18</1> マスで、重ねられる数の倍率は 4 である。",
+ "This structure is one of several storage containers that player characters can be assigned to <1>auto-haul</1> resources into, though sometimes with mixed results.": "この建造物は、プレイヤーキャラクターに資源の<1>自動運搬</1>を割り当てられる収納容器の 1 つだが、うまくいかないこともある。",
+ "Hungry player characters will automatically move to this storage and take the food items for consumption; a trait shared with the <1>Bread Basket</1>. Unlike the bread basket, this container cannot hold bread, though characters can still store almost every other food item.": "空腹のプレイヤーキャラクターは自動でこの収納のところへ行き、食料を取って食べる。この特徴は<1>パン用のバスケット</1>と共通である。パン用のバスケットとは違ってパンは入れられないが、ほかの食料はほぼすべて保管できる。",
+ "Humorously enough, characters will sometimes still prioritize eating out of the food store over their current task - even if their hunger stat is more than fully satisfied. This can cause minor problems for players utilizing automation in their outposts and living spaces, especially if their squad is munching on food faster than they can stockpile it.": "おかしなことに、空腹が十分すぎるほど満たされていても、キャラクターが今の仕事より食料保管庫の食べ物を食べることを優先する場合がある。アウトポストや住まいで自動化を使っているプレイヤーにとっては、特に部隊が蓄えるより速く食料を食べているとき、ちょっとした問題になりうる。",
+ "Food Store building properties": "食料保管庫の建物の特性"
+}

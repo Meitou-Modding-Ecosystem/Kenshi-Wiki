@@ -1,0 +1,10 @@
+{
+ "place": "置く",
+ "Requires <1>Large Defensive Walls</1> research to be built.": "建てるには<1>大型防護壁</1>の研究が必要。",
+ "Requires <1>Strong Defensive Walls</1> research to be built.": "建てるには<1>強化された防護壁</1>の研究が必要。",
+ "Materials Needed to Create": "作るのに必要な材料",
+ "Tier II defensive wall ramp that allow access to your walls for <1>turret</1> usage.": "<1>砲台</1>を使うために壁の上へ上がれるようにする、第 2 段階の防護壁用の傾斜路。",
+ "Requires <1>Defensive Walls</1> research to be built.": "建てるには<1>防護壁</1>の研究が必要。",
+ "Tier III defensive wall ramp that allow access to your walls for <1>turret</1> usage.": "<1>砲台</1>を使うために壁の上へ上がれるようにする、第 3 段階の防護壁用の傾斜路。",
+ "Tier IV defensive wall ramp that allow access to your walls for <1>turret</1> usage.": "<1>砲台</1>を使うために壁の上へ上がれるようにする、第 4 段階の防護壁用の傾斜路。"
+}

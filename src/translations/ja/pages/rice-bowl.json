@@ -1,0 +1,11 @@
+{
+ "Rice Bowl": "米料理",
+ "<1>Article:</1> Rice Bowl": "<1>記事：</1>米料理",
+ "Article: Rice Bowl": "記事：米料理",
+ "<1>Rice Bowl</1> is a <2>food</2> item which can be purchased from relevant traders or created in a <3>Cooking Stove</3>. This food is easiest to find in <4>The Swamp</4>, where <5>Riceweed</5> is abundant.": "<1>米料理</1>は、関連する商人から買うか、<3>コンロ</3>で作ることができる<2>食料</2>アイテムである。この食料が最も見つけやすいのは、<5>稲</5>が豊富な<4>スワンプ</4>である。",
+ "Riceweed is the single most water-hungry crop in the game, with Hydroponics making it only slightly less bad. This doesn’t matter so long as the crops are grown outdoors in rainy environments, but a whole barrel of <1>Water</1> for a meager 25Nu makes Rice Bowls an absolute water-guzzling monster of food.": "稲はゲームの中で断然、最も水を必要とする作物で、水耕栽培でもわずかにましになるだけである。雨の多い環境の屋外で育てる限りは問題にならないが、わずか 25Nu のために<1>水</1>を1樽も使うため、米料理は水をがぶ飲みする怪物のような食料である。",
+ "It is recommended to not eat Rice outright but to instead farm <1>Greenfruit</1> as well to make <2>Gohan</2> instead, which if grown in rainy environments, uses no Water at all.": "米をそのまま食べず、代わりに<1>グリーンフルーツ</1>も育てて<2>ご飯</2>を作ることが勧められる。雨の多い環境で育てれば、水をまったく使わない。",
+ "Initially, this item had an identical icon to <1>Gohan</1>. That icon was a top view of a closed lid on the container used to hold food.": "当初、このアイテムのアイコンは<1>ご飯</1>と同じだった。そのアイコンは、食料を入れる容器の閉じた蓋を上から見たものだった。",
+ "Rice Bowl facts": "米料理の情報",
+ "Rice Bowl table": "米料理の表"
+}

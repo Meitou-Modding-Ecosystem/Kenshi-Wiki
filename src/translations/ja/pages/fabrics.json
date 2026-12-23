@@ -1,0 +1,14 @@
+{
+ "Fabric Loom (hemp)": "織機(麻)",
+ "Ninja Mask": "ニンジャマスク",
+ "Fog Mask": "フォグマスク",
+ "Mask Type III": "防護マスクlll",
+ "Plate Jacket": "プレートジャケット",
+ "Swamp Ninja Mask": "スワンプニンジャのマスク",
+ "<1>Fabrics</1> are a versatile item used in the creation of <2>Armour</2>, <3>Clothing</3>, <4>Medical Items</4>, and <5>Weapons</5>": "<1>布地</1>は、<2>防具</2>、<3>衣類</3>、<4>医療アイテム</4>、<5>武器</5>の製作に使われる、用途の広いアイテムである",
+ "Fabrics can be produced (using either <1>Hemp</1> or <2>Cotton</2>) at a <3>Fabric Loom</3> and stored in a <4>Fabric Chest</4>. The average cost (Assuming purchasing the materials to make Fabrics) is c.450 if using Cotton and c.57 if using Hemp.": "布地は、（<1>麻</1>か<2>綿花</2>を使って）<3>織機(麻)</3>で生産し、<4>布地用チェスト</4>に保管できる。平均の費用は（布地の材料を買うと仮定して）、綿花を使う場合は 450 キャット、麻を使う場合は 57 キャットである。",
+ "Station details: <1>Clothing Bench</1>": "作業台の詳細：<1>衣類製作用の作業台</1>",
+ "NA": "なし",
+ "All Weapons made from Weapons Bench II and Weapons Bench III": "武器製作台IIと武器製作台IIIで作るすべての武器",
+ "<1>Fabric Loom (hemp)</1><2/>Hemp Auto-Loom": "<1>織機(麻)</1><2/>麻用自動織機"
+}

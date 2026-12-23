@@ -1,0 +1,9 @@
+{
+ "[Model # Mk I]": "[Model # Mk I]",
+ "[Model # Mk II]": "[Model # Mk II]",
+ "This item’s blueprint is not available as loot at any location.": "このアイテムの青写真は、どの場所でも戦利品として手に入らない。",
+ "<1>Jittes</1>, along with their larger counterpart the <2>Heavy Jitte</2>, are <3>Blunt weapons</3> that inflict <4>Stun Damage</4> and an extremely minor amount of cut damage/blood loss classifying them as a non-lethal weapon. This allows you to subdue and capture bandit leaders without the risk of them dying from wound degeneration or blood loss.": "<1>十手</1>は、大型の<2>重十手</2>と同じく、<4>気絶ダメージ</4>と、ごくわずかな斬撃ダメージと出血を与える<3>打撃武器</3>で、非殺傷の武器に分類される。そのため、傷の悪化や出血で死なせる危険を冒さずに、盗賊の頭を取り押さえて捕まえることができる。",
+ "The <1>Cross</1>-version of this weapon can be found on <2>The Vault Warden</2> in <3>Tengu’s Vault</3>": "この武器の<1>クロス</1>版は、<3>テング収監所</3>の<2>収監所の監督者</2>が持っている",
+ "Jitte [Model # Mk I]": "十手 [Model # Mk I]",
+ "Jitte [Model # Mk II]": "十手 [Model # Mk II]"
+}

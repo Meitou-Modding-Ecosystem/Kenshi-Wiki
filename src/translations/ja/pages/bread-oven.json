@@ -1,0 +1,9 @@
+{
+ "Bread Oven": "パン焼きオーブン",
+ "<1>Article:</1> Bread Oven": "<1>記事：</1>パン焼きオーブン",
+ "Article: Bread Oven": "記事：パン焼きオーブン",
+ "The <1>Bread Oven</1> is used to cook <2>Bread</2>. Players can construct this building after researching <3>Baking</3>": "<1>パン焼きオーブン</1>は、<2>パン</2>を焼くのに使う。この建物は、<3>パン焼き技術</3>を研究すると建てられる",
+ "The process is automatic, only requires hauling to/from and does not require any skill to use.": "工程は自動で、運び入れと運び出しが必要なだけであり、使うのに技能は要らない。",
+ "Bread Oven building properties": "パン焼きオーブンの建物の特性",
+ "Bread Oven table": "パン焼きオーブンの表"
+}

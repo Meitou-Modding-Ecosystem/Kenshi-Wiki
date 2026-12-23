@@ -1,0 +1,16 @@
+{
+ "Robotic Side": "ロボットの側",
+ "Holy Nation Side": "ホーリーネーションの側",
+ "<1>Narko’s Trap</1> is a <2>Minor Outpost</2> controlled by <3>The Holy Nation</3>. Due to their hatred and fear of ancient technologies, the Holy Nation have set up a small military outpost around the only known ancient laboratory in their territory, to prevent would-be thieves and tech hunters from purloining the forbidden knowledge within.": "<1>ナルコの罠</1>は、<3>ホーリーネーション</3>が支配する<2>小さなアウトポスト</2>である。ホーリーネーションは古代の技術を憎み、恐れているため、泥棒やテックハンターが中の禁断の知識を盗み出すのを防ごうと、領土内で知られている唯一の古代の研究所の周りに、小さな軍のアウトポストを設けている。",
+ "This location can be discovered by travelling here or through reading the <1><2>Secret Holy Nation Documents</2></1>": "この場所は、ここまで旅をするか、<1><2>ホーリーネーションの機密文書</2></1>を読むと発見できる",
+ "The location itself consists of two parts: the Holy Nation military base manned by <1>unique paladins</1>, who will immediately attack and remove any intruders and/or Agents of Narko from the premises, and, more importantly, an <2>Ancient Tech Lab</2> called <3>Narko’s Evil Tower</3>": "この場所は2つの部分から成る。1つは<1>ユニークなパラディン</1>が守るホーリーネーションの軍事基地で、侵入者やナルコの手先をただちに攻撃し、敷地から追い出す。もう1つの、より重要なのが、<3>ナルコの邪悪な塔</3>と呼ばれる<2>古代の技術研究所</2>である",
+ "The lab itself is walled in and is home to hostile <1>Security Spiders</1>, which can be defeated, snuck past, or left for any paladins in pursuit. Aside from the normal ancient lab loot, the tower has a high amount of possible <2>Research Artifacts</2>, including <3>AI Cores</3>, as well as a guaranteed <4>Map of the Ashlands</4>": "研究所そのものは壁に囲まれ、敵対的な<1>警備スパイダー</1>がいる。これは倒しても、忍んで通り抜けても、追ってくるパラディンに任せてもよい。通常の古代の研究所の戦利品のほか、この塔には<3>AIコア</3>を含む<2>研究材料</2>が大量に出現する可能性があり、<4>アッシュランドの地図</4>は必ず手に入る",
+ "Note that due to the proximity of this location to the <1>Deadlands</1>, characters can get hit by acid rain if they accidentally move too far.": "この場所は<1>デッドランド</1>に近いため、うっかり離れすぎるとキャラクターが酸性雨に打たれることがあるので注意すること。",
+ "Border between <1>Skinner's Roam</1> and <2>Iron Valleys</2>": "<1>スキナーズ・ローム</1>と<2>アイアンバレー</2>の境界",
+ "[Model # Mk III] - <1>Iron Stick</1>": "[Model # Mk III]（Mk 0） - <1>鉄の棒</1>",
+ "[Model # Mk I] - <1>Jitte</1>": "[Model # Mk I] - <1>十手</1>",
+ "[Model # Mk I] - <1>Falling Sun</1>": "[Model # Mk I] - <1>フォーリング・サン</1>",
+ "If the player is allied with The Holy Nation (50+ relations), the players squad can get inside <1>Narko’s Evil Tower</1> without repercussions.": "プレイヤーがホーリーネーションと同盟している場合（関係 50 以上）、プレイヤーの部隊は咎められることなく<1>ナルコの邪悪な塔</1>の中に入ることができる。",
+ "This place is one of the few places (like <1>Watchtower</1>) of <2>The Holy Nation</2> that has no overrides, the inhabitants will stay the same regardless of the status <3>of</3> <4>their</4> <5>leaders</5>": "ここは（<1>監視塔</1>のように）オーバーライドのない、<2>ホーリーネーション</2>の数少ない場所の1つで、<4>勢力の</4><5>リーダー</5><3>の</3>状態にかかわらず、住人は変わらない",
+ "You can bypass the wall and avoid fighting the Paladins by placing a <1>Camp Bed</1> on the other side of the wall, as close to it as possible. Then lie down in the bed to pass through the wall. A good place to do this is near the ramp at <2>Narko’s Evil Tower</2>": "壁の反対側の、できるだけ壁に近いところに<1>キャンプベッド</1>を置けば、壁を越えてパラディンとの戦いを避けることができる。ベッドに横になると壁を通り抜けられる。<2>ナルコの邪悪な塔</2>の斜面の近くが、これを行うのに良い場所である"
+}

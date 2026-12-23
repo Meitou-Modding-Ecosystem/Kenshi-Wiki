@@ -1,0 +1,12 @@
+{
+ "Need a merc?": "Потрібен найманець?",
+ "Merc shop": "Крамниця найманців",
+ "<1>Mercenary Captains</1> are commanders within the <2>Mercenary Guild</2>. They can be found inside the bars in towns and waystations or wandering from town to town.": "<1>Капітани найманців</1> — командири в <2>Гільдії найманців</2>. Їх можна знайти в барах міст і придорожніх станцій або коли вони переходять з міста в місто.",
+ "<1>Mercenary Captains</1> are the representatives of their mercenary squad. Speaking to them allows you to hire them and whoever is following them as bodyguards (c.2,000 per day, max 2 days) or outpost protectors (c.1,000 per day, max 8 days).": "<1>Капітани найманців</1> — представники своїх загонів найманців. Розмова з ними дає змогу найняти їх і всіх, хто йде за ними, як охоронців (близько 2 000 на день, максимум 2 дні) чи захисників аванпосту (близько 1 000 на день, максимум 8 днів).",
+ "Job's finished, time to go.": "Роботу закінчено, час іти.",
+ "Uhhh... guess you're not conscious... heh.": "Е-е... здається, ти непритомний... хе.",
+ "...can't just leave you in the dirt...": "...не можна ж просто лишити тебе в пилюці...",
+ "Fine, I'll guard you a little longer...": "Гаразд, поохороняю тебе ще трохи...",
+ "Mercenary Captain guarding downed client": "Капітан найманців охороняє клієнта, що впав",
+ "<1>Mercenary Captains</1>, depending on <2>Personality</2>, may continue bodyguarding the lone (one person in squad) player for an additional 6 hours if the player is down when the contract expires. Honorable and Dumb personalities will always do this regardless of squad size, but Traitorous personalities never will.": "<1>Капітани найманців</1> залежно від <2>особистості</2> можуть охороняти гравця-одинака (одна людина в загоні) ще 6 годин, якщо гравець лежить, коли закінчується контракт. Шляхетні й тупі особистості завжди так роблять незалежно від розміру загону, а зрадливі ніколи."
+}

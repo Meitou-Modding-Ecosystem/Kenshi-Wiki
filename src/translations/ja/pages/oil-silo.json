@@ -1,0 +1,7 @@
+{
+ "Oil Drill Construction Info": "石油掘削機の建設の情報",
+ "Related Buildings": "関連する建物",
+ "Estimated Build Time - 1 Hours": "建築時間の目安 - 1 時間",
+ "As of version 1.0.0 the <1>Oil Silo</1> is currently not implemented in the base game. It is however possible to access and build the <2>Oil Silo</2> by using the in-game editor (Shift + F12). This building can be found under the ‘Mining’ section in the build menu.": "バージョン 1.0.0 の時点では、<1>収納容器：燃料</1>は本体のゲームに実装されていない。ただし、ゲーム内エディター（Shift + F12）を使えば、<2>収納容器：燃料</2>を呼び出して建てることができる。この建物は、建築メニューの「採掘」の項目にある。",
+ "Although certain building types like the Generator require fuel, the <1>Oil Silo</1> is not used in the process.": "発電機などの一部の建物は燃料を必要とするが、その過程で<1>収納容器：燃料</1>は使われない。"
+}

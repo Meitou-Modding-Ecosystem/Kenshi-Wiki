@@ -1,0 +1,7 @@
+{
+ "<1>Fabric Loom (cotton)</1> is a <2>crafting</2> building which converts <3>cotton</3> into <4>fabrics</4>. A <5>fabric loom</5> produces <6>fabrics</6>, which can be used in the production of <7>armour</7>, <8>clothing</8>, and <9>weapons</9>. Players can construct this building after researching <10>Fabric Manufacture</10>": "<1>織機(綿花)</1>は、<3>綿花</3>を<4>布地</4>に変える<2>製作</2>用の建物である。<5>織機</5>が作る<6>布地</6>は、<7>防具</7>、<8>衣類</8>、<9>武器</9>の製作に使える。この建物は、<10>布地の製作</10>を研究すると建てられる",
+ "Using the Fabric Loom makes use of and improves the <1>labouring</1> stat.": "織機を使うと、<1>労働</1>のステータスが使われ、同時に鍛えられる。",
+ "Manufactures raw fabric from cotton.": "綿花から布地を生産する。",
+ "Fabric Loom (cotton) can be upgraded to Cotton Auto-Loom after researching <1>Automatic Loom (Cotton)</1>": "<1>自動織機(綿花)</1>を研究すると、綿花用の織機を綿花用の自動織機にアップグレードできる",
+ "There’s a similar building utilising a different plant - <1>Fabric Loom (hemp)</1>": "別の植物を使う、よく似た建物もある - <1>織機(麻)</1>"
+}

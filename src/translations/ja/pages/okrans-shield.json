@@ -1,0 +1,21 @@
+{
+ "Gate Guards and Patrols": "門衛と巡回部隊",
+ "FCS Values (priority)": "FCS の値（優先順位）",
+ "x2 Holy Gate Guards (9 <1>Holy Sentinels</1>": "x2 Holy Gate Guards（<1>ホーリーネーションの歩哨</1> 9人",
+ "Subsections of FCS Values (priority)": "「FCS の値（優先順位）」の小見出し",
+ "<1>Okran’s Shield</1> is a heavily fortified settlement meant to guard the eastern approach to Holy Nation territory. It is bisected by a fortified chokepoint that cuts the town into two parts. It’s possible to sneak past the settlement through a narrow mountain pass to the north, or by traveling through the dangerous Iron Valleys to the south.": "<1>オクラン・シールド</1>は、ホーリーネーション領への東からの進入路を守る、厳重に要塞化された集落である。要塞化された隘路が町を2つに分けている。北の狭い山道を通るか、南の危険なアイアン・バレーを抜ければ、集落を忍んで通り過ぎることができる。",
+ "Holy Nation patrols often pass through the Okran’s Shield in both directions. <1>High Inquisitor Valtena</1> can be found in the Barracks at this location. Killing or kidnapping him results in a <2>Town Override</2> of this location.": "ホーリーネーションの巡回部隊が、オクラン・シールドを両方向によく通り抜ける。この場所の兵舎には<1>高位審問官ヴァルテナ</1>がいる。彼を殺害または誘拐すると、この場所の<2>町のオーバーライド</2>が起こる。",
+ "In the ‘middle’ of this military post, a ‘bridge’ can be seen mounted with several Crossbows, likely built as a defensive position to prevent enemy forces (predominantly <1>United Cities</1>) to capture this military hardpoint with ease.": "この軍事拠点の「中央」には、いくつかのクロスボウを備えた「橋」が見える。おそらく、敵軍（主に<1>都市連合</1>）がこの軍事上の要所を簡単に占領するのを防ぐための、防御陣地として築かれたのだろう。",
+ "There are at least 3 Holy Army Patrols found as bar squads in this area.": "この地域には、バーの部隊として少なくとも3つのホーリーネーション軍の巡回部隊がいる。",
+ "At the right side of this military headquarters, (when looking towards the Eastern direction) a <1>Holy Hospital</1> can be seen, presumably built to tend to and heal the wounded and/or sick soldiers. Several incinerators can be seen on both sides, likely built for the purpose of incinerating corpses of fallen soldiers from either side.": "（東の方角を向いて）この軍の本部の右側には<1>ホーリーネーションの病院</1>が見える。おそらく、負傷したり病気になったりした兵士を手当てし、治すために建てられたものだろう。両側にはいくつかの焼却炉が見える。どちらかの側の戦死した兵士の遺体を火葬するために造られたと思われる。",
+ "Border between <1>Skinner's Roam</1>, <2>Iron Valleys</2> and <3>Arm of Okran</3>": "<1>スキナーズ・ローム</1>、<2>アイアンバレー</2>、<3>アーム・オブ・オクラン</3>の境界",
+ "Ruined <1>Small Shack</1> x3": "廃墟の<1>小屋(小)</1> x3",
+ "Ruined <1>Stormhouse</1> x2": "廃墟の<1>ストームハウス</1> x2",
+ "x1 Inquisitorium (<1>Valtena</1>": "x1 Inquisitorium（<1>ヴァルテナ</1>",
+ "<1>Okran’s Shield</1> can be affected by multiple <2>World States</2> to produce the following <3>Town Overrides</3>. If all override condition can be achieved at the same time, it goes from Empire > Destroyed > Shek Kingdom > Reavers.": "<1>オクラン・シールド</1>は、複数の<2>ワールドステート</2>の影響を受けて、次の<3>町のオーバーライド</3>が起こることがある。すべてのオーバーライドの条件が同時に満たされた場合は、帝国 > 破壊済み > シェク王国 > リーバーの順になる。",
+ "Prospecting reveals that this town is built in ‘NONE’ zone.": "資源調査をすると、この町が「NONE」の地域に築かれていることがわかる。",
+ "If the <1>Shek Kingdom</1> takes over Okran’s Shield (being allied to the player) and then <2>Emperor Tengu</2> is killed or imprisoned, the location switches to the <3>Destroyed</3> override since it is not tied <4>Esata</4>’s <5>world state</5>": "<1>シェク王国</1>が（プレイヤーと同盟して）オクラン・シールドを占領し、その後<2>皇帝テング</2>が殺害または投獄されると、<4>エサタ</4>の<5>ワールドステート</5>に結び付いていないため、この場所は<3>破壊済み</3>のオーバーライドに変わる",
+ "This could be reasonably explained that after <1>United Cities</1> is destroyed, the Shek don’t need to prevent the Empire’s infiltration into the grasslands anymore or have no one else to properly raid, and abandoned this region as a result.": "これは、<1>都市連合</1>が滅びた後、シェクには帝国が草原地帯に侵入するのを防ぐ必要がなくなったか、まともに襲撃する相手がいなくなり、その結果この地方を放棄した、と考えれば筋が通る。",
+ "The Shek Kingdom override likely forgot to check about the state of either <1>Phoenix</1> or <2>Seta</2>, since SK forces shouldn’t be able to capture Okran’s Shield without first at least penetrating HN’s Southern border.": "シェク王国の軍は、少なくとも先にホーリーネーションの南の国境を突破しない限り、オクラン・シールドを占領できるはずがない。したがって、シェク王国のオーバーライドは、<1>フェニックス</1>か<2>セタ</2>の状態を確認するのを忘れている可能性が高い。",
+ "It is possible to do some limited level of penetration in cases of <1>Seto</1> or <2>Esata’s</2> death, but it would require them to significantly strain their population going to the point of <3>depopulation</3> or the <4>brink of extinction</4>": "<1>セト</1>か<2>エサタ</2>が死亡した場合、ある程度の限られた侵入は可能だが、人口に大きな負担をかけ、<3>人口の激減</3>や<4>絶滅の瀬戸際</4>に至ることになる"
+}

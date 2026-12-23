@@ -1,0 +1,8 @@
+{
+ "A <1>Medical Workbench</1> is used to produce first aid kits and other <2>Medical Items</2> such as splints. It can be used to craft medical supplies while training the <3>Field Medic</3> skill.": "<1>医療品作業台</1>は、応急医療キットや、添え木などのほかの<2>医療アイテム</2>を作るのに使う。医療用品を作りながら、<3>医療</3>の技能を鍛えられる。",
+ "Basic Medical Workbench": "基本的な医療品作業台",
+ "Requirement": "要件",
+ "1.5x Fabrics": "布地 1.5x",
+ "2.5x Fabrics": "布地 2.5x",
+ "3.5x Fabrics": "布地 3.5x"
+}
