@@ -1,0 +1,18 @@
+{
+ "<1>South</1> <2>Stone Camp</2> is a town in <3>Heng</3> controlled by the <4>Slave Traders</4>. This location heavily relies on the use of <5>slavery</5>. Slaves here work on the many <6>Stone Mines</6>. <7>Slave Master Ruben</7> lives in this location in a <8>Noble House</8>": "<1>Південний</1> <2>кам'яний табір</2> — містечко у <3>Хенгу</3> під контролем <4>Работорговців</4>. Ця локація значною мірою залежить від <5>рабства</5>. Раби тут працюють у численних <6>кам'яних шахтах</6>. У цій локації в <8>Шляхетному домі</8> живе <7>Рабовласник Рубен</7>",
+ "This Slave Camp provides supply lines to <1>Heng</1>, <2>Trader’s Edge</2>, and <3>Heft</3>, and ostensibly some of the <4>southern Samurai Army</4>": "Цей рабський табір постачає <1>Хенг</1>, <2>Край торговця</2> і <3>Вагу</3>, а також, як видно, частину <4>південної армії самураїв</4>",
+ "There is also another stone camp, called simply the <1>Stone Camp</1>. It is controlled by <2>Slave Master Haga</2> and is located in <3>The Great Desert</3>": "Є й інший кам'яний табір, що зветься просто <1>Кам'яний табір</1>. Його контролює <2>Рабовласник Хаґа</2>, і він розташований у <3>Великій пустелі</3>",
+ "(Swamp) Lookout Tower x2": "(Болотяна) оглядова вежа x2",
+ "<1>Stone Processors</1> IV and V x3": "<1>Переробники каменю</1> IV і V x3",
+ "<1>Iron Refinery</1> III x2": "<1>Залізоплавильня</1> III x2",
+ "<1>Ore Drill</1> II and III x2": "<1>Рудний бур</1> II і III x2",
+ "Multiple Quarry Mines": "Кілька кар'єрів",
+ "x1 <1>Noble Stone Boss Sly</1>": "x1 <1>Шляхетний кам'яний бос Слай</1>",
+ "x1 Slaver Barracks {4}": "x1 Казарми работорговців {4}",
+ "x1 Stone Camp Shop {3}": "x1 Крамниця Кам'яного табору {3}",
+ "x3 Slaver Shop {3}": "x3 Крамниця работорговців {3}",
+ "x1 Small Generator Shack {2}": "x1 Мала халупа з генератором {2}",
+ "x3 Slave Cage Shack {1}": "x3 Халупа з клітками для рабів {1}",
+ "If <1>Slave Master Ruben</1> is <2>killed or imprisoned</2>, <3>South Stone Camp</3> will fall to ruins. All inhabitants are dead or missing in this override.": "Якщо <1>Рабовласника Рубена</1> <2>вбито чи ув'язнено</2>, <3>Південний кам'яний табір</3> перетвориться на руїни. За цієї зміни всі мешканці мертві або зникли.",
+ "This labor camp can be considered to be the 3rd most important/influential of all 6 camps in northern UC, as its destruction is necessary for <1>southern rogues</1> to spawn, tied with decreased Slave Traders and Manhunters as well as increased Anti-Slavers presence in Heng, and potentially causes a malnourishment of Heft.": "Цей трудовий табір можна вважати 3-м за важливістю й впливом з усіх 6 таборів на півночі ОМ, бо його знищення потрібне для появи <1>південних відступників</1>, пов'язане зі зменшенням присутності Работорговців і Людоловів та збільшенням присутності Противників рабства у Хенгу і може спричинити голод у Вазі."
+}

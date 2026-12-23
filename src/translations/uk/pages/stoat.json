@@ -1,0 +1,20 @@
+{
+ "Building and Shops": "Будівлі та крамниці",
+ "<1>Stoat</1> is a <2>United Cities</2> town located in the south-west of <3>The Great Desert</3> region. The economy of this town relies on the supplies from both the <4>Stone Camp</4> and the <5>Slave Farm</5>. It is the last major town when heading east through the desert. It can be discovered by travelling or by acquiring and reading the <6><7>Map</7></6> <8>of the United Cities (Central Territories)</8>": "<1>Горностай</1> — місто <2>Об'єднаних Міст</2> на південному заході регіону <3>Велика пустеля</3>. Економіка міста залежить від постачання і з <4>Кам'яного табору</4>, і з <5>Рабської ферми</5>. Це останнє велике місто, якщо йти пустелею на схід. Його можна відкрити, подорожуючи, або здобувши й прочитавши <6><7>карту</7></6> <8>Об'єднаних Міст (центральні території)</8>",
+ "At one of the corner of the town houses wind generators and a bunch of camp beds that are most likely slums for the homeless to sleep constructed by the government or <1>peasants</1> themselves.": "В одному з кутів міста стоять вітрові генератори і купа похідних ліжок — найімовірніше нетрі для ночівлі безпритульних, збудовані урядом чи самими <1>селянами</1>.",
+ "<1>Lord Inaba</1> governs from the Noble House in this town.": "<1>Лорд Інаба</1> править із Шляхетного дому цього міста.",
+ "The <1>Slave Traders</1> pacifier can be found in Stoat.": "У Горностаї можна знайти миротворця <1>Работорговців</1>.",
+ "The town contains four <1>gates</1> and thus four sets of powerful <2>Samurai Gate Guards</2>, so beware.": "У місті чотири <1>брами</1>, а отже, чотири групи могутніх <2>самураїв-вартових брами</2>, тож стережіться.",
+ "Barrack": "Казарми",
+ "Old <1>Storm House</1> (c.16.000)": "Старий <1>Штормовий дім</1> (близько 16 000)",
+ "1x <1>Empire Clothing Shop</1>": "1x <1>Крамниця одягу Імперії</1>",
+ "1x Empire Trade Shop (4)": "1x Торгова крамниця Імперії (4)",
+ "1x Slaver Shop (3)": "1x Крамниця работорговців (3)",
+ "1x <1>Inaba’s Noble House</1>": "1x <1>Шляхетний дім Інаби</1>",
+ "This location is affected by the deaths/imprisonment of <1>Emperor Tengu</1>, <2>Lord Inaba</2>, <3>Slave Master Haga</3> and <4>Slave Mistress Ren</4>": "На цю локацію впливає смерть/ув'язнення <1>Імператора Тенгу</1>, <2>Лорда Інаби</2>, <3>Рабовласника Хаґи</3> і <4>Рабовласниці Рен</4>",
+ "Out of all Northern Major Towns of UC (excluding Brink), <1>Stoat</1> is the only town without any World States that can be achieved to let <2>Empire Peasants</2> takeover.": "З усіх північних великих міст ОМ (крім Краю) <1>Горностай</1> — єдине місто без жодного досяжного стану світу, що дав би <2>Селянам Імперії</2> його захопити.",
+ "This could be as a result of it being way farther from any supply camp and <1>Rebel Farmers</1>/<2>Swordsmen</2> influence, leaving the area mostly abandoned.": "Це може бути через те, що воно значно далі від будь-якого табору постачання та впливу <1>Повсталих фермерів</1>/<2>мечників</2>, тож місцевість здебільшого покинута.",
+ "<1>Stoat</1> can be considered to be the largest town besides <2>Heft</2>, as the forces it has stationed inside <3>Bast</3> tied with <4>Inaba</4><5/> has more individual values several times more than <6>Heng</6> (2.06x), <7>Sho-Battai</7> (30.9x), <8>Brink</8> (103x), <9>Bark</9> (154.4x).": "<1>Горностай</1> можна вважати найбільшим містом після <2>Ваги</2>, бо сили, розміщені ним у <3>Лубі</3> й пов'язані з <4>Інабою</4><5/>, мають у кілька разів більше осіб, ніж у <6>Хенгу</6> (2,06x), <7>Шо-Баттаї</7> (30,9x), <8>Краю</8> (103x), <9>Барку</9> (154,4x).",
+ "When adjusting to the weight value of x10 (Bast -> The Great Desert conversion as seen in Cannibal spawns), Inaba's homeless spawn value individuals is \"3225\"": "Якщо врахувати вагу x10 (перерахунок Луб -> Велика пустеля, як видно з появ канібалів), значення безпритульних появ Інаби в особах — «3225»",
+ "Subsections of Building and Shops": "Підрозділи «Будівлі та крамниці»"
+}

@@ -1,0 +1,9 @@
+{
+ "A skeleton, I see... If you want to join us, the doctor can cure you of your skinless ways. You'll need to speak to Savant. Savant is the greatest master of science in all the land, he has shown us the way, the truth of the evil skeleton and how we can undergo the skinning transformation in human's purest form.": "Скелет, бачу... Якщо хочеш до нас, лікар вилікує тебе від безшкірості. Тобі треба поговорити з Ученим. Учений — найвеличніший майстер науки в усіх краях, він показав нам шлях, правду про злого скелета і те, як ми можемо пройти перетворення через шкуру в найчистішу людську форму.",
+ "Skin Bandit, if a <1>Skeleton</1> Player Character triggers dialogue": "Бандит-шкуродер, якщо діалог запускає персонаж гравця-<1>скелет</1>",
+ "<1>Skinhouse</1> is a location controlled by the <2>Skin Bandits</2>. These locations include <3>Peeler Machines</3>": "<1>Дім шкур</1> — локація під контролем <2>Бандитів-шкуродерів</2>. У цих локаціях є <3>машини-лущильниці</3>",
+ "<1>Items</1> in relative order of likelihood:": "<1>Предмети</1> у відносному порядку ймовірності:",
+ "<1>Skinhouses</1> can be affected by multiple <2>World States</2> to produce the following <3>Town Overrides</3>": "На <1>доми шкур</1> можуть впливати кілька <2>станів світу</2>, що дають такі <3>зміни міст</3>",
+ "5x Skin House (1) (8 ~ 12 <1>Skin Bandits</1>": "5x Дім шкур (1) (8–12 <1>бандитів-шкуродерів</1>",
+ "The “destroyed” overrides of <1>Skinhouses</1> and the <2>Skinhouse HQ</2> are the only <3>FCS</3> items of type “Town” in use which are not assigned to any faction. In practice, though, the game treats them as if they still belonged to the <4>Skin Bandits</4>": "«Зруйновані» зміни <1>домів шкур</1> і <2>Штабу Дому шкур</2> — єдині задіяні предмети <3>FCS</3> типу «Town», не призначені жодній фракції. Однак на практиці гра поводиться з ними так, ніби вони досі належать <4>Бандитам-шкуродерам</4>"
+}

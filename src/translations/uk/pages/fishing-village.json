@@ -1,0 +1,14 @@
+{
+ "Outlands Fishing Village": "Рибальське село в Окраїнах",
+ "Northern Coast Fishing Village": "Рибальське село на Північному узбережжі",
+ "There are two locations called <1>Fishing Village</1> in Kenshi.": "У Kenshi є дві локації під назвою <1>Рибальське село</1>.",
+ "There is one Fishing Village North of <1>World’s End</1> in <2>Northern Coast</2> which is a quaint town with piers and shacks by the sea side. The town is owned by the <3>Deadcat</3> faction. Small herds of <4>goats</4> can usually be found nearby. Residents complain of nearby <5>Cannibals</5>. <6>Tech Hunters</6> and <7>Flotsam Ninjas</7> can often be found in the nearby area. The town contains a bar as well as a general item trader shop and a fish salesmen.": "Одне Рибальське село на північ від <1>Краю Світу</1> на <2>Північному узбережжі</2> — мальовниче містечко з пірсами й халупами на березі моря. Містечко належить фракції <3>Дедкет</3>. Поблизу зазвичай пасуться невеликі стада <4>кіз</4>. Мешканці скаржаться на сусідніх <5>канібалів</5>. Поблизу часто трапляються <6>техномисливці</6> і <7>Ніндзя Флотсам</7>. У містечку є бар, а також загальна крамниця й продавець риби.",
+ "The other Fishing Village is walled village in <1>The Outlands</1> East of <2>Black Scratch</2>. It is also owned by the <3>Deadcat</3> faction. This town is threatened by <4>Grass Pirates</4> and <5>Reavers</5>. The only service this town contains is a <6>bar</6> and two fish shops.": "Інше Рибальське село — обнесене мурами село в <1>Окраїнах</1> на схід від <2>Чорної Подряпини</2>. Воно теж належить фракції <3>Дедкет</3>. Цьому містечку загрожують <4>Трав'яні пірати</4> і <5>спустошувачі</5>. Єдині послуги тут — <6>бар</6> і дві рибні крамниці.",
+ "<1>Green Finger</1>, <2>Hobbs</2>, <3>Horse</3> and <4>Soman</4> could be recruited in a fishing village.": "У рибальському селі можна було завербувати <1>Зеленого Пальця</1>, <2>Гоббса</2>, <3>Коня</3> і <4>Соман</4>.",
+ "Deadcat Civilian": "Цивільний Дедкета",
+ "Deadcat Fish Shop": "Рибна крамниця Дедкета",
+ "Both towns will be <1>taken over</1> by the <2>Slave Traders</2> if <3>Tinfist</3> is killed (<4>Fishing Village, Slave Traders</4>": "Обидва містечка <1>захоплять</1> <2>Работорговці</2>, якщо <3>Бляшаного Кулака</3> вбито (<4>Рибальське село, Работорговці</4>",
+ "There appears to be an override bug with the The Outlands Fishing Village, as technically it is supposed to belong to the <1>United Cities</1> faction according to its FCS data. The mod, <2><3>Fixed Fishing Village</3></2>, resolves this issue.": "Схоже, з Рибальським селом в Окраїнах пов'язана помилка зміни, бо технічно, згідно з його даними FCS, воно має належати фракції <1>Об'єднані Міста</1>. Мод <2><3>Fixed Fishing Village</3></2> виправляє цю проблему.",
+ "Subsections of Outlands Fishing Village": "Підрозділи Рибальського села в Окраїнах",
+ "Northern Coast Fishing Village facts": "Рибальське село на Північному узбережжі: факти"
+}
