@@ -1,5 +1,6 @@
+import { t, language } from './text.js';
 import {numericKey,numericColumn} from '../lib/table-numbers.mjs';
-const collator = new Intl.Collator('en', {numeric: true, sensitivity: 'base'});
+const collator = new Intl.Collator(language || 'en', {numeric: true, sensitivity: 'base'});
 
 for (const region of document.querySelectorAll('.table-scroll,.code-scroll')) {
   region.addEventListener('keydown', event => {
@@ -20,7 +21,7 @@ for (const table of document.querySelectorAll('table[data-sortable]')) {
     const name = header.innerText.replace(/\s+/g, ' ').trim();
     const button = document.createElement('button');
     button.type = 'button';
-    button.setAttribute('aria-label', 'Sort by ' + name);
+    button.setAttribute('aria-label', t('Sort by {1}', name));
     const mark = document.createElement('span');
     mark.className = 'sort-mark';
     mark.setAttribute('aria-hidden', 'true');

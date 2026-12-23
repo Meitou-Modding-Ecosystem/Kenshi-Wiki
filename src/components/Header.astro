@@ -3,7 +3,7 @@ import ribbon from '../data/ribbon.json';
 import Icon from './Icon.astro';
 import Tools from './Tools.astro';
 import { categoryPath } from '../lib/catalog.mjs';
-const { kind, title, categories, href, edit, history, recent } = Astro.props;
+const { kind, title, categories, href, edit, history, recent, translations, path } = Astro.props;
 const prefix = {article: 'Article:', category: 'Category:', portal: 'Portal:'}[kind] ?? 'Page:';
 const subject = kind === 'home' ? 'Main page' : prefix + ' ' + title;
 const categoryLabel = categories.length === 1 ? 'Category:' : 'Categories:';
@@ -22,6 +22,9 @@ const current = kind === 'home' ? '/' : '#firstHeading';
           </a>)}</div>
       </details>
     </nav>
+    {translations.length>0 && <details class="pop languages" id="languages"><summary aria-label="Language"><Icon name="globe"/><span class="language-name" data-language-name translate="no">English</span></summary>
+      <div class="menu-list"><a href={path} hreflang="en" lang="en" data-language="en" aria-current="page">English</a>
+        {translations.map(l=><a href={l.href} hreflang={l.tag} lang={l.tag} data-language={l.code} data-translated={l.translated||undefined}>{l.name}</a>)}</div></details>}
     <nav class="wide-tools" aria-label="Wiki tools"><Tools {edit} {history} {recent} {href}/></nav>
     <details class="pop small-tools" id="tools"><summary>Wiki tools</summary><div class="menu-list"><Tools {edit} {history} {recent} {href} compact/></div></details>
   </div>

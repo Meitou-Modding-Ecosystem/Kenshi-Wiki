@@ -25,6 +25,8 @@ Independent application code, styling, scripts, tests and configuration use [MIT
 
 [Suggest an article correction](https://github.com/Meitou-Modding-Ecosystem/Kenshi-Wiki/issues/new?template=article-correction.yml), [report a website issue](https://github.com/Meitou-Modding-Ecosystem/Kenshi-Wiki/issues/new?template=website.yml), or choose a task from [Pages needing work](https://kenshiwiki.com/pages-needing-work). [CONTRIBUTING.md](CONTRIBUTING.md) walks through browser edits and local contributions. Follow the [code of conduct](CODE_OF_CONDUCT.md); use [private security reporting](SECURITY.md) for sensitive issues. Bring bulk imports and architectural proposals to the maintainers before implementation.
 
+Translated pages come from the English ones and one JSON file each: see [docs/translations.md](docs/translations.md).
+
 ## Run locally
 
 Use Node **24.22.2** from `.node-version` and the checked-in lockfile:
