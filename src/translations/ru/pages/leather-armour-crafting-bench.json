@@ -1,0 +1,22 @@
+{
+ "Armour and Clothing Produced": "Какая броня и одежда получается",
+ "The <1>Leather Armour Crafting Bench</1> is a crafting <2>building</2> type introduced in patch 0.50. This crafting station allows characters to craft both leather-based armour and clothing by hand. Prior to version 0.67.2 the Leather Armour Crafting Bench used <3>Fabric</3> rather than <4>Leather</4> to make armour.": "<1>Верстак кожевника</1> — <2>постройка</2> для производства, появившаяся в обновлении 0.50. На нём вручную делают кожаную броню и одежду. До версии 0.67.2 на броню здесь шла не <4>кожа</4>, а <3>ткань</3>.",
+ "N.B. <1>Hack Stopper Jacket</1>, <2>Hack Stopper Pants</2> and <3>Sleeveless Dustcoat</3> are not possible to craft without modding.": "Примечание: <1>Неразрубаемая куртка</1>, <2>Неразрубаемые штаны</2> и <3>пыльник-безрукавку</3> без модов сделать нельзя.",
+ "Armour Class": "Класс брони",
+ "Material Type": "Вид материала",
+ "Resources needed to craft": "Нужные материалы",
+ "Crafting Time": "Время изготовления",
+ "How to unlock": "Как открыть",
+ "Assassins Rags": "Обноски убийцы",
+ "2.125 Leather + 0.425 Fabrics": "2,125 кожи + 0,425 ткани",
+ "Research needed.": "Нужно исследование.",
+ "5.95 Leather + 1.19 Fabrics": "5,95 кожи + 1,19 ткани",
+ "4.3 Leather + 0.86 Fabrics": "4,3 кожи + 0,86 ткани",
+ "Research or Blueprint needed.": "Нужно исследование или чертёж.",
+ "2.5 Leather + 0.5 Fabrics": "2,5 кожи + 0,5 ткани",
+ "Available from start.": "Доступно с начала.",
+ "Traders Leathers": "Кожанка торговца",
+ "3.1 Leather + 0.62 Fabric": "3,1 кожи + 0,62 ткани",
+ "0.6 leather and 0.12 fabric.": "0,6 кожи и 0,12 ткани.",
+ "Armour and Clothing Produced table": "Таблица производимой брони и одежды"
+}

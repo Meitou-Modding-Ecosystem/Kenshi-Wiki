@@ -1,0 +1,3 @@
+{
+ "<1>NOTE:</1> The characters will auto-haul into the storage when they assigned to care for a Mine. Make sure when you set multiple tasks for a character, hauling into the storage is the last thing on they list, or at least hauling into a storage is after they put the material into machines. Otherwise they will go back-and-forth between the two buildings.": "<1>ПРИМЕЧАНИЕ:</1> если персонажу поручена шахта, он сам носит добычу в хранилище. Когда даёте персонажу несколько задач, ставьте перенос в хранилище последним в списке или хотя бы после загрузки сырья в машины. Иначе он будет ходить туда-сюда между двумя постройками."
+}

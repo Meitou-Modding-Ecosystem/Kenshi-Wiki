@@ -1,0 +1,5 @@
+{
+ "<1>Weapon Cabinet</1> is a <2>Storage</2> building which contains <3>Weapons</3>. It can be constructed after researching <4>Gear Storage (Tech)</4>": "<1>Оружейный шкаф</1> — <2>хранилище</2> для <3>оружия</3>. Его можно построить после исследования <4>«Хранение снаряжения»</4>",
+ "This chest has a storage space of <1>18x18</1> squares.": "Внутри у него <1>18x18</1> клеток.",
+ "Mechanically, this building is identical to <1>Weapon Stand</1>, the only difference being cosmetics.": "Работает он точно так же, как <1>оружейный стенд</1>, и отличается только видом."
+}

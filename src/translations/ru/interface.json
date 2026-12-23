@@ -1718,7 +1718,33 @@
   "It can be crafted in the <1>Heavy Armour Smithy</1> after researching the appropriate blueprint.": "Его можно сделать в <1>кузне тяжелых доспехов</1>, исследовав нужный чертёж.",
   "The “assassination units” in the description is likely to be referring to <1>Screamer MkI</1> given their increased experience gain in <2>Assassination</2> skill.": "«Модели для убийств» из описания — это, скорее всего, <1>Крикун МкI</1>: он быстрее набирает опыт навыка <2>«Убийство»</2>.",
   "It is crafted in the <1>Heavy Armour Smithy</1> after researching the appropriate blueprint.": "Её делают в <1>кузне тяжелых доспехов</1>, исследовав нужный чертёж.",
-  "When starting out, stealing this item along with other junk can help players increase their <1>Thievery</1> stat with little risk (if the building is empty) and reward.": "В начале игры на краже чашек и другого хлама можно прокачать <1>воровство</1> почти без риска (если в доме никого нет), хотя и без особой выгоды."
+  "When starting out, stealing this item along with other junk can help players increase their <1>Thievery</1> stat with little risk (if the building is empty) and reward.": "В начале игры на краже чашек и другого хлама можно прокачать <1>воровство</1> почти без риска (если в доме никого нет), хотя и без особой выгоды.",
+  "Number of Workers": "Число рабочих",
+  "Building Cost": "Стоимость постройки",
+  "Resource Produced": "Что даёт",
+  "BiofuelDistillery (Hemp)": "Перегон биотоплива (пенька)",
+  "Tents": "Тенты",
+  "Estimated Build Time": "Примерное время постройки",
+  "Research Requirements": "Необходимые исследования",
+  "Construction Info": "О постройке",
+  "place": "поставить",
+  "-Rotation speed:": "-Скорость поворота:",
+  "Efficiency 100%": "КПД 100%",
+  "The blueprint can be purchased from any of these locations:": "Чертёж продаётся в любом из этих мест:",
+  "This container can hold a total of 25 bottles.": "Сюда помещается до 25 бутылок.",
+  "Despite being an “interior” building, Hydroponics can be placed on the roofs of buildings.": "Хотя гидропоника считается внутренней постройкой, её можно ставить на крышах зданий.",
+  "Oil Drill Construction Info": "О постройке нефтяной скважины",
+  "Related Buildings": "Связанные постройки",
+  "Estimated Build Time - 1 Hours": "Примерное время постройки — 1 час",
+  "The outside ramp prevents characters from walking under them, therefore avoiding an issue present in exterior stairs of buildings like <1>Storm Houses</1> and <2>Stephouses</2> where characters get stuck underneath when the building protrudes from the ground too much.": "Из-за внешнего пандуса персонажи не могут пройти под зданием. Поэтому здесь нет беды, знакомой по наружным лестницам <1>крепких домов</1> и <2>домов-ступенек</2>, где персонажи застревают снизу, если здание слишком приподнято над землёй.",
+  "Production": "Производство",
+  "Door condition - 16": "Прочность двери — 16",
+  "Compatible items": "Что можно хранить",
+  "Strategy": "Стратегия",
+  "The best means of attack would be to man harpoons in front of your outposts main gate while having other characters repair the gate during conflict, unfortunately raiders may group too tightly in front of your gate and be forced through the gate so having trained soldiers behind your gate is also advised.": "Лучше всего поставить людей к гарпунам напротив главных ворот форпоста, а другие персонажи пусть чинят ворота во время боя. К сожалению, налётчики могут сбиться в толпу и протолкнуться сквозь ворота, поэтому держите за ними обученных бойцов.",
+  "Roaming & nesting": "Бродят и гнездятся",
+  "roaming, nesting": "бродят, гнездятся",
+  "roaming": "бродят"
  },
  "patterns": [
   [
@@ -2248,6 +2274,42 @@
   [
    "(.+) \\[Model # Edge Type (\\d+)\\]",
    "$1 [Модель №, тип лезвия $2]"
+  ],
+  [
+   "^.+ ha(?:ve|s) a blood colour of (\\d+) (\\d+) (\\d+) RGB\\.$",
+   "Цвет крови (RGB): $1 $2 $3."
+  ],
+  [
+   "^.+ ha(?:ve|s) a blood \\(oil\\) colour of (\\d+) (\\d+) (\\d+) RGB\\.$",
+   "Цвет крови (масла) (RGB): $1 $2 $3."
+  ],
+  [
+   "^These values are for when striking a target with 0% damage resistance\\. .+? can have one of three qualities for their “weapon”\\. \\(Moving their position in a squad, saving and then reloading can change to another quality of the weapon\\) The (\\d+) in the cut calculation is from the minimum cut damage \\((\\d+)\\) combined with (\\d+) piercing damage which [^<]+ ha(?:ve|s)\\.$",
+   "Эти значения — для цели с сопротивлением урону 0%. «Оружие» животного бывает трёх видов качества (оно может смениться, если переставить животное в отряде, сохраниться и загрузиться). Число $1 в формуле режущего урона — это минимальный режущий урон ($2) плюс $3 пробивающего урона, который есть у этого животного."
+  ],
+  [
+   "^These values are for when striking a target with 0% damage resistance\\. .+? can have one of three qualities for their “weapon”\\. \\(Moving their position in a squad, saving and then reloading can change to another quality of the weapon\\) Their “weapon” provides them with ([\\d.]+) cut damage (?:and|as well as) (\\d+) blunt damage which is un[ae]ffected by stats\\.$",
+   "Эти значения — для цели с сопротивлением урону 0%. «Оружие» животного бывает трёх видов качества (оно может смениться, если переставить животное в отряде, сохраниться и загрузиться). Оно даёт $1 режущего и $2 дробящего урона, на которые показатели не влияют."
+  ],
+  [
+   "^These values are for when striking a target with 0% damage resistance\\. .+? can have one of three qualities for their “weapon”\\. \\(Moving their position in a squad, saving and then reloading can change to another quality of the weapon\\) Their “weapon” provides them with ([\\d.]+) cut damage (?:and|as well as) (\\d+) blunt damage which is un[ae]ffected by stats\\. .+? ha(?:ve|s) (\\d+) attacking animations, 2 of which have 100 power and one which has only 70\\. To find the damage for the 70 power attack simply multiply the results for the variants below by 0\\.7\\.$",
+   "Эти значения — для цели с сопротивлением урону 0%. «Оружие» животного бывает трёх видов качества (оно может смениться, если переставить животное в отряде, сохраниться и загрузиться). Оно даёт $1 режущего и $2 дробящего урона, на которые показатели не влияют. Атак $3: у двух сила 100, у одной только 70. Чтобы узнать урон атаки с силой 70, умножьте значения ниже на 0,7."
+  ],
+  [
+   "^Oil: (\\d+)$",
+   "Масло: $1"
+  ],
+  [
+   "^Speed: ([\\d.]+)(?: mph)? - ([\\d.]+) mph$",
+   "Скорость: $1 - $2 миль/ч"
+  ],
+  [
+   "^[Ss]elf [Hh]ealing(?::| =) True$",
+   "Самолечение: есть"
+  ],
+  [
+   "^[Ss]elf healing: [Ff]alse$",
+   "Самолечение: нет"
   ]
  ],
  "scripts": {

@@ -1,0 +1,23 @@
+{
+ "Defensive Gates II": "Защитные ворота II",
+ "Defensive Gates III": "Защитные ворота III",
+ "Defensive Gates IV": "Защитные ворота IV",
+ "<1>Gates</1> are <2>structures</2> used to allow free passage across other static defences such as <3>defensive walls</3>. There are four tiers available, each requiring its own technology to unlock it and additional resources to build. Similar to walls, during <4>construction</4> the blue arrow should point towards the outside of <5>your city</5>": "<1>Ворота</1> — <2>постройки</2>, через которые можно свободно пройти сквозь другие укрепления, например <3>защитные стены</3>. Их четыре уровня, для каждого нужны своя технология и дополнительные материалы. Как и у стен, при <4>строительстве</4> синяя стрелка должна смотреть наружу от <5>вашего города</5>",
+ "Makeshift Gates are the first type of gates which players can construct. Players must research <1>Makeshift Walls</1> in order to build. Once <2>Defensive Walls</2> is researched, it can be upgraded to the next tier.": "Кустарные ворота — первые, которые может построить игрок. Для них нужно исследование <1>«Кустарные стены»</1>. Когда исследованы <2>«Защитные стены»</2>, их можно улучшить до следующего уровня.",
+ "These gates are made of scrap metal sheets and have barb wire strands across the top. Unlike gates in previous versions of Kenshi, the Makeshift Gate has a raised platform where a cylinder shaped gate house is located.": "Эти ворота сделаны из листов металлолома, а поверху натянута колючая проволока. В отличие от ворот из прежних версий Kenshi, у кустарных есть приподнятая площадка с цилиндрической сторожкой.",
+ "Material cost: 5 building materials": "Стоимость: 5 стройматериалов",
+ "<1>Defensive Gates</1> have a metal portcullis and allows for <2>Spotlights</2> to be mounted on them. They are the upgraded version of the <3>Makeshift Gate</3> and can be constructed after completing the <4>Defensive Walls</4> research.": "У <1>защитных ворот</1> есть металлическая решётка, и на них можно ставить <2>софиты</2>. Это улучшенная версия <3>кустарных ворот</3>, и строить их можно после исследования <4>«Защитные стены»</4>.",
+ "After the research is completed, previously built Makeshift Gates can be upgraded to a Defensive Gate by clicking the “upgrade” button in the building information pane.": "После исследования уже построенные кустарные ворота можно улучшить до защитных кнопкой улучшения на панели постройки.",
+ "Material cost: 10 <1>Building Materials</1>": "Стоимость: 10 <1>стройматериалов</1>",
+ "Estimated build time: 12 Hours": "Примерное время постройки: 12 часов",
+ "Tier III defensive gate that allows <1>Spotlights</1> to be mounted on it. The gate itself has 60 max condition.": "Защитные ворота уровня III, на которые можно ставить <1>софиты</1>. Прочность самих ворот — 60.",
+ "Unlike the other defensive gate tiers, Defensive Gate III can be upgraded directly to <1>Defensive Gate IV</1>": "В отличие от остальных уровней, защитные ворота III можно сразу улучшить до <1>защитных ворот IV</1>",
+ "Requires <1>Large Defensive Walls</1> research to be built.": "Для постройки нужно исследование <1>«Большие защитные стены»</1>.",
+ "Material cost: 15 <1>Building Materials</1>": "Стоимость: 15 <1>стройматериалов</1>",
+ "Estimated build time: 15 Hours": "Примерное время постройки: 15 часов",
+ "Tier IV defensive gate that allows <1>Spotlights</1> to be mounted on it. The gate itself has 90 max condition.": "Защитные ворота уровня IV, на которые можно ставить <1>софиты</1>. Прочность самих ворот — 90.",
+ "Requires <1>Strong Defensive Walls</1> research to be built.": "Для постройки нужно исследование <1>«Крепкие защитные стены»</1>.",
+ "Material cost: 20 <1>Building Materials</1>": "Стоимость: 20 <1>стройматериалов</1>",
+ "Estimated build time: 20 Hours": "Примерное время постройки: 20 часов",
+ "The Defensive Gate was added to the game in version 0.65.0 as a new type of defensive gate.": "Защитные ворота появились в игре в версии 0.65.0 как новый вид ворот."
+}

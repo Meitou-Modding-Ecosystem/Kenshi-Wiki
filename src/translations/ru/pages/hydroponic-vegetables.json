@@ -1,0 +1,5 @@
+{
+ "<1>Hydroponic Vegetables</1> is a <2>Hydroponics</2> bay which grows <3>Greenfruit</3>. It can be constructed after researching <4>Hydroponics Vegetables</4>. This building uses and levels characters’ <5>Farming</5> stat. It requires inputs of <6>Power</6> (10 used) and <7>Water</7> to grow.": "<1>Парник для овощей</1> — грядка <2>гидропоники</2>, на которой растёт <3>зеленофрукт</3>. Его можно построить после исследования <4>«Парник для овощей»</4>. Здесь нужен и растёт навык <5>«Фермерство»</5>. Для роста требуются <6>энергия</6> (10) и <7>вода</7>.",
+ "Plants Produced: 18 (2 plants per harvest at 100% harvest chance, for a total of 36 <1>Greenfruit</1> per cycle)": "Растений: 18 (по 2 с каждого при шансе сбора 100%, всего 36 <1>зеленофруктов</1> за цикл)",
+ "Maturation Time: ~17.5 Hours": "Время созревания: около 17,5 часа"
+}

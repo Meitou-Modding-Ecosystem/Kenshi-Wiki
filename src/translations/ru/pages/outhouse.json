@@ -1,0 +1,5 @@
+{
+ "Outhouse Building Info": "Об уборной",
+ "An Outhouse is a <1>building</1> type available from the “Buildings” category of the Build Menu. It requires 1 <2>Building Material</2> to construct and has to be placed outside as it is still a type of building (a slight hint may be found its name). It allows your character to sit in it (by assigning a “worker” to it), presumably acting like any other chair in the game - reducing the hunger rate of said character. It is researched with a <3>Random Furniture</3> blueprint.": "Уборная — <1>постройка</1> из раздела «Здания» меню строительства. Стоит она 1 <2>стройматериал</2>, и ставить её нужно на улице: это всё-таки отдельное здание. Персонаж может в ней сидеть (если назначить туда «рабочего»); судя по всему, это то же, что любой стул в игре, то есть голод растёт медленнее. Открывается чертежом <3>«Разная мебель»</3>.",
+ "Door Condition - always open": "Дверь — всегда открыта"
+}

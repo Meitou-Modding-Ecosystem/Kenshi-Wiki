@@ -1,0 +1,6 @@
+{
+ "The <1>Heavy Armour Smithy</1> is a crafting <2>building</2> type introduced in patch 0.50. This crafting station allows players to <3>craft</3> metal plate-based armour by hand. It is unlocked by finishing the <4>Plate Armour Crafting (Tech)</4> research.": "<1>Кузня тяжелых доспехов</1> — <2>постройка</2> для производства, появившаяся в обновлении 0.50. На ней вручную <3>делают</3> латную броню. Открывается исследованием <4>«Ковка латных доспехов»</4>.",
+ "N.B. <1>Armoured Rags</1> and <2>Armoured Rag Skirt</2> have coloured variants that can also be crafted at the Heavy Armour Smithy. <3>Holy Chest Plate</3> and <4>Skeleton Mask</4>, however, cannot be made without a blueprint which is absent in the vanilla game.": "Примечание: у вещей <1>Латные обноски</1> и <2>Латная рваная юбка</2> есть цветные варианты, и их тоже можно сделать здесь. А <3>Святой нагрудник</3> и <4>Маска скелета</4> без чертежа не сделать, и в обычной игре его нет.",
+ "Produces - Armours": "Производит — броню",
+ "Can’t be upgraded": "Улучшить нельзя"
+}

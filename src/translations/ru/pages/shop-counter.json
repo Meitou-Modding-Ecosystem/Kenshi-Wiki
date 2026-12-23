@@ -1,0 +1,8 @@
+{
+ "The <1>Shop Counter</1> is a <2>storage</2> building which non-player characters can purchase items from. A shop cannot function without a counter.": "<1>Прилавок</1> — <2>хранилище</2>, из которого товары покупают чужие персонажи. Без него магазин работать не будет.",
+ "Items that customers buy are dictated by their <1>NPC Shopping Behavior</1>": "Что купят посетители, зависит от того, как они <1>ходят за покупками</1>",
+ "Storage - Items for Sale": "Хранит — товары на продажу",
+ "Capacity -": "Вместимость —",
+ "Storage Space -": "Место внутри —",
+ "Old versions of the shop counter.": "Старые версии прилавка."
+}

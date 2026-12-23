@@ -1,0 +1,8 @@
+{
+ "Tents": "Тенты",
+ "Camping structures are temporary <1>buildings</1> that can be set up while out travelling. These buildings do not create a <2>player town</2> and therefore do not result in <3>events</3> being drawn to the player. All of the tents require blueprints to be built; the Campfire and Camp Bed do not.": "Лагерные постройки — временные <1>сооружения</1>, которые можно ставить в дороге. <2>Города игрока</2> они не создают, поэтому не привлекают <3>событий</3>. Для всех тентов нужны чертежи, для костра и спальника — нет.",
+ "<1>Loading screen tip:</1> You can build a tent out of fabrics to protect yourself from acid rain out in the wilds": "<1>Совет с экрана загрузки:</1> в глуши можно поставить тент из ткани, чтобы укрыться от кислотного дождя",
+ "Picture": "Вид",
+ "Materials cost": "Материалы",
+ "A flat shelter commonly used on rooftops of the <1>United Cities</1>. Protects from the rain.": "Плоский навес, обычно используемый на крышах во владениях фракции <1>Союзные Города</1>. Защищает от дождя."
+}

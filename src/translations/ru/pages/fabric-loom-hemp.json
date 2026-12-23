@@ -1,0 +1,6 @@
+{
+ "<1>Fabric Loom (hemp)</1> is a <2>crafting</2> building which converts <3>hemp</3> into <4>fabrics</4>. A <5>fabric loom</5> produces <6>fabrics</6>, which can be used in the production of <7>armour</7>, <8>clothing</8>, and <9>weapons</9>. Players can construct this building after researching <10>Hemp-Based Fabric</10>": "<1>Ткацкий станок (пенька)</1> — <2>производственная</2> постройка, которая превращает <3>пеньку</3> в <4>ткани</4>. <5>Ткацкий станок</5> даёт <6>ткани</6>, а из них делают <7>броню</7>, <8>одежду</8> и <9>оружие</9>. Его можно построить после исследования <10>«Пеньковая ткань»</10>",
+ "Using the Fabric Loom improves the <1>labouring</1> skill.": "Работа на ткацком станке развивает навык <1>«Работа»</1>.",
+ "Fabric Loom (hemp) can be upgraded to Hemp Auto-Loom after researching <1>Automatic Loom (Hemp)</1>": "Ткацкий станок (пенька) можно улучшить до ткацкого автостанка (пенька) после исследования <1>«Ткацкий автостанок (Пенька)»</1>",
+ "There’s a similar building utilising a different plant - <1>Fabric Loom (cotton)</1>": "Есть похожая постройка для другого растения — <1>ткацкий станок (хлопок)</1>"
+}

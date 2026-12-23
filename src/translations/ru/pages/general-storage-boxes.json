@@ -1,0 +1,8 @@
+{
+ "Info": "Сведения",
+ "NOTE: Characters will not pick up food from the container when they are hungry. [V 0.93.5]": "ПРИМЕЧАНИЕ: голодные персонажи не берут отсюда еду. [V 0.93.5]",
+ "<1>General Storage Boxes</1> are a basic <2>storage</2> container.": "<1>Складские коробки</1> — простое <2>хранилище</2>.",
+ "Players can construct this building after researching <1>Item Storage</1>. It has the same storage capacity as a <2>General Storage Chest</2> and requires more space, making it a less attractive option unless the appearance is preferred.": "Их можно построить после исследования <1>«Хранение вещей»</1>. Вмещают они столько же, сколько <2>складской сундук</2>, но места занимают больше, поэтому выбирать их стоит разве что ради вида.",
+ "grid size 18x18": "размер сетки 18x18",
+ "stacking storage": "вещи складываются в стопки"
+}

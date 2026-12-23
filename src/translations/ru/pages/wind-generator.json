@@ -1,0 +1,10 @@
+{
+ "Functionality": "Как работает",
+ "<1>Wind Generator</1> is an energy production building that generates <2>Power</2> based on the current wind speed, which can be seen in the <3>Prospecting</3> information screen or by clicking on the wind generator. Wind power is tied to weather and is not a consistent resource.": "<1>Ветрогенератор</1> вырабатывает <2>энергию</2> в зависимости от скорости ветра. Её можно увидеть в окне <3>геологоразведки</3> или щёлкнув по самому ветрогенератору. Ветер зависит от погоды, поэтому источник это непостоянный.",
+ "A <1>Wind Generator II</1> can produce +1 power for every 1% of wind in the area, meaning it can generate up to a maximum of 100 power.": "<1>Ветрогенератор II</1> даёт +1 энергии за каждый 1% ветра в местности, то есть не больше 100.",
+ "If upgrading a Wind Generator instead of building a Wind Generator II from scratch, the building cost is only 8 <1>Electrical Components</1> and the <2>Iron Plates</2> are waived.": "Если улучшить ветрогенератор, а не строить ветрогенератор II с нуля, понадобятся только 8 <1>электродеталей</1>, а <2>железные листы</2> не нужны.",
+ "EnergyOutput": "Выработка энергии",
+ "Minimum Speed needed (mph)": "Минимальная скорость (миль/ч)",
+ "Maximum Speed (mph)": "Максимальная скорость (миль/ч)",
+ "Functionality table": "Таблица работы"
+}
