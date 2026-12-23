@@ -1,0 +1,12 @@
+{
+ "Artifacts spawned": "Появляющиеся артефакты",
+ "Vendor List": "Список товаров",
+ "<1>Armour King’s Shop</1> is a hidden unique <2>armour shop</2> found in <3>Drowned Ruins</3> in the river <4>Wend</4>. It carries some of the highest quality <5>armour</5> in the game, for those that can afford it.": "<1>Магазин Короля Доспехов</1> — тайный уникальный <2>магазин брони</2> в месте <3>Затопленные руины</3>, на реке <4>Путь</4>. Там продаётся <5>броня</5> высочайшего в игре качества — для тех, кому она по карману.",
+ "This shop also rents out beds upstairs for free if the player is in need of healing.": "Если нужно подлечиться, наверху можно бесплатно занять кровать.",
+ "This location has a gear <1>Artifacts</1> value of c.150,000, meaning it will spawn armour and weapons from the Artifacts system.": "У этого места <1>«артефакты»</1> снаряжения на 150 000 к., то есть здесь появляются броня и оружие из системы артефактов.",
+ "Relative Armour Quality chances :": "Относительные шансы качества брони:",
+ "Standard = 2": "Стандартный = 2",
+ "High = 80": "Высокий = 80",
+ "Specialist = 110": "Специальный = 110",
+ "Masterwork = 50": "Мастерский = 50"
+}

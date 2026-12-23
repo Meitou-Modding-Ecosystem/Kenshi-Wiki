@@ -1,0 +1,8 @@
+{
+ "Goat Herder Camp": "Лагерь козлопаса",
+ "<1>Goat Herder’s Camps</1> are randomly spawning camps. They can spawn in the <2>Border Zone</2>, <3>Darkfinger</3>, <4>Dreg</4>, <5>Hidden Forest</5>, <6>Northern Coast</6>, <7>Shem</7>, and <8>Sinkuun</8>": "<1>Лагеря козлопасов</1> — это случайно возникающие лагеря. Они могут появляться в таких зонах: <2>Пограничная зона</2>, <3>Тёмный палец</3>, <4>Обломки</4>, <5>Скрытый лес</5>, <6>Северный берег</6>, <7>Сим</7> и <8>Синкаан</8>",
+ "This location spawns <1>Camp Beds</1> which the player can use for free.": "Здесь есть <1>спальники</1>, которыми можно пользоваться бесплатно.",
+ "This squad can contain from 4 to 16 Goats. One or two of these Goats spawn with age multipliers between 0.0x and 0.1x, with the other potential four to fourteen Goats spawning with age multipliers between 0.9x and 1.0x. This squad is led by a <1>Goat Herder</1>": "В этом отряде может быть от 4 до 16 козлов. У одного или двух множитель возраста от 0.0x до 0.1x, у остальных (от четырёх до четырнадцати) — от 0.9x до 1.0x. Отряд ведёт <1>Козопас</1>",
+ "This squad is led by another Goat Herder with between four to ten Goats which spawn with age multipliers between 0.4x and 0.9x.": "Этот отряд ведёт ещё один козопас. С ним от четырёх до десяти козлов с множителем возраста от 0.4x до 0.9x.",
+ "This location spawns Dung.": "Здесь появляется навоз."
+}
