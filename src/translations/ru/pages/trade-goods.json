@@ -1,0 +1,10 @@
+{
+ "<1>Trade Goods</1> are items generally meant for trading, crafting or other uses depending on the item. They buy and sell for their full value unlike most other items, which tend to sell for a much lower value, and are often either ingredients or craftable themselves. <2>Stolen</2> trade goods, however, will sell for half the price, like most other items. The value at any given town is randomized from town to town to allow for players to make profit via trading between them, though the value is still restricted to +/- 30% from the base value. Some towns also have an additional modifier to specific goods to make them worth more or less there.": "<1>Торговые товары</1> — предметы, которые обычно нужны для торговли, ремесла или других целей. В отличие от большинства предметов, за которые дают намного меньше, их покупают и продают по полной стоимости. Часто это ингредиенты, или их можно сделать самому. Однако <2>краденые</2> товары, как и другие предметы, продаются за половину цены. Цена в каждом городе случайная, чтобы игрок мог зарабатывать на перевозках, но отличается от базовой не больше чем на +/- 30%. В некоторых городах у отдельных товаров есть ещё и особый множитель, который делает их дороже или дешевле.",
+ "Nearly all items that are not <1>Weapons</1> or <2>Equipment</2> are Trade Goods.": "Почти все предметы, кроме <1>оружия</1> и <2>снаряжения</2>, — торговые товары.",
+ "Classification": "Классификация",
+ "Markup values": "Значения наценки",
+ "Animal Products": "Продукты животных",
+ "Misc": "Разное",
+ "Variable": "По-разному",
+ "Vices": "Пороки"
+}

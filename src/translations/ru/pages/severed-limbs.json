@@ -1,0 +1,17 @@
+{
+ "Cannibal Race": "Раса людоедов",
+ "Hive Race": "Раса Улья",
+ "Human Race": "Раса людей",
+ "Shek Race": "Раса шеков",
+ "<1>Severed Limbs</1> are items which are created when a character loses a limb. Characters must be of a <2>Human</2>, <3>Shek</3>, <4>Hive</4>, or <5>Cannibal</5>/<6>Cannibal Skav</6> race in order for a limb item to be dropped for the corresponding limb. Severed limbs may be grabbed by <7>Bonedogs</7> or <8>Boneyard Wolves</8> who will eventually eat them. <9>Animals</9> never lose limbs.": "<1>Отрубленные конечности</1> — предметы, которые появляются, когда персонаж теряет конечность. Предмет остаётся, только если персонаж принадлежит к расе <2>людей</2>, <3>шеков</3>, <4>Улья</4>, <5>людоедов</5> или <6>трупоедов</6>. Отрубленную конечность могут схватить <7>костепсы</7> или <8>костяные волки</8> и рано или поздно съесть. <9>Животные</9> конечностей не теряют.",
+ "Characters with lost limbs can replace said limbs with <1>Robot Limbs</1>": "Утраченную конечность можно заменить <1>протезом</1>",
+ "<1>Loading screen tip:</1> Amputated limbs are a favorite treat for Bonedogs. Younger dogs get overexcited and will run off with their prize.": "<1>Совет с экрана загрузки:</1> Отрубленные конечности — любимое лакомство костепсов. Молодые псы приходят в восторг и убегают со своей добычей.",
+ "These are the limb items which are severed from <1>Cannibal (Race)</1> characters.": "Эти конечности остаются от персонажей расы <1>людоедов</1>.",
+ "These are the limb items which are severed from <1>Cannibal Skav</1> characters.": "Эти конечности остаются от <1>трупоедов</1>.",
+ "These are the limb items which are severed from characters which are <1>Hive Prince</1>, <2>Hive Soldier Drone</2>, and <3>Hive Worker Drone</3>": "Эти конечности остаются от персонажей рас <1>Принц</1>, <2>Трутень-солдат</2> и <3>Рабочий трутень</3>",
+ "These are the limb items which are severed from characters which are <1>Southern Hive Prince</1>, <2>Southern Hive Soldier Drone</2>, and <3>Southern Hive Worker Drone</3>": "Эти конечности остаются от персонажей рас <1>Принц Южного улья</1>, <2>Трутень-солдат Южного улья</2> и <3>Рабочий трутень Южного улья</3>",
+ "These are the limb items which are severed from characters which are <1>Deadhive Prince</1>, <2>Deadhive Soldier</2>, and <3>Deadhive Worker</3>": "Эти конечности остаются от персонажей мёртвого улья: <1>Принц</1>, <2>Солдат</2> и <3>Рабочий</3>",
+ "These are the limb items which are severed from characters which are <1>Greenlander</1> and <2>Scorchlander</2>": "Эти конечности остаются от персонажей рас <1>Зеленоземец</1> и <2>Жженоземец</2>",
+ "These are the limb items which are severed from <1>Shek</1> characters.": "Эти конечности остаются от <1>шеков</1>.",
+ "Severed limbs retain the original shape, size, skin colour and muscle mass as it’s ex-owner. Except in the case where a Bonedog grabs it, where they scale in size with the dog.": "Отрубленная конечность сохраняет форму, размер, цвет кожи и мускулы прежнего владельца. Исключение — когда её хватает костепёс: тогда она меняет размер вместе с псом."
+}

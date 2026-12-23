@@ -1,0 +1,18 @@
+{
+ "<1>Lantern</1> is an item which can be equipped in the Belt slot. Unlike <2>Lanterns of Radiance</2>, regular Lantern items are not found in stores and must be looted from locations.": "<1>Фонарь</1> — предмет для ячейки пояса. В отличие от <2>сияющих фонарей</2>, обычные фонари в магазинах не продаются: их нужно искать в разных местах.",
+ "This item has a quality of 25, unlike the <1>Lanterns of Radiance</1>": "Качество этого предмета — 25, чем он отличается от <1>сияющих фонарей</1>",
+ "It can be found in:": "Его можно найти здесь:",
+ "<1>Lady Sanda</1> not alive": "<1>Леди Санда</1> убита или схвачена",
+ "<1>Lord Shiro</1> not alive": "<1>Лорд Широ</1> убит или схвачен",
+ "<1>Crab Queen</1> not alive": "<1>Королева Крабов</1> убита или схвачена",
+ "<1>Crab Queen</1> is alive": "<1>Королева Крабов</1> жива",
+ "<1>Holy Lord Phoenix</1> not alive": "<1>Святой Лорд Феникс</1> убит или схвачен",
+ "<1>High Inquisitor Valtena</1> not alive": "<1>Инквизитор Валтэна</1> убит или схвачен",
+ "<1>Emperor Tengu</1> not alive": "<1>Император Тэньгу</1> убит или схвачен",
+ "<1>Lord Nagata</1> not alive": "<1>Лорд Нагата</1> убит или схвачен",
+ "<1>Boss Simion</1> not alive": "<1>Глава Симион</1> убит или схвачен",
+ "<1>Savant</1> not alive": "<1>Савант</1> убит или схвачен",
+ "<1>Queen of the South</1> is alive": "<1>Королева Юга</1> жива",
+ "<1>Lord Inaba</1> not alive": "<1>Лорд Инаба</1> убит или схвачен",
+ "<1>Yabuta of the Sands</1> is alive": "<1>Ямуса из песков</1> жив"
+}

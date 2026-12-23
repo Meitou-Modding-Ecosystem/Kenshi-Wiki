@@ -1,0 +1,9 @@
+{
+ "Sources": "Откуда берётся",
+ "Stored In": "Где хранится",
+ "<1>Raw Iron</1> is the base ingredient for many of the production chains in Kenshi. It’s mainly used in the production of iron plates, however it can also be used in its raw state in order to produce <2>Armour Plating</2> at a <3>Plate Beating Station</3> and at the <4>Arrow Making Bench</4> for producing <5>Spring Steel</5>": "<1>Железная руда</1> — исходное сырьё для многих производств в Kenshi. В основном из неё делают железные листы, но и в сыром виде она идёт на <2>латы</2> на <3>листобойном верстаке</3> и на <5>пружинную сталь</5> на <4>стрелодельном верстаке</4>",
+ "<1>Iron Plates</1> are, in turn, used to make more advanced materials, such as <2>Steel Bars</2>, weapons and armour.": "Из <1>железных листов</1>, в свою очередь, делают более сложные материалы, например <2>слитки стали</2>, а также оружие и броню.",
+ "Raw iron can be extracted from the many iron resource nodes scattered throughout the world. An <1>Ore Drill</1> can later be constructed to further speed up and eventually automate the production of raw iron. Items which use Raw Iron as a material (anywhere along the crafting line) can be placed into an <2>Item Furnace</2> and smelted back into Raw Iron.": "Железную руду добывают из множества месторождений железа, разбросанных по миру. Позже можно построить <1>бур для руды</1>, чтобы ускорить, а потом и автоматизировать добычу. Предметы, в производстве которых (на любом этапе) использовалась железная руда, можно положить в <2>печь для предметов</2> и переплавить обратно в руду.",
+ "Iron Resource Node": "Месторождение железа",
+ "0.2x <1>Copper</1> + 2x Raw Iron": "0,2x <1>меди</1> + 2x железной руды"
+}

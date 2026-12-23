@@ -1,0 +1,8 @@
+{
+ "The <1>Tagelmust</1> is a Light Armour Class Hat item. It can be made by using a <2>Clothing Bench</2>. This armour can be <3>dyed</3>": "<1>Тагельмуст</1> — головной убор лёгкой брони. Его можно сделать на <2>швейном верстаке</2>. Эту броню можно <3>покрасить</3>",
+ "It also has a chainmail <1>blackened</1> and <2>rusted</2> version.": "Есть также кольчужные версии: <1>воронёная</1> и <2>ржавая</2>.",
+ "Made from what looks like one sheet of cloth, the Tagelmust is wrapped around the character’s head in a manner that leaves the face exposed while covering the neck, forehead and the top of the head.": "Похоже, тагельмуст сделан из одного куска ткани. Он обмотан вокруг головы так, что лицо остаётся открытым, а шея, лоб и макушка закрыты.",
+ "There is a bug/feature found in v1.0.51. When <1>Cat</1> wears an ordinary Tagelmust it becomes black while its name and all the stats remain the same.": "В версии 1.0.51 замечена ошибка (или особенность). Когда обычный тагельмуст надевает <1>Кат</1>, он становится чёрным, а название и все показатели остаются прежними.",
+ "A blueprint can only be found at <1>The Great Library</1>": "Чертёж можно найти только в месте <1>Великая библиотека</1>",
+ "It can be unlocked by researching <1>Hats and Headgear (Tech)</1>, and crafted at a <2>Clothing Bench</2>": "Он открывается исследованием <1>«Шляпы и головные уборы»</1>, а делают его на <2>швейном верстаке</2>"
+}

@@ -1,0 +1,7 @@
+{
+ "The <1>Cloth Shirt</1> is Clothing that is equipped in the Shirt slot. There is a separate <2>Black Cloth Shirt</2> which is exactly the same. Unlike the latter, this item can be <3>dyed</3>": "<1>Рубаха</1> — одежда для ячейки рубахи. Есть и точно такая же <2>чёрная рубашка</2>. В отличие от неё, эту можно <3>покрасить</3>",
+ "The un-sleeved version of this is <1>White Vest</1>, while the fully sleeved version of this is <2>Turtleneck</2>": "Версия без рукавов — <1>белая майка</1>, с длинными рукавами — <2>водолазка</2>",
+ "A plain, white cloth shirt.": "Простая белая тканевая рубашка.",
+ "Barfly": "«Шалава»",
+ "A blueprint for this item exists but is unneeded unless the player lacks the Book for the research.": "Чертёж этого предмета существует, но он не нужен, если только у игрока нет книги для исследования."
+}

@@ -1,0 +1,7 @@
+{
+ "<1>Skeleton Repair Kits</1> are <2>medical</2> <3>items</3> used to heal cutting <4>damage</4> on <5>robotic</5> body parts. Players can learn how to craft this item by researching <6>Robotics</6>. After researching, these kits can be crafted on a <7>Robotics Bench</7>. These kits can be stored in <8>Storage: Robotics</8>": "<1>Ремкомплекты скелета</1> — <2>медицинские</2> <3>предметы</3>, которыми чинят режущий <4>урон</4> <5>механических</5> частей тела. Чтобы научиться делать этот предмет, исследуйте <6>«Робототехника»</6>. После этого их можно делать на <7>верстаке робототехники</7>. Хранить их можно в <8>хранении: роботехника</8>",
+ "They can be found on some skeleton characters (such as <1>Tinfist</1>) and <2>Police Chiefs</2> (United Cities Police), as well as on <3>pretend skeletons</3>. They can also be found in many ancient ruins.": "Их можно найти у некоторых скелетов (например, у персонажа <1>Жестькулак</1>) и у <2>шефов полиции</2> Союзных Городов, а также у <3>притворных скелетов</3>. Попадаются они и во многих древних руинах.",
+ "They can also be found at some shops. Typically, they are sold in Adventurer shops.": "Их продают и в некоторых магазинах, обычно в магазинах для искателей приключений.",
+ "Its id in the save editor is 18020-gamedata.base.": "Его идентификатор в редакторе сохранений — 18020-gamedata.base.",
+ "Function 12": "Функция 12"
+}
