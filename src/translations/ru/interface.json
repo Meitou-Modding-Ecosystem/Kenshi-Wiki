@@ -1492,7 +1492,41 @@
   "Attributes": "Характеристики",
   "Trade Goods": "Торговые товары",
   "Faction HQ": "Штаб фракции",
-  "Research": "Исследования"
+  "Research": "Исследования",
+  "Everyone": "Все",
+  "This faction has no Unique Characters.": "Уникальных персонажей у этой фракции нет.",
+  "This faction is always hostile when approaching the player.": "Приближаясь к игроку, эта фракция всегда враждебна.",
+  "The factions this faction has special relations with. Most others will use the default (0), bandits use (-100).": "Фракции, к которым у этой особое отношение. К большинству остальных — отношение по умолчанию (0), к бандитам — (-100).",
+  "Both <1>Skeleton Bandits</1> and <2>Skin Bandits</2> have neutral relations with each other however they will still fight. They also share the same (100) opinion for <3>Skeleton Legion</3>. However, the Legion still tends to attack both factions.": "<1>Скелетные бандиты</1> и <2>Кожаные бандиты</2> нейтральны друг к другу, но всё равно дерутся. У обеих фракций одинаковое мнение (100) о <3>Легионе скелетов</3>. Однако Легион обычно нападает на обе.",
+  "Goat Herder's Camps": "Лагеря козлопасов",
+  "Holy Nation Robots": "Роботы Святой Нации",
+  "Blood Bandit": "Кровавые налётчики",
+  "Gorrillo Bandits": "Бандиты Горрилло",
+  "River Raptors": "Речные ящеры",
+  "River Nests": "Речные гнёзда",
+  "Swamp Raptors": "Болотные ящеры",
+  "Swamp Raptor Nests": "Гнёзда болотных ящеров",
+  "Black Desert Ninja": "Ниндзя Чёрной Пустыни",
+  "Black gorillos": "Чёрные горилло",
+  "Thrall Master": "Хозяева невольников",
+  "Wild Goats": "Дикие козлы",
+  "Wild Garrus": "Дикие гарру",
+  "Wild Bulls": "Дикие быки",
+  "Landbat swarms": "Стаи ползучих мышей",
+  "A lone landbat": "Одинокая ползучая мышь",
+  "A single elder Beak Thing patrol": "Одинокая старая клювастая тварь",
+  "Other squads of Beak Things": "Другие стаи клювастых тварей",
+  "Nests of Beak Things": "Гнёзда клювастых тварей",
+  "Beak Things": "Клювастые твари",
+  "Starving Bandit": "Голодные бандиты",
+  "Swamp Ninja": "Болотные ниндзя",
+  "Sand Ninja": "Песчаные ниндзя",
+  "Rebel Farmer": "Мятежные фермеры",
+  "Skeleton Bandit": "Скелетные бандиты",
+  "Dust Bandit": "Пыльные бандиты",
+  "NPCs": "Персонажи",
+  "Generic": "Обычные",
+  "This faction will always be hostile towards the player.": "Эта фракция всегда враждебна игроку."
  },
  "patterns": [
   [
@@ -1525,7 +1559,7 @@
   ],
   [
    "(\\d+(?:–\\d+)?) drawn from: (.+)",
-   "$1 из списка: $2"
+   "$1 из списка: $2?"
   ],
   [
    "<1>(.+)</1> \\(bar\\)",
@@ -1668,8 +1702,28 @@
    "Текст: <1>$1</1>"
   ],
   [
-   "(?:The )?(.+?) patrols can spawn in (.+?)\\.?",
+   "(?:The )?(.+?) patrols can spawn in (?:the )?(.+?)\\.?",
    "Где появляются патрули «$1»: $2"
+  ],
+  [
+   "(.+), and ([^,]+?)\\.?",
+   "$1 и $2"
+  ],
+  [
+   "(?:The )?(.+?) (?:does|do) not patrol any zones as Homeless Spawns\\.",
+   "$1: бродячих патрулей в зонах нет."
+  ],
+  [
+   "(?:The )?(?:[Mm]embers?|[Cc]haracters?|All characters) (?:of|from) this faction (?:have|has|can)(?: a)?(?: chance)?(?: of| to)? spawn(?:ing)? as (?:this|these)(?: particular)? races?(?: \\(relative chance\\))?:?",
+   "С какой расой могут появиться персонажи этой фракции (относительная вероятность)"
+  ],
+  [
+   "(?:The )?(.+?) can spawn in (?:the )?(.+?)\\.?",
+   "Где можно встретить «$1»: $2"
+  ],
+  [
+   "Killing or imprisoning (.+?) will severely damage relations with this faction\\.",
+   "Если убить или взять в плен персонажа ($1), отношения с этой фракцией сильно испортятся."
   ],
   [
    "You are allied with the (.+)",

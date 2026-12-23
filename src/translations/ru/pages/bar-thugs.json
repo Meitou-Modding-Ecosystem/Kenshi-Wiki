@@ -1,0 +1,8 @@
+{
+ "'ey, hairbrusher. Yer in my spot.": "Эй, расчёска ходячая. Ты на моём месте.",
+ "<1>Bar Thugs</1> is a <2>faction</2> which can only be found in <3>The Swamp</3>. Despite there being many different type of bar thug characters in Kenshi, this Bar Thugs “faction” only contains one of them.": "<1>Гопники</1> — <2>фракция</2>, которая встречается только на <3>Болоте</3>. Хотя в Kenshi много разных персонажей-гопников, в этой «фракции» всего один.",
+ "The only character which can spawn as part of this faction is the <1>Swamper Bar Thug</1>. Swamper Bar Thug is a <2>randomly named</2> character. They are not unique.": "К этой фракции относится только <1>болотник-гопник</1>. У него <2>случайное имя</2>, и он не уникален.",
+ "This faction cannot be allied with, nor is there any dialogue which specifically effects player relations with this faction.": "С этой фракцией нельзя заключить союз, и нет реплик, которые влияли бы на отношения с ней.",
+ "Swamper Bar Thug can only be found in <1>Shark</1>": "Болотника-гопника можно найти только в <1>Акуле</1>",
+ "If Shark is overridden, the Swamper Bar Thug will still spawn.": "Если Акула сменится другой версией, он всё равно там появится."
+}
