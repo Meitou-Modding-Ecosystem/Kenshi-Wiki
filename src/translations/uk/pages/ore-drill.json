@@ -1,0 +1,6 @@
+{
+ "The <1>Ore Drill</1> produces <2>Raw Iron</2>. Efficiency and rate at which the ore is gathered depends on where it is built and <3>prospecting</3> should be used to find the best placement.": "<1>Рудний бур</1> видобуває <2>сире залізо</2>. Ефективність і швидкість видобутку залежать від місця, де його збудовано, тож для пошуку найкращого місця варто скористатися <3>розвідкою надр</3>.",
+ "Player characters will go to the console which is not visible in the BUILD menu to operate the machine. It is located on the opposite end of the crane arm.": "Персонажі гравця керують машиною з пульта, якого не видно в меню BUILD. Він розташований на протилежному кінці стріли крана.",
+ "Ore Drill III": "Рудний бур III",
+ "(Automated)": "(Автоматизований)"
+}

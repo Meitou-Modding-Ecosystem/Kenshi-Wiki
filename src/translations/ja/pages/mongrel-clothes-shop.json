@@ -1,0 +1,5 @@
+{
+ "Shop clothes": "Shop clothes",
+ "<1>Mongrel Clothes Shop</1> is a shop which sells <2>Clothing</2> and some <3>Armour</3> in <4>Mongrel</4>, it is also possible to buy some blueprints from this area.": "<1>モングレルの衣料品店</1>は、<4>モングレル</4>で<2>衣類</2>と一部の<3>防具</3>を売る店である。ここではいくつかの青写真も買える。",
+ "This shop is capable of spawning <1>Artifacts</1>, as such it may spawn items not in the list. These items, however, will not respawn when the shop restocks provided that they are purchased.": "この店には<1>アーティファクト</1>が出現することがあるため、一覧にないアイテムが並ぶことがある。ただし、それらのアイテムは、購入された後、店の補充時に再び出現することはない。"
+}

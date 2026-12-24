@@ -1,0 +1,10 @@
+{
+ "x4 Empire Gate Guards (malnourished (3)": "x4 Empire Gate Guards (malnourished (3)",
+ "x1 Empire Barracks (malnourished) (3)": "x1 Empire Barracks (malnourished) (3)",
+ "x1 Adventure Shop (malnourished) (2)": "x1 Adventure Shop (malnourished) (2)",
+ "x1 Civilian family (malnourished) (1)": "x1 Civilian family (malnourished) (1)",
+ "x10 Destroyed Building (1)": "x10 Destroyed Building (1)",
+ "If <1>Kana</1> is <2>dead or imprisoned</2> while <3>Nagata</3> or <4>Tengu</4> are still alive, a <5>civil war</5> breaks out in <6>Sho-Battai</6> between the <7>Rebel Swordsmen</7> (mostly comprised of <8>Outlaw Farmers</8>) and the United Cities troops.": "<3>ナガタ</3>か<4>テング</4>がまだ生きている間に<1>カナ</1>が<2>死亡または投獄される</2>と、<6>ショーバタイ</6>で、<7>反乱分子剣士</7>（主に<8>農民アウトロー</8>からなる）と都市連合の部隊との間に<5>内戦</5>が起こる。",
+ "Default: Destroyed Buildings": "初期状態：破壊された建物",
+ "x1 Empire Noble Nagata (malnourished) (5) (If Tengu and Kana killed)": "x1 Empire Noble Nagata (malnourished)（5）（テングとカナが殺された場合）"
+}

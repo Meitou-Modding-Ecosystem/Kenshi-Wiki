@@ -1,0 +1,23 @@
+{
+ "Calculating Encumbrance": "負荷の計算",
+ "States of Encumbrance": "負荷の状態",
+ "Penalties": "ペナルティ",
+ "<1>Encumbrance</1> is the term used to define the amount of weight you can carry, and at what speed you can do so. Every <2>item</2> in the game has a weight value which contributes to your encumbrance. Encumbrance is defined by multiple factors, such as <3>Strength</3> and location of the items in your inventory. Penalties for exceeding your carry weight include loss of movement speed, combat speed, martial arts, dodge and increased Hunger Rate.": "<1>負荷</1>とは、どれだけの重さを、どれだけの速さで運べるかを表す言葉である。ゲーム内のすべての<2>アイテム</2>には重さの値があり、それが負荷に加わる。負荷は、<3>筋力</3>やインベントリの中のアイテムの位置など、いくつもの要因で決まる。運べる重さを超えるペナルティには、移動速度、戦闘速度、武術、回避の低下と、空腹の速さの増加がある。",
+ "There are a few factors to consider when calculating encumbrance, but the main things to consider are:": "負荷を計算するときに考えるべき要因はいくつかあるが、主なものは次のとおりである：",
+ "Strength directly affects your carry weight at a ratio of 1:1.": "筋力は、運べる重さに 1:1 の比率で直接影響する。",
+ "When worn, items in your <1>backpack</1> weigh less depending on the backpack. However, for a majority of them this comes at a reduction in combat skills and combat speed.": "身に着けている<1>バックパック</1>の中のアイテムは、バックパックの種類に応じて軽くなる。ただし、その多くでは、代わりに戦闘の技能と戦闘速度が下がる。",
+ "<1>Equipment</1> counts against your carry weight.": "<1>装備</1>は、運べる重さのうちに数えられる。",
+ "Carrying a body adds 30 weight to a character.": "人を1人運ぶと、キャラクターに 30 の重さが加わる。",
+ "To calculate base carry weight use this formula.": "運べる重さの基本値を計算するには、次の式を使う。",
+ "There are multiple different states of encumbrance, each which affect your character’s performance.": "負荷にはいくつかの状態があり、それぞれがキャラクターの働きに影響する。",
+ "Weightless - Anything less than 120% of your maximum carry weight is considered Weightless.": "無負荷 - 運べる最大の重さの 120% 未満は、無負荷とみなされる。",
+ "Lightweight - Anything between 120% and 150% of your maximum carry weight is considered Lightweight.": "軽い - 運べる最大の重さの 120% から 150% までは、軽いとみなされる。",
+ "Moderate - Anything between 150% and 200% of your maximum carry weight is considered Moderate.": "中程度 - 運べる最大の重さの 150% から 200% までは、中程度とみなされる。",
+ "Heavy -": "重い -",
+ "Overloaded - 90%+ encumbrance": "過負荷 - 負荷 90% 以上",
+ "Dodge = Reduced by 1% per 1% Encumbrance. Max Penalty achieved once at 60% Encumbrance for a total of -60% Dodge.": "回避 = 負荷 1% につき 1% 下がる。負荷 60% で最大のペナルティに達し、合計で回避 -60% になる。",
+ "Movement Speed = Reduced by 1% per 1% Encumbrance. Max Penalty achieved once at 100% Encumbrance for a total of -100% movement speed (Shown speed is 2mph at this point)": "移動速度 = 負荷 1% につき 1% 下がる。負荷 100% で最大のペナルティに達し、合計で移動速度 -100% になる（このとき表示される速度は 2mph である）",
+ "Hunger Rate = Increased by 0.007 per 1% Encumbrance. Max Penalty achieved once at 100% Encumbrance for a total of +0.7x Hunger Rate.": "空腹の速さ = 負荷 1% につき 0.007 上がる。負荷 100% で最大のペナルティに達し、合計で空腹の速さ +0.7 倍になる。",
+ "Martial Arts = Reduced by 0.8% per 1% Encumbrance. Max Penalty achieved once at 100% Encumbrance for a total of -80% Martial Arts.": "武術 = 負荷 1% につき 0.8% 下がる。負荷 100% で最大のペナルティに達し、合計で武術 -80% になる。",
+ "Combat Speed = Reduced by 0.235% per 1% Encumbrance. Max Penalty achieved once at 100% Encumbrance for a total of -23.5% Combat Speed. (In other words, 0.765x Combat speed)": "戦闘速度 = 負荷 1% につき 0.235% 下がる。負荷 100% で最大のペナルティに達し、合計で戦闘速度 -23.5% になる。（言い換えると、戦闘速度 0.765 倍）"
+}

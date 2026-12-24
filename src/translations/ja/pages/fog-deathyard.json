@@ -1,0 +1,15 @@
+{
+ "Fog prince squad (5 in Fog Islands/3 otherwise)": "Fog prince squad (5 in Fog Islands/3 otherwise)",
+ "Fog hive nest (25)": "Fog hive nest (25)",
+ "Invasions": "侵略",
+ "<1>Fog Deathyards</1> are randomly spawning camps, similar to animal <2>Nests</2>. They can spawn in the <3>Fog Islands</3>. They consist of a series of <4>Torch Posts</4>, stakes decorated with bones, and <5>Prisoner Poles</5>": "<1>フォグ・デスヤード</1>は、動物の<2>巣</2>に似た、無作為に出現するキャンプである。<3>フォグ・アイランド</3>に出現する。いくつかの<4>外灯柱</4>、骨で飾られた杭、<5>囚人拘束柱</5>からなる",
+ "Humanoids knocked unconscious near enough to a Deathyard are brought to the Prisoner Poles and worshipped by some Fogmen and eaten by others, often at the same time. <1>Fog Princes</1> are often attracted to prisoners and can be found eating the captive.": "デスヤードの近くで気絶した人型の者は、囚人拘束柱へ運ばれ、一部のフォグマンに崇められ、別のフォグマンに食べられる。しばしばそれが同時に起こる。<1>フォグプリンス</1>は囚人に引き寄せられることが多く、捕虜を食べている姿が見られる。",
+ "There are actually 3 types of Fog Deathyards, one type is found in Fog Islands, one type starts spawning after The Queen’s Death, and the other starts spawning after Phoenix’s death. The latter two are functionally the same but with different conditions, but the one in Fog Islands has more chance to have Fog Prince squads.": "フォグ・デスヤードには実は3種類あり、1つはフォグ・アイランドにあり、1つは女王の死後に、もう1つはフェニックスの死後に出現し始める。後の2つは条件が違うだけで働きは同じだが、フォグ・アイランドのものはフォグプリンスの部隊がいる可能性が高い。",
+ "This squad contains a <1>Fog Prince</1> and 3 to 5 <2>Fog Heavies</2>": "この部隊には、<1>フォグプリンス</1>が1体と、<2>フォグ重戦士</2>が 3～5 体いる",
+ "This squad can contain from 13 to 25 <1>Fogman</1> characters.": "この部隊には、<1>フォグマン</1>のキャラクターが 13～25 体いる。",
+ "No items spawn at a Fog Deathyard.": "フォグ・デスヤードにはアイテムが出現しない。",
+ "After certain faction leaders are killed or captured, Fog Deathyards can spawn in their territory.": "特定の勢力の指導者が殺されるか捕らえられると、その領土にフォグ・デスヤードが出現することがある。",
+ "A Fog Deathyard Invasion occurs after <1>The Queen</1> is harmed. This invasion spawns in <2>Dreg</2>, <3>Okran’s Gulf</3>, and <4>Vain</4>": "<1>女王</1>が害されると、フォグ・デスヤードの侵略が起こる。この侵略は<2>ドレッグ</2>、<3>オクラン・ガルフ</3>、<4>ヴェイン</4>に出現する",
+ "A Fogman Nest Invasion spawns in <1>Okran’s Gulf</1> after the <2>Holy Lord Phoenix</2> is harmed.": "<2>ホーリーロードフェニックス</2>が害されると、<1>オクラン・ガルフ</1>にフォグマンの巣の侵略が出現する。",
+ "It is possible for both The Queen and Phoenix’s death to overlap with each other at Okran’s Gulf, although given that both weights are exceedingly high, it wouldn’t make much difference in proportion or frequency.": "オクラン・ガルフでは、女王の死とフェニックスの死が重なることもありうるが、どちらの重みもきわめて高いため、割合や頻度に大きな違いは生じない。"
+}

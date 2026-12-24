@@ -1,0 +1,16 @@
+{
+ "Minor Factions": "小規模な勢力",
+ "United Heroes League": "連合英雄連盟",
+ "Starving Vagrants": "飢えた放浪者",
+ "Semi-Aggressive Factions": "半ば攻撃的な勢力",
+ "Weak Factions": "弱い勢力",
+ "Dangerous Factions": "危険な勢力",
+ "<1>Hostile Factions</1> are factions which will attack the player character on sight. Some factions will be neutral towards the player at first and later become hostile. Some factions may wait to attack the player faction until the player is a worthy opponent.": "<1>敵対的な勢力</1>とは、プレイヤーキャラクターを見つけると攻撃してくる勢力である。初めは中立で、後に敵対する勢力もある。プレイヤーの勢力がふさわしい相手になるまで、攻撃を待つ勢力もある。",
+ "All factions can become hostile towards the player if the player attacks unprovoked. The most consistent way to make an enemy out of a faction is by attacking or imprisoning their leader.": "どの勢力も、理由なく攻撃すればプレイヤーに敵対しうる。勢力を敵に回す最も確実な方法は、その指導者を攻撃するか、投獄することである。",
+ "These factions may only become hostile towards the player if the player fails to pacify them during dialogue options.": "これらの勢力は、会話の選択肢でなだめるのに失敗した場合にだけ、プレイヤーに敵対することがある。",
+ "These factions are hostile factions; however they are only found in very specific locations and conflict with them can easily be avoided.": "これらは敵対勢力だが、とても限られた場所にしかいないので、争いは簡単に避けられる。",
+ "These factions make for less stressful battles in the early game and 10 second fights in the late game.": "これらの勢力との戦いは、ゲームの序盤では比較的気楽で、終盤では10秒で終わる。",
+ "These factions contain either high-level characters or are roaming in groups with overwhelming numbers. They will kick your shins in at low levels.": "これらの勢力には、レベルの高いキャラクターがいるか、圧倒的な数の集団でうろついている。レベルが低いうちは、こてんぱんにされる。",
+ "<1>Noble Hunter</1>’s roaming group": "うろついている<1>貴族のハンター</1>の集団",
+ "<1>Drifters</1> (<2>The Pits</2> and <3>The Crags</3>": "<1>放浪者</1>（<2>ザ・ピット</2>と<3>クラッグ</3>"
+}

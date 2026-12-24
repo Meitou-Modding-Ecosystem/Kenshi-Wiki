@@ -1,0 +1,6 @@
+{
+ "This location spawns <1>Camp Beds</1> which the player can use for free.": "この場所には、プレイヤーが無料で使える<1>キャンプベッド</1>が出現する。",
+ "<1>Mercenary Camps</1> are randomly spawning camps. They can spawn in the <2>The Hook</2> and <3>Watcher’s Rim</3>. Players can hire mercenaries from this location by talking to the <4>Mercenary Captain</4>": "<1>傭兵のキャンプ</1>は、無作為に出現するキャンプである。<2>フック</2>と<3>ウォッチャーズリム</3>に出現する。<4>傭兵隊長</4>に話しかけると、ここで傭兵を雇うことができる",
+ "This squad is led by a singular <1>Mercenary Captain</1>. There can also be 2 to 4 <2>Mercenaries</2> and 2 to 4 <3>Mercenary Heavies</3>": "この部隊は、1人の<1>傭兵隊長</1>が率いる。<2>傭兵</2>が 2～4 人、<3>傭兵重戦士</3>が 2～4 人いることもある",
+ "No items spawn at this location.": "この場所にはアイテムが出現しない。"
+}

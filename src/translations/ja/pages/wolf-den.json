@@ -1,0 +1,11 @@
+{
+ "Wolf Pack nocturnal (100)": "Wolf Pack nocturnal (100)",
+ "Wolf Pack Den (200)": "Wolf Pack Den (200)",
+ "This squad can contain 1 to 6 Bonedogs. They spawn with age multipliers between 0.6x and 0.7x.": "この部隊には、ボーンドッグが 1～6 匹いる。年齢の倍率 0.6x～0.7x で出現する。",
+ "This nest can also spawn low grade weapons. These weapons have a high chance of being made by <1>Unknown</1> and <2>Ancient</2>. There is a small chance that these weapons will spawn as <3>Catun Scrapmaster</3>": "この巣には低品質の武器も出現する。これらの武器は高い確率で<1>無銘</1>か<2>古代</2>の作である。低い確率で<3>カタンスクラップマスター</3>の作として出現する",
+ "Longsword": "ロングソード",
+ "Mercenary Club": "傭兵の棍棒",
+ "<1>Wolf Dens</1> are randomly spawning animal <2>Nests</2>. They can spawn in <3>Bast</3>, <4>Border Zone</4>, <5>Darkfinger</5>, <6>Heng</6>, the <7>Hidden Forest</7>, <8>Leviathan Coast</8>, <9>Northern Coast</9>, <10>Okran’s Gulf</10>, <11>Okran’s Pride</11>, <12>Okran’s Valley</12>, <13>Skinner’s Roam</13>, <14>Stenn Desert</14>, and <15>The Eye</15>. These nests contain a lot of bones of various shapes and wolf droppings. They can contain various traces of (un)consumed civilisation (see below).": "<1>オオカミの巣</1>は、無作為に出現する動物の<2>巣</2>である。<3>バスト</3>、<4>ボーダーゾーン</4>、<5>ダークフィンガー</5>、<6>ヘング</6>、<7>ヒドゥン・フォレスト</7>、<8>リバイアサン・コースト</8>、<9>ノーザンコースト</9>、<10>オクラン・ガルフ</10>、<11>オクラン・プライド</11>、<12>オクラン・バレー</12>、<13>スキナーズ・ローム</13>、<14>ステンデザート</14>、<15>ジ・アイ</15>に出現する。これらの巣には、さまざまな形のたくさんの骨と、狼の糞がある。食べられた（または食べられなかった）文明のさまざまな痕跡があることもある（下記参照）。",
+ "These are the standard squads which have a chance to spawn at this nest. More information about these squads can be found in <1>FCS</1>. This area has a nest resident population of 10.": "これらは、この巣に出現する可能性のある標準的な部隊である。これらの部隊についての詳しい情報は <1>FCS</1> で確認できる。この場所の巣に住む数は 10 匹である。",
+ "This squad can contain from 1 to 7 Bonedogs. One or two of these will spawn with age multipliers between 0.6x and 0.8x, with the rest will be spawning with age multipliers between 0.1x to 0.3x.": "この部隊には、ボーンドッグが 1～7 匹いる。そのうち 1～2 匹は年齢の倍率 0.6x～0.8x で、残りは 0.1x～0.3x で出現する。"
+}

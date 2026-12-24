@@ -1,0 +1,14 @@
+{
+ "Plate Jacket": "プレートジャケット",
+ "Artifacts spawned": "出現するアーティファクト",
+ "Vendor List": "店の一覧",
+ "<1>Armour King’s Shop</1> is a hidden unique <2>armour shop</2> found in <3>Drowned Ruins</3> in the river <4>Wend</4>. It carries some of the highest quality <5>armour</5> in the game, for those that can afford it.": "<1>アーマーキングの店</1>は、<4>ウェンド</4>川の<3>水没した遺跡</3>に隠された、固有の<2>防具屋</2>である。金のある者のために、ゲーム中でも最高級の<5>防具</5>を扱っている。",
+ "This shop also rents out beds upstairs for free if the player is in need of healing.": "治療が必要なときは、この店の上の階のベッドを無料で借りることもできる。",
+ "This location has a gear <1>Artifacts</1> value of c.150,000, meaning it will spawn armour and weapons from the Artifacts system.": "この場所の装備の<1>アーティファクト</1>値は 150,000 キャットで、アーティファクトのシステムによって防具と武器が出現する。",
+ "<1>Guardless Katana</1> [Model # Mk I]": "<1>鍔無刀</1> [Model # Mk I]",
+ "Relative Armour Quality chances :": "防具の品質の相対確率：",
+ "Standard = 2": "普通 = 2",
+ "High = 80": "高品質 = 80",
+ "Specialist = 110": "熟練 = 110",
+ "Masterwork = 50": "傑作 = 50"
+}

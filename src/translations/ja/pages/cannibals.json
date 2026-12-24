@@ -1,0 +1,16 @@
+{
+ "Careful of the painted tribe, they roam outside the village and pick off any unfortunate travelers that stray too far from town...\"": "「体を塗った部族に気をつけろ。奴らは村の外をうろつき、町から離れすぎた不運な旅人をさらっていくんだ……」",
+ "The <1>Cannibals</1> (AKA the “Painted Tribe”) are a group of tribal humanoids native to the <2>Cannibal Plains</2>, <3>Darkfinger</3> and other surrounding zones. While most densely present in the northern areas of Kenshi, these groups are known to migrate and can expand as far away as <4>The Great Desert</4>, <5>Bast</5>, <6>Okran’s Valley</6> and <7>Dreg</7>": "<1>カニバル</1>（別名「体を塗った部族」）は、<2>カニバル・プレーン</2>、<3>ダークフィンガー</3>、その他の周辺の地域に住む、部族の人型の集団である。Kenshi の北の地域に最も密集しているが、移動することが知られており、<4>グレート・デザート</4>、<5>バスト</5>、<6>オクラン・バレー</6>、<7>ドレッグ</7>のような遠くまで広がることもある",
+ "Cannibals will attack other factions and carry unconscious organic members of other factions to their <1>camp</1> or <2>Village</2>. When the cages start to get full, they will periodically start beating their prisoners to death and throwing them into the cooking pits.": "カニバルは他の勢力を襲い、気絶した他の勢力の生身のメンバーを自分たちの<1>キャンプ</1>や<2>村</2>へ運ぶ。檻がいっぱいになってくると、定期的に囚人を殴り殺し、調理用の穴に放り込み始める。",
+ "They will not eat <1>Skeletons</1> or animals, but they are still hostile to them. Strangely, similar to Skeletons and <2>Hivers</2>, all Cannibals are immune to Acid.": "<1>スケルトン</1>や動物は食べないが、それでも敵対はする。奇妙なことに、スケルトンや<2>ハイブ</2>と同じく、カニバルは全員が酸に免疫を持つ。",
+ "everyone": "全員",
+ "According to the <1>Machinists’</1> book, the <2>The Cannibal Plains: De-evolution Of Man?</2>, the “Painted Tribe” has existed for thousands of years, and they are suspected to actually be a <3>race</3> of “devolved” humans.": "<1>機械技師</1>の本『<2>カニバル・プレーン：人間の退化？</2>』によると、「体を塗った部族」は何千年も前から存在しており、実際には「退化した」人間の<3>種族</3>ではないかと考えられている。",
+ "One theory suggests that the Cannibals are descended from inhabitants of the northwestern <1>Ancient Labs</1>, and started degenerating due to environmental toxins, the effects of lab experiments, or simply severe famine.": "カニバルは北西の<1>古代の研究所</1>の住民の子孫で、環境の毒性、研究所の実験の影響、あるいは単に深刻な飢饉のために退化し始めたとする説がある。",
+ "Another theory suggests that the Cannibals existed in the same time frame as the Ancient Lab inhabitants, with the latter being killed off by migrating Cannibals.": "別の説では、カニバルは古代の研究所の住民と同じ時代に存在しており、移動してきたカニバルが研究所の住民を滅ぼしたとされる。",
+ "The Cannibals are known to feed on one another as well, since most outsiders avoid the Cannibal Plains.": "ほとんどのよそ者がカニバル・プレーンを避けるため、カニバルは互いを食べることでも知られている。",
+ "This faction has a very clear hierarchy.": "この勢力には、とてもはっきりした上下関係がある。",
+ "Cannibals are hostile towards everyone, but these factions especially hate the Cannibals. This faction’s default: (-100).": "カニバルは誰に対しても敵対的だが、次の勢力は特にカニバルを憎んでいる。この勢力の初期設定：(-100)。",
+ "This faction will be hostile towards the player immediately.": "この勢力は、最初からプレイヤーに敵対する。",
+ "Their run speed ranges anywhere from 14-20mph.": "走る速さは 14～20mph である。",
+ "Cannibals could have a vast majority of their food source coming from <1>Shrieking Bandits</1> as they often clash with one another in <2>Cannibal Plains</2>": "カニバルと<1>叫ぶ野盗</1>は<2>カニバル・プレーン</2>で頻繁に衝突するため、カニバルの食料の大半は叫ぶ野盗から得られているのかもしれない"
+}

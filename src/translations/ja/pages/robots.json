@@ -1,0 +1,11 @@
+{
+ "There are <1>Playable Characters</1> which can spawn as a member of these races.": "これらの種族の者として出現する<1>プレイ可能なキャラクター</1>がいる。",
+ "Humanoids": "人型",
+ "<1>Robots</1> are forms of mechanical or synthetic life found in Kenshi. They are often relics of the <2>Old Empire</2> and the Second Empire. A majority of humanoid robots are <3>Skeleton</3> subraces, but not all.": "<1>ロボット</1>は、Kenshi に登場する機械または合成の生命体である。その多くは、<2>旧帝国</2>や第二帝国の遺物である。人型のロボットの大半は<3>スケルトン</3>の亜種族だが、すべてではない。",
+ "There are specific weapons which have damage modifiers which cause that weapon to do extra damage towards robots. Robotic Humanoids (Robotic Animals are unaffected by this) and Robotic limbs on any race take <1>wear damage</1> equal to 4% of damage taken. As an example, if a Skeleton is struck for 100 damage, their new max health is 196. Wear damage taken needs to be healed using a <2>Skeleton Repair bed</2> in order to reach max 200 health again.": "ロボットに追加のダメージを与えるダメージ補正を持つ武器がある。人型のロボット（動物のロボットはこの影響を受けない）と、あらゆる種族の義肢は、受けたダメージの 4% に等しい<1>摩耗のダメージ</1>を受ける。たとえば、スケルトンが 100 のダメージを受けると、体力の新しい最大値は 196 になる。体力の最大値を再び 200 にするには、受けた摩耗のダメージを<2>スケルトン修理ベッド</2>で治す必要がある。",
+ "There are no playable robotic <1>animal</1> characters in Kenshi.": "Kenshi には、プレイ可能なロボットの<1>動物</1>のキャラクターはいない。",
+ "<1>King</1> (<2>Crimper</2>": "<1>キング</1>（<2>クリンパ</2>",
+ "<1>Skeleton (Race)</1> - Random <2>drifter</2> recruits, <3>Holy Nation Robots</3>, <4>Burn</4> and <5>Sadneil</5>": "<1>スケルトン（種族）</1> - 無作為な<2>放浪者</2>の志願者、<3>ホーリーネーションのロボット</3>、<4>バーン</4>、<5>サッドニール</5>",
+ "<1>P4 Unit</1> - Random <2>drifter</2> recruits.": "<1>P4ユニット</1> - 無作為な<2>放浪者</2>の志願者。",
+ "These races require <1>modding</1> to be used as a player character.": "これらの種族をプレイヤーキャラクターとして使うには、<1>MOD 制作</1>が必要である。"
+}

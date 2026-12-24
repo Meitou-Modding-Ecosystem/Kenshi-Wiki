@@ -1,0 +1,5 @@
+{
+ "<1>Medical Supplies</1> are a <2>trade good</2> that can be bought and sold to make a profit. They aren’t needed in the crafting of any <3>medical items</3> and cannot be used for healing.": "<1>Медичне приладдя</1> — <2>торговий товар</2>, який можна купувати й продавати з вигодою. Воно не потрібне для виготовлення жодних <3>медичних предметів</3>, і ним не можна лікувати.",
+ "Given the fact that medical supplies are not really used for patching up the wounded, one could speculate that they are more of an ancient medicine to cure some of the common diseases or some substances to strengthen the immune system.": "Оскільки медичне приладдя насправді не використовують, щоб латати поранених, можна припустити, що це радше стародавні ліки від поширених хвороб чи речовини для зміцнення імунітету.",
+ "They are sold by Trade Goods Traders in towns. They can also be found in <1>Ancient Labs</1>": "Його продають торговці товарами в містах. Його також можна знайти в <1>стародавніх лабораторіях</1>"
+}

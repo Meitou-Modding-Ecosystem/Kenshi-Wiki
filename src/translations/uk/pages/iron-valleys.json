@@ -1,0 +1,15 @@
+{
+ "<1>Iron Valleys</1> is an area located north of the <2>Deadlands</2>. Much like the <3>Deadlands</3>, Iron Valleys acts like an environmental barrier because of constant Acid Rain plaguing the area. The area is made harder to traverse because of the rocky valleys it’s named for, but there are some bridges connecting the top portions making it a little easier. The area is also patrolled by <4>Iron Spiders</4>": "<1>Залізні долини</1> — місцевість на північ від <2>Мертвих земель</2>. Як і <3>Мертві землі</3>, Залізні долини слугують природним бар'єром через постійні кислотні дощі. Пройти місцевість важче через скелясті долини, на честь яких її названо, але деякі мости з'єднують верхні частини, що трохи полегшує шлях. Місцевість також патрулюють <4>залізні павуки</4>",
+ "There are no <1>Major Towns</1> in the Iron Valleys. This zone does not spawn <2>Nests</2> or Camps.": "У Залізних долинах немає <1>великих міст</1>. У цій зоні не з'являються <2>гнізда</2> чи табори.",
+ "Robot spiders - 20": "Павуки-роботи — 20",
+ "A single 0.9x age <1>Iron Spider</1>": "Один <1>залізний павук</1> віком 0,9x",
+ "Drifter solo skeleton": "Мандрівник-скелет одинак",
+ "A single 70 combat stat <1>Tech Hunter</1> Skeleton.": "Один скелет-<1>техномисливець</1> з бойовими характеристиками 70.",
+ "Cloud Ninjas": "Хмарні ніндзя",
+ "Skeleton Killer - 4": "Вбивця скелетів — 4",
+ "A single 50 combat stat <1>Broken Skeleton</1>": "Один <1>зламаний скелет</1> з бойовими характеристиками 50",
+ "A single 70 combat stat <1>Skeleton</1> <2>Skeleton Drifter</2>": "Один <1>скелет</1> <2>Скелет-мандрівник</2> з бойовими характеристиками 70",
+ "The water here is acidic so <1>Human</1>, <2>Shek</2>, and most animal characters will be harmed if they attempt to swim. The ground here is 50% acidic, meaning that characters which are not immune to acid and are not wearing shoes will be hurt, but it will not be as severe as in other locations with acidic ground.": "Вода тут кислотна, тож <1>люди</1>, <2>шеки</2> і більшість тварин зазнають шкоди, якщо спробують плисти. Ґрунт тут на 50% кислотний, тобто персонажі без імунітету до кислоти і без черевиків зазнаватимуть шкоди, але не так сильно, як в інших місцях з кислотним ґрунтом.",
+ "Heavy rain deadlands": "Сильний дощ Мертвих земель",
+ "This zone has the ‘deadlands’ season. Seasons may cause harmful <1>Weather Effects</1> or be purely aesthetic.": "Ця зона має сезон «мертві землі». Сезони можуть спричиняти шкідливі <1>погодні ефекти</1> або бути суто декоративними."
+}

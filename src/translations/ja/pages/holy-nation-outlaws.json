@@ -1,0 +1,20 @@
+{
+ "Randomly Named": "名前が無作為に決まる",
+ "The factions this faction has special relations towards, though they may not share the same opinion. For all others, it will use this faction’s default (0).": "この勢力が特別な関係を持つ勢力。ただし、相手も同じように思っているとは限らない。その他すべてに対しては、この勢力の初期値（0）が使われる。",
+ "Patrolling Characters": "巡回するキャラクター",
+ "Hub Squatters": "ハブの無断居住者",
+ "<1>Holy Nation Outlaws</1> are a small and insignificant <2>Faction</2> of bandits and criminals who are on the run from <3>The Holy Nation</3>. They are typically found in small groups of gangs wandering out in the wilds. <4>The Hub</4> and <5>Rebel Base</5> are nominally controlled by them.": "<1>ホーリーネーションの追放者</1>は、<3>ホーリーネーション</3>から逃げている盗賊や犯罪者からなる、小さくて取るに足りない<2>勢力</2>である。普通は、荒野をさまよう小さな集団として見つかる。<4>ハブ</4>と<5>反乱分子の基地</5>は、名目上は彼らが支配している。",
+ "While not inherently hostile to the player, they can attack out of a need for food like the starvers, or for other reasons. One could potentially recruit them if they are injured in the wild. They will often have the same dialogue reactions as the Holy Nation when spotting skeleton player characters, but do not attack on sight unless the player is already their enemy.": "もともとプレイヤーに敵対しているわけではないが、飢えた野盗のように食料を求めて、あるいはほかの理由で襲ってくることがある。荒野で負傷していれば、仲間にできる可能性もある。スケルトンのプレイヤーキャラクターを見つけると、ホーリーネーションと同じ会話の反応をすることが多いが、プレイヤーがすでに敵でない限り、見つけ次第襲ってくることはない。",
+ "They are generally found in areas in and around The Holy Nation territory, albeit usually in a much lesser frequency and numbers compared to the more numerous <1>Starving Bandits</1> in regions where they overlap<2/><3/>, making them even more insignificant than starvers.": "一般に、ホーリーネーションの領土の中や周辺の地域で見つかる。ただし、両者が重なる地方では、より数の多い<1>飢えた野盗</1>に比べて頻度も人数も普通ずっと少なく<2/><3/>、飢えた野盗以上に取るに足りない存在になっている。",
+ "Compared to the <1>starvers</1>, they are also rarely found in <2>Vain</2>, <3>Fog Islands</3>, <4>Cannibal Plains</4> but <5>not</5> in <6>Shem</6> or <7>Northern Coast</7>": "<1>飢えた野盗</1>と比べると、<2>ヴェイン</2>、<3>フォグ・アイランド</3>、<4>カニバル・プレーン</4>でもまれに見つかるが、<6>シェム</6>や<7>ノーザンコースト</7>では<5>見つからない</5>",
+ "These characters can be found in certain zones as Homeless Spawns.": "これらのキャラクターは、特定の地域で「拠点を持たない出現」として見つかる。",
+ "Slave escapee Holy Nation (only found in <1>Dreg</1>": "ホーリーネーションの逃亡奴隷（<1>ドレッグ</1>でだけ見つかる",
+ "These characters are linked to this faction because they spawn in locations controlled by this faction.": "これらのキャラクターは、この勢力が支配する場所に出現するため、この勢力に関連付けられている。",
+ "Randomly Named <1>Drifter</1>": "名前が無作為に決まる<1>放浪者</1>",
+ "Randomly Named Lost Person": "名前が無作為に決まる道に迷った人",
+ "There are no unique actions which affect this faction’s relations.": "この勢力との関係に影響する特別な行動はない。",
+ "Holy Nation Outlaw squads can spawn in <1>Border Zone</1>, <2>Cannibal Plains</2>, <3>Dreg</3>, <4>Fog Islands</4>, <5>Okran's Gulf</5>, <6>Okran's Pride</6>, <7>Okran's Valley</7>, <8>Skinner's Roam</8>, and <9>Vain</9>": "ホーリーネーションの追放者の部隊は、<1>ボーダーゾーン</1>、<2>カニバル・プレーン</2>、<3>ドレッグ</3>、<4>フォグ・アイランド</4>、<5>オクラン・ガルフ</5>、<6>オクラン・プライド</6>、<7>オクラン・バレー</7>、<8>スキナーズ・ローム</8>、<9>ヴェイン</9>に出現することがある",
+ "<1>Starving Bandits</1> are 11.1x (<2>Skinner's Roam</2>), 5.4x (<3>Border Zone</3>), 4.5x (<4>Okran's Gulf</4>), 1.7x (<5>Okran's Pride</5>) 1.33x (<6>Dreg</6>) more than HNO, and is only slightly outnumbered by them in <7>Okran's Valley</7> by being only 0.88x as common as there.": "<1>飢えた野盗</1>の数は、ホーリーネーションの追放者の 11.1x（<2>スキナーズ・ローム</2>）、5.4x（<3>ボーダーゾーン</3>）、4.5x（<4>オクラン・ガルフ</4>）、1.7x（<5>オクラン・プライド</5>）、1.33x（<6>ドレッグ</6>）である。<7>オクラン・バレー</7>でだけは 0.88x で、追放者のほうがわずかに多い。",
+ "Its estimated that Starving Bandits across all zones are around 4x as much as HNO": "すべての地域を合わせると、飢えた野盗はホーリーネーションの追放者の約 4 倍いると見積もられる",
+ "Slave escapee Holy Nation": "ホーリーネーションの逃亡奴隷"
+}

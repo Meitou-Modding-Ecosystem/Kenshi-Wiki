@@ -1,0 +1,10 @@
+{
+ "Rice Bowl": "米料理",
+ "Trade prices": "取引価格",
+ "<1>Free Traders Trade Culture</1> (named in the <2>FCS</2> <3>empire but more worldy</3>) is a <4>trade culture</4> very similar to <5>Empire Trade Culture</5> but more food items can spawn like <6>Greenfruit</6>, <7>Gohan</7> and <8>Riceweed</8>": "<1>フリートレーダーの交易文化</1>（<2>FCS</2> での名前は <3>empire but more worldy</3>）は、<5>帝国の交易文化</5>によく似た<4>交易文化</4>だが、<6>グリーンフルーツ</6>、<7>ご飯</7>、<8>稲</8>など、より多くの食料のアイテムが出現する",
+ "All locations controlled by <1>Free Traders</1>, potentially <2>Drifter’s Last</2> and <3>Slave Farm South</3> depending on <4>World States</4>": "<1>フリートレーダー</1>が支配するすべての場所。<4>ワールドステート</4>によっては、<2>ドリフターズラスト</2>と<3>南の奴隷農場</3>も含まれる可能性がある",
+ "Forbidden items (unspawnable items, things you won’t find):": "禁止されているアイテム（出現しないアイテム。見つかることはない）：",
+ "Illegal buildings (builds that are considered illegal and will trigger the dialogue event):": "違法な建物（違法とみなされ、会話のイベントを引き起こす建物）：",
+ "Illegal goods (contraband):": "違法な品物（禁制品）：",
+ "Trade prices (multiplier for trade prices):": "取引価格（取引価格の倍率）："
+}

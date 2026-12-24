@@ -1,0 +1,4 @@
+{
+ "A <1>Sake Still</1> creates <2>Sake</2> from <3>Riceweed</3>. It can be constructed after researching <4>Sake Distillation</4> and requires a worker to operate.": "<1>Перегінний куб для саке</1> робить <2>саке</2> з <3>рисового бур'яну</3>. Його можна збудувати після дослідження <4>перегонки саке</4>, і для роботи потрібен працівник.",
+ "Processing <1>Riceweed</1> into <2>Sake</2> trains a party member’s <3>Cooking</3> stat, and as such brewing time is affected by the Cooking multiplier.": "Переробка <1>рисового бур'яну</1> на <2>саке</2> тренує навичку <3>куховарство</3> члена загону, тож на час варіння впливає множник куховарства."
+}

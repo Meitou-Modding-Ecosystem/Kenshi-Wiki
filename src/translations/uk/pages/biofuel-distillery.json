@@ -1,0 +1,10 @@
+{
+ "Distillery Cost": "Вартість перегінної установки",
+ "<1>Biofuel Distillery</1> is a type of <2>power</2> <3>building</3> which converts crops into <4>Fuel</4>. Fuel is used in <5>Generator II</5> and <6>Small Generators</6>": "<1>Перегінна установка біопалива</1> — тип <3>будівлі</3> <2>енергетики</2>, що перетворює врожай на <4>паливо</4>. Паливо використовують <5>генератор II</5> і <6>малі генератори</6>",
+ "Requires researching <1>Biofuel</1> to build and comes in three forms:": "Для будівництва потрібне дослідження <1>біопалива</1>; є три різновиди:",
+ "<1>Biofuel Distillery (Hemp)</1> - Requires additional <2>Hemp Oil Biofuel</2> research": "<1>Перегінна установка біопалива (коноплі)</1> — потребує ще дослідження <2>біопалива з конопляної олії</2>",
+ "Hemp Biofuel Distillery is twice as effective as Greenfruit or Wheatstraw.": "Конопляна перегінна установка вдвічі ефективніша за зеленоплідну чи солом'яну.",
+ "Build Time": "Час будівництва",
+ ">1 Hour": ">1 години",
+ "Distillery Cost table": "Таблиця вартості перегінної установки"
+}

@@ -1,0 +1,14 @@
+{
+ "<1>Slave Farm</1> is a town in <2>Heng</2> controlled by <3>Slave Traders</3>. This location relies heavily on <4>Slavery</4>. Slaves here work on over ten XL <5>Cactus Farms</5>. <6>Slave Mistress Ren</6> lives here in a Noble House.": "<1>Рабська ферма</1> — містечко у <2>Хенгу</2> під контролем <3>Работорговців</3>. Ця локація значною мірою залежить від <4>рабства</4>. Раби тут працюють на понад десяти <5>кактусових фермах</5> розміру XL. Тут у Шляхетному домі живе <6>Рабовласниця Рен</6>.",
+ "It can be found by exploration or by acquiring and reading the <1><2>Map</2> of the United Cities (Extended Territories)</1>": "Її можна знайти, досліджуючи світ, або здобувши й прочитавши <1><2>карту</2> Об'єднаних Міст (розширені території)</1>",
+ "This Slave Camp provides supply lines to <1>Heft</1> and <2>Stoat</2>, and some of the <3>Samurai Army in the desert</3>": "Цей рабський табір постачає <1>Вагу</1> і <2>Горностай</2>, а також частину <3>армії самураїв у пустелі</3>",
+ "There is also another slave farm, it’s called <1>Slave Farm South</1> controlled by <2>Slave Mistress Grace</2> located in <3>The Hook</3>": "Є й інша рабська ферма, <1>Південна рабська ферма</1>, під контролем <2>Рабовласниці Грейс</2> у <3>Гаку</3>",
+ "x1 <1>Noble Slave Farm Boss Ren</1>": "x1 <1>Шляхетна господиня рабської ферми Рен</1>",
+ "x1 Slave Farm Trader {3}": "x1 Торговець рабської ферми {3}",
+ "x2 Work Camp Gate Guard {2}": "x2 Вартовий брами трудового табору {2}",
+ "x3 Slaver Shop {2}": "x3 Крамниця работорговців {2}",
+ "x5 Slave Cage Shack (0)": "x5 Халупа з клітками для рабів (0)",
+ "Main article: <1>Slave Farm/Destroyed</1>": "Основна стаття: <1>Рабська ферма/Зруйнована</1>",
+ "If <1>Slave Mistress Ren</1> is <2>killed or imprisoned</2>, <3>Slave Farm</3> will fall to ruins.": "Якщо <1>Рабовласницю Рен</1> <2>вбито чи ув'язнено</2>, <3>Рабська ферма</3> перетвориться на руїни.",
+ "This labor camp can be considered to be the 2nd most important/influential out of all 6 labor camps in northern UC, as the destruction of it is necessary for <1>malnourished rogues</1> to spawn, tied with decreased <2>Slave Traders</2> and <3>Manhunters</3> and increased <4>Anti-Slavers</4> presence in <5>Heng</5>, and can cause a <6>malnourishment of Heft</6>, as well as being necessary for <7>malnourishment of Stoat</7>": "Цей трудовий табір можна вважати 2-м за важливістю й впливом з усіх 6 трудових таборів на півночі ОМ, бо його знищення потрібне для появи <1>голодних відступників</1>, пов'язане зі зменшенням присутності <2>Работорговців</2> і <3>Людоловів</3> та збільшенням присутності <4>Противників рабства</4> у <5>Хенгу</5>, може спричинити <6>голод у Вазі</6> і потрібне для <7>голоду в Горностаї</7>"
+}

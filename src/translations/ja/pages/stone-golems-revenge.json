@@ -1,0 +1,15 @@
+{
+ "The Five Invincible": "不敗の5人",
+ "Hundred Guardians": "シェク百人衆",
+ "Ironically, despite being the highest-tier level of assaults that Shek Kingdom could field, this assault is notably downsized by around half as compared to <1>Shek Revenge</1>": "皮肉なことに、シェク王国が送り出せる最高の段階の襲撃であるのに、規模は次のものと比べて目立って小さく、約半分である：<1>シェクの復讐</1>",
+ "YOUR HEADS ARE MINE! You take my kin, you feel the wrath of Kral! Vengeance for Seto!": "お前たちの首はもらった！ 我が同胞を奪ったな、クラルの怒りを思い知れ！ セトの仇だ！",
+ "<1>Stone Golem’s Revenge</1> is an <2>Event</2> that occurs <3>Seto</3> or <4>Bayan</4> has been killed or captured, as long as the player is not an ally of the <5>Shek Kingdom</5> and <6>Esata</6> herself not been killed or captured.": "<1>ストーンゴレムの復讐</1>は、<3>セト</3>か<4>バヤン</4>が殺されるか捕らえられると起こる<2>イベント</2>である。条件は、プレイヤーが<5>シェク王国</5>の同盟者でなく、<6>エサタ</6>自身が殺されても捕らえられてもいないこと。",
+ "It has an 80% chance to trigger each day if within 3,000 meters of a <1>Shek Kingdom</1> owned location. This scales down with distance until it hits 0% chance at 11,000 meters.": "<1>シェク王国</1>の所有する場所から 3,000 m 以内なら毎日 80% の確率で発生する。確率は距離とともに下がり、11,000 m で 0% になる。",
+ "Once the conditions are met, the <1>Shek Kingdom</1> will launch an assault on the player’s base. This assault will consist of 4-6 squads. The first squad being led by <2>Esata the Stone Golem</2>, joined by a <3>Five Invincible</3> and possibly <4>Seto</4> or <5>Bayan</5> if one or the other is still okay.": "条件が満たされると、<1>シェク王国</1>がプレイヤーの拠点に襲撃を仕掛ける。この襲撃隊は 4～6 つの部隊からなる。最初の部隊は<2>ストーンゴレムのエサタ</2>が率い、<3>不敗の5人</3>の 1 人が加わり、<4>セト</4>か<5>バヤン</5>のどちらかがまだ無事なら、その者も加わることがある。",
+ "The other squads will each be made up of (up to 20 individuals in total for the assault):": "ほかの部隊の構成は、それぞれ次のとおり（襲撃隊全体で最大 20 人）。",
+ "Amusingly, this can lead to more than five members of the <1>Invincible Five</1> assaulting your base at a time.": "面白いことに、このため<1>不敗の5人</1>が 5 人よりも多く、同時に拠点を襲ってくることがある。",
+ "Once the assault arrives at your outpost, <1>Esata</1> will give a speech referencing which of the two were killed or captured and then attack the player’s characters and gates. If victorious, the assault’s forces will leave the base shortly after.": "襲撃隊がアウトポストに到着すると、<1>エサタ</1>が、2 人のどちらが殺されるか捕らえられたかに触れる演説をし、それからプレイヤーのキャラクターと門を攻撃する。襲撃隊が勝つと、その後まもなく拠点を去る。",
+ "If defeated, there is a 30% chance to trigger the <1>Shek Revenge</1> event in 72-150 hours.": "撃退すると、30% の確率で、72～150 時間後に<1>シェクの復讐</1>のイベントが発生する。",
+ "This assault composition is almost the exact same as <1>Invincible Vengeance</1>": "この襲撃隊の構成は、次のものとほぼまったく同じである：<1>不敗の報復</1>",
+ "This event is known as “Shek Esata seeks revenge - seto” or “Shek Esata seeks revenge - bayan” in <1>FCS</1>": "このイベントは「Shek Esata seeks revenge - seto」または「Shek Esata seeks revenge - bayan」という名前になっている（出典：<1>FCS</1>）"
+}

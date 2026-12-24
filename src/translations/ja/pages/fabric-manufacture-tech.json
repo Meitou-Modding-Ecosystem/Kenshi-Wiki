@@ -1,0 +1,4 @@
+{
+ "<1>Fabric Manufacture</1> is <2>Crafting Tech</2> which unlocks a <3>Fabric Loom</3> that converts <4>Cotton</4> into <5>Fabrics</5>. This technology is not required for <6>Hemp-Based Fabric</6>, which unlocks the <7>Hemp</7> version of this building.": "<1>布地の製作</1>は<2>製作の技術</2>で、<4>綿花</4>を<5>布地</5>に変える<3>織機</3>が使えるようになる。この技術は、この建物の<7>麻</7>用のものが使えるようになる<6>麻の布地</6>には必要ない",
+ "Players planning on making cotton-based fabrics should construct their base in a Green <1>Environment</1>, as there is no <2>Hydroponics</2> building for Cotton.": "綿花から布地を作るつもりなら、綿花には<2>水耕栽培</2>の建物がないので、緑地の<1>環境</1>に拠点を建てるべきである。"
+}

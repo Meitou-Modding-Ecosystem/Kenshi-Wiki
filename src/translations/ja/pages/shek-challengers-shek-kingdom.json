@@ -1,0 +1,17 @@
+{
+ "Shek Warriors": "シェクの戦士",
+ "Shek Warrior War Leader": "シェクの戦士の War Leader",
+ "Well fought, enemy... Well fought. Rumour has it the last warriors to fight you are still licking their wounds... But I'll believe your strength only when I bleed from it with my own blood! So show me what you've got!": "見事な戦いだった、敵よ... 見事だった。噂では、前にお前と戦った戦士たちは、まだ傷をなめているそうだ... だが、お前の強さは、この俺自身の血が流れて初めて信じよう！ さあ、お前の力を見せてみろ！",
+ "<1>Shek Challengers</1> is an event that can trigger if you defeat any of the following events:": "<1>シェクの挑戦者</1>は、次のイベントのどれかを撃退すると発生することのあるイベントである。",
+ "<1>Return For Tribute</1> Instant, 100% chance": "<1>貢物の逆襲</1> 即時、確率 100%",
+ "<1>Enemy Hunt</1> (30%, 72 ~ 150 hours) (~4.6 days)": "<1>不敗の敵狩り</1>（30%、72～150 時間）（約 4.6 日）",
+ "<1>Tribute Round</1> (100%, 6 ~ 12 hours) (~0.4 days)": "<1>貢物の回収</1>（100%、6～12 時間）（約 0.4 日）",
+ "<1>Return For Blood</1> (100%, 120 ~ 180 hours) (~6.3 days)": "<1>血の逆襲</1>（100%、120～180 時間）（約 6.3 日）",
+ "<1>Return For Tribute</1> (100%, 48 ~ 72 hours) (~2.5 days)": "<1>貢物の逆襲</1>（100%、48～72 時間）（約 2.5 日）",
+ "<1>Shek Revenge</1> (60%, 200 ~ 272 hours) (~9.8 days)": "<1>シェクの復讐</1>（60%、200～272 時間）（約 9.8 日）",
+ "It also requires that <1>Bayan</1>, <2>Esata</2>, <3>Seto</3>, <4>Bugmaster</4>, and <5>Phoenix</5> to all not be killed or captured and be <6>not</6> allied to <7>Shek Kingdom</7>": "また、<1>バヤン</1>、<2>エサタ</2>、<3>セト</3>、<4>バグマスター</4>、<5>フェニックス</5>の全員が殺されても捕らえられてもおらず、次の勢力と同盟して<6>いない</6>ことが必要である：<7>シェク王国</7>",
+ "Once the conditions are met, the <1>Shek Kingdom</1> will launch an assault composed of 3 ~ 4 squads (an average of 20 individuals) composed of:": "条件が満たされると、<1>シェク王国</1>が 3～4 つの部隊（平均 20 人）で襲撃を仕掛ける。構成は次のとおり。",
+ "Once the assault arrives, the war leader will make a short speech about how they want to fight you, before launching their assault.": "襲撃隊が到着すると、War Leader が、どれほどあなたと戦いたいかを語る短い演説をしてから、襲撃を始める。",
+ "If victorious, the assault will leave shortly after, and a <1>Return For Tribute</1> event will trigger almost instantly. If defeated, the <2>Shek Revenge</2> event will trigger in 72-150 hours.": "襲撃隊が勝つと、その後まもなく去り、ほぼ即座に<1>貢物の逆襲</1>のイベントが発生する。撃退すると、72～150 時間後に<2>シェクの復讐</2>のイベントが発生する。",
+ "This event is known as “Shek Assault (loss trigger)” in <1>FCS</1>": "このイベントは「Shek Assault (loss trigger)」という名前になっている（出典：<1>FCS</1>）"
+}

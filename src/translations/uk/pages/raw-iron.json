@@ -1,0 +1,9 @@
+{
+ "Sources": "Джерела",
+ "Stored In": "Де зберігається",
+ "<1>Raw Iron</1> is the base ingredient for many of the production chains in Kenshi. It’s mainly used in the production of iron plates, however it can also be used in its raw state in order to produce <2>Armour Plating</2> at a <3>Plate Beating Station</3> and at the <4>Arrow Making Bench</4> for producing <5>Spring Steel</5>": "<1>Сире залізо</1> — базовий інгредієнт багатьох виробничих ланцюжків у Kenshi. Здебільшого з нього роблять залізні пластини, але його також можна використовувати в сирому вигляді для виготовлення <2>латного покриття</2> на <3>станку для кування пластин</3> і на <4>верстаті для стріл</4> для виготовлення <5>пружинної сталі</5>",
+ "<1>Iron Plates</1> are, in turn, used to make more advanced materials, such as <2>Steel Bars</2>, weapons and armour.": "<1>Залізні пластини</1>, своєю чергою, використовують для виготовлення досконаліших матеріалів, як-от <2>сталевих злитків</2>, зброї та броні.",
+ "Raw iron can be extracted from the many iron resource nodes scattered throughout the world. An <1>Ore Drill</1> can later be constructed to further speed up and eventually automate the production of raw iron. Items which use Raw Iron as a material (anywhere along the crafting line) can be placed into an <2>Item Furnace</2> and smelted back into Raw Iron.": "Сире залізо можна добувати з численних залізних родовищ по всьому світу. Згодом можна збудувати <1>рудний бур</1>, щоб ще більше пришвидшити, а зрештою й автоматизувати видобуток сирого заліза. Предмети, що містять сире залізо (на будь-якому етапі виробництва), можна покласти в <2>піч для предметів</2> і переплавити назад на сире залізо.",
+ "Iron Resource Node": "Залізне родовище",
+ "0.2x <1>Copper</1> + 2x Raw Iron": "0,2x <1>міді</1> + 2x сирого заліза"
+}

@@ -1,0 +1,6 @@
+{
+ "<1>Hemp-Based Fabric</1> is <2>Crafting Tech</2> which unlocks a <3>Fabric Loom</3> that converts <4>Hemp</4> into <5>Fabrics</5>. This technology is not required for <6>Fabric Manufacture</6>, which unlocks the Cotton version of this building.": "<1>麻の布地</1>は<2>製作の技術</2>で、<4>麻</4>を<5>布地</5>に変える<3>織機(麻)</3>が使えるようになる。この技術は、この建物の綿花用のものが使えるようになる<6>布地の製作</6>には必要ない。",
+ "Players planning on making hemp-based fabrics should construct their base in a Swamp <1>Environment</1> or invest in <2>Hydroponic Hemp</2> farming technology.": "麻から布地を作るつもりなら、沼地の<1>環境</1>に拠点を建てるか、<2>水耕栽培(麻)</2>の農業技術に投資するべきである。",
+ "While hemp is faster at generating fabrics, hemp is also an illegal item in many factions. Players should be aware of that before constructing a hemp farm in territory controlled by the <1>United Cities</1>": "麻のほうが布地を速く作れるが、麻は多くの勢力で違法なアイテムでもある。<1>都市連合</1>が支配する領土に麻の農場を作る前に、このことを知っておくべきである",
+ "<1>Fabric Loom (hemp)</1>, <2>Fabric Chest</2>": "<1>織機(麻)</1>、<2>布地用チェスト</2>"
+}

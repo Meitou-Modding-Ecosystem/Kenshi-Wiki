@@ -1,0 +1,7 @@
+{
+ "Refinery Upgrades": "Покращення плавильні",
+ "<1>Iron refineries</1> are necessary for the processing of <2>Raw Iron</2> into <3>Iron Plates</3>. A non-upgradable, unpowered <4>manual version</4> can be constructed after researching <5>Iron Plates.</5> All of the <6>Iron Refinery</6> buildings require electricity and can be constructed after research in Iron Plates II, Iron Plates III, etc.": "<1>Залізоплавильні</1> потрібні для переробки <2>сирого заліза</2> на <3>залізні пластини</3>. <4>Ручну версію</4> без покращень і без живлення можна збудувати після дослідження <5>залізних пластин.</5> Усі будівлі <6>залізоплавильні</6> потребують електрики, і їх можна збудувати після досліджень «Залізні пластини II», «Залізні пластини III» тощо.",
+ "<1>Iron Refinery III,</1> <2>Iron Refinery IV</2> buildings are not fully automated as you will still require at least one worker to keep load them with ore.": "Будівлі <1>залізоплавильня III,</1> <2>залізоплавильня IV</2> не повністю автоматизовані, бо все одно потрібен щонайменше один працівник, щоб завантажувати руду.",
+ "Tech Needed": "Потрібна технологія",
+ "Refinery Upgrades table": "Таблиця покращень плавильні"
+}

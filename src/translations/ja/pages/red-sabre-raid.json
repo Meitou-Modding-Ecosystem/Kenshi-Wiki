@@ -1,0 +1,6 @@
+{
+ "Know where you built your walls, scumsuckers? You built 'em on swamper land. Got the stones to set up on swamper land? Let's put you to the test, shall we?": "どこに壁を建てたかわかってんのか、くず野郎ども？ お前らが建てたのは沼の民の土地だ。沼の民の土地に住み着く度胸があるってのか？ そいつを試させてもらおうじゃねえか。",
+ "<1>Red Sabre Raid</1> is an <2>Event</2> that can trigger if the <3>Player</3> has a <4>Base</4> within 4,200 meters of the <5>Red Sabre Hideout</5>. It has a 40% to trigger each day if within 3,700 meters, this chance scales down with distance until it hits 0% at 4,200 meters. It cannot trigger if the <6>Red Sabre Boss</6> has been killed or captured.": "<1>レッドサーベルの襲撃</1>は、<3>プレイヤー</3>の<4>拠点</4>が<5>レッドサーベルの隠れ家</5>から 4,200 m 以内にあると発生することのある<2>イベント</2>である。3,700 m 以内なら毎日 40% の確率で発生し、この確率は距離とともに下がって 4,200 m で 0% になる。<6>レッドサーベルのボス</6>が殺されるか捕らえられていると発生しない。",
+ "Once the conditions have been fulfilled, the <1>Red Sabres</1> will send an assault to the player’s base. This assault will consist of 2 squads, each made up of 7-11 <2>Red Sabres</2>": "条件が満たされると、<1>レッドサーベル</1>がプレイヤーの拠点に襲撃隊を送る。この襲撃隊は 2 つの部隊からなり、各部隊の構成は 7～11 人の<2>レッドサーベル</2>",
+ "When the assault arrives, the War Leader will give a short speech, before ordering the assault to begin, breaking down gates, attacking characters, and liberating captives.": "襲撃隊が到着すると、War Leader が短い演説をしてから襲撃の開始を命じ、門を壊し、キャラクターを攻撃し、捕虜を解放する。"
+}

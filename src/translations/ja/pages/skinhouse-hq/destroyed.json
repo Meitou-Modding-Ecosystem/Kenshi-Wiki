@@ -1,0 +1,9 @@
+{
+ "Skinhouse HQ/Destroyed": "スキンハウス本部/破壊",
+ "If <1>Savant</1> is <2>killed or imprisoned</2>, the <3>Skinhouse HQ</3> falls into <4>ruins</4>. Any valuable loot left behind will then be removed.": "<1>サヴァン</1>が<2>殺害または投獄</2>されると、<3>スキンハウス本部</3>は<4>遺跡</4>になる。残されていた貴重な戦利品は、その後なくなる。",
+ "Skinhouse HQ": "スキンハウス本部",
+ "The “destroyed” overrides of <1>Skinhouses</1> and the <2>Skinhouse HQ</2> are the only <3>FCS</3> items of type “Town” in use which are not assigned to any faction. In practice, though, the game treats them as if they still belonged to the <4>Skin Bandits</4>": "<1>スキンハウス</1>と<2>スキンハウス本部</2>の「破壊済み」のオーバーライドは、使われている「Town」型の <3>FCS</3> の項目の中で、どの勢力にも割り当てられていない唯一のものである。ただし実際には、ゲームは今も<4>皮剥ぎ盗賊</4>のものとして扱う",
+ "Skinhouse HQ facts": "スキンハウス本部の情報",
+ "<1>Article:</1> Skinhouse HQ/Destroyed": "<1>記事：</1>スキンハウス本部/破壊",
+ "Article: Skinhouse HQ/Destroyed": "記事：スキンハウス本部/破壊"
+}

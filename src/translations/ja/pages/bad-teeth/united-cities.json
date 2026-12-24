@@ -1,0 +1,15 @@
+{
+ "<1>Well</1> III": "<1>井戸</1> III",
+ "<1>Bad Teeth, United Cities</1> is a city controlled by <2>United Cities</2>": "<1>バッドティース（都市連合）</1>は、<2>都市連合</2>が支配する都市である",
+ "It belonged to <1>The Holy Nation</1> until <2>Seta</2>, <3>Valtena</3> and <4>Esata</4> were kidnapped or killed while <5>Tengu</5> and <6>Longen</6> were alive and free. It could have also belonged to the <7>Shek Kingdom</7> or <8>Kral’s Chosen</8>, a previous override, until High Inquisitor Valtena and Esata the Stone Golem were kidnapped or killed while Emperor Tengu and Longen were alive and free.": "<2>セタ</2>、<3>ヴァルテナ</3>、<4>エサタ</4>が誘拐されるか殺され、<5>テング</5>と<6>ロンゲン</6>が生きていて自由な状態になるまでは、<1>ホーリーネーション</1>に属していた。また、それ以前のオーバーライドである<7>シェク王国</7>や<8>クラル戦士団</8>に属していたこともありうる。その場合は、高位審問官ヴァルテナとストーンゴレムのエサタが誘拐されるか殺され、皇帝テングとロンゲンが生きていて自由な状態になるまでである。",
+ "This town can switch to the destroyed override if <1>Phoenix</1> is killed as well.": "<1>フェニックス</1>も殺されると、この町は破壊されたオーバーライドに切り替わることがある。",
+ "The town itself is guarding a mountain pass between the fertile valley of <1>Okran’s Pride</1> and hostile wilderness of the <2>Skinner’s Roam</2>": "町は、<1>オクラン・プライド</1>の肥沃な谷と<2>スキナーズ・ローム</2>の過酷な荒野との間の峠を守っている",
+ "<1>Empire Trade Culture</1> applies here.": "ここでは<1>帝国の交易文化</1>が適用される。",
+ "<1>Longhouse</1> x3 (For sale: c.19,200)": "<1>ロングハウス</1> x3（売り出し中：19,200 キャット）",
+ "<1>Bughouse</1> x2 (For sale: c.28,000)": "<1>バグハウス</1> x2（売り出し中：28,000 キャット）",
+ "<1>Small Shack</1> x2 (For sale: c.4,000)": "<1>小屋(小)</1> x2（売り出し中：4,000 キャット）",
+ "<1>Storm House</1> (For sale: c.12,800)": "<1>ストームハウス</1>（売り出し中：12,800 キャット）",
+ "This town completely uses the default residents": "この町は、初期設定の住民だけを使っている",
+ "Once this override is achieved, the status of <1>Longen</1> and <2>Emperor Tengu</2> cease to matter for futher overrides, conversely the status and death of <3>Phoenix</3> and <4>Flying Bull</4> will switch this place into destroyed variant. As a result, it could be presumed that <5>The Holy Nation</5> and <6>Kral’s Chosen</6> still have significant influence or potential influence over this territory.": "このオーバーライドになると、<1>ロンゲン</1>と<2>皇帝テング</2>の状態はそれ以降のオーバーライドに影響しなくなる。逆に、<3>フェニックス</3>と<4>フライング・ブル</4>の状態や死によって、この場所は破壊された状態に切り替わる。このことから、<5>ホーリーネーション</5>と<6>クラル戦士団</6>は今もこの領土に大きな影響力、または潜在的な影響力を持っていると推測できる。",
+ "This override is the only one that could directly switch from <1>Shek Kingdom</1> or <2>Kral’s Chosen</2> to <3>United Cities</3> control, even if <4>Flying Bull</4> is still alive for the latter case.": "このオーバーライドは、<1>シェク王国</1>または<2>クラル戦士団</2>から<3>都市連合</3>の支配に直接切り替わることのできる唯一のものである。後者の場合は、<4>フライング・ブル</4>がまだ生きていても切り替わる。"
+}

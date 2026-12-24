@@ -1,0 +1,17 @@
+{
+ "<1>The Free City</1> is a <2>Town Override</2> which can occur at <3>Free Settlement</3> if <4>Tinfist</4> is alive while <5>Longen</5> and <6>Tengu</6> are dead, it is controlled by the <7>Anti Slavers</7>. The Free City will remain under the control of the Anti-slavers even if Tinfist is subsequently imprisoned or killed.": "<1>Вільне місто</1> — <2>зміна міста</2>, що може статися у <3>Вільному поселенні</3>, якщо <4>Бляшаний Кулак</4> живий, а <5>Лонген</5> і <6>Тенгу</6> мертві. Його контролюють <7>Противники рабства</7>. Вільне місто залишиться під контролем Противників рабства, навіть якщо Бляшаного Кулака згодом ув'язнять чи вб'ють.",
+ "Although this settlement appears to be a “Town” type in the icon, it resembles more of a small <1>Waystation</1> due to its low population and tech hunter shops.": "Хоча за значком це поселення типу «містечко», через мале населення й крамниці техномисливців воно більше нагадує невелику <1>придорожню станцію</1>.",
+ "Since there are no power generators that work here, Hydroponics and Power Stations don’t actually work in this location unless the player deliberately installs some.": "Оскільки тут немає робочих генераторів, гідропоніка та електростанції в цій локації насправді не працюють, якщо гравець навмисно не встановить їх.",
+ "Since this override condition directly coincides with another override at <1>Trader’s Edge (Anti-Slaver takeover)</1>, it could be inferred that this is a jumping point for Anti-Slavers to expand their operations <2>into</2> <3>the</3> <4>desert</4>": "Оскільки умова цієї зміни прямо збігається з іншою зміною в <1>Краю торговця (захоплення Противниками рабства)</1>, можна припустити, що це плацдарм для Противників рабства, щоб поширити свої операції <2>на</2> <3></3> <4>пустелю</4>",
+ "A significant portion of buildings are completely empty.": "Значна частина будівель зовсім порожня.",
+ "As well as four purchasable buildings:": "А також чотири будівлі на продаж:",
+ "2x Old <1>Storm House</1> (c.32.000)": "2x Старий <1>Штормовий дім</1> (близько 32 000)",
+ "x1 Anti-Slaver Gate Guard {3}": "x1 Вартовий брами Противників рабства {3}",
+ "x1 Generators {3}": "x1 Генератори {3}",
+ "x1 Adventurer Gate Guard {2}": "x1 Вартовий брами шукачів пригод {2}",
+ "x1 Super Adventure Shop {2}": "x1 Супермагазин пригод {2}",
+ "x1 Hydroponic {2}": "x1 Гідропоніка {2}",
+ "x1 Adventurer Mechanical Shop {2}": "x1 Механічна крамниця шукачів пригод {2}",
+ "x1 Adventurer Bar {2}": "x1 Бар шукачів пригод {2}",
+ "x4 Anti-Slaver Recruit {1}": "x4 Рекрут Противників рабства {1}"
+}

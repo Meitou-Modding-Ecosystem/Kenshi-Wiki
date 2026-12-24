@@ -1,0 +1,7 @@
+{
+ "<1>Ancient</1> weapons are older weapons from the <2>Old Empire</2>, salvaged and refitted for combat. This manufacturer is the second-lowest tier in the game.": "<1>古代</1>の武器は、<2>旧帝国</2>の古い武器を回収し、戦闘用に直したものである。このメーカーは、ゲームの中で下から2番目の等級である。",
+ "Ancient weapons tend to be less expensive and lighter than normal, but also slightly worse when it comes to cutting damage. The vast majority of factions and characters use these as their weapons and is generally the standard weapon quality for most of the militaries across the world.": "古代の武器は、普通のものより安くて軽い傾向があるが、斬撃ダメージの点ではわずかに劣る。大多数の勢力とキャラクターがこれを武器として使っており、世界中のほとんどの軍隊の標準的な武器の品質になっている。",
+ "Their reduced weight makes them suitable as training weapons for weaker characters.": "軽いため、弱いキャラクターの訓練用の武器に適している。",
+ "Given how often military armies demand Ancient-grade weapons and how common smitheries are everywhere, it is likely that many of the ancient-version weapons are not scavenged/salvaged and refitted from ancient locations but simply crafted as an imitation of the prototype.": "軍隊が古代の品質の武器を頻繁に必要とすることと、鍛冶場がどこにでもあることを考えると、古代の武器の多くは、古代の場所から回収して直したものではなく、単に試作品をまねて作られたものと思われる。",
+ "Due to how the game decides to round (visually) Ancient quality weapons like ninja blade will show at 0kg in game although they weigh 0.7kg.": "ゲームの（見た目の）数値の丸め方により、忍者刀のような古代の品質の武器は、重さが 0.7kg あっても、ゲーム内では 0kg と表示される。"
+}

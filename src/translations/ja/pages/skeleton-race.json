@@ -1,0 +1,13 @@
+{
+ "Son of a Captain": "隊長の息子",
+ "These <1>Unique Recruits</1> spawn as a member of this race.": "次の<1>ユニークな仲間</1>は、この種族の者として出現する。",
+ "<1>Skeleton</1> is a <2>Race</2> in Kenshi. It is a subrace of <3>Skeleton</3> and the primary race for <4>Skeleton</4> <5>Playable Characters</5>": "<1>スケルトン</1>は、Kenshi の<2>種族</2>である。<3>スケルトン</3>の亜種族で、<4>スケルトン</4>の<5>プレイ可能なキャラクター</5>の主な種族である",
+ "Skeletons do not need to eat, making these characters great for Outpost defense. Skeletons also do not need to use the <1>Swimming</1> statistic as they will always move at 30 units (6.711mph) under water.": "スケルトンは食べる必要がないため、アウトポストの防衛に最適である。また、水中では必ず 30 単位（6.711 mph）で移動するため、<1>水泳</1>のステータスを使う必要もない。",
+ "Basic skeletons have a healrate of 2, while the skeleton sub-races have a healrate of 3. As healrate is tied to maximum health this means that (Assuming no wear damage) a Skeleton will heal stun damage 4x faster than a Greenlander. Additionally, they have a much lower chance of being hit in the Stomach relative to human and shek characters (but not hivers whose stomach hit chance is even lower).": "基本のスケルトンの治癒の速さは 2 で、スケルトンの亜種族の治癒の速さは 3 である。治癒の速さは体力の最大値に結び付いているため、（摩耗のダメージがないとすると）スケルトンは、グリーンランド人の 4 倍の速さで気絶ダメージを回復する。また、人間とシェクのキャラクターに比べて、下腹部に攻撃を受ける確率がずっと低い（ただし、下腹部に当たる確率がさらに低いハイブよりは高い）。",
+ "<1>Disheartened Skeleton</1> (not guaranteed to spawn)": "<1>意気消沈したスケルトン</1>（必ず出現するとは限らない）",
+ "Note: <1>Agnu</1> is a unique skeleton recruit, but technically he is of another race (<2>Soldierbot</2>": "注記：<1>アグヌ</1>はスケルトンのユニークな仲間だが、厳密には別の種族である（<2>ソルジャーボット</2>",
+ "The Holy Nation has a racial distrust for the Skeletons due to their religious beliefs and will attack Skeletons on sight.": "ホーリーネーションは、宗教上の信念からスケルトンという種族に不信感を抱いており、見つけ次第攻撃してくる。",
+ "Interestingly The Holy Nation has a neutral faction relation with the Skeletons faction. Of course, they will still attack them on sight due to their race.": "興味深いことに、ホーリーネーションとスケルトンの勢力との関係は中立である。もちろん、それでも種族を理由に、見つけ次第攻撃してくる。",
+ "The “Skeleton (Race)” is somewhat a misnomer as it refers to a subrace of <1>Skeletons</1>, a sentient race that contains many other different mechanic subraces, including the one that is the subject of this article. While it is the “default” skeleton race from the player’s point of view, it deserves a name of its own within lore to avoid confusion with the others.": "「スケルトン（種族）」という呼び名は、いくらか誤解を招くものである。この記事の主題である亜種族を含め、多くの異なる機械の亜種族からなる知性ある種族、<1>スケルトン</1>の亜種族の1つを指しているからである。プレイヤーから見れば「標準」のスケルトンの種族だが、他と混同しないよう、設定の中で独自の名前を持つべきである。",
+ "Interestingly, this particular subrace of Skeleton’s head-type is the only one not found on any of the MkII/MKII variant of Skeletons.": "興味深いことに、この亜種族のスケルトンの頭部の型だけは、MkII/MKII のスケルトンのどれにも見られない。"
+}

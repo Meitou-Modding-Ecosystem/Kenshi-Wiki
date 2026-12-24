@@ -1,0 +1,7 @@
+{
+ "Border between <1>Skinner's Roam</1>, <2>Iron Valleys</2> and <3>Arm of Okran</3>": "<1>スキナーズ・ローム</1>、<2>アイアンバレー</2>、<3>アーム・オブ・オクラン</3>の境界",
+ "If <1>Valtena</1>, <2>Tengu</2> and <3>Tsugi</3> are dead while <4>Valamon</4> is alive and free, <5>Okran’s Shield</5> will <6>fall under the control</6> of the <7>Reavers</7>": "<1>ヴァルテナ</1>、<2>テング</2>、<3>ツギ</3>が死亡し、<4>バラモン</4>が生きていて自由な場合、<5>オクラン・シールド</5>は<7>リーバー</7>の<6>支配下に入る</6>",
+ "Assuming the conditions for achieving this override remains the same, this settlement will immediately switch to <1>Destroyed override upon 2nd entry</1>, unless either <2>Valtena</2> or <3>Tengu</3> is released from prison and kept alive. <4>Valamon</4> is needed for this override to be achieved to trigger, but is not needed to be alive for this override to remain.": "このオーバーライドの条件がそのままなら、<2>ヴァルテナ</2>か<3>テング</3>が牢から解放されて生きていないかぎり、この集落はすぐに<1>2回目の訪問時の破壊されたオーバーライド</1>に切り替わる。<4>バラモン</4>は、このオーバーライドが起こるためには必要だが、このオーバーライドが続くために生きている必要はない。",
+ "The icon of the area would be a Town icon if the player hasn’t visited the place before.": "プレイヤーがまだこの場所を訪れたことがなければ、この場所のアイコンは町のアイコンになる。",
+ "The override can flip to become the <1>Destroyed variant</1>": "このオーバーライドは、<1>破壊された版</1>に切り替わることがある"
+}

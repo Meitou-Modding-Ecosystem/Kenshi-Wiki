@@ -1,0 +1,7 @@
+{
+ "<1>Ancient Nutri-Rations</1> are a unique type of <2>Food</2> which exclusively spawns in <3>Old Empire Supply Outposts</3>, “controlled” by the <4>Second Empire</4>": "<1>Стародавній харчопайок</1> — унікальний різновид <2>їжі</2>, що з'являється лише у <3>форпостах постачання Старої імперії</3>, які «контролює» <4>Друга імперія</4>",
+ "Despite being <1>Skeleton</1>-dominated, the Second Empire was still capable of producing some of the most nutritious food still available for humans and their subspecies.": "Попри те, що в Другій імперії панують <1>скелети</1>, вона й досі здатна виробляти одну з найпоживніших страв, доступних людям та їхнім підвидам.",
+ "A more common equivalent to this item is the <1>Ration Pack</1>": "Поширеніший відповідник цього предмета — <1>сухпайок</1>",
+ "Ancient Nutri-Rations are not included in the, “_all food” VENDOR_LIST, therefor they have no mark up applied to them.": "Стародавній харчопайок не входить до VENDOR_LIST «_all food», тож до нього не застосовується націнка.",
+ "This means that the value/nut will never change.": "Тобто співвідношення ціни й поживності ніколи не змінюється."
+}

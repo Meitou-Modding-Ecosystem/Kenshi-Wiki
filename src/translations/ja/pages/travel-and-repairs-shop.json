@@ -1,0 +1,10 @@
+{
+ "Adventure shop adv w/repair": "Adventure shop adv w/repair",
+ "Skeleton Repair Kit": "スケルトン修理キット",
+ "Small Thieves Backpack": "盗賊用バックパック(小)",
+ "like all of em": "ほぼ全部",
+ "Need any supplies? I got some skeleton repair beds upstairs too if you need 'em.": "物資が必要かい？必要なら、上の階にはスケルトン修理ベッドもあるぞ。",
+ "<1>Travel and Repairs Shop</1> is a <2>Tech Hunters</2> shop which sells travel items and <3>Robot Limbs</3>. This location also sells many <4>Maps</4>. The second floor of this building will contain <5>Skeleton Repair Beds</5>. The shop inventory is similar to the <6>Travel Gear</6> vendor, additionally selling <7>Robot Limbs</7>, but no <8>Bolts</8>": "<1>旅用品と修理店</1>は、旅用品と<3>義肢</3>を売る<2>テックハンター</2>の店である。ここでは多くの<4>地図</4>も売っている。この建物の2階には<5>スケルトン修理ベッド</5>がある。品揃えは<6>旅用品店</6>に似ているが、それに加えて<7>義肢</7>を売っており、<8>ボルト</8>はない",
+ "Depending on certain <1>World States</1>, this vendor might spawn in:": "特定の<1>ワールドステート</1>によっては、この店は次の場所に出現することがある：",
+ "This shop is capable of spawning <1>Artifacts</1>, as such it may spawn items not in the list. These items, however, will not respawn when the shop restocks. Towns marked with an asterisk will have the shop spawn artifacts.": "この店には<1>アーティファクト</1>が出現することがあるため、一覧にないアイテムが並ぶことがある。ただし、それらのアイテムは店の補充時に再び出現することはない。アスタリスクの付いた町では、店にアーティファクトが出現する。"
+}

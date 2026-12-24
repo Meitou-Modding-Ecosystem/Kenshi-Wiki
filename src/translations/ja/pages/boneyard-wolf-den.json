@@ -1,0 +1,10 @@
+{
+ "Wolf Pack nocturnal": "Wolf Pack nocturnal",
+ "Wolf Pack Den": "Wolf Pack Den",
+ "Longsword": "ロングソード",
+ "Mercenary Club": "傭兵の棍棒",
+ "<1>Boneyard Wolf Dens</1> are randomly spawning animal <2>Nests</2>. They can spawn in the <3>Bonefields</3> and the <4>High Bonefields</4>. Despite what the name implies, these Dens contain <5>Bonedogs</5>, not <6>Boneyard Wolves</6>": "<1>ボーンヤードウルフの巣</1>は、無作為に出現する動物の<2>巣</2>である。<3>ボーンフィールド</3>と<4>ハイ・ボーンフィールド</4>に出現する。名前とは違い、この巣にいるのは<5>ボーンドッグ</5>であり、<6>ボーンヤードウルフ</6>ではない",
+ "This squad can contain 1 to 6 Bonedogs. They spawn with age multipliers between 0.6x and 0.7x.": "この部隊には、ボーンドッグが 1～6 匹いる。年齢の倍率 0.6x～0.7x で出現する。",
+ "This squad can contain from 1 to 7 Bonedogs. Between one to two of these will be spawned with age multipliers between 0.6x and 0.8x, with the other zero to five spawning with age multipliers between 0.1x and 0.3x.": "この部隊には、ボーンドッグが 1～7 匹いる。そのうち 1～2 匹は年齢の倍率 0.6x～0.8x で、残りの 0～5 匹は 0.1x～0.3x で出現する。",
+ "This nest can also spawn low grade weapons. These weapons have a high chance of being made by <1>Unknown</1> and <2>Ancient</2>. There is a small chance that these weapons will spawn as <3>Catun Scrapmaster</3>": "この巣には低品質の武器も出現する。これらの武器は高い確率で<1>無銘</1>か<2>古代</2>の作である。低い確率で<3>カタンスクラップマスター</3>の作として出現する"
+}

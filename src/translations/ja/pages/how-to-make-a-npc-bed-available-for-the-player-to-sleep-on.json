@@ -1,0 +1,3 @@
+{
+ "If you want certain beds to be accessible for the player to use in game, you need to edit the squad file that owns/spawns in that building. Make public beds true and either day or a night public. If there is no day of time public the character will say ‘This is not mine’ when trying to sleep on the bed.": "ゲーム内で特定のベッドをプレイヤーが使えるようにしたい場合は、その建物を所有している/そこに出現する部隊のファイルを編集する必要がある。public beds を true にし、day か night のどちらかを public にする。公開される時間帯がない場合、キャラクターはそのベッドで眠ろうとすると「これは自分のものじゃない」と言う。"
+}

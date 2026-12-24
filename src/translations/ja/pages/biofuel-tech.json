@@ -1,0 +1,5 @@
+{
+ "<1>Biofuel</1> is <2>Electrics Tech</2> which unlocks the ability to construct two types of <3>Biofuel Distilleries</3>. Research into the third type of distillery is available after completion of this research.": "<1>バイオ燃料</1>は<2>電機の技術</2>で、2 種類の<3>バイオ燃料蒸留器</3>を建てられるようにする。この研究を終えると、3 種類目の蒸留器の研究ができるようになる。",
+ "In areas where <1>Power</1> cannot be adequately generated from the wind, <2>Generators</2> are necessary. Since large quantities of <3>Fuel</3> are generally not available in shops, players should research the generation of biofuel.": "風から十分な<1>電力</1>を生み出せない地域では、<2>発電機</2>が必要になる。大量の<3>燃料</3>はふつう店では手に入らないため、バイオ燃料の生産を研究するとよい。",
+ "<1>Storage: Fuel</1>, <2>Biofuel Distillery (Wheatstraw)</2>, <3>Biofuel Distillery (Greenfruit)</3>": "<1>収納容器：燃料</1>、<2>バイオ燃料蒸留器(麦)</2>、<3>バイオ燃料蒸留器(グリーンフルーツ)</3>"
+}

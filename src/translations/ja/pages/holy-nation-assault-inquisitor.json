@@ -1,0 +1,14 @@
+{
+ "Okran, I am your sword. Okran, I am your executor. And with this holy sword, retribution will be served. For the murder of Okran's apostles...": "オクランよ、私はあなたの剣。オクランよ、私はあなたの執行者。この聖なる剣をもって、報いを下す。オクランの使徒を殺した罪に...",
+ "<1>Holy Nation Assault (Inquisitor)</1>, simply referred to as ‘Holy Nation Assault’ in-game, is an <2>event</2> that can occur if the player has defeated the <3>Holy Nation Assault (Major)</3> event. It is closely related to, but not to be confused with, two other events of the same name, <4>Holy Nation Assault (Minor)</4>, and <5>Holy Nation Assault (Major)</5>": "<1>ホーリーネーションの襲撃（審問官）</1>（ゲーム内では単に「ホーリーネーションの襲撃」と呼ばれる）は、プレイヤーが<3>ホーリーネーションの襲撃（大）</3>のイベントを撃退すると起こることのある<2>イベント</2>である。同じ名前の次の 2 つのイベントと密接に関わるが、混同しないこと：<4>ホーリーネーションの襲撃（小）</4>、<5>ホーリーネーションの襲撃（大）</5>",
+ "The event cannot trigger if <1>Seta</1> is killed or captured. (Note: The raid is supposed to be able to trigger with <2>Valtena</2> as the leader instead, in the scenario that Seta has been killed or captured, but the game is not actually capable of triggering it despite this.)": "<1>セタ</1>が殺されるか捕らえられていると、このイベントは発生しない。（注：セタが殺されるか捕らえられている場合は、代わりに<2>ヴァルテナ</2>をリーダーとして発生するはずだが、実際にはゲームがそれを発生させることができない。）",
+ "If all the above requirements are met, <1>The Holy Nation</1> will launch an assault on the player’s outpost in 72-200 hours (~5.7 days).": "上の条件がすべて満たされると、72～200 時間後（約 5.7 日後）に<1>ホーリーネーション</1>がプレイヤーのアウトポストに襲撃を仕掛ける。",
+ "The assault will generally consist of two squads with on average around 25 individuals in total.": "襲撃隊はふつう 2 つの部隊からなり、合計で平均約 25 人である。",
+ "This 1st and 2nd are made up each of": "1 つ目と 2 つ目の部隊の構成は、それぞれ次のとおり",
+ "<1>High Inquisitor Seta</1> leading 3 <2>Inquisitors</2> and 5 <3>Paladins</3>": "<1>高位審問官セタ</1>が率いる、3 人の<2>審問官</2>と 5 人の<3>パラディン</3>",
+ "and 1 <1>Inquisitor</1> 10-12 <2>Paladins</2>, 1-2 <3>High Paladins</3>, 4-9 <4>Holy Servants</4>": "<1>審問官</1> 1 人、<2>パラディン</2> 10～12 人、<3>高位のパラディン</3> 1～2 人、<4>ホーリーネーションの召使</4> 4～9 人",
+ "Very rarely (roughly 3% chance) the squad will be accompanied by a copy of the 2nd.": "ごくまれに（およそ 3% の確率で）、2 つ目と同じ部隊がもう 1 つ同行する。",
+ "Once the assault arrives, the War Leader will give a short speech that changes based on your past interaction with him or the faction as a whole, then he will order his men to attack the outpost and the player characters inside it.": "襲撃隊が到着すると、War Leader が、自身や勢力全体との過去のやり取りによって変わる短い演説をし、それからアウトポストと中にいるプレイヤーキャラクターを攻撃するよう部下に命じる。",
+ "If the raid is victorious, they will occupy the player’s base, patrolling around it, using the furniture, freeing captives, and imprisoning your characters.": "襲撃隊が勝つと、プレイヤーの拠点を占拠し、周りを巡回し、家具を使い、捕虜を解放し、あなたのキャラクターを投獄する。",
+ "There are no special events if it is defeated.": "撃退しても、特別なイベントは起こらない。"
+}

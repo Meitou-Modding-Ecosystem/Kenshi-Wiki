@@ -1,0 +1,20 @@
+{
+ "<1>Raw Meat</1> is an ingredient used primarily in the crafting of <2>food</2> at a <3>Cooking Stove</3>. It can be bought from relevant <4>Traders</4> including those in <5>Hive Villages</5> or gathered from most <6>Fauna</6>": "<1>Сире м'ясо</1> — інгредієнт, що використовується переважно для приготування <2>їжі</2> на <3>кухонній плиті</3>. Його можна купити у відповідних <4>торговців</4>, зокрема в <5>селах вулика</5>, або добути з більшості <6>фауни</6>",
+ "It is only edible to <1>hivers</1>, <2>scorchlanders</2> and <3>animals</3>. Despite its raw status, it retains the same nutritional value as <4>Dried Meat</4>. It does not spoil over time.": "Його можуть їсти лише <1>вуликівці</1>, <2>мешканці Випалених земель</2> і <3>тварини</3>. Попри те що воно сире, його поживність така сама, як у <4>в'яленого м'яса</4>. Воно не псується з часом.",
+ "Meat can be gathered from the following creatures.": "М'ясо можна добути з таких істот.",
+ "<1>Beak Things</1>, 5 meat per corpse (not counting 12 <2>Foul Raw Meat</2>": "<1>Дзьобаті тварюки</1>, 5 м'яса з туші (не рахуючи 12 <2>гнилого сирого м'яса</2>",
+ "<1>Bonedogs</1>, 3 meat per corpse.": "<1>Кістепси</1>, 3 м'яса з туші.",
+ "<1>Boneyard Wolves</1>, 3 meat per corpse.": "<1>Вовки цвинтаря</1>, 3 м'яса з туші.",
+ "<1>Crabs</1>, 6 meat per corpse (not counting 1 <2>Foul Raw Meat</2>": "<1>Краби</1>, 6 м'яса з туші (не рахуючи 1 <2>гнилого сирого м'яса</2>",
+ "<1>Garru</1>, 10 meat per corpse.": "<1>Гарру</1>, 10 м'яса з туші.",
+ "<1>Goats</1>, 7 meat per corpse.": "<1>Кози</1>, 7 м'яса з туші.",
+ "<1>Landbats</1>, 2 meat per corpse (not counting 3 <2>Foul Raw Meat</2>": "<1>Земляні кажани</1>, 2 м'яса з туші (не рахуючи 3 <2>гнилого сирого м'яса</2>",
+ "<1>Swamp Turtles</1>, 14 meat per corpse.": "<1>Болотяні черепахи</1>, 14 м'яса з туші.",
+ "<1>Skimmers</1>, 2 meat per corpse (not counting 8 <2>Foul Raw Meat</2>": "<1>Скімери</1>, 2 м'яса з туші (не рахуючи 8 <2>гнилого сирого м'яса</2>",
+ "<1>Wild Bulls</1>, 10 meat per corpse.": "<1>Дикі бики</1>, 10 м'яса з туші.",
+ "<1>Domesticated Bulls</1>, 20 meat per corpse.": "<1>Свійські бики</1>, 20 м'яса з туші.",
+ "The safest way to acquire meat is by hunting swamp turtles in the <1>South Wetlands</1>, though weaker unit should be escorted by 30s characters to deal with the other dangers. Swamp turtles can also be found in <2>The Swamp</2>. Garrus and Goats can be found nearly anywhere in the world, but since they do not have nests, they are hard to track down.": "Найбезпечніше добувати м'ясо, полюючи на болотяних черепах у <1>Південних мокрих землях</1>, хоча слабших бійців варто супроводжувати персонажами з характеристиками близько 30, щоб упоратися з іншими небезпеками. Болотяних черепах також можна знайти на <2>Болоті</2>. Гарру й кіз можна зустріти майже будь-де у світі, але оскільки вони не мають гнізд, їх важко вистежити.",
+ "Battle-hardened adventurer groups can also hunt for creatures in the Bonefields, <1>Flats Lagoon (Zone)</1> or <2>High Bonefields</2>, where many of the more dangerous animals roam in large packs. Beak things can also be hunted in many other areas, but requires groups with 40-50 stats to do some until a decent amounts can be acquired.": "Загартовані в боях загони шукачів пригод можуть також полювати на істот у Кісткових полях, <1>Лагуні рівнин (зона)</1> чи <2>Високих кісткових полях</2>, де великими зграями блукає чимало небезпечніших тварин. На дзьобатих тварюк можна полювати й у багатьох інших місцях, але для цього потрібні загони з характеристиками 40–50, доки не вдасться добути пристойну кількість.",
+ "If players can ignore potential lore ramifications, raw meat can be looted in large quantities from <1>Cannibal Villages</1>, especially <2>First Village</2>": "Якщо гравцям байдуже до можливих наслідків для лору, сире м'ясо можна в великих кількостях награбувати в <1>селах канібалів</1>, особливо в <2>Першому селі</2>",
+ "Raw Meat initially had an icon which looked vaguely similar to the old icon for <1>Copper</1>": "Спершу сире м'ясо мало значок, трохи схожий на старий значок <1>міді</1>"
+}

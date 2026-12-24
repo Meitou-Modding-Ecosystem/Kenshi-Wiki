@@ -1,0 +1,14 @@
+{
+ "Adventure shop (swamp store)": "Adventure shop (swamp store)",
+ "Depending on certain <1>World States</1>, this vendor may be found in these locations:": "特定の<1>ワールドステート</1>によっては、この店は次の場所で見つかることがある：",
+ "Rice Bowl": "米料理",
+ "Skeleton Repair Kit": "スケルトン修理キット",
+ "Small Thieves Backpack": "盗賊用バックパック(小)",
+ "<1>Mercenary Travel Gear</1> is a <2>Tech Hunters</2> vendor unique to the Mercenary Base.": "<1>傭兵の旅用品店</1>は、傭兵の拠点に固有の<2>テックハンター</2>の店である。",
+ "It is quite similar to the standard <1>Travel Gear</1> found in other <2>Tech Hunters</2> locations. With the difference being that they sell more variety of food items.": "他の<2>テックハンター</2>の場所にある標準的な<1>旅用品店</1>によく似ている。違いは、より多くの種類の食料を売っていることである。",
+ "Manhunter Base, Mercenary Guild": "人狩りの拠点、傭兵ギルド",
+ "This location has an item <1>Artifacts</1> value of c.100,000, so it should spawn some additional items through the artifacts system.": "この場所のアイテムの<1>アーティファクト</1>値は 100,000 キャットなので、アーティファクトのシステムによっていくつかの追加のアイテムが出現するはずである。",
+ "like all of em": "ほぼ全部",
+ "Tech Hunters Notes Series": "『テックハンターのノート』シリーズ",
+ "Lam's Survival Series": "『ラムのサバイバル』シリーズ"
+}

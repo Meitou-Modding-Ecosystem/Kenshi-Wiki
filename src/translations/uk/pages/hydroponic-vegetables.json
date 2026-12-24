@@ -1,0 +1,5 @@
+{
+ "<1>Hydroponic Vegetables</1> is a <2>Hydroponics</2> bay which grows <3>Greenfruit</3>. It can be constructed after researching <4>Hydroponics Vegetables</4>. This building uses and levels characters’ <5>Farming</5> stat. It requires inputs of <6>Power</6> (10 used) and <7>Water</7> to grow.": "<1>Гідропонні овочі</1> — відсік <2>гідропоніки</2>, у якому росте <3>зеленоплід</3>. Його можна збудувати після дослідження <4>гідропонних овочів</4>. Ця будівля використовує й прокачує навичку <5>фермерство</5> персонажів. Для росту потрібні <6>енергія</6> (споживає 10) і <7>вода</7>.",
+ "Plants Produced: 18 (2 plants per harvest at 100% harvest chance, for a total of 36 <1>Greenfruit</1> per cycle)": "Рослин вирощує: 18 (2 рослини за збір при 100% шансі збору, загалом 36 <1>зеленоплодів</1> за цикл)",
+ "Maturation Time: ~17.5 Hours": "Час дозрівання: ~17,5 години"
+}

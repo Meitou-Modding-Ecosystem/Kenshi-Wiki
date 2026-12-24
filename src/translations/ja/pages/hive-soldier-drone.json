@@ -1,0 +1,9 @@
+{
+ "Characters of this race are immune to these types of <1>Weather Effects</1>. It is recommended that they wear protection against the other types of weather if players are entering <2>Zones</2> in which this weather can occur.": "この種族のキャラクターは、次の種類の<1>天候の影響</1>に免疫を持つ。これらの天候が起こりうる<2>地域</2>に入る場合は、他の種類の天候を防ぐ装備を身に着けることを勧める。",
+ "Soldier drones created to protect their Hive and enforce control over the workers. Stronger and less intelligent than a worker, freedom-seekers are rarer and usually end up finding mercenary work.": "巣を守り、ワーカーを統制するために生み出されたソルジャードローン。ワーカーより強く、知能は低い。自由を求める者はさらに珍しく、普通は傭兵の仕事に行き着く。",
+ "<1>Western Hive Soldier Drones</1> are a <2>Race</2> in Kenshi. They are a subrace of the Western <3>Hive</3>": "<1>ウェスタンハイブのドローン兵</1>は、Kenshi の<2>種族</2>である。ウェスタンの<3>ハイブ</3>の亜種族である",
+ "Hive Soldier Drones don’t make great outpost builders because of their many skill penalties. Their inability to wear helmets can make them a bad choice late game, as Soldier Drones have no way to protect themselves from the Duststorm or Gas <1>Weather Effects</1> aside from the meagre 20% protection from <2>Swamp Ninja Rags</2>": "ハイブドローン兵は、技能のペナルティが多いため、アウトポストの建設者には向かない。ヘルメットをかぶれないことも、ゲームの後半では悪い選択になりうる理由である。ドローン兵が砂嵐やガスの<1>天候の影響</1>から身を守る手段は、<2>スワンプニンジャの装束</2>による 20% というわずかな防護しかない",
+ "Of all Hiver breeds, the Soldier Drones have the lowest mental faculties.": "すべてのハイブの種の中で、ドローン兵は最も知能が低い。",
+ "They rarely separate from their Hives, as they are content in defending them.": "巣を守ることに満足しているため、巣を離れることはめったにない。",
+ "As healrate is % hp healed over time, Soldier Drones heal twice as fast in their head when compared to their other organic parts.": "治癒の速さは時間あたりに回復する HP の割合であるため、ドローン兵の頭部は、他の生身の部位の 2 倍の速さで治る。"
+}

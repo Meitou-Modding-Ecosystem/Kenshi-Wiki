@@ -1,0 +1,6 @@
+{
+ "The <1>Wooden Backpack</1> is a piece of starting equipment when beginning the game as <2>The Freedom Seekers</2>": "<1>Дерев'яний рюкзак</1> — частина стартового спорядження, коли починаєш гру за <2>Шукачів свободи</2>",
+ "It is one of the few Backpacks which allows stacking of <1>Trade Goods</1>. It has a stackable bonus minimum of 3 and mult of 3 allowing items to stack up to 9x inside. (Items which already stack are stacked up 3x, so things like books will stack up to 12)": "Це один із небагатьох рюкзаків, у яких <1>торгові товари</1> складаються в стоси. Мінімум бонусу до стосів 3 і множник 3, тож предмети всередині складаються в стоси до 9 разів більші. (Предмети, що вже складаються в стоси, складаються втричі більше, тож, наприклад, книги складатимуться до 12)",
+ "Wooden Backpacks can be purchased from these vendors:": "Дерев'яні рюкзаки можна купити в таких торговців:",
+ "It should be noted an alternate version of this backpack with a purely cosmetic sunshade, and slightly worse penalties also exists. And it is known as the <1>Trader’s Wooden Backpack</1>": "Варто зазначити, що є й інша версія цього рюкзака із суто декоративним навісом від сонця і трохи гіршими штрафами. Вона відома як <1>дерев'яний рюкзак торговця</1>"
+}

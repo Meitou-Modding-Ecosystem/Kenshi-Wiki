@@ -1,0 +1,7 @@
+{
+ "Bandit Raiders": "Bandit Raiders",
+ "This location spawns <1>Camp Beds</1> which the player can use for free. Looting items from the camp after its occupants have been defeated will wipe it off the map.": "この場所には、プレイヤーが無料で使える<1>キャンプベッド</1>が出現する。住人を倒した後にキャンプからアイテムを略奪すると、キャンプは地図から消える。",
+ "These items will spawn randomly with a min of 2 and a max of 7 total in each bandit camp, with the following relative chance. Data is from FCS.": "各盗賊キャンプには、次の相対確率で、合計で最低 2 個、最高 7 個のアイテムが無作為に出現する。データは FCS による。",
+ "Cactus Rum (5)": "Cactus Rum（5）",
+ "<1>Dust Bandit Camps</1> are randomly spawning camps. They can spawn in the <2>Border Zone</2>, <3>Shem</3>, and <4>Skinner’s Roam</4>": "<1>ダスト盗賊のキャンプ</1>は、無作為に出現するキャンプである。<2>ボーダーゾーン</2>、<3>シェム</3>、<4>スキナーズ・ローム</4>に出現する"
+}

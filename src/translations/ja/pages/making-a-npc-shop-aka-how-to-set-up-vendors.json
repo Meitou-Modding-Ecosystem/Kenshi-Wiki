@@ -1,0 +1,21 @@
+{
+ "Can I have multiple vendors in the same shop?": "同じ店に複数の商人を置けるのか？",
+ "This guide entails NPC stores in towns or outposts; it does not deal with traveling trade caravans or player-owned shops.": "このガイドは、町やアウトポストにある NPC の店を扱う。移動する交易キャラバンや、プレイヤーが所有する店は扱わない。",
+ "When you are making a shop to your NPC town, you might face an odd error; the shopkeeper trade window opens, but there is nothing in it, even if you made sure the list is correctly set up. This happens because you do not have a shop counter in that chosen interior layout.": "NPC の町に店を作っていると、奇妙な不具合に出会うことがある。一覧を正しく設定したはずなのに、店主の取引ウィンドウを開いても中が空なのである。これは、選んだ内装の配置に店のカウンターがないために起こる。",
+ "Read more about interiors and exteriors here: <1>Creating New Towns</1>": "内装と外装について詳しくはこちら：<1>新しい町の作成</1>",
+ "To function a NPC shop must have": "NPC の店が機能するには、次のものが必要である",
+ "a squad with vendor list (and items in the list)": "店の一覧（とその中のアイテム）を持つ部隊",
+ "a shopkeeper with the dialogue": "会話を持つ店主",
+ "a house": "家",
+ "a shop counter": "店のカウンター",
+ "You start with setting up the house in the game (assuming you have a town already), using the in-game editor. Next choose the exterior and interior layouts from the list or make your own. Make sure the chosen interior layout contains a shop counter.": "まず、（すでに町があるとして）ゲーム内エディターを使って、ゲームに家を設置する。次に、一覧から外装と内装の配置を選ぶか、自分で作る。選んだ内装の配置に店のカウンターが含まれていることを確かめる。",
+ "Write the names of the interior and exterior layouts on to the squad you want to spawn in that shop house.": "その店の家に出現させたい部隊に、内装と外装の配置の名前を書き込む。",
+ "Choose a character of the squad to be the shopkeeper. Usually it is the leader, but anyone can be one. Set a dialogue or dialogue pack for the shopkeeper in the squad file, not as an individual character. The shopkeeper uses the squad’s vendor list.": "部隊のキャラクターの 1 人を店主に選ぶ。普通はリーダーだが、誰でもよい。店主の会話または会話パッケージは、個々のキャラクターではなく、部隊のファイルで設定する。店主は部隊の店の一覧を使う。",
+ "Then add how many vendor lists you want. The combined inventory item count is pulled from these lists by the chance you set up. Note also items inside vendor lists can have their own chances to spawn. For best result, it is always recommended you replace with a copy any vanilla vendor list you want to use, so you do not accidentally make changes to vanilla lists.": "次に、好きなだけ店の一覧を追加する。合計の在庫のアイテム数は、設定した確率に従ってこれらの一覧から選ばれる。店の一覧の中のアイテムも、それぞれ出現の確率を持てることに注意。最良の結果を得るには、使いたいバニラの店の一覧を必ずコピーに置き換えることを勧める。そうすれば、バニラの一覧を誤って変えてしまうことがない。",
+ "Technically yes. You can have <1>a bar</1> with caravan sellers as bar squads. The trick is the caravan must have pack beasts as item storage. But nothing prevents you from making fe. invisible pack beasts for immersion purposes. Best way to ensure you have all things you need, is to duplicate the vanilla caravan squad. What you need to do to it, is to make a copy of the dialogue and remove the conditions from the player_talk_to_me.": "技術的には可能である。<1>バー</1>に、キャラバンの売り手を酒場の部隊として置ける。コツは、キャラバンにはアイテムを入れるための荷役動物が必要だということである。しかし、没入感のために、透明な荷役動物などを作ることを妨げるものは何もない。必要なものをすべてそろえる最善の方法は、バニラのキャラバンの部隊を複製することである。やるべきことは、会話のコピーを作り、player_talk_to_me から条件を取り除くことである。",
+ "To function a secondary vendor must have": "2 人目の商人が機能するには、次のものが必要である",
+ "a leader with the dialogue": "会話を持つリーダー",
+ "a pack animal with a backpack": "バックパックを付けた荷役動物",
+ "set as bar squad in the town": "町で bar squad に設定されていること",
+ "have a ‘hang out in bar’ AI pack (you can make your own version with additional behavior)": "「hang out in bar」の AI パッケージを持っていること（追加の行動を加えた自分用の版を作ってもよい）"
+}

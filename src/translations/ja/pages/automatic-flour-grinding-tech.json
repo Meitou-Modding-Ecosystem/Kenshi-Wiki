@@ -1,0 +1,5 @@
+{
+ "Baking": "パン焼き技術",
+ "<1>Automatic Flour Grinding</1> is <2>Farming Tech</2> which allows the player to construct an <3>Automatic Grain Silo</3>": "<1>自動製粉</1>は<2>農業の技術</2>で、研究するとプレイヤーは次のものを建てられる：<3>自動サイロ</3>",
+ "This research makes turning <1>Wheatstraw</1> into <2>Strawflour</2> more convenient. Players who plan on <3>Cooking</3> <4>Bread</4> often should consider completing this research.": "この研究により、<1>麦</1>を<2>小麦粉</2>に変えるのが楽になる。<4>パン</4>を頻繁に<3>調理</3>するつもりのプレイヤーは、この研究を済ませることを検討するとよい。"
+}

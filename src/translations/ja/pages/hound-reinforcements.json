@@ -1,0 +1,5 @@
+{
+ "Red Sabres are on their way over... But not on our watch, eh, Hounds? We're ready for 'em.": "レッドサーベルの奴らがこっちに向かってる... だが俺たちがいる限り好きにはさせねえ、そうだろ、ハウンズ？ いつでも来いってんだ。",
+ "<1>Hound Reinforcements</1> is an <2>Event</2> that will trigger in response to the <3>Bandit Raid</3> or <4>Red Sabre Raid</4> events, as long as the <5>Player</5> is allied to the <6>Hounds</6>, and <7>Big Grim</7> is alive and free.": "<1>ハウンドの補強</1>は、<3>盗賊の襲撃</3>か<4>レッドサーベルの襲撃</4>のイベントに応じて発生する<2>イベント</2>である。条件は、<5>プレイヤー</5>が<6>ハウンズ</6>と同盟していて、<7>ビッグ・グリム</7>が生きていて自由であること。",
+ "Once triggered the <1>Hounds</1> will send reinforcements from <2>Rot</2> to the player’s <3>Base</3>. While they will move faster than most hostile events, they can still arrive too late if the player’s base is closer to the hostile event’s spawn location than to the origin of the reinforcements. These reinforcements will consist of 1-2 squads, each made up of 4-7 <4>Hounds</4>": "発生すると、<1>ハウンズ</1>が<2>ロット</2>からプレイヤーの<3>拠点</3>へ援軍を送る。ほとんどの敵対的なイベントよりも速く移動するが、プレイヤーの拠点が援軍の出発地よりも敵対的なイベントの出現場所に近いと、間に合わないことがある。援軍は 1～2 つの部隊からなり、各部隊の構成は 4～7 人の<4>ハウンズ</4>"
+}

@@ -1,0 +1,6 @@
+{
+ "<1>Electrical Workbench</1> is a <2>Crafting</2> station which converts <3>Copper</3> into <4>Electrical Components</4>, at a one-to-one ratio. This station uses and trains the <5>Science</5> stat of its worker.": "<1>Електричний верстат</1> — станція <2>виготовлення</2>, що перетворює <3>мідь</3> на <4>електричні компоненти</4> один до одного. Ця станція використовує й тренує навичку <5>наука</5> працівника.",
+ "Players can construct this building after researching <1>Electrical Crafting</1>": "Гравці можуть збудувати цю будівлю після дослідження <1>виготовлення електрики</1>",
+ "Consumes 10 Power": "Споживає 10 енергії",
+ "1 Worker": "1 працівник"
+}

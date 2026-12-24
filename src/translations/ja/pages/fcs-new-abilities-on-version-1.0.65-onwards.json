@@ -1,0 +1,17 @@
+{
+ "Here’s a bulletin list of the new features added on 1.0.65 and its hot fixes February 2024. This list treats fixed abilities as new abilities, if the ability was previously impossible to use. This list excludes other fixes, such as word-swap auto capitalization.": "2024 年 2 月の 1.0.65 と、その緊急修正で追加された新機能の一覧である。以前は使えなかった機能が修正された場合も、新機能として扱っている。単語置換の自動大文字化など、ほかの修正は含まない。",
+ "<1>1.0.65 Full Patch Notes on Steam</1> and its <2>Hot Fix</2>": "<1>Steam の 1.0.65 の全パッチノート</1>と、その<2>緊急修正</2>",
+ "You are now able to add instances (nodes) to furniture etc. In the past you had to duplicate another piece with instances to utilize them.": "家具などにインスタンス（ノード）を追加できるようになった。以前は、インスタンスを使うには、インスタンスを持つ別の家具を複製する必要があった。",
+ "You can now edit one value on multiple open files. Use this ability wisely. Should be able to fe. add an animation file to all races at once now. Select them all then right click (not open them) on one and select “<1>Set Field</1>”, this will let you edit that value on all the selected entries. This feature has actually been there the whole time, but it has been unknown to most modders before we had the proper documentation.": "開いている複数のファイルの 1 つの値を、一度に編集できるようになった。この機能は慎重に使うこと。たとえば、すべての種族に一度にアニメーションのファイルを追加できるはずである。すべてを選択し、（開かずに）その 1 つを右クリックして「<1>Set Field</1>」を選ぶと、選択したすべての項目でその値を編集できる。実はこの機能は以前からずっとあったが、きちんとした文書ができるまで、ほとんどの MOD 制作者に知られていなかった。",
+ "Several added options in file, there is a button with … next to the drop down menu on files. You can copy data from other files etc.": "ファイルにいくつかの選択肢が追加され、ドロップダウンメニューの隣に … のボタンがある。ほかのファイルからデータをコピーするなどのことができる。",
+ "Find and replace works now": "検索と置換が機能するようになった",
+ "In the new FCS 2.0.1 update you can search the everything category of the FCS now, which allows you to find hidden entries that previously could not be accessed or searched easily. This includes entries for conditions and effects, which you can track back to lines using the reference check. This allows you to search for lines by what condition or effect they have.": "FCS 2.0.1 の新しい更新では、FCS の everything カテゴリーを検索できるようになり、以前は見られなかったり簡単に検索できなかったりした隠れた項目を見つけられる。これには条件や効果の項目も含まれ、参照の確認を使ってそこから行をたどれる。つまり、どの条件や効果を持つかで行を検索できる。",
+ "You can close all open windows using the thing under the main window x or the up right corner. This has also been there but previously commonly unknown.": "メインウィンドウの x の下、右上の角にあるボタンで、開いているウィンドウをすべて閉じられる。これも以前からあったが、あまり知られていなかった。",
+ "There’s shortcuts now:": "ショートカットが加わった：",
+ "F3 - Show game world window": "F3 - ゲームワールドのウィンドウを表示",
+ "CTRL+W - close window": "CTRL+W - ウィンドウを閉じる",
+ "CTRL + SHIFT + W - Close all windows": "CTRL + SHIFT + W - すべてのウィンドウを閉じる",
+ "CTRL + SHIFT + O - Open any file": "CTRL + SHIFT + O - 任意のファイルを開く",
+ "CTRL + F - Search and replace": "CTRL + F - 検索と置換",
+ "Various additions and QOL improvements for translators": "翻訳者向けのさまざまな追加と使い勝手の改善"
+}
