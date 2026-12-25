@@ -132,8 +132,10 @@ https://github.com/mattresspad/kenshi-wiki/blob/83abc179fafa63b826d7f2662c4a18a1
 
 FCS data viewer pictures
 
-public/fcs-viewer/pictures/*.webp are Lo-Fi Games' Kenshi artwork. They are pictures drawn from the base game's models and textures with the
+public/fcs-viewer/pictures/*.webp are pictures drawn from Kenshi's models and textures with the
 exporter in scripts/fcs-export, which uses MeitouClient (GPL-3.0-or-later), and reduced copies of the game's textures and inventory icons.
 No model files are published. Each entry on /fcs-viewer shows the pictures that belong to it, by the game record's ID. public/fcs-viewer/data/*.json are the
-base game's data records. No separate redistribution permission is recorded for this artwork or data. Concerns can be sent through
+base game's data records. The base game's models, textures and icons are Lo-Fi Games' Kenshi artwork.
+Pictures of a mod's entries (/fcs-viewer?mod=<id>) are drawn from the base game's files and the mod's own; the mod's own art belongs to its
+authors, named on its wiki page under /mods and in src/lib/fcs-mods.mjs. public/fcs-viewer/mods/<id>/*.json are that mod's data records. No separate redistribution permission is recorded for this artwork or data. Concerns can be sent through
 /contact/copyright; a picture or entry can be removed on request.

@@ -114,3 +114,11 @@ test('the things players know are pictured', () => {
     assert.ok(pictured / all.length > .9, type + ': ' + pictured + ' of ' + all.length);
   }
 });
+
+test('the viewer page names every mod the viewer has, and no other', async () => {
+  const {mods} = await import('../src/lib/fcs-mods.mjs');
+  const page = fs.readFileSync('src/content/site/fcs-viewer.md', 'utf8');
+  const linked = [...page.matchAll(/\/fcs-viewer\?mod=([\w-]+)/g)].map(m => m[1]);
+  assert.deepEqual([...new Set(linked)].sort(), mods.map(mod => mod.id).sort());
+  assert.doesNotMatch(page, /so far/);
+});
