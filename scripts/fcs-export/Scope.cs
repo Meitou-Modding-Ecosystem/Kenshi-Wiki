@@ -16,7 +16,7 @@ static class Scope
     public static void UseMod(string mod)
     {
         string cfg = Path.Combine(Path.GetTempPath(), "kenshi-wiki-mods.cfg");
-        File.WriteAllText(cfg, mod + "\n");
+        File.WriteAllText(cfg, mod + ".mod\n"); // mods.cfg names files: a line without ".mod" is skipped
         ModList.UseModsCfg(cfg);
         s_modFile = mod + ".mod";
     }
