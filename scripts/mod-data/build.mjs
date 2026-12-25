@@ -166,10 +166,15 @@ function helper(name) {
   return /^[_!]/.test(name) || / copy$/i.test(name) || !/[a-z]/.test(name) || (!name.includes(' ') && name.includes('_'));
 }
 
-/** A table's samples: its first rows, characters with a town first. */
+/**
+ * A table's samples: its first rows, characters with a town first, and for variety one row of each family first (the first word of a name without
+ * what is in brackets, so one Azuchi piece or Dust King Tower state before a second).
+ */
 function sampled(name, rows) {
   const placed = row => name === 'characters' && row[4].length > 1 ? 0 : 1;
-  return rows.map((row, at) => [row, at]).sort(([a, i], [b, j]) => placed(a) - placed(b) || i - j).map(([row]) => row).slice(0, mod.sample);
+  const seen = new Map(), family = row => row[1].replace(/[([].*?[)\]]/g, '').trim().split(/\s+/)[0].toLowerCase();
+  const order = rows.map((row, at) => [row, at, seen.set(family(row), (seen.get(family(row)) ?? -1) + 1).get(family(row))]);
+  return order.sort(([a, i, m], [b, j, n]) => placed(a) - placed(b) || m - n || i - j).map(([row]) => row).slice(0, mod.sample);
 }
 
 /** An entry as written: what links to it only from entries left out of samples is not listed. */
