@@ -26,7 +26,6 @@
 .article-sheet h3 { margin: 20px 0 7px; font-size: 18px }
 .article-sheet :is(h1,h2,h3):focus-visible { outline: 2px solid var(--focus); outline-offset: 2px }
 .article-sheet [id] { scroll-margin-top: 12px }
-.bookmark { display: block; height: 0 }
 .article-sheet p { max-width: 79ch; margin: 0 0 11px }
 .article-sheet .lede { max-width: 74ch; font-size: 1.08em }
 .article-sheet a { text-decoration-thickness: 1px }

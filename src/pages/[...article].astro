@@ -31,13 +31,15 @@ if (squadTable) outline.push({id:'squad-templates', label:'Squad templates', chi
 const eventTable=article.id==='events' && eventsHtml(outpostEvents,href,{title:id=>wiki.entries.find(e=>e.data.articleId===id).data.title,path:id=>wiki.byId.get(id).path,faction:name=>titled.get(name.toLowerCase())});
 if (eventTable) outline.unshift({id:'outpost-events', label:'What can come to your outpost', children:eventGroups.map(g=>({...g,children:[]}))});
 if (importedGeography) outline.push({id:'source-history', label:'Sources and history', children:[]});
+// An article's own Content heading keeps the address; the layout's wrapper gives way.
+const wrapperId=body.includes('id="content"') ? undefined : 'content';
 const categories=displayCategories(data.categories);
 const source=recordedSource(article.sourceFile, article.sourceRevision, article.historyRevision??snapshot.revision);
 const history=source.history;
 const correction=correctionLink(origin+article.path);
 ---
 <Frame kind="article" publicPath={article.path} title={data.title} description={data.description} {categories} {outline} {href} editableFile={article.filePath} {history}>
-  <div id="content" class:list={['article-sheet',data.layout,{'with-recorded-text':!!data.recordedItemText,'with-facts':data.facts || data.factGroups || buildingPanel, imported:importedGeography}]}><article lang={data.contentLanguage} id="bodyContent" data-article-id={article.id} aria-labelledby="firstHeading">
+  <div id={wrapperId} class:list={['article-sheet',data.layout,{'with-recorded-text':!!data.recordedItemText,'with-facts':data.facts || data.factGroups || buildingPanel, imported:importedGeography}]}><article lang={data.contentLanguage} id="bodyContent" data-article-id={article.id} aria-labelledby="firstHeading">
     <div class="opening">
       <header class="article-head"><h1 id="firstHeading" tabindex="-1">{data.title}</h1></header>
       <div class="opening-copy">

@@ -16,7 +16,7 @@ for (const phone of [false,true]) test('actual Markdown or portal editing destin
   const routes=snapshot.articles.filter(article=>ids.has(article.id)).map(article=>article.path);
   for (const route of [...routes,'/modding']) {
     await page.goto(route);
-    if (phone) await page.locator('#tools > summary').press('Enter');
+    if (phone) await page.locator('#wiki-tools > summary').press('Enter');
     const article = snapshot.articles.find(a=>a.path===route);
     const path = article ? files.get(article.id) : 'src/data/modding.json';
     if(editBranch){
@@ -44,7 +44,7 @@ test('the editable file is selectable without JavaScript',async({browser,baseURL
   try {
     const page=await context.newPage();
     await page.goto('/modding/blender-plugins');
-    await page.locator('#tools > summary').click();
+    await page.locator('#wiki-tools > summary').click();
     if(editBranch){await expect(page.locator('.small-tools').getByRole('link',{name:'Edit on GitHub',exact:true})).toHaveAttribute('href',editableSource(files.get('modding/blender-plugins'),editBranch).url);return;}
     const editor=page.locator('.small-tools .edit-file');
     await editor.locator('summary').click();

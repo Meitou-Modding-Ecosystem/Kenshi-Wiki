@@ -38,7 +38,7 @@ for(const phone of [false,true]) test('Catun journey and original geography book
   await page.locator('.lead-text a[href="/catun"]').click();
   await page.locator('.lead-text a[href="/bonefields"]').first().click();
   await expect(page.locator('.opening-copy .quote figcaption')).toContainText('Skeleton');
-  await expect(page.locator('.factbox a')).toHaveCount(9);
+  await expect(page.locator('.factbox a:not(.self-link)')).toHaveCount(9);
   await page.locator('.article-body a[href="/catun"]').first().click();
   await page.locator('main a[href="/catun-alpha"]').click();
   // Completing a deferred module can reapply the native fragment focus.

@@ -2,6 +2,7 @@ import {withoutVerifiedAcceptedText,acceptedTextRecords} from './accepted-text.m
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {load} from 'cheerio';
+import {withoutHeadingLinks} from '../../src/lib/heading-links.mjs';
 import {articleEvidence, hash} from '../geography/evidence.mjs';
 import {families, selectedIds, expectedIds, expectedRoutes} from './batches.mjs';
 import {snapshot,effectiveSnapshot} from '../../src/lib/catalog.mjs';
@@ -33,6 +34,7 @@ export function verifyFamily(name, atlas, assetRedirects) {
   fragmentIndexes.set(atlas,otherLocalIds);}
   for(const id of actual) {
     const record=atlas.byId.get(id),html=readFileSync('dist'+record.path+'.html','utf8'),$=load(html);
+    withoutHeadingLinks($);
     let comparableHtml=html;
     if(name==='modding' && id==='modding/meitou' && record.filePath && atlas.byId.get('modding/meitou/code-mod-hooks')?.filePath){
       const incoming=$('[data-contribution="pr-44"]');assert.equal(incoming.length,1);assert.equal(incoming.find('a').attr('href'),'/modding/meitou/code-mod-hooks');

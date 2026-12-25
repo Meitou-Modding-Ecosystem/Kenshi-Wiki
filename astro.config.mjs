@@ -1,6 +1,7 @@
 import { defineConfig } from 'astro/config';
 import {isIndexablePath} from './src/lib/utility-routes.mjs';
 import sitemap from '@astrojs/sitemap';
+import {headingLinks} from './src/lib/heading-links.mjs';
 
 export default defineConfig({
   site: 'https://kenshiwiki.com',
@@ -9,5 +10,5 @@ export default defineConfig({
   markdown: { syntaxHighlight: false },
   trailingSlash: 'never',
   build: { format: 'file' },
-  integrations: [sitemap({filter:page=>isIndexablePath(new URL(page).pathname)} )],
+  integrations: [sitemap({filter:page=>isIndexablePath(new URL(page).pathname)} ), headingLinks()],
 });

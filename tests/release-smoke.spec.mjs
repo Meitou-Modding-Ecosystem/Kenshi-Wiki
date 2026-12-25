@@ -18,7 +18,7 @@ for(const phone of [false,true])for(const theme of ['light','dark'])test('deploy
  await expect(page.locator('link[rel=canonical]')).toHaveAttribute('href','https://kenshiwiki.com/catun');
  await expect(page.locator('.factbox')).toContainText('Bonefields');
  await expect(page.getByRole('link',{name:'Recorded Markdown'})).toHaveAttribute('href',/github\.com\/Meitou-Modding-Ecosystem\/Kenshi-Wiki\/blob\/[a-f0-9]{40}\//);
- if(process.env.WIKI_EDIT_BRANCH){if(phone){await page.locator('#tools > summary').click();await expect(page.locator('.small-tools').getByRole('link',{name:'Edit on GitHub',exact:true})).toHaveAttribute('href',/\/edit\/main\/src\/content\/articles\/locations\/towns\/catun\.md$/);await page.keyboard.press('Escape');}
+ if(process.env.WIKI_EDIT_BRANCH){if(phone){await page.locator('#wiki-tools > summary').click();await expect(page.locator('.small-tools').getByRole('link',{name:'Edit on GitHub',exact:true})).toHaveAttribute('href',/\/edit\/main\/src\/content\/articles\/locations\/towns\/catun\.md$/);await page.keyboard.press('Escape');}
  else await expect(page.locator('.wide-tools').getByRole('link',{name:'Edit on GitHub',exact:true})).toHaveAttribute('href',/\/edit\/main\/src\/content\/articles\/locations\/towns\/catun\.md$/);}
  if(phone){await page.locator('#toggle-navigation').click();await page.keyboard.press('Escape');await expect(page.locator('#toggle-navigation')).toBeFocused();}
  await page.screenshot({path:info.outputPath('catun-'+theme+'.png')});
