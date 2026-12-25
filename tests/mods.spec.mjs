@@ -66,6 +66,19 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
   }
   expect(errors).toEqual([]);
  });
+ test('the Genesis page shows only samples, with credits, and its sampled entries open in the viewer',async({page})=>{
+  const errors=[];page.on('pageerror',e=>errors.push(e.message));
+  const genesis=(await import('../src/data/mods/genesis.json',{with:{type:'json'}})).default;
+  await page.goto('/mods/kenshi-genesis#credits');
+  await expect(page.locator('#credits')).toBeInViewport();
+  await expect(page.locator('main')).toContainText('Atlas');
+  for(const [name,rows] of Object.entries(genesis.tables))if(rows.length){expect(rows.length).toBeLessThanOrEqual(12);await expect(page.locator('.mod-table[data-mod-list='+name+'] tbody tr')).toHaveCount(rows.length);}
+  const character=genesis.tables.characters[0];
+  await page.goto('/fcs-viewer?mod=genesis&id='+encodeURIComponent(character[0]));
+  await expect(page.locator('#fcs-view h2')).toContainText(character[1]);
+  await expect(page.locator('#found-at')).toHaveText('Found at');
+  expect(errors).toEqual([]);
+ });
  test('the data viewer shows a changed record beside the base game and a new one as the mod\'s',async({page})=>{
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
   await page.goto('/fcs-viewer?mod=uwe&id=1408-gamedata.base');
