@@ -53,3 +53,27 @@ parts. Load only the base game: the exporter ignores enabled mods, and `icons` n
 
 The tables of [`/events`](../src/content/articles/gameplay/events/events.md) (what can come to an outpost) are made from the same records:
 `node scripts/fcs-export/outpost-events.mjs <out>/records.jsonl` writes `src/data/outpost-events.json`.
+
+## Mods
+
+`/fcs-viewer?mod=<id>` shows a mod's entries instead of the base game's, for the mods in `src/lib/fcs-mods.mjs`. Each also has an English-only page
+(`src/content/site/mods/`, `src/pages/mods/`); mod pages are not translated.
+
+| File | Holds |
+| --- | --- |
+| `public/fcs-viewer/mods/<id>/index.json` | one row an entry: ID, name, type, no picture, 1 when it changes a base game entry |
+| `public/fcs-viewer/mods/<id>/<Type>.json` | the type's entries; a changed base game entry has only the values the mod changes, with the base game's in `base`, and the links it takes out in `removed` |
+| `src/data/mods/<id>.json` | the counts and tables of the mod's page (`src/lib/mod-pages.mjs`) |
+
+Made from the mod's `.mod` file and the base game data above, with no Kenshi install:
+
+```
+node scripts/mod-data/build.mjs <id> "<Workshop folder>/<item>/<name>.mod"
+```
+
+Left out, as for the base game: dialogue lines, their conditions and effects, and word swaps. Also left out: pictures, and the objects placed in towns and
+buildings. A mod's data is read only from its own file, so an entry it changes is compared with the base game data of this site. Run it again when the mod
+or the base game data changes.
+
+To add a mod: list it in `src/lib/fcs-mods.mjs`, run the script, add its data to `src/lib/mod-pages.mjs`, and write its page with a route in
+`src/lib/utility-routes.mjs` and `src/content.config.ts`.

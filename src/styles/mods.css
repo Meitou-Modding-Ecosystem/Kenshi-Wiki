@@ -1,0 +1,24 @@
+.mod-banner {display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px 14px;align-items:center;margin:14px 0;padding:12px 14px;border:2px solid var(--brass);border-radius:2px;background:var(--cell)}
+.mod-banner p {margin:0}
+.mod-tag {display:inline-block;padding:0 8px;border-radius:2px;background:var(--brass);color:var(--page);font-size:14px;font-weight:700;line-height:1.7}
+.mod-get {display:inline-flex;align-items:center;min-height:44px;padding:6px 14px;border-radius:2px;background:var(--text);color:var(--page);font-weight:600;text-decoration:none;white-space:nowrap}
+.mod-get:hover {background:var(--link);color:var(--page)}
+.mod-kind {display:inline-block;margin-left:4px;padding:0 5px;border:1px solid currentColor;border-radius:2px;font-size:12px;font-weight:600;line-height:1.5;vertical-align:.1em}
+.mod-kind.new {color:#2f6b3a}
+.mod-kind.changed {color:#8a5a12}
+:root[data-theme=dark] .mod-kind.new {color:#8fd19c}
+:root[data-theme=dark] .mod-kind.changed {color:#e8b867}
+.mod-tools {display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:6px 0}
+.mod-tools input,.mod-tools select {font:inherit;min-height:38px;padding:4px 8px;border:1px solid var(--strong);border-radius:2px;background:var(--cell);color:var(--text)}
+.mod-tools output {color:var(--quiet);font-size:14px}
+.mod-table-count {margin:4px 0;color:var(--quiet);font-size:15px}
+.mod-table td.num,.mod-merged td.num {text-align:right;font-variant-numeric:tabular-nums}
+.mod-more {margin-top:8px;min-height:38px;padding:4px 14px;border:1px solid var(--edge);border-radius:2px;background:var(--cell);color:var(--link);font-weight:600}
+.mod-more:hover {background:var(--hover)}
+.mod-bars {display:grid;gap:6px;margin:10px 0}
+.mod-bar {display:grid;grid-template-columns:11em minmax(0,1fr) 12em;gap:10px;align-items:center;font-size:15px}
+.mod-track {display:flex;height:16px;background:var(--tile)}
+.mod-track .new {background:#4f8a5a}
+.mod-track .changed {background:#b98330}
+.mod-bar-value {color:var(--quiet);font-variant-numeric:tabular-nums}
+@media(max-width:640px){.mod-banner{grid-template-columns:minmax(0,1fr)}.mod-tag{justify-self:start}.mod-bar{grid-template-columns:minmax(0,1fr);gap:2px}}
