@@ -206,7 +206,7 @@ function shownValue(key, value) {
 function linkRow(id, note) {
   const own = byId.get(id), row = own ?? baseById.get(id), kind = own ? typeLabels[typeOf(own)] : row ? typeLabels[baseIndex.types[row[2]]] + (mod ? ' · base game' : '') : '';
   return el('li', {}, row ? el('a', {class: 'fcs-row', href: entryUrl(id)}, thumb(row), el('span', {class: 'fcs-name'}, row[1] || id), el('span', {class: 'fcs-note'}, note ?? kind))
-    : el('span', {class: 'fcs-row'}, thumb(), el('span', {class: 'fcs-name'}, id || 'nothing'), el('span', {class: 'fcs-note'}, 'not in this data')));
+    : el('span', {class: 'fcs-row'}, thumb(), el('span', {class: 'fcs-name'}, index.names?.[id] || id || 'nothing'), el('span', {class: 'fcs-note'}, 'not in this data')));
 }
 
 function group(title, total, body) { return el('details', {class: 'fcs-links', open: true}, el('summary', {}, title + ' ', el('span', {class: 'fcs-note'}, count.format(total))), body); }

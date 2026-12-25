@@ -5,7 +5,7 @@ import {readMod} from '../scripts/mod-data/read-mod.mjs';
 import {townPositions,mergedReferences,foundAt,near} from '../scripts/mod-data/places.mjs';
 import {mods,codeMods,workshopUrl} from '../src/lib/fcs-mods.mjs';
 import {typeLabels} from '../src/lib/fcs-types.mjs';
-import {tableHtml} from '../src/lib/mod-pages.mjs';
+import {tableHtml,countsHtml} from '../src/lib/mod-pages.mjs';
 import {originalUtilities} from '../src/lib/utility-routes.mjs';
 const read = file => JSON.parse(fs.readFileSync(file, 'utf8'));
 const baseIndex = read('public/fcs-viewer/data/index.json'), baseIds = new Set(baseIndex.records.map(row => row[0]));
@@ -124,6 +124,7 @@ for (const mod of mods) {
     assert.match(workshopUrl(mod), /^https:\/\/steamcommunity\.com\/sharedfiles\/filedetails\/\?id=\d+$/);
     assert.ok(originalUtilities.some(page => page.path === mod.page && page.renderer === 'mod'));
     assert.ok(!fs.existsSync('src/translations/ru/pages' + mod.page + '.json'), 'mod pages are English only');
+    assert.doesNotThrow(() => countsHtml(page), 'every type is in an overview group');
     // The page shows exactly the tables that have rows.
     const markdown = fs.readFileSync('src/content/site' + mod.page + '.md', 'utf8');
     const shown = [...markdown.matchAll(/data-mod-table="([a-z]+)"/g)].map(m => m[1]);

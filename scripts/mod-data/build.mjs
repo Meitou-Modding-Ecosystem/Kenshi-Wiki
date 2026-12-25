@@ -44,8 +44,8 @@ const entries = new Map(kept.map(record => [record.id, entry(record)]));
 addLinkedFrom();
 const places = addPlaces();
 const thumbs = addPictures();
+const shown = writePageData();
 writeViewerData();
-writePageData();
 
 /** .mod files merged in load order (read-mod.mjs merge). */
 function readMods(files, sources) {
@@ -146,21 +146,50 @@ function addPictures() {
 function writeViewerData() {
   fs.rmSync(outFolder, {recursive: true, force: true});
   fs.mkdirSync(outFolder, {recursive: true});
-  const types = [...new Set(kept.map(record => record.type))].sort((a, b) => Object.keys(typeLabels).indexOf(a) - Object.keys(typeLabels).indexOf(b));
-  const rows = kept.map(record => [record.id, nameOf(record.id), types.indexOf(record.type), thumbs.get(record.id) ?? null, changes(record.id) ? 1 : 0])
+  const written = kept.filter(record => shown.has(record.id));
+  const types = [...new Set(written.map(record => record.type))].sort((a, b) => Object.keys(typeLabels).indexOf(a) - Object.keys(typeLabels).indexOf(b));
+  const rows = written.map(record => [record.id, nameOf(record.id), types.indexOf(record.type), thumbs.get(record.id) ?? null, changes(record.id) ? 1 : 0])
     .sort((a, b) => a[1].localeCompare(b[1], 'en') || a[0].localeCompare(b[0], 'en'));
-  // Names of what its found towns and squads point to in the mods it is built on, which the viewer has no entries for.
+  // Names of what its found towns and squads point to and the viewer has no entries for: in the mods it is built on, or left out of samples.
   const names = {};
-  for (const list of places.found.values()) for (const [town, squad] of list) for (const id of [town, squad]) if (!entries.has(id) && !baseRows.has(id)) names[id] = nameOf(id);
+  for (const record of written) for (const [town, squad] of entries.get(record.id).found ?? []) for (const id of [town, squad]) if (!shown.has(id) && !baseRows.has(id)) names[id] = nameOf(id);
   fs.writeFileSync(path.join(outFolder, 'index.json'), JSON.stringify({mod: mod.id, types, records: rows, places: places.places, ...Object.keys(names).length && {names}}));
   for (const type of types) {
-    const records = Object.fromEntries(kept.filter(record => record.type === type).map(record => [record.id, entries.get(record.id)]));
+    const records = Object.fromEntries(written.filter(record => record.type === type).map(record => [record.id, shownEntry(entries.get(record.id))]));
     fs.writeFileSync(path.join(outFolder, type + '.json'), JSON.stringify(records));
   }
   console.log(mod.id + ': ' + rows.length + ' entries in ' + (types.length + 1) + ' files');
 }
 
-/** What the mod's wiki page lists: counts by type, the mods merged into it, and the tables under its section headings. */
+/** A name that marks a record the mod uses behind the scenes (a world event's faction, an animal's weapon, a copy, a code name), left out of samples. */
+function helper(name) {
+  return /^[_!]/.test(name) || / copy$/i.test(name) || !/[a-z]/.test(name) || (!name.includes(' ') && name.includes('_'));
+}
+
+/**
+ * A table's samples: its first rows, characters with a town first, and for variety one row of each family first (the first word of a name without
+ * what is in brackets, so one Azuchi piece or Dust King Tower state before a second).
+ */
+function sampled(name, rows) {
+  const placed = row => name === 'characters' && row[4].length > 1 ? 0 : 1;
+  const seen = new Map(), family = row => row[1].replace(/[([].*?[)\]]/g, '').trim().split(/\s+/)[0].toLowerCase();
+  const order = rows.map((row, at) => [row, at, seen.set(family(row), (seen.get(family(row)) ?? -1) + 1).get(family(row))]);
+  return order.sort(([a, i, m], [b, j, n]) => placed(a) - placed(b) || m - n || i - j).map(([row]) => row).slice(0, mod.sample);
+}
+
+/** An entry as written: what links to it only from entries left out of samples is not listed. */
+function shownEntry(entry) {
+  if (!entry.from) return entry;
+  const from = Object.fromEntries(Object.entries(entry.from).map(([list, ids]) => [list, ids.filter(id => shown.has(id))]).filter(([, ids]) => ids.length));
+  const out = {...entry, from};
+  if (!Object.keys(from).length) delete out.from;
+  return out;
+}
+
+/**
+ * What the mod's wiki page lists: counts by type, the mods merged into it, and the tables under its section headings. For a mod shown by samples
+ * (`sample` in fcs-mods.mjs), each table keeps its first rows made in the mod's own file. Returns the ids the viewer shows.
+ */
 function writePageData() {
   const counts = {};
   for (const record of kept) (counts[record.type] ??= [0, 0])[changes(record.id) ? 1 : 0]++;
@@ -191,10 +220,13 @@ function writePageData() {
     buildings: byName(of('Building').map(r => row(r))),
     research: byName(of('Research').map(r => row(r, number(values(r).level)))),
   };
+  if (mod.sample) for (const [name, rows] of Object.entries(tables)) tables[name] = sampled(name, rows.filter(row => ownFile(row[0]) && !helper(row[1])));
+  const ids = mod.sample ? new Set(Object.values(tables).flat().map(row => row[0])) : new Set(kept.map(record => record.id));
   fs.mkdirSync(path.dirname(pageFile), {recursive: true});
-  const page = {records: kept.length, all: all.size, counts, merged: Object.entries(merged).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'en')), tables};
+  const page = {records: ids.size, all: all.size, counts, merged: Object.entries(merged).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'en')), tables};
   if (Array.isArray(mod.file)) page.parts = parts(row, of);
   fs.writeFileSync(pageFile, JSON.stringify(page));
+  return ids;
 }
 
 /** A set of mods' sections: for each file, the people, gear, places and research in it, by kind and then name. A row is [id, name, changed, kind]. */

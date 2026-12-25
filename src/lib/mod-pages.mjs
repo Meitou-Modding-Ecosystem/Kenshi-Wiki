@@ -4,9 +4,10 @@ import kaizo from '../data/mods/kaizo.json' with {type: 'json'};
 import ser from '../data/mods/ser.json' with {type: 'json'};
 import fu from '../data/mods/fu.json' with {type: 'json'};
 import kuo from '../data/mods/kuo.json' with {type: 'json'};
+import genesis from '../data/mods/genesis.json' with {type: 'json'};
 import {modById} from './fcs-mods.mjs';
 
-const data = {uwe, kaizo, ser, fu, kuo};
+const data = {uwe, kaizo, ser, fu, kuo, genesis};
 const number = new Intl.NumberFormat('en');
 const escape = text => String(text ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const amount = value => value == null || value === '' ? '' : number.format(value);
@@ -28,9 +29,9 @@ const tables = {
 
 // The page's overview bars: groups of record types.
 const groups = [
-  ['People', ['Character', 'AnimalCharacter', 'SquadTemplate', 'UniqueSquadTemplate', 'Race', 'RaceGroup', 'Head', 'Attachment', 'Stats', 'Personality', 'ColorData']],
+  ['People', ['Character', 'AnimalCharacter', 'SquadTemplate', 'UniqueSquadTemplate', 'Race', 'RaceGroup', 'Head', 'Attachment', 'Stats', 'Personality', 'ColorData', 'LocationalDamage']],
   ['Items', ['Item', 'Weapon', 'Crossbow', 'GunData', 'Armour', 'LimbReplacement', 'Container', 'MapItem', 'NestItem', 'Artifacts', 'MaterialSpecsClothing', 'MaterialSpecsWeapon', 'WeaponManufacturer', 'VendorList', 'ItemPlacementGroup', 'ItemsCulture']],
-  ['Factions and places', ['Faction', 'FactionTemplate', 'Town', 'FactionCampaign', 'DiplomaticAssaults', 'SingleDiplomaticAssault', 'WorldEventState', 'NewGameStartoff', 'BiomeGroup', 'Biomes', 'Weather', 'Season', 'EnvironmentResources', 'Constants']],
+  ['Factions and places', ['Faction', 'FactionTemplate', 'Town', 'FactionCampaign', 'DiplomaticAssaults', 'SingleDiplomaticAssault', 'WorldEventState', 'NewGameStartoff', 'BiomeGroup', 'Biomes', 'Weather', 'Season', 'EnvironmentResources', 'Constants', 'Road', 'FoliageBuilding', 'FoliageLayer', 'FoliageMesh', 'WildlifeBirds']],
   ['Buildings', ['Building', 'BuildingPart', 'BuildingFunctionality', 'BuildingsSwap', 'RepeatableBuildingPartSlot', 'FarmData', 'FarmPart', 'Light', 'CharacterPhysicsAttachment']],
   ['Research', ['Research']],
   ['Behaviour and talk', ['AiPackage', 'AiTask', 'DaySchedule', 'DialoguePackage', 'Dialogue', 'CombatTechnique', 'Animation', 'AnimalAnimation', 'AnimationFile']],
