@@ -36,6 +36,7 @@ node scripts/translations/work.mjs status ru
 
 ## File limit
 
-Cloudflare's free plan allows 20,000 files a site; `scripts/package.mjs` prints the count and fails above it. A complete language is about 2,650
-files: a page each, and its search entries bundled into at most 200 files (`scripts/search.mjs`). English and the shared files are about 6,500, with
-the data viewer's pictures in packs ([data viewer](fcs-viewer.md#what-loads)), so five languages besides English fit.
+Cloudflare's free plan allows 20,000 files a site; `scripts/package.mjs` prints the count and fails above it. Each language, English included, has its search
+entries bundled into at most 200 files (`scripts/search.mjs`). A complete translation is about 2,650 files: a page each, its categories and its
+search. English and the shared files are about 4,700, with the data viewer's pictures in packs ([data viewer](fcs-viewer.md#what-loads)), so
+five languages besides English fit with room to spare.
