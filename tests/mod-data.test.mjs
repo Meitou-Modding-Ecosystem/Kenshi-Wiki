@@ -127,6 +127,14 @@ for (const mod of mods) {
     const shown = [...markdown.matchAll(/data-mod-table="([a-z]+)"/g)].map(m => m[1]);
     assert.deepEqual(shown.sort(), Object.keys(page.tables).filter(name => page.tables[name].length).sort());
     assert.ok([...markdown.matchAll(/data-mod="([a-z]+)"/g)].every(m => m[1] === mod.id));
+    // A set of mods has a section for each of its files, and only for those.
+    const files = [mod.file].flat().map(file => file.replace(/\.mod$/, ''));
+    const sections = [...markdown.matchAll(/data-mod-part="([^"]+)"/g)].map(m => m[1].replaceAll('&#39;', "'"));
+    assert.deepEqual(sections.sort(), files.length > 1 ? [...files].sort() : []);
+    for (const [file, rows] of Object.entries(page.parts ?? {})) {
+      assert.ok(files.includes(file), file);
+      for (const row of rows) assert.ok(ids.has(row[0]), file + ' ' + row[0]);
+    }
     for (const [name, rows] of Object.entries(page.tables)) {
       for (const row of rows) assert.ok(ids.has(row[0]), name + ' ' + row[0]);
       const html = tableHtml(mod, page, name, path => path);
