@@ -3,8 +3,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {writePack} from '../src/lib/fcs-packs.mjs';
 
-// About five pictures. A bigger pack saves few more files, and a page showing unrelated entries would load much that it does not show.
-const packSize = 64 * 1024;
+// About ten pictures. A bigger pack saves few more files, and a page showing unrelated entries would load much that it does not show.
+const packSize = 128 * 1024;
 
 /** Puts the data viewer's pictures in a built site into packs and renames them in its data, to keep the site within the hosting's file limit. */
 export function packPictures(site) {

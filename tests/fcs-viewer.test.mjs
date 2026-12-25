@@ -67,7 +67,7 @@ test('pictures come out of a pack as they went in', () => {
 test('packing a site keeps every picture, under the name its data then has', t => {
   const site = fs.mkdtempSync(path.join(os.tmpdir(), 'fcs-')), folder = path.join(site, 'fcs-viewer');
   t.after(() => fs.rmSync(site, {recursive: true}));
-  const picture = {a: 'first', b: 'second', c: 'on the page', d: 'x'.repeat(70000)};
+  const picture = {a: 'first', b: 'second', c: 'on the page', d: 'x'.repeat(140000)};
   fs.mkdirSync(path.join(folder, 'data'), {recursive: true});
   fs.mkdirSync(path.join(folder, 'pictures'));
   fs.writeFileSync(path.join(site, 'fcs-viewer.html'), '<img src="/fcs-viewer/pictures/c.webp">');
