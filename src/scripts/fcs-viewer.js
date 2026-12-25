@@ -1,7 +1,7 @@
 import {typeLabels,articleTypes} from '../lib/fcs-types.mjs';
 import {search,articleFor,colour} from '../lib/fcs-search.mjs';
 import {placeInPack,readPack} from '../lib/fcs-packs.mjs';
-import {modById,workshopUrl} from '../lib/fcs-mods.mjs';
+import {mods,workshopUrl} from '../lib/fcs-mods.mjs';
 import {loadTitles} from './title-search.js';
 
 const page = 120, listed = 24;
@@ -45,7 +45,7 @@ const typeOf = row => index.types[row[2]];
 const entryUrl = id => '/fcs-viewer?' + (mod && byId?.has(id) ? 'mod=' + mod.id + '&' : '') + 'id=' + encodeURIComponent(id);
 const listUrl = (type = '') => '/fcs-viewer' + (mod || type ? '?' : '') + [mod ? 'mod=' + mod.id : '', type ? 'type=' + type : ''].filter(Boolean).join('&');
 /** In a mod's data, whether an entry is the mod's own or changes one of the base game's. */
-const kindOf = row => row[4] ? 'Changes the base game' : 'New in ' + mod.short;
+const kindOf = row => row[4] ? (mod.under && !baseById.has(row[0]) ? 'Changes a mod it is built on' : 'Changes the base game') : 'New in ' + mod.short;
 /** An id for a heading the viewer draws, so that it can be linked to as page#id. */
 const headingId = title => title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
@@ -147,15 +147,20 @@ function modBanner() {
     el('a', {class: 'fcs-mod-get', href: workshopUrl(mod)}, 'Get it on Steam Workshop'))];
 }
 
-/** What a mod changes in a base game entry: each value beside the base game's. */
+/**
+ * What a mod changes in an earlier entry: each value beside the one before it. For a mod built on others (mod.under) that is the base game's with
+ * theirs on top, and the entry may be one of theirs.
+ */
 function changes(row, entry) {
   if (!row[4]) return null;
   const rows = [...Object.entries(entry.fields ?? {}), ...Object.entries(entry.paths ?? {})].sort(([a], [b]) => a.localeCompare(b, 'en', {numeric: true}));
-  const base = el('p', {class: 'fcs-facts'}, mod.short + ' changes this base game entry. Only what it changes is listed. ', el('a', {href: '/fcs-viewer?id=' + encodeURIComponent(row[0])}, 'The base game entry'), '.');
+  const inBase = baseById.has(row[0]), under = mod.under?.map(file => file.replace(/\.mod$/, '')).join(', ');
+  const base = el('p', {class: 'fcs-facts'}, mod.short + ' changes this ' + (inBase ? 'base game entry' : 'entry of a mod it is built on') + '. Only what it changes is listed. ',
+    under ? 'Before is the base game with ' + under + ' on top. ' : '', inBase ? el('a', {href: '/fcs-viewer?id=' + encodeURIComponent(row[0])}, 'The base game entry') : '', inBase ? '.' : '');
   if (!rows.length) return section('Changed by ' + mod.short, base, el('p', {class: 'fcs-note'}, 'It changes only links.'));
   const was = key => key in (entry.base ?? {}) ? (entry.base[key] == null ? el('span', {class: 'fcs-empty'}, 'not set') : shownValue(key, entry.base[key])) : '';
   return section('Changed by ' + mod.short, base, el('table', {class: 'fcs-values fcs-changes'},
-    el('thead', {}, el('tr', {}, el('th', {scope: 'col'}, 'Name'), el('th', {scope: 'col'}, 'Base game'), el('th', {scope: 'col'}, mod.short))),
+    el('thead', {}, el('tr', {}, el('th', {scope: 'col'}, 'Name'), el('th', {scope: 'col'}, mod.under ? 'Before' : 'Base game'), el('th', {scope: 'col'}, mod.short))),
     el('tbody', {}, rows.map(([key, value]) => el('tr', {}, el('th', {scope: 'row'}, key), el('td', {class: 'fcs-was'}, was(key)), el('td', {}, shownValue(key, value)))))));
 }
 
@@ -220,17 +225,18 @@ function linked(entry) {
 /** Where a mod's entry is found: the towns whose squads have it, and where a town lies (scripts/mod-data/places.mjs). */
 const foundHow = {member: 'with', sold: 'sold by', carried: 'carried by', squad: 'living there as'};
 function foundAt(row, entry) {
-  const name = id => (byId.get(id) ?? baseById.get(id))?.[1] || id, where = id => placeText(index.places?.[id]);
+  const name = id => (byId.get(id) ?? baseById.get(id))?.[1] || index.names?.[id] || id, where = id => placeText(index.places?.[id]);
+  // An entry of a mod it is built on has no page here: its name only.
+  const link = id => byId.has(id) || baseById.has(id) ? el('a', {href: entryUrl(id)}, name(id)) : el('span', {}, name(id));
   const towns = entry.found ?? [];
   const own = typeOf(row) === 'Town' && where(row[0]);
   if (!towns.length && !own) return null;
-  const item = ([town, squad, how]) => el('li', {}, el('a', {href: entryUrl(town)}, name(town)), where(town) ? ' (' + where(town) + ')' : '', ', ' + foundHow[how] + ' ',
-    el('a', {href: entryUrl(squad)}, name(squad)));
+  const item = ([town, squad, how]) => el('li', {}, link(town), where(town) ? ' (' + where(town) + ')' : '', ', ' + foundHow[how] + ' ', link(squad));
   return section(own ? 'Where it is' : 'Found at', own ? el('p', {}, own[0].toUpperCase() + own.slice(1) + '.') : null, towns.length ? el('ul', {class: 'fcs-found'}, towns.map(item)) : null);
 }
 function placeText(place) {
   if (!place) return '';
-  const name = (byId.get(place[0]) ?? baseById.get(place[0]))?.[1] ?? place[0];
+  const name = (byId.get(place[0]) ?? baseById.get(place[0]))?.[1] ?? index.names?.[place[0]] ?? place[0];
   return place.length === 1 ? 'at ' + name : place[1] + ' km ' + place[2] + ' of ' + name;
 }
 
@@ -250,7 +256,7 @@ function from(entry) {
 async function show({focus = false, top = 0} = {}) {
   const ticket = ++shown, wanted = new URLSearchParams(location.search), id = wanted.get('id'), text = (wanted.get('q') ?? '').trim();
   const type = typeLabels[wanted.get('type')] ? wanted.get('type') : '';
-  mod = modById(wanted.get('mod')) ?? null;
+  mod = mods.find(m => m.id === wanted.get('mod')) ?? null; // only mods with viewer data
   if (modSelect) modSelect.value = mod?.id ?? '';
   if (document.activeElement !== query) query.value = text;
   typeSelect.value = type;

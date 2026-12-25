@@ -50,6 +50,22 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
   await expect(page.locator('#cannibal-hunters')).toHaveCount(1);
   expect(errors).toEqual([]);
  });
+ test('KUO names the squads of the mods under it, and the code mods have pages without viewer data',async({page})=>{
+  const errors=[];page.on('pageerror',e=>errors.push(e.message));
+  const index=(await import('../public/fcs-viewer/mods/kuo/index.json',{with:{type:'json'}})).default;
+  const characters=(await import('../public/fcs-viewer/mods/kuo/Character.json',{with:{type:'json'}})).default;
+  const [id,entry]=Object.entries(characters).find(([,e])=>(e.found??[]).some(([,squad])=>index.names?.[squad]));
+  const squad=entry.found.find(([,s])=>index.names?.[s])[1];
+  await page.goto('/fcs-viewer?mod=kuo&id='+encodeURIComponent(id));
+  await expect(page.locator('.fcs-found')).toContainText(index.names[squad]);
+  await expect(page.locator('.fcs-found a',{hasText:index.names[squad]})).toHaveCount(0);
+  for(const [path,workshopId] of [['/mods/supply-lines','3853017634'],['/mods/dustlife','3861739608']]){
+   await page.goto(path);
+   await expect(page.locator('.mod-banner a.mod-get')).toHaveAttribute('href','https://steamcommunity.com/sharedfiles/filedetails/?id='+workshopId);
+   await expect(page.locator('#what-it-does')).toHaveCount(1);
+  }
+  expect(errors).toEqual([]);
+ });
  test('the data viewer shows a changed record beside the base game and a new one as the mod\'s',async({page})=>{
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
   await page.goto('/fcs-viewer?mod=uwe&id=1408-gamedata.base');

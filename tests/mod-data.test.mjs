@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {readMod} from '../scripts/mod-data/read-mod.mjs';
 import {townPositions,mergedReferences,foundAt,near} from '../scripts/mod-data/places.mjs';
-import {mods,workshopUrl} from '../src/lib/fcs-mods.mjs';
+import {mods,codeMods,workshopUrl} from '../src/lib/fcs-mods.mjs';
 import {typeLabels} from '../src/lib/fcs-types.mjs';
 import {tableHtml} from '../src/lib/mod-pages.mjs';
 import {originalUtilities} from '../src/lib/utility-routes.mjs';
@@ -90,7 +90,8 @@ for (const mod of mods) {
     for (const [id, , type, , changed] of index.records) {
       const entry = types[index.types[type]][id];
       assert.ok(entry, id);
-      assert.equal(changed === 1, baseIds.has(id), id);
+      // A mod built on others also changes their entries, which the base game doesn't have.
+      if (changed !== 1 || !mod.under) assert.equal(changed === 1, baseIds.has(id), id);
       if (changed) for (const key of Object.keys(entry.fields ?? {})) assert.ok(key in entry.base, id + ' ' + key);
     }
     assert.equal(Object.values(types).reduce((n, records) => n + Object.keys(records).length, 0), index.records.length);
@@ -101,12 +102,13 @@ for (const mod of mods) {
   test(mod.name + ': every town an entry is found at is placed, and its squad is an entry', () => {
     for (const records of Object.values(types)) for (const [id, entry] of Object.entries(records)) for (const [town, squad, how] of entry.found ?? []) {
       assert.ok(town in index.places, id + ' ' + town);
-      assert.ok(ids.has(squad) || baseIds.has(squad), id + ' ' + squad);
+      // A squad or town of a mod it is built on is named in the index instead.
+      for (const target of [town, squad]) assert.ok(ids.has(target) || baseIds.has(target) || index.names?.[target], id + ' ' + target);
       assert.ok(['member', 'sold', 'carried', 'squad'].includes(how));
     }
-    // Most of the mod's own characters and squads live somewhere; the rest arrive with world events and campaigns.
+    // Many of the mod's own characters and squads live somewhere; the rest arrive with world events and campaigns (most of KUO's do).
     const own = ['Character', 'SquadTemplate'].flatMap(type => Object.values(types[type] ?? {})).filter(entry => !entry.base);
-    assert.ok(own.filter(entry => entry.found).length >= own.length * 0.4, own.filter(entry => entry.found).length + ' of ' + own.length);
+    assert.ok(own.filter(entry => entry.found).length >= own.length * 0.3, own.filter(entry => entry.found).length + ' of ' + own.length);
     for (const place of Object.values(index.places)) if (place) assert.ok(baseIds.has(place[0]), place[0]);
   });
 
@@ -143,3 +145,11 @@ for (const mod of mods) {
     }
   });
 }
+
+for (const mod of codeMods) test(mod.name + ': a code mod has a page that names it a mod and links its Workshop page, and no viewer data', () => {
+  assert.match(workshopUrl(mod), /^https:\/\/steamcommunity\.com\/sharedfiles\/filedetails\/\?id=\d+$/);
+  assert.ok(originalUtilities.some(page => page.path === mod.page && page.renderer === 'mod'));
+  assert.ok(fs.existsSync('src/content/site' + mod.page + '.md'));
+  assert.ok(!fs.existsSync('public/fcs-viewer/mods/' + mod.id));
+  assert.ok(!mods.some(other => other.id === mod.id));
+});

@@ -149,7 +149,10 @@ function writeViewerData() {
   const types = [...new Set(kept.map(record => record.type))].sort((a, b) => Object.keys(typeLabels).indexOf(a) - Object.keys(typeLabels).indexOf(b));
   const rows = kept.map(record => [record.id, nameOf(record.id), types.indexOf(record.type), thumbs.get(record.id) ?? null, changes(record.id) ? 1 : 0])
     .sort((a, b) => a[1].localeCompare(b[1], 'en') || a[0].localeCompare(b[0], 'en'));
-  fs.writeFileSync(path.join(outFolder, 'index.json'), JSON.stringify({mod: mod.id, types, records: rows, places: places.places}));
+  // Names of what its found towns and squads point to in the mods it is built on, which the viewer has no entries for.
+  const names = {};
+  for (const list of places.found.values()) for (const [town, squad] of list) for (const id of [town, squad]) if (!entries.has(id) && !baseRows.has(id)) names[id] = nameOf(id);
+  fs.writeFileSync(path.join(outFolder, 'index.json'), JSON.stringify({mod: mod.id, types, records: rows, places: places.places, ...Object.keys(names).length && {names}}));
   for (const type of types) {
     const records = Object.fromEntries(kept.filter(record => record.type === type).map(record => [record.id, entries.get(record.id)]));
     fs.writeFileSync(path.join(outFolder, type + '.json'), JSON.stringify(records));
