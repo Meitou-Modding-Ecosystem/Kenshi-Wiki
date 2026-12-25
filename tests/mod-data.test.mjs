@@ -90,7 +90,8 @@ for (const mod of mods) {
     for (const [id, , type, , changed] of index.records) {
       const entry = types[index.types[type]][id];
       assert.ok(entry, id);
-      assert.equal(changed === 1, baseIds.has(id), id);
+      // A mod built on others also changes their entries, which the base game doesn't have.
+      if (changed !== 1 || !mod.under) assert.equal(changed === 1, baseIds.has(id), id);
       if (changed) for (const key of Object.keys(entry.fields ?? {})) assert.ok(key in entry.base, id + ' ' + key);
     }
     assert.equal(Object.values(types).reduce((n, records) => n + Object.keys(records).length, 0), index.records.length);
