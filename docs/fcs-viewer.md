@@ -95,6 +95,9 @@ It writes the WebP files into `public/fcs-viewer/pictures` (shared with the base
 it is about, as in the base game. The packs take the mods' pictures too. A mod's data is read only from its own files and those given with `--under`, so an entry it changes is compared with the base game data of this site. Run it again when the mod
 or the base game data changes.
 
+A mod shown by samples (`sample: <n>` in `fcs-mods.mjs`) keeps, in each table of its page, the first n rows made in its own file, and the viewer
+has only those entries; what links to them from entries left out is not listed, and found squads and towns left out are named in the index.
+
 A code mod whose few records would show nothing gets a page only: list it in `codeMods` in `src/lib/fcs-mods.mjs` and write its page; the viewer
 has no data for it.
 
