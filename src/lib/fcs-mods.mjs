@@ -10,5 +10,10 @@ export const mods = [
   {id: 'kuo', name: 'Kenshi Ultimate Overhaul', short: 'KUO', author: 'BeatTheCount', file: 'Kenshi Ultimate Overhaul.mod', workshop: '3837593428', updated: '2026-12-25', page: '/mods/kenshi-ultimate-overhaul',
     under: ['Kaizo Expanded.mod', 'Universal Wasteland Expansion.mod', 'UWE - Kaizo Compatibility Patch.mod']},
 ];
-export const modById = id => mods.find(mod => mod.id === id);
+// Code mods: a page each, with no viewer data (their few records show nothing; what they do is in code).
+export const codeMods = [
+  {id: 'supply-lines', name: "PZA's Supply Lines", author: 'PZA', workshop: '3853017634', updated: '2026-12-25', page: '/mods/supply-lines'},
+  {id: 'dustlife', name: 'Dustlife', author: 'PZA', workshop: '3861739608', updated: '2026-12-25', page: '/mods/dustlife'},
+];
+export const modById = id => mods.find(mod => mod.id === id) ?? codeMods.find(mod => mod.id === id);
 export const workshopUrl = mod => 'https://steamcommunity.com/sharedfiles/filedetails/?id=' + mod.workshop;

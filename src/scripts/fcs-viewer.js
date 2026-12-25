@@ -1,7 +1,7 @@
 import {typeLabels,articleTypes} from '../lib/fcs-types.mjs';
 import {search,articleFor,colour} from '../lib/fcs-search.mjs';
 import {placeInPack,readPack} from '../lib/fcs-packs.mjs';
-import {modById,workshopUrl} from '../lib/fcs-mods.mjs';
+import {mods,workshopUrl} from '../lib/fcs-mods.mjs';
 import {loadTitles} from './title-search.js';
 
 const page = 120, listed = 24;
@@ -256,7 +256,7 @@ function from(entry) {
 async function show({focus = false, top = 0} = {}) {
   const ticket = ++shown, wanted = new URLSearchParams(location.search), id = wanted.get('id'), text = (wanted.get('q') ?? '').trim();
   const type = typeLabels[wanted.get('type')] ? wanted.get('type') : '';
-  mod = modById(wanted.get('mod')) ?? null;
+  mod = mods.find(m => m.id === wanted.get('mod')) ?? null; // only mods with viewer data
   if (modSelect) modSelect.value = mod?.id ?? '';
   if (document.activeElement !== query) query.value = text;
   typeSelect.value = type;
