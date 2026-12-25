@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import {packPictures} from '../scripts/pack-pictures.mjs';
+import {modPictureFiles} from '../scripts/fcs-export/picture-files.mjs';
 import {search,articleFor,colour} from '../src/lib/fcs-search.mjs';
 import {placeInPack,readPack,writePack} from '../src/lib/fcs-packs.mjs';
 import {typeLabels} from '../src/lib/fcs-types.mjs';
@@ -48,10 +49,12 @@ test('what characters say is left out', () => {
 });
 
 test('every picture an entry names is there, none is left over, and only pictures are published', () => {
+  // The mods' pictures (scripts/mod-data/pictures.mjs) share the folder; tests/mod-data.test.mjs checks theirs.
+  const mods = modPictureFiles('public/fcs-viewer/mods');
   const files = fs.readdirSync('public/fcs-viewer/pictures'), named = new Set(Object.values(types).flatMap(records => Object.values(records)).flatMap(entry => entry.pictures ?? []).map(p => p[1] + '.webp'));
-  assert.deepEqual(files.filter(file => !named.has(file)), []);
-  assert.equal(files.length, named.size);
-  assert.equal(files.length, summary.pictures);
+  assert.deepEqual(files.filter(file => !named.has(file) && !mods.has(file)), []);
+  assert.equal(new Set([...named, ...mods]).size, files.length);
+  assert.equal(named.size, summary.pictures);
   for (const row of index.records) if (row[3]) assert.ok(named.has(row[3] + '.webp'), row[0]);
   for (const file of files) assert.equal(fs.readFileSync('public/fcs-viewer/pictures/' + file).toString('latin1', 8, 12), 'WEBP', file);
 });

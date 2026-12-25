@@ -79,3 +79,11 @@ export function modPictureFiles(modsFolder) {
   }
   return used;
 }
+
+/** The pictures the base game's data uses (public/fcs-viewer/data), as file names in the picture folder. */
+export function basePictureFiles(dataFolder) {
+  const used = new Set(), index = readJson(path.join(dataFolder, 'index.json'));
+  for (const row of index.records) if (row[3]) used.add(row[3] + '.webp');
+  for (const type of index.types) for (const entry of Object.values(readJson(path.join(dataFolder, type + '.json')))) for (const [, name] of entry.pictures ?? []) used.add(name + '.webp');
+  return used;
+}
