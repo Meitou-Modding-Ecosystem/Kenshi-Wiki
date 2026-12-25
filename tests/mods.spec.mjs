@@ -22,6 +22,22 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
   await table.getByRole('searchbox').fill('');
   expect(await page.evaluate(()=>document.documentElement.scrollWidth-document.documentElement.clientWidth)).toBeLessThanOrEqual(0);expect(errors).toEqual([]);
  });
+ test('each other mod page shows only the tables it has, and its viewer entries open with their pictures',async({page})=>{
+  const errors=[];page.on('pageerror',e=>errors.push(e.message));
+  for(const [path,id,workshopId] of [['/mods/kenshi-kaizo','kaizo','1880985984'],['/mods/second-empire-restored','ser','3847710413']]){
+   const data=(await import('../src/data/mods/'+id+'.json',{with:{type:'json'}})).default;
+   await page.goto(path);
+   await expect(page.locator('.mod-banner a.mod-get')).toHaveAttribute('href','https://steamcommunity.com/sharedfiles/filedetails/?id='+workshopId);
+   await expect(page.locator('#weapons')).toHaveCount(0);
+   const people=page.locator('.mod-table[data-mod-list=characters]');
+   await expect(people.locator('tbody tr')).toHaveCount(data.tables.characters.length);
+   const drawn=data.tables.characters.find(row=>row[4].length>1);
+   await page.goto('/fcs-viewer?mod='+id+'&id='+encodeURIComponent(drawn[0]));
+   await expect(page.locator('#found-at')).toHaveText('Found at');
+   await expect(page.locator('.fcs-found li').first()).toContainText(drawn[4][0][1]);
+  }
+  expect(errors).toEqual([]);
+ });
  test('the data viewer shows a changed record beside the base game and a new one as the mod\'s',async({page})=>{
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
   await page.goto('/fcs-viewer?mod=uwe&id=1408-gamedata.base');

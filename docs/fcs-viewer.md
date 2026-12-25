@@ -65,11 +65,15 @@ The tables of [`/events`](../src/content/articles/gameplay/events/events.md) (wh
 | `public/fcs-viewer/mods/<id>/<Type>.json` | the type's entries; a changed base game entry has only the values the mod changes, with the base game's in `base`, and the links it takes out in `removed` |
 | `src/data/mods/<id>.json` | the counts and tables of the mod's page (`src/lib/mod-pages.mjs`) |
 
-Made from the mod's `.mod` file, the level files (base game first, then the mod's) and the base game data above:
+Made from the mod's `.mod` files, the level files (base game first, then the mod's) and the base game data above:
 
 ```
 node scripts/mod-data/build.mjs <id> "<Workshop folder>/<item>/<name>.mod" "<Kenshi>/data/newland/leveldata/Newwworld/leveldata.level" "<Kenshi>/data/newland/leveldata/rebirth/leveldata.level" "<Kenshi>/data/newland/leveldata/Dialogue/leveldata.level" "<Workshop folder>/<item>/leveldata/leveldata.level"
 ```
+
+A set of mods shown as one (one author's series) lists every `.mod` in load order, and its `file` in `fcs-mods.mjs` is the list of their names. A mod
+built on others names each with `--under "<file>.mod"` before its own, and their level files before its own: what it changes in them is shown as a
+change, compared with them on top of the base game, and their entries count in where things are found. Their pictures are not borrowed.
 
 Where things are found (`scripts/mod-data/places.mjs`): a character, squad or item lists the placed towns whose squads have it (`found`: town, squad, and
 how: with the squad, sold by its traders, or carried), and `places` in `index.json` gives each such town's distance and direction from the nearest base
@@ -87,7 +91,7 @@ node scripts/mod-data/pictures.mjs <id> <out>/objects <out>/characters <out>/hea
 
 It writes the WebP files into `public/fcs-viewer/pictures` (shared with the base game's, which keeps them) and lists them in
 `src/data/mods/<id>.pictures.json`. An entry the mod changes without new art is listed with the base game's picture; one with none borrows one of what
-it is about, as in the base game. The packs take the mods' pictures too. A mod's data is read only from its own file, so an entry it changes is compared with the base game data of this site. Run it again when the mod
+it is about, as in the base game. The packs take the mods' pictures too. A mod's data is read only from its own files and those given with `--under`, so an entry it changes is compared with the base game data of this site. Run it again when the mod
 or the base game data changes.
 
 To add a mod: list it in `src/lib/fcs-mods.mjs`, run the script, add its data to `src/lib/mod-pages.mjs`, and write its page with a route in

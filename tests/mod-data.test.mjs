@@ -99,14 +99,14 @@ for (const mod of mods) {
   });
 
   test(mod.name + ': every town an entry is found at is placed, and its squad is an entry', () => {
-    let found = 0;
     for (const records of Object.values(types)) for (const [id, entry] of Object.entries(records)) for (const [town, squad, how] of entry.found ?? []) {
-      found++;
       assert.ok(town in index.places, id + ' ' + town);
       assert.ok(ids.has(squad) || baseIds.has(squad), id + ' ' + squad);
       assert.ok(['member', 'sold', 'carried', 'squad'].includes(how));
     }
-    assert.ok(found > 1000, 'found ' + found);
+    // Most of the mod's own characters and squads live somewhere; the rest arrive with world events and campaigns.
+    const own = ['Character', 'SquadTemplate'].flatMap(type => Object.values(types[type] ?? {})).filter(entry => !entry.base);
+    assert.ok(own.filter(entry => entry.found).length >= own.length * 0.4, own.filter(entry => entry.found).length + ' of ' + own.length);
     for (const place of Object.values(index.places)) if (place) assert.ok(baseIds.has(place[0]), place[0]);
   });
 
@@ -122,12 +122,16 @@ for (const mod of mods) {
     assert.match(workshopUrl(mod), /^https:\/\/steamcommunity\.com\/sharedfiles\/filedetails\/\?id=\d+$/);
     assert.ok(originalUtilities.some(page => page.path === mod.page && page.renderer === 'mod'));
     assert.ok(!fs.existsSync('src/translations/ru/pages' + mod.page + '.json'), 'mod pages are English only');
+    // The page shows exactly the tables that have rows.
+    const markdown = fs.readFileSync('src/content/site' + mod.page + '.md', 'utf8');
+    const shown = [...markdown.matchAll(/data-mod-table="([a-z]+)"/g)].map(m => m[1]);
+    assert.deepEqual(shown.sort(), Object.keys(page.tables).filter(name => page.tables[name].length).sort());
+    assert.ok([...markdown.matchAll(/data-mod="([a-z]+)"/g)].every(m => m[1] === mod.id));
     for (const [name, rows] of Object.entries(page.tables)) {
-      assert.ok(rows.length, name);
       for (const row of rows) assert.ok(ids.has(row[0]), name + ' ' + row[0]);
       const html = tableHtml(mod, page, name, path => path);
       assert.equal((html.match(/<tr data-kind=/g) ?? []).length, rows.length);
-      assert.ok(html.includes('/fcs-viewer?mod=' + mod.id + '&amp;id='), name);
+      if (rows.length) assert.ok(html.includes('/fcs-viewer?mod=' + mod.id + '&amp;id='), name);
     }
   });
 }

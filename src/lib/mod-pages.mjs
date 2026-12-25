@@ -1,8 +1,10 @@
 // The tables of a mod's wiki page, made from its data (scripts/mod-data/build.mjs writes src/data/mods/<mod>.json). docs/fcs-viewer.md "Mods".
 import uwe from '../data/mods/uwe.json' with {type: 'json'};
+import kaizo from '../data/mods/kaizo.json' with {type: 'json'};
+import ser from '../data/mods/ser.json' with {type: 'json'};
 import {modById} from './fcs-mods.mjs';
 
-const data = {uwe};
+const data = {uwe, kaizo, ser};
 const number = new Intl.NumberFormat('en');
 const escape = text => String(text ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const amount = value => value == null || value === '' ? '' : number.format(value);
