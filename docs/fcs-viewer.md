@@ -11,7 +11,7 @@
 | `public/fcs-viewer/data/<Type>.json` | the type's records in full, loaded when one is opened |
 | `public/fcs-viewer/pictures/<hash>.webp` | pictures, named by their content; each is stored once |
 
-`scripts/package.mjs` puts the pictures of a built site into packs of about five (`scripts/pack-pictures.mjs`, `src/lib/fcs-packs.mjs`), named
+`scripts/package.mjs` puts the pictures of a built site into packs of about ten (128 KB, `scripts/pack-pictures.mjs`, `src/lib/fcs-packs.mjs`), named
 `<hash>.pack`, and renames them in the data to `<hash>.<place in the pack>`. The viewer loads a pack when one of its pictures comes near the view. The
 pictures on the page itself stay files. `astro dev` serves every picture as its own file.
 
