@@ -34,6 +34,7 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
   await expect(page.locator('#fcs-view')).toContainText('New in UWE');
   const king=Object.values(uwe.tables.characters).find(row=>row[1]==='Desolate Plunderer King');
   await page.goto('/fcs-viewer?mod=uwe&id='+encodeURIComponent(king[0]));
+  const art=page.locator('.fcs-pictures img').first();await expect.poll(()=>art.evaluate(img=>img.naturalWidth)).toBeGreaterThan(100);
   const found=page.locator('#found-at');await expect(found).toHaveText('Found at');
   await expect(page.locator('.fcs-found li').first()).toContainText(/Fort Desolation \(\d+(\.\d)? km [a-z-]+ of .+\), with Desolate Plunderer HQ/);
   await page.locator('.fcs-found a',{hasText:'Fort Desolation'}).click();

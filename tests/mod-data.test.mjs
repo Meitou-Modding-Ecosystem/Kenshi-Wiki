@@ -110,9 +110,11 @@ for (const mod of mods) {
     for (const place of Object.values(index.places)) if (place) assert.ok(baseIds.has(place[0]), place[0]);
   });
 
-  test(mod.name + ': what characters say is left out, and it has no pictures or model files', () => {
+  test(mod.name + ': what characters say is left out, every picture it names is in the pictures folder, and it has no model files', () => {
     for (const type of ['DialogueLine', 'DialogAction', 'WordSwaps']) assert.ok(!index.types.includes(type));
-    assert.ok(index.records.every(row => row[3] === null));
+    const exists = name => fs.existsSync('public/fcs-viewer/pictures/' + name + '.webp');
+    for (const row of index.records) if (row[3]) assert.ok(exists(row[3]), row[0] + ' ' + row[3]);
+    for (const records of Object.values(types)) for (const [id, entry] of Object.entries(records)) for (const [, name] of entry.pictures ?? []) assert.ok(exists(name), id + ' ' + name);
     assert.deepEqual(fs.readdirSync(folder).filter(file => !file.endsWith('.json')), []);
   });
 

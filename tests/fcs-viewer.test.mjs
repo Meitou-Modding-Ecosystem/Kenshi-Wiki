@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import {packPictures} from '../scripts/pack-pictures.mjs';
+import {modPictureFiles} from '../scripts/fcs-export/picture-files.mjs';
 import {search,articleFor,colour} from '../src/lib/fcs-search.mjs';
 import {placeInPack,readPack,writePack} from '../src/lib/fcs-packs.mjs';
 import {typeLabels} from '../src/lib/fcs-types.mjs';
@@ -48,10 +49,12 @@ test('what characters say is left out', () => {
 });
 
 test('every picture an entry names is there, none is left over, and only pictures are published', () => {
+  // The mods' pictures (scripts/mod-data/pictures.mjs) share the folder; tests/mod-data.test.mjs checks theirs.
+  const mods = modPictureFiles('public/fcs-viewer/mods');
   const files = fs.readdirSync('public/fcs-viewer/pictures'), named = new Set(Object.values(types).flatMap(records => Object.values(records)).flatMap(entry => entry.pictures ?? []).map(p => p[1] + '.webp'));
-  assert.deepEqual(files.filter(file => !named.has(file)), []);
-  assert.equal(files.length, named.size);
-  assert.equal(files.length, summary.pictures);
+  assert.deepEqual(files.filter(file => !named.has(file) && !mods.has(file)), []);
+  assert.equal(new Set([...named, ...mods]).size, files.length);
+  assert.equal(named.size, summary.pictures);
   for (const row of index.records) if (row[3]) assert.ok(named.has(row[3] + '.webp'), row[0]);
   for (const file of files) assert.equal(fs.readFileSync('public/fcs-viewer/pictures/' + file).toString('latin1', 8, 12), 'WEBP', file);
 });
@@ -67,15 +70,19 @@ test('pictures come out of a pack as they went in', () => {
 test('packing a site keeps every picture, under the name its data then has', t => {
   const site = fs.mkdtempSync(path.join(os.tmpdir(), 'fcs-')), folder = path.join(site, 'fcs-viewer');
   t.after(() => fs.rmSync(site, {recursive: true}));
-  const picture = {a: 'first', b: 'second', c: 'on the page', d: 'x'.repeat(140000)};
+  const picture = {a: 'first', b: 'second', c: 'on the page', d: 'x'.repeat(140000), m: 'a mod’s own'};
   fs.mkdirSync(path.join(folder, 'data'), {recursive: true});
   fs.mkdirSync(path.join(folder, 'pictures'));
   fs.writeFileSync(path.join(site, 'fcs-viewer.html'), '<img src="/fcs-viewer/pictures/c.webp">');
   for (const [name, bytes] of Object.entries(picture)) fs.writeFileSync(path.join(folder, 'pictures', name + '.webp'), bytes);
   fs.writeFileSync(path.join(folder, 'data/index.json'), JSON.stringify({types: ['Item'], records: [['1', 'One', 0, 'a'], ['2', 'Two', 0, 'c'], ['3', 'Three', 0]]}));
   fs.writeFileSync(path.join(folder, 'data/Item.json'), JSON.stringify({1: {pictures: [['Icon', 'a'], ['Model', 'd'], ['Side', 'b']]}, 2: {pictures: [['Icon', 'c']]}, 3: {borrowed: ['a', '1']}}));
+  // A mod's data shares the pictures: one of its own, and one of the base game's.
+  fs.mkdirSync(path.join(folder, 'mods/test'), {recursive: true});
+  fs.writeFileSync(path.join(folder, 'mods/test/index.json'), JSON.stringify({types: ['Item'], records: [['4', 'Four', 0, 'm', 0], ['1', 'One', 0, 'b', 1]]}));
+  fs.writeFileSync(path.join(folder, 'mods/test/Item.json'), JSON.stringify({4: {pictures: [['Icon', 'm']]}, 1: {}}));
 
-  assert.deepEqual(packPictures(site), {pictures: 3, packs: 3});
+  assert.deepEqual(packPictures(site), {pictures: 4, packs: 3});
   const shown = name => {
     const place = placeInPack(name), file = path.join(folder, 'pictures', place ? place[0] + '.pack' : name + '.webp');
     return Buffer.from(place ? readPack(Uint8Array.from(fs.readFileSync(file)).buffer)[place[1]] : fs.readFileSync(file)).toString();
@@ -84,6 +91,9 @@ test('packing a site keeps every picture, under the name its data then has', t =
   assert.deepEqual(packedIndex.records.map(row => row[3] && shown(row[3])), [picture.a, picture.c, undefined]);
   assert.deepEqual(items[1].pictures.map(([, name]) => shown(name)), [picture.a, picture.d, picture.b]);
   assert.deepEqual([shown(items[2].pictures[0][1]), shown(items[3].borrowed[0])], [picture.c, picture.a]);
+  const modIndex = read(path.join(folder, 'mods/test/index.json')), modItems = read(path.join(folder, 'mods/test/Item.json'));
+  assert.deepEqual(modIndex.records.map(row => shown(row[3])), [picture.m, picture.b]);
+  assert.equal(shown(modItems[4].pictures[0][1]), picture.m);
   assert.deepEqual(fs.readdirSync(path.join(folder, 'pictures')).filter(file => !file.endsWith('.pack')), ['c.webp']);
 });
 

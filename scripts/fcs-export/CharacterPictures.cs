@@ -23,7 +23,7 @@ static class CharacterPictures
         Directory.CreateDirectory(output);
         var assets = new AssetLocator(install);
         var looks = new GeneratedAppearances(db, install.Root);
-        var jobs = Jobs(db).Where(j => only is null || j.Id == only).Where((_, i) => i % parts == part)
+        var jobs = Jobs(db).Where(j => (only is null || j.Id == only) && db.Find(j.Id) is { } r && Scope.Wanted(r)).Where((_, i) => i % parts == part)
             .Where(j => !File.Exists(Path.Combine(output, Names.File(j.Id)))).ToList();
 
         using var stage = new CharacterStage(install, db, assets);

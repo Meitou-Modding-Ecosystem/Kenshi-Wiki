@@ -7,6 +7,7 @@ import {readMod,removes} from './read-mod.mjs';
 import {townPositions,mergedReferences,foundAt,near} from './places.mjs';
 import {mods} from '../../src/lib/fcs-mods.mjs';
 import {typeLabels} from '../../src/lib/fcs-types.mjs';
+import {thumbFrom,iconFirst} from '../fcs-export/picture-files.mjs';
 
 const [modId, modFile, ...levelFiles] = process.argv.slice(2);
 const mod = mods.find(m => m.id === modId);
@@ -30,6 +31,7 @@ const nameOf = id => all.get(id)?.name || baseRows.get(id)?.[1] || '';
 const entries = new Map(kept.map(record => [record.id, entry(record)]));
 addLinkedFrom();
 const places = addPlaces();
+const thumbs = addPictures();
 writeViewerData();
 writePageData();
 
@@ -90,11 +92,32 @@ function addPlaces() {
   return {places, found};
 }
 
+/**
+ * The mod's pictures (pictures.mjs) on its entries, and the one each is listed with: its own; else, for an entry it changes, the base game's; else one of
+ * what it is about, as for the base game (picture-files.mjs thumbFrom). Returns id → picture name.
+ */
+function addPictures() {
+  const file = path.join('src/data/mods', mod.id + '.pictures.json'), drawn = readJson(file) ?? {}, thumbs = new Map();
+  const own = id => drawn[id]?.[0]?.[1] ?? baseRows.get(id)?.[3];
+  for (const record of kept) {
+    const list = drawn[record.id];
+    if (list) entries.get(record.id).pictures = list;
+    const icon = iconFirst.has(record.type) ? list?.find(([caption]) => caption === 'Icon') : null;
+    if (list) { thumbs.set(record.id, (icon ?? list[0])[1]); continue; }
+    if (baseRows.get(record.id)?.[3]) { thumbs.set(record.id, baseRows.get(record.id)[3]); continue; }
+    const refs = record.references;
+    const shown = (thumbFrom[record.type] ?? []).flatMap(list => (refs[list] ?? []).filter(([, ...v]) => !removes(v))).map(([id]) => id).find(own);
+    if (shown) { thumbs.set(record.id, own(shown)); entries.get(record.id).borrowed = [own(shown), shown]; }
+  }
+  if (Object.keys(drawn).length) console.log(mod.id + ': ' + thumbs.size + ' entries with a picture');
+  return thumbs;
+}
+
 function writeViewerData() {
   fs.rmSync(outFolder, {recursive: true, force: true});
   fs.mkdirSync(outFolder, {recursive: true});
   const types = [...new Set(kept.map(record => record.type))].sort((a, b) => Object.keys(typeLabels).indexOf(a) - Object.keys(typeLabels).indexOf(b));
-  const rows = kept.map(record => [record.id, nameOf(record.id), types.indexOf(record.type), null, baseRows.has(record.id) ? 1 : 0])
+  const rows = kept.map(record => [record.id, nameOf(record.id), types.indexOf(record.type), thumbs.get(record.id) ?? null, baseRows.has(record.id) ? 1 : 0])
     .sort((a, b) => a[1].localeCompare(b[1], 'en') || a[0].localeCompare(b[0], 'en'));
   fs.writeFileSync(path.join(outFolder, 'index.json'), JSON.stringify({mod: mod.id, types, records: rows, places: places.places}));
   for (const type of types) {

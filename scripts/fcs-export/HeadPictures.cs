@@ -27,7 +27,7 @@ static class HeadPictures
         using var stage = new CharacterStage(install, db, new AssetLocator(install));
 
         var made = new SortedDictionary<string, List<object>>(StringComparer.Ordinal);
-        foreach (var head in db.OfType(FcsRecordType.Head).Where(h => h.GetPath("texture map").Length > 0 && (only is null || h.StringId == only)))
+        foreach (var head in db.OfType(FcsRecordType.Head).Where(h => h.GetPath("texture map").Length > 0 && (only is null || h.StringId == only) && Scope.Wanted(h)))
         {
             var wearers = Wearers(db, head);
             var pictures = made[head.StringId] = [];
