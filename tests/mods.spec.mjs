@@ -12,6 +12,8 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
   for(const id of ['overview','settlements','factions','characters','races','items','weapons','armour','buildings','research','merged-mods'])await expect(page.locator('#'+id)).toHaveCount(1);
   const table=page.locator('.mod-table[data-mod-list=weapons]'),rows=table.locator('tbody tr:visible');
   await expect(rows).toHaveCount(15);
+  const people=page.locator('.mod-table[data-mod-list=characters]');await people.getByRole('searchbox').fill('Desolate Plunderer King');
+  await expect(people.locator('tbody tr:visible').first().locator('td').nth(2)).toContainText('Fort Desolation');
   await table.getByRole('searchbox').fill(uwe.tables.weapons[0][1]);
   await expect(rows.first()).toContainText(uwe.tables.weapons[0][1]);
   await table.getByRole('searchbox').fill('');
@@ -30,6 +32,12 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
   await page.goto('/fcs-viewer?mod=uwe&id='+encodeURIComponent(added[0]));
   await expect(page.locator('#fcs-view h2')).toContainText(added[1]);
   await expect(page.locator('#fcs-view')).toContainText('New in UWE');
+  const king=Object.values(uwe.tables.characters).find(row=>row[1]==='Desolate Plunderer King');
+  await page.goto('/fcs-viewer?mod=uwe&id='+encodeURIComponent(king[0]));
+  const found=page.locator('#found-at');await expect(found).toHaveText('Found at');
+  await expect(page.locator('.fcs-found li').first()).toContainText(/Fort Desolation \(\d+(\.\d)? km [a-z-]+ of .+\), with Desolate Plunderer HQ/);
+  await page.locator('.fcs-found a',{hasText:'Fort Desolation'}).click();
+  await expect(page.locator('#where-it-is')).toHaveText('Where it is');await expect(page.locator('#fcs-view')).toContainText(/km [a-z-]+ of /);
   await page.goto('/fcs-viewer');await expect(page.locator('.fcs-mod')).toHaveCount(0);
   expect(errors).toEqual([]);
  });

@@ -1,14 +1,16 @@
-// Writes a mod's data for the data viewer and its wiki page: node scripts/mod-data/build.mjs <mod id> <path to the .mod file>
+// Writes a mod's data for the data viewer and its wiki page:
+// node scripts/mod-data/build.mjs <mod id> <path to the .mod file> <level files, base game first, in load order...>
 // The mod must be listed in src/lib/fcs-mods.mjs. See docs/fcs-viewer.md "Mods".
 import fs from 'node:fs';
 import path from 'node:path';
 import {readMod,removes} from './read-mod.mjs';
+import {townPositions,mergedReferences,foundAt,near} from './places.mjs';
 import {mods} from '../../src/lib/fcs-mods.mjs';
 import {typeLabels} from '../../src/lib/fcs-types.mjs';
 
-const [modId, modFile] = process.argv.slice(2);
+const [modId, modFile, ...levelFiles] = process.argv.slice(2);
 const mod = mods.find(m => m.id === modId);
-if (!mod || !modFile) throw Error('Usage: node scripts/mod-data/build.mjs <' + mods.map(m => m.id).join('|') + '> <file.mod>');
+if (!mod || !modFile || !levelFiles.length) throw Error('Usage: node scripts/mod-data/build.mjs <' + mods.map(m => m.id).join('|') + '> <file.mod> <leveldata.level files...>');
 
 const baseFolder = 'public/fcs-viewer/data', outFolder = path.join('public/fcs-viewer/mods', mod.id), pageFile = path.join('src/data/mods', mod.id + '.json');
 // What characters say is left out, as for the base game (docs/fcs-viewer.md "Limits").
@@ -21,10 +23,13 @@ const baseTypes = {};
 const baseEntry = (type, id) => (baseTypes[type] ??= readJson(path.join(baseFolder, type + '.json')) ?? {})[id];
 
 const kept = [...all.values()].filter(record => typeLabels[record.type] && !spoken.has(record.type));
+/** The types whose entries say where they are found. */
+const findable = new Set(['Character', 'AnimalCharacter', 'SquadTemplate', 'Weapon', 'Crossbow', 'Armour', 'Item', 'LimbReplacement', 'Container', 'MapItem', 'Blueprint']);
 const isSpoken = id => spoken.has(all.get(id)?.type);
 const nameOf = id => all.get(id)?.name || baseRows.get(id)?.[1] || '';
 const entries = new Map(kept.map(record => [record.id, entry(record)]));
 addLinkedFrom();
+const places = addPlaces();
 writeViewerData();
 writePageData();
 
@@ -64,13 +69,34 @@ function addLinkedFrom() {
   }
 }
 
+/** Where things are found (places.mjs): an entry's `found` lists [town, squad, how]; `places` gives each such town's place near a base game town. */
+function addPlaces() {
+  for (const type of baseIndex.types) baseEntry(type, '');
+  const baseIds = baseIndex.records.map(row => row[0]);
+  const ids = [...new Set([...baseIds, ...kept.map(record => record.id)])];
+  const baseRefs = id => baseRows.has(id) ? baseEntry(baseIndex.types[baseRows.get(id)[2]], id)?.references : null;
+  const merged = new Map();
+  const references = id => merged.get(id) ?? merged.set(id, mergedReferences(baseRefs(id), all.get(id)?.references)).get(id);
+  const positions = townPositions(levelFiles.map(file => readMod(fs.readFileSync(file))), references);
+  const wanted = kept.filter(record => findable.has(record.type)).map(record => record.id);
+  const found = foundAt(ids, references, positions, wanted);
+  // Landmarks: the base game's towns (kind 2) that the level data places.
+  const landmarks = new Map([...positions].filter(([id, {town}]) => town === id && baseRows.has(id) && baseEntry('Town', id)?.fields?.type === 2).map(([id, {xz}]) => [id, xz]));
+  const places = {};
+  const place = town => { if (!(town in places) && positions.has(town)) places[town] = near(positions.get(town).xz, landmarks); };
+  for (const [id, list] of found) { entries.get(id).found = list.slice(0, 12); for (const [town] of list) place(town); }
+  for (const record of kept) if (record.type === 'Town') place(record.id);
+  console.log(mod.id + ': ' + found.size + ' entries found at ' + Object.keys(places).length + ' placed towns');
+  return {places, found};
+}
+
 function writeViewerData() {
   fs.rmSync(outFolder, {recursive: true, force: true});
   fs.mkdirSync(outFolder, {recursive: true});
   const types = [...new Set(kept.map(record => record.type))].sort((a, b) => Object.keys(typeLabels).indexOf(a) - Object.keys(typeLabels).indexOf(b));
   const rows = kept.map(record => [record.id, nameOf(record.id), types.indexOf(record.type), null, baseRows.has(record.id) ? 1 : 0])
     .sort((a, b) => a[1].localeCompare(b[1], 'en') || a[0].localeCompare(b[0], 'en'));
-  fs.writeFileSync(path.join(outFolder, 'index.json'), JSON.stringify({mod: mod.id, types, records: rows}));
+  fs.writeFileSync(path.join(outFolder, 'index.json'), JSON.stringify({mod: mod.id, types, records: rows, places: places.places}));
   for (const type of types) {
     const records = Object.fromEntries(kept.filter(record => record.type === type).map(record => [record.id, entries.get(record.id)]));
     fs.writeFileSync(path.join(outFolder, type + '.json'), JSON.stringify(records));
@@ -92,13 +118,16 @@ function writePageData() {
   const byName = rows => rows.sort((a, b) => a[1].localeCompare(b[1], 'en'));
   const byValue = rows => rows.sort((a, b) => (b[4] ?? 0) - (a[4] ?? 0) || a[1].localeCompare(b[1], 'en'));
   const number = v => typeof v === 'number' ? v : null;
+  // A character's towns: [town id, town name] of the first three, the count of the rest.
+  const foundTowns = id => { const towns = [...new Set((places.found.get(id) ?? []).map(([town]) => town))]; return [...towns.slice(0, 3).map(t => [t, nameOf(t)]), towns.length - Math.min(3, towns.length)]; };
+  const nearText = n => !n ? '' : n.length === 1 ? 'At ' + nameOf(n[0]) : n[1] + ' km ' + n[2] + ' of ' + nameOf(n[0]);
   const townKinds = ['Nest', 'Outpost', 'Town', 'Village', 'Ruins', 'Slave camp', 'Military', 'Prison', 'Nest marker', 'Point of interest'];
   // Nests, nest markers and town overrides are left out of the settlements table; the viewer has them.
   const settlements = of('Town').filter(r => ![0, 8, 10].includes(values(r).type) && !/override/i.test(nameOf(r.id)) && !nameOf(r.id).startsWith('-'));
   const tables = {
-    settlements: byName(settlements.map(r => row(r, townKinds[values(r).type] ?? '', nameOf(linked(r, 'faction') ?? '')))).sort((a, b) => a[3].localeCompare(b[3], 'en')),
+    settlements: byName(settlements.map(r => row(r, townKinds[values(r).type] ?? '', nameOf(linked(r, 'faction') ?? ''), nearText(places.places[r.id])))).sort((a, b) => a[3].localeCompare(b[3], 'en')),
     factions: byName(of('Faction').map(r => row(r))),
-    characters: byName(of('Character').filter(r => values(r).unique === true).map(r => row(r, nameOf(linked(r, 'race') ?? '')))),
+    characters: byName(of('Character').filter(r => values(r).unique === true).map(r => row(r, nameOf(linked(r, 'race') ?? ''), foundTowns(r.id)))),
     races: byName(of('Race').map(r => row(r))),
     weapons: byValue(of('Weapon', 'Crossbow').map(r => row(r, typeLabels[r.type], number(values(r).value), number(values(r)['weight kg'])))),
     armour: byValue(of('Armour').map(r => row(r, '', number(values(r).value), number(values(r)['weight kg'])))),

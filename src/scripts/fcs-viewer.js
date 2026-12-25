@@ -129,7 +129,7 @@ async function showEntry(id, ticket) {
   const article = el('p', {class: 'fcs-article', hidden: true});
   view.replaceChildren(...modBanner(), crumbs(type), el('h2', {tabindex: '-1', id: 'entry'}, row[1] || row[0], mod ? [' ', el('span', {class: 'fcs-mod-tag'}, mod.short)] : null),
     el('p', {class: 'fcs-facts'}, typeLabels[type], ' · ID ', el('code', {}, id), ' · from ', entry.files.join(', '), mod ? ' · ' + kindOf(row) : null), article,
-    ...[mod ? changes(row, entry) : null, pictures(row, entry), mod && row[4] ? null : values(entry), linked(entry), removedLinks(entry), placed(entry), from(entry)].filter(Boolean));
+    ...[mod ? changes(row, entry) : null, mod ? foundAt(row, entry) : null, pictures(row, entry), mod && row[4] ? null : values(entry), linked(entry), removedLinks(entry), placed(entry), from(entry)].filter(Boolean));
   document.title = (row[1] || row[0]) + ' · ' + pageTitle;
   if (articleTypes.has(type) && !mod) loadTitles().then(titles => {
     const path = articleFor(row[1], titles);
@@ -215,6 +215,23 @@ function linked(entry) {
     return group(name, others.length + spoken, el('div', {}, spoken ? el('p', {class: 'fcs-note'}, count.format(spoken) + ' belonging to spoken lines, which this viewer leaves out.') : null,
       others.length ? growing(others, link => linkRow(link[0], numbers(link)), listed, {class: 'fcs-rows'}) : null));
   }));
+}
+
+/** Where a mod's entry is found: the towns whose squads have it, and where a town lies (scripts/mod-data/places.mjs). */
+const foundHow = {member: 'with', sold: 'sold by', carried: 'carried by', squad: 'living there as'};
+function foundAt(row, entry) {
+  const name = id => (byId.get(id) ?? baseById.get(id))?.[1] || id, where = id => placeText(index.places?.[id]);
+  const towns = entry.found ?? [];
+  const own = typeOf(row) === 'Town' && where(row[0]);
+  if (!towns.length && !own) return null;
+  const item = ([town, squad, how]) => el('li', {}, el('a', {href: entryUrl(town)}, name(town)), where(town) ? ' (' + where(town) + ')' : '', ', ' + foundHow[how] + ' ',
+    el('a', {href: entryUrl(squad)}, name(squad)));
+  return section(own ? 'Where it is' : 'Found at', own ? el('p', {}, own[0].toUpperCase() + own.slice(1) + '.') : null, towns.length ? el('ul', {class: 'fcs-found'}, towns.map(item)) : null);
+}
+function placeText(place) {
+  if (!place) return '';
+  const name = (byId.get(place[0]) ?? baseById.get(place[0]))?.[1] ?? place[0];
+  return place.length === 1 ? 'at ' + name : place[1] + ' km ' + place[2] + ' of ' + name;
 }
 
 function placed(entry) {

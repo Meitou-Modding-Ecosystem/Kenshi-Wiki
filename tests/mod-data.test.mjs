@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {readMod} from '../scripts/mod-data/read-mod.mjs';
+import {townPositions,mergedReferences,foundAt,near} from '../scripts/mod-data/places.mjs';
 import {mods,workshopUrl} from '../src/lib/fcs-mods.mjs';
 import {typeLabels} from '../src/lib/fcs-types.mjs';
 import {tableHtml} from '../src/lib/mod-pages.mjs';
@@ -43,6 +44,41 @@ test('a .mod file reads into records, a repeated record merged into the first an
   assert.equal(records.get('7-gamedata.base').type, 'Item');
 });
 
+test('a town is placed by the last level that lists it, and an override lies where the town it stands for lies', () => {
+  const level = instances => new Map([['0-townlist', {instances}]]);
+  const levels = [level([{id: 'a', target: 'town', position: [0, 5, 0]}, {id: 'b', target: 'gone', position: [9, 0, 9]}]),
+    level([{id: 'a', target: 'town', position: [10000, 5, -20000]}, {id: 'b', target: '', position: [0, 0, 0]}])];
+  const positions = townPositions(levels, id => id === 'town' ? {'override town': [['town (override)', 0, 0, 0]]} : {});
+  assert.deepEqual(positions.get('town'), {xz: [10000, -20000], town: 'town'});
+  assert.deepEqual(positions.get('town (override)'), {xz: [10000, -20000], town: 'town'});
+  assert.ok(!positions.has('gone'));
+});
+
+test('a mod’s removal takes a base game link out of the merged references', () => {
+  assert.deepEqual(mergedReferences({residents: [['a', 1, 0, 0], ['b', 1, 0, 0]]}, {residents: [['a', 2147483647, 2147483647, 2147483647], ['c', 1, 0, 0]]}),
+    {residents: [['b', 1, 0, 0], ['c', 1, 0, 0]]});
+});
+
+test('a character is found where its squad lives, an item where a squad sells it, both under the placed town of an override', () => {
+  const refs = {
+    town: {residents: [['guards', 1, 0, 0]]}, 'town (override)': {'bar squads': [['traders', 1, 0, 0]]},
+    guards: {leader: [['boss', 0, 0, 0]], 'special items': [['key', 0, 0, 0]]}, traders: {vendors: [['stock', 0, 0, 0]]}, stock: {weapons: [['sword', 0, 0, 0]]},
+  };
+  const positions = new Map([['town', {xz: [0, 0], town: 'town'}], ['town (override)', {xz: [0, 0], town: 'town'}]]);
+  const found = foundAt(Object.keys(refs), id => refs[id] ?? {}, positions, ['boss', 'key', 'sword', 'nobody']);
+  assert.deepEqual(found.get('boss'), [['town', 'guards', 'member']]);
+  assert.deepEqual(found.get('key'), [['town', 'guards', 'carried']]);
+  assert.deepEqual(found.get('sword'), [['town', 'traders', 'sold']]);
+  assert.ok(!found.has('nobody'));
+});
+
+test('a place is told from the nearest landmark, north being -Z', () => {
+  const landmarks = new Map([['hub', [0, 0]], ['far', [100000, 100000]]]);
+  assert.deepEqual(near([0, -41000], landmarks), ['hub', 4.1, 'north']);
+  assert.deepEqual(near([-20000, 20000], landmarks), ['hub', 2.8, 'south-west']);
+  assert.deepEqual(near([500, 0], landmarks), ['hub']);
+});
+
 for (const mod of mods) {
   const folder = 'public/fcs-viewer/mods/' + mod.id + '/', index = read(folder + 'index.json'), page = read('src/data/mods/' + mod.id + '.json');
   const types = Object.fromEntries(index.types.map(type => [type, read(folder + type + '.json')]));
@@ -60,6 +96,18 @@ for (const mod of mods) {
     assert.equal(Object.values(types).reduce((n, records) => n + Object.keys(records).length, 0), index.records.length);
     for (const type of index.types) assert.ok(typeLabels[type], type);
     for (const records of Object.values(types)) for (const entry of Object.values(records)) for (const list of Object.values(entry.from ?? {})) for (const id of list) assert.ok(ids.has(id), id);
+  });
+
+  test(mod.name + ': every town an entry is found at is placed, and its squad is an entry', () => {
+    let found = 0;
+    for (const records of Object.values(types)) for (const [id, entry] of Object.entries(records)) for (const [town, squad, how] of entry.found ?? []) {
+      found++;
+      assert.ok(town in index.places, id + ' ' + town);
+      assert.ok(ids.has(squad) || baseIds.has(squad), id + ' ' + squad);
+      assert.ok(['member', 'sold', 'carried', 'squad'].includes(how));
+    }
+    assert.ok(found > 1000, 'found ' + found);
+    for (const place of Object.values(index.places)) if (place) assert.ok(baseIds.has(place[0]), place[0]);
   });
 
   test(mod.name + ': what characters say is left out, and it has no pictures or model files', () => {
