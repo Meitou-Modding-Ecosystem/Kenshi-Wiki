@@ -3,21 +3,25 @@ using Meitou.Data;
 
 namespace KenshiWiki.FcsExport;
 
-/// <summary>Which records get pictures: all of the base game, or with <c>--mod</c> only those a mod defines or changes.</summary>
+/// <summary>Which records get pictures: all of the base game, or with <c>--mod</c> only those the named mods define or change.</summary>
 static class Scope
 {
-    /// <summary>The mod's file name, or null for the base game.</summary>
-    static string? s_modFile;
+    /// <summary>The drawn mods' file names, or null for the base game.</summary>
+    static HashSet<string>? s_modFiles;
 
     /// <summary>Whether <paramref name="record"/> is drawn.</summary>
-    public static bool Wanted(GameRecord record) => s_modFile is null || record.DefinedBy == s_modFile || record.ModifiedBy.Contains(s_modFile);
+    public static bool Wanted(GameRecord record) =>
+        s_modFiles is null || s_modFiles.Contains(record.DefinedBy) || record.ModifiedBy.Any(s_modFiles.Contains);
 
-    /// <summary>Loads <paramref name="mod"/> after the base game, and nothing else, by a mods.cfg that lists only it (asset lookup reads it too).</summary>
-    public static void UseMod(string mod)
+    /// <summary>
+    /// Loads <paramref name="under"/> and then <paramref name="mods"/> after the base game, and nothing else, by a mods.cfg that lists only them (asset
+    /// lookup reads it too). Only what <paramref name="mods"/> define or change is drawn.
+    /// </summary>
+    public static void UseMods(IReadOnlyList<string> mods, IReadOnlyList<string> under)
     {
         string cfg = Path.Combine(Path.GetTempPath(), "kenshi-wiki-mods.cfg");
-        File.WriteAllText(cfg, mod + ".mod\n"); // mods.cfg names files: a line without ".mod" is skipped
+        File.WriteAllLines(cfg, [.. under.Concat(mods).Select(mod => mod + ".mod")]); // mods.cfg names files: a line without ".mod" is skipped
         ModList.UseModsCfg(cfg);
-        s_modFile = mod + ".mod";
+        s_modFiles = [.. mods.Select(mod => mod + ".mod")];
     }
 }
