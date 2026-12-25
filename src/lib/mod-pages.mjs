@@ -1,0 +1,73 @@
+// The tables of a mod's wiki page, made from its data (scripts/mod-data/build.mjs writes src/data/mods/<mod>.json). docs/fcs-viewer.md "Mods".
+import uwe from '../data/mods/uwe.json' with {type: 'json'};
+import {modById} from './fcs-mods.mjs';
+
+const data = {uwe};
+const number = new Intl.NumberFormat('en');
+const escape = text => String(text ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const amount = value => value == null || value === '' ? '' : number.format(value);
+
+// Each table's columns after the name: [heading, place in the row, is a number]. A row is [id, name, changed, ...cells, mod it started in].
+const tables = {
+  settlements: [['Kind', 3], ['Faction', 4], ['Started in', 5]],
+  factions: [['Started in', 3]],
+  characters: [['Race', 3], ['Started in', 4]],
+  races: [['Started in', 3]],
+  weapons: [['Type', 3], ['Value', 4, true], ['Weight (kg)', 5, true], ['Started in', 6]],
+  armour: [['Value', 4, true], ['Weight (kg)', 5, true], ['Started in', 6]],
+  items: [['Type', 3], ['Value', 4, true], ['Weight (kg)', 5, true], ['Started in', 6]],
+  buildings: [['Started in', 3]],
+  research: [['Tech level', 3, true], ['Started in', 4]],
+};
+
+// The page's overview bars: groups of record types.
+const groups = [
+  ['People', ['Character', 'AnimalCharacter', 'SquadTemplate', 'UniqueSquadTemplate', 'Race', 'RaceGroup', 'Head', 'Attachment', 'Stats', 'Personality', 'ColorData']],
+  ['Items', ['Item', 'Weapon', 'Crossbow', 'GunData', 'Armour', 'LimbReplacement', 'Container', 'MapItem', 'NestItem', 'Artifacts', 'MaterialSpecsClothing', 'MaterialSpecsWeapon', 'WeaponManufacturer', 'VendorList', 'ItemPlacementGroup', 'ItemsCulture']],
+  ['Factions and places', ['Faction', 'FactionTemplate', 'Town', 'FactionCampaign', 'DiplomaticAssaults', 'SingleDiplomaticAssault', 'WorldEventState', 'NewGameStartoff', 'BiomeGroup', 'Biomes', 'Weather', 'Season', 'EnvironmentResources', 'Constants']],
+  ['Buildings', ['Building', 'BuildingPart', 'BuildingFunctionality', 'BuildingsSwap', 'RepeatableBuildingPartSlot', 'FarmData', 'FarmPart', 'Light', 'CharacterPhysicsAttachment']],
+  ['Research', ['Research']],
+  ['Behaviour and talk', ['AiPackage', 'AiTask', 'DaySchedule', 'DialoguePackage', 'Dialogue', 'CombatTechnique', 'Animation', 'AnimalAnimation', 'AnimationFile']],
+  ['Materials and effects', ['MaterialSpec', 'MaterialSpecsCollection', 'Effect', 'EffectFogVolume', 'AmbientSound']],
+];
+
+/** The HTML that replaces one of a mod page's slots: data-mod-table, data-mod-counts or data-mod-merged, each with data-mod naming the mod. */
+export function modSlotHtml(slot, href) {
+  const mod = modById(slot.attr('data-mod')), mine = data[mod?.id];
+  if (!mine) throw Error('No data for mod ' + slot.attr('data-mod'));
+  if (slot.is('[data-mod-counts]')) return countsHtml(mine);
+  if (slot.is('[data-mod-merged]')) return mergedHtml(mine);
+  return tableHtml(mod, mine, slot.attr('data-mod-table'), href);
+}
+
+export function tableHtml(mod, mine, name, href) {
+  const columns = tables[name], rows = mine.tables[name];
+  if (!columns || !rows) throw Error('No table ' + name + ' for mod ' + mod.id);
+  const viewer = id => href('/fcs-viewer') + '?mod=' + mod.id + '&id=' + encodeURIComponent(id);
+  const head = ['Name', ...columns.map(([heading]) => heading)].map(h => '<th scope="col">' + escape(h) + '</th>').join('');
+  const body = rows.map(row => '<tr data-kind="' + (row[2] ? 'changed' : 'new') + '"><td><a href="' + escape(viewer(row[0])) + '">' + escape(row[1]) + '</a> ' +
+    (row[2] ? '<span class="mod-kind changed">Changed</span>' : '<span class="mod-kind new">New</span>') + '</td>' +
+    columns.map(([, at, isNumber]) => '<td' + (isNumber ? ' class="num"' : '') + '>' + escape(isNumber ? amount(row[at]) : row[at]) + '</td>').join('') + '</tr>').join('');
+  const changed = rows.filter(row => row[2]).length;
+  return '<div class="mod-table" data-mod-list="' + escape(name) + '"><p class="mod-table-count">' + number.format(rows.length - changed) + ' new, ' + number.format(changed) +
+    ' changed from the base game.</p><table><thead><tr>' + head + '</tr></thead><tbody>' + body + '</tbody></table></div>';
+}
+
+export function countsHtml(mine) {
+  const bars = groups.map(([label, types]) => {
+    const counts = types.map(type => mine.counts[type] ?? [0, 0]);
+    return [label, counts.reduce((n, c) => n + c[0], 0), counts.reduce((n, c) => n + c[1], 0)];
+  });
+  const listed = new Set(groups.flatMap(([, types]) => types)), left = Object.keys(mine.counts).filter(type => !listed.has(type));
+  if (left.length) throw Error('Types missing from the overview groups: ' + left.join(', '));
+  const most = Math.max(...bars.map(([, a, b]) => a + b));
+  return '<div class="mod-bars">' + bars.map(([label, added, changed]) => '<div class="mod-bar"><span>' + escape(label) + '</span><span class="mod-track" aria-hidden="true">' +
+    '<span class="new" style="width:' + (added / most * 100).toFixed(2) + '%"></span><span class="changed" style="width:' + (changed / most * 100).toFixed(2) + '%"></span></span>' +
+    '<span class="mod-bar-value">' + number.format(added) + ' new, ' + number.format(changed) + ' changed</span></div>').join('') + '</div>';
+}
+
+export function mergedHtml(mine) {
+  return '<table class="mod-merged"><thead><tr><th scope="col">Mod</th><th scope="col">Entries in it</th></tr></thead><tbody>' +
+    mine.merged.map(([name, n]) => '<tr><td>' + escape(name) + '</td><td class="num">' + number.format(n) + '</td></tr>').join('') + '</tbody></table>';
+}
+

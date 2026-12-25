@@ -1,13 +1,15 @@
 import {typeLabels,articleTypes} from '../lib/fcs-types.mjs';
 import {search,articleFor,colour} from '../lib/fcs-search.mjs';
 import {placeInPack,readPack} from '../lib/fcs-packs.mjs';
+import {modById,workshopUrl} from '../lib/fcs-mods.mjs';
 import {loadTitles} from './title-search.js';
 
 const page = 120, listed = 24;
-const form = document.querySelector('#fcs-search'), query = document.querySelector('#fcs-query'), typeSelect = document.querySelector('#fcs-type');
+const form = document.querySelector('#fcs-search'), query = document.querySelector('#fcs-query'), typeSelect = document.querySelector('#fcs-type'), modSelect = document.querySelector('#fcs-mod');
 const status = document.querySelector('#fcs-status'), view = document.querySelector('#fcs-view'), types = document.querySelector('#fcs-types');
 const scroller = document.querySelector('#reading'), pageTitle = document.title, count = new Intl.NumberFormat('en');
-let index, byId, shown = 0;
+// index and byId are the data shown: the base game's, or a mod's (mod). baseIndex and baseById are the base game's, which a mod's entries link into.
+let index, byId, baseIndex, baseById, mod = null, shown = 0;
 const loaded = new Map();
 
 /** An element with its attributes and children; text is only ever set as text, never as HTML. */
@@ -19,7 +21,7 @@ function el(name, attributes = {}, ...children) {
 }
 
 async function getJson(file) {
-  const response = await fetch('/fcs-viewer/data/' + file + '.json');
+  const response = await fetch('/fcs-viewer/' + file + '.json');
   if (!response.ok) throw Error(file + ': ' + response.status);
   return response.json();
 }
@@ -28,13 +30,24 @@ function load(file) {
   if (!loaded.has(file)) loaded.set(file, getJson(file).catch(error => { loaded.delete(file); throw error; }));
   return loaded.get(file);
 }
+/** A data file of the base game, or of the mod shown. */
+const dataFile = file => (mod ? 'mods/' + mod.id + '/' : 'data/') + file;
 async function loadIndex() {
-  index ??= await load('index');
-  byId ??= new Map(index.records.map(row => [row[0], row]));
+  baseIndex ??= await load('data/index');
+  baseById ??= new Map(baseIndex.records.map(row => [row[0], row]));
+  if (!mod) { index = baseIndex; byId = baseById; return; }
+  const own = await load(dataFile('index'));
+  if (index !== own) { index = own; byId = new Map(own.records.map(row => [row[0], row])); }
 }
 
 const typeOf = row => index.types[row[2]];
-const entryUrl = id => '/fcs-viewer?id=' + encodeURIComponent(id);
+/** A mod's entry opens in the mod's data, any other in the base game's. */
+const entryUrl = id => '/fcs-viewer?' + (mod && byId?.has(id) ? 'mod=' + mod.id + '&' : '') + 'id=' + encodeURIComponent(id);
+const listUrl = (type = '') => '/fcs-viewer' + (mod || type ? '?' : '') + [mod ? 'mod=' + mod.id : '', type ? 'type=' + type : ''].filter(Boolean).join('&');
+/** In a mod's data, whether an entry is the mod's own or changes one of the base game's. */
+const kindOf = row => row[4] ? 'Changes the base game' : 'New in ' + mod.short;
+/** An id for a heading the viewer draws, so that it can be linked to as page#id. */
+const headingId = title => title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 /** A picture that loads when it comes near the view. */
 function picture(name, alt = '') {
@@ -63,7 +76,7 @@ async function getPack(pack) {
 const thumb = row => el('span', {class: 'fcs-thumb'}, row?.[3] ? picture(row[3]) : null);
 
 /** One entry as a tile that opens it. */
-function tile(row, note = typeLabels[typeOf(row)], pictured = true) {
+function tile(row, note = mod ? typeLabels[typeOf(row)] + ' · ' + kindOf(row) : typeLabels[typeOf(row)], pictured = true) {
   return el('li', {}, el('a', {class: 'fcs-tile', href: entryUrl(row[0])}, pictured ? thumb(row) : null, el('span', {class: 'fcs-name'}, row[1] || row[0]), el('span', {class: 'fcs-note'}, note)));
 }
 
@@ -89,8 +102,8 @@ function growing(items, draw, size, attributes = {class: 'fcs-tiles'}, tag = 'ul
 function showList(text, type) {
   const rows = search(index.records, text, type ? index.types.indexOf(type) : -1), label = type ? typeLabels[type] : 'All entries', pictured = rows.some(row => row[3]);
   status.textContent = rows.length ? count.format(rows.length) + (rows.length === 1 ? ' entry' : ' entries') + (text ? ' for “' + text + '”' : '') : 'No entry has “' + text + '” in its name or ID.';
-  const tiles = some => growing(some, row => tile(row, type ? row[0] : undefined, pictured), page);
-  view.replaceChildren(crumbs(), el('h2', {tabindex: '-1'}, label), ...(type === 'Race' ? raceLists(rows, tiles) : [tiles(rows)]));
+  const tiles = some => growing(some, row => tile(row, type ? (mod ? kindOf(row) : row[0]) : undefined, pictured), page);
+  view.replaceChildren(...modBanner(), crumbs(), el('h2', {tabindex: '-1', id: 'entries'}, label), ...(type === 'Race' && !mod ? raceLists(rows, tiles) : [tiles(rows)]));
   document.title = label + ' · ' + pageTitle;
 }
 
@@ -102,29 +115,56 @@ function raceLists(rows, tiles) {
 }
 
 function crumbs(type) {
-  return el('nav', {class: 'fcs-crumbs', 'aria-label': 'Viewer'}, el('a', {href: '/fcs-viewer'}, 'All types'), type ? [' › ', el('a', {href: '/fcs-viewer?type=' + type}, typeLabels[type])] : null);
+  return el('nav', {class: 'fcs-crumbs', 'aria-label': 'Viewer'}, el('a', {href: listUrl()}, mod ? 'All of ' + mod.short : 'All types'), type ? [' › ', el('a', {href: listUrl(type)}, typeLabels[type])] : null);
 }
 
 async function showEntry(id, ticket) {
   const row = byId.get(id);
-  if (!row) { status.textContent = 'There is no entry with the ID ' + id + '.'; view.replaceChildren(crumbs()); return; }
+  if (!row) { status.textContent = 'There is no entry with the ID ' + id + (mod ? ' in ' + mod.name : '') + '.'; view.replaceChildren(...modBanner(), crumbs()); return; }
 
-  const type = typeOf(row), entry = (await load(type))[id];
+  const type = typeOf(row), entry = (await load(dataFile(type)))[id];
   if (ticket !== shown) return;
 
   status.textContent = '';
   const article = el('p', {class: 'fcs-article', hidden: true});
-  view.replaceChildren(crumbs(type), el('h2', {tabindex: '-1'}, row[1] || row[0]),
-    el('p', {class: 'fcs-facts'}, typeLabels[type], ' · ID ', el('code', {}, id), ' · from ', entry.files.join(', ')), article,
-    ...[pictures(row, entry), values(entry), linked(entry), placed(entry), from(entry)].filter(Boolean));
+  view.replaceChildren(...modBanner(), crumbs(type), el('h2', {tabindex: '-1', id: 'entry'}, row[1] || row[0], mod ? [' ', el('span', {class: 'fcs-mod-tag'}, mod.short)] : null),
+    el('p', {class: 'fcs-facts'}, typeLabels[type], ' · ID ', el('code', {}, id), ' · from ', entry.files.join(', '), mod ? ' · ' + kindOf(row) : null), article,
+    ...[mod ? changes(row, entry) : null, pictures(row, entry), mod && row[4] ? null : values(entry), linked(entry), removedLinks(entry), placed(entry), from(entry)].filter(Boolean));
   document.title = (row[1] || row[0]) + ' · ' + pageTitle;
-  if (articleTypes.has(type)) loadTitles().then(titles => {
+  if (articleTypes.has(type) && !mod) loadTitles().then(titles => {
     const path = articleFor(row[1], titles);
     if (path) { article.replaceChildren('Wiki article: ', el('a', {href: path}, row[1])); article.hidden = false; }
   }, () => {});
 }
 
-function section(title, ...children) { return el('section', {class: 'fcs-section'}, el('h3', {}, title), ...children); }
+function section(title, ...children) { return el('section', {class: 'fcs-section'}, el('h3', {id: headingId(title)}, title), ...children); }
+
+/** Above a mod's data: that it is a mod, whose, where to get it and its wiki page. */
+function modBanner() {
+  if (!mod) return [];
+  return [el('aside', {class: 'fcs-mod', 'aria-label': 'Mod'}, el('span', {class: 'fcs-mod-tag'}, 'Mod'),
+    el('p', {}, el('strong', {}, mod.name), ' by ' + mod.author + ', from the Steam Workshop. This is a mod’s data, not the base game’s. ', el('a', {href: mod.page}, 'Wiki page'), ' · ', el('a', {href: '/fcs-viewer'}, 'Base game data')),
+    el('a', {class: 'fcs-mod-get', href: workshopUrl(mod)}, 'Get it on Steam Workshop'))];
+}
+
+/** What a mod changes in a base game entry: each value beside the base game's. */
+function changes(row, entry) {
+  if (!row[4]) return null;
+  const rows = [...Object.entries(entry.fields ?? {}), ...Object.entries(entry.paths ?? {})].sort(([a], [b]) => a.localeCompare(b, 'en', {numeric: true}));
+  const base = el('p', {class: 'fcs-facts'}, mod.short + ' changes this base game entry. Only what it changes is listed. ', el('a', {href: '/fcs-viewer?id=' + encodeURIComponent(row[0])}, 'The base game entry'), '.');
+  if (!rows.length) return section('Changed by ' + mod.short, base, el('p', {class: 'fcs-note'}, 'It changes only links.'));
+  const was = key => key in (entry.base ?? {}) ? (entry.base[key] == null ? el('span', {class: 'fcs-empty'}, 'not set') : shownValue(key, entry.base[key])) : '';
+  return section('Changed by ' + mod.short, base, el('table', {class: 'fcs-values fcs-changes'},
+    el('thead', {}, el('tr', {}, el('th', {scope: 'col'}, 'Name'), el('th', {scope: 'col'}, 'Base game'), el('th', {scope: 'col'}, mod.short))),
+    el('tbody', {}, rows.map(([key, value]) => el('tr', {}, el('th', {scope: 'row'}, key), el('td', {class: 'fcs-was'}, was(key)), el('td', {}, shownValue(key, value)))))));
+}
+
+/** The base game links a mod takes out of an entry's lists. */
+function removedLinks(entry) {
+  const lists = Object.entries(entry.removed ?? {});
+  if (!lists.length) return null;
+  return section('Links ' + mod.short + ' removes', lists.map(([name, ids]) => group(name, ids.length, growing(ids, id => linkRow(id), listed, {class: 'fcs-rows'}))));
+}
 
 function pictures(row, entry) {
   if (!entry.pictures && !entry.borrowed) return null;
@@ -159,8 +199,8 @@ function shownValue(key, value) {
 
 /** A link to another entry as a row: picture, name, what it is and the numbers that come with the link. */
 function linkRow(id, note) {
-  const row = byId.get(id);
-  return el('li', {}, row ? el('a', {class: 'fcs-row', href: entryUrl(id)}, thumb(row), el('span', {class: 'fcs-name'}, row[1] || id), el('span', {class: 'fcs-note'}, note ?? typeLabels[typeOf(row)]))
+  const own = byId.get(id), row = own ?? baseById.get(id), kind = own ? typeLabels[typeOf(own)] : row ? typeLabels[baseIndex.types[row[2]]] + (mod ? ' · base game' : '') : '';
+  return el('li', {}, row ? el('a', {class: 'fcs-row', href: entryUrl(id)}, thumb(row), el('span', {class: 'fcs-name'}, row[1] || id), el('span', {class: 'fcs-note'}, note ?? kind))
     : el('span', {class: 'fcs-row'}, thumb(), el('span', {class: 'fcs-name'}, id || 'nothing'), el('span', {class: 'fcs-note'}, 'not in this data')));
 }
 
@@ -193,9 +233,11 @@ function from(entry) {
 async function show({focus = false, top = 0} = {}) {
   const ticket = ++shown, wanted = new URLSearchParams(location.search), id = wanted.get('id'), text = (wanted.get('q') ?? '').trim();
   const type = typeLabels[wanted.get('type')] ? wanted.get('type') : '';
+  mod = modById(wanted.get('mod')) ?? null;
+  if (modSelect) modSelect.value = mod?.id ?? '';
   if (document.activeElement !== query) query.value = text;
   typeSelect.value = type;
-  const home = !id && !text && !type;
+  const home = !id && !text && !type && !mod;
   types.hidden = !home;
   view.hidden = home;
   document.querySelector('#fcs-viewer').toggleAttribute('data-open', !home);
@@ -205,13 +247,24 @@ async function show({focus = false, top = 0} = {}) {
   try {
     await loadIndex();
     if (ticket !== shown) return;
-    if (id) await showEntry(id, ticket); else showList(text, type);
+    if (id) await showEntry(id, ticket); else if (mod && !text && !type) showModTypes(); else showList(text, type);
   } catch {
     if (ticket === shown) { view.replaceChildren(crumbs()); status.textContent = 'The data did not load. Check your connection and try again.'; }
   } finally { clearTimeout(wait); }
   if (ticket !== shown) return;
   if (focus) view.querySelector('h2')?.focus({preventScroll: true});
   scroller.scrollTop = top;
+}
+
+/** A mod's types, each with how many entries the mod adds or changes. */
+function showModTypes() {
+  const counts = new Map();
+  for (const row of index.records) { const c = counts.get(row[2]) ?? [0, 0]; c[row[4] ? 1 : 0]++; counts.set(row[2], c); }
+  status.textContent = count.format(index.records.length) + ' entries';
+  const tiles = index.types.map((type, i) => el('li', {}, el('a', {class: 'fcs-tile', href: listUrl(type)}, el('span', {class: 'fcs-name'}, typeLabels[type]),
+    el('span', {class: 'fcs-note'}, count.format(counts.get(i)?.[0] ?? 0) + ' new · ' + count.format(counts.get(i)?.[1] ?? 0) + ' changed'))));
+  view.replaceChildren(...modBanner(), el('h2', {tabindex: '-1', id: 'entries'}, mod.name), el('ul', {class: 'fcs-tiles'}, tiles));
+  document.title = mod.name + ' · ' + pageTitle;
 }
 
 function go(url, options) {
@@ -234,6 +287,7 @@ let typing;
 function find() {
   clearTimeout(typing);
   const wanted = new URLSearchParams();
+  if (modSelect?.value) wanted.set('mod', modSelect.value);
   if (typeSelect.value) wanted.set('type', typeSelect.value);
   if (query.value.trim()) wanted.set('q', query.value.trim());
   const url = '/fcs-viewer' + (wanted.size ? '?' + wanted : '');
@@ -244,5 +298,6 @@ function find() {
 form.addEventListener('submit', event => { event.preventDefault(); find(); });
 query.addEventListener('input', () => { clearTimeout(typing); typing = setTimeout(find, 200); });
 typeSelect.addEventListener('change', find);
+modSelect?.addEventListener('change', find);
 form.hidden = false;
 show({top: history.state?.top ?? 0});

@@ -1,6 +1,7 @@
 ---
 import data from '../data/fcs.json';
 import {typeGroups} from '../lib/fcs-types.mjs';
+import {mods} from '../lib/fcs-mods.mjs';
 import '../styles/fcs.css';
 const number=new Intl.NumberFormat('en');
 const groups=typeGroups.map(([title,types])=>[title,types.filter(([type])=>data.counts[type])]);
@@ -12,6 +13,8 @@ const groups=typeGroups.map(([title,types])=>[title,types.filter(([type])=>data.
     <label for="fcs-type">in</label>
     <select id="fcs-type" name="type"><option value="">all {number.format(data.records)} entries</option>
       {groups.map(([title,types])=><optgroup label={title}>{types.map(([type,label])=><option value={type}>{label}</option>)}</optgroup>)}</select>
+    <label for="fcs-mod">from</label>
+    <select id="fcs-mod" name="mod"><option value="">the base game</option>{mods.map(mod=><option value={mod.id}>{mod.name} (mod)</option>)}</select>
   </form>
   <noscript><p class="utility-note">The viewer needs JavaScript to open an entry.</p></noscript>
   <p class="fcs-status" id="fcs-status" role="status"></p>
