@@ -7,11 +7,11 @@ export function changedTargets(pages,changed,redirects){
  return affected;
 }
 
-export function checkDuplicateIds(path,ids){
+export function checkDuplicateIds(path,ids,recorded=known){
  const counts=new Map();for(const id of ids)counts.set(id,(counts.get(id)??0)+1);
  const findings=[];
  for(const [id,count]of counts)if(count>1){
-  const baseline=known.find(f=>f.path===path&&f.id===id&&f.count===count);
+  const baseline=recorded.find(f=>f.path===path&&f.id===id&&f.count===count);
   assert.ok(baseline,'Unrecorded duplicate ID '+path+'#'+id+' ('+count+')');
   findings.push({...baseline,observedCount:count});
  }

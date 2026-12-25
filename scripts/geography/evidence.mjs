@@ -8,6 +8,7 @@ import {removeImportedChecklist} from '../../src/lib/character-tables.mjs';
 import {normalizeFactionTables} from '../../src/lib/faction-tables.mjs';
 import {normalizeRaceTables} from '../../src/lib/race-tables.mjs';
 import {origin, snapshot} from '../../src/lib/catalog.mjs';
+import {withoutHeadingLinks} from '../../src/lib/heading-links.mjs';
 
 export const hash = value => createHash('sha256').update(value).digest('hex');
 const text = value => value.replace(/\s+/gu, ' ').trim();
@@ -30,6 +31,7 @@ function emptyGallery($) {
 // Fingerprints cover reader-visible content independently of either site's chrome.
 export function articleEvidence(html, frozen, faction = false) {
   const doc = load(html);
+  if (!frozen) withoutHeadingLinks(doc);
   const area = frozen ? doc('.mw-parser-output').clone() : doc('<div></div>');
   if (frozen) { area.children('.infobox').remove(); area.find('.fandom-notice').remove(); }
   else area.append(doc('.lead-text').contents().clone(), '\n', doc('.article-body').contents().clone());

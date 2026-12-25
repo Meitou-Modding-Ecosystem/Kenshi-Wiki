@@ -7,6 +7,7 @@ import {load} from 'cheerio';
 import {languages,translatedPaths,localPath,pageFile,translationsRoot} from '../../src/lib/languages.mjs';
 import {isIndexablePath} from '../../src/lib/utility-routes.mjs';
 import {editableSource} from '../../src/lib/page-source.mjs';
+import {selfLink,unlinkedHeadings} from '../../src/lib/heading-links.mjs';
 import {eachSegment,replaceSegment,replaceStop,translator,attributes,markupProblem} from './core.mjs';
 
 const letters=/\p{L}/u;
@@ -65,6 +66,7 @@ export function translatePage(html,path,language,words,has=()=>false){
     ($('main .article-head').first().length?$('main .article-head').first():$('main h1').first()).after(line);
   }
   $('head').append($('<script type="application/json" id="script-text"></script>').text(JSON.stringify(words.scripts).replaceAll('<','\\u003c')));
+  const unlinked=unlinkedHeadings($);if(unlinked.length)throw Error(localPath(code,path)+' has headings that cannot be linked to: '+unlinked.join(', '));
   return {html:$.html(),missing,title:$('main h1').first().text().trim()||name};
 }
 // Sorts a category's articles by their translated titles.
@@ -76,7 +78,7 @@ function regroup($,{alphabet,tag}){
     const initial=title(li)[0].toUpperCase(),letter=/\p{L}/u.test(initial)?initial:'#';
     if(!groups.has(letter))groups.set(letter,[]);groups.get(letter).push(li);
   }
-  const sections=[...groups].map(([letter,items])=>$('<section class="az-group"></section>').attr('aria-labelledby','letter-'+letter).append($('<h2></h2>').attr('id','letter-'+letter).text(letter),$('<div class="az-entries"></div>').append(items.length?$('<ul></ul>').append(items):'')));
+  const sections=[...groups].map(([letter,items])=>$('<section class="az-group"></section>').attr('aria-labelledby','letter-'+letter).append($('<h2></h2>').attr('id','letter-'+letter).append(selfLink($,'letter-'+letter,letter)),$('<div class="az-entries"></div>').append(items.length?$('<ul></ul>').append(items):'')));
   board.empty().append(sections);
 }
 function build(){

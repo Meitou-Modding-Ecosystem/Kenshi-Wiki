@@ -209,3 +209,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 .small-tools .edit-panel button { width: auto }
 .translation-note { margin: 8px 0 14px; color: var(--quiet); font-size: 13px }
 html[data-language] .directory a { hyphens: auto }
+/* Every section heading links to itself (docs/heading-links.md). */
+.self-link { color: inherit; text-decoration: none }
+.self-link:hover, .self-link:focus-visible { text-decoration: underline }
+.bookmark { display: block; height: 0 }
+:is(h2,h3,h4,h5,h6)[id], .bookmark { scroll-margin-top: 12px }
+@media (max-width: 760px) { :is(h2,h3,h4,h5,h6)[id], .bookmark { scroll-margin-top: calc(2 * var(--bar) + 9px) } }

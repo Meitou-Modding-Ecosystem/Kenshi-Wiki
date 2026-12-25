@@ -6,7 +6,7 @@ import {readWiki} from '../lib/wiki';
 import ports from '../data/meitou-ports.json';
 import {portsHtml} from '../lib/meitou-ports.mjs';
 import settings from '../data/meitou-settings.json';
-import {linkHeadings,settingsHtml} from '../lib/meitou-settings.mjs';
+import {settingsHtml} from '../lib/meitou-settings.mjs';
 import goals from '../data/ai-goals.json';
 import {changesHtml,goalsHtml} from '../lib/meitou-ai-goals.mjs';
 import {prepareArticle} from '../lib/article.mjs';
@@ -28,7 +28,6 @@ for(const table of $body('table').toArray()){
  const label=el.find('caption').first().text() || el.prevAll('h2,h3,h4,h5,h6').first().text() || entry.data.title;
  el.wrap($body('<div class="table-scroll" role="region" tabindex="0"></div>').attr('aria-label',label+' table'));
 }
-if(definition.id==='meitouclient-settings')linkHeadings($body);
 const {intro,outline}=prepared;
 const body=$body.root().html();
 outline.push({id:'source-history',label:'Sources and history',children:[]});

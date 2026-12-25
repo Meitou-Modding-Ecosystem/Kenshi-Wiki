@@ -44,7 +44,8 @@
   "dependencies": {
     "@astrojs/sitemap": "3.7.5",
     "astro": "7.4.7",
-    "cheerio": "1.2.0"
+    "cheerio": "1.2.0",
+    "github-slugger": "2.0.0"
   },
   "devDependencies": {
     "@cloudflare/build-output-utils": "0.9.10",
