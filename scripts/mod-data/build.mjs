@@ -161,6 +161,17 @@ function writeViewerData() {
   console.log(mod.id + ': ' + rows.length + ' entries in ' + (types.length + 1) + ' files');
 }
 
+/** A name that marks a record the mod uses behind the scenes (a world event's faction, an animal's weapon, a copy, a code name), left out of samples. */
+function helper(name) {
+  return /^[_!]/.test(name) || / copy$/i.test(name) || !/[a-z]/.test(name) || (!name.includes(' ') && name.includes('_'));
+}
+
+/** A table's samples: its first rows, characters with a town first. */
+function sampled(name, rows) {
+  const placed = row => name === 'characters' && row[4].length > 1 ? 0 : 1;
+  return rows.map((row, at) => [row, at]).sort(([a, i], [b, j]) => placed(a) - placed(b) || i - j).map(([row]) => row).slice(0, mod.sample);
+}
+
 /** An entry as written: what links to it only from entries left out of samples is not listed. */
 function shownEntry(entry) {
   if (!entry.from) return entry;
@@ -204,7 +215,7 @@ function writePageData() {
     buildings: byName(of('Building').map(r => row(r))),
     research: byName(of('Research').map(r => row(r, number(values(r).level)))),
   };
-  if (mod.sample) for (const [name, rows] of Object.entries(tables)) tables[name] = rows.filter(row => ownFile(row[0])).slice(0, mod.sample);
+  if (mod.sample) for (const [name, rows] of Object.entries(tables)) tables[name] = sampled(name, rows.filter(row => ownFile(row[0]) && !helper(row[1])));
   const ids = mod.sample ? new Set(Object.values(tables).flat().map(row => row[0])) : new Set(kept.map(record => record.id));
   fs.mkdirSync(path.dirname(pageFile), {recursive: true});
   const page = {records: ids.size, all: all.size, counts, merged: Object.entries(merged).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'en')), tables};
