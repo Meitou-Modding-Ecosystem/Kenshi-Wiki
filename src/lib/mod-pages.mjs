@@ -2,9 +2,10 @@
 import uwe from '../data/mods/uwe.json' with {type: 'json'};
 import kaizo from '../data/mods/kaizo.json' with {type: 'json'};
 import ser from '../data/mods/ser.json' with {type: 'json'};
+import fu from '../data/mods/fu.json' with {type: 'json'};
 import {modById} from './fcs-mods.mjs';
 
-const data = {uwe, kaizo, ser};
+const data = {uwe, kaizo, ser, fu};
 const number = new Intl.NumberFormat('en');
 const escape = text => String(text ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const amount = value => value == null || value === '' ? '' : number.format(value);
@@ -20,6 +21,8 @@ const tables = {
   items: [['Type', 3], ['Value', 4, 'number'], ['Weight (kg)', 5, 'number'], ['Started in', 6]],
   buildings: [['Started in', 3]],
   research: [['Tech level', 3, 'number'], ['Started in', 4]],
+  // One file of a set of mods (data-mod-part).
+  part: [['Kind', 3]],
 };
 
 // The page's overview bars: groups of record types.
@@ -33,16 +36,17 @@ const groups = [
   ['Materials and effects', ['MaterialSpec', 'MaterialSpecsCollection', 'Effect', 'EffectFogVolume', 'AmbientSound']],
 ];
 
-/** The HTML that replaces one of a mod page's slots: data-mod-table, data-mod-counts or data-mod-merged, each with data-mod naming the mod. */
+/** The HTML that replaces one of a mod page's slots: data-mod-table, data-mod-part, data-mod-counts or data-mod-merged, each with data-mod naming the mod. */
 export function modSlotHtml(slot, href) {
   const mod = modById(slot.attr('data-mod')), mine = data[mod?.id];
   if (!mine) throw Error('No data for mod ' + slot.attr('data-mod'));
   if (slot.is('[data-mod-counts]')) return countsHtml(mine);
   if (slot.is('[data-mod-merged]')) return mergedHtml(mine);
+  if (slot.is('[data-mod-part]')) return partHtml(mod, mine, slot.attr('data-mod-part'), href);
   return tableHtml(mod, mine, slot.attr('data-mod-table'), href);
 }
 
-export function tableHtml(mod, mine, name, href) {
+export function tableHtml(mod, mine, name, href, list = name) {
   const columns = tables[name], rows = mine.tables[name];
   if (!columns || !rows) throw Error('No table ' + name + ' for mod ' + mod.id);
   const viewer = id => href('/fcs-viewer') + '?mod=' + mod.id + '&id=' + encodeURIComponent(id);
@@ -51,8 +55,15 @@ export function tableHtml(mod, mine, name, href) {
     (row[2] ? '<span class="mod-kind changed">Changed</span>' : '<span class="mod-kind new">New</span>') + '</td>' +
     columns.map(([, at, kind]) => '<td' + (kind === 'number' ? ' class="num"' : '') + '>' + cell(row[at], kind, viewer) + '</td>').join('') + '</tr>').join('');
   const changed = rows.filter(row => row[2]).length;
-  return '<div class="mod-table" data-mod-list="' + escape(name) + '"><p class="mod-table-count">' + number.format(rows.length - changed) + ' new, ' + number.format(changed) +
+  return '<div class="mod-table" data-mod-list="' + escape(list) + '"><p class="mod-table-count">' + number.format(rows.length - changed) + ' new, ' + number.format(changed) +
     ' changed from the base game.</p><table><thead><tr>' + head + '</tr></thead><tbody>' + body + '</tbody></table></div>';
+}
+
+/** One file of a set of mods: what it adds and changes, as a table. */
+export function partHtml(mod, mine, file, href) {
+  const rows = mine.parts?.[file];
+  if (!rows) throw Error('No part ' + file + ' for mod ' + mod.id);
+  return tableHtml(mod, {tables: {part: rows}}, 'part', href, file);
 }
 
 function cell(value, kind, viewer) {

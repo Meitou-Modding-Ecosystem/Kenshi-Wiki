@@ -21,7 +21,9 @@ const baseFolder = 'public/fcs-viewer/data', outFolder = path.join('public/fcs-v
 // What characters say is left out, as for the base game (docs/fcs-viewer.md "Limits").
 const spoken = new Set(['DialogueLine', 'DialogAction', 'WordSwaps']);
 
-const all = readMods(modFiles);
+/** For each record, the names of the mod's files that have it. */
+const inFiles = new Map();
+const all = readMods(modFiles, inFiles);
 /** The mods it is built on, merged in load order: what they make or change counts as there before it. */
 const under = readMods(underFiles);
 const baseIndex = JSON.parse(fs.readFileSync(path.join(baseFolder, 'index.json'), 'utf8'));
@@ -46,9 +48,10 @@ writeViewerData();
 writePageData();
 
 /** .mod files merged in load order (read-mod.mjs merge). */
-function readMods(files) {
+function readMods(files, sources) {
   const out = new Map();
   for (const file of files) for (const [id, record] of readMod(fs.readFileSync(file))) {
+    sources?.set(id, [...sources.get(id) ?? [], path.basename(file, '.mod')]);
     if (out.has(id)) merge(out.get(id), record);
     else out.set(id, record);
   }
@@ -186,5 +189,18 @@ function writePageData() {
     research: byName(of('Research').map(r => row(r, number(values(r).level)))),
   };
   fs.mkdirSync(path.dirname(pageFile), {recursive: true});
-  fs.writeFileSync(pageFile, JSON.stringify({records: kept.length, all: all.size, counts, merged: Object.entries(merged).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'en')), tables}));
+  const page = {records: kept.length, all: all.size, counts, merged: Object.entries(merged).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'en')), tables};
+  if (Array.isArray(mod.file)) page.parts = parts(row, of);
+  fs.writeFileSync(pageFile, JSON.stringify(page));
 }
+
+/** A set of mods' sections: for each file, the people, gear, places and research in it, by kind and then name. A row is [id, name, changed, kind]. */
+function parts(row, of) {
+  const shown = ['Character', 'SquadTemplate', 'Weapon', 'Crossbow', 'Armour', 'Item', 'Town', 'Faction', 'Research'];
+  const out = Object.fromEntries(mod.file.map(file => [file.replace(/\.mod$/, ''), []]));
+  for (const record of of(...shown)) for (const file of inFiles.get(record.id) ?? []) out[file].push(row(record, typeLabels[record.type]).slice(0, 4));
+  for (const rows of Object.values(out)) rows.sort((a, b) => shown.indexOf(typeOf(a[0])) - shown.indexOf(typeOf(b[0])) || a[1].localeCompare(b[1], 'en'));
+  return out;
+}
+
+function typeOf(id) { return all.get(id).type; }

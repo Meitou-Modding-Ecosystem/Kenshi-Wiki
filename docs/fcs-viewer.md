@@ -82,7 +82,8 @@ events or faction campaigns are not found anywhere.
 
 Left out, as for the base game: dialogue lines, their conditions and effects, and word swaps. Also left out: the objects placed in towns and buildings.
 
-Pictures: the exporter draws a mod's with `--mod "<mod name>"` on each of `objects`, `characters` and `heads` (Kenshi with the mod installed; it loads
+Pictures: the exporter draws a mod's with `--mod "<mod name>"` (one for each file of a set; `--under "<mod name>"` for each mod it is built on,
+loaded first but not drawn) on each of `objects`, `characters` and `heads` (Kenshi with the mod installed; it loads
 the base game and that mod only, and draws only what the mod defines or changes). Then, before `build.mjs`:
 
 ```
