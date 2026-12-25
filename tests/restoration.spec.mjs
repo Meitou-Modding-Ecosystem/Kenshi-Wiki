@@ -1,3 +1,4 @@
+import {at,shown} from './addresses.mjs';
 import {expectedIds as acceptedArticleIds} from '../scripts/conversion/batches.mjs';
 import { test, expect } from '@playwright/test';
 import { load } from 'cheerio';
@@ -10,14 +11,14 @@ const packs = '/backpacks';
 const blender = '/modding/blender-plugins';
 const reference = evidence.articles;
 const normalize = text => text.replace(/\s+/g, ' ').trim();
-const forPath = href => new URL(href, origin).pathname;
+const addressed = (href, slug) => { const url = new URL(href, origin + '/' + slug); return url.pathname + url.hash; };
 const frozenRedirects = new Map(snapshot.redirects.map(rule=>[rule.from,rule.to]));
 const canonicalItems = rows => rows.map(row=>({...row,item:frozenRedirects.get(row.item)??row.item}));
 const byId = (page, id) => page.locator('[id="' + id + '"]');
 
 test('original headings, citation pairs, backpack cells, sort keys and icons survive the conversion', async ({request}) => {
   for (const [slug, expected] of Object.entries(reference)) {
-    const $ = load(await (await request.get('/' + slug)).text());
+    const $ = load(shown({path:'/'+slug}, await (await request.get('/' + slug)).text()));
     const ids = $('[id]').map((_, el) => el.attribs.id).get();
     expect(new Set(ids).size).toBe(ids.length);
     for (const id of expected.frameIds) expect(ids).toContain(id);
@@ -33,18 +34,18 @@ test('original headings, citation pairs, backpack cells, sort keys and icons sur
       const back = notes.toArray().flatMap(note => $(note).find('a[href^="#cite_ref"]').toArray().map(a => [a.attribs.href.slice(1),note.attribs.id]));
       expect(back.sort()).toEqual([...expected.citations].sort());
       for (const a of $('main a[href^="#"]').toArray()) expect(ids).toContain(decodeURIComponent(a.attribs.href.slice(1)));
-      expect($('.factbox a').toArray().map(a=>forPath(a.attribs.href))).toContain('/the-holy-nation-trade-culture');
+      expect($('.factbox a').toArray().map(a=>a.attribs.href)).toContain(at('/the-holy-nation-trade-culture'));
     } else {
       const table = $('table[data-sortable]');
       expect(table.find('thead th[scope=col]')).toHaveLength(12);
       const rows = table.find('tbody tr').toArray().map(row => {
         const cells = $(row).children();
         expect(cells.first().is('th[scope=row]')).toBe(true);
-        return {item: forPath(cells.first().find('a').attr('href')), icon: cells.first().find('img').attr('src'),
+        return {item: addressed(cells.first().find('a').attr('href'), slug), icon: cells.first().find('img').attr('src'),
           cells: cells.toArray().map(c => normalize($(c).text())), gridSort: cells.eq(1).attr('data-sort-value') ?? null};
       });
       // A frozen alias becomes its local canonical destination as its target arrives.
-      expect(canonicalItems(rows)).toEqual(canonicalItems(expected.rows));
+      expect(canonicalItems(rows)).toEqual(canonicalItems(expected.rows).map(row => ({...row, item: at(row.item)})));
       for (const row of rows) expect((await request.get(row.icon)).status()).toBe(200);
       expect($('#history').next('p').text()).toContain('Old World');
       const notice = $('main a').filter((_, el) => $(el).text() === 'item-art notice').attr('href');
@@ -53,8 +54,10 @@ test('original headings, citation pairs, backpack cells, sort keys and icons sur
     }
     const revision = slug === 'the-holy-nation' ? '95303' : '91761';
     expect($('main a[href*="oldid='+revision+'"]').length).toBe(1);
-    expect($('main a[href*="action=history"]').length).toBe(1);
-    expect($('main a[href*="/by-sa/3.0/"]').length).toBe(1);
+    // The articles sharing the page are credited in a list of their own.
+    const credit = $('main a').filter((_, el) => !$(el).closest('[data-source-of]').length);
+    expect(credit.filter('[href*="action=history"]').length).toBe(1);
+    expect(credit.filter('[href*="/by-sa/3.0/"]').length).toBe(1);
     const correction = new URL($('.article-actions a').last().attr('href'));
     expect(correction.searchParams.get('article')).toBe(origin+'/'+slug);
   }
@@ -169,7 +172,7 @@ for (const phone of [false,true]) for (const palette of ['light','dark']) {
     });
     test('the introductory and section talk quotes retain the words and original marker', async ({page}) => {
       await page.goto(packs + '?theme=' + palette);
-      const tips = page.getByRole('note');
+      const tips = page.locator('.loading-tip');
       const expected = [
         "If a character keeps food in his backpack then it will be automatically shared with the rest of the squad.",
         "Backpacks are a good way to carry more stuff, but the larger ones will hinder you in combat.",

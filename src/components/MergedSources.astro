@@ -1,5 +1,6 @@
 ---
 import SourceCredit from './SourceCredit.astro';
+import WorkNote from './WorkNote.astro';
 import {membersOf} from '../lib/merged-pages.mjs';
 import {recordedSource} from '../lib/page-source.mjs';
 import {snapshot} from '../lib/catalog.mjs';
@@ -8,5 +9,5 @@ const articles=new Map([...wiki.byId.values()].map(a=>[a.formerPath,a]));
 const rows=membersOf(host).map(member=>{const article=articles.get(member.from);return {member,article,source:recordedSource(article.sourceFile,article.sourceRevision,article.historyRevision??snapshot.revision)};});
 ---
 <details lang="en" class="merged-sources" data-pagefind-ignore><summary>Sources of the articles on this page</summary>
-  <ul>{rows.map(({member,article,source})=><li data-source-of={article.id}><p><a href={'#'+member.anchor}>{article.title}</a></p><SourceCredit {article}/><p><a href={source.markdown}>Recorded Markdown</a> <a href={source.history}>Article revision history</a></p></li>)}</ul>
+  <ul>{rows.map(({member,article,source})=><li data-source-of={article.id}><p><a href={'#'+member.anchor}>{article.title}</a></p><SourceCredit {article}/><p><a href={source.markdown}>Recorded Markdown</a> <a href={source.history}>Article revision history</a></p><WorkNote {wiki} articleId={article.id}/></li>)}</ul>
 </details>
