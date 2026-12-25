@@ -102,7 +102,8 @@ for (const mod of mods) {
   test(mod.name + ': every town an entry is found at is placed, and its squad is an entry', () => {
     for (const records of Object.values(types)) for (const [id, entry] of Object.entries(records)) for (const [town, squad, how] of entry.found ?? []) {
       assert.ok(town in index.places, id + ' ' + town);
-      assert.ok(ids.has(squad) || baseIds.has(squad), id + ' ' + squad);
+      // A squad or town of a mod it is built on is named in the index instead.
+      for (const target of [town, squad]) assert.ok(ids.has(target) || baseIds.has(target) || index.names?.[target], id + ' ' + target);
       assert.ok(['member', 'sold', 'carried', 'squad'].includes(how));
     }
     // Most of the mod's own characters and squads live somewhere; the rest arrive with world events and campaigns.
