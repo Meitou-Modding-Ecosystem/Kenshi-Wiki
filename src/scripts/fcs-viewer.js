@@ -45,7 +45,10 @@ const typeOf = row => index.types[row[2]];
 const entryUrl = id => '/fcs-viewer?' + (mod && byId?.has(id) ? 'mod=' + mod.id + '&' : '') + 'id=' + encodeURIComponent(id);
 const listUrl = (type = '') => '/fcs-viewer' + (mod || type ? '?' : '') + [mod ? 'mod=' + mod.id : '', type ? 'type=' + type : ''].filter(Boolean).join('&');
 /** In a mod's data, whether an entry is the mod's own or changes one of the base game's. */
-const kindOf = row => row[4] ? (mod.under && !baseById.has(row[0]) ? 'Changes a mod it is built on' : 'Changes the base game') : 'New in ' + mod.short;
+const kindOf = row => row[4] ? (mod.under && !baseById.has(row[0]) ? 'Changes a mod it is built on' : 'Changes the base game') : carried(row[0]) ? 'Carried by ' + mod.short + ' from another mod' : 'New in ' + mod.short;
+
+/** In a mod's data, whether a new entry was first made in another mod's file (its ID ends with that file's name) that the mod carries a copy of. */
+const carried = id => !/-(gamedata\.base|rebirth\.mod|Newwworld\.mod|Dialogue\.mod)$/.test(id) && ![mod.file].flat().some(file => id.endsWith('-' + file));
 /** An id for a heading the viewer draws, so that it can be linked to as page#id. */
 const headingId = title => title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
