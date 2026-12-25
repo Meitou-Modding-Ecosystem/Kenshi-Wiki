@@ -88,7 +88,10 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
   const added=uwe.tables.weapons.find(row=>!row[2]);
   await page.goto('/fcs-viewer?mod=uwe&id='+encodeURIComponent(added[0]));
   await expect(page.locator('#fcs-view h2')).toContainText(added[1]);
-  await expect(page.locator('#fcs-view')).toContainText('New in UWE');
+  await expect(page.locator('#fcs-view')).toContainText(added[0].endsWith('-Universal Wasteland Expansion.mod')?'New in UWE':'Carried by UWE from another mod');
+  // A copy Faction Upgrades carries of another mod's entry says so, and its own entries are new in it.
+  await page.goto('/fcs-viewer?mod=fu&id='+encodeURIComponent('1535120-Animal Backpacks.mod'));
+  await expect(page.locator('#fcs-view .fcs-facts').first()).toContainText('from Animal Backpacks.mod · Carried by FU from another mod');
   const king=Object.values(uwe.tables.characters).find(row=>row[1]==='Desolate Plunderer King');
   await page.goto('/fcs-viewer?mod=uwe&id='+encodeURIComponent(king[0]));
   const art=page.locator('.fcs-pictures img').first();await expect.poll(()=>art.evaluate(img=>img.naturalWidth)).toBeGreaterThan(100);
