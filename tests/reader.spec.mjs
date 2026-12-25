@@ -1,3 +1,4 @@
+import {at} from './addresses.mjs';
 import {isIndexablePath} from '../src/lib/utility-routes.mjs';
 import {test,expect} from '@playwright/test';
 import assert from 'node:assert/strict';
@@ -73,10 +74,10 @@ for(const width of [1440,390]) test('article outline, source credits and evidenc
     await tabTo(page,'.page-outline a[href="#'+id+'"]');await page.keyboard.press('Enter');await heading(page,id);
     if(mobile)await expect(page.locator('.rail')).toBeHidden();
     if(route==='/catun'){
-      await expect(page.locator('main')).not.toContainText('King Gurgler');
-      await expect(page.locator('.factbox')).toContainText('33-gamedata.quack');
+      await expect(page.locator('#mw-content-text')).not.toContainText('King Gurgler');
+      await expect(page.locator('.opening .factbox')).toContainText('33-gamedata.quack');
       await expect(page.locator('main a[href*="oldid=93167"]')).toHaveCount(1);
-      await expect(page.locator('main a[href*="action=history"]')).toHaveCount(1);
+      await expect(page.locator('main a[href*="action=history"]:not(.merged-sources a)')).toHaveCount(1);
       await page.goto('/catun#fcs-values-priority-1');await heading(page,'fcs-values-priority-1',false);
     }else{
       const blocks=await page.locator('pre code').allTextContents();
@@ -99,10 +100,10 @@ test('restored indexes match independent membership sets and link to reviewed pa
   const local=expectedRoutes();
   for(const [slug,labels] of Object.entries(sets)){
     await page.goto('/category/'+slug);
-    const expected=snapshot.articles.filter(a=>a.categories.some(k=>labels.includes(k))).map(a=>a.path).sort();
+    const expected=snapshot.articles.filter(a=>a.categories.some(k=>labels.includes(k))).map(at).sort();
     const actual=await page.locator('[data-member]').evaluateAll(as=>as.map(a=>[a.dataset.member,a.getAttribute('href')]));
     expect(actual.map(row=>row[0]).sort()).toEqual(expected);
-    for(const [path,href] of actual)expect(href).toBe(local.has(path)?path:origin+path);
+    for(const [path,href] of actual)expect(href).toBe(local.has(path.split('#')[0])?path:origin+path);
     await expect(page.locator('main')).not.toContainText('formatnum');
   }
   await page.goto('/catun');
@@ -146,6 +147,6 @@ test('all accepted canonical pages and the sitemap agree; excluded and unknown r
   const config=JSON.parse(readFileSync('.cloudflare/output/v0/workers/default/worker.config.json','utf8'));
   assert.equal(config.manifest.mainModule,'index.mjs');
   assert.deepEqual(config.assets.runWorkerFirst,['/api/contact']);
-  assert.deepEqual(Object.keys(config.manifest.modules).sort(),['contact/policy.mjs','index.mjs','worker/contact.mjs','worker/index.mjs']);
+  assert.deepEqual(Object.keys(config.manifest.modules).sort(),['contact/policy.mjs','index.mjs','worker/contact.mjs','worker/index.mjs','worker/moved.mjs','worker/pages.mjs']);
   expect(config.assets.htmlHandling).toBe('drop-trailing-slash');
 });

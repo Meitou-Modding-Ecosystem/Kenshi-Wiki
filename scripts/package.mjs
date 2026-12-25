@@ -4,7 +4,7 @@ import {readBuildOutput} from '@cloudflare/build-output-utils';
 import {writeFileSync,readFileSync,existsSync,readdirSync} from 'node:fs';
 import assert from 'node:assert/strict';
 import {join} from 'node:path';
-import {utilityStage} from '../src/lib/utility-routes.mjs';
+import {mergedRedirects} from '../src/lib/merged-pages.mjs';
 import {packPictures} from './pack-pictures.mjs';
 import { cleanBuildOutputDir, writeAssets, writeRootConfig, writeWorkerConfig } from '@cloudflare/build-output-utils';
 import { fileURLToPath } from 'node:url';
@@ -22,13 +22,15 @@ await writeWorkerConfig({
     ...release.addresses,
     env: contactEnv,
     compatibilityDate: '2026-11-07',
-    assets: { runWorkerFirst:['/api/contact'], htmlHandling: 'drop-trailing-slash', notFoundHandling: utilityStage>=4?'404-page':'none' },
+    // A request that names no file reaches the worker, which knows the old addresses and serves the 404 page (src/worker/pages.mjs).
+    assets: { runWorkerFirst:['/api/contact'], htmlHandling: 'drop-trailing-slash', notFoundHandling: 'none' },
   },
   manifest: contactManifest,
 });
 await writeAssets({ root, sourceDirectory: fileURLToPath(new URL('../dist/', import.meta.url)) });
 
 const {assetsDir}=(await readBuildOutput(root)).workers.default;
+const redirectFile=join(assetsDir,'_redirects');writeFileSync(redirectFile,mergedRedirects(readFileSync(redirectFile,'utf8')));
 if(existsSync(join(assetsDir,'fcs-viewer/data'))){const {pictures,packs}=packPictures(assetsDir);console.log('Packed '+pictures+' data viewer pictures into '+packs+' files.');}
 // Cloudflare's free plan refuses a site with more (docs/translations.md).
 const files=readdirSync(assetsDir,{recursive:true,withFileTypes:true}).filter(entry=>entry.isFile()).length,fileLimit=20000;

@@ -1,0 +1,9 @@
+---
+const {article} = Astro.props;
+const original = article.source === 'original';
+const fandom = original ? null : 'https://kenshi.fandom.com/wiki/' + encodeURIComponent(article.source.title.replaceAll(' ', '_'));
+const originalFile = 'https://github.com/Meitou-Modding-Ecosystem/Kenshi-Wiki/blob/' + article.originalCommit + '/' + article.sourceFile;
+---
+  {original ? <p>Written by {article.credit}, under <a href={'https://creativecommons.org/licenses/by-sa/' + article.license + '/'}>CC BY-SA {article.license}</a>. <a href={originalFile}>Original guide or article revision</a>.</p> :
+  <p>Adapted from <a href={fandom + '?oldid=' + article.source.revision}>{article.source.title}, revision {article.source.revision}</a>,
+    by <a href={fandom + '?action=history'}>{article.credit}</a>, under <a href={'https://creativecommons.org/licenses/by-sa/' + article.license + '/'}>CC BY-SA {article.license}</a>.</p>}

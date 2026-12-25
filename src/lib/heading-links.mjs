@@ -14,6 +14,7 @@ const firstWith=($,id)=>$('[id]').toArray().find(e=>e.attribs.id===id);
 
 // Ids a page already has stay, so published links keep working. Where such an id is not the heading's own words
 // (See_also, letter-A), the usual address (see-also, a) reaches the heading too.
+// Headings inside a merged article keep the address that names the article (docs/merged-pages.md).
 export function linkPageHeadings($){
   const used=new Set($('[id]').toArray().map(e=>e.attribs.id));
   for(const heading of $(headings).toArray()){
@@ -25,7 +26,7 @@ export function linkPageHeadings($){
       for(let n=0;!id||used.has(id);n++)id=n?usual+'-'+n:usual;
       used.add(id);address=id;
       el.attr({id,tabindex:'-1'});
-    }else if(id!==usual&&!used.has(usual)){
+    }else if(id!==usual&&!used.has(usual)&&!el.closest('[data-merged] [data-merged-content]').length){
       used.add(usual);address=usual;
       el.prepend($('<span class="bookmark" aria-hidden="true"></span>').attr({id:usual,'data-bookmark-target':id,'data-heading-address':''}));
     }

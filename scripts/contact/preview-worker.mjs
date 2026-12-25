@@ -1,4 +1,6 @@
 import {handleContact} from './worker/contact.mjs';
+import {handleMissing} from './worker/pages.mjs';
+import * as addresses from './worker/moved.mjs';
 import widget from './preview-widget.js';
 export default {async fetch(request,env){
   const url=new URL(request.url);
@@ -26,5 +28,5 @@ export default {async fetch(request,env){
       .on('script[src]',{element(el){if(el.getAttribute('src').startsWith('https://challenges.cloudflare.com/turnstile/'))el.setAttribute('src','/__contact-preview/verification.js');}})
       .transform(response);
   }
-  return response;
+  return response.status===404?handleMissing(request,env,addresses):response;
 }};

@@ -1,3 +1,4 @@
+import {at,shown} from './addresses.mjs';
 import {test,expect} from '@playwright/test';
 import {load} from 'cheerio';import {readFileSync} from 'node:fs';
 import {selectedIds,expectedIds} from '../scripts/conversion/batches.mjs';import {snapshot,origin} from '../src/lib/catalog.mjs';
@@ -6,10 +7,10 @@ const included=selectedIds('characters'),proof=JSON.parse(readFileSync('conversi
 test('Characters exact membership, bookmarks, citations and ready redirects agree',async({request})=>{
  test.setTimeout(180000);test.skip(!included.size);
  const $=load(await(await request.get('/category/characters')).text());
- expect($('[data-member]').toArray().map(e=>e.attribs['data-member']).sort()).toEqual(snapshot.articles.filter(a=>roster.members.includes(a.id)).map(a=>a.path).sort());
- for(const a of snapshot.articles.filter(a=>roster.members.includes(a.id)))expect($('[data-member="'+a.path+'"]').attr('href')).toBe((expectedIds.has(a.id)?'':origin)+a.path);
- for(const id of included){const a=snapshot.articles.find(a=>a.id===id),response=await request.get(a.path),html=load(await response.text()),ids=new Set(html('[id]').toArray().map(e=>e.attribs.id));expect(response.status()).toBe(200);for(const fragment of proof.articles[id].ids)expect(ids.has(fragment),id+'#'+fragment).toBe(true);await response.dispose();}
- const paths=new Set(snapshot.articles.filter(a=>included.has(a.id)).map(a=>a.path));for(const r of snapshot.redirects.filter(r=>paths.has(r.to))){const response=await request.get(r.from,{maxRedirects:0});expect(response.status()).toBe(r.status);expect(new URL(response.headers().location,origin).pathname).toBe(r.to);await response.dispose();}
+ expect($('[data-member]').toArray().map(e=>e.attribs['data-member']).sort()).toEqual(snapshot.articles.filter(a=>roster.members.includes(a.id)).map(at).sort());
+ for(const a of snapshot.articles.filter(a=>roster.members.includes(a.id)))expect($('[data-member="'+at(a)+'"]').attr('href')).toBe((expectedIds.has(a.id)?'':origin)+at(a));
+ for(const id of included){const a=snapshot.articles.find(a=>a.id===id),response=await request.get(a.path),html=load(shown(a,await response.text())),ids=new Set(html('[id]').toArray().map(e=>e.attribs.id));expect(response.status()).toBe(200);for(const fragment of proof.articles[id].ids)expect(ids.has(fragment),id+'#'+fragment).toBe(true);await response.dispose();}
+ const paths=new Set(snapshot.articles.filter(a=>included.has(a.id)).map(a=>a.path));for(const r of snapshot.redirects.filter(r=>paths.has(r.to))){const response=await request.get(r.from,{maxRedirects:0});expect(response.status()).toBe(r.status);expect(response.headers().location.replace(origin,'')).toBe(at(r.to));await response.dispose();}
 });
 for(const phone of [false,true])for(const theme of ['light','dark'])test.describe((phone?'phone':'desktop')+' characters '+theme,()=>{
  test.use({viewport:phone?{width:390,height:844}:{width:1440,height:900},hasTouch:phone,colorScheme:theme});

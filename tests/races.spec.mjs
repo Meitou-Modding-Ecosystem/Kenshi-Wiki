@@ -1,3 +1,4 @@
+import {at,shown} from './addresses.mjs';
 import {test,expect} from '@playwright/test';
 import {load} from 'cheerio';
 import {readFileSync} from 'node:fs';
@@ -8,7 +9,7 @@ const included=selectedIds('races'),proof=JSON.parse(readFileSync('conversion/ra
 test('race category, original bookmarks and all citation links remain registered',async({request})=>{
  test.skip(!included.size);
  const $=load(await(await request.get('/category/races')).text());
- expect($('[data-member]').toArray().map(el=>el.attribs['data-member']).sort()).toEqual(snapshot.articles.filter(a=>roster.members.includes(a.id)).map(a=>a.path).sort());
+ expect($('[data-member]').toArray().map(el=>el.attribs['data-member']).sort()).toEqual(snapshot.articles.filter(a=>roster.members.includes(a.id)).map(at).sort());
  for(const article of snapshot.articles.filter(a=>roster.members.includes(a.id)))expect($('[data-member="'+article.path+'"]').attr('href')).toBe((included.has(article.id)?'':origin)+article.path);
  for(const id of included){
    const article=snapshot.articles.find(a=>a.id===id),html=load(await(await request.get(article.path)).text());

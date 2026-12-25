@@ -1,5 +1,11 @@
 {
  "Technology Branches": "技術の分野",
  "Tech Level Description": "技術レベルの説明",
- "Tech defines the level of development (the highest level of <1>research bench</1> you can build). New levels allow the player to build new structures and research further. Characters with higher <2>science</2> <3>skill</3> will research new tech faster. <4>Technology</4> falls into 8 different categories, with 6 different levels, the higher-level permits more advanced technology in their respective category. Some tech can only be learned from <5>blueprints</5>. For a complete overview and a technology tree <6>go here</6>. For a category page of everything relating to technology <7>go here</7>": "技術は、発展の段階（建てられる<1>研究台</1>の最高レベル）を決める。新しいレベルになると、新しい建造物を建て、さらに研究を進められる。<2>科学</2>の<3>技能</3>が高いキャラクターほど、新しい技術を速く研究する。<4>技術</4>は 8 つのカテゴリと 6 つのレベルに分かれており、レベルが高いほど、それぞれのカテゴリでより高度な技術を研究できる。<5>青写真</5>からしか習得できない技術もある。全体の概要と技術ツリーは<6>こちら</6>。技術に関するすべてのカテゴリページは<7>こちら</7>"
+ "Tech defines the level of development (the highest level of <1>research bench</1> you can build). New levels allow the player to build new structures and research further. Characters with higher <2>science</2> <3>skill</3> will research new tech faster. <4>Technology</4> falls into 8 different categories, with 6 different levels, the higher-level permits more advanced technology in their respective category. Some tech can only be learned from <5>blueprints</5>. For a complete overview and a technology tree <6>go here</6>. For a category page of everything relating to technology <7>go here</7>": "技術は、発展の段階（建てられる<1>研究台</1>の最高レベル）を決める。新しいレベルになると、新しい建造物を建て、さらに研究を進められる。<2>科学</2>の<3>技能</3>が高いキャラクターほど、新しい技術を速く研究する。<4>技術</4>は 8 つのカテゴリと 6 つのレベルに分かれており、レベルが高いほど、それぞれのカテゴリでより高度な技術を研究できる。<5>青写真</5>からしか習得できない技術もある。全体の概要と技術ツリーは<6>こちら</6>。技術に関するすべてのカテゴリページは<7>こちら</7>",
+ "<1>L-House</1>, <2>Longhouse</2>, <3>Bughouse</3>": "<1>Lハウス</1>、<2>ロングハウス</2>、<3>バグハウス</3>",
+ "<1>Y-House</1>, <2>Snailhouse</2>, <3>Watchtower</3>, <4>Stephouse</4>, <5>Stationhouse</5>": "<1>Yハウス</1>、<2>スネイルハウス</2>、<3>監視塔</3>、<4>ステップハウス</4>、<5>ステーションハウス</5>",
+ "Generator II": "発電機II",
+ "Ore Drill II": "鉱石採掘機II",
+ "<1>Mercenary Club</1>, <2>Spiked Club</2>": "<1>傭兵の棍棒</1>、<2>狼牙棒</2>",
+ "Item Furnace": "アイテム用の炉"
 }

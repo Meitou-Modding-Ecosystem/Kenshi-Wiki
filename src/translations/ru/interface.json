@@ -1881,7 +1881,16 @@
   "by Cattrina": "Автор: Cattrina",
   "This page is a candidate for deletion.": "Эта страница предложена к удалению.",
   "If you disagree with its deletion, please explain why at <1>Category talk:Candidates for deletion</1> or improve the page and remove the <2/> tag.": "Если вы не согласны, объясните почему на странице <1>Category talk:Candidates for deletion</1> или улучшите статью и уберите метку <2/>.",
-  "Remember to check what links here and <1>the page history</1> before deleting.": "Перед удалением проверьте, что сюда ссылается, и <1>историю страницы</1>."
+  "Remember to check what links here and <1>the page history</1> before deleting.": "Перед удалением проверьте, что сюда ссылается, и <1>историю страницы</1>.",
+  "World states": "Состояния мира",
+  "Weakened": "Ослабленный",
+  "Sources of the articles on this page": "Источники статей на этой странице",
+  "Edit this section": "Править этот раздел",
+  "All research": "Все исследования",
+  "Branch": "Ветка",
+  "Outpost Type": "Тип форпоста",
+  "Harpoon Turrets": "Гарпун-турели",
+  "Wells": "Колодцы"
  },
  "patterns": [
   [

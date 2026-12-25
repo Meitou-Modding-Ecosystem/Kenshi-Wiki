@@ -7,7 +7,11 @@ import {readFileSync,writeFileSync,mkdirSync,existsSync} from 'node:fs';
 import {join} from 'node:path';
 import {families,selectedIds} from '../conversion/batches.mjs';
 import {validateResolution} from './core.mjs';
-import {snapshot,effectiveSnapshot,origin} from '../../src/lib/catalog.mjs';
+import {buildCatalog,snapshot,effectiveSnapshot,origin} from '../../src/lib/catalog.mjs';
+import {articleFiles} from '../article-files.mjs';
+import {standalonePage,recordedAddress} from '../conversion/merged.mjs';
+import {mergedSourcePage} from '../ci/current-core.mjs';
+import {load} from 'cheerio';
 import {discover,regressions,extractPage,targetOf,digest} from './core.mjs';
 const htmlPath=path=>'dist/'+(path==='/'?'index':path.slice(1))+'.html';
 const escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -32,19 +36,26 @@ export function reportGaps(atlas,articleReviews={}) {
   for(const id of detected.keys())assert.ok(curatedIds.has(id),'Unregistered finding '+id);
   const redirects=new Map(snapshot.redirects.map(r=>[r.from,r.to]));
   const registered=new Set([...atlas.local,...atlas.articles.keys(),...[...atlas.categories.values()].map(c=>c.path),...snapshot.portals,...snapshot.utilities,...snapshot.endpoints,...contactEndpoints,workRoute,...Object.keys(baseline.assets)]);
-  const local=new Map();
+  const local=new Map(),recordedLocal=new Map(),entries=articleFiles(),articleData=new Map(entries.map(e=>[e.data.articleId,e.data]));
+  // The recorded findings name the articles' own addresses, also of those that share a page now.
+  const recorded=buildCatalog(entries,effectiveSnapshot,[],{hosts:new Map(),members:new Map()});
   for(const path of atlas.local){
     const id=atlas.articles.get(path)?.id??'route:'+path;
-    local.set(path,{id,path,...extractPage(readFileSync(htmlPath(path),'utf8'),{path,fresh:true})});
+    const html=readFileSync(htmlPath(path),'utf8'),members=[...atlas.byId.values()].filter(a=>a.host===path);
+    local.set(path,{id,path,members,...extractPage(html,{path,fresh:true})});
+    if(!members.length){recordedLocal.set(path,local.get(path));continue;}
+    const own=load(html);own('.merged-articles').remove();
+    recordedLocal.set(path,{id,path,...extractPage(own.html(),{path,fresh:true})});
+    for(const article of members)recordedLocal.set(article.formerPath,{id:article.id,path:article.formerPath,...extractPage(standalonePage(html,article,articleData.get(article.id)),{path:article.formerPath,fresh:true})});
   }
-  const currentSourcePages=allSourcePages.map(p=>({...p,path:atlas.byId.get(p.id)?.path??p.path}));
+  const currentSourcePages=allSourcePages.map(p=>({...p,path:atlas.byId.get(p.id)?.host?p.path:atlas.byId.get(p.id)?.path??p.path}));
   const currentProblems=[];
   for(const page of local.values()){
     if(page.path===workRoute || page.path.startsWith(workRoute+'/'))continue;
-    const old=sourcePages.get(page.id);
+    const old=mergedSourcePage(sourcePages.get(page.id),page.members,sourcePages,atlas.href);
     for(const problem of regressions(page,old,currentSourcePages,registered,redirects,local,path=>existsSync(join('dist',decodeURIComponent(path.slice(1)))))){
       assert.equal(problem.origin,'inherited','Introduced '+problem.kind+' in '+page.path+': '+problem.href);
-      const frozenTarget=targetOf(problem.href,old?.path??page.path,frozenRedirects);
+      const frozenTarget=targetOf(recordedAddress(problem.href),old?.path??page.path,frozenRedirects);
       const id=problem.kind+':'+(problem.kind==='destination'?frozenTarget.path:frozenTarget.target);
       assert.ok(curatedIds.has(id),'Unregistered current finding '+id);
       currentProblems.push({pageId:page.id,...problem});
@@ -56,7 +67,7 @@ export function reportGaps(atlas,articleReviews={}) {
     }
   }
   const familyOf=id=>{const matches=Object.entries(families).filter(([,f])=>f.roster.batches.some(b=>b.ids.includes(id))||(f.roster.members??[]).includes(id)).map(([name])=>name);if(matches.length)return matches;const a=atlas.byId.get(id);return [a?.filePath?.split('/')[3]??(a?.categories?.[0]??'navigation')];};
-  const rows=resolveWorkFindings({curated,detected,baseline,sourcePages,sourceByPath,redirects,atlas,local,assetExists:p=>existsSync(join('dist',decodeURIComponent(p.slice(1)))),assetBytes:p=>readFileSync(join('dist',decodeURIComponent(p.slice(1)))),familyOf});
+  const rows=resolveWorkFindings({curated,detected,baseline,sourcePages,sourceByPath,redirects,atlas:recorded,local:recordedLocal,assetExists:p=>existsSync(join('dist',decodeURIComponent(p.slice(1)))),assetBytes:p=>readFileSync(join('dist',decodeURIComponent(p.slice(1)))),familyOf});
   rows.sort((a,b)=>a.priority.localeCompare(b.priority)||a.target.localeCompare(b.target)||a.kind.localeCompare(b.kind));
   const formattedIds=new Set(Object.keys(families).flatMap(f=>[...selectedIds(f)]));
   const closureFile='conversion/gaps/resolutions.json';
