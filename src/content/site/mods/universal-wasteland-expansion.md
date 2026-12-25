@@ -16,7 +16,7 @@ Entries UWE adds (new) or changes in the base game (changed):
 
 ## Settlements
 
-Towns, villages, outposts, ruins and other places. Nests and town overrides are left out of this table; the data viewer lists them under Towns and places.
+Towns, villages, outposts, ruins and other places. Nests and town overrides are left out of this table; the data viewer lists them under Towns and places. Where gives the distance and direction from the nearest base game town.
 
 <div data-mod="uwe" data-mod-table="settlements"></div>
 
@@ -26,7 +26,7 @@ Towns, villages, outposts, ruins and other places. Nests and town overrides are 
 
 ## Characters
 
-Unique characters. The data viewer lists every character.
+Unique characters. Found at names the towns whose squads they belong to; a character with none there arrives with a world event or a faction's campaign instead. The data viewer lists every character, and for each one the squad it is with.
 
 <div data-mod="uwe" data-mod-table="characters"></div>
 

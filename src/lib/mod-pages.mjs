@@ -7,17 +7,17 @@ const number = new Intl.NumberFormat('en');
 const escape = text => String(text ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const amount = value => value == null || value === '' ? '' : number.format(value);
 
-// Each table's columns after the name: [heading, place in the row, is a number]. A row is [id, name, changed, ...cells, mod it started in].
+// Each table's columns after the name: [heading, place in the row, 'number' or 'towns' (a list of [id, name] and how many more)]. A row is [id, name, changed, ...cells, mod it started in].
 const tables = {
-  settlements: [['Kind', 3], ['Faction', 4], ['Started in', 5]],
+  settlements: [['Kind', 3], ['Faction', 4], ['Where', 5], ['Started in', 6]],
   factions: [['Started in', 3]],
-  characters: [['Race', 3], ['Started in', 4]],
+  characters: [['Race', 3], ['Found at', 4, 'towns'], ['Started in', 5]],
   races: [['Started in', 3]],
-  weapons: [['Type', 3], ['Value', 4, true], ['Weight (kg)', 5, true], ['Started in', 6]],
-  armour: [['Value', 4, true], ['Weight (kg)', 5, true], ['Started in', 6]],
-  items: [['Type', 3], ['Value', 4, true], ['Weight (kg)', 5, true], ['Started in', 6]],
+  weapons: [['Type', 3], ['Value', 4, 'number'], ['Weight (kg)', 5, 'number'], ['Started in', 6]],
+  armour: [['Value', 4, 'number'], ['Weight (kg)', 5, 'number'], ['Started in', 6]],
+  items: [['Type', 3], ['Value', 4, 'number'], ['Weight (kg)', 5, 'number'], ['Started in', 6]],
   buildings: [['Started in', 3]],
-  research: [['Tech level', 3, true], ['Started in', 4]],
+  research: [['Tech level', 3, 'number'], ['Started in', 4]],
 };
 
 // The page's overview bars: groups of record types.
@@ -47,10 +47,17 @@ export function tableHtml(mod, mine, name, href) {
   const head = ['Name', ...columns.map(([heading]) => heading)].map(h => '<th scope="col">' + escape(h) + '</th>').join('');
   const body = rows.map(row => '<tr data-kind="' + (row[2] ? 'changed' : 'new') + '"><td><a href="' + escape(viewer(row[0])) + '">' + escape(row[1]) + '</a> ' +
     (row[2] ? '<span class="mod-kind changed">Changed</span>' : '<span class="mod-kind new">New</span>') + '</td>' +
-    columns.map(([, at, isNumber]) => '<td' + (isNumber ? ' class="num"' : '') + '>' + escape(isNumber ? amount(row[at]) : row[at]) + '</td>').join('') + '</tr>').join('');
+    columns.map(([, at, kind]) => '<td' + (kind === 'number' ? ' class="num"' : '') + '>' + cell(row[at], kind, viewer) + '</td>').join('') + '</tr>').join('');
   const changed = rows.filter(row => row[2]).length;
   return '<div class="mod-table" data-mod-list="' + escape(name) + '"><p class="mod-table-count">' + number.format(rows.length - changed) + ' new, ' + number.format(changed) +
     ' changed from the base game.</p><table><thead><tr>' + head + '</tr></thead><tbody>' + body + '</tbody></table></div>';
+}
+
+function cell(value, kind, viewer) {
+  if (kind === 'number') return escape(amount(value));
+  if (kind !== 'towns') return escape(value);
+  const more = value.at(-1), towns = value.slice(0, -1);
+  return towns.map(([id, name]) => '<a href="' + escape(viewer(id)) + '">' + escape(name) + '</a>').join(', ') + (more ? ' and ' + number.format(more) + ' more' : '');
 }
 
 export function countsHtml(mine) {

@@ -65,11 +65,16 @@ The tables of [`/events`](../src/content/articles/gameplay/events/events.md) (wh
 | `public/fcs-viewer/mods/<id>/<Type>.json` | the type's entries; a changed base game entry has only the values the mod changes, with the base game's in `base`, and the links it takes out in `removed` |
 | `src/data/mods/<id>.json` | the counts and tables of the mod's page (`src/lib/mod-pages.mjs`) |
 
-Made from the mod's `.mod` file and the base game data above, with no Kenshi install:
+Made from the mod's `.mod` file, the level files (base game first, then the mod's) and the base game data above:
 
 ```
-node scripts/mod-data/build.mjs <id> "<Workshop folder>/<item>/<name>.mod"
+node scripts/mod-data/build.mjs <id> "<Workshop folder>/<item>/<name>.mod" "<Kenshi>/data/newland/leveldata/Newwworld/leveldata.level" "<Kenshi>/data/newland/leveldata/rebirth/leveldata.level" "<Kenshi>/data/newland/leveldata/Dialogue/leveldata.level" "<Workshop folder>/<item>/leveldata/leveldata.level"
 ```
+
+Where things are found (`scripts/mod-data/places.mjs`): a character, squad or item lists the placed towns whose squads have it (`found`: town, squad, and
+how: with the squad, sold by its traders, or carried), and `places` in `index.json` gives each such town's distance and direction from the nearest base
+game town. Towns are placed by the level files' town list; an override town lies where the town it stands for lies. Characters that arrive with world
+events or faction campaigns are not found anywhere.
 
 Left out, as for the base game: dialogue lines, their conditions and effects, and word swaps. Also left out: pictures, and the objects placed in towns and
 buildings. A mod's data is read only from its own file, so an entry it changes is compared with the base game data of this site. Run it again when the mod

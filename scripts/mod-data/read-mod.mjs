@@ -1,4 +1,4 @@
-// Reads a Kenshi .mod file (FCS file types 16 and 17) into its records. Layout: MeitouClient docs/formats/fcs-mod.md.
+// Reads a Kenshi .mod or .level file (FCS file types 15, 16 and 17) into its records. Layout: MeitouClient docs/formats/fcs-mod.md.
 import {typeName} from './record-types.mjs';
 
 /** A reference whose three values are all int.MaxValue removes its target from the list. */
@@ -17,6 +17,7 @@ export function readMod(bytes) {
 
   const fileType = int();
   if (fileType === 17) { const length = uint(); at += length; }
+  else if (fileType === 15) { /* a level file: no metadata */ }
   else if (fileType === 16) { int(); string(); string(); string(); string(); }
   else throw Error('Unknown .mod file type ' + fileType);
   int();
@@ -39,12 +40,11 @@ export function readMod(bytes) {
       for (let n = int(); n > 0; n--) entries.push([string(), int(), int(), int()]);
     }
     for (let n = int(); n > 0; n--) {
-      string();
-      const target = string(), position = [float(), float(), float()];
+      const id = string(), target = string(), position = [float(), float(), float()];
       at += 16;
       const states = [];
       for (let s = int(); s > 0; s--) states.push(string());
-      record.instances.push([target, ...position]);
+      record.instances.push({id, target, position});
     }
     const earlier = records.get(record.id);
     if (earlier) merge(earlier, record); else records.set(record.id, record);
@@ -73,6 +73,11 @@ export function merge(earlier, later) {
       else current.push(entry);
     }
   }
-  earlier.instances.push(...later.instances);
+  // A later instance replaces an earlier one of its id; an empty target deletes it (MeitouClient docs/formats/zones.md).
+  for (const instance of later.instances) {
+    const at = earlier.instances.findIndex(e => e.id === instance.id);
+    if (at >= 0) earlier.instances.splice(at, 1);
+    if (instance.target) earlier.instances.push(instance);
+  }
   if (later.flags & 2) earlier.name = later.name;
 }
