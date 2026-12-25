@@ -1,23 +1,29 @@
 // Writes a mod's data for the data viewer and its wiki page:
-// node scripts/mod-data/build.mjs <mod id> <path to the .mod file> <level files, base game first, in load order...>
+// node scripts/mod-data/build.mjs <mod id> [--under <a .mod it is built on>]... <its .mod files, in load order...> <level files, base game first, in load order...>
+// --under names the mods it needs loaded first: what it changes in them is shown as a change, against them on top of the base game.
 // The mod must be listed in src/lib/fcs-mods.mjs. See docs/fcs-viewer.md "Mods".
 import fs from 'node:fs';
 import path from 'node:path';
-import {readMod,removes} from './read-mod.mjs';
+import {readMod,removes,merge} from './read-mod.mjs';
 import {townPositions,mergedReferences,foundAt,near} from './places.mjs';
 import {mods} from '../../src/lib/fcs-mods.mjs';
 import {typeLabels} from '../../src/lib/fcs-types.mjs';
 import {thumbFrom,iconFirst} from '../fcs-export/picture-files.mjs';
 
-const [modId, modFile, ...levelFiles] = process.argv.slice(2);
+const [modId, ...args] = process.argv.slice(2);
 const mod = mods.find(m => m.id === modId);
-if (!mod || !modFile || !levelFiles.length) throw Error('Usage: node scripts/mod-data/build.mjs <' + mods.map(m => m.id).join('|') + '> <file.mod> <leveldata.level files...>');
+const underFiles = args.flatMap((arg, i) => args[i - 1] === '--under' ? [arg] : []);
+const modFiles = args.filter((arg, i) => arg !== '--under' && args[i - 1] !== '--under' && arg.endsWith('.mod'));
+const levelFiles = args.filter(arg => arg.endsWith('.level'));
+if (!mod || !modFiles.length || !levelFiles.length) throw Error('Usage: node scripts/mod-data/build.mjs <' + mods.map(m => m.id).join('|') + '> [--under <file.mod>]... <file.mod>... <leveldata.level files...>');
 
 const baseFolder = 'public/fcs-viewer/data', outFolder = path.join('public/fcs-viewer/mods', mod.id), pageFile = path.join('src/data/mods', mod.id + '.json');
 // What characters say is left out, as for the base game (docs/fcs-viewer.md "Limits").
 const spoken = new Set(['DialogueLine', 'DialogAction', 'WordSwaps']);
 
-const all = readMod(fs.readFileSync(modFile));
+const all = readMods(modFiles);
+/** The mods it is built on, merged in load order: what they make or change counts as there before it. */
+const under = readMods(underFiles);
 const baseIndex = JSON.parse(fs.readFileSync(path.join(baseFolder, 'index.json'), 'utf8'));
 const baseRows = new Map(baseIndex.records.map(row => [row[0], row]));
 const baseTypes = {};
@@ -27,7 +33,11 @@ const kept = [...all.values()].filter(record => typeLabels[record.type] && !spok
 /** The types whose entries say where they are found. */
 const findable = new Set(['Character', 'AnimalCharacter', 'SquadTemplate', 'Weapon', 'Crossbow', 'Armour', 'Item', 'LimbReplacement', 'Container', 'MapItem', 'Blueprint']);
 const isSpoken = id => spoken.has(all.get(id)?.type);
-const nameOf = id => all.get(id)?.name || baseRows.get(id)?.[1] || '';
+const nameOf = id => all.get(id)?.name || under.get(id)?.name || baseRows.get(id)?.[1] || '';
+/** Whether the record was there before the mod: in the base game or in a mod it is built on. */
+const changes = id => baseRows.has(id) || under.has(id);
+/** Whether the record was made in one of the mod's own files. */
+const ownFile = id => [mod.file].flat().some(file => id.endsWith('-' + file));
 const entries = new Map(kept.map(record => [record.id, entry(record)]));
 addLinkedFrom();
 const places = addPlaces();
@@ -35,12 +45,29 @@ const thumbs = addPictures();
 writeViewerData();
 writePageData();
 
+/** .mod files merged in load order (read-mod.mjs merge). */
+function readMods(files) {
+  const out = new Map();
+  for (const file of files) for (const [id, record] of readMod(fs.readFileSync(file))) {
+    if (out.has(id)) merge(out.get(id), record);
+    else out.set(id, record);
+  }
+  return out;
+}
+
+/** A record's values before the mod: the base game's with those of the mods it is built on on top. */
+function before(record) {
+  const base = baseRows.has(record.id) ? baseEntry(record.type, record.id) : null, lower = under.get(record.id);
+  if (!base && !lower) return null;
+  return {fields: {...base?.fields, ...lower?.fields}, paths: {...base?.paths, ...lower?.paths}};
+}
+
 function same(a, b) { return JSON.stringify(a) === JSON.stringify(b); }
 function readJson(file) { return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : null; }
 
 /** A record as the viewer shows it: a changed base game record keeps only what the mod changes, with the base game's values beside them. */
 function entry(record) {
-  const base = baseRows.has(record.id) ? baseEntry(record.type, record.id) : null;
+  const base = before(record);
   const out = {files: [origin(record.id)], fields: {}, paths: {}, references: {}};
   if (base) out.base = {};
   for (const [key, value] of Object.entries(record.fields)) {
@@ -75,10 +102,10 @@ function addLinkedFrom() {
 function addPlaces() {
   for (const type of baseIndex.types) baseEntry(type, '');
   const baseIds = baseIndex.records.map(row => row[0]);
-  const ids = [...new Set([...baseIds, ...kept.map(record => record.id)])];
+  const ids = [...new Set([...baseIds, ...under.keys(), ...kept.map(record => record.id)])];
   const baseRefs = id => baseRows.has(id) ? baseEntry(baseIndex.types[baseRows.get(id)[2]], id)?.references : null;
   const merged = new Map();
-  const references = id => merged.get(id) ?? merged.set(id, mergedReferences(baseRefs(id), all.get(id)?.references)).get(id);
+  const references = id => merged.get(id) ?? merged.set(id, mergedReferences(mergedReferences(baseRefs(id), under.get(id)?.references), all.get(id)?.references)).get(id);
   const positions = townPositions(levelFiles.map(file => readMod(fs.readFileSync(file))), references);
   const wanted = kept.filter(record => findable.has(record.type)).map(record => record.id);
   const found = foundAt(ids, references, positions, wanted);
@@ -117,7 +144,7 @@ function writeViewerData() {
   fs.rmSync(outFolder, {recursive: true, force: true});
   fs.mkdirSync(outFolder, {recursive: true});
   const types = [...new Set(kept.map(record => record.type))].sort((a, b) => Object.keys(typeLabels).indexOf(a) - Object.keys(typeLabels).indexOf(b));
-  const rows = kept.map(record => [record.id, nameOf(record.id), types.indexOf(record.type), thumbs.get(record.id) ?? null, baseRows.has(record.id) ? 1 : 0])
+  const rows = kept.map(record => [record.id, nameOf(record.id), types.indexOf(record.type), thumbs.get(record.id) ?? null, changes(record.id) ? 1 : 0])
     .sort((a, b) => a[1].localeCompare(b[1], 'en') || a[0].localeCompare(b[0], 'en'));
   fs.writeFileSync(path.join(outFolder, 'index.json'), JSON.stringify({mod: mod.id, types, records: rows, places: places.places}));
   for (const type of types) {
@@ -130,13 +157,13 @@ function writeViewerData() {
 /** What the mod's wiki page lists: counts by type, the mods merged into it, and the tables under its section headings. */
 function writePageData() {
   const counts = {};
-  for (const record of kept) (counts[record.type] ??= [0, 0])[baseRows.has(record.id) ? 1 : 0]++;
+  for (const record of kept) (counts[record.type] ??= [0, 0])[changes(record.id) ? 1 : 0]++;
   const merged = {};
-  for (const record of kept) if (!baseRows.has(record.id) && !record.id.endsWith('-' + mod.file)) merged[origin(record.id).replace(/\.mod$/, '')] = (merged[origin(record.id).replace(/\.mod$/, '')] ?? 0) + 1;
-  // A changed record's values are the base game's with the mod's on top.
-  const values = record => ({...(baseRows.has(record.id) ? baseEntry(record.type, record.id)?.fields : {}), ...record.fields});
+  for (const record of kept) if (!changes(record.id) && !ownFile(record.id)) merged[origin(record.id).replace(/\.mod$/, '')] = (merged[origin(record.id).replace(/\.mod$/, '')] ?? 0) + 1;
+  // A changed record's values are those before it with the mod's on top.
+  const values = record => ({...before(record)?.fields, ...record.fields});
   const linked = (record, list) => (record.references[list] ?? []).find(([target, ...v]) => !removes(v))?.[0];
-  const row = (record, ...cells) => [record.id, nameOf(record.id), baseRows.has(record.id) ? 1 : 0, ...cells, merged[origin(record.id).replace(/\.mod$/, '')] ? origin(record.id).replace(/\.mod$/, '') : ''];
+  const row = (record, ...cells) => [record.id, nameOf(record.id), changes(record.id) ? 1 : 0, ...cells, merged[origin(record.id).replace(/\.mod$/, '')] ? origin(record.id).replace(/\.mod$/, '') : ''];
   const of = (...types) => kept.filter(record => types.includes(record.type) && nameOf(record.id));
   const byName = rows => rows.sort((a, b) => a[1].localeCompare(b[1], 'en'));
   const byValue = rows => rows.sort((a, b) => (b[4] ?? 0) - (a[4] ?? 0) || a[1].localeCompare(b[1], 'en'));
