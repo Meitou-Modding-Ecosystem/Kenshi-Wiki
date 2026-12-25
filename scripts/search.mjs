@@ -42,7 +42,7 @@ if(utilityStage>=4){
   await indexPages(pages,language,'dist/'+code+'/pagefind',searchFragments);console.log('Pagefind indexed '+pages.length+' pages in '+name+'.');
  }
  }finally{await pagefind.close();}
- assert.equal(records.length,atlas.searchTitles.length);
+ assert.equal(records.length,atlas.searchTitles.filter(([,path])=>!path.includes('#')).length);
  fs.mkdirSync('reports/utilities',{recursive:true});fs.writeFileSync('reports/utilities/search-coverage.json',JSON.stringify({version:'1.6.0',language:'Shared English-controls index includes Turkish text verbatim; Turkish stemming is not claimed.',indexed:records.length,excluded:['navigation','source controls','maintenance entries and history','categories','Home','search','random','404'],records,random:{count:randomPaths(atlas).length,paths:randomPaths(atlas),excludedCategories:['Removed Content','Candidates for deletion']}},null,2)+'\n');
  console.log('Pagefind indexed '+records.length+' canonical pages.');
 }

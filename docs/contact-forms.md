@@ -33,7 +33,7 @@ To turn the form off, set `WIKI_CONTACT_ENABLED` to `false` and rerun Deploy. Th
 
 ## Runtime and privacy
 
-Astro stays static. Cloudflare runs the Worker first only for `/api/contact`; every other request goes to `ASSETS.fetch`, keeping redirects and 404s.
+Astro stays static. Cloudflare runs the Worker first only for `/api/contact` and serves every file and redirect without it. A request that names no file reaches the Worker too: it answers with the new address of an article that [shares a page](merged-pages.md) or with the 404 page.
 
 - The handler accepts same-origin JSON POSTs, rejects unknown fields and uploads, and caps a request at 64 KiB. Field limits: reply email 254 characters, preferred credit 100, affected references 4,000, explanation 10,000, verification token 2,048. The copyright form requires affected references.
 - Turnstile Siteverify must succeed with the configured hostname and the form's action (`wiki_contact` or `wiki_copyright`). A honeypot adds basic protection. There is no rate limiter or exactly-once guarantee.

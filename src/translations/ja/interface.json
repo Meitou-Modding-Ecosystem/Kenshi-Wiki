@@ -1479,7 +1479,16 @@
   "Rusting Blade": "錆びかけの刃",
   "Refitted Blade": "修理された刃",
   "Old Refitted Blade": "古い修理された刃",
-  "Main Page": "メインページ"
+  "Main Page": "メインページ",
+  "World states": "ワールドステート",
+  "Weakened": "弱体化",
+  "Sources of the articles on this page": "このページにある各記事の出典",
+  "Edit this section": "この節を編集",
+  "All research": "すべての研究",
+  "Branch": "分野",
+  "Outpost Type": "アウトポストのタイプ",
+  "Harpoon Turrets": "ハープーン砲台",
+  "Wells": "井戸"
  },
  "patterns": [
   [

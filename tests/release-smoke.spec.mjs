@@ -1,3 +1,4 @@
+import {merges} from '../src/lib/merged-pages.mjs';
 import {test,expect} from '@playwright/test';
 import {load} from 'cheerio';
 
@@ -16,8 +17,8 @@ for(const phone of [false,true])for(const theme of ['light','dark'])test('deploy
  await expect(page.locator('h1')).toHaveText('Catun');
  await expect(page.locator('html')).toHaveAttribute('data-theme',theme);
  await expect(page.locator('link[rel=canonical]')).toHaveAttribute('href','https://kenshiwiki.com/catun');
- await expect(page.locator('.factbox')).toContainText('Bonefields');
- await expect(page.getByRole('link',{name:'Recorded Markdown'})).toHaveAttribute('href',/github\.com\/Meitou-Modding-Ecosystem\/Kenshi-Wiki\/blob\/[a-f0-9]{40}\//);
+ await expect(page.locator('.opening .factbox')).toContainText('Bonefields');
+ await expect(page.locator('.source-links').getByRole('link',{name:'Recorded Markdown'})).toHaveAttribute('href',/github\.com\/Meitou-Modding-Ecosystem\/Kenshi-Wiki\/blob\/[a-f0-9]{40}\//);
  if(process.env.WIKI_EDIT_BRANCH){if(phone){await page.locator('#wiki-tools > summary').click();await expect(page.locator('.small-tools').getByRole('link',{name:'Edit on GitHub',exact:true})).toHaveAttribute('href',/\/edit\/main\/src\/content\/articles\/locations\/towns\/catun\.md$/);await page.keyboard.press('Escape');}
  else await expect(page.locator('.wide-tools').getByRole('link',{name:'Edit on GitHub',exact:true})).toHaveAttribute('href',/\/edit\/main\/src\/content\/articles\/locations\/towns\/catun\.md$/);}
  if(phone){await page.locator('#toggle-navigation').click();await page.keyboard.press('Escape');await expect(page.locator('#toggle-navigation')).toBeFocused();}
@@ -39,7 +40,7 @@ test('deployed title search, full-text index and random navigation',async({page,
  await page.locator('#query').press('ArrowDown');await page.locator('#query').press('Enter');await expect(page).toHaveURL(/\/beep$/);
  await page.goto('/search?q=armour&fulltext=1');await expect(page.locator('.search-results>li')).toHaveCount(20);
  const random=load(await(await request.get('/random')).text()),pool=JSON.parse(random('#random-pool').text());
- expect(pool.length).toBeGreaterThan(2000);expect(new Set(pool).size).toBe(pool.length);
+ expect(pool.length).toBeGreaterThan(1500);expect(pool.filter(path=>merges.members.has(path))).toEqual([]);expect(new Set(pool).size).toBe(pool.length);
  await page.goto('/random');await expect(page).not.toHaveURL(/\/random$/);
  expect(pool).toContain(new URL(page.url()).pathname);
 });

@@ -1,3 +1,4 @@
+import {at} from './addresses.mjs';
 import {test,expect} from '@playwright/test';
 import {load} from 'cheerio';
 import {snapshot,origin} from '../src/lib/catalog.mjs';
@@ -22,7 +23,7 @@ test('the faction index keeps every registered member and activates incoming ali
   const paths=new Set(snapshot.articles.filter(a=>local.has(a.id)).map(a=>a.path));
   for(const rule of snapshot.redirects.filter(rule=>paths.has(rule.to))) {
     const res=await request.get(rule.from,{maxRedirects:0});
-    expect(res.status()).toBe(rule.status);expect(new URL(res.headers().location,origin).pathname).toBe(rule.to);
+    expect(res.status()).toBe(rule.status);expect(res.headers().location.replace(origin,'')).toBe(at(rule.to));
   }
   if(checkpoint.included===roster.batches.length)expect($('[data-member][href^="https://kenshiwiki.com"]').length).toBe(0);
 });

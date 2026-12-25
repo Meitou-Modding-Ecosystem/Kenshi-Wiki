@@ -1,3 +1,4 @@
+import {merges} from '../src/lib/merged-pages.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {handleContact,verifyTurnstile,emailFor,providerCode} from '../src/worker/contact.mjs';
@@ -108,7 +109,7 @@ test('packaged Worker starts with the CLI upload entry name and keeps intake dis
  const root=mkdtempSync(resolve('reports/contact-package-'));
  let runtime;
  try {
-  for(const name of ['worker/index.mjs','worker/contact.mjs','contact/policy.mjs']){
+  for(const name of ['worker/index.mjs','worker/contact.mjs','worker/pages.mjs','contact/policy.mjs']){
    const target=join(root,'src',name);mkdirSync(dirname(target),{recursive:true});copyFileSync(join('src',name),target);
   }
   const manifest=await packageContact(root),bundle=getWorkerBundleDir(root);
@@ -130,7 +131,7 @@ test('packaged Worker starts with the CLI upload entry name and keeps intake dis
   runtime=new Miniflare({host:'127.0.0.1',port:0,cf:false,enableDevRegistry:false,logRequests:false,
    workers:[{config:{name:'contact-package-test',compatibilityDate:'2026-11-07',env:config,
     manifest:{mainModule:uploadEntry,modulesRoot:bundle,modules},
-    assets:{directory:assets,hasUserWorker:true,runWorkerFirst:['/api/contact'],htmlHandling:'drop-trailing-slash',notFoundHandling:'404-page'}}}]
+    assets:{directory:assets,hasUserWorker:true,runWorkerFirst:['/api/contact'],htmlHandling:'drop-trailing-slash',notFoundHandling:'none'}}}]
   });
   await runtime.ready;
   assert.equal((await runtime.dispatchFetch('https://kenshiwiki.com/api/contact')).status,405);
@@ -139,5 +140,12 @@ test('packaged Worker starts with the CLI upload entry name and keeps intake dis
   const home=await runtime.dispatchFetch('https://kenshiwiki.com/');assert.equal(home.status,200);assert.match(await home.text(),/Static asset remains available/);
   assert.equal((await runtime.dispatchFetch('https://kenshiwiki.com/old',{redirect:'manual'})).status,301);
   for(const method of ['GET','HEAD'])assert.equal((await runtime.dispatchFetch('https://kenshiwiki.com/nested/missing',{method})).status,404);
+  assert.match(await(await runtime.dispatchFetch('https://kenshiwiki.com/nested/missing')).text(),/Missing page/);
+  // An article that shares a page now keeps its old address, in every language.
+  const [{from,path}]=merges.members.values();
+  for(const language of ['','/ru','/zh']){
+   const moved=await runtime.dispatchFetch('https://kenshiwiki.com'+language+from+'?q=1',{redirect:'manual'});
+   assert.equal(moved.status,301);assert.equal(moved.headers.get('location'),language+path.replace('#','?q=1#'));
+  }
  } finally {await runtime?.dispose();rmSync(root,{recursive:true,force:true});}
 });

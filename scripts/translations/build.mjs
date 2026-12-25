@@ -4,9 +4,10 @@ import {dirname} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import assert from 'node:assert/strict';
 import {load} from 'cheerio';
-import {languages,translatedPaths,localPath,pageFile,translationsRoot} from '../../src/lib/languages.mjs';
+import {languages,translatedPaths,localPath,pageFile,pageFiles,translationsRoot} from '../../src/lib/languages.mjs';
 import {isIndexablePath} from '../../src/lib/utility-routes.mjs';
 import {editableSource} from '../../src/lib/page-source.mjs';
+import {merges} from '../../src/lib/merged-pages.mjs';
 import {selfLink,unlinkedHeadings} from '../../src/lib/heading-links.mjs';
 import {eachSegment,replaceSegment,replaceStop,translator,attributes,markupProblem} from './core.mjs';
 
@@ -19,7 +20,7 @@ export function vocabulary(code){
 }
 // Translates one built page. missing lists what stayed English, with whether it is part of the page's own text.
 export function translatePage(html,path,language,words,has=()=>false){
-  const $=load(html),{code,tag}=language,page=read(pageFile(code,path)),find=translator({...words,page,marks:language.marks}),missing=[];
+  const $=load(html),{code,tag}=language,page=Object.assign({},...pageFiles(code,path).reverse().map(read)),find=translator({...words,page,marks:language.marks}),missing=[];
   const own=node=>$(node).closest('main').length>0;
   const lookup=(key,node)=>{
     const translation=find(key);
@@ -97,6 +98,10 @@ function build(){
       const {html,missing,title}=translatePage(fs.readFileSync(builtFile(path),'utf8'),path,language,words,p=>paths.has(p));
       const file=builtFile(localPath(code,path));fs.mkdirSync(dirname(file),{recursive:true});fs.writeFileSync(file,html);
       titles.set(path,title);pages[path]=[...new Set(missing.map(m=>m.key))];
+    }
+    // An article that shares a page is found by its own title.
+    for(const {from,path,host}of merges.members.values())if(paths.has(host)){
+      const own=read(pageFile(code,from)),[title]=home.find(([,at])=>at===path);titles.set(path,translator({...words,page:own,marks:language.marks})(title)??title);
     }
     // A reader can still find pages that are only in English.
     fs.writeFileSync('dist/'+code+'/search-titles.json',JSON.stringify(home.map(([title,path])=>titles.has(path)?[titles.get(path),localPath(code,path)]:[title,path])));

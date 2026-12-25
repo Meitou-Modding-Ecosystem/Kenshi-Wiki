@@ -1,3 +1,4 @@
+import {at} from './addresses.mjs';
 import {editBranch} from './edit-target.mjs';
 import {utilityStage,originalUtilities} from '../src/lib/utility-routes.mjs';
 import {test, expect} from '@playwright/test';
@@ -13,7 +14,7 @@ test('the search title index covers registered addresses and the header follows 
   const response = await request.get('/search-titles.json');
   expect(response.ok()).toBe(true);
   const rows = await response.json();
-  const expected = new Map(snapshot.articles.map(a => [a.path,a.title]));
+  const expected = new Map(snapshot.articles.map(a => [at(a),a.title]));
   for (const [path,title] of [['/pages-needing-work','Pages needing work'],['/about-kenshi','About Kenshi'],['/contributors','Contributors'],['/gameplay','Gameplay'],['/guides','Guides'],['/modding','Modding']]) expected.set(path,title);
   for(const {path,title} of originalUtilities)expected.set(path,title);
   expect(rows).toHaveLength(snapshot.articles.length+snapshot.portals.length+3+originalUtilities.length);

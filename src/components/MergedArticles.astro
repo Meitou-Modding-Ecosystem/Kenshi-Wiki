@@ -1,0 +1,27 @@
+---
+// The articles that share this page, each a section with its own text, facts and edit link: docs/merged-pages.md.
+import MergedArticle from './MergedArticle.astro';
+import {prepareArticle} from '../lib/article.mjs';
+import {membersOf,scopedId} from '../lib/merged-pages.mjs';
+import {overviewTable,researchTiers} from '../lib/research-page.mjs';
+const {host,wiki}=Astro.props;
+const entry=new Map(wiki.entries.map(e=>[wiki.byId.get(e.data.articleId).formerPath,e]));
+const members=membersOf(host);
+const parts=new Map(host.layout!=='research'?[]:members.flatMap(member=>{
+  const {data,rendered}=entry.get(member.from);if(!data.factGroups)return [];
+  const {intro,body}=prepareArticle(rendered?.html,data,wiki.href);
+  return [[member.from,researchTiers(intro+body,data,member.label,wiki.href)]];
+}));
+// Every level of every technology still in the game, the ones available first on top.
+const level=({cells})=>Number(cells['Tech Level']);
+const research=host.groups.flatMap(({top,members})=>members.flatMap(member=>entry.get(member.from).data.categories.includes('Removed Content')?[]:(parts.get(member.from)?.tiers??[]).map(tier=>({...tier,anchor:tier.id?scopedId(member.anchor,tier.id):member.anchor,branch:top}))))
+  .sort((a,b)=>level(a)-level(b)||a.name.localeCompare(b.name,'en',{numeric:true}));
+---
+{research.length>0 && <section class="merged-group" aria-labelledby={host.overview.id}><h2 id={host.overview.id} tabindex="-1">{host.overview.heading}</h2>
+  <Fragment set:html={overviewTable(research)}/>
+</section>}
+{host.groups.map(group=><section class="merged-group" aria-labelledby={group.id ?? group.top?.anchor}>
+  {group.heading && <h2 id={group.id} tabindex="-1">{group.heading}</h2>}
+  {group.top && <MergedArticle member={group.top} entry={entry.get(group.top.from)} {wiki} layout={host.layout} tiers={parts.get(group.top.from)}/>}
+  {group.members.map(member=><MergedArticle {member} entry={entry.get(member.from)} {wiki} layout={host.layout} tiers={parts.get(member.from)}/>)}
+</section>)}

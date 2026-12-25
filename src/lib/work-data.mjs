@@ -5,11 +5,13 @@ import {discover,extractPage} from '../../scripts/gaps/core.mjs';
 import {resolveWorkFindings} from './work-findings.mjs';
 import {projectWorkIndex} from './work-index.mjs';
 import {prepareArticle} from './article.mjs';
+import {buildCatalog,effectiveSnapshot} from './catalog.mjs';
 const get=p=>JSON.parse(readFileSync(p));
 let pending;
 export function readWorkIndex(wiki){return pending??=loadWorkIndex(wiki);}
 async function loadWorkIndex(wiki){
- const atlas=wiki,baseline=get('conversion/gaps/source.json'),curated=get('conversion/gaps/register.json'),reviews=get('conversion/reviews.json').articles;
+ // The recorded findings name the articles' own addresses, also of those that share a page now.
+ const atlas=buildCatalog(wiki.entries,effectiveSnapshot,[],{hosts:new Map(),members:new Map()}),baseline=get('conversion/gaps/source.json'),curated=get('conversion/gaps/register.json'),reviews=get('conversion/reviews.json').articles;
  curated.findings.push(...get('conversion/utilities/gap-findings.json').findings);
  let pages=baseline.pages;
  if(existsSync('conversion/pr-44/gap-source.json')&&atlas.byId.has('modding/meitou/code-mod-hooks')){
@@ -34,5 +36,5 @@ async function loadWorkIndex(wiki){
  const findings=resolveWorkFindings({curated,detected,baseline,sourcePages,sourceByPath,redirects,atlas,local,assetExists,assetBytes:p=>readFileSync(publicFile(p)),familyOf});
  const formattedIds=new Set(Object.keys(families).flatMap(f=>[...selectedIds(f)]));
  const resolutionHistory=get('conversion/gaps/resolutions.json').records;
- return {...projectWorkIndex({atlas,findings,reviews,formattedIds,resolutionHistory,familyOf}),sourcePages};
+ return {...projectWorkIndex({atlas:wiki,findings,reviews,formattedIds,resolutionHistory,familyOf}),sourcePages};
 }

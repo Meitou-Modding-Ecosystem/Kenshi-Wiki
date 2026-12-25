@@ -1,3 +1,4 @@
+import {at} from './addresses.mjs';
 import {test,expect} from '@playwright/test';
 import {snapshot, origin} from '../src/lib/catalog.mjs';
 import {includedIds, geographyIds, checkpoint, roster} from '../scripts/geography/batches.mjs';
@@ -10,7 +11,7 @@ test('geography aliases and public paths resolve on the static server',async({re
   for(const rule of rules){
     const res=await request.get(rule.from,{maxRedirects:0});
     expect(res.status(),rule.from).toBe(rule.status);
-    expect(new URL(res.headers().location,origin).pathname).toBe(rule.to);
+    expect(res.headers().location.replace(origin,'')).toBe(at(rule.to));
   }
   if(checkpoint.included===roster.batches.length) {
     expect(geographyIds.size).toBe(382);
@@ -30,12 +31,16 @@ for(const phone of [false,true]) test('Catun journey and original geography book
   test.skip(!includedIds.has('catun/fishmen'));
   await page.setViewportSize(phone?{width:390,height:844}:{width:1440,height:900});
   await page.goto('/category/locations');
-  await page.locator('[data-member="/catun/fishmen"]').focus();
+  await page.locator('[data-member="/catun#fishmen"]').focus();
   await page.keyboard.press('Enter');
-  await expect(page).toHaveURL(/\/catun\/fishmen$/);
-  await expect(page.locator('.factbox')).toContainText('1533709-__world reactions Slavers.mod');
-  await expect(page.locator('.lead-text')).toContainText('Every building is destroyed');
-  await page.locator('.lead-text a[href="/catun"]').click();
+  await expect(page).toHaveURL(/\/catun#fishmen$/);
+  const fishmen=page.locator('[data-merged="catun/fishmen"]');
+  await expect(fishmen.getByRole('heading',{name:'Fishmen',exact:true})).toBeInViewport();
+  await expect(fishmen.locator('.factbox')).toContainText('1533709-__world reactions Slavers.mod');
+  await expect(fishmen).toContainText('Every building is destroyed');
+  // Its former address still opens the section.
+  await page.goto('/catun/fishmen');
+  await expect(page).toHaveURL(/\/catun#fishmen$/);
   await page.locator('.lead-text a[href="/bonefields"]').first().click();
   await expect(page.locator('.opening-copy .quote figcaption')).toContainText('Skeleton');
   await expect(page.locator('.factbox a:not(.self-link)')).toHaveCount(9);
@@ -83,9 +88,11 @@ test('Bad Teeth retains its five override destinations in source priority order'
   await page.goto('/bad-teeth#town-overrides');
   const rule=page.locator('#town-overrides ~ ul').first().getByRole('link');
   expect(await rule.evaluateAll(as=>as.map(a=>a.getAttribute('href')))).toEqual(
-    ['half-destroyed','destroyed','shek-kingdom','krals-chosen','united-cities'].map(s=>'/bad-teeth/'+s));
+    ['half-destroyed','destroyed','shek-kingdom','krals-chosen','united-cities'].map(s=>'/bad-teeth#'+s));
   await rule.nth(2).press('Enter');
-  await expect(page.locator('h1')).toHaveText('Bad Teeth/Shek Kingdom');
+  await expect(page.locator('h1')).toHaveText('Bad Teeth');
+  await expect(page).toHaveURL(/\/bad-teeth#shek-kingdom$/);
+  await expect(page.locator('#shek-kingdom')).toBeInViewport();
 });
 
 for (const phone of [false, true]) for (const theme of ['light', 'dark']) {

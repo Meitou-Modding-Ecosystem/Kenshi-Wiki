@@ -380,3 +380,24 @@
 .game-data-events td p, .game-data-events th p { margin: 0 0 .35em }
 .game-data-events .event-from { font-weight: 400; font-size: .9em }
 @media (max-width: 760px) { .game-data-events .table-scroll table { min-width: 54rem } }
+
+/* Articles that share a page */
+.merged-article { display: flow-root; margin-top: 22px; border-top: 1px solid var(--edge) }
+.merged-article > :is(h2,h3) { margin-top: 14px; border-bottom: 0 }
+.merged-article > h2 { font-size: 20px }
+.merged-article :is(h4,h5,h6) { margin: 14px 0 6px; color: inherit; font-size: 15px }
+.merged-article h4 { font-size: 16px }
+.merged-facts { margin: 0 0 12px }
+.merged-facts > * + * { margin-top: 12px }
+.merged-article .merged-facts .factbox { grid-column: auto; grid-row: auto }
+.merged-edit { margin: 4px 0 12px; font-size: 13px }
+.merged-sources { margin: 14px 0; font-size: 14px }
+.merged-sources ul { padding-left: 1.2em }
+@media (min-width: 761px) { .merged-facts { float: right; width: clamp(255px, 22vw, 320px); margin: 0 0 14px 20px } }
+@media print { .merged-edit { display: none } .merged-article { break-inside: auto } }
+.merged-articles .table-scroll :is(.research-overview,.research-table) { width: 100%; max-width: none }
+.merged-articles .research-table :is(td,th) :is(p,ul) { margin: 0 }
+.merged-articles .research-table ul { padding-left: 1.1em }
+.merged-articles .research-table td { vertical-align: top }
+.merged-group > h2 + .merged-article { margin-top: 0; border-top: 0 }
+.merged-article .factbox :is(h4,h5,h6) { margin: 0; padding: 6px 11px; background: var(--chrome); border-block: 1px solid var(--edge); font-size: 14px; text-align: center }

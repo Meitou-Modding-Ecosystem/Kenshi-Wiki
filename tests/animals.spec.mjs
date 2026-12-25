@@ -1,3 +1,4 @@
+import {at,shown} from './addresses.mjs';
 import {test,expect} from '@playwright/test';
 import {load} from 'cheerio';
 import {readFileSync} from 'node:fs';
@@ -8,7 +9,7 @@ const included=selectedIds('animals'),proof=JSON.parse(readFileSync('conversion/
 test('Animals membership, original bookmarks, reused IDs and redirects agree',async({request})=>{
  test.skip(!included.size);
  const $=load(await(await request.get('/category/animals')).text());
- expect($('[data-member]').toArray().map(e=>e.attribs['data-member']).sort()).toEqual(snapshot.articles.filter(a=>roster.members.includes(a.id)).map(a=>a.path).sort());
+ expect($('[data-member]').toArray().map(e=>e.attribs['data-member']).sort()).toEqual(snapshot.articles.filter(a=>roster.members.includes(a.id)).map(at).sort());
  for(const article of snapshot.articles.filter(a=>roster.members.includes(a.id)))expect($('[data-member="'+article.path+'"]').attr('href')).toBe((expectedIds.has(article.id)?'':origin)+article.path);
  for(const id of included){const article=snapshot.articles.find(a=>a.id===id),html=load(await(await request.get(article.path)).text()),ids=html('[id]').toArray().map(e=>e.attribs.id);for(const fragment of proof.articles[id].ids)expect(ids,id+'#'+fragment).toContain(fragment);}
  for(const [from,to,id] of [['/dog','/bonedog','bonedog'],['/land-bats','/landbat','landbat']])if(included.has(id)){const r=await request.get(from,{maxRedirects:0});expect(r.status()).toBe(301);expect(new URL(r.headers().location,origin).pathname).toBe(to);}

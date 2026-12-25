@@ -12,6 +12,7 @@ import {verifyGeography} from './geography/verify.mjs';
 import {verifyFactions} from './factions/verify.mjs';
 import {verifyFamily} from './conversion/verify.mjs';
 import {selectedIds} from './conversion/batches.mjs';
+import {checkMergedSources} from './ci/current-core.mjs';
 import {reportGaps} from './gaps/report.mjs';
 import factionNotes from '../conversion/factions/notes.json' with {type:'json'};
 import {includedIds as factionIds, frozenEvidence as factionEvidence} from './factions/batches.mjs';
@@ -68,7 +69,7 @@ const htmlFile = p => path.join('dist', p==='/'?'index.html':p.slice(1)+'.html')
 const routes=[];
 const external=new Map();
 function record(kind,url,details={}) {
-  const built=atlas.local.has(url) && existsSync(htmlFile(url));
+  const page=kind==='article'?url.split('#')[0]:url,built=atlas.local.has(page) && existsSync(htmlFile(page));
   routes.push({kind,path:url,status:built?'preserved locally':'awaiting conversion',...details});
 }
 for (const a of atlas.byId.values()) {
@@ -82,7 +83,10 @@ for (const a of atlas.byId.values()) {
   }
   let articleSources = [];
   if (a.filePath) {
-    const $ = load(readFileSync(htmlFile(a.path), 'utf8'));
+    const page=a.host??a.path, $ = load(readFileSync(htmlFile(page), 'utf8'));
+    if(a.host) {
+      if(!checkMergedSources($,page,atlas,process.env.WIKI_EDIT_BRANCH?.trim()).includes(a)) throw Error('Section missing for '+a.id);
+    } else {
     if ($('article[data-article-id]').attr('data-article-id') !== a.id) throw Error('Rendered ID differs for '+a.path);
     const editFiles = $('.edit-file code').toArray();
     const edits = $('a').filter((_, el) => $(el).text() === 'Edit on GitHub').toArray();
@@ -93,7 +97,8 @@ for (const a of atlas.byId.values()) {
     const expectedLinks=[original.markdown,original.history,correctionLink(origin+a.path)];
     const renderedLinks=$('.source-links a').toArray().map(el=>$(el).attr('href'));
     if (renderedLinks.length!==expectedLinks.length || renderedLinks.some((url,i)=>url!==expectedLinks[i])) throw Error('Source history or correction address differs for '+a.id);
-    articleSources = $('#source-history').nextUntil('h2').find('a[href]').toArray().map(el=>({
+    }
+    articleSources = (a.host?$('[data-source-of]').filter((_,el)=>el.attribs['data-source-of']===a.id):$('#source-history').nextUntil('h2')).find('a[href]').toArray().map(el=>({
       label:$(el).text(), href:new URL($(el).attr('href'),origin+a.path).href
     }));
   }
@@ -124,7 +129,7 @@ for(const route of workRoutes)record('utility',route.path,{generated:true,noinde
 for(const endpoint of contactEndpoints)routes.push({kind:'endpoint',path:endpoint,status:'preserved locally',method:'POST',disposition:'Private intake; local review uses simulated delivery; live intake remains disabled pending verification'});
 routes.push({kind:'endpoint',path:'/pages-needing-work/index.json',status:'preserved locally',generated:true});
 for (const r of snapshot.redirects) {
-  const present = assetRedirects.some(rule => rule.from === r.from && rule.to === r.to && rule.status === r.status);
+  const present = assetRedirects.some(rule => rule.from === r.from && rule.to === (atlas.redirects.get(r.from) ?? r.to) && rule.status === r.status);
   routes.push({kind:'redirect',path:r.from,to:r.to,httpStatus:r.status,status:present?'preserved locally':'awaiting redirect verification'});
 }
 for(const r of assetRedirects.filter(r=>!snapshot.redirects.some(old=>old.from===r.from)&&!historicalSourceRedirects.some(old=>old.from===r.from)))routes.push({kind:'redirect',path:r.from,to:r.to,httpStatus:r.status,status:'preserved locally',disposition:'retained compatibility alias',evidence:'public/_redirects at rebuild baseline 6f8c6df'});

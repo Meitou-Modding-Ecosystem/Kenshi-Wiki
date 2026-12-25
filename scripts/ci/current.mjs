@@ -6,11 +6,11 @@ import {articleFiles,assetRedirects} from '../article-files.mjs';
 import {recordedSource,editableSource} from '../../src/lib/page-source.mjs';
 import {isIndexablePath,contactEndpoints} from '../../src/lib/utility-routes.mjs';
 import {targetOf,regressions} from '../gaps/core.mjs';
-import {changedTargets,checkDuplicateIds} from './current-core.mjs';
+import {changedTargets,checkDuplicateIds,checkMergedSources,mergedSourcePage} from './current-core.mjs';
 import {read,save} from '../release/common.mjs';
 
 const plan=read('reports/ci/plan.json'),atlas=buildCatalog(articleFiles(),effectiveSnapshot,assetRedirects('public/_redirects'));
-const redirects=new Map(effectiveSnapshot.redirects.map(r=>[r.from,r.to]));
+const redirects=atlas.redirects;
 const source=[...read('conversion/gaps/source.json').pages,...read('conversion/pr-44/gap-source.json').pages];
 const sourceById=new Map(source.map(p=>[p.id,p]));
 const findings=new Map([...read('conversion/gaps/register.json').findings,...read('conversion/pr-44/gap-findings.json').findings,...read('conversion/utilities/gap-findings.json').findings].map(f=>[f.id,f]));
@@ -24,7 +24,7 @@ for(const path of atlas.local){
  const ids=$('[id]').toArray().map(e=>e.attribs.id);
  local.set(path,{id:atlas.articles.get(path)?.id??'route:'+path,path,ids,links,media});
 }
-const changed=new Set(plan.kind==='broad'?[...atlas.local]:plan.articleIds.map(id=>atlas.byId.get(id).path));
+const changed=new Set(plan.kind==='broad'?[...atlas.local]:plan.articleIds.map(id=>atlas.byId.get(id)).map(a=>a.host??a.path));
 const affected=changedTargets(local,changed,redirects),registered=new Set([...atlas.local,...effectiveSnapshot.endpoints,...contactEndpoints]);
 const inherited=[],duplicateIds=[];
 for(const path of affected){
@@ -39,7 +39,8 @@ for(const path of affected){
   assert.ok(hrefs.has(recorded.markdown),'Recorded source '+path);
   assert.ok(hrefs.has(recorded.history),'History '+path);
  }
- for(const problem of regressions(page,sourceById.get(page.id),source,registered,redirects,local,exists)){
+ const members=article?checkMergedSources($,path,atlas,'main'):[];
+ for(const problem of regressions(page,mergedSourcePage(sourceById.get(page.id),members,sourceById,atlas.href),source,registered,redirects,local,exists)){
   const f=findings.get(problem.kind+':'+(problem.kind==='destination'?targetOf(problem.href,path,redirects).path:problem.target));
   assert.equal(problem.origin,'inherited','Introduced '+problem.kind+' '+path+' '+problem.href);
   assert.ok(f&&f.status!=='resolved','Unrecorded or falsely resolved '+path+' '+problem.target);
@@ -47,7 +48,7 @@ for(const path of affected){
  }
  for(const item of page.media){const target=targetOf(item.url,path,redirects);if(target)assert.ok(exists(target.path),'Missing asset '+path+' '+item.url);}
 }
-const categories=plan.kind==='broad'?[...atlas.categories.values()]:[...atlas.categories.values()].filter(c=>c.members.some(a=>changed.has(a.path)));
+const categories=plan.kind==='broad'?[...atlas.categories.values()]:[...atlas.categories.values()].filter(c=>c.members.some(a=>changed.has(a.path.split('#')[0])));
 for(const category of categories){
  const $=documents.get(category.path);
  assert.deepEqual($('[data-member]').map((_,e)=>e.attribs['data-member']).get().sort(),category.members.map(m=>m.path).sort(),category.path);

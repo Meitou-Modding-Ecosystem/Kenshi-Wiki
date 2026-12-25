@@ -1881,7 +1881,16 @@
   "by Cattrina": "від Cattrina",
   "This page is a candidate for deletion.": "Ця сторінка — кандидат на вилучення.",
   "If you disagree with its deletion, please explain why at <1>Category talk:Candidates for deletion</1> or improve the page and remove the <2/> tag.": "Якщо ви не згодні з її вилученням, поясніть чому на <1>Обговоренні категорії:Кандидати на вилучення</1> або покращте сторінку й приберіть тег <2/>.",
-  "Remember to check what links here and <1>the page history</1> before deleting.": "Перед вилученням не забудьте перевірити, що сюди посилається, та <1>історію сторінки</1>."
+  "Remember to check what links here and <1>the page history</1> before deleting.": "Перед вилученням не забудьте перевірити, що сюди посилається, та <1>історію сторінки</1>.",
+  "World states": "Стани світу",
+  "Weakened": "Ослаблений",
+  "Sources of the articles on this page": "Джерела статей на цій сторінці",
+  "Edit this section": "Редагувати цей розділ",
+  "All research": "Усі дослідження",
+  "Branch": "Гілка",
+  "Outpost Type": "Тип форпосту",
+  "Harpoon Turrets": "Гарпунні турелі",
+  "Wells": "Колодязі"
  },
  "patterns": [
   [

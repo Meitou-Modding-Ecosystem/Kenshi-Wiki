@@ -1,0 +1,29 @@
+---
+import GeographyFacts from './GeographyFacts.astro';
+import ScopedSection from './ScopedSection.astro';
+import {prepareArticle} from '../lib/article.mjs';
+import {tierTable,withoutLevelLists} from '../lib/research-page.mjs';
+import {editableSource} from '../lib/page-source.mjs';
+const {member,entry,wiki,layout,tiers}=Astro.props;
+const {data}=entry,{href}=wiki,article=wiki.byId.get(data.articleId),Heading='h'+member.level;
+const prepared=prepareArticle(entry.rendered?.html,data,href),{buildingPanel}=prepared;
+// On the research page a technology's levels are a table of their own, and the page's own table replaces the branches' lists.
+const branch=layout==='research'&&!tiers;
+const intro=tiers?tiers.html:branch?withoutLevelLists(prepared.intro+prepared.body):prepared.intro,body=tiers||branch?'':prepared.body;
+const edit=editableSource(article.filePath,import.meta.env.WIKI_EDIT_BRANCH?.trim());
+---
+<section class:list={['merged-article',data.layout,'imported']} data-merged={article.id} aria-labelledby={member.anchor}>
+  <Heading id={member.anchor} tabindex="-1">{member.label}</Heading>
+  <div data-merged-content><ScopedSection anchor={member.anchor} level={member.level}>
+    {tiers && <Fragment set:html={tierTable(tiers.tiers,member.label)}/>}
+    {!tiers && (data.factGroups || buildingPanel) && <div class="merged-facts">
+      {data.factGroups && <GeographyFacts named={false} title={data.factTitle ?? data.title} groups={data.factGroups} image={data.factImage} caption={data.factCaption} {href}/>}
+      {buildingPanel && <aside class="building-facts" aria-label={data.title+' building properties'} set:html={buildingPanel}/>}
+    </div>}
+    {data.contextNotice && <aside class="historical-notice source-qualification" aria-label="Source context">{data.contextNotice}</aside>}
+    <Fragment set:html={intro}/>
+    {data.recordedItemText && <figure class="recorded-item-text"><figcaption>Recorded item text</figcaption><blockquote class="recorded-item-content">{data.recordedItemText}</blockquote></figure>}
+    <Fragment set:html={body}/>
+  </ScopedSection></div>
+  <p lang="en" class="merged-edit" data-pagefind-ignore>{edit.url ? <a href={edit.url}>Edit this section</a> : <code>{edit.file}</code>}</p>
+</section>
