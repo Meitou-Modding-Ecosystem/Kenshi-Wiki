@@ -76,8 +76,18 @@ how: with the squad, sold by its traders, or carried), and `places` in `index.js
 game town. Towns are placed by the level files' town list; an override town lies where the town it stands for lies. Characters that arrive with world
 events or faction campaigns are not found anywhere.
 
-Left out, as for the base game: dialogue lines, their conditions and effects, and word swaps. Also left out: pictures, and the objects placed in towns and
-buildings. A mod's data is read only from its own file, so an entry it changes is compared with the base game data of this site. Run it again when the mod
+Left out, as for the base game: dialogue lines, their conditions and effects, and word swaps. Also left out: the objects placed in towns and buildings.
+
+Pictures: the exporter draws a mod's with `--mod "<mod name>"` on each of `objects`, `characters` and `heads` (Kenshi with the mod installed; it loads
+the base game and that mod only, and draws only what the mod defines or changes). Then, before `build.mjs`:
+
+```
+node scripts/mod-data/pictures.mjs <id> <out>/objects <out>/characters <out>/heads
+```
+
+It writes the WebP files into `public/fcs-viewer/pictures` (shared with the base game's, which keeps them) and lists them in
+`src/data/mods/<id>.pictures.json`. An entry the mod changes without new art is listed with the base game's picture; one with none borrows one of what
+it is about, as in the base game. The packs take the mods' pictures too. A mod's data is read only from its own file, so an entry it changes is compared with the base game data of this site. Run it again when the mod
 or the base game data changes.
 
 To add a mod: list it in `src/lib/fcs-mods.mjs`, run the script, add its data to `src/lib/mod-pages.mjs`, and write its page with a route in

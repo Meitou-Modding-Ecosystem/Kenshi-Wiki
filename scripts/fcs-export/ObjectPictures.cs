@@ -54,7 +54,7 @@ sealed class ObjectPictures
         Directory.CreateDirectory(output);
         var pictures = new ObjectPictures(install, db);
         foreach (var record in db.Records.Values.OrderBy(r => r.StringId, StringComparer.Ordinal))
-            if (only is null || record.StringId == only || record.Type.ToString() == only) pictures.Plan(record);
+            if ((only is null || record.StringId == only || record.Type.ToString() == only) && Scope.Wanted(record)) pictures.Plan(record);
 
         var todo = pictures._work.OrderBy(w => w.Key, StringComparer.Ordinal).Where((_, i) => i % parts == part)
             .Where(w => !File.Exists(Path.Combine(output, w.Key))).ToList();
