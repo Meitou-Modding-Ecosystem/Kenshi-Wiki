@@ -38,6 +38,18 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
   }
   expect(errors).toEqual([]);
  });
+ test('the Faction Upgrades page has a linkable section for each faction with its entries',async({page})=>{
+  const errors=[];page.on('pageerror',e=>errors.push(e.message));
+  const fu=(await import('../src/data/mods/fu.json',{with:{type:'json'}})).default;
+  await page.goto('/mods/faction-upgrades#reavers');
+  await expect(page.locator('.mod-banner a.mod-get')).toHaveAttribute('href','https://steamcommunity.com/sharedfiles/filedetails/?id=3573413089');
+  await expect(page.locator('#reavers')).toBeInViewport();
+  await expect(page.locator('.mod-table[data-mod-list]').filter({has:page.locator('tbody')})).toHaveCount(46+Object.values(fu.tables).filter(rows=>rows.length).length);
+  const reavers=page.locator('.mod-table[data-mod-list="FU (Reavers) ENG"]');
+  await expect(reavers.locator('tbody tr')).toHaveCount(fu.parts['FU (Reavers) ENG'].length);
+  await expect(page.locator('#cannibal-hunters')).toHaveCount(1);
+  expect(errors).toEqual([]);
+ });
  test('the data viewer shows a changed record beside the base game and a new one as the mod\'s',async({page})=>{
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
   await page.goto('/fcs-viewer?mod=uwe&id=1408-gamedata.base');
