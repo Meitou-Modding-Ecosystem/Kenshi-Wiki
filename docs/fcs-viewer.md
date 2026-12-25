@@ -95,5 +95,8 @@ It writes the WebP files into `public/fcs-viewer/pictures` (shared with the base
 it is about, as in the base game. The packs take the mods' pictures too. A mod's data is read only from its own files and those given with `--under`, so an entry it changes is compared with the base game data of this site. Run it again when the mod
 or the base game data changes.
 
+A code mod whose few records would show nothing gets a page only: list it in `codeMods` in `src/lib/fcs-mods.mjs` and write its page; the viewer
+has no data for it.
+
 To add a mod: list it in `src/lib/fcs-mods.mjs`, run the script, add its data to `src/lib/mod-pages.mjs`, and write its page with a route in
 `src/lib/utility-routes.mjs` and `src/content.config.ts`.
