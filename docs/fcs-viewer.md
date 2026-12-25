@@ -101,5 +101,5 @@ has only those entries; what links to them from entries left out is not listed, 
 A code mod whose few records would show nothing gets a page only: list it in `codeMods` in `src/lib/fcs-mods.mjs` and write its page; the viewer
 has no data for it.
 
-To add a mod: list it in `src/lib/fcs-mods.mjs`, run the script, add its data to `src/lib/mod-pages.mjs`, and write its page with a route in
+To add a mod: list it in `src/lib/fcs-mods.mjs`, run the script, add its data to `src/lib/mod-pages.mjs`, link it in the *Mods* line of `src/content/site/fcs-viewer.md`, and write its page with a route in
 `src/lib/utility-routes.mjs` and `src/content.config.ts`.
