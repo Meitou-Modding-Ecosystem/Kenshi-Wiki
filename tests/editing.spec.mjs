@@ -57,13 +57,13 @@ test('the editable file is selectable without JavaScript',async({browser,baseURL
 });
 
 for(const phone of [false,true])test('contributor queue editing destination '+(phone?'phone':'desktop'),async({page})=>{
- await page.setViewportSize(phone?{width:390,height:844}:{width:1440,height:900});await page.goto('/catun');await page.locator('[data-work-note] a').click();const entry=page.locator('article:target');
+ await page.setViewportSize(phone?{width:390,height:844}:{width:1440,height:900});await page.goto('/catun');await page.locator('[data-work-note="catun"] a').click();const entry=page.locator('article:target');
  if(editBranch)await expect(entry.getByRole('link',{name:'Edit on GitHub',exact:true})).toHaveAttribute('href',editableSource(files.get('catun'),editBranch).url);
  else{await entry.locator('.work-actions details > summary').press('Enter');await expect(entry.locator('.work-file')).toHaveText(files.get('catun'));}
 });
 test('contributor editable path remains selectable without JavaScript',async({browser,baseURL})=>{
  const context=await browser.newContext({baseURL,javaScriptEnabled:false,viewport:{width:390,height:844}});
- try{const page=await context.newPage();await page.goto('/catun');await page.locator('[data-work-note] a').click();const entry=page.locator('article:target');
+ try{const page=await context.newPage();await page.goto('/catun');await page.locator('[data-work-note="catun"] a').click();const entry=page.locator('article:target');
  if(editBranch)await expect(entry.getByRole('link',{name:'Edit on GitHub',exact:true})).toHaveAttribute('href',editableSource(files.get('catun'),editBranch).url);
  else{await entry.locator('.work-actions details > summary').click();await expect(entry.locator('.work-file')).toBeVisible();await expect(entry.locator('.work-file')).toHaveText(files.get('catun'));}
  }finally{await context.close()}

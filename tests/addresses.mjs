@@ -11,3 +11,5 @@ export function shown(article,html){
   if(!merges.hosts.has(article.path))return html;
   const $=load(html);$('.merged-articles').remove();return $.html();
 }
+// The part of the page an article is on, for selectors that would otherwise match its neighbours.
+export const area=path=>merges.members.has(path)?'[data-merged="'+path.slice(1)+'"]':'main';

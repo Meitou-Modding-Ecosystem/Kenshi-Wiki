@@ -28,7 +28,7 @@ saves files: an article of its own costs about six of the hosting's 20,000 ([fil
   takes 2,000); the worker answers the translated ones (`src/worker/pages.mjs`).
 - Ids inside it get the section's address in front, so `/bad-teeth/destroyed#buildings` becomes `/bad-teeth#destroyed-buildings`.
 - Title search, categories and translated titles name it as before. Full-text search lists the page's matching sections.
-- Its sources, credit and history are under "Sources of the articles on this page"; "Edit this section" opens its own file.
+- Its sources, credit, history and open work are under "Sources of the articles on this page"; "Edit this section" opens its own file.
 - Its translations stay in `src/translations/<code>/pages/<old path>.json`. A new heading needs a translation in each language's `interface.json`.
 
 ## Adding one

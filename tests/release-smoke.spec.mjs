@@ -23,7 +23,7 @@ for(const phone of [false,true])for(const theme of ['light','dark'])test('deploy
  else await expect(page.locator('.wide-tools').getByRole('link',{name:'Edit on GitHub',exact:true})).toHaveAttribute('href',/\/edit\/main\/src\/content\/articles\/locations\/towns\/catun\.md$/);}
  if(phone){await page.locator('#toggle-navigation').click();await page.keyboard.press('Escape');await expect(page.locator('#toggle-navigation')).toBeFocused();}
  await page.screenshot({path:info.outputPath('catun-'+theme+'.png')});
- await page.locator('[data-work-note] a').click();await page.waitForLoadState('load');
+ await page.locator('[data-work-note="catun"] a').click();await page.waitForLoadState('load');
  await expect(page.locator('article:target')).toBeVisible();
  if(process.env.WIKI_EDIT_BRANCH)await expect(page.locator('article:target').getByRole('link',{name:'Edit on GitHub',exact:true})).toHaveAttribute('href',/\/edit\/main\/src\/content\/articles\//);
  await page.goto('/catun-alpha');

@@ -394,6 +394,9 @@
 .merged-sources { margin: 14px 0; font-size: 14px }
 .merged-sources ul { padding-left: 1.2em }
 @media (min-width: 761px) { .merged-facts { float: right; width: clamp(255px, 22vw, 320px); margin: 0 0 14px 20px } }
+/* Boxes stand beside the facts, not behind or below them. */
+.merged-article .recorded-item-text { display: flow-root }
+.merged-article .table-scroll { width: auto }
 @media print { .merged-edit { display: none } .merged-article { break-inside: auto } }
 .merged-articles .table-scroll :is(.research-overview,.research-table) { width: 100%; max-width: none }
 .merged-articles .research-table :is(td,th) :is(p,ul) { margin: 0 }
