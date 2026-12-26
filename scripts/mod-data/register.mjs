@@ -1,5 +1,5 @@
 // Lists a new mod on the wiki and drafts its page, for Add-WikiMod.ps1 (docs/fcs-viewer.md "Adding a mod from the Workshop").
-//   node scripts/mod-data/register.mjs entry <spec.json> [root]   lists the mod: src/lib/fcs-mods.mjs, its route, the viewer page's Mods line
+//   node scripts/mod-data/register.mjs entry <spec.json> [root]   lists the mod: src/lib/fcs-mods.mjs, its route
 //   node scripts/mod-data/register.mjs page <mod id> [root]       after build.mjs: adds its data to src/lib/mod-pages.mjs and drafts its page
 // A spec is {id, name, short, author, file (a name or a list), workshop, updated, slug, under?, sample?, code?}; code: true lists a code mod, with a page and no data.
 // Both steps refuse to run twice for the same mod and leave every file as it was when anything is missing.
@@ -9,7 +9,6 @@ import {fileURLToPath,pathToFileURL} from 'node:url';
 
 const files = {
   mods: 'src/lib/fcs-mods.mjs', pages: 'src/lib/mod-pages.mjs', routes: 'src/lib/utility-routes.mjs', config: 'src/content.config.ts',
-  viewer: 'src/content/site/fcs-viewer.md',
 };
 const quote = text => "'" + String(text).replace(/\\/g, '\\\\').replace(/'/g, "\\'") + "'";
 const literal = value => Array.isArray(value) ? '[' + value.map(quote).join(', ') + ']' : typeof value === 'number' ? String(value) : quote(value);
@@ -40,7 +39,7 @@ export function modLine(spec) {
   return '  {' + keys.filter(key => spec[key] != null && !(Array.isArray(spec[key]) && !spec[key].length)).map(key => key + ': ' + literal(spec[key])).join(', ') + '},\n';
 }
 
-/** Lists the mod: its entry, its route, its page id and, for a data mod, a link on the viewer page. */
+/** Lists the mod: its entry, its route, and its page id. */
 export function registerEntry(spec, root = '.') {
   spec = checkSpec(spec);
   const read = file => fs.readFileSync(path.join(root, file), 'utf8');
@@ -62,15 +61,6 @@ export function registerEntry(spec, root = '.') {
   out[files.routes] = replaceOnce(routes, "{id:'mod-universal-wasteland-expansion'", route + ", {id:'mod-universal-wasteland-expansion'", files.routes);
   out[files.config] = replaceOnce(read(files.config), "'mod-universal-wasteland-expansion'", "'mod-universal-wasteland-expansion','" + id + "'", files.config);
 
-  if (!spec.code) {
-    // The Mods line of the viewer page links every mod with viewer data (tests/fcs-viewer.test.mjs); a new one goes before Kenshi Genesis' samples.
-    const viewer = read(files.viewer), line = viewer.split('\n').find(l => l.startsWith('- **Mods:**'));
-    if (!line) throw Error(files.viewer + ': no Mods line');
-    const link = '[' + spec.name + '](/fcs-viewer?mod=' + spec.id + ')';
-    const updated = line.includes(' and samples of ') ? line.replace(' and samples of ', ', ' + link + ' and samples of ') : line.replace(/\) and \[/, '), ' + link + ' and [');
-    if (updated === line) throw Error(files.viewer + ': could not add ' + spec.name + ' to the Mods line');
-    out[files.viewer] = viewer.replace(line, updated);
-  }
   const astro = 'src/pages/mods/' + spec.slug + '.astro';
   if (fs.existsSync(path.join(root, astro))) throw Error(astro + ' already exists');
   out[astro] = "---\nimport ModArticle from '../../components/ModArticle.astro';\n---\n<ModArticle id=\"" + spec.id + '"/>\n';

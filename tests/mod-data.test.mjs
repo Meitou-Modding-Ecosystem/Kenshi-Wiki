@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {readMod} from '../scripts/mod-data/read-mod.mjs';
+import {sharedEntries,differences} from '../scripts/mod-data/link-mods.mjs';
 import {townPositions,mergedReferences,foundAt,near} from '../scripts/mod-data/places.mjs';
 import {mods,codeMods,workshopUrl} from '../src/lib/fcs-mods.mjs';
 import {typeLabels} from '../src/lib/fcs-types.mjs';
@@ -164,4 +165,19 @@ for (const mod of codeMods) test(mod.name + ': a code mod has a page that names 
   assert.ok(fs.existsSync('src/content/site' + mod.page + '.md'));
   assert.ok(!fs.existsSync('public/fcs-viewer/mods/' + mod.id));
   assert.ok(!mods.some(other => other.id === mod.id));
+});
+
+test('two copies of an entry differ by their values, link lists and models, and nothing else', () => {
+  const a = {files: ['a.mod'], fields: {'weight kg': 7, name: 'Axe'}, references: {material: [['x', 1, 0, 0]]}, paths: {mesh: 'a.mesh'}};
+  assert.deepEqual(differences(a, structuredClone({...a, files: ['b.mod']})), []);
+  assert.deepEqual(differences(a, {...a, fields: {'weight kg': 4, name: 'Axe'}, references: {}, paths: {mesh: 'b.mesh'}}), ['weight kg', 'material', 'model']);
+});
+
+test('every mod’s list of the entries other mods share with it is current, and goes both ways', () => {
+  const shared = sharedEntries();
+  for (const mod of mods) assert.deepEqual(JSON.parse(fs.readFileSync('public/fcs-viewer/mods/' + mod.id + '/also.json', 'utf8')), shared[mod.id], mod.id + ': run node scripts/mod-data/link-mods.mjs');
+  for (const [mod, entries] of Object.entries(shared)) for (const [id, others] of Object.entries(entries)) for (const [other, count] of others) {
+    const back = shared[other][id]?.find(([m]) => m === mod);
+    assert.ok(back && back[1] === count, mod + ' ' + id + ' ' + other);
+  }
 });

@@ -927,6 +927,10 @@
               "href": "/meitouclient/multiplayer"
             },
             {
+              "label": "Translation",
+              "href": "/meitouclient/translation"
+            },
+            {
               "label": "Obsolete Workshop mods",
               "href": "/meitouclient/obsolete-mods"
             }

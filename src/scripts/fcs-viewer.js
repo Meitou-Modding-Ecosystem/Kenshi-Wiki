@@ -127,14 +127,14 @@ async function showEntry(id, ticket) {
   const row = byId.get(id);
   if (!row) { status.textContent = 'There is no entry with the ID ' + id + (mod ? ' in ' + mod.name : '') + '.'; view.replaceChildren(...modBanner(), crumbs()); return; }
 
-  const type = typeOf(row), entry = (await load(dataFile(type)))[id];
+  const type = typeOf(row), entry = (await load(dataFile(type)))[id], also = mod ? (await load(dataFile('also')))[id] : null;
   if (ticket !== shown) return;
 
   status.textContent = '';
   const article = el('p', {class: 'fcs-article', hidden: true});
   view.replaceChildren(...modBanner(), crumbs(type), el('h2', {tabindex: '-1', id: 'entry'}, row[1] || row[0], mod ? [' ', el('span', {class: 'fcs-mod-tag'}, mod.short)] : null),
     el('p', {class: 'fcs-facts'}, typeLabels[type], ' · ID ', el('code', {}, id), ' · from ', entry.files.join(', '), mod ? ' · ' + kindOf(row) : null), article,
-    ...[mod ? changes(row, entry) : null, mod ? foundAt(row, entry) : null, pictures(row, entry), mod && row[4] ? null : values(entry), linked(entry), removedLinks(entry), placed(entry), from(entry)].filter(Boolean));
+    ...[mod ? changes(row, entry) : null, mod ? otherMods(id, also) : null, mod ? foundAt(row, entry) : null, pictures(row, entry), mod && row[4] ? null : values(entry), linked(entry), removedLinks(entry), placed(entry), from(entry)].filter(Boolean));
   document.title = (row[1] || row[0]) + ' · ' + pageTitle;
   if (articleTypes.has(type) && !mod) loadTitles().then(titles => {
     const path = articleFor(row[1], titles);
@@ -143,6 +143,31 @@ async function showEntry(id, ticket) {
 }
 
 function section(title, ...children) { return el('section', {class: 'fcs-section'}, el('h3', {id: headingId(title)}, title), ...children); }
+
+/** The wiki's mod whose file an entry was first made in, if any (its ID ends with that file's name). */
+const madeIn = id => mods.find(other => [other.file].flat().some(file => id.endsWith('-' + file))) ?? null;
+/** The values two copies differ in, as a phrase: "weight kg, cut damage multiplier and 4 more". */
+function differing(count, names) {
+  const rest = count - names.length;
+  return rest > 0 ? names.join(', ') + ' and ' + rest + ' more' : names.length > 1 ? names.slice(0, -1).join(', ') + ' and ' + names.at(-1) : names[0];
+}
+
+/**
+ * Where the wiki's other mods have the same entry, made by a mod (scripts/mod-data/link-mods.mjs): which mod made it, if it is one of them, and each
+ * other mod's copy with what it differs in. When two mods carry one entry, whichever loads last replaces the other's copy whole.
+ */
+function otherMods(id, also) {
+  const maker = madeIn(id);
+  if (!also?.length) return null;
+  const item = ([other, count, names]) => {
+    const theirs = mods.find(m => m.id === other);
+    return el('li', {}, el('a', {href: '/fcs-viewer?mod=' + other + '&id=' + encodeURIComponent(id)}, theirs.name), theirs === maker ? ' (made it)' : null,
+      count ? ': differs in ' + differing(count, names) : ': the same');
+  };
+  const first = maker && maker !== mod ? [el('p', {}, 'First made in ', el('a', {href: '/fcs-viewer?mod=' + maker.id + '&id=' + encodeURIComponent(id)}, maker.name), '.')] : [];
+  return section('In other mods', ...first, el('p', {class: 'fcs-facts'}, 'These mods on the wiki have this entry too. With both loaded, whichever loads later replaces the other’s copy whole.'),
+    el('ul', {class: 'fcs-also'}, also.map(item)));
+}
 
 /** Above a mod's data: that it is a mod, whose, where to get it and its wiki page. */
 function modBanner() {
