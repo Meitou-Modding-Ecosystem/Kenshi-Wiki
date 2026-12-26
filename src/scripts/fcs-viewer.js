@@ -106,7 +106,7 @@ function showList(text, type) {
   const typeAt = type ? index.types.indexOf(type) : -1;
   // A type the shown data has none of lists nothing, not everything.
   const rows = type && typeAt < 0 ? [] : search(index.records, text, typeAt), label = type ? typeLabels[type] : 'All entries', pictured = rows.some(row => row[3]);
-  status.textContent = rows.length ?  + text + “' + text + '”' : '') : 'No entry has “' + text + '” in its name or ID.';
+  status.textContent = rows.length ? count.format(rows.length) + (rows.length === 1 ? ' entry' : ' entries') + (text ? ' for “' + text + '”' : '') : text ? 'No entry has “' + text + '” in its name or ID.' : 'No entries of this type' + (mod ? ' in ' + mod.name : '') + '.';
   const tiles = some => growing(some, row => tile(row, type ? (mod ? kindOf(row) : row[0]) : undefined, pictured), page);
   view.replaceChildren(...modBanner(), crumbs(), el('h2', {tabindex: '-1', id: 'entries'}, label), ...(type === 'Race' && !mod ? raceLists(rows, tiles) : [tiles(rows)]));
   document.title = label + ' · ' + pageTitle;
