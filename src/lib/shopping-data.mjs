@@ -112,7 +112,7 @@ function build(){
 /** Prototype to Masterwork, as the share of the best quality. */
 export const gradeLevels=[.05,.2,.4,.6,.8,.95];
 /** A weapon's price at a quality level, by a maker with this price modifier. */
-export const weaponPrice=(value,level,maker)=>cut(cut((15+145/(1+Math.exp(-4*(level/50-1))))*cut(value*maker))*.4);
+export const weaponPrice=(value,level,maker)=>cut(cut((15+145/(1+Math.exp(-4*(level/50-1))))*cut(Math.fround(value*Math.fround(maker))))*.4);
 // The goods a vendor list names, by its field.
 const goodsKinds={items:'item',weapons:'weapon',armours:'armour',clothing:'armour',containers:'container',crossbows:'crossbow',robotics:'limb',maps:'map',
   blueprints:'blueprint','armour blueprints':'blueprint','crossbow blueprints':'blueprint','backpack blueprints':'blueprint'};

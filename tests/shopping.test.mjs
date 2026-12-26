@@ -23,6 +23,8 @@ test('prices follow the game: plain, crafted, cheap at the Thieves’ Guild and 
   assert.deepEqual(price('Stack','General Shop','Basic First Aid Kit'),[76,76]);
   assert.equal(shop('Stack',"Thieves' Guild").priceFactor,.5);
   assert.ok(weaponPrice(100,80,1)>weaponPrice(100,20,1));
+  // The game multiplies in single precision: 350 x 1.4 is 490, not 489.
+  assert.equal(weaponPrice(350,80,1.4),28996);
   for(const {town,states} of towns)for(const {shops} of states)for(const {type,goods} of shops)for(const {name,chance,price} of goods){
     assert.ok(chance>0&&chance<=1.0001,[town,type,name,chance].join());
     if(price)assert.ok(Number.isInteger(price[0])&&price[0]>=0&&price[1]>=price[0],[town,type,name,price].join());
