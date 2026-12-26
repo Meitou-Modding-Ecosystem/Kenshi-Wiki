@@ -214,6 +214,19 @@ test('the request sheet files only emails Gmail found really came from the form'
  assert.ok(!fromTheForm('someone@example.com',gmail),'a reply in the thread');
  assert.ok(!fromTheForm('forms@kenshiwiki.com',''));
 });
+test('one address can send only a few submissions a minute, and the extra ones cost no verification or email',async()=>{
+ const seen=[];let left=3;
+ const limited={...env,CONTACT_LIMIT:{limit:async({key})=>{seen.push(key);return {success:left-->0};}}};
+ const s=services({steam:async()=>kaizo});
+ const send=()=>handleContact(req(modSample,{'cf-connecting-ip':'203.0.113.7'}),limited,s.options);
+ for(let i=0;i<3;i++)assert.equal((await send()).status,202);
+ const refused=await send();
+ assert.equal(refused.status,429);assert.match((await refused.json()).error,/wait a minute/);
+ assert.equal(s.mail.length,3,'no email for the refused one');assert.deepEqual(seen,Array(4).fill('203.0.113.7'));
+ const config=contactConfiguration({WIKI_CONTACT_ENABLED:'true',PUBLIC_TURNSTILE_SITE_KEY:'0x4AAAAAAAtestsitekey'});
+ assert.deepEqual(config.CONTACT_LIMIT,{type:'rate-limit',namespace:'1001',simple:{limit:3,period:60}});
+ assert.equal(contactConfiguration({}).CONTACT_LIMIT,undefined,'a disabled form declares no limiter');
+});
 test('text from Steam stays on its line, and an invisible character can\'t disguise a name',async()=>{
  const {parse}=createRequire(import.meta.url)('../tools/mod-requests/Code.gs');
  const answer=async()=>new Response(JSON.stringify({response:{publishedfiledetails:[{result:1,consumer_app_id:233860,title:'Kenshi\u202eKaizo',creator:'76\n56',tags:[{tag:'Mod\nWorkshop link: https://evil.example/'}]}]}}));

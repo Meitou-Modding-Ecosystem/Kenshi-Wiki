@@ -2580,6 +2580,7 @@
   "No settings match.": "Відповідних налаштувань немає.",
   "Please check the highlighted fields.": "Перевірте виділені поля.",
   "Verification expired or did not pass. Please complete it again.": "Термін перевірки минув, або її не пройдено. Пройдіть її ще раз.",
+  "Too many messages from your connection in the last minute. Your text is still here; wait a minute and send it again.": "За останню хвилину з вашого підключення надіслано забагато повідомлень. Ваш текст збережено; зачекайте хвилину й надішліть його знову.",
   "Verification is unavailable. Your text is still here; try again or email admin@kenshiwiki.com.": "Перевірка недоступна. Ваш текст залишився тут; спробуйте ще раз або напишіть на admin@kenshiwiki.com.",
   "Accepted for forwarding to the wiki maintainer. This does not confirm inbox delivery or completed review. No acknowledgment email will be sent, and there is no guaranteed response deadline.": "Повідомлення прийнято до пересилання. Це не підтверджує доставку чи розгляд. Лист із підтвердженням не надійде, термін відповіді не гарантується.",
   "No shop here sells that.": "Тут цього ніде не продають.",

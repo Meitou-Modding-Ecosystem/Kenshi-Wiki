@@ -14,7 +14,7 @@ export async function auditPackage(manifest){
  const {workers}=await readBuildOutput(process.cwd()),{config,assetsDir:root}=workers.default;
  const contact=contactSettings({...process.env,WIKI_RELEASE_TARGET:manifest.target});
  assert.equal(config.env.CONTACT_ENABLED.value,String(contact.enabled));
- assert.equal(config.env.CONTACT_MAIL?.destinationAddress,contact.enabled?'admin@kenshiwiki.com':undefined);
+ assert.equal(config.env.CONTACT_MAIL?.destinationAddress,contact.enabled?'admin@kenshiwiki.com':undefined);assert.equal(config.env.CONTACT_LIMIT?.type,contact.enabled?'rate-limit':undefined);
  assert.equal(config.env.CONTACT_ORIGIN.value,contact.origin);
  if(contact.enabled)assert.equal(config.env.TURNSTILE_SECRET_KEY.type,'secret');
  assert.equal(config.name,manifest.worker);assert.equal(config.assets.notFoundHandling,'none','The worker answers requests that name no file');

@@ -100,6 +100,9 @@ export async function handleContact(request,env,services={}){
   let input;try{input=await readBounded(request);}catch(error){return finish(error instanceof RangeError?413:400,'invalid_body',{error:error instanceof RangeError?'The message exceeds the 64 KiB limit.':'The form data could not be read.'});}
   const {data,errors}=validateSubmission(input);
   if(Object.keys(errors).length)return finish(422,'validation',{error:'Please check the highlighted fields.',errors});
+  // One address may send a few submissions a minute (CONTACT_LIMIT); more wait, and cost no verification or email.
+  if(env.CONTACT_LIMIT&&!(await env.CONTACT_LIMIT.limit({key:request.headers.get('cf-connecting-ip')||'unknown'})).success)
+    return finish(429,'rate_limited',{error:'Too many messages from your connection in the last minute. Your text is still here; wait a minute and send it again.'});
   let verified;
   try{verified=await (services.verify??verifyTurnstile)({token:data.token,action:forms[data.kind].action,hostname:new URL(origin).hostname},env);}
   catch{return finish(503,'verification_unavailable',{error:'Verification is unavailable. Your text is still here; try again or email admin@kenshiwiki.com.'});}

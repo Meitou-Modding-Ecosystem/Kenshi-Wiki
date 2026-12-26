@@ -2181,6 +2181,7 @@
   "No settings match.": "一致する設定がありません。",
   "Please check the highlighted fields.": "強調表示された項目をご確認ください。",
   "Verification expired or did not pass. Please complete it again.": "認証の有効期限が切れたか、認証に失敗しました。もう一度認証してください。",
+  "Too many messages from your connection in the last minute. Your text is still here; wait a minute and send it again.": "直前の1分間に、この接続から送信されたメッセージが多すぎます。入力した内容はそのまま残っています。1分待ってからもう一度送信してください。",
   "Verification is unavailable. Your text is still here; try again or email admin@kenshiwiki.com.": "認証を利用できません。入力した文章はここに残っています。もう一度試すか、admin@kenshiwiki.com にメールをお送りください。",
   "Accepted for forwarding to the wiki maintainer. This does not confirm inbox delivery or completed review. No acknowledgment email will be sent, and there is no guaranteed response deadline.": "Wiki の管理者への転送を受け付けました。これは受信箱への到着や確認の完了を示すものではありません。受付確認のメールは送信されず、返信の期限も保証されません。",
   "No shop here sells that.": "ここで売っている店はありません。",
