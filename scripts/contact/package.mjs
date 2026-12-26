@@ -12,7 +12,9 @@ export function contactConfiguration(env=process.env){
     CONTACT_ORIGIN:{type:'text',value:origin},
     CONTACT_ENABLED:{type:'text',value:enabled?'true':'false'},
     // A mail binding needs a verified destination, so a disabled form does not declare one.
-    ...(enabled?{CONTACT_MAIL:{type:'send-email',destinationAddress:CONTACT_RECIPIENT},TURNSTILE_SECRET_KEY:{type:'secret'}}:{})
+    ...(enabled?{CONTACT_MAIL:{type:'send-email',destinationAddress:CONTACT_RECIPIENT},TURNSTILE_SECRET_KEY:{type:'secret'},
+      // At most 3 well-formed submissions a minute from one address, before Turnstile is asked (docs/contact-forms.md).
+      CONTACT_LIMIT:{type:'rate-limit',namespace:'1001',simple:{limit:3,period:60}}}:{})
   };
 }
 export async function packageContact(root){

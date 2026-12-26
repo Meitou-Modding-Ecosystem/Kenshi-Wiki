@@ -4,7 +4,7 @@ title: Universal Wasteland Expansion (mod)
 description: What the Universal Wasteland Expansion mod adds to Kenshi and changes in it, read from its own data, with every entry in the data viewer.
 ---
 
-Universal Wasteland Expansion (UWE) is a total overhaul mod for Kenshi by TreadLightly77 on the Steam Workshop. It adds factions, settlements, characters, gear, buildings and research, changes much of the base game, and folds more than a hundred other mods into itself. It is one data file and needs no other mod. MeitouClient runs it unchanged.
+Universal Wasteland Expansion (UWE) is a total overhaul mod for Kenshi by TreadLightly77 on the Steam Workshop. It adds factions, settlements, characters, gear, buildings and research, changes much of the base game, and folds more than a hundred other mods into itself. It is one data file and needs no other mod. MeitouClient runs it as it is.
 
 Everything on this page is read from the mod's own data file (73,628 entries, version of 26 June 2025). The lines characters speak are left out, as they are for the base game. That leaves 19,934 entries, and each one opens in the [data viewer](/fcs-viewer?mod=uwe).
 

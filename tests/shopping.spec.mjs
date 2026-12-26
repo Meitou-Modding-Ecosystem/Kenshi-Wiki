@@ -4,13 +4,13 @@ const noOverflow=async page=>expect(await page.evaluate(()=>document.documentEle
 test('a town page opens on the default state and shows later ones only after the spoiler warning',async({page})=>{
   await page.goto('/stack/shopping');
   const state=page.getByLabel('Town state'),warning=page.locator('.spoiler-warning');
-  await expect(state.locator('option')).toHaveText(['Default State','Later states (spoilers)…']);
+  await expect(state.locator('option')).toHaveText(['Default state','Later states (spoilers)…']);
   await expect(page.getByRole('heading',{name:'General Storage'})).toBeVisible();await expect(page.locator('.state-note:visible')).toHaveCount(1);await expect(page.getByText('High Inquisitor Seta').first()).toBeHidden();
   await noOverflow(page);
   await state.selectOption('ask');await expect(warning).toBeVisible();
   await page.getByRole('button',{name:'Keep them hidden'}).click();await expect(warning).toBeHidden();await expect(state).toHaveValue('0');
   await state.selectOption('ask');await page.getByRole('button',{name:'Show later states'}).click();
-  await expect(state.locator('option')).toHaveText(['Default State','Held by the Shek Kingdom',"Held by Kral's Chosen",'Destroyed']);
+  await expect(state.locator('option')).toHaveText(['Default state','Held by the Shek Kingdom',"Held by Kral's Chosen",'Destroyed']);
   await state.selectOption({label:'Held by the Shek Kingdom'});
   await expect(page).toHaveURL(/#held-by-the-shek-kingdom$/);await expect(page.getByRole('heading',{name:'General Storage'})).toBeHidden();
   await expect(page.getByRole('heading',{name:'Travel Gear'})).toBeVisible();await expect(page.getByText('High Inquisitor Seta is dead or captured').first()).toBeVisible();

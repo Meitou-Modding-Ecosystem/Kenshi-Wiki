@@ -1,7 +1,7 @@
 import {merges} from '../src/lib/merged-pages.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {handleContact,verifyTurnstile,emailFor,providerCode,lookUpWorkshop} from '../src/worker/contact.mjs';
+import {handleContact,verifyTurnstile,emailFor,providerCode,lookUpWorkshop,validateSubmission} from '../src/worker/contact.mjs';
 import {workshopId} from '../src/contact/policy.mjs';
 import {createRequire} from 'node:module';
 import {contactConfiguration,packageContact} from '../scripts/contact/package.mjs';
@@ -192,4 +192,48 @@ test('the request sheet\'s script reads exactly the fields a mod request email h
  assert.equal(row['Workshop ID'],'1880985984');assert.equal(row['Title'],'Kenshi Kaizo');assert.equal(row['Wanted'],'Any of these');assert.equal(row.note,'It adds hard mode.');
  assert.equal(parse('Private Kenshi Wiki form submission\nWorkshop ID: 1'),null);
  assert.ok(!JSON.stringify(row).includes('@'),'no reply address in the sheet');
+});
+test('a request\'s note can\'t change its fields or run in the sheet, and is kept whole',async()=>{
+ const {parse,asText,searchLabel}=createRequire(import.meta.url)('../tools/mod-requests/Code.gs');
+ const message='First part.\nReference: KW-fake\nWorkshop ID: 123456\n\n=IMAGE("https://example.com/")\n\nLast part.';
+ const s=services({steam:async()=>null});await handleContact(req({...modSample,message}),env,s.options);
+ const row=parse(s.mail[0].text);
+ assert.equal(row['Workshop ID'],'1880985984');assert.notEqual(row['Reference'],'KW-fake');
+ assert.equal(row.note,message,'the whole note, without the email\'s closing lines');
+ assert.equal(asText('=IMAGE("x")'),'\'=IMAGE("x")');assert.equal(asText('-1'),'\'-1');assert.equal(asText('Kenshi Kaizo'),'Kenshi Kaizo');assert.equal(asText(12),12);
+ assert.equal(searchLabel('Kenshi Wiki/Mod request filed'),'kenshi-wiki-mod-request-filed');
+});
+test('the request sheet files only emails Gmail found really came from the form',()=>{
+ const {fromTheForm}=createRequire(import.meta.url)('../tools/mod-requests/Code.gs');
+ // As Gmail wrote it on a real form email forwarded by Cloudflare Email Routing.
+ const gmail='mx.google.com;\n       dkim=pass header.i=@kenshiwiki.com header.s=cf2024-1 header.b=RYFxQFWV;\n       dkim=pass header.i=@cloudflare-email.net header.s=cf2024-1 header.b=AyYDPe5T;\n       spf=pass (google.com: domain of bounces@kenshiwiki.com designates 104.30.10.106 as permitted sender);\n       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=kenshiwiki.com';
+ assert.ok(fromTheForm('forms@kenshiwiki.com',gmail));
+ assert.ok(fromTheForm('Kenshi Wiki <forms@kenshiwiki.com>',gmail));
+ assert.ok(!fromTheForm('forms@kenshiwiki.com','mx.google.com; dkim=none; spf=fail; dmarc=fail (p=REJECT) header.from=kenshiwiki.com'),'a forged sender');
+ assert.ok(!fromTheForm('forms@kenshiwiki.com','mx.google.com; dkim=pass header.i=@kenshiwiki.com.evil.example; dmarc=pass header.from=kenshiwiki.com.evil.example'));
+ assert.ok(!fromTheForm('someone@example.com',gmail),'a reply in the thread');
+ assert.ok(!fromTheForm('forms@kenshiwiki.com',''));
+});
+test('one address can send only a few submissions a minute, and the extra ones cost no verification or email',async()=>{
+ const seen=[];let left=3;
+ const limited={...env,CONTACT_LIMIT:{limit:async({key})=>{seen.push(key);return {success:left-->0};}}};
+ const s=services({steam:async()=>kaizo});
+ const send=()=>handleContact(req(modSample,{'cf-connecting-ip':'203.0.113.7'}),limited,s.options);
+ for(let i=0;i<3;i++)assert.equal((await send()).status,202);
+ const refused=await send();
+ assert.equal(refused.status,429);assert.match((await refused.json()).error,/wait a minute/);
+ assert.equal(s.mail.length,3,'no email for the refused one');assert.deepEqual(seen,Array(4).fill('203.0.113.7'));
+ const config=contactConfiguration({WIKI_CONTACT_ENABLED:'true',PUBLIC_TURNSTILE_SITE_KEY:'0x4AAAAAAAtestsitekey'});
+ assert.deepEqual(config.CONTACT_LIMIT,{type:'rate-limit',namespace:'1001',simple:{limit:3,period:60}});
+ assert.equal(contactConfiguration({}).CONTACT_LIMIT,undefined,'a disabled form declares no limiter');
+});
+test('text from Steam stays on its line, and an invisible character can\'t disguise a name',async()=>{
+ const {parse}=createRequire(import.meta.url)('../tools/mod-requests/Code.gs');
+ const answer=async()=>new Response(JSON.stringify({response:{publishedfiledetails:[{result:1,consumer_app_id:233860,title:'Kenshi\u202eKaizo',creator:'76\n56',tags:[{tag:'Mod\nWorkshop link: https://evil.example/'}]}]}}));
+ const item=await lookUpWorkshop('1880985984',answer);
+ assert.equal(item.title,'Kenshi Kaizo');assert.equal(item.creator,'76 56');assert.ok(!/[\n\u202e]/.test(item.tags));
+ const s=services({steam:async()=>item});await handleContact(req(modSample),env,s.options);
+ assert.equal(parse(s.mail[0].text)['Workshop link'],'https://steamcommunity.com/sharedfiles/filedetails/?id=1880985984');
+ assert.equal(parse('Kenshi Wiki mod request\nReference: KW-1\nWorkshop ID: 1880985984\nWorkshop ID: 99999\n')['Workshop ID'],'1880985984','the first line of a field wins');
+ assert.ok(validateSubmission({...modSample,name:'Admin\u202enimda'}).errors.name);
 });
