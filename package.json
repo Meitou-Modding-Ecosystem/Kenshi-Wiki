@@ -39,7 +39,9 @@
     "release:prepare": "node scripts/release/prepare.mjs",
     "preview:contact": "node scripts/preview.mjs --contact",
     "release:deploy": "node scripts/release/deploy.mjs",
-    "release:smoke": "node scripts/release/smoke.mjs"
+    "release:smoke": "node scripts/release/smoke.mjs",
+    "release:deploy-mods": "node scripts/release/deploy-mods.mjs",
+    "release:smoke-mods": "node scripts/release/smoke-mods.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "3.7.5",

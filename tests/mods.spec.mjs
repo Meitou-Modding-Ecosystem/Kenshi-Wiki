@@ -2,6 +2,8 @@ import {test,expect} from '@playwright/test';
 import {mods} from '../src/lib/fcs-mods.mjs';
 import uwe from '../src/data/mods/uwe.json' with {type:'json'};
 const workshop='https://steamcommunity.com/sharedfiles/filedetails/?id=2142406806';
+// A published build serves the mod pages from the mods site's own package (docs/mods-site.md); a local build is one site.
+if(process.env.WIKI_MODS_PREVIEW_URL)test.use({baseURL:process.env.WIKI_MODS_PREVIEW_URL});
 for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{width:390,height:844}]])test.describe(device+' mod pages',()=>{
  test.use({viewport});
  test('the UWE page says it is a mod, links to the Workshop, and its headings and tables work',async({page})=>{
@@ -67,6 +69,14 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
    await expect(page.locator('#what-it-does')).toHaveCount(1);
   }
   expect(errors).toEqual([]);
+ });
+ test('the list of mods links every mod page and its entries, with linkable headings',async({page})=>{
+  const {mods,codeMods}=await import('../src/lib/fcs-mods.mjs');
+  await page.goto('/mod-list#code-mods');
+  await expect(page.locator('#code-mods')).toBeInViewport();
+  await expect(page.locator('#data-mods')).toHaveCount(1);
+  for(const mod of [...mods,...codeMods])await expect(page.locator('.mod-index a[href="'+mod.page+'"]')).toHaveCount(1);
+  for(const mod of mods)await expect(page.locator('.mod-index a[href="/fcs-viewer?mod='+mod.id+'"]')).toHaveCount(1);
  });
  test('the Genesis page shows only samples, with credits, and its sampled entries open in the viewer',async({page})=>{
   const errors=[];page.on('pageerror',e=>errors.push(e.message));

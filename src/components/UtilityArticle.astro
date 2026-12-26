@@ -22,7 +22,7 @@ const prepared=prepareArticle(entry.rendered.html,{...entry.data,layout:'referen
 const $body=load(prepared.body,{},false);
 for(const slot of $body('[data-meitou-ports]').toArray())$body(slot).replaceWith(portsHtml(ports));
 for(const slot of $body('[data-meitou-settings]').toArray())$body(slot).replaceWith(settingsHtml(settings,$body(slot).attr('data-meitou-settings')));
-for(const slot of $body('[data-mod-table],[data-mod-part],[data-mod-counts],[data-mod-merged]').toArray())$body(slot).replaceWith(modSlotHtml($body(slot),href));
+for(const slot of $body('[data-mod-table],[data-mod-part],[data-mod-counts],[data-mod-merged],[data-mod-index]').toArray())$body(slot).replaceWith(modSlotHtml($body(slot),href));
 for(const slot of $body('[data-meitou-ai]').toArray()){const name=$body(slot).attr('data-meitou-ai');$body(slot).replaceWith(name==='goals'?goalsHtml(goals):changesHtml(settings,name));}
 for(const table of $body('table').toArray()){
  const el=$body(table);

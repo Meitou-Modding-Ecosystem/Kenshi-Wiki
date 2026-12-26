@@ -121,7 +121,9 @@ export async function registerPage(id, root = '.') {
   const variable = id.replace(/-([a-z0-9])/g, (_, c) => c.toUpperCase());
   let pages = fs.readFileSync(path.join(root, files.pages), 'utf8');
   if (pages.includes("'../data/mods/" + id + ".json'")) throw Error(id + ' is already in ' + files.pages);
-  pages = replaceOnce(pages, "import {modById} from './fcs-mods.mjs';", 'import ' + variable + " from '../data/mods/" + id + ".json' with {type: 'json'};\nimport {modById} from './fcs-mods.mjs';", files.pages);
+  // The new import goes just above the registry's, whatever that one names.
+  const registry = pages.match(/^import \{[^}]*\} from '\.\/fcs-mods\.mjs';$/m)?.[0] ?? "import {modById} from './fcs-mods.mjs';";
+  pages = replaceOnce(pages, registry, 'import ' + variable + " from '../data/mods/" + id + ".json' with {type: 'json'};\n" + registry, files.pages);
   pages = pages.replace(/^const data = \{([^}]*)\};$/m, (_, names) => 'const data = {' + names + ', ' + (variable === id ? id : "'" + id + "': " + variable) + '};');
   if (!pages.includes(variable + '};') && !pages.includes(': ' + variable + '}')) throw Error(files.pages + ': could not add ' + id + ' to its data');
   const page = path.join(root, 'src/content/site', spec.page + '.md');

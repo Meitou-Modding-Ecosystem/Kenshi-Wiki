@@ -5,7 +5,7 @@ import ser from '../data/mods/ser.json' with {type: 'json'};
 import fu from '../data/mods/fu.json' with {type: 'json'};
 import kuo from '../data/mods/kuo.json' with {type: 'json'};
 import genesis from '../data/mods/genesis.json' with {type: 'json'};
-import {modById} from './fcs-mods.mjs';
+import {modById,mods,codeMods,workshopUrl} from './fcs-mods.mjs';
 
 const data = {uwe, kaizo, ser, fu, kuo, genesis};
 const number = new Intl.NumberFormat('en');
@@ -40,6 +40,7 @@ const groups = [
 
 /** The HTML that replaces one of a mod page's slots: data-mod-table, data-mod-part, data-mod-counts or data-mod-merged, each with data-mod naming the mod. */
 export function modSlotHtml(slot, href) {
+  if (slot.is('[data-mod-index]')) return indexHtml(slot.attr('data-mod-index'), href);
   const mod = modById(slot.attr('data-mod')), mine = data[mod?.id];
   if (!mine) throw Error('No data for mod ' + slot.attr('data-mod'));
   if (slot.is('[data-mod-counts]')) return countsHtml(mine);
@@ -93,3 +94,11 @@ export function mergedHtml(mine) {
     mine.merged.map(([name, n]) => '<tr><td>' + escape(name) + '</td><td class="num">' + number.format(n) + '</td></tr>').join('') + '</tbody></table>';
 }
 
+
+/** The mods index (/mods): one row per data mod or per code mod, with its author, its page and, for a data mod, its entries in the viewer. */
+export function indexHtml(kind, href) {
+  const list = kind === 'code' ? codeMods : mods;
+  const rows = list.map(mod => '<tr><th scope="row"><a href="' + escape(href(mod.page)) + '">' + escape(mod.name) + '</a></th><td>' + escape(mod.author) + '</td><td>'
+    + (kind === 'code' ? '' : '<a href="' + escape(href('/fcs-viewer') + '?mod=' + mod.id) + '">Entries</a> · ') + '<a href="' + escape(workshopUrl(mod)) + '">Steam Workshop</a></td></tr>');
+  return '<div class="table-scroll"><table class="mod-table mod-index"><thead><tr><th scope="col">Mod</th><th scope="col">Author</th><th scope="col">Links</th></tr></thead><tbody>' + rows.join('') + '</tbody></table></div>';
+}
