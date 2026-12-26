@@ -68,13 +68,13 @@ A resource made as **Global** has no region: leave **Azure region** empty.
 - **Chat:** your service sends only other players' messages whose senders allow translation. It never sends your own messages. A message said again is not sent again.
 - **Game text:** each text is sent once, and the translations are kept in the `translations` folder of Meitou's data folder (`%LOCALAPPDATA%\Meitou` on Windows). Even so, the first hours of play can send hundreds of thousands of characters.
 - Services count every character, spaces included. Placeholders such as names and numbers count too.
-- The **Daily character limit** counts chat and game text together, in every language. Once it is reached, texts stay as they are until the next day (UTC).
+- The **Daily character limit** counts chat and game text together, in every language. Once it is reached, texts stay as they are until the next day (UTC). If the server translates chat, its translations are shown again until then.
 
 ## When nothing is translated
 
 - **Last error** in the row's description says what the service answered. A wrong key or address is the usual cause.
 - **This service needs a key** means Google or Azure has no key yet.
-- After six failed requests in a row it stops trying until you change one of its settings.
+- After six failed requests in a row it stops trying until you change one of its settings. If the server translates chat, its translations are shown meanwhile, and also when your service has no key.
 - A text already in your language stays as it is.
 
 ## For server admins
