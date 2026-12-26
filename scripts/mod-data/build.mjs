@@ -10,6 +10,8 @@ import {mods} from '../../src/lib/fcs-mods.mjs';
 import {typeLabels} from '../../src/lib/fcs-types.mjs';
 import {thumbFrom,iconFirst} from '../fcs-export/picture-files.mjs';
 
+import {linkMods} from './link-mods.mjs';
+
 const [modId, ...args] = process.argv.slice(2);
 const mod = mods.find(m => m.id === modId);
 const underFiles = args.flatMap((arg, i) => args[i - 1] === '--under' ? [arg] : []);
@@ -159,6 +161,8 @@ function writeViewerData() {
     fs.writeFileSync(path.join(outFolder, type + '.json'), JSON.stringify(records));
   }
   console.log(mod.id + ': ' + rows.length + ' entries in ' + (types.length + 1) + ' files');
+  // The entries it shares with the wiki's other mods, for each of them (link-mods.mjs).
+  linkMods();
 }
 
 /** A name that marks a record the mod uses behind the scenes (a world event's faction, an animal's weapon, a copy, a code name), left out of samples. */

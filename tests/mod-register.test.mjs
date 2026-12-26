@@ -9,7 +9,7 @@ import {registerEntry,registerPage,checkSpec,modLine} from '../scripts/mod-data/
 /** A copy of the files register.mjs changes, in a temporary folder. */
 function copyRoot() {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), 'wiki-register-'));
-  for (const file of ['src/lib/fcs-mods.mjs', 'src/lib/mod-pages.mjs', 'src/lib/utility-routes.mjs', 'src/content.config.ts', 'src/content/site/fcs-viewer.md']) {
+  for (const file of ['src/lib/fcs-mods.mjs', 'src/lib/mod-pages.mjs', 'src/lib/utility-routes.mjs', 'src/content.config.ts']) {
     fs.mkdirSync(path.dirname(path.join(root, file)), {recursive: true});
     fs.copyFileSync(file, path.join(root, file));
   }
@@ -18,7 +18,7 @@ function copyRoot() {
 }
 const spec = {id: 'tmod', name: "Tester's Mod", short: 'TM', author: 'Someone', file: "Tester's Mod.mod", workshop: '1234567890', updated: '2026-12-26', slug: 'testers-mod'};
 
-test('a new data mod is listed, routed, linked on the viewer page and given a draft page from its data', async () => {
+test('a new data mod is listed, routed and given a draft page from its data', async () => {
   const root = copyRoot();
   try {
     const changed = registerEntry(spec, root);
@@ -26,9 +26,6 @@ test('a new data mod is listed, routed, linked on the viewer page and given a dr
     const {mods, modById} = await import(pathToFileURL(path.join(root, 'src/lib/fcs-mods.mjs')).href);
     assert.equal(modById('tmod').file, "Tester's Mod.mod");
     assert.equal(mods.at(-1).page, '/mods/testers-mod');
-    const viewer = fs.readFileSync(path.join(root, 'src/content/site/fcs-viewer.md'), 'utf8');
-    const linked = [...viewer.matchAll(/\/fcs-viewer\?mod=([\w-]+)/g)].map(m => m[1]);
-    assert.deepEqual([...new Set(linked)].sort(), mods.map(mod => mod.id).sort());
     assert.match(fs.readFileSync(path.join(root, 'src/lib/utility-routes.mjs'), 'utf8'), /\{id:'mod-testers-mod',path:'\/mods\/testers-mod',title:"Tester's Mod \(mod\)",provenance:'original',renderer:'mod'\}/);
     assert.match(fs.readFileSync(path.join(root, 'src/content.config.ts'), 'utf8'), /'mod-testers-mod'/);
     assert.throws(() => registerEntry(spec, root), /already listed/);
@@ -46,7 +43,7 @@ test('a new data mod is listed, routed, linked on the viewer page and given a dr
   } finally { fs.rmSync(root, {recursive: true, force: true}); }
 });
 
-test('a code mod gets a page and no viewer link, and a bad spec changes nothing', () => {
+test('a code mod gets a page, and a bad spec changes nothing', () => {
   const root = copyRoot();
   try {
     const before = fs.readFileSync(path.join(root, 'src/lib/fcs-mods.mjs'), 'utf8');
@@ -56,7 +53,6 @@ test('a code mod gets a page and no viewer link, and a bad spec changes nothing'
     registerEntry({...spec, code: true, file: undefined}, root);
     const mods = fs.readFileSync(path.join(root, 'src/lib/fcs-mods.mjs'), 'utf8');
     assert.ok(mods.indexOf("id: 'tmod'") > mods.indexOf('export const codeMods'));
-    assert.doesNotMatch(fs.readFileSync(path.join(root, 'src/content/site/fcs-viewer.md'), 'utf8'), /mod=tmod/);
     assert.match(fs.readFileSync(path.join(root, 'src/content/site/mods/testers-mod.md'), 'utf8'), /code mod for Kenshi by Someone/);
   } finally { fs.rmSync(root, {recursive: true, force: true}); }
 });

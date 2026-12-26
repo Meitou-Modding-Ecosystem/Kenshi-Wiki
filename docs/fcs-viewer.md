@@ -70,6 +70,7 @@ The tables of [`/events`](../src/content/articles/gameplay/events/events.md) (wh
 | `public/fcs-viewer/mods/<id>/index.json` | one row an entry: ID, name, type, no picture, 1 when it changes a base game entry |
 | `public/fcs-viewer/mods/<id>/<Type>.json` | the type's entries; a changed base game entry has only the values the mod changes, with the base game's in `base`, and the links it takes out in `removed` |
 | `src/data/mods/<id>.json` | the counts and tables of the mod's page (`src/lib/mod-pages.mjs`) |
+| `public/fcs-viewer/mods/<id>/also.json` | its entries that other mods here also have (not base game entries): each other mod, how many values its copy differs in and the first few |
 
 Made from the mod's `.mod` files, the level files (base game first, then the mod's) and the base game data above:
 
@@ -87,6 +88,11 @@ game town. Towns are placed by the level files' town list; an override town lies
 events or faction campaigns are not found anywhere. The mod tests expect at least half of a mod's own characters and squads to be found somewhere; a mod
 whose people mostly arrive that way sets a lower `found` share in `fcs-mods.mjs` (KUO: 0.3). Every data mod's page and viewer entries are checked
 by the same tests, so a new mod needs no test of its own.
+
+An entry other mods here also have gets a section *In other mods*: the mod whose file first made it, if that is one of them, and a link to each
+other mod's copy with what it differs in (with both loaded, whichever loads later replaces the other's copy whole). `scripts/mod-data/link-mods.mjs`
+writes `also.json` for every mod; `build.mjs` runs it after each export, and the mod tests check it is current. The viewer page names no mods: the
+picker beside the search lists them.
 
 Left out, as for the base game: dialogue lines, their conditions and effects, and word swaps. Also left out: the objects placed in towns and buildings.
 
