@@ -5,7 +5,7 @@ test('a town page opens on the default state and shows later ones only after the
   await page.goto('/stack/shopping');
   const state=page.getByLabel('Town state'),warning=page.locator('.spoiler-warning');
   await expect(state.locator('option')).toHaveText(['Default State','Later states (spoilers)…']);
-  await expect(page.getByRole('heading',{name:'General Storage'})).toBeVisible();await expect(page.getByText('High Inquisitor Seta')).toBeHidden();
+  await expect(page.getByRole('heading',{name:'General Storage'})).toBeVisible();await expect(page.locator('.state-note:visible')).toHaveCount(1);await expect(page.getByText('High Inquisitor Seta').first()).toBeHidden();
   await noOverflow(page);
   await state.selectOption('ask');await expect(warning).toBeVisible();
   await page.getByRole('button',{name:'Keep them hidden'}).click();await expect(warning).toBeHidden();await expect(state).toHaveValue('0');
@@ -15,7 +15,7 @@ test('a town page opens on the default state and shows later ones only after the
   await expect(page).toHaveURL(/#held-by-the-shek-kingdom$/);await expect(page.getByRole('heading',{name:'General Storage'})).toBeHidden();
   await expect(page.getByRole('heading',{name:'Travel Gear'})).toBeVisible();await expect(page.getByText('High Inquisitor Seta is dead or captured').first()).toBeVisible();
   await state.selectOption({label:'Destroyed'});await expect(page.getByText('No shops are left.')).toBeVisible();await expect(page.locator('.town-shops')).toBeHidden();
-  await page.goto('/heft/shopping');await expect(page.getByLabel('Town state').locator('option').nth(1)).not.toHaveValue('ask');
+  await page.goto('/heft/shopping');await expect(page.getByLabel('Town state').locator('option').nth(1)).not.toHaveAttribute('value','ask');
 });
 test('an address reaches a shop, and one in a later state asks first',async({page})=>{
   await page.goto('/stack/shopping#armour-shop');await expect(page.locator('#armour-shop')).toBeInViewport();

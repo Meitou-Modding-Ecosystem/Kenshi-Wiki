@@ -22,6 +22,7 @@
 .utility-article .goods-key,.utility-article .shop-notes {margin:6px 0 10px}
 .goods-key {max-width:78ch}
 .goods {display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:7px;margin:8px 0;padding:0;list-style:none}
+.goods:has(>.wide) {grid-template-columns:repeat(auto-fill,minmax(236px,1fr))}
 .goods li {display:grid;grid-template-columns:48px minmax(0,1fr);grid-template-rows:auto auto;align-content:center;align-items:center;gap:0 9px;min-height:56px;padding:5px;border:1px solid var(--soft);background:var(--cell);line-height:1.25}
 .goods li.wide {grid-template-columns:84px minmax(0,1fr)}
 .goods .good-art {grid-row:1/3;height:44px;background:var(--tile)}
@@ -52,7 +53,7 @@
 .shopping-link a {display:inline-flex;align-items:center;min-height:44px;padding:5px 16px;border:1px solid var(--brass);border-radius:2px;background:var(--hover);color:var(--text);font-weight:600;text-decoration:none}
 .shopping-link a:hover {text-decoration:underline}
 @media(max-width:600px){
-  .goods {grid-template-columns:1fr 1fr}
+  .goods,.goods:has(>.wide) {grid-template-columns:1fr 1fr}
   .goods li,.goods li.wide {grid-template-columns:minmax(0,1fr);grid-template-rows:44px auto auto;align-content:start;justify-items:center;text-align:center}
   .goods .good-art {grid-row:1;width:100%}
   .goods .good-name:last-child {grid-row:auto}
