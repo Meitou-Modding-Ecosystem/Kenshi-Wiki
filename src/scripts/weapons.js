@@ -47,10 +47,11 @@ tools.addEventListener('submit',event=>event.preventDefault());
 // A browser that goes back keeps what the menus were set to.
 tools.hidden=false;draw();window.addEventListener('pageshow',draw);
 
-// An address inside a folded article opens it.
+// An address inside a folded article opens it, and so does the address of a section with nothing above the fold.
 function unfold(){
   let target;try{target=document.getElementById(decodeURIComponent(location.hash.slice(1)));}catch{}
-  const fold=target?.closest('details:not([open])');if(!fold)return;
+  const section=target?.closest('.merged-article:not(:has(.weapon-grid))');
+  const fold=target?.closest('details:not([open])')??section?.querySelector('.weapon-about:not([open])');if(!fold)return;
   fold.open=true;target.scrollIntoView();
 }
 unfold();window.addEventListener('hashchange',unfold);

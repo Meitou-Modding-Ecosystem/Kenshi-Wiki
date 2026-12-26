@@ -30,6 +30,7 @@ test('old addresses lead to the class, and an address inside a folded article op
   await expect(page.getByRole('heading',{name:'Heavy Weapons',exact:true})).toBeInViewport();
   await expect(page.locator('[data-merged=katanas] .weapon-about')).not.toHaveAttribute('open');
   await page.goto('/weapons#katanas-footnotes');await expect(page.locator('#katanas-footnotes')).toBeInViewport();
+  await page.goto('/weapons/damage');await expect(page.locator('[data-merged="weapons/damage"] .item-comparison').first()).toBeVisible();
 });
 test('without scripts the page still has its numbers',async({browser})=>{
   const context=await browser.newContext({javaScriptEnabled:false}),page=await context.newPage();await page.goto('/weapons');
