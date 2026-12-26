@@ -70,6 +70,22 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
   }
   expect(errors).toEqual([]);
  });
+ test('an entry other mods have too links their copies and the mod that made it',async({page})=>{
+  const errors=[];page.on('pageerror',e=>errors.push(e.message));
+  const axe='56132-ArkWeaponPack-CORE.mod';
+  await page.goto('/fcs-viewer?mod=fu&id='+encodeURIComponent(axe));
+  await expect(page.locator('#in-other-mods')).toHaveCount(1);
+  await expect(page.locator('.fcs-also a',{hasText:'Universal Wasteland Expansion'})).toHaveAttribute('href','/fcs-viewer?mod=uwe&id='+encodeURIComponent(axe));
+  await expect(page.locator('.fcs-also li').first()).toContainText('differs in');
+  const also=(await import('../public/fcs-viewer/mods/kuo/also.json',{with:{type:'json'}})).default;
+  const id=Object.keys(also).find(key=>key.endsWith('-Universal Wasteland Expansion.mod'));
+  await page.goto('/fcs-viewer?mod=kuo&id='+encodeURIComponent(id));
+  await expect(page.locator('#in-other-mods + p')).toContainText('First made in Universal Wasteland Expansion');
+  await page.goto('/fcs-viewer?mod=fu&id='+encodeURIComponent('98806-Tanegashima_Gun.mod'));
+  await expect(page.locator('h3').first()).toBeVisible();
+  await expect(page.locator('#in-other-mods')).toHaveCount(0);
+  expect(errors).toEqual([]);
+ });
  test('the list of mods links every mod page and its entries, with linkable headings',async({page})=>{
   const {mods,codeMods}=await import('../src/lib/fcs-mods.mjs');
   await page.goto('/mod-list#code-mods');
