@@ -28,6 +28,8 @@ export function checkSpec(spec) {
   if (!/^\d+$/.test(spec.workshop)) throw Error('A Workshop id is digits: ' + spec.workshop);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(spec.updated)) throw Error('updated is a date, YYYY-MM-DD: ' + spec.updated);
   if (!spec.code && !spec.file) throw Error('The spec needs file, the .mod file name (or names)');
+  // Names come from the Workshop and the .mod file, which anyone writes, and go into the page's Markdown, where HTML would run.
+  for (const key of ['name', 'short', 'author']) if (spec[key] != null && /[<>\u0000-\u001f\u007f]/u.test(spec[key])) throw Error('The ' + key + ' has < > or a control character: give it plainly (-' + key[0].toUpperCase() + key.slice(1) + '): ' + JSON.stringify(spec[key]));
   return {...spec, short: spec.short || spec.name, page: '/mods/' + spec.slug};
 }
 

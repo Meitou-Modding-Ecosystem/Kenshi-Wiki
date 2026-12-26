@@ -37,6 +37,13 @@ jobs:
       - run: npm ci
       - name: Build and check the package
         run: npm run release:prepare
+      # The mods site goes first, so the wiki's redirects to it never point at nothing; the two live checks need both sites.
+      - name: Deploy the mods site
+        if: env.HAS_CLOUDFLARE_KEY == 'true'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+        run: npm run release:deploy-mods
       - name: Deploy to Cloudflare
         if: env.HAS_CLOUDFLARE_KEY == 'true'
         env:
@@ -47,12 +54,6 @@ jobs:
       - name: Check the deployed site
         if: env.HAS_CLOUDFLARE_KEY == 'true'
         run: npm run release:smoke
-      - name: Deploy the mods site
-        if: env.HAS_CLOUDFLARE_KEY == 'true'
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
-        run: npm run release:deploy-mods
       - name: Check the deployed mods site
         if: env.HAS_CLOUDFLARE_KEY == 'true'
         run: npm run release:smoke-mods

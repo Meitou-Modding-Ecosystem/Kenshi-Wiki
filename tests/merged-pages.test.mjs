@@ -4,7 +4,7 @@ import {readFileSync} from 'node:fs';
 import {load} from 'cheerio';
 import {readMerges,merges,mergedRedirects,scopeSection} from '../src/lib/merged-pages.mjs';
 import {buildCatalog} from '../src/lib/catalog.mjs';
-import {newAddress} from '../src/worker/pages.mjs';
+import {newAddress,notFoundPage} from '../src/worker/pages.mjs';
 import {articleFiles} from '../scripts/article-files.mjs';
 import {researchTiers,tierTable} from '../src/lib/research-page.mjs';
 
@@ -36,6 +36,8 @@ test('old addresses lead to the section, also through older redirects and in oth
   const list={moved:{'/wells':'/town#wells'},languages:['ru','zh']};
   assert.equal(newAddress('/wells',list),'/town#wells');assert.equal(newAddress('/ru/wells/',list),'/ru/town#wells');
   for(const path of ['/missing','/de/wells','/constructor','/ru'])assert.equal(newAddress(path,list)||null,null);
+  // A missing page is answered in the language of its address.
+  assert.equal(notFoundPage('/ru/missing',list),'/ru/404');assert.equal(notFoundPage('/missing',list),'/404');assert.equal(notFoundPage('/de/x',list),'/404');
 });
 test('a section keeps its links, notes and headings to itself',()=>{
   const $=load(scopeSection('<h2 id="shops" tabindex="-1">Shops</h2><h3 id="bar">Bar</h3><p><a href="#shops">up</a><a href="#elsewhere">out</a><sup id="cite_ref-1"><a href="#cite_note-1">1</a></sup></p><ol><li id="cite_note-1">x</li></ol>',{anchor:'ruined',level:3}),{},false);

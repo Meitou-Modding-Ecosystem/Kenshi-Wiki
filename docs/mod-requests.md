@@ -14,7 +14,7 @@ data is read from the copy Steam serves (docs/fcs-viewer.md "Mods"), only after 
 - After Turnstile passes, the Worker asks Steam's public `GetPublishedFileDetails` (no key) about the item. It refuses an item Steam doesn't
   know or one that isn't Kenshi's (app 233860), and adds the title, author, last update, size and tags to the email. If Steam doesn't answer,
   the request is still sent, marked unchecked.
-- The email's subject is `[mod-request] <id> — <title>`, and its body has fixed `Key: value` lines (`modEmail` in `src/worker/contact.mjs`).
+- The email's subject is `[mod-request] <id> — <title> — <reference>` (the reference keeps each request in a Gmail thread of its own), and its body has fixed `Key: value` lines (`modEmail` in `src/worker/contact.mjs`). The sheet reads only these fixed lines, so a note cannot change them, and keeps text that starts like a formula as text.
 
 ## The request sheet
 
