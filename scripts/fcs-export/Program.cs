@@ -8,7 +8,7 @@ string[] Values(string flag) => [.. args.Where((a, i) => i > 0 && args[i - 1] ==
 var mods = Values("--mod");
 var under = Values("--under");
 args = [.. args.Where((a, i) => a is not ("--mod" or "--under") && (i == 0 || args[i - 1] is not ("--mod" or "--under")))];
-if (args.Length < 2) { Console.Error.WriteLine("meitou-tools <characters|heads|objects|records> <folder> [part/parts] [id] [--under <name>]... [--mod <name>]..."); return 2; }
+if (args.Length < 2) { Console.Error.WriteLine("meitou-tools <characters|heads|objects|records|weapons> <folder> [part/parts] [id] [--under <name>]... [--mod <name>]..."); return 2; }
 var install = GameInstall.Locate() ?? throw new InvalidOperationException("No Kenshi install found.");
 if (mods.Length > 0) Scope.UseMods(mods, under);
 var db = GameDatabase.Load(mods.Length == 0 ? LoadOrder.BaseGame(install) : LoadOrder.FromInstall(install));
@@ -20,5 +20,6 @@ switch (args[0])
     case "objects": ObjectPictures.Run(install, db, args[1], split[0], split[1], args.Length > 3 ? args[3] : null); break;
     case "characters": CharacterPictures.Run(install, db, args[1], split[0], split[1], args.Length > 3 ? args[3] : null); break;
     case "heads": HeadPictures.Run(install, db, args[1], args.Length > 2 ? args[2] : null); break;
+    case "weapons": WeaponPictures.Run(install, db, args[1], args.Length > 2 ? args[2] : null); break;
 }
 return 0;
