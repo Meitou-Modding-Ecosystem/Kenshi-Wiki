@@ -26,7 +26,11 @@ function fileRequests() {
   // Gmail's search writes a label's spaces and slashes as hyphens.
   const threads = GmailApp.search('from:forms@kenshiwiki.com subject:"[mod-request]" -label:' + searchLabel(LABEL) + ' newer_than:30d', 0, 50);
   for (const thread of threads) {
+    // Gmail threads requests for the same mod together, so each message is checked: only one that really came from the wiki's form is
+    // filed, never a reply or a forged sender.
     for (const message of thread.getMessages()) {
+      // Gmail's own check is the first Authentication-Results line; a sender can add others further down, so only that one is read.
+      if (!fromTheForm(message.getFrom(), message.getHeader('Authentication-Results'))) continue;
       const request = parse(message.getPlainBody());
       if (!request || known.has(request['Reference'])) continue;
       const wanted = request['Wanted'];
@@ -50,7 +54,7 @@ function parse(body) {
   const note = lines.indexOf('Note:'), out = {};
   for (const line of note < 0 ? lines : lines.slice(0, note)) {
     const match = line.match(/^([^:]+): (.*)$/);
-    if (match && FIELDS.includes(match[1])) out[match[1]] = match[2].trim();
+    if (match && FIELDS.includes(match[1]) && !(match[1] in out)) out[match[1]] = match[2].trim();
   }
   let end = lines.length;
   const trim = () => { while (end > note + 1 && lines[end - 1].trim() === '') end--; };
@@ -66,6 +70,17 @@ function parse(body) {
 /** Keeps text as text: the sheet would run a value starting with =, +, - or @ as a formula. */
 function asText(value) {
   return typeof value === 'string' && /^[=+\-@]/.test(value) ? "'" + value : value;
+}
+
+/**
+ * Whether an email is the wiki form's own: sent as forms@kenshiwiki.com, and passing DMARC for kenshiwiki.com or signed by it (DKIM) as
+ * Gmail found it. A From line alone can be forged.
+ */
+function fromTheForm(from, results) {
+  const address = (String(from).match(/<([^>]+)>/) || [, String(from)])[1].trim().toLowerCase();
+  const text = String(results);
+  return address === 'forms@kenshiwiki.com' && (/\bdmarc=pass\b[^;]*\bheader\.from=kenshiwiki\.com(?![\w.-])/i.test(text) ||
+    /\bdkim=pass\b[^;]*\bheader\.(d=|i=@)kenshiwiki\.com(?![\w.-])/i.test(text));
 }
 
 /** A label's name as Gmail's search writes it. */
@@ -84,4 +99,4 @@ function requestSheet() {
 }
 
 // Exposed for the repository's tests, which run this file in Node.
-if (typeof module !== 'undefined') module.exports = {parse, asText, searchLabel, FIELDS, HEADINGS};
+if (typeof module !== 'undefined') module.exports = {parse, asText, searchLabel, fromTheForm, FIELDS, HEADINGS};

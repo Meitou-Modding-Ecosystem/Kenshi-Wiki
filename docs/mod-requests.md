@@ -27,12 +27,20 @@ data is read from the copy Steam serves (docs/fcs-viewer.md "Mods"), only after 
 
 Use the Google account whose Gmail receives admin@kenshiwiki.com (Cloudflare Email Routing). The script's Gmail permission covers that whole
 mailbox, so an account used only for the wiki keeps it to wiki mail. If a first request lands in Spam it isn't filed: a Gmail filter on
-`from:forms@kenshiwiki.com` with **Never send it to Spam** prevents that.
+`from:forms@kenshiwiki.com subject:"[mod-request]"` with **Never send it to Spam** prevents that.
 
 From then on, every 15 minutes it files new request emails as rows and labels them `Kenshi Wiki/Mod request filed`. Each row has a status for
-**Viewer data**, **Wiki page** and **Meitou port**: To decide, Approved, Done or Declined. A row's text is kept as text (never run as a formula), its fields come only from the email's fixed lines, so a note can't change them, and the
-whole note is kept. Reply addresses stay in the emails and never go into
-the sheet. The community port sheet the Meitou page reads (`meitou-ports.yml`) isn't the owner's, so requests never write to it.
+**Viewer data**, **Wiki page** and **Meitou port**: To decide, Approved, Done or Declined.
+
+What it trusts:
+
+- Only an email Gmail found really came from the form: sent as forms@kenshiwiki.com and passing DMARC for kenshiwiki.com (whose policy is
+  reject), as Gmail's own Authentication-Results line says. A forged sender, or a reply in the same thread, is skipped.
+- A row's fields come only from the email's fixed lines, the first copy of each, so neither a note nor text from Steam can change them. Its
+  text is kept as text, never run as a formula, and the whole note is kept.
+- Reply addresses stay in the emails and never go into the sheet.
+
+The community port sheet the Meitou page reads isn't the owner's, so requests never write to it. The community port sheet the Meitou page reads (`meitou-ports.yml`) isn't the owner's, so requests never write to it.
 
 ## Acting on a request
 

@@ -2,7 +2,11 @@ import {CONTACT_RECIPIENT,CONTACT_SENDER,MAX_BODY_BYTES,fields,forms,workshopId,
 const headers={'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff','X-Robots-Tag':'noindex'};
 const reply=(status,body)=>new Response(JSON.stringify(body),{status,headers});
 const controls=/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/u;
-const oneLine=/[\r\n\u0000-\u001f\u007f]/u;
+const oneLine=/[\r\n\u0000-\u001f\u007f\u2028\u2029]/u;
+// Invisible format characters (right-to-left override, zero-width) can make a name or a Steam title look like something else.
+const hidden=/[\p{Cf}\u2028\u2029]/u;
+/** Text from Steam on one line, without control or invisible characters. */
+const steamText=(value,max)=>String(value??'').replace(/[\r\n\u0000-\u001f\u007f\u2028\u2029]|\p{Cf}/gu,' ').slice(0,max);
 export function validateSubmission(input){
   if(!input||typeof input!=='object'||Array.isArray(input))return {errors:{form:'Send the form as a JSON object.'}};
   if(Object.keys(input).some(k=>!['kind','topic',...Object.keys(fields)].includes(k)))return {errors:{form:'Unexpected form fields. Reload the form and try again.'}};
@@ -14,7 +18,7 @@ export function validateSubmission(input){
     if(input[key].length>max||controls.test(input[key])){errors[key]='This field is too long or contains unsupported characters.';continue;}
     data[key]=input[key].trim();
   }
-  if(data.name&&oneLine.test(input.name))errors.name='Use a single line for your name or preferred credit.';
+  if(data.name&&(oneLine.test(input.name)||hidden.test(input.name)))errors.name='Use a single line for your name or preferred credit.';
   const optionalEmail=data.kind==='mod'&&!data.email;
   if(!optionalEmail&&(!data.email||/^\.|\.@|\.\./.test(data.email)||data.email.split('@')[0].length>64||data.email.split('@').slice(1).join('@').split('.').some(label=>label.length>63)||oneLine.test(input.email??'')||!/^[-A-Za-z0-9.!#$%&'*+/=?^_`{|}~]+@[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?(?:\.[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?)+$/.test(data.email)))errors.email='Enter a valid reply email address.';
   if(!data.message&&data.kind!=='mod')errors.message='Explain your question, proposal or concern.';
@@ -57,9 +61,9 @@ export async function lookUpWorkshop(id,fetcher=fetch){
   const item=(await response.json())?.response?.publishedfiledetails?.[0];
   if(!item||item.result!==1)return {found:false};
   const app=Number(item.consumer_app_id||item.creator_app_id);
-  return {found:true,kenshi:app===KENSHI_APP,title:String(item.title??'').replace(/[\r\n\u0000-\u001f\u007f]/gu,' ').slice(0,200),creator:String(item.creator??''),
+  return {found:true,kenshi:app===KENSHI_APP,title:steamText(item.title,200),creator:steamText(item.creator,40),
     updated:item.time_updated?new Date(item.time_updated*1000).toISOString().slice(0,10):'',size:Number(item.file_size)||0,
-    tags:(item.tags??[]).map(tag=>String(tag.tag??'')).filter(Boolean).join(', ').slice(0,300)};
+    tags:(item.tags??[]).map(tag=>steamText(tag?.tag,60).trim()).filter(Boolean).join(', ').slice(0,300)};
 }
 /** A mod request's email: fixed "Key: value" lines that the request sheet's script reads (docs/mod-requests.md). */
 function modEmail(data,reference,item){
