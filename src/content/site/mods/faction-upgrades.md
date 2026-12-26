@@ -1,7 +1,7 @@
 ---
 pageId: mod-faction-upgrades
 title: Faction Upgrades (mod series)
-description: What Azamat97El's 46 Faction Upgrade mods add to Kenshi's factions and change in them, read from their own data, with every entry in the data viewer.
+description: What Azamat97El's 46 Faction Upgrades mods add to Kenshi's factions and change in them, read from their own data, with every entry in the data viewer.
 ---
 
 Faction Upgrades is a series of 46 mods for Kenshi by Azamat97El on the Steam Workshop, one for each faction it reworks, gathered in one Workshop collection. Each gives its faction new gear, characters, squads and places, and new states of the towns it holds. Each is one data file with no code and needs no other mod, so MeitouClient runs them as they are, alone or together. This page shows the 46 as one set; each has its own section below.

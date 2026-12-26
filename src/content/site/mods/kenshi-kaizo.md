@@ -54,7 +54,7 @@ Most valuable first.
 
 ## Merged mods
 
-Kaizo takes other mods into its own file. An entry keeps the ID of the mod it was first made in, which the tables above show as *Started in*.
+Kaizo takes other mods, and a few of its author's own test files, into its own file. An entry keeps the ID of the mod it was first made in, which the tables above show as *Started in*.
 
 <div data-mod="kaizo" data-mod-merged></div>
 

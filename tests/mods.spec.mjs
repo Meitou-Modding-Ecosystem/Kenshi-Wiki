@@ -77,7 +77,7 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
   const [id,entry]=Object.entries(squads).find(([,e])=>e.borrowed&&!own.has(e.borrowed[1]));
   await page.goto('/fcs-viewer?mod=uwe&id='+encodeURIComponent(id));
   await expect(page.locator('#picture')).toHaveCount(1);
-  await expect(page.locator('#fcs-view figcaption a')).toHaveAttribute('href','/fcs-viewer?id='+encodeURIComponent(entry.borrowed[1]));
+  await expect(page.locator('#fcs-view figcaption a')).toHaveAttribute('href',new RegExp('id='+encodeURIComponent(entry.borrowed[1]).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'$'));
   await page.goto('/fcs-viewer?mod=genesis&type=Dialogue');
   await expect(page.locator('#fcs-status')).toHaveText('No entries of this type in Kenshi Genesis.');
   await expect(page.locator('#fcs-view .fcs-tile, #fcs-view li')).toHaveCount(0);
@@ -142,6 +142,18 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
   await page.locator('.fcs-found a',{hasText:'Fort Desolation'}).click();
   await expect(page.locator('#where-it-is')).toHaveText('Where it is');await expect(page.locator('#fcs-view')).toContainText(/km [a-z-]+ of /);
   await page.goto('/fcs-viewer');await expect(page.locator('.fcs-mod')).toHaveCount(0);
+  expect(errors).toEqual([]);
+ });
+ test('a mod entry shown with a base game picture opens, and a base game entry asked for under a mod opens as the base game\'s',async({page})=>{
+  const errors=[];page.on('pageerror',e=>errors.push(e.message));
+  await page.goto('/fcs-viewer?mod=uwe&id='+encodeURIComponent('5036670-Universal Wasteland Expansion.mod'));
+  await expect(page.locator('.fcs-pictures figcaption')).toContainText('No art of its own');
+  await page.goto('/fcs-viewer?mod=uwe&id='+encodeURIComponent('1533662-rebirth.mod'));
+  await expect(page).toHaveURL(/\/fcs-viewer\?id=1533662-rebirth\.mod$/);
+  await expect(page.locator('#fcs-status')).not.toContainText('no entry');
+  await page.goto('/fcs-viewer?mod=genesis&type=Weather');
+  await expect(page.locator('#fcs-status')).toHaveText('No entries of this type in Kenshi Genesis.');
+  await expect(page.locator('#fcs-view .fcs-tile')).toHaveCount(0);
   expect(errors).toEqual([]);
  });
 });

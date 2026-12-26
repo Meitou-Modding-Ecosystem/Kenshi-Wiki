@@ -4,7 +4,7 @@ title: Request a mod
 description: Ask for a Kenshi mod from the Steam Workshop to be covered on the mods site, or ask for a Meitou port of it.
 ---
 
-Ask for a Kenshi mod from the Steam Workshop to be covered on the [mods site](/mod-list): its data in the data viewer, a page about what it does, or a place on the list of mods people would like ported to Meitou.
+Ask for a Kenshi mod from the Steam Workshop to be covered on the [mods site](/mod-list): its data in the data viewer, a page about what it does, or a Meitou port of it.
 
 ## How requests are handled
 

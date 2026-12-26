@@ -79,7 +79,7 @@ function stateNote(town,state,at){
 export function townHtml(name,link){
   const town=shoppingTowns().find(each=>each.town===name),shops=townShops(town,link),states=town.states.slice(1);
   const at=states=>' data-states="'+states.join(' ')+'"'+(states.includes(0)?'':' data-pagefind-ignore hidden');
-  const picker='<form class="town-state" hidden><label for="town-state">Town state</label><select id="town-state"'+(states.length?'':' disabled')+'><option value="0">Default State</option>'+
+  const picker='<form class="town-state" hidden><label for="town-state">Town state</label><select id="town-state"'+(states.length?'':' disabled')+'><option value="0">Default state</option>'+
     (states.length?'<option value="ask">Later states (spoilers)…</option>'+states.map((state,i)=>'<option value="'+(i+1)+'" data-key="'+slug(state.name)+'">'+escape(state.name)+'</option>').join(''):'')+'</select>'+
     (states.length?'':'<p>The game has no other states for this town.</p>')+'</form>'+
     (states.length?'<div class="spoiler-warning" data-pagefind-ignore hidden><p><b>Spoiler warning.</b> <span>Later states show what can happen to this town during the game, and which characters decide it.</span></p>'+
