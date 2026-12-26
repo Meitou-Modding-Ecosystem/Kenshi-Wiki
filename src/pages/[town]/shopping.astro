@@ -1,0 +1,13 @@
+---
+import ShoppingPage from '../../components/ShoppingPage.astro';
+import {readWiki} from '../../lib/wiki';
+import {shoppingIndex,townShopping} from '../../lib/shopping-pages.mjs';
+import {townHtml} from '../../lib/shopping-html.mjs';
+import {articleLinks} from '../../lib/shopping-links.mjs';
+export function getStaticPaths(){return townShopping.map(page=>({params:{town:page.article.slice(1)},props:page}));}
+const {town,article,path,title}=Astro.props;
+const wiki=await readWiki(),{html,outline}=townHtml(town,articleLinks(wiki.byId.values()));
+---
+<ShoppingPage {path} {title} description={'What every shop in '+town+' sells, with prices and the chance of finding each item.'} {html} {outline}>
+  <nav class="utility-subnav" aria-label="Shopping">{wiki.local.has(article) && <a href={article}>{town}</a>}<a href={shoppingIndex.path}>{shoppingIndex.title}</a></nav>
+</ShoppingPage>

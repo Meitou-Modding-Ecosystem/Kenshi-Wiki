@@ -1488,7 +1488,8 @@
   "Branch": "分野",
   "Outpost Type": "アウトポストのタイプ",
   "Harpoon Turrets": "ハープーン砲台",
-  "Wells": "井戸"
+  "Wells": "井戸",
+  "Shopping by town": "町別の買い物"
  },
  "patterns": [
   [
@@ -2054,6 +2055,50 @@
   [
    "^[Ss]elf healing: [Ff]alse$",
    "自己回復：なし"
+  ],
+  [
+   "c\\. ?(\\d[\\d,.]*)–(\\d[\\d,.]*)",
+   "$1～$2 キャット"
+  ],
+  [
+   "Shopping in (.+)",
+   "$1での買い物"
+  ],
+  [
+   "([^,]+) territory\\.",
+   "$1の領土。"
+  ],
+  [
+   "Held by the ([^,]+)",
+   "$1が支配"
+  ],
+  [
+   "Held by ([^,]+)",
+   "$1が支配"
+  ],
+  [
+   "([^,]+) is alive",
+   "$1が生存"
+  ],
+  [
+   "([^,]+) is dead or captured",
+   "$1が死亡または捕縛"
+  ],
+  [
+   "you killed or captured ([^,]+)",
+   "自分で$1を殺害または捕縛した"
+  ],
+  [
+   "you have not killed or captured ([^,]+)",
+   "自分で$1を殺害も捕縛もしていない"
+  ],
+  [
+   "([^,]+) is allied with you",
+   "$1と同盟している"
+  ],
+  [
+   "(Bar|Shop|House|Slave Shop|General Shop|Weapon Shop|Armour Shop|Clothes Shop|Clothing Shop|Mechanical Shop|Farm Shop|Ranger Shop|Travel Gear|General Storage|Bakery|Armoury|Robotics Shop|Thieves in the bar) (\\d+)",
+   "$1 $2"
   ]
  ],
  "scripts": {
@@ -2095,6 +2140,9 @@
   "Please check the highlighted fields.": "強調表示された項目をご確認ください。",
   "Verification expired or did not pass. Please complete it again.": "認証の有効期限が切れたか、認証に失敗しました。もう一度認証してください。",
   "Verification is unavailable. Your text is still here; try again or email admin@kenshiwiki.com.": "認証を利用できません。入力した文章はここに残っています。もう一度試すか、admin@kenshiwiki.com にメールをお送りください。",
-  "Accepted for forwarding to the wiki maintainer. This does not confirm inbox delivery or completed review. No acknowledgment email will be sent, and there is no guaranteed response deadline.": "Wiki の管理者への転送を受け付けました。これは受信箱への到着や確認の完了を示すものではありません。受付確認のメールは送信されず、返信の期限も保証されません。"
+  "Accepted for forwarding to the wiki maintainer. This does not confirm inbox delivery or completed review. No acknowledgment email will be sent, and there is no guaranteed response deadline.": "Wiki の管理者への転送を受け付けました。これは受信箱への到着や確認の完了を示すものではありません。受付確認のメールは送信されず、返信の期限も保証されません。",
+  "No shop here sells that.": "ここで売っている店はありません。",
+  "{1} found in {2} shops": "{2} 軒の店で {1} 件見つかりました",
+  "{1} of {2} towns": "{2} 町中 {1} 町"
  }
 }

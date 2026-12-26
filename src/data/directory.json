@@ -145,6 +145,10 @@
               "href": "/major-towns"
             },
             {
+              "label": "Shopping by town",
+              "href": "/shopping"
+            },
+            {
               "label": "Zones",
               "href": "/category/zones"
             },

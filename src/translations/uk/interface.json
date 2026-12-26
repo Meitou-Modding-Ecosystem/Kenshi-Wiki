@@ -1890,7 +1890,8 @@
   "Branch": "Гілка",
   "Outpost Type": "Тип форпосту",
   "Harpoon Turrets": "Гарпунні турелі",
-  "Wells": "Колодязі"
+  "Wells": "Колодязі",
+  "Shopping by town": "Покупки за містами"
  },
  "patterns": [
   [
@@ -2456,6 +2457,50 @@
   [
    "^[Ss]elf healing: [Ff]alse$",
    "Самолікування: немає"
+  ],
+  [
+   "c\\. ?(\\d[\\d,.]*)–(\\d[\\d,.]*)",
+   "$1–$2 к."
+  ],
+  [
+   "Shopping in (.+)",
+   "Покупки: $1"
+  ],
+  [
+   "([^,]+) territory\\.",
+   "Територія: $1."
+  ],
+  [
+   "Held by the ([^,]+)",
+   "Під владою: $1"
+  ],
+  [
+   "Held by ([^,]+)",
+   "Під владою: $1"
+  ],
+  [
+   "([^,]+) is alive",
+   "$1: жив(а)"
+  ],
+  [
+   "([^,]+) is dead or captured",
+   "$1: мертвий(а) або в полоні"
+  ],
+  [
+   "you killed or captured ([^,]+)",
+   "ви вбили або захопили: $1"
+  ],
+  [
+   "you have not killed or captured ([^,]+)",
+   "ви не вбивали й не захоплювали: $1"
+  ],
+  [
+   "([^,]+) is allied with you",
+   "$1 — ваш союзник"
+  ],
+  [
+   "(Bar|Shop|House|Slave Shop|General Shop|Weapon Shop|Armour Shop|Clothes Shop|Clothing Shop|Mechanical Shop|Farm Shop|Ranger Shop|Travel Gear|General Storage|Bakery|Armoury|Robotics Shop|Thieves in the bar) (\\d+)",
+   "$1 $2"
   ]
  ],
  "scripts": {
@@ -2497,6 +2542,9 @@
   "Please check the highlighted fields.": "Перевірте виділені поля.",
   "Verification expired or did not pass. Please complete it again.": "Термін перевірки минув, або її не пройдено. Пройдіть її ще раз.",
   "Verification is unavailable. Your text is still here; try again or email admin@kenshiwiki.com.": "Перевірка недоступна. Ваш текст залишився тут; спробуйте ще раз або напишіть на admin@kenshiwiki.com.",
-  "Accepted for forwarding to the wiki maintainer. This does not confirm inbox delivery or completed review. No acknowledgment email will be sent, and there is no guaranteed response deadline.": "Повідомлення прийнято до пересилання. Це не підтверджує доставку чи розгляд. Лист із підтвердженням не надійде, термін відповіді не гарантується."
+  "Accepted for forwarding to the wiki maintainer. This does not confirm inbox delivery or completed review. No acknowledgment email will be sent, and there is no guaranteed response deadline.": "Повідомлення прийнято до пересилання. Це не підтверджує доставку чи розгляд. Лист із підтвердженням не надійде, термін відповіді не гарантується.",
+  "No shop here sells that.": "Тут цього ніде не продають.",
+  "{1} found in {2} shops": "Знайдено товарів: {1}, крамниць: {2}",
+  "{1} of {2} towns": "Міст: {1} з {2}"
  }
 }

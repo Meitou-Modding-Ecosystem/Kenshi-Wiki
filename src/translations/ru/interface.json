@@ -1890,7 +1890,8 @@
   "Branch": "Ветка",
   "Outpost Type": "Тип форпоста",
   "Harpoon Turrets": "Гарпун-турели",
-  "Wells": "Колодцы"
+  "Wells": "Колодцы",
+  "Shopping by town": "Покупки по городам"
  },
  "patterns": [
   [
@@ -2456,6 +2457,50 @@
   [
    "^[Ss]elf healing: [Ff]alse$",
    "Самолечение: нет"
+  ],
+  [
+   "c\\. ?(\\d[\\d,.]*)–(\\d[\\d,.]*)",
+   "$1–$2 к."
+  ],
+  [
+   "Shopping in (.+)",
+   "Покупки: $1"
+  ],
+  [
+   "([^,]+) territory\\.",
+   "Территория: $1."
+  ],
+  [
+   "Held by the ([^,]+)",
+   "Под властью: $1"
+  ],
+  [
+   "Held by ([^,]+)",
+   "Под властью: $1"
+  ],
+  [
+   "([^,]+) is alive",
+   "$1: жив(а)"
+  ],
+  [
+   "([^,]+) is dead or captured",
+   "$1: мёртв(а) или в плену"
+  ],
+  [
+   "you killed or captured ([^,]+)",
+   "вы убили или захватили: $1"
+  ],
+  [
+   "you have not killed or captured ([^,]+)",
+   "вы не убивали и не захватывали: $1"
+  ],
+  [
+   "([^,]+) is allied with you",
+   "$1 — ваш союзник"
+  ],
+  [
+   "(Bar|Shop|House|Slave Shop|General Shop|Weapon Shop|Armour Shop|Clothes Shop|Clothing Shop|Mechanical Shop|Farm Shop|Ranger Shop|Travel Gear|General Storage|Bakery|Armoury|Robotics Shop|Thieves in the bar) (\\d+)",
+   "$1 $2"
   ]
  ],
  "scripts": {
@@ -2497,6 +2542,9 @@
   "Please check the highlighted fields.": "Проверьте выделенные поля.",
   "Verification expired or did not pass. Please complete it again.": "Срок проверки истёк, или она не пройдена. Пройдите её ещё раз.",
   "Verification is unavailable. Your text is still here; try again or email admin@kenshiwiki.com.": "Проверка недоступна. Ваш текст остался здесь; попробуйте ещё раз или напишите на admin@kenshiwiki.com.",
-  "Accepted for forwarding to the wiki maintainer. This does not confirm inbox delivery or completed review. No acknowledgment email will be sent, and there is no guaranteed response deadline.": "Сообщение принято к пересылке. Это не подтверждает доставку или рассмотрение. Письмо с подтверждением не придёт, срок ответа не гарантируется."
+  "Accepted for forwarding to the wiki maintainer. This does not confirm inbox delivery or completed review. No acknowledgment email will be sent, and there is no guaranteed response deadline.": "Сообщение принято к пересылке. Это не подтверждает доставку или рассмотрение. Письмо с подтверждением не придёт, срок ответа не гарантируется.",
+  "No shop here sells that.": "Здесь этого нигде не продают.",
+  "{1} found in {2} shops": "Найдено товаров: {1}, магазинов: {2}",
+  "{1} of {2} towns": "Городов: {1} из {2}"
  }
 }

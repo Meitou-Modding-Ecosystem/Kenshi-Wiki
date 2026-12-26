@@ -11,6 +11,8 @@ import {readWiki} from '../lib/wiki';
 import {categoryPath, displayCategories, origin, snapshot} from '../lib/catalog.mjs';
 import {recordedSource, correctionLink} from '../lib/page-source.mjs';
 import {prepareArticle} from '../lib/article.mjs';
+import {shoppingIndex,townShopping} from '../lib/shopping-pages.mjs';
+import '../styles/shopping.css';
 import {eventGroups,eventsHtml} from '../lib/outpost-events.mjs';
 import outpostEvents from '../data/outpost-events.json';
 import {factionSquads,squadsHtml} from '../lib/faction-squads.mjs';
@@ -31,6 +33,7 @@ const titled=new Map(wiki.entries.map(e=>[e.data.title.toLowerCase(),wiki.byId.g
 const squadTable=squads && squadsHtml(squads,href,name=>titled.get(name.toLowerCase()));
 if (squadTable) outline.push({id:'squad-templates', label:'Squad templates', children:[]});
 // The events' addresses are their article ids; their titles are the articles' own.
+const shopping=townShopping.find(page=>page.article===article.path) ?? (data.layout==='shop' ? shoppingIndex : null);
 const eventTable=article.id==='events' && eventsHtml(outpostEvents,href,{title:id=>wiki.entries.find(e=>e.data.articleId===id).data.title,path:id=>wiki.byId.get(id).path,faction:name=>titled.get(name.toLowerCase())});
 if (eventTable) outline.unshift({id:'outpost-events', label:'What can come to your outpost', children:eventGroups.map(g=>({...g,children:[]}))});
 // An article's own Content heading keeps the address; the layout's wrapper gives way.
@@ -56,6 +59,7 @@ const correction=correctionLink(origin+article.path);
         {data.versions && <div class="tested-versions"><span>Tested with</span>{data.versions.map(([label,url])=><a href={url}>{label}</a>)}</div>}
         {data.contextNotice && <aside class="historical-notice source-qualification" aria-label="Source context">{data.contextNotice}</aside>}
         <div class="lead-text" set:html={intro}/>
+        {shopping && <p class="shopping-link" data-pagefind-ignore><a href={shopping.path}>{shopping.title}</a></p>}
         <nav lang="en" class="article-actions" aria-label="Article sources and corrections"><a href="#source-history">Sources and history</a><a href={correction}>Suggest a correction</a>
         {data.layout==='recipe' && <a href="#turn-save-and-reload">Jump to the player test</a>}</nav>
       </div>
