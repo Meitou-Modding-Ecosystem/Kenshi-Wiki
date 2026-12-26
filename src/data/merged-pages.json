@@ -773,5 +773,20 @@
    "/shark-big-shop":"Shark Big Shop",
    "/shark-travel-shop":"Shark Travel Shop"
   }}
+ ]},
+ {"path":"/weapons","layout":"weapons","groups":[
+  {"members":{
+   "/katanas":"Katanas",
+   "/sabres":"Sabres",
+   "/hackers":"Hackers",
+   "/heavy-weapons":"Heavy Weapons",
+   "/blunt-weapons":"Blunt Weapons",
+   "/polearms":"Polearms"
+  }},
+  {"heading":"Compare weapons","members":{
+   "/weapons/classes":"Weapon classes",
+   "/weapons/damage":"Damage comparison",
+   "/weapons/modifiers":"Modifier comparison"
+  }}
  ]}
 ]}

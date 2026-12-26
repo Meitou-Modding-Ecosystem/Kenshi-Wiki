@@ -1,5 +1,7 @@
 ---
 import MergedArticles from '../components/MergedArticles.astro';
+import WeaponTools from '../components/WeaponTools.astro';
+import {crossbowSection} from '../lib/weapon-html.mjs';
 import MergedSources from '../components/MergedSources.astro';
 import {merges} from '../lib/merged-pages.mjs';
 import WorkNote from '../components/WorkNote.astro';
@@ -38,13 +40,17 @@ const eventTable=article.id==='events' && eventsHtml(outpostEvents,href,{title:i
 if (eventTable) outline.unshift({id:'outpost-events', label:'What can come to your outpost', children:eventGroups.map(g=>({...g,children:[]}))});
 // An article's own Content heading keeps the address; the layout's wrapper gives way.
 const wrapperId=body.includes('id="content"') ? undefined : 'content';
-const host=merges.hosts.get(article.path);
+const host=merges.hosts.get(article.path),ownOutline=outline.length;
 if (host?.overview) outline.push({id:host.overview.id, label:host.overview.heading, children:[]});
 if (host) for (const group of host.groups) {
   const items=group.members.map(({anchor,label})=>({id:anchor,label,children:[]}));
   if (group.id || group.top) outline.push({id:group.id ?? group.top.anchor, label:group.heading ?? group.top.label, children:items});
   else outline.push(...items);
+  if (host.layout==='weapons' && group===host.groups[0]) outline.push({id:crossbowSection.id, label:crossbowSection.heading, children:[]});
 }
+// The Weapons page opens with its tables; the article's own text follows them.
+const tablesFirst=host?.layout==='weapons';
+if (tablesFirst) outline.push(...outline.splice(0,ownOutline));
 if (importedGeography) outline.push({id:'source-history', label:'Sources and history', children:[]});
 const categories=displayCategories(data.categories);
 const source=recordedSource(article.sourceFile, article.sourceRevision, article.historyRevision??snapshot.revision);
@@ -58,7 +64,7 @@ const correction=correctionLink(origin+article.path);
       <div class="opening-copy">
         {data.versions && <div class="tested-versions"><span>Tested with</span>{data.versions.map(([label,url])=><a href={url}>{label}</a>)}</div>}
         {data.contextNotice && <aside class="historical-notice source-qualification" aria-label="Source context">{data.contextNotice}</aside>}
-        <div class="lead-text" set:html={intro}/>
+        {tablesFirst ? <p>Every weapon at every quality level. Pick a weapon for where to buy or craft it.</p> : <div class="lead-text" set:html={intro}/>}
         {shopping && <p class="shopping-link" data-pagefind-ignore><a href={shopping.path}>{shopping.title}</a></p>}
         <nav lang="en" class="article-actions" aria-label="Article sources and corrections"><a href="#source-history">Sources and history</a><a href={correction}>Suggest a correction</a>
         {data.layout==='recipe' && <a href="#turn-save-and-reload">Jump to the player test</a>}</nav>
@@ -80,9 +86,10 @@ const correction=correctionLink(origin+article.path);
       <li>Size is in characters at the default raid size. Whole squads are added until the number is passed, so more can arrive.</li>
       <li>An event fails when you beat them or refuse them, and succeeds when they get what they came for.</li></ul>
       <Fragment set:html={eventTable}/></section>}
+    {tablesFirst && <><div class="article-body merged-articles"><WeaponTools/><MergedArticles {host} {wiki}/></div><div class="lead-text" set:html={intro}/></>}
     <div id="mw-content-text" class="article-body" set:html={body}/>
     {squadTable && <section lang="en" class="game-data-squads" aria-labelledby="squad-templates"><h2 id="squad-templates">Squad templates</h2><Fragment set:html={squadTable}/></section>}
-    {host && <div class="article-body merged-articles"><MergedArticles {host} {wiki}/></div>}
+    {host && !tablesFirst && <div class="article-body merged-articles"><MergedArticles {host} {wiki}/></div>}
     {importedGeography && <ImportedHistory {article}/>}
     {host && <MergedSources {host} {wiki}/>}
     <WorkNote {wiki} articleId={article.id}/>

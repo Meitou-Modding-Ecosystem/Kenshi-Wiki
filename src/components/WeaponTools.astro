@@ -1,0 +1,22 @@
+---
+// The Weapons page's head: a button for each class and the menus that change its tables. docs/weapons.md
+import {atlasWidth,classButtons,pageData} from '../lib/weapon-html.mjs';
+import {weaponData} from '../lib/weapon-data.mjs';
+import '../styles/weapons.css';
+const {qualities}=weaponData(),stats=['Cut damage','Blunt damage','Strength needed','Weight (kg)','Value','Attack bonus','Defence bonus'];
+const sorts=[['class','Class'],['0','Cut damage'],['1','Blunt damage'],['2','Least strength needed'],['penetration','Armour penetration'],['reach','Reach'],['4','Lowest value']];
+---
+<style is:inline set:html={'.article-sheet{--weapons-width:'+atlasWidth+'px}'}/>
+<Fragment set:html={classButtons()}/>
+<form class="weapon-tools" hidden>
+  <fieldset><legend>Show</legend><button type="button" data-view="grid" aria-pressed="true">Every quality</button><button type="button" data-view="cards" aria-pressed="false">One quality, all stats</button></fieldset>
+  <label data-for="grid"><span>Stat</span><select name="stat"><option value="damage">Cut and blunt damage</option>{stats.map((name,index)=><option value={index}>{name}</option>)}</select></label>
+  <label data-for="cards" hidden><span>Quality</span><select name="quality">{qualities.map(({name},index)=><option value={index} selected={name==='Mk I'}>{name}</option>)}</select></label>
+  <label data-for="cards" hidden><span>Sort by</span><select name="sort">{sorts.map(([value,name])=><option {value}>{name}</option>)}</select></label>
+  <label><span>Made by</span><select name="made"><option value="world">Makers in the world</option><option value="own">Your own smiths</option></select></label>
+</form>
+<p class="weapon-key" data-for="grid"><span data-stat="damage">The top number is cut damage, <i>the bottom one blunt damage</i>. The stronger the shading, the more damage in total.</span><span data-stat="other" hidden>The stronger the shading, the higher the number.</span></p>
+<p class="weapon-none" hidden>Your own smiths cannot make this quality.</p>
+<ul class="weapon-cards" data-sorted hidden></ul>
+<script type="application/json" id="weapon-data" set:html={pageData()}/>
+<script>import '../scripts/weapons.js';</script>

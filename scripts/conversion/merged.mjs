@@ -18,6 +18,7 @@ export function standalonePage(html,{id,formerPath,title},data={}){
   const $=load(html),member=merges.members.get(formerPath),section=$('[data-merged]').filter((_,e)=>e.attribs['data-merged']===id);
   if(section.length!==1)throw Error('Expected one section for '+id);
   const area=section.children('[data-merged-content]').clone(),prefix=scopedId(member.anchor,'');
+  area.children('summary').remove();
   for(const el of area.find('[id]').toArray())if(el.attribs.id.startsWith(prefix))el.attribs.id=el.attribs.id.slice(prefix.length);
   for(const el of area.find('a[href^="#'+prefix+'"]').toArray())el.attribs.href='#'+el.attribs.href.slice(prefix.length+1);
   const facts=area.find('.factbox');

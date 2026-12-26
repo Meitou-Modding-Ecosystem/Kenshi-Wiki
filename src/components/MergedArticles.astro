@@ -4,9 +4,12 @@ import MergedArticle from './MergedArticle.astro';
 import {prepareArticle} from '../lib/article.mjs';
 import {membersOf,scopedId} from '../lib/merged-pages.mjs';
 import {overviewTable,researchTiers} from '../lib/research-page.mjs';
+import {articleLinks} from '../lib/shopping-links.mjs';
+import {crossbowSection,crossbowsHtml} from '../lib/weapon-html.mjs';
 const {host,wiki}=Astro.props;
 const entry=new Map(wiki.entries.map(e=>[wiki.byId.get(e.data.articleId).formerPath,e]));
 const members=membersOf(host);
+const weapons=host.layout==='weapons',link=weapons?articleLinks([...wiki.byId.values()]):null;
 const parts=new Map(host.layout!=='research'?[]:members.flatMap(member=>{
   const {data,rendered}=entry.get(member.from);if(!data.factGroups)return [];
   const {intro,body}=prepareArticle(rendered?.html,data,wiki.href);
@@ -20,8 +23,12 @@ const research=host.groups.flatMap(({top,members})=>members.flatMap(member=>entr
 {research.length>0 && <section class="merged-group" aria-labelledby={host.overview.id}><h2 id={host.overview.id} tabindex="-1">{host.overview.heading}</h2>
   <Fragment set:html={overviewTable(research)}/>
 </section>}
-{host.groups.map(group=><section class="merged-group" aria-labelledby={group.id ?? group.top?.anchor}>
+{host.groups.map((group,index)=><><section class="merged-group" aria-labelledby={group.id ?? group.top?.anchor}>
   {group.heading && <h2 id={group.id} tabindex="-1">{group.heading}</h2>}
   {group.top && <MergedArticle member={group.top} entry={entry.get(group.top.from)} {wiki} layout={host.layout} tiers={parts.get(group.top.from)}/>}
-  {group.members.map(member=><MergedArticle {member} entry={entry.get(member.from)} {wiki} layout={host.layout} tiers={parts.get(member.from)}/>)}
-</section>)}
+  {group.members.map(member=><MergedArticle {member} entry={entry.get(member.from)} {wiki} layout={host.layout} tiers={parts.get(member.from)} {link}/>)}
+</section>
+{weapons && index===0 && <section class="merged-group" aria-labelledby={crossbowSection.id}><h2 id={crossbowSection.id} tabindex="-1">{crossbowSection.heading}</h2>
+  <Fragment set:html={crossbowsHtml(link)}/>
+  <p><a href={wiki.href('/crossbows')}>Crossbows: bolts, damage and advice</a></p>
+</section>}</>)}
