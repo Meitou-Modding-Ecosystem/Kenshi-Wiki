@@ -23,6 +23,6 @@ export async function openPreview(host,port,{contact=false}={}) {
     workers:[{config:{...config,env:localEnv,
       manifest:{mainModule,modulesRoot:bundleDir,modules},
       assets:{...config.assets,directory:assetsDir,hasUserWorker:true,
-        ...(contact?{runWorkerFirst:['/api/contact','/contact','/contact/copyright','/__contact-preview/*']}: {})}}}]
+        ...(contact?{runWorkerFirst:['/api/contact','/contact','/contact/copyright','/contact/mod-request','/__contact-preview/*']}: {})}}}]
   });
 }

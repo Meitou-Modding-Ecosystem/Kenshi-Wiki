@@ -61,7 +61,7 @@ test('no JavaScript retains direct email; runtime preserves static routes and 40
 });
 test('search excludes form controls and includes both explanatory pages',async({page})=>{
  const report=JSON.parse(fs.readFileSync('reports/utilities/search-coverage.json'));
- for(const path of ['/contact','/contact/copyright'])expect(report.records.some(r=>r.path===path)).toBe(true);
+ for(const path of ['/contact','/contact/copyright','/contact/mod-request'])expect(report.records.some(r=>r.path===path)).toBe(true);
  await page.goto(base+'/contact');
  const result=await page.evaluate(async()=>{
   const pf=await import('/pagefind/pagefind.js');const r=await pf.search('Reply email');return Promise.all(r.results.map(async x=>(await x.data()).url));
@@ -108,4 +108,17 @@ test('verification arriving after the timeout recovers once without losing the d
   await page.locator('#contact-send').click();
   await expect(page.locator('#contact-result')).toContainText('Accepted for forwarding');
  }finally{release();}
+});
+test('a mod request needs only a Steam Workshop link',async({page})=>{
+ await page.goto(base+'/contact/mod-request');
+ await expect(page.locator('#contact-send')).toBeEnabled();
+ await expect(page.locator('#contact-email')).not.toHaveAttribute('required','');
+ await expect(page.locator('label[for="contact-affected"]')).toHaveText('Steam Workshop link (required)');
+ await page.locator('#contact-affected').fill('https://example.com/mod');
+ await page.locator('#contact-send').click();
+ await expect(page.locator('#contact-affected')).toHaveAttribute('aria-invalid','true');
+ await expect(page.locator('#contact-email')).not.toHaveAttribute('aria-invalid','true');
+ await page.locator('#contact-affected').fill('https://steamcommunity.com/sharedfiles/filedetails/?id=1880985984');
+ await page.locator('#contact-send').click();
+ await expect(page.locator('#contact-result')).toContainText('does not confirm inbox delivery');
 });

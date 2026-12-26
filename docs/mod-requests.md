@@ -1,0 +1,35 @@
+# Mod requests
+
+Readers ask for a Steam Workshop mod at `/contact/mod-request`. The wiki takes no mod files from anyone: a request is a Workshop link, and the mod's
+data is read from the copy Steam serves (docs/fcs-viewer.md "Mods"), only after the owner approves it.
+
+## The form
+
+- It is the contact form's third kind (`mod` in `src/contact/policy.mjs`): Turnstile, a fixed recipient, nothing stored on the site.
+- **Fields:**
+  - the Workshop link (required, a `steamcommunity.com/sharedfiles/filedetails/?id=` address);
+  - what is wanted: data in the viewer, a wiki page, a Meitou port, or any of these;
+  - an optional note;
+  - an optional reply email and name.
+- After Turnstile passes, the Worker asks Steam's public `GetPublishedFileDetails` (no key) about the item. It refuses an item Steam doesn't
+  know or one that isn't Kenshi's (app 233860), and adds the title, author, last update, size and tags to the email. If Steam doesn't answer,
+  the request is still sent, marked unchecked.
+- The email's subject is `[mod-request] <id> — <title>`, and its body has fixed `Key: value` lines (`modEmail` in `src/worker/contact.mjs`).
+
+## The request sheet
+
+`tools/mod-requests/Code.gs` is a Google Apps Script for a sheet of the owner's. To install it:
+
+1. Make a new Google Sheet.
+2. Open **Extensions → Apps Script** and paste the file in.
+3. Run `setUp` once and allow it to read Gmail and edit the sheet.
+
+From then on, every 15 minutes it files new request emails as rows and labels them `Kenshi Wiki/Mod request filed`. Each row has a status for
+**Viewer data**, **Wiki page** and **Meitou port**: To decide, Approved, Done or Declined. Reply addresses stay in the emails and never go into
+the sheet. The community port sheet the Meitou page reads (`meitou-ports.yml`) isn't the owner's, so requests never write to it.
+
+## Acting on a request
+
+- **Viewer data and pages:** run `Add-WikiMod` on the PC with the game, which downloads the item with anonymous SteamCMD, exports it and opens a pull
+  request into `beta`. Then set the row to Done.
+- **Meitou port:** ask for it where the community keeps its port list.

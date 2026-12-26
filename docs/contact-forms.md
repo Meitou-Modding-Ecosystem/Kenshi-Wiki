@@ -6,10 +6,11 @@ Decisions behind the forms: [settled decisions](contact-forms-intent.md).
 
 - `/contact`: questions, corrections and proposed contributions.
 - `/contact/copyright`: copyright, permission and removal concerns.
-- Both are utility pages with canonical URLs, title search and sitemap entries. Their prose is searchable; form controls and result messages are not.
+- `/contact/mod-request`: a Steam Workshop mod to cover on the mods site ([mod-requests.md](mod-requests.md)).
+- All are utility pages with canonical URLs, title search and sitemap entries. Their prose is searchable; form controls and result messages are not.
 - Footer Contact, copyright guidance and contribution guidance link to the forms. Direct email to `admin@kenshiwiki.com` and public GitHub corrections stay available, also with JavaScript or verification unavailable.
 
-The editable prose is in `src/content/site/contact.md` and `contact-copyright.md`. Both routes share `ContactForm.astro` and the utility frame.
+The editable prose is in `src/content/site/contact.md`, `contact-copyright.md` and `contact-mod-request.md`. The routes share `ContactForm.astro` and the utility frame.
 
 ## Setup
 

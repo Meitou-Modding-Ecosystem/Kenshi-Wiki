@@ -16,12 +16,14 @@ export default {async fetch(request,env){
         if(scenario==='verification-unavailable')throw Error('simulated');
         return scenario!=='verification-failed';
       },
+      // A sample Steam answer, so the preview never asks Steam.
+      steam:async id=>({found:true,kenshi:true,title:'Preview mod '+id,creator:'0',updated:'2020-01-01',size:1048576,tags:'Mod'}),
       deliver:async()=>{if(scenario==='delivery-unconfirmed')throw Error('simulated');},
       log:()=>{}
     });
   }
   const response=await env.ASSETS.fetch(request);
-  if(['/contact','/contact/copyright'].includes(url.pathname)&&response.status===200){
+  if(['/contact','/contact/copyright','/contact/mod-request'].includes(url.pathname)&&response.status===200){
     return new HTMLRewriter()
       .on('#contact-form',{element(el){el.setAttribute('data-sitekey','local-preview');el.setAttribute('data-origin',url.origin);}})
       .on('.contact-preview-note',{element(el){el.removeAttribute('hidden');el.setInnerContent('Local review: No email is sent. Verification and delivery are simulated. Use the preview scenario control to test failures.');}})

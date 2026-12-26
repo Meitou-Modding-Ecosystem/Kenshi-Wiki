@@ -1,0 +1,67 @@
+// Kenshi Wiki mod requests: files the request emails into this spreadsheet (docs/mod-requests.md).
+// Install: Extensions → Apps Script in a new Google Sheet, paste this file, run setUp once and allow it to read your Gmail and edit the sheet.
+// It keeps no reply addresses: those stay in the emails, so you can answer from Gmail.
+
+const SHEET = 'Requests';
+const LABEL = 'Kenshi Wiki/Mod request filed';
+const HEADINGS = ['Received', 'Reference', 'Workshop ID', 'Title', 'Workshop link', 'Author Steam ID', 'Last updated', 'Size (MB)', 'Wanted',
+  'Note', 'Viewer data', 'Wiki page', 'Meitou port', 'Your notes'];
+const ACTIONS = ['To decide', 'Approved', 'Done', 'Declined'];
+const FIELDS = ['Reference', 'Workshop ID', 'Title', 'Workshop link', 'Author Steam ID', 'Last updated', 'Size (MB)', 'Wanted'];
+
+/** Makes the sheet and its headings, and files new requests every 15 minutes. Run it once. */
+function setUp() {
+  const sheet = requestSheet();
+  sheet.setFrozenRows(1);
+  const rule = SpreadsheetApp.newDataValidation().requireValueInList(ACTIONS, true).setAllowInvalid(false).build();
+  sheet.getRange(2, HEADINGS.indexOf('Viewer data') + 1, sheet.getMaxRows() - 1, 3).setDataValidation(rule);
+  ScriptApp.getProjectTriggers().filter(t => t.getHandlerFunction() === 'fileRequests').forEach(t => ScriptApp.deleteTrigger(t));
+  ScriptApp.newTrigger('fileRequests').timeBased().everyMinutes(15).create();
+  fileRequests();
+}
+
+/** Adds one row per new request email and labels its thread, so no email is filed twice. */
+function fileRequests() {
+  const sheet = requestSheet(), label = GmailApp.getUserLabelByName(LABEL) || GmailApp.createLabel(LABEL);
+  const known = new Set(sheet.getLastRow() > 1 ? sheet.getRange(2, 2, sheet.getLastRow() - 1, 1).getValues().map(row => row[0]) : []);
+  const threads = GmailApp.search('from:forms@kenshiwiki.com subject:"[mod-request]" -label:"' + LABEL + '" newer_than:30d', 0, 50);
+  for (const thread of threads) {
+    for (const message of thread.getMessages()) {
+      const request = parse(message.getPlainBody());
+      if (!request || known.has(request['Reference'])) continue;
+      const wanted = request['Wanted'];
+      const asks = name => wanted === 'Any of these' || wanted === name ? 'To decide' : '';
+      sheet.appendRow([message.getDate(), ...FIELDS.slice(0, 7).map(key => request[key] || ''), wanted, request.note,
+        asks('Show its data in the data viewer'), asks('Write a wiki page about it'), asks('Request a Meitou port'), '']);
+      known.add(request['Reference']);
+    }
+    thread.addLabel(label);
+  }
+}
+
+/** The request's fields from its email: "Key: value" lines, then the note after "Note:". Null for any other email. */
+function parse(body) {
+  const lines = body.split(/\r?\n/);
+  if (lines[0].trim() !== 'Kenshi Wiki mod request') return null;
+  const out = {};
+  for (const line of lines) {
+    const match = line.match(/^([^:]+): (.*)$/);
+    if (match && FIELDS.includes(match[1])) out[match[1]] = match[2].trim();
+  }
+  const note = lines.indexOf('Note:');
+  out.note = note < 0 ? '' : lines.slice(note + 1).join('\n').split('\n\n')[0].trim().replace(/^\(none\)$/, '');
+  return /^\d{4,12}$/.test(out['Workshop ID'] || '') ? out : null;
+}
+
+function requestSheet() {
+  const book = SpreadsheetApp.getActiveSpreadsheet();
+  let sheet = book.getSheetByName(SHEET);
+  if (!sheet) {
+    sheet = book.insertSheet(SHEET);
+    sheet.appendRow(HEADINGS);
+  }
+  return sheet;
+}
+
+// Exposed for the repository's tests, which run this file in Node.
+if (typeof module !== 'undefined') module.exports = {parse, FIELDS, HEADINGS};
