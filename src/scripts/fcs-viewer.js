@@ -260,6 +260,9 @@ async function show({focus = false, top = 0} = {}) {
   const ticket = ++shown, wanted = new URLSearchParams(location.search), id = wanted.get('id'), text = (wanted.get('q') ?? '').trim();
   const type = typeLabels[wanted.get('type')] ? wanted.get('type') : '';
   mod = mods.find(m => m.id === wanted.get('mod')) ?? null; // only mods with viewer data
+  // A mod's entries are on the mods site, which has its data; this page there has it too.
+  const modsSite = document.querySelector('#fcs-viewer').dataset.modsSite;
+  if (mod && modsSite && location.origin !== modsSite) { location.replace(modsSite + location.pathname + location.search + location.hash); return; }
   if (modSelect) modSelect.value = mod?.id ?? '';
   if (document.activeElement !== query) query.value = text;
   typeSelect.value = type;

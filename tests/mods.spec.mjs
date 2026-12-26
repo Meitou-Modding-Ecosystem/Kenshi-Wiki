@@ -1,6 +1,9 @@
 import {test,expect} from '@playwright/test';
+import {mods} from '../src/lib/fcs-mods.mjs';
 import uwe from '../src/data/mods/uwe.json' with {type:'json'};
 const workshop='https://steamcommunity.com/sharedfiles/filedetails/?id=2142406806';
+// A published build serves the mod pages from the mods site's own package (docs/mods-site.md); a local build is one site.
+if(process.env.WIKI_MODS_PREVIEW_URL)test.use({baseURL:process.env.WIKI_MODS_PREVIEW_URL});
 for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{width:390,height:844}]])test.describe(device+' mod pages',()=>{
  test.use({viewport});
  test('the UWE page says it is a mod, links to the Workshop, and its headings and tables work',async({page})=>{
@@ -22,13 +25,14 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
   await table.getByRole('searchbox').fill('');
   expect(await page.evaluate(()=>document.documentElement.scrollWidth-document.documentElement.clientWidth)).toBeLessThanOrEqual(0);expect(errors).toEqual([]);
  });
- test('each other mod page shows only the tables it has, and its viewer entries open with their pictures',async({page})=>{
+ test('every data mod page shows only the tables it has, and its viewer entries open with their pictures',async({page})=>{
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
-  for(const [path,id,workshopId] of [['/mods/kenshi-kaizo','kaizo','1880985984'],['/mods/second-empire-restored','ser','3847710413']]){
+  // Every data mod, so a mod added with Add-WikiMod is checked with no test of its own.
+  for(const {page:path,id,workshop:workshopId} of mods){
    const data=(await import('../src/data/mods/'+id+'.json',{with:{type:'json'}})).default;
    await page.goto(path);
    await expect(page.locator('.mod-banner a.mod-get')).toHaveAttribute('href','https://steamcommunity.com/sharedfiles/filedetails/?id='+workshopId);
-   await expect(page.locator('#weapons')).toHaveCount(0);
+   for(const [name,rows] of Object.entries(data.tables))if(!rows.length)await expect(page.locator('.mod-table[data-mod-list='+name+']')).toHaveCount(0);
    const people=page.locator('.mod-table[data-mod-list=characters]');
    await expect(people.locator('tbody tr')).toHaveCount(data.tables.characters.length);
    const drawn=data.tables.characters.find(row=>row[4].length>1);
@@ -65,6 +69,15 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
    await expect(page.locator('#what-it-does')).toHaveCount(1);
   }
   expect(errors).toEqual([]);
+ });
+ test('the list of mods links every mod page and its entries, with linkable headings',async({page})=>{
+  const {mods,codeMods}=await import('../src/lib/fcs-mods.mjs');
+  await page.goto('/mod-list#code-mods');
+  await expect(page.locator('#code-mods')).toBeInViewport();
+  await expect(page.locator('#data-mods')).toHaveCount(1);
+  for(const mod of [...mods,...codeMods])await expect(page.locator('.mod-index a[href="'+mod.page+'"]')).toHaveCount(1);
+  for(const mod of mods)await expect(page.locator('.mod-index a[href="/fcs-viewer?mod='+mod.id+'"]')).toHaveCount(1);
+  await expect(page.locator('main a[href="/contact/mod-request"]')).toHaveCount(1);
  });
  test('the Genesis page shows only samples, with credits, and its sampled entries open in the viewer',async({page})=>{
   const errors=[];page.on('pageerror',e=>errors.push(e.message));

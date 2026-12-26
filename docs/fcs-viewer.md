@@ -78,7 +78,9 @@ change, compared with them on top of the base game, and their entries count in w
 Where things are found (`scripts/mod-data/places.mjs`): a character, squad or item lists the placed towns whose squads have it (`found`: town, squad, and
 how: with the squad, sold by its traders, or carried), and `places` in `index.json` gives each such town's distance and direction from the nearest base
 game town. Towns are placed by the level files' town list; an override town lies where the town it stands for lies. Characters that arrive with world
-events or faction campaigns are not found anywhere.
+events or faction campaigns are not found anywhere. The mod tests expect at least half of a mod's own characters and squads to be found somewhere; a mod
+whose people mostly arrive that way sets a lower `found` share in `fcs-mods.mjs` (KUO: 0.3). Every data mod's page and viewer entries are checked
+by the same tests, so a new mod needs no test of its own.
 
 Left out, as for the base game: dialogue lines, their conditions and effects, and word swaps. Also left out: the objects placed in towns and buildings.
 
@@ -103,3 +105,24 @@ has no data for it.
 
 To add a mod: list it in `src/lib/fcs-mods.mjs`, run the script, add its data to `src/lib/mod-pages.mjs`, link it in the *Mods* line of `src/content/site/fcs-viewer.md`, and write its page with a route in
 `src/lib/utility-routes.mjs` and `src/content.config.ts`.
+
+### Adding a mod from the Workshop
+
+`scripts/mod-data/Add-WikiMod.ps1` does every step above for one Workshop item and opens a pull request into `beta` (Windows, in Windows
+PowerShell 5.1 or PowerShell 7, with git, node, dotnet, gh and a MeitouClient checkout beside this repository):
+
+```powershell
+.\scripts\mod-data\Add-WikiMod.ps1 <Workshop item ID or address> [-Id <id>] [-Short <short>] [-Under <item ID>, ...] [-Sample <n>]
+.\scripts\mod-data\Add-WikiMod.ps1 <Workshop item ID> -Code -Author <name>
+```
+
+- It looks the item up on Steam and refuses one that is not a Kenshi item. Name and date come from Steam, the author from the `.mod` file.
+- It downloads the item, and those given with `-Under`, with an anonymous SteamCMD of its own in `%LOCALAPPDATA%\KenshiWikiMods` (`-WorkDir`).
+- The exporter draws against an install made of links there: the game's folders, an empty `mods` folder and the downloaded items as its
+  Workshop. The real game, its `mods` folder and its mods.cfg are not touched, and the game can be running.
+- On a branch `add-mod/<id>` from `origin/beta`, `scripts/mod-data/register.mjs` lists the mod (its entry, route, page id and viewer link), then
+  `build.mjs`, `pictures.mjs` and `build.mjs` again make its data, `register.mjs page` drafts its page from the tables that have rows, and the mod
+  tests run. Logs are in `<work folder>\logs`.
+- The pull request stays open: the draft page says only who made the mod. Write what it does, then merge.
+- `-ExportOnly` only downloads and draws; `-NoPullRequest` commits without pushing. An item with several `.mod` files needs `-ModFile`; a set
+  of mods shown as one (as Faction Upgrades) is still added by hand.

@@ -106,9 +106,11 @@ for (const mod of mods) {
       for (const target of [town, squad]) assert.ok(ids.has(target) || baseIds.has(target) || index.names?.[target], id + ' ' + target);
       assert.ok(['member', 'sold', 'carried', 'squad'].includes(how));
     }
-    // Many of the mod's own characters and squads live somewhere; the rest arrive with world events and campaigns (most of KUO's do).
+    // Most of the mod's own characters and squads live somewhere; the rest arrive with world events and campaigns (its `found` setting, fcs-mods.mjs).
     const own = ['Character', 'SquadTemplate'].flatMap(type => Object.values(types[type] ?? {})).filter(entry => !entry.base);
-    assert.ok(own.filter(entry => entry.found).length >= own.length * 0.3, own.filter(entry => entry.found).length + ' of ' + own.length);
+    const least = mod.found ?? 0.5;
+    assert.ok(least > 0 && least <= 1, 'found is a share');
+    assert.ok(own.filter(entry => entry.found).length >= own.length * least, own.filter(entry => entry.found).length + ' of ' + own.length + ', below ' + least);
     for (const place of Object.values(index.places)) if (place) assert.ok(baseIds.has(place[0]), place[0]);
   });
 
@@ -129,7 +131,7 @@ for (const mod of mods) {
     const markdown = fs.readFileSync('src/content/site' + mod.page + '.md', 'utf8');
     const shown = [...markdown.matchAll(/data-mod-table="([a-z]+)"/g)].map(m => m[1]);
     assert.deepEqual(shown.sort(), Object.keys(page.tables).filter(name => page.tables[name].length).sort());
-    assert.ok([...markdown.matchAll(/data-mod="([a-z]+)"/g)].every(m => m[1] === mod.id));
+    assert.ok([...markdown.matchAll(/data-mod="([^"]+)"/g)].every(m => m[1] === mod.id));
     // A set of mods has a section for each of its files, and only for those.
     const files = [mod.file].flat().map(file => file.replace(/\.mod$/, ''));
     const sections = [...markdown.matchAll(/data-mod-part="([^"]+)"/g)].map(m => m[1].replaceAll('&#39;', "'"));

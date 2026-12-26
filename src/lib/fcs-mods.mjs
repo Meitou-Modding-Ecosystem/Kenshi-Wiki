@@ -1,6 +1,8 @@
 // Mods whose data the viewer shows beside the base game, and whose page the wiki has. English only: mod pages are not translated.
 // under: the .mod files it is built on, in load order (build.mjs --under); what it changes in them counts as changed.
 // sample: show only that many entries made in its own file for each table of its page, and only those in the viewer (Genesis: samples with credit).
+// found: the least share of its own characters and squads that live somewhere (the mod tests check it; default 0.5). Lower it only for a mod whose
+// people arrive mostly with world events and campaigns, and say so.
 // file: the .mod file's name, which ends the string ids of the records made in it (a list for a set of mods shown as one). Data: scripts/mod-data/build.mjs (docs/fcs-viewer.md "Mods").
 export const mods = [
   {id: 'uwe', name: 'Universal Wasteland Expansion', short: 'UWE', author: 'TreadLightly77', file: 'Universal Wasteland Expansion.mod', workshop: '2142406806', updated: '2025-06-26', page: '/mods/universal-wasteland-expansion'},
@@ -9,6 +11,8 @@ export const mods = [
   // One author's series of 46 mods, one a faction (Steam collection 3573413089), shown as one; each file is a section of its page.
   {id: 'fu', name: 'Faction Upgrades', short: 'FU', author: 'Azamat97El', file: ['FU (Anti-Slavers) ENG.mod', 'FU (Black Desert Ninjas) ENG.mod', 'FU (Black Dog) ENG.mod', 'FU (Blackshifters) ENG.mod', 'FU (Bloodraiders) ENG.mod', 'FU (Crab Raiders) ENG.mod', 'FU (Deadcat) ENG.mod', 'FU (Dust Bandits) ENG.mod', 'FU (Fishmen) ENG.mod', 'FU (Flotsam Ninjas) ENG.mod', 'FU (Grayflayers) ENG.mod', 'FU (Holy Nation Outlaws) ENG.mod', 'FU (Holy Nation) ENG.mod', 'FU (Kral\'s Chosen) ENG.mod', 'FU (Machinists) ENG.mod', 'FU (Manhunters) ENG.mod', 'FU (Mercenary Guild) ENG.mod', 'FU (Mongrel) (ENG).mod', 'FU (Nomads) ENG.mod', 'FU (Preacher Cult)(ENG).mod', 'FU (Reavers) ENG.mod', 'FU (Rebel Farmers) ENG.mod', 'FU (Red Sabre) ENG.mod', 'FU (Sand Ninja) ENG.mod', 'FU (Scavengers) ENG.mod', 'FU (Shek Kingdom) ENG.mod', 'FU (Shinobi Thieves) ENG.mod', 'FU (Shrieking Bandit) ENG.mod', 'FU (Skeletons) ENG.mod', 'FU (Skin Bandits)ENG.mod', 'FU (Slave Traders) ENG.mod', 'FU (Southern Hive) ENG.mod', 'FU (Stone Rats) ENG.mod', 'FU (Swamp Ninjas) ENG.mod', 'FU (Swampers) ENG.mod', 'FU (Tech Hunters) ENG.mod', 'FU (Trade Guild) ENG.mod', 'FU (United Cities) ENG.mod', 'FU (Yabuta Outlaws) ENG.mod', 'FU(Berserkers) ENG.mod', 'FU(Black Dragon Ninja) ENG.mod', 'FU(Canibal Hunters)(ENG).mod', 'FU(Cannibal)ENG.mod', 'FU(Grass Pirates)(ENG).mod', 'FU(Skeleton Bandits) ENG.mod', 'FU(United Heroes League)(ENG).mod'], workshop: '3573413089', updated: '2026-12-13', page: '/mods/faction-upgrades'},
   {id: 'kuo', name: 'Kenshi Ultimate Overhaul', short: 'KUO', author: 'BeatTheCount', file: 'Kenshi Ultimate Overhaul.mod', workshop: '3837593428', updated: '2026-12-25', page: '/mods/kenshi-ultimate-overhaul',
+    // Most of KUO's own people arrive with world events and campaigns, not in towns.
+    found: 0.3,
     under: ['Kaizo Expanded.mod', 'Universal Wasteland Expansion.mod', 'UWE - Kaizo Compatibility Patch.mod']},
   {id: 'genesis', name: 'Kenshi Genesis', short: 'Genesis', author: 'Atlas', file: 'Genesis.mod', workshop: '2228579107', updated: '2023-07-05', page: '/mods/kenshi-genesis', sample: 12},
 ];

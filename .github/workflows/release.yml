@@ -1,5 +1,5 @@
 name: Deploy
-# main -> kenshiwiki.com, beta -> the noindex beta site on workers.dev.
+# main -> kenshiwiki.com and mods.kenshiwiki.com, beta -> the noindex beta sites on workers.dev (docs/mods-site.md).
 on:
   push:
     branches: [main, beta]
@@ -47,6 +47,15 @@ jobs:
       - name: Check the deployed site
         if: env.HAS_CLOUDFLARE_KEY == 'true'
         run: npm run release:smoke
+      - name: Deploy the mods site
+        if: env.HAS_CLOUDFLARE_KEY == 'true'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+        run: npm run release:deploy-mods
+      - name: Check the deployed mods site
+        if: env.HAS_CLOUDFLARE_KEY == 'true'
+        run: npm run release:smoke-mods
       - name: Explain a skipped deployment
         if: env.HAS_CLOUDFLARE_KEY != 'true'
         run: echo "::warning title=Not deployed::The package built and passed its checks. Add the CLOUDFLARE_API_TOKEN secret and CLOUDFLARE_ACCOUNT_ID variable to publish it."
