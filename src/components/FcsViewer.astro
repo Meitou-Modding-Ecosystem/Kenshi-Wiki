@@ -2,11 +2,14 @@
 import data from '../data/fcs.json';
 import {typeGroups} from '../lib/fcs-types.mjs';
 import {mods} from '../lib/fcs-mods.mjs';
+import {sitesOf} from '../lib/sites.mjs';
+// A published wiki keeps no mod data: a mod's entries open on the mods site (docs/mods-site.md).
+const modsSite=sitesOf(import.meta.env.WIKI_RELEASE_TARGET?.trim())?.mods ?? '';
 import '../styles/fcs.css';
 const number=new Intl.NumberFormat('en');
 const groups=typeGroups.map(([title,types])=>[title,types.filter(([type])=>data.counts[type])]);
 ---
-<section class="fcs" id="fcs-viewer" aria-label="Game data">
+<section class="fcs" id="fcs-viewer" aria-label="Game data" data-mods-site={modsSite}>
   <form class="fcs-search" id="fcs-search" role="search" hidden>
     <label for="fcs-query">Find an entry</label>
     <input type="search" id="fcs-query" name="q" autocomplete="off" placeholder="Name or ID, such as Beak Thing"/>
