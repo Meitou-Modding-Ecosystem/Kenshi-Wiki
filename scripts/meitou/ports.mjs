@@ -41,7 +41,12 @@ export function links(value){
 export function readPorts(csv){
   const [header=[],...rows]=parseCsv(csv);
   const at=name=>{const i=header.findIndex(cell=>cell.trim()===name);if(i<0)throw Error('The sheet no longer has a "'+name+'" column.');return i;};
-  const status=at('Status'),port=at('Port Link'),by=at('Ported By'),notes=at('Notes');
+  const port=at('Port Link'),by=at('Ported By'),notes=at('Notes');
+  // Anyone can edit the sheet: when a mod has been typed over the first headings, Status is still the column two before Port Link, and the
+  // heading row is also a mod's row.
+  const named=header.findIndex(cell=>cell.trim()==='Status'),status=named<0?port-2:named;
+  if(status<1)throw Error('The sheet no longer has a "Status" column.');
+  if(named<0)rows.unshift(header);
   // The mod name and original link sit either side of Status and have no headings.
   const mods=[];
   for(const row of rows){
