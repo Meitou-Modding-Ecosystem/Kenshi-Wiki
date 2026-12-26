@@ -1,4 +1,5 @@
 import {merges} from '../../src/lib/merged-pages.mjs';
+import {shoppingPages} from '../../src/lib/shopping-pages.mjs';
 import {activeUtilityPaths,isIndexablePath} from '../../src/lib/utility-routes.mjs';
 import remainderRoster from '../../conversion/remainder/roster.json' with {type:'json'};
 import remainderCheckpoint from '../../conversion/remainder/checkpoint.json' with {type:'json'};
@@ -65,7 +66,7 @@ export function selectedIds(family) {
 export const initialIds = geographyRoster.previouslyTransferred;
 export const expectedIds = new Set([...initialIds, ...Object.keys(families).flatMap(name => [...selectedIds(name)])]);
 export function expectedRoutes() {
-  return new Set([...activeUtilityPaths,'/pages-needing-work','/', ...policy.reviewedCategories.map(categoryPath), ...policy.reviewedPortals,
+  return new Set([...activeUtilityPaths,...shoppingPages.map(page=>page.path),'/pages-needing-work','/', ...policy.reviewedCategories.map(categoryPath), ...policy.reviewedPortals,
     ...effectiveSnapshot.articles.filter(article => expectedIds.has(article.id) && !merges.members.has(article.path)).map(article => article.path)]);
 }
 export function newestBatch() {

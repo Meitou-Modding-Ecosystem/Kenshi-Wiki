@@ -1,4 +1,5 @@
 import {activeUtilityPaths,originalUtilities,contactEndpoints,proseUtilities,historicalSourceRedirects,isGeneratedUtilityPath,utilityStage} from './utility-routes.mjs';
+import {shoppingPages} from './shopping-pages.mjs';
 import {workRoute,workIndexRoute,isWorkRoute} from './work-routes.mjs';
 import policy from '../../conversion/category-policy.json' with { type: 'json' };
 import reference from '../../conversion/reference.json' with { type: 'json' };
@@ -53,7 +54,7 @@ export function buildCatalog(entries = [], reference = effectiveSnapshot, deploy
   for(const endpoint of contactEndpoints)claim(publicPaths,endpoint,'contact endpoint');
   claim(publicPaths,workRoute,'maintenance utility');
   claim(publicPaths,workIndexRoute,'maintenance index');
-  for (const path of [...reference.portals, ...reference.utilities, ...reference.endpoints, ...originalUtilities.map(p=>p.path)]) claim(publicPaths, path, 'non-article route');
+  for (const path of [...reference.portals, ...reference.utilities, ...reference.endpoints, ...originalUtilities.map(p=>p.path), ...shoppingPages.map(p=>p.path)]) claim(publicPaths, path, 'non-article route');
   for (const name of Object.keys(policy.excluded)) claim(publicPaths, categoryPath(name), 'excluded category');
   const redirects = new Map();
   for (const rule of reference.redirects) {
@@ -124,9 +125,9 @@ export function buildCatalog(entries = [], reference = effectiveSnapshot, deploy
   const compare = new Intl.Collator('en', {numeric:true, sensitivity:'base'});
   for (const group of categories.values()) group.members.sort((a,b) =>
     compare.compare(a.title,b.title) || a.path.localeCompare(b.path,'en'));
-  const local = new Set([...activeUtilityPaths,workRoute,'/', ...entries.map(e => byId.get(e.data.articleId)).filter(a => !a.host).map(a => a.path), ...policy.reviewedCategories.map(categoryPath), ...policy.reviewedPortals]);
+  const local = new Set([...activeUtilityPaths,...shoppingPages.map(p=>p.path),workRoute,'/', ...entries.map(e => byId.get(e.data.articleId)).filter(a => !a.host).map(a => a.path), ...policy.reviewedCategories.map(categoryPath), ...policy.reviewedPortals]);
   const searchTitles = [
-    ['Pages needing work',workRoute], ...proseUtilities.map(p=>[p.title,p.path]),
+    ['Pages needing work',workRoute], ...[...proseUtilities,...shoppingPages].map(p=>[p.title,p.path]),
     ...[...byId.values()].map(a => [a.title, a.path]),
     ...reference.portals.map(path => [path.slice(1,2).toUpperCase() + path.slice(2), path])
   ];

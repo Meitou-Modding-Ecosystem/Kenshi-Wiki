@@ -1602,7 +1602,8 @@
   "Branch": "分支",
   "Outpost Type": "村庄类型",
   "Harpoon Turrets": "鱼叉炮塔",
-  "Wells": "水井"
+  "Wells": "水井",
+  "Shopping by town": "按城镇购物"
  },
  "patterns": [
   [
@@ -2168,6 +2169,50 @@
   [
    "^[Ss]elf healing: [Ff]alse$",
    "自我恢复：无"
+  ],
+  [
+   "c\\. ?(\\d[\\d,.]*)–(\\d[\\d,.]*)",
+   "$1–$2 开币"
+  ],
+  [
+   "Shopping in (.+)",
+   "在$1购物"
+  ],
+  [
+   "([^,]+) territory\\.",
+   "$1领地。"
+  ],
+  [
+   "Held by the ([^,]+)",
+   "由$1占领"
+  ],
+  [
+   "Held by ([^,]+)",
+   "由$1占领"
+  ],
+  [
+   "([^,]+) is alive",
+   "$1存活"
+  ],
+  [
+   "([^,]+) is dead or captured",
+   "$1死亡或被俘"
+  ],
+  [
+   "you killed or captured ([^,]+)",
+   "你击杀或俘获了$1"
+  ],
+  [
+   "you have not killed or captured ([^,]+)",
+   "你没有击杀或俘获$1"
+  ],
+  [
+   "([^,]+) is allied with you",
+   "$1是你的盟友"
+  ],
+  [
+   "(Bar|Shop|House|Slave Shop|General Shop|Weapon Shop|Armour Shop|Clothes Shop|Clothing Shop|Mechanical Shop|Farm Shop|Ranger Shop|Travel Gear|General Storage|Bakery|Armoury|Robotics Shop|Thieves in the bar) (\\d+)",
+   "$1 $2"
   ]
  ],
  "scripts": {
@@ -2209,6 +2254,9 @@
   "Please check the highlighted fields.": "请检查突出显示的栏目。",
   "Verification expired or did not pass. Please complete it again.": "验证已过期或未通过。请重新完成验证。",
   "Verification is unavailable. Your text is still here; try again or email admin@kenshiwiki.com.": "验证不可用。你的文字仍保留在这里；请重试，或发送邮件至 admin@kenshiwiki.com。",
-  "Accepted for forwarding to the wiki maintainer. This does not confirm inbox delivery or completed review. No acknowledgment email will be sent, and there is no guaranteed response deadline.": "已接受转发给百科维护者。这不代表邮件已送达或已完成审阅。不会发送确认邮件，也不保证回复期限。"
+  "Accepted for forwarding to the wiki maintainer. This does not confirm inbox delivery or completed review. No acknowledgment email will be sent, and there is no guaranteed response deadline.": "已接受转发给百科维护者。这不代表邮件已送达或已完成审阅。不会发送确认邮件，也不保证回复期限。",
+  "No shop here sells that.": "这里没有商店出售此物品。",
+  "{1} found in {2} shops": "在 {2} 家商店中找到 {1} 件",
+  "{1} of {2} towns": "{1} / {2} 座城镇"
  }
 }

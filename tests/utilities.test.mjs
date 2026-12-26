@@ -1,4 +1,5 @@
 import {expectEditable} from './edit-target.mjs';
+import {shoppingPages} from '../src/lib/shopping-pages.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -41,7 +42,7 @@ test('original guidance is additive, searchable and excluded from article identi
  assert.ok(atlas.local.has(path));
  assert.deepEqual(searchCandidates(atlas).filter(([,p])=>p===path),[['Copyright and permissions',path]]);
  assert.ok(!randomPaths(atlas).includes(path));
- assert.equal(atlas.searchTitles.length,2191+originalUtilities.length);
+ assert.equal(atlas.searchTitles.length,2191+originalUtilities.length+shoppingPages.length);
  const collision=structuredClone(snapshot);collision.articles[0].path=path;
  assert.throws(()=>buildCatalog([],collision),/duplicate/i);
  const aliasCollision=structuredClone(snapshot);aliasCollision.redirects.push({from:path,to:'/catun',status:301});

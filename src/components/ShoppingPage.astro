@@ -1,0 +1,26 @@
+---
+// A shopping page's frame: its title, its data from the game's files and where that comes from. docs/shopping.md
+import Frame from '../layouts/Frame.astro';
+import {readWiki} from '../lib/wiki';
+import {origin,repo} from '../lib/catalog.mjs';
+import {correctionLink} from '../lib/page-source.mjs';
+import {atlasWidth} from '../lib/shopping-html.mjs';
+import '../styles/utilities.css';
+import '../styles/shopping.css';
+const {path,title,description,html,outline=[]}=Astro.props;
+const {href}=await readWiki(),file='src/lib/shopping-data.mjs';
+const sections=[...outline,{id:'source-history',label:'Sources and history',children:[]}];
+---
+<Frame kind="article" publicPath={path} {title} {description} {href} outline={sections} editableFile={file} history={repo+'/commits/main/'+file}>
+  <article class="utility-article shopping-page" style={'--goods-width:'+atlasWidth+'px'}>
+    <h1 id="firstHeading" tabindex="-1">{title}</h1>
+    <slot/>
+    <Fragment set:html={html}/>
+    <section class="import-history" data-pagefind-ignore>
+      <h2 id="source-history" tabindex="-1">Sources and history</h2>
+      <p>The shops, their stock, prices and chances are worked out from Kenshi’s own data files.</p>
+      <nav class="source-links"><a href={repo+'/blob/main/docs/shopping.md'}>How this page is made</a><a href={repo+'/commits/main/'+file}>Page history</a><a href={correctionLink(origin+path)}>Suggest a correction</a></nav>
+    </section>
+  </article>
+  <script>import '../scripts/shopping.js';</script>
+</Frame>

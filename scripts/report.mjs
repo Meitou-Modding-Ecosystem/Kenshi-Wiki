@@ -1,4 +1,5 @@
 import {utilityFiles} from './utility-files.mjs';
+import {shoppingPages} from '../src/lib/shopping-pages.mjs';
 import {proseUtilities,originalUtilities,contactEndpoints,utilitySource,historicalSourceRedirects,utilityStage} from '../src/lib/utility-routes.mjs';
 import {readFileSync, existsSync, mkdirSync, writeFileSync} from 'node:fs';
 import path from 'node:path';
@@ -125,6 +126,7 @@ for (const definition of originalUtilities) {
   if(!entry)throw Error('Missing original utility '+definition.id);
   record('utility',definition.path,{provenance:'original',disposition:'Added FreshWiki guidance; outside the frozen restoration inventory',editableFile:entry.filePath,sourceFile:entry.filePath,sourceRevision:'main',license:'4.0',evidence:utilitySource(definition,entry.filePath)});
 }
+for(const page of shoppingPages)record('utility',page.path,{generated:true});
 for(const route of workRoutes)record('utility',route.path,{generated:true,noindex:route.path!=='/pages-needing-work'});
 for(const endpoint of contactEndpoints)routes.push({kind:'endpoint',path:endpoint,status:'preserved locally',method:'POST',disposition:'Private intake; local review uses simulated delivery; live intake remains disabled pending verification'});
 routes.push({kind:'endpoint',path:'/pages-needing-work/index.json',status:'preserved locally',generated:true});
@@ -152,7 +154,7 @@ const exclusions=Object.keys(policy.excluded).map(name=>({
 }));
 const memberships=[...initial.categories.values()].reduce((n,g)=>n+g.members.length,0);
 const duplicateCheck=new Set(routes.filter(r=>['article','category','utility','portal','home'].includes(r.kind)).map(r=>r.path));
-if(duplicateCheck.size!==effectiveSnapshot.articles.length+initial.categories.size+snapshot.utilities.length+originalUtilities.length+snapshot.portals.length+workRoutes.length) throw Error('Overlapping public page identities');
+if(duplicateCheck.size!==effectiveSnapshot.articles.length+initial.categories.size+snapshot.utilities.length+originalUtilities.length+snapshot.portals.length+workRoutes.length+shoppingPages.length) throw Error('Overlapping public page identities');
 if(utilityStage>=4){routes.push({kind:'error',path:'/404.html',status:'preserved locally',noindex:true,canonical:null,missingRequestStatus:404});routes.push({kind:'endpoint',path:'/pagefind/pagefind.js',status:existsSync('dist/pagefind/pagefind.js')?'preserved locally':'missing generated index',disposition:'generated Pagefind 1.6.0 assets under reserved /pagefind/'});}
 const temporaryLinks=Array.from(external,([from,urls])=>({from,to:[...urls].sort()}));
 const articlesAt = state => routes.filter(row=>row.kind==='article' && row[state]).map(row=>row.path);

@@ -3,7 +3,7 @@ import {projectWorkIndex,compactWorkIndex} from '../../src/lib/work-index.mjs';
 import {resolveWorkFindings} from '../../src/lib/work-findings.mjs';
 import {workRoute} from '../../src/lib/work-routes.mjs';
 import assert from 'node:assert/strict';
-import {readFileSync,writeFileSync,mkdirSync,existsSync} from 'node:fs';
+import {readFileSync,writeFileSync,mkdirSync,existsSync,statSync} from 'node:fs';
 import {join} from 'node:path';
 import {families,selectedIds} from '../conversion/batches.mjs';
 import {validateResolution} from './core.mjs';
@@ -67,7 +67,7 @@ export function reportGaps(atlas,articleReviews={}) {
     }
   }
   const familyOf=id=>{const matches=Object.entries(families).filter(([,f])=>f.roster.batches.some(b=>b.ids.includes(id))||(f.roster.members??[]).includes(id)).map(([name])=>name);if(matches.length)return matches;const a=atlas.byId.get(id);return [a?.filePath?.split('/')[3]??(a?.categories?.[0]??'navigation')];};
-  const rows=resolveWorkFindings({curated,detected,baseline,sourcePages,sourceByPath,redirects,atlas:recorded,local:recordedLocal,assetExists:p=>existsSync(join('dist',decodeURIComponent(p.slice(1)))),assetBytes:p=>readFileSync(join('dist',decodeURIComponent(p.slice(1)))),familyOf});
+  const rows=resolveWorkFindings({curated,detected,baseline,sourcePages,sourceByPath,redirects,atlas:recorded,local:recordedLocal,assetExists:p=>!!statSync(join('dist',decodeURIComponent(p.slice(1))),{throwIfNoEntry:false})?.isFile(),assetBytes:p=>readFileSync(join('dist',decodeURIComponent(p.slice(1)))),familyOf});
   rows.sort((a,b)=>a.priority.localeCompare(b.priority)||a.target.localeCompare(b.target)||a.kind.localeCompare(b.kind));
   const formattedIds=new Set(Object.keys(families).flatMap(f=>[...selectedIds(f)]));
   const closureFile='conversion/gaps/resolutions.json';
