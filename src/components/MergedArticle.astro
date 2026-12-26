@@ -4,17 +4,21 @@ import ScopedSection from './ScopedSection.astro';
 import {prepareArticle} from '../lib/article.mjs';
 import {tierTable,withoutLevelLists} from '../lib/research-page.mjs';
 import {editableSource} from '../lib/page-source.mjs';
-const {member,entry,wiki,layout,tiers}=Astro.props;
+import {classHtml,folds,isClass} from '../lib/weapon-html.mjs';
+const {member,entry,wiki,layout,tiers,link}=Astro.props;
 const {data}=entry,{href}=wiki,article=wiki.byId.get(data.articleId),Heading='h'+member.level;
 const prepared=prepareArticle(entry.rendered?.html,data,href),{buildingPanel}=prepared;
 // On the research page a technology's levels are a table of their own, and the page's own table replaces the branches' lists.
 const branch=layout==='research'&&!tiers;
 const intro=tiers?tiers.html:branch?withoutLevelLists(prepared.intro+prepared.body):prepared.intro,body=tiers||branch?'':prepared.body;
+// On the Weapons page the numbers come first and the article's text is folded under them.
+const fold=layout==='weapons'?folds[member.anchor]:null,Content=fold?'details':'div';
 const edit=editableSource(article.filePath,import.meta.env.WIKI_EDIT_BRANCH?.trim());
 ---
 <section class:list={['merged-article',data.layout,'imported']} data-merged={article.id} aria-labelledby={member.anchor}>
   <Heading id={member.anchor} tabindex="-1">{member.label}</Heading>
-  <div data-merged-content><ScopedSection anchor={member.anchor} level={member.level}>
+  {fold && isClass(member.anchor) && <Fragment set:html={classHtml(member.anchor,link)}/>}
+  <Content data-merged-content class={fold && 'weapon-about'}>{fold && <summary>{fold}</summary>}<ScopedSection anchor={member.anchor} level={member.level}>
     {tiers && <Fragment set:html={tierTable(tiers.tiers,member.label)}/>}
     {!tiers && (data.factGroups || buildingPanel) && <div class="merged-facts">
       {data.factGroups && <GeographyFacts named={false} title={data.factTitle ?? data.title} groups={data.factGroups} image={data.factImage} caption={data.factCaption} {href}/>}
@@ -24,6 +28,6 @@ const edit=editableSource(article.filePath,import.meta.env.WIKI_EDIT_BRANCH?.tri
     <Fragment set:html={intro}/>
     {data.recordedItemText && <figure class="recorded-item-text"><figcaption>Recorded item text</figcaption><blockquote class="recorded-item-content">{data.recordedItemText}</blockquote></figure>}
     <Fragment set:html={body}/>
-  </ScopedSection></div>
+  </ScopedSection></Content>
   <p lang="en" class="merged-edit" data-pagefind-ignore>{edit.url ? <a href={edit.url}>Edit this section</a> : <code>{edit.file}</code>}</p>
 </section>

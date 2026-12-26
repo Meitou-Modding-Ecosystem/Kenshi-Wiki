@@ -20,7 +20,7 @@ saves files: an article of its own costs about six of the hosting's 20,000 ([fil
 | `path` | The page, an article of its own. Its text comes first. |
 | `groups` | The sections after it. A group has a `heading`, or an `article` (`{"/core-tech":"Core"}`) whose text opens it, or neither. |
 | `members` | Old address and section heading. The section's address is the heading's words; give another as the second value when the page already has that one. |
-| `layout` | `research`: the technologies' facts and levels become tables, with one table of all research (`src/lib/research-page.mjs`). |
+| `layout` | `research`: the technologies' facts and levels become tables, with one table of all research (`src/lib/research-page.mjs`). `weapons`: the [Weapons page](weapons.md). |
 
 ## What happens to a merged article
 
