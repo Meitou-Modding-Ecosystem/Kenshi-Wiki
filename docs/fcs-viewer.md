@@ -42,12 +42,18 @@ dotnet build scripts/fcs-export -c Release -p:MeitouEngine=<MeitouClient> -o <bu
 <build>/meitou-tools objects <out>/objects
 <build>/meitou-tools characters <out>/characters
 <build>/meitou-tools heads <out>/heads
+<build>/meitou-tools weapons <out>/weapons
 dotnet run --project <MeitouClient>/tools/Meitou.Tools -c Release -- icons <out>/icons --enhanced
-node scripts/fcs-export/build-data.mjs <out>/records.jsonl <out>/objects <out>/characters <out>/heads <out>/icons
+node scripts/fcs-export/build-data.mjs <out>/records.jsonl <out>/objects <out>/characters <out>/heads <out>/icons <out>/weapons
 ```
 
 `objects` and `characters` skip pictures that exist, so an interrupted run goes on where it stopped; `2/4` after the folder draws the third of four
 parts. Load only the base game: the exporter ignores enabled mods, and `icons` needs an empty mod list.
+
+A weapon's blade takes its finish from whoever makes it. `icons` draws each weapon out of its sheath in every manufacturer's model that makes it;
+`weapons` draws every weapon with a blade model in one finish, Ancient's Mid-Grade Salvage (`scripts/fcs-export/WeaponPictures.cs`), captioned
+*Shown with Ancient's finish*. build-data.mjs keeps it only where it adds something, as for a weapon no manufacturer makes (an identical picture is
+kept once), and never shows a weapon by its sheath alone.
 
 ## Outpost events
 
@@ -85,11 +91,11 @@ by the same tests, so a new mod needs no test of its own.
 Left out, as for the base game: dialogue lines, their conditions and effects, and word swaps. Also left out: the objects placed in towns and buildings.
 
 Pictures: the exporter draws a mod's with `--mod "<mod name>"` (one for each file of a set; `--under "<mod name>"` for each mod it is built on,
-loaded first but not drawn) on each of `objects`, `characters` and `heads` (Kenshi with the mod installed; it loads
+loaded first but not drawn) on each of `objects`, `characters`, `heads` and `weapons` (Kenshi with the mod installed; it loads
 the base game and that mod only, and draws only what the mod defines or changes). Then, before `build.mjs`:
 
 ```
-node scripts/mod-data/pictures.mjs <id> <out>/objects <out>/characters <out>/heads
+node scripts/mod-data/pictures.mjs <id> <out>/objects <out>/characters <out>/heads <out>/weapons
 ```
 
 It writes the WebP files into `public/fcs-viewer/pictures` (shared with the base game's, which keeps them) and lists them in
