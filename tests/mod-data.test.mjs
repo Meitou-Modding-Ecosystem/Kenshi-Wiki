@@ -129,7 +129,7 @@ for (const mod of mods) {
     const markdown = fs.readFileSync('src/content/site' + mod.page + '.md', 'utf8');
     const shown = [...markdown.matchAll(/data-mod-table="([a-z]+)"/g)].map(m => m[1]);
     assert.deepEqual(shown.sort(), Object.keys(page.tables).filter(name => page.tables[name].length).sort());
-    assert.ok([...markdown.matchAll(/data-mod="([a-z]+)"/g)].every(m => m[1] === mod.id));
+    assert.ok([...markdown.matchAll(/data-mod="([^"]+)"/g)].every(m => m[1] === mod.id));
     // A set of mods has a section for each of its files, and only for those.
     const files = [mod.file].flat().map(file => file.replace(/\.mod$/, ''));
     const sections = [...markdown.matchAll(/data-mod-part="([^"]+)"/g)].map(m => m[1].replaceAll('&#39;', "'"));
