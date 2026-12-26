@@ -17,7 +17,9 @@ export function trimWiki(assetsDir, sites) {
   fs.rmSync(join(assetsDir, 'mods'), {recursive: true, force: true});
   fs.rmSync(join(assetsDir, 'fcs-viewer/mods'), {recursive: true, force: true});
   const redirects = join(assetsDir, '_redirects');
-  fs.writeFileSync(redirects, '/mod-list ' + sites.mods + '/ 301\n/mods/* ' + sites.mods + '/mods/:splat 301\n' + fs.readFileSync(redirects, 'utf8'));
+  // Appended: Cloudflare stops applying the external redirects that follow a splat rule (the historical source redirects).
+  const before = fs.readFileSync(redirects, 'utf8').replace(/\n*$/, '\n');
+  fs.writeFileSync(redirects, before + '# The mod pages moved to the mods site (docs/mods-site.md).\n/mod-list ' + sites.mods + '/ 301\n/mods/* ' + sites.mods + '/mods/:splat 301\n');
 }
 
 /** The pictures only mods use, left as files once the wiki's data has packed its own (scripts/pack-pictures.mjs). */
@@ -56,10 +58,11 @@ export async function packageModsSite(root, dist, sites, compatibilityDate) {
   fs.rmSync(source, {recursive: true, force: true});
   for (const name of modsSiteFiles) if (fs.existsSync(join(dist, name))) fs.cpSync(join(dist, name), join(source, name), {recursive: true});
   fs.renameSync(join(source, 'mod-list.html'), join(source, 'index.html'));
-  // The mods site's home is the list of mods, so the wiki's own home stays a link to the wiki.
+  // The mods site's home is the list of mods, so the wiki's own home stays a link to the wiki. Its viewer has every mod's data, so it sends no
+  // mod's entries elsewhere (the wiki's viewer sends them here).
   for (const file of fs.readdirSync(source, {recursive: true}).filter(file => file.endsWith('.html'))) {
     const path = join(source, file);
-    fs.writeFileSync(path, fs.readFileSync(path, 'utf8').replaceAll('href="/"', 'href="' + sites.wiki + '/"'));
+    fs.writeFileSync(path, fs.readFileSync(path, 'utf8').replaceAll('href="/"', 'href="' + sites.wiki + '/"').replace(/data-mods-site="[^"]*"/g, 'data-mods-site=""'));
   }
   fs.writeFileSync(join(source, '_redirects'), '/mod-list / 301\n');
   fs.writeFileSync(join(source, 'robots.txt'), 'User-agent: *\nAllow: /\n\nSitemap: ' + sites.mods + '/sitemap.xml\n');

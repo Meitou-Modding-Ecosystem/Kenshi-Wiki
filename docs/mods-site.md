@@ -28,6 +28,13 @@ Deploy (`.github/workflows/release.yml`) publishes the wiki, then the mods site 
 production deployment creates the Worker and connects mods.kenshiwiki.com, which needs `CLOUDFLARE_API_TOKEN` to manage Workers on
 kenshiwiki.com, as the wiki's own deployment does.
 
+## Tests
+
+A local build is one site, so every test runs against it. On a published build, the PR check's browser phase (`scripts/ci/check.mjs`) also
+serves the mods site's package and passes its address as `WIKI_MODS_PREVIEW_URL`: `tests/mods.spec.mjs` runs there, and `tests/reader.spec.mjs`
+expects the wiki to send each mod page there. The mods site's redirects are added after the wiki's, because Cloudflare stops applying the
+external redirects that follow a splat rule.
+
 ## Adding a mod
 
 Nothing here changes: register it as docs/fcs-viewer.md "Mods" says. Its page and data go to the mods site, and the list of mods is made from

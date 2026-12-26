@@ -1,6 +1,8 @@
 import {test,expect} from '@playwright/test';
 import uwe from '../src/data/mods/uwe.json' with {type:'json'};
 const workshop='https://steamcommunity.com/sharedfiles/filedetails/?id=2142406806';
+// A published build serves the mod pages from the mods site's own package (docs/mods-site.md); a local build is one site.
+if(process.env.WIKI_MODS_PREVIEW_URL)test.use({baseURL:process.env.WIKI_MODS_PREVIEW_URL});
 for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{width:390,height:844}]])test.describe(device+' mod pages',()=>{
  test.use({viewport});
  test('the UWE page says it is a mod, links to the Workshop, and its headings and tables work',async({page})=>{

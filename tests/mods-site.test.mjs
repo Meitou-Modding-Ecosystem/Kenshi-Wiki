@@ -43,6 +43,8 @@ test('a published wiki leaves out the mods site\'s files and pictures and sends 
   assert.match(redirects, /^\/mods\/\* https:\/\/mods\.kenshiwiki\.com\/mods\/:splat 301$/m);
   assert.match(redirects, /^\/mod-list https:\/\/mods\.kenshiwiki\.com\/ 301$/m);
   assert.match(redirects, /^\/old \/new 301$/m, 'the wiki\'s own redirects stay');
+  // A splat rule stops Cloudflare applying the external redirects after it, so the mods site's come last.
+  assert.ok(redirects.indexOf('/old /new') < redirects.indexOf('/mods/*'), 'the mods site\'s redirects come after the wiki\'s');
 });
 
 test('the mods site package holds its pages and the viewer with the base game data, and sends other addresses to the wiki', async () => {

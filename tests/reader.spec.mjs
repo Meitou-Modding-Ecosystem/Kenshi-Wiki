@@ -1,5 +1,5 @@
 import {at} from './addresses.mjs';
-import {isModsPath,canonicalUrl} from '../src/lib/sites.mjs';
+import {isModsPath,canonicalUrl,sitesOf,modsOrigin} from '../src/lib/sites.mjs';
 import {isIndexablePath} from '../src/lib/utility-routes.mjs';
 import {test,expect} from '@playwright/test';
 import assert from 'node:assert/strict';
@@ -136,12 +136,14 @@ test('all accepted canonical pages and the sitemap agree; excluded and unknown r
   // This corpus-wide check grows with each accepted family, beyond a single-page test.
   test.setTimeout(120000);
   const paths=[...expectedRoutes()];
+  // A published wiki sends the mod pages to the mods site (docs/mods-site.md).
+  const split=sitesOf(process.env.WIKI_RELEASE_TARGET?.trim());
   const xml=await (await request.get('/sitemap-0.xml')).text();
   const urls=Array.from(xml.matchAll(/<loc>([^<]+)<\/loc>/g),m=>m[1]);expect(urls.sort()).toEqual(paths.filter(p=>isIndexablePath(p)&&!isModsPath(p)).map(p=>origin+p).sort());
   // Bound network concurrency while checking every path, locally and over HTTPS.
   let next=0;
   await Promise.all(Array.from({length:4},async()=>{
-    for(let i=next++;i<paths.length;i=next++){const p=paths[i],response=await request.get(p);try{expect(response.status(),p).toBe(200);const tags=load(await response.text())('link[rel=canonical]');expect(tags.length).toBe(1);expect(tags.attr('href')).toBe(canonicalUrl(p));}finally{await response.dispose();}}
+    for(let i=next++;i<paths.length;i=next++){const p=paths[i];if(split&&isModsPath(p)){const moved=await request.get(p,{maxRedirects:0});expect(moved.status(),p).toBe(301);expect(moved.headers().location,p).toBe(canonicalUrl(p).replace(modsOrigin,split.mods));await moved.dispose();continue;}const response=await request.get(p);try{expect(response.status(),p).toBe(200);const tags=load(await response.text())('link[rel=canonical]');expect(tags.length).toBe(1);expect(tags.attr('href')).toBe(canonicalUrl(p));}finally{await response.dispose();}}
   }));
   expect(await(await request.get('/robots.txt')).text()).toContain(origin+'/sitemap-index.xml');
   for(const p of ['/category/pages-with-non-numeric-formatnum-arguments','/unreviewed-test-path'])expect((await request.get(p)).status()).toBe(404);
