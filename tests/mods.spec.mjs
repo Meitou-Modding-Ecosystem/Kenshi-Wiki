@@ -77,6 +77,7 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
   await expect(page.locator('#data-mods')).toHaveCount(1);
   for(const mod of [...mods,...codeMods])await expect(page.locator('.mod-index a[href="'+mod.page+'"]')).toHaveCount(1);
   for(const mod of mods)await expect(page.locator('.mod-index a[href="/fcs-viewer?mod='+mod.id+'"]')).toHaveCount(1);
+  await expect(page.locator('main a[href="/contact/mod-request"]')).toHaveCount(1);
  });
  test('the Genesis page shows only samples, with credits, and its sampled entries open in the viewer',async({page})=>{
   const errors=[];page.on('pageerror',e=>errors.push(e.message));

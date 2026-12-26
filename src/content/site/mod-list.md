@@ -6,6 +6,8 @@ description: Kenshi mods described from their own data, with every entry of each
 
 Pages about Kenshi mods from the Steam Workshop. Each data mod's entries open in the [data viewer](/fcs-viewer), beside the base game's. Get the mods themselves from the Steam Workshop: this site describes them and hosts none of their files.
 
+Missing a mod? [Request it](/contact/mod-request) with its Steam Workshop link.
+
 ## Data mods
 
 <div data-mod-index="data"></div>

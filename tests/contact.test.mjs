@@ -1,7 +1,9 @@
 import {merges} from '../src/lib/merged-pages.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {handleContact,verifyTurnstile,emailFor,providerCode} from '../src/worker/contact.mjs';
+import {handleContact,verifyTurnstile,emailFor,providerCode,lookUpWorkshop} from '../src/worker/contact.mjs';
+import {workshopId} from '../src/contact/policy.mjs';
+import {createRequire} from 'node:module';
 import {contactConfiguration,packageContact} from '../scripts/contact/package.mjs';
 import {mkdtempSync,mkdirSync,copyFileSync,readFileSync,writeFileSync,rmSync} from 'node:fs';
 import {basename,dirname,join,resolve} from 'node:path';
@@ -148,4 +150,46 @@ test('packaged Worker starts with the CLI upload entry name and keeps intake dis
    assert.equal(moved.status,301);assert.equal(moved.headers.get('location'),language+path.replace('#','?q=1#'));
   }
  } finally {await runtime?.dispose();rmSync(root,{recursive:true,force:true});}
+});
+
+const modSample={kind:'mod',topic:'any',name:'',email:'',affected:'https://steamcommunity.com/sharedfiles/filedetails/?id=1880985984',message:'',website:'',token:'valid'};
+const kaizo={found:true,kenshi:true,title:'Kenshi Kaizo',creator:'76561198000000000',updated:'2020-02-29',size:5242880,tags:'Mod'};
+test('a mod request needs only a Kenshi Workshop link, and its email carries what Steam says of the item',async()=>{
+ const s=services({steam:async id=>{assert.equal(id,'1880985984');return kaizo;}});
+ const response=await handleContact(req(modSample),env,s.options);
+ assert.equal(response.status,202);
+ const [message]=s.mail;
+ assert.equal(message.to,'admin@kenshiwiki.com');assert.equal(message.replyTo,undefined,'no reply address was given');
+ assert.match(message.subject,/^\[mod-request\] 1880985984 — Kenshi Kaizo$/);
+ for(const line of ['Workshop ID: 1880985984','Title: Kenshi Kaizo','Last updated: 2020-02-29','Size (MB): 5.0','Wanted: Any of these'])assert.ok(message.text.split('\n').includes(line),line);
+});
+test('a mod request is refused for a link that is not a Kenshi Workshop item, and sent unchecked when Steam is down',async()=>{
+ for(const affected of ['https://example.com/?id=1880985984','https://steamcommunity.com/sharedfiles/filedetails/?id=abc','1880985984','']){
+  const s=services();const response=await handleContact(req({...modSample,affected}),env,s.options);
+  assert.equal(response.status,422,affected);assert.ok((await response.json()).errors.affected);assert.equal(s.mail.length,0);
+ }
+ for(const [item,code] of [[{found:false},422],[{...kaizo,kenshi:false},422]]){
+  const s=services({steam:async()=>item});const response=await handleContact(req(modSample),env,s.options);
+  assert.equal(response.status,code);assert.equal(s.mail.length,0);
+ }
+ const s=services({steam:async()=>{throw Error('down');}});
+ assert.equal((await handleContact(req(modSample),env,s.options)).status,202);
+ assert.match(s.mail[0].text,/Steam did not answer the lookup/);
+ assert.equal(workshopId('https://steamcommunity.com/workshop/filedetails/?id=3573413089'),'3573413089');
+ assert.equal(workshopId('http://steamcommunity.com/sharedfiles/filedetails/?id=1880985984'),null);
+});
+test('the Steam lookup reads Steam\'s answer and knows Kenshi\'s app',async()=>{
+ const answer=item=>async(url,init)=>{assert.match(url,/^https:\/\/api\.steampowered\.com\/ISteamRemoteStorage\/GetPublishedFileDetails\/v1\/$/);assert.equal(init.body.get('publishedfileids[0]'),'1880985984');return new Response(JSON.stringify({response:{publishedfiledetails:[item]}}));};
+ const found=await lookUpWorkshop('1880985984',answer({result:1,consumer_app_id:233860,title:'Kenshi\nKaizo',creator:'7656',time_updated:1582934400,file_size:'1048576',tags:[{tag:'Mod'}]}));
+ assert.deepEqual(found,{found:true,kenshi:true,title:'Kenshi Kaizo',creator:'7656',updated:'2020-02-29',size:1048576,tags:'Mod'});
+ assert.equal((await lookUpWorkshop('1880985984',answer({result:1,consumer_app_id:294100,title:'Other'}))).kenshi,false);
+ assert.deepEqual(await lookUpWorkshop('1880985984',answer({result:9})),{found:false});
+});
+test('the request sheet\'s script reads exactly the fields a mod request email has',async()=>{
+ const {parse}=createRequire(import.meta.url)('../tools/mod-requests/Code.gs');
+ const s=services({steam:async()=>kaizo});await handleContact(req({...modSample,message:'It adds hard mode.'}),env,s.options);
+ const row=parse(s.mail[0].text);
+ assert.equal(row['Workshop ID'],'1880985984');assert.equal(row['Title'],'Kenshi Kaizo');assert.equal(row['Wanted'],'Any of these');assert.equal(row.note,'It adds hard mode.');
+ assert.equal(parse('Private Kenshi Wiki form submission\nWorkshop ID: 1'),null);
+ assert.ok(!JSON.stringify(row).includes('@'),'no reply address in the sheet');
 });

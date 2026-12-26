@@ -1,6 +1,7 @@
 // Turns the exporter's records and pictures into what the /fcs-viewer page loads: public/fcs-viewer/data/*.json, public/fcs-viewer/pictures/*.webp and
 // src/data/fcs.json. See docs/fcs-viewer.md.
-//   node scripts/fcs-export/build-data.mjs <records.jsonl> <objects folder> <characters folder> <heads folder> <icons folder>
+//   node scripts/fcs-export/build-data.mjs <records.jsonl> <objects folder> <characters folder> <heads folder> <icons folder> [<weapons folder>]
+// The weapons folder (the exporter's weapons command) adds a weapon in Ancient's finish where no manufacturer's icon shows it out of its sheath.
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -8,13 +9,13 @@ import {gatherPictures,thumbFrom,iconFirst,modPictureFiles} from './picture-file
 import {typeLabels} from '../../src/lib/fcs-types.mjs';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
-const [recordsFile, objects, characters, heads, icons] = process.argv.slice(2);
+const [recordsFile, objects, characters, heads, icons, weapons] = process.argv.slice(2);
 if (!icons) throw Error('Usage: build-data.mjs <records.jsonl> <objects folder> <characters folder> <heads folder> <icons folder>');
 const pictureFolder = path.join(root, 'public/fcs-viewer/pictures'), dataFolder = path.join(root, 'public/fcs-viewer/data');
 
 const records = fs.readFileSync(recordsFile, 'utf8').trimEnd().split('\n').map(line => JSON.parse(line));
 const byId = new Map(records.map(record => [record.id, record]));
-const pictures = await gatherPictures(records.map(record => record.id), id => byId.get(id).type, {objects, characters, heads, icons}, pictureFolder);
+const pictures = await gatherPictures(records.map(record => record.id), id => byId.get(id).type, {objects, characters, heads, icons: [icons, weapons]}, pictureFolder);
 const animalRaces = new Set(records.filter(r => r.type === 'AnimalCharacter').flatMap(animal => links(animal, 'race').map(([race]) => race)));
 const thumbs = chooseThumbs();
 writeData();

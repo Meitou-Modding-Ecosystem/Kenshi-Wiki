@@ -122,6 +122,15 @@ for (const mod of mods) {
     assert.deepEqual(fs.readdirSync(folder).filter(file => !file.endsWith('.json')), []);
   });
 
+  test(mod.name + ': every weapon of its own with a blade model is shown out of its sheath, in the finish the caption names', () => {
+    for (const [id, entry] of Object.entries(types.Weapon ?? {})) {
+      if (entry.base || !entry.paths?.['bare sword']) continue;
+      assert.ok(entry.pictures?.length, id + ' has no picture');
+      assert.match(entry.pictures[0][0], /^Shown with .+'s finish$|: /, id + ' is first shown as ' + entry.pictures[0][0]);
+      assert.equal(index.records.find(row => row[0] === id)[3], entry.pictures[0][1], id + ' is listed with another picture');
+    }
+  });
+
   test(mod.name + ': its page names it a mod, links its Workshop page and lists only entries the viewer has', () => {
     assert.match(workshopUrl(mod), /^https:\/\/steamcommunity\.com\/sharedfiles\/filedetails\/\?id=\d+$/);
     assert.ok(originalUtilities.some(page => page.path === mod.page && page.renderer === 'mod'));

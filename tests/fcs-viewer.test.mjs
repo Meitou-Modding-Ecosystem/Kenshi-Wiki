@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import {packPictures} from '../scripts/pack-pictures.mjs';
-import {modPictureFiles} from '../scripts/fcs-export/picture-files.mjs';
+import {modPictureFiles,weaponCaption,ordered} from '../scripts/fcs-export/picture-files.mjs';
 import {search,articleFor,colour} from '../src/lib/fcs-search.mjs';
 import {placeInPack,readPack,writePack} from '../src/lib/fcs-packs.mjs';
 import {typeLabels} from '../src/lib/fcs-types.mjs';
@@ -121,4 +121,18 @@ test('the viewer page names every mod the viewer has, and no other', async () =>
   const linked = [...page.matchAll(/\/fcs-viewer\?mod=([\w-]+)/g)].map(m => m[1]);
   assert.deepEqual([...new Set(linked)].sort(), mods.map(mod => mod.id).sort());
   assert.doesNotMatch(page, /so far/);
+});
+
+test('every base game weapon but the animals\' attacks and fists is shown out of its sheath', () => {
+  const names = new Map(index.records.map(row => [row[0], row[1]]));
+  for (const [id, entry] of Object.entries(types.Weapon)) {
+    if (/^(_|FISTS)/.test(names.get(id))) continue;
+    assert.ok(entry.pictures?.some(([caption]) => caption.includes(': ') || caption.startsWith('Shown with ')), id + ' ' + names.get(id));
+  }
+});
+
+test('a weapon drawn in the finish all are shown with says whose it is, and comes before its sheath', () => {
+  assert.equal(weaponCaption({manufacturer: 'Ancient', modelName: 'Mid-Grade Salvage', assumed: true}), "Shown with Ancient's finish");
+  assert.equal(weaponCaption({manufacturer: 'Edgewalkers', modelName: 'Edge Type 1'}), 'Edgewalkers: Edge Type 1');
+  assert.deepEqual(ordered('Weapon', [['sheath', 'a'], ['bare sword', 'b'], ["Shown with Ancient's finish", 'c']]), [["Shown with Ancient's finish", 'c'], ['sheath', 'a']]);
 });

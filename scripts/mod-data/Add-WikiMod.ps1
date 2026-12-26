@@ -256,7 +256,7 @@ if (-not $Code) {
     $previous = $env:KENSHI_PATH
     $env:KENSHI_PATH = $install
     try {
-        foreach ($kind in 'objects', 'characters', 'heads') {
+        foreach ($kind in 'objects', 'characters', 'heads', 'weapons') {
             Write-Host ('    ' + $kind)
             Invoke-Native (Join-Path $exporter 'meitou-tools.exe') (@($kind, (Join-Path $out $kind)) + $scope) (Join-Path $logs ('draw-' + $Id + '-' + $kind + '-' + $stamp + '.log'))
         }
@@ -289,7 +289,7 @@ try {
         $buildArgs += @($modFiles | ForEach-Object FullName) + $levels
         Write-Step 'Building its data, then its pictures, then its data again with them'
         Invoke-Native 'node' $buildArgs
-        Invoke-Native 'node' @('scripts/mod-data/pictures.mjs', $Id, (Join-Path $out 'objects'), (Join-Path $out 'characters'), (Join-Path $out 'heads'))
+        Invoke-Native 'node' @('scripts/mod-data/pictures.mjs', $Id, (Join-Path $out 'objects'), (Join-Path $out 'characters'), (Join-Path $out 'heads'), (Join-Path $out 'weapons'))
         Invoke-Native 'node' $buildArgs
         Write-Step 'Drafting its page'
         Invoke-Native 'node' @('scripts/mod-data/register.mjs', 'page', $Id)
