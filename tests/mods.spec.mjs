@@ -66,6 +66,14 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
   }
   expect(errors).toEqual([]);
  });
+ test('the list of mods links every mod page and its entries, with linkable headings',async({page})=>{
+  const {mods,codeMods}=await import('../src/lib/fcs-mods.mjs');
+  await page.goto('/mod-list#code-mods');
+  await expect(page.locator('#code-mods')).toBeInViewport();
+  await expect(page.locator('#data-mods')).toHaveCount(1);
+  for(const mod of [...mods,...codeMods])await expect(page.locator('.mod-index a[href="'+mod.page+'"]')).toHaveCount(1);
+  for(const mod of mods)await expect(page.locator('.mod-index a[href="/fcs-viewer?mod='+mod.id+'"]')).toHaveCount(1);
+ });
  test('the Genesis page shows only samples, with credits, and its sampled entries open in the viewer',async({page})=>{
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
   const genesis=(await import('../src/data/mods/genesis.json',{with:{type:'json'}})).default;

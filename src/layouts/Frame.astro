@@ -5,6 +5,7 @@ import '../styles/search.css';
 import Header from '../components/Header.astro';
 import Sidebar from '../components/Sidebar.astro';
 import {origin, repo, snapshot} from '../lib/catalog.mjs';
+import {canonicalUrl} from '../lib/sites.mjs';
 import {editableSource, recordedSource} from '../lib/page-source.mjs';
 import '../styles/frame.css';
 import '../styles/work.css';
@@ -24,7 +25,7 @@ const siteData={'@context':'https://schema.org','@type':'WebSite',name:'Kenshi W
   <link rel="icon" href="/favicon.ico" type="image/x-icon"/>
   <title>{kind==='home'?title:title+' · Kenshi Wiki'}</title><meta name="description" content={description}/>
   {Astro.props.noindex && <meta name="robots" content="noindex,follow"/>}
-  {Astro.props.canonical!==false && <link rel="canonical" href={origin+path}/>}{Astro.props.canonical!==false && alternates.length>0 && [{tag:'en',href:path},...alternates,{tag:'x-default',href:path}].map(l=><link rel="alternate" hreflang={l.tag} href={origin+l.href}/>)}{kind==='home' && <script type="application/ld+json" set:html={JSON.stringify(siteData)}/>}
+  {Astro.props.canonical!==false && <link rel="canonical" href={canonicalUrl(path)}/>}{Astro.props.canonical!==false && alternates.length>0 && [{tag:'en',href:path},...alternates,{tag:'x-default',href:path}].map(l=><link rel="alternate" hreflang={l.tag} href={origin+l.href}/>)}{kind==='home' && <script type="application/ld+json" set:html={JSON.stringify(siteData)}/>}
   <script is:inline>
     let palette=new URLSearchParams(location.search).get('theme');
     try {palette ||= localStorage.getItem('wiki-theme')} catch {}
