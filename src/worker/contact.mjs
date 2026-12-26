@@ -65,7 +65,7 @@ export async function lookUpWorkshop(id,fetcher=fetch){
 function modEmail(data,reference,item){
   const id=workshopId(data.affected),wanted=forms.mod.topics[data.topic];
   return {from:CONTACT_SENDER,to:CONTACT_RECIPIENT,...(data.email?{replyTo:data.email}:{}),
-    subject:'[mod-request] '+id+' — '+(item?.title||'(Steam did not answer)'),
+    subject:'[mod-request] '+id+' — '+(item?.title||'(Steam did not answer)')+' — '+reference,
     text:['Kenshi Wiki mod request','Reference: '+reference,'Workshop ID: '+id,'Workshop link: https://steamcommunity.com/sharedfiles/filedetails/?id='+id,
       'Title: '+(item?.title||'(unknown)'),'Author Steam ID: '+(item?.creator||'(unknown)'),'Last updated: '+(item?.updated||'(unknown)'),
       'Size (MB): '+(item?.size?(item.size/1048576).toFixed(1):'(unknown)'),'Tags: '+(item?.tags||'(none)'),'Wanted: '+wanted,

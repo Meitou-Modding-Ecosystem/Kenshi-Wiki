@@ -70,6 +70,19 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
   }
   expect(errors).toEqual([]);
  });
+ test('a mod entry showing a base game picture opens, and a type the mod lacks lists nothing',async({page})=>{
+  const errors=[];page.on('pageerror',e=>errors.push(e.message));
+  const index=(await import('../public/fcs-viewer/mods/uwe/index.json',{with:{type:'json'}})).default,own=new Set(index.records.map(r=>r[0]));
+  const squads=(await import('../public/fcs-viewer/mods/uwe/SquadTemplate.json',{with:{type:'json'}})).default;
+  const [id,entry]=Object.entries(squads).find(([,e])=>e.borrowed&&!own.has(e.borrowed[1]));
+  await page.goto('/fcs-viewer?mod=uwe&id='+encodeURIComponent(id));
+  await expect(page.locator('#picture')).toHaveCount(1);
+  await expect(page.locator('#fcs-view figcaption a')).toHaveAttribute('href','/fcs-viewer?id='+encodeURIComponent(entry.borrowed[1]));
+  await page.goto('/fcs-viewer?mod=genesis&type=Dialogue');
+  await expect(page.locator('#fcs-status')).toHaveText('No entries of this type in Kenshi Genesis.');
+  await expect(page.locator('#fcs-view .fcs-tile, #fcs-view li')).toHaveCount(0);
+  expect(errors).toEqual([]);
+ });
  test('the list of mods links every mod page and its entries, with linkable headings',async({page})=>{
   const {mods,codeMods}=await import('../src/lib/fcs-mods.mjs');
   await page.goto('/mod-list#code-mods');

@@ -37,10 +37,11 @@ test('deployment builds once, checks the result and keeps its key away from the 
  assert.deepEqual(workflow.on.push.branches,['main','beta']);assert.equal(workflow.on.pull_request,undefined);
  assert.deepEqual(workflow.permissions,{contents:'read'});assert.equal(workflow.concurrency['cancel-in-progress'],false);
  const steps=workflow.jobs.deploy.steps,commands=steps.map(s=>s.run).filter(Boolean);
- const order=['npm run release:prepare','npm run release:deploy','npm run release:smoke','npm run release:deploy-mods','npm run release:smoke-mods'].map(c=>commands.indexOf(c));
+ // The mods site is deployed first, so the wiki's redirects to it never point at nothing.
+ const order=['npm run release:prepare','npm run release:deploy-mods','npm run release:deploy','npm run release:smoke','npm run release:smoke-mods'].map(c=>commands.indexOf(c));
  assert.ok(order.every(i=>i>=0));assert.deepEqual(order,[...order].sort((a,b)=>a-b));
  assert.ok(!steps.some(s=>s['continue-on-error']));
- assert.deepEqual(steps.filter(s=>JSON.stringify(s.env??{}).includes('secrets.')).map(s=>s.run),['npm run release:deploy','npm run release:deploy-mods']);
+ assert.deepEqual(steps.filter(s=>JSON.stringify(s.env??{}).includes('secrets.')).map(s=>s.run),['npm run release:deploy-mods','npm run release:deploy']);
  const deploy=fs.readFileSync('scripts/release/deploy.mjs','utf8');
  assert.ok(deploy.includes("assert.deepEqual(hashes(resolve('.cloudflare/output')),candidate.packageFiles"));assert.ok(!deploy.includes('await build'));
  // The mods site is published from the package prepared with the wiki's, never rebuilt (docs/mods-site.md).

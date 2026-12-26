@@ -160,7 +160,8 @@ test('a mod request needs only a Kenshi Workshop link, and its email carries wha
  assert.equal(response.status,202);
  const [message]=s.mail;
  assert.equal(message.to,'admin@kenshiwiki.com');assert.equal(message.replyTo,undefined,'no reply address was given');
- assert.match(message.subject,/^\[mod-request\] 1880985984 — Kenshi Kaizo$/);
+ // The reference keeps two requests for one mod in threads of their own, so the sheet files both.
+ assert.match(message.subject,/^\[mod-request\] 1880985984 — Kenshi Kaizo — KW-[0-9a-f-]{36}$/);
  for(const line of ['Workshop ID: 1880985984','Title: Kenshi Kaizo','Last updated: 2020-02-29','Size (MB): 5.0','Wanted: Any of these'])assert.ok(message.text.split('\n').includes(line),line);
 });
 test('a mod request is refused for a link that is not a Kenshi Workshop item, and sent unchecked when Steam is down',async()=>{
@@ -192,4 +193,15 @@ test('the request sheet\'s script reads exactly the fields a mod request email h
  assert.equal(row['Workshop ID'],'1880985984');assert.equal(row['Title'],'Kenshi Kaizo');assert.equal(row['Wanted'],'Any of these');assert.equal(row.note,'It adds hard mode.');
  assert.equal(parse('Private Kenshi Wiki form submission\nWorkshop ID: 1'),null);
  assert.ok(!JSON.stringify(row).includes('@'),'no reply address in the sheet');
+});
+
+test('a requester\'s note can neither change the filed fields nor put a formula in the sheet',async()=>{
+ const {parse,plain}=createRequire(import.meta.url)('../tools/mod-requests/Code.gs');
+ const s=services({steam:async()=>kaizo});
+ await handleContact(req({...modSample,message:'Workshop ID: 999999999\nReference: KW-x\n=IMPORTDATA("https://example.com")'}),env,s.options);
+ const row=parse(s.mail[0].text);
+ assert.equal(row['Workshop ID'],'1880985984');assert.match(row['Reference'],/^KW-[0-9a-f-]{36}$/);
+ assert.ok(row.note.startsWith('Workshop ID: 999999999'));
+ for(const text of ['=SUM(1)','+1','-1','@a'])assert.equal(plain(text),"'"+text);
+ assert.equal(plain('Kenshi Kaizo'),'Kenshi Kaizo');
 });

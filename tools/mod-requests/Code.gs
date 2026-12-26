@@ -31,7 +31,7 @@ function fileRequests() {
       if (!request || known.has(request['Reference'])) continue;
       const wanted = request['Wanted'];
       const asks = name => wanted === 'Any of these' || wanted === name ? 'To decide' : '';
-      sheet.appendRow([message.getDate(), ...FIELDS.slice(0, 7).map(key => request[key] || ''), wanted, request.note,
+      sheet.appendRow([message.getDate(), ...[...FIELDS.slice(0, 7).map(key => request[key] || ''), wanted, request.note].map(plain),
         asks('Show its data in the data viewer'), asks('Write a wiki page about it'), asks('Request a Meitou port'), '']);
       known.add(request['Reference']);
     }
@@ -39,16 +39,23 @@ function fileRequests() {
   }
 }
 
-/** The request's fields from its email: "Key: value" lines, then the note after "Note:". Null for any other email. */
+/** Text as the sheet should show it: one starting like a formula (=, +, -, @) is kept as text, so a requester's words never run in the sheet. */
+function plain(value) {
+  return /^[=+\-@]/.test(value) ? "'" + value : value;
+}
+
+/**
+ * The request's fields from its email: "Key: value" lines, then the note after "Note:". Only the lines before the note count, and the first of each
+ * key, so the requester's note cannot change them. Null for any other email.
+ */
 function parse(body) {
   const lines = body.split(/\r?\n/);
   if (lines[0].trim() !== 'Kenshi Wiki mod request') return null;
-  const out = {};
-  for (const line of lines) {
+  const out = {}, note = lines.indexOf('Note:');
+  for (const line of note < 0 ? lines : lines.slice(0, note)) {
     const match = line.match(/^([^:]+): (.*)$/);
-    if (match && FIELDS.includes(match[1])) out[match[1]] = match[2].trim();
+    if (match && FIELDS.includes(match[1]) && !(match[1] in out)) out[match[1]] = match[2].trim();
   }
-  const note = lines.indexOf('Note:');
   out.note = note < 0 ? '' : lines.slice(note + 1).join('\n').split('\n\n')[0].trim().replace(/^\(none\)$/, '');
   return /^\d{4,12}$/.test(out['Workshop ID'] || '') ? out : null;
 }
@@ -64,4 +71,4 @@ function requestSheet() {
 }
 
 // Exposed for the repository's tests, which run this file in Node.
-if (typeof module !== 'undefined') module.exports = {parse, FIELDS, HEADINGS};
+if (typeof module !== 'undefined') module.exports = {parse, plain, FIELDS, HEADINGS};

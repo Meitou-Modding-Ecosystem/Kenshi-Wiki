@@ -103,8 +103,10 @@ function growing(items, draw, size, attributes = {class: 'fcs-tiles'}, tag = 'ul
 }
 
 function showList(text, type) {
-  const rows = search(index.records, text, type ? index.types.indexOf(type) : -1), label = type ? typeLabels[type] : 'All entries', pictured = rows.some(row => row[3]);
-  status.textContent = rows.length ? count.format(rows.length) + (rows.length === 1 ? ' entry' : ' entries') + (text ? ' for “' + text + '”' : '') : 'No entry has “' + text + '” in its name or ID.';
+  // A type the mod has no entries of has none to list: -1 would mean any type.
+  const typeIndex = type ? index.types.indexOf(type) : -1, rows = type && typeIndex < 0 ? [] : search(index.records, text, typeIndex), label = type ? typeLabels[type] : 'All entries', pictured = rows.some(row => row[3]);
+  const none = text ? 'No entry has “' + text + '” in its name or ID.' : 'No entries of this type' + (mod ? ' in ' + mod.name : '') + '.';
+  status.textContent = rows.length ? count.format(rows.length) + (rows.length === 1 ? ' entry' : ' entries') + (text ? ' for “' + text + '”' : '') : none;
   const tiles = some => growing(some, row => tile(row, type ? (mod ? kindOf(row) : row[0]) : undefined, pictured), page);
   view.replaceChildren(...modBanner(), crumbs(), el('h2', {tabindex: '-1', id: 'entries'}, label), ...(type === 'Race' && !mod ? raceLists(rows, tiles) : [tiles(rows)]));
   document.title = label + ' · ' + pageTitle;
@@ -177,7 +179,9 @@ function removedLinks(entry) {
 function pictures(row, entry) {
   if (!entry.pictures && !entry.borrowed) return null;
   if (!entry.pictures) {
-    const other = byId.get(entry.borrowed[1]);
+    // The entry it borrows from can be the base game's (scripts/mod-data/build.mjs).
+    const other = byId.get(entry.borrowed[1]) ?? baseById.get(entry.borrowed[1]);
+    if (!other) return null;
     return section('Picture', el('ul', {class: 'fcs-pictures'}, el('li', {}, el('figure', {}, picture(entry.borrowed[0], other[1]), el('figcaption', {}, 'No art of its own. Shown: ', el('a', {href: entryUrl(other[0])}, other[1]))))));
   }
 
