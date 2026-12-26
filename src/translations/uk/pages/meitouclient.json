@@ -45,5 +45,7 @@
  "Hero’s showcase on YouTube": "Огляд від Hero на YouTube",
  "Writing code mods (GitHub Wiki)": "Написання кодових модів (GitHub Wiki)",
  "RE_Kenshi port wishlist": "Список бажаних портів RE_Kenshi",
- "<1>Dedicated servers:</1> <2>Dedicated server guide</2> · Container image <3/>": "<1>Виділені сервери:</1> <2>Посібник із виділених серверів</2> · Образ контейнера <3/>"
+ "<1>Dedicated servers:</1> <2>Dedicated server guide</2> · Container image <3/>": "<1>Виділені сервери:</1> <2>Посібник із виділених серверів</2> · Образ контейнера <3/>",
+ "Translation": "Переклад",
+ "<1><2>Translation</2>:</1> How to translate multiplayer chat and the game’s text with LibreTranslate, Google or Azure, and what it costs.": "<1><2>Переклад</2>:</1> як перекладати чат у мультиплеєрі й текст гри за допомогою LibreTranslate, Google або Azure і скільки це коштує."
 }
