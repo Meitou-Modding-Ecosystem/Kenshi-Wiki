@@ -72,9 +72,9 @@ A resource made as **Global** has no region: leave **Azure region** empty.
 
 ## When nothing is translated
 
-- **Last error** in the row's description says what the service answered. A wrong key or address is the usual cause.
-- **This service needs a key** means Google or Azure has no key yet.
-- After six failed requests in a row it stops trying until you change one of its settings. If the server translates chat, its translations are shown meanwhile, and also when your service has no key.
+- Each failed request shows a message on screen with its count and what the service answered, such as **Chat translation failed (2 of 6)**. The row's description shows it as **Last error** too. A wrong key or address is the usual cause.
+- **This service needs a key**, in red under the service, means Google or Azure has no key yet.
+- After six failed requests in a row it stops trying until you change one of its settings or restart the game. A message says so, and a red **Translation stopped** row under the service shows it with the last error. If the server translates chat, its translations are shown meanwhile, and also when your service has no key.
 - A text already in your language stays as it is.
 
 ## For server admins
