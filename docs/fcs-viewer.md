@@ -78,7 +78,9 @@ change, compared with them on top of the base game, and their entries count in w
 Where things are found (`scripts/mod-data/places.mjs`): a character, squad or item lists the placed towns whose squads have it (`found`: town, squad, and
 how: with the squad, sold by its traders, or carried), and `places` in `index.json` gives each such town's distance and direction from the nearest base
 game town. Towns are placed by the level files' town list; an override town lies where the town it stands for lies. Characters that arrive with world
-events or faction campaigns are not found anywhere.
+events or faction campaigns are not found anywhere. The mod tests expect at least half of a mod's own characters and squads to be found somewhere; a mod
+whose people mostly arrive that way sets a lower `found` share in `fcs-mods.mjs` (KUO: 0.3). Every data mod's page and viewer entries are checked
+by the same tests, so a new mod needs no test of its own.
 
 Left out, as for the base game: dialogue lines, their conditions and effects, and word swaps. Also left out: the objects placed in towns and buildings.
 
