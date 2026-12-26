@@ -1,4 +1,4 @@
-import {CONTACT_RECIPIENT,CONTACT_SENDER,MAX_BODY_BYTES,fields,forms} from '../contact/policy.mjs';
+import {CONTACT_RECIPIENT,CONTACT_SENDER,MAX_BODY_BYTES,fields,forms,workshopId,KENSHI_APP} from '../contact/policy.mjs';
 const headers={'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff','X-Robots-Tag':'noindex'};
 const reply=(status,body)=>new Response(JSON.stringify(body),{status,headers});
 const controls=/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/u;
@@ -15,8 +15,10 @@ export function validateSubmission(input){
     data[key]=input[key].trim();
   }
   if(data.name&&oneLine.test(input.name))errors.name='Use a single line for your name or preferred credit.';
-  if(!data.email||/^\.|\.@|\.\./.test(data.email)||data.email.split('@')[0].length>64||data.email.split('@').slice(1).join('@').split('.').some(label=>label.length>63)||oneLine.test(input.email??'')||!/^[-A-Za-z0-9.!#$%&'*+/=?^_`{|}~]+@[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?(?:\.[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?)+$/.test(data.email))errors.email='Enter a valid reply email address.';
-  if(!data.message)errors.message='Explain your question, proposal or concern.';
+  const optionalEmail=data.kind==='mod'&&!data.email;
+  if(!optionalEmail&&(!data.email||/^\.|\.@|\.\./.test(data.email)||data.email.split('@')[0].length>64||data.email.split('@').slice(1).join('@').split('.').some(label=>label.length>63)||oneLine.test(input.email??'')||!/^[-A-Za-z0-9.!#$%&'*+/=?^_`{|}~]+@[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?(?:\.[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?)+$/.test(data.email)))errors.email='Enter a valid reply email address.';
+  if(!data.message&&data.kind!=='mod')errors.message='Explain your question, proposal or concern.';
+  if(data.kind==='mod'&&!workshopId(data.affected))errors.affected='Paste the mod\'s Steam Workshop link, such as https://steamcommunity.com/sharedfiles/filedetails/?id=1880985984.';
   if(data.kind==='copyright'&&!data.affected)errors.affected='Identify the affected wiki URL or file.';
   if(!data.token)errors.token='Complete the verification before sending.';
   if(data.website)errors.form='The submission could not be accepted.';
@@ -47,7 +49,32 @@ export function providerCode(error){
   const code=[error?.code,String(error?.message??'')].map(value=>String(value??'').match(/\bE_[A-Z][A-Z_]{2,40}\b/)?.[0]).find(Boolean);
   return code??null;
 }
-export function emailFor(data,reference){
+/** What Steam says of a requested Workshop item, through its public API (no key). Throws when Steam cannot be asked. */
+export async function lookUpWorkshop(id,fetcher=fetch){
+  const body=new URLSearchParams({itemcount:'1','publishedfileids[0]':id});
+  const response=await fetcher('https://api.steampowered.com/ISteamRemoteStorage/GetPublishedFileDetails/v1/',{method:'POST',body,signal:AbortSignal.timeout(10000)});
+  if(!response.ok)throw Error('steam_unavailable');
+  const item=(await response.json())?.response?.publishedfiledetails?.[0];
+  if(!item||item.result!==1)return {found:false};
+  const app=Number(item.consumer_app_id||item.creator_app_id);
+  return {found:true,kenshi:app===KENSHI_APP,title:String(item.title??'').replace(/[\r\n\u0000-\u001f\u007f]/gu,' ').slice(0,200),creator:String(item.creator??''),
+    updated:item.time_updated?new Date(item.time_updated*1000).toISOString().slice(0,10):'',size:Number(item.file_size)||0,
+    tags:(item.tags??[]).map(tag=>String(tag.tag??'')).filter(Boolean).join(', ').slice(0,300)};
+}
+/** A mod request's email: fixed "Key: value" lines that the request sheet's script reads (docs/mod-requests.md). */
+function modEmail(data,reference,item){
+  const id=workshopId(data.affected),wanted=forms.mod.topics[data.topic];
+  return {from:CONTACT_SENDER,to:CONTACT_RECIPIENT,...(data.email?{replyTo:data.email}:{}),
+    subject:'[mod-request] '+id+' — '+(item?.title||'(Steam did not answer)'),
+    text:['Kenshi Wiki mod request','Reference: '+reference,'Workshop ID: '+id,'Workshop link: https://steamcommunity.com/sharedfiles/filedetails/?id='+id,
+      'Title: '+(item?.title||'(unknown)'),'Author Steam ID: '+(item?.creator||'(unknown)'),'Last updated: '+(item?.updated||'(unknown)'),
+      'Size (MB): '+(item?.size?(item.size/1048576).toFixed(1):'(unknown)'),'Tags: '+(item?.tags||'(none)'),'Wanted: '+wanted,
+      'Reply address: '+(data.email||'(none given)'),'Name / preferred credit: '+(data.name||'(not supplied)'),'','Note:',data.message||'(none)','',
+      ...(item?[]:['Steam did not answer the lookup, so the item is unchecked.']),
+      'This is an unreviewed request. Nothing is added to the wiki until you approve it.'].join('\n')};
+}
+export function emailFor(data,reference,item){
+  if(data.kind==='mod')return modEmail(data,reference,item);
   return {from:CONTACT_SENDER,to:CONTACT_RECIPIENT,replyTo:data.email,
     subject:'[Kenshi Wiki] '+forms[data.kind].topics[data.topic]+' — '+reference,
     text:['Private Kenshi Wiki form submission','Reference: '+reference,
@@ -73,7 +100,14 @@ export async function handleContact(request,env,services={}){
   try{verified=await (services.verify??verifyTurnstile)({token:data.token,action:forms[data.kind].action,hostname:new URL(origin).hostname},env);}
   catch{return finish(503,'verification_unavailable',{error:'Verification is unavailable. Your text is still here; try again or email admin@kenshiwiki.com.'});}
   if(!verified)return finish(403,'verification',{error:'Verification expired or did not pass. Please complete it again.',errors:{token:'Complete a fresh verification.'}});
-  try{await (services.deliver??(message=>env.CONTACT_MAIL.send(message)))(emailFor(data,reference));}
+  // A mod request names a Kenshi Workshop item: Steam is asked once the sender is verified, so the form cannot be used to query Steam freely.
+  let item=null;
+  if(data.kind==='mod'){
+    try{item=await (services.steam??lookUpWorkshop)(workshopId(data.affected));}catch{item=null;}
+    if(item&&!item.found)return finish(422,'validation',{error:'Please check the highlighted fields.',errors:{affected:'Steam has no public Workshop item with that link.'}});
+    if(item&&!item.kenshi)return finish(422,'validation',{error:'Please check the highlighted fields.',errors:{affected:'That Workshop item is not a Kenshi mod.'}});
+  }
+  try{await (services.deliver??(message=>env.CONTACT_MAIL.send(message)))(emailFor(data,reference,item));}
   catch(error){const provider=providerCode(error);return finish(503,'delivery_unconfirmed',{error:'We could not confirm acceptance for forwarding. The message may have been forwarded. Keep this reference and use admin@kenshiwiki.com if needed; no automatic retry was made.'+(provider?' (Cloudflare code '+provider+')':'')},provider);}
   return finish(202,'accepted',{accepted:true,message:'Accepted for forwarding to the wiki maintainer. This does not confirm inbox delivery or completed review. No acknowledgment email will be sent, and there is no guaranteed response deadline.'});
 }
