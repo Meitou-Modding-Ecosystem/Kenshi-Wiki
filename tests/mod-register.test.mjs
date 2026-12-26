@@ -64,3 +64,10 @@ test('a code mod gets a page and no viewer link, and a bad spec changes nothing'
 test('a spec line quotes names with apostrophes and leaves out empty lists', () => {
   assert.equal(modLine(checkSpec({...spec, under: []})), "  {id: 'tmod', name: 'Tester\\'s Mod', short: 'TM', author: 'Someone', file: 'Tester\\'s Mod.mod', workshop: '1234567890', updated: '2026-12-26', page: '/mods/testers-mod'},\n");
 });
+
+test('a name or author with HTML or a line break is refused, as it would go into the page as written', async () => {
+  const {checkSpec} = await import('../scripts/mod-data/register.mjs');
+  const spec = {id: 'tmod', name: 'Tester', author: 'Someone', workshop: '1', updated: '2026-01-01', slug: 'tester', file: 'T.mod'};
+  assert.equal(checkSpec({...spec, name: '[RE_Kenshi] Tester & Co'}).name, '[RE_Kenshi] Tester & Co');
+  for (const bad of [{name: '<img src=x onerror=alert(1)>'}, {author: 'A\nB'}, {short: 'x>'}]) assert.throws(() => checkSpec({...spec, ...bad}), /plainly/);
+});
