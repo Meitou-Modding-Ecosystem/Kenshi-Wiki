@@ -131,4 +131,16 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
   await page.goto('/fcs-viewer');await expect(page.locator('.fcs-mod')).toHaveCount(0);
   expect(errors).toEqual([]);
  });
+ test('a mod entry shown with a base game picture opens, and a base game entry asked for under a mod opens as the base game\'s',async({page})=>{
+  const errors=[];page.on('pageerror',e=>errors.push(e.message));
+  await page.goto('/fcs-viewer?mod=uwe&id='+encodeURIComponent('5036670-Universal Wasteland Expansion.mod'));
+  await expect(page.locator('.fcs-pictures figcaption')).toContainText('No art of its own');
+  await page.goto('/fcs-viewer?mod=uwe&id='+encodeURIComponent('1533662-rebirth.mod'));
+  await expect(page).toHaveURL(/\/fcs-viewer\?id=1533662-rebirth\.mod$/);
+  await expect(page.locator('#fcs-status')).not.toContainText('no entry');
+  await page.goto('/fcs-viewer?mod=genesis&type=Weather');
+  await expect(page.locator('#fcs-status')).toHaveText('No entries of this type in Kenshi Genesis.');
+  await expect(page.locator('#fcs-view .fcs-tile')).toHaveCount(0);
+  expect(errors).toEqual([]);
+ });
 });

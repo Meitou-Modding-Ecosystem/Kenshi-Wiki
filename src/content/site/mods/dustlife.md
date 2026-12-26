@@ -4,7 +4,7 @@ title: Dustlife (mod)
 description: "What the Dustlife code mod for MeitouClient does: a real war between Kenshi's factions, with warbands, sieges and towns won and lost."
 ---
 
-Dustlife is a code mod for MeitouClient by PZA, made together with the Meitou Modding Ecosystem group, on the Steam Workshop, in beta (version 0.9.7). Kenshi's factions fight a real war across the whole map, whether you are there or not: they raise warbands from what their towns produce, march along the roads, besiege towns, and win or lose them. Near you the warbands are real squads; far away you hear about it later. Almost all of it is code, so it has no entries in the data viewer; its one data entry is the Stolen War Orders item.
+Dustlife is a code mod for MeitouClient by PZA, made together with the Meitou Modding Ecosystem group, on the Steam Workshop, in beta (version 0.9.8). Kenshi's factions fight a real war across the whole map, whether you are there or not: they raise warbands from what their towns produce, march along the roads, besiege towns, and win or lose them. Near you the warbands are real squads; far away you hear about it later. Almost all of it is code, so it has no entries in the data viewer; its one data entry is the Stolen War Orders item.
 
 ## What it does
 

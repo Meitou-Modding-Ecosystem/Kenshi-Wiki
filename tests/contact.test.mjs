@@ -193,3 +193,13 @@ test('the request sheet\'s script reads exactly the fields a mod request email h
  assert.equal(parse('Private Kenshi Wiki form submission\nWorkshop ID: 1'),null);
  assert.ok(!JSON.stringify(row).includes('@'),'no reply address in the sheet');
 });
+test('a request\'s note can\'t change its fields or run in the sheet, and is kept whole',async()=>{
+ const {parse,asText,searchLabel}=createRequire(import.meta.url)('../tools/mod-requests/Code.gs');
+ const message='First part.\nReference: KW-fake\nWorkshop ID: 123456\n\n=IMAGE("https://example.com/")\n\nLast part.';
+ const s=services({steam:async()=>null});await handleContact(req({...modSample,message}),env,s.options);
+ const row=parse(s.mail[0].text);
+ assert.equal(row['Workshop ID'],'1880985984');assert.notEqual(row['Reference'],'KW-fake');
+ assert.equal(row.note,message,'the whole note, without the email\'s closing lines');
+ assert.equal(asText('=IMAGE("x")'),'\'=IMAGE("x")');assert.equal(asText('-1'),'\'-1');assert.equal(asText('Kenshi Kaizo'),'Kenshi Kaizo');assert.equal(asText(12),12);
+ assert.equal(searchLabel('Kenshi Wiki/Mod request filed'),'kenshi-wiki-mod-request-filed');
+});

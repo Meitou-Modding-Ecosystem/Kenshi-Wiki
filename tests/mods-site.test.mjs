@@ -79,3 +79,16 @@ test('the mods site worker serves its files and sends any other address to the w
   assert.equal(away.status, 301);
   assert.equal(away.headers.get('location'), 'https://kenshiwiki.com/catun?x=1');
 });
+
+test('the mods site sends other paths to the wiki, but answers a missing mod page with its own 404', async () => {
+  const {default: worker} = await import('../src/worker/mods.mjs');
+  const env = {WIKI_ORIGIN: 'https://kenshiwiki.com', ASSETS: {fetch: async request => new URL(request.url).pathname === '/404' ? new Response('not here', {status: 200}) : new Response(null, {status: 404})}};
+  const away = await worker.fetch(new Request('https://mods.kenshiwiki.com/catun?x=1'), env);
+  assert.equal(away.status, 301);
+  assert.equal(away.headers.get('location'), 'https://kenshiwiki.com/catun?x=1');
+  for (const path of ['/mods/no-such-mod', '/fcs-viewer/mods/none/index.json']) {
+    const missing = await worker.fetch(new Request('https://mods.kenshiwiki.com' + path), env);
+    assert.equal(missing.status, 404, path);
+    assert.equal(await missing.text(), 'not here');
+  }
+});

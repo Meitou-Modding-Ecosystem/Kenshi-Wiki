@@ -58,7 +58,8 @@ export function tableHtml(mod, mine, name, href, list = name) {
     (row[2] ? '<span class="mod-kind changed">Changed</span>' : '<span class="mod-kind new">New</span>') + '</td>' +
     columns.map(([, at, kind]) => '<td' + (kind === 'number' ? ' class="num"' : '') + '>' + cell(row[at], kind, viewer) + '</td>').join('') + '</tr>').join('');
   const changed = rows.filter(row => row[2]).length;
-  return '<div class="mod-table" data-mod-list="' + escape(list) + '"><p class="mod-table-count">' + number.format(rows.length - changed) + ' new, ' + number.format(changed) +
+  // Left out of the wiki's search: a search for a base game place or item should find its own page, not every mod table that names it.
+  return '<div class="mod-table" data-pagefind-ignore data-mod-list="' + escape(list) + '"><p class="mod-table-count">' + number.format(rows.length - changed) + ' new, ' + number.format(changed) +
     ' changed from the base game.</p><table><thead><tr>' + head + '</tr></thead><tbody>' + body + '</tbody></table></div>';
 }
 

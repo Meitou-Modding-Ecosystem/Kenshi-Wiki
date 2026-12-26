@@ -22,10 +22,16 @@ data is read from the copy Steam serves (docs/fcs-viewer.md "Mods"), only after 
 
 1. Make a new Google Sheet.
 2. Open **Extensions → Apps Script** and paste the file in.
-3. Run `setUp` once and allow it to read Gmail and edit the sheet.
+3. Save, choose `setUp` in the editor's function menu and click **Run**. No deployment is needed: `setUp` adds the 15-minute trigger.
+   Allow it to read Gmail and edit the sheet (an unverified script of your own: **Advanced**, then **Go to …**).
+
+Use the Google account whose Gmail receives admin@kenshiwiki.com (Cloudflare Email Routing). The script's Gmail permission covers that whole
+mailbox, so an account used only for the wiki keeps it to wiki mail. If a first request lands in Spam it isn't filed: a Gmail filter on
+`from:forms@kenshiwiki.com` with **Never send it to Spam** prevents that.
 
 From then on, every 15 minutes it files new request emails as rows and labels them `Kenshi Wiki/Mod request filed`. Each row has a status for
-**Viewer data**, **Wiki page** and **Meitou port**: To decide, Approved, Done or Declined. Reply addresses stay in the emails and never go into
+**Viewer data**, **Wiki page** and **Meitou port**: To decide, Approved, Done or Declined. A row's text is kept as text (never run as a formula), its fields come only from the email's fixed lines, so a note can't change them, and the
+whole note is kept. Reply addresses stay in the emails and never go into
 the sheet. The community port sheet the Meitou page reads (`meitou-ports.yml`) isn't the owner's, so requests never write to it.
 
 ## Acting on a request

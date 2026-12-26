@@ -4,7 +4,7 @@ title: PZA's Supply Lines (mod)
 description: "What the PZA's Supply Lines code mod for MeitouClient does: a living economy of goods, caravans, prices and shortages across Kenshi's towns."
 ---
 
-PZA's Supply Lines is a code mod for MeitouClient by PZA on the Steam Workshop, in beta (version 0.13.5). Every town makes, eats and stores real goods, and caravans carry the difference along the roads, all the time and whether or not you are near. It reads everything from the game's own data, so it covers towns that other mods add too. Almost all of it is code, so it has no entries in the data viewer; its one data entry is the Stolen Caravan Route item.
+PZA's Supply Lines is a code mod for MeitouClient by PZA on the Steam Workshop, in beta (version 0.14.1). Every town makes, eats and stores real goods, and caravans carry the difference along the roads, all the time and whether or not you are near. It reads everything from the game's own data, so it covers towns that other mods add too. Almost all of it is code, so it has no entries in the data viewer; its one data entry is the Stolen Caravan Route item.
 
 ## What it does
 

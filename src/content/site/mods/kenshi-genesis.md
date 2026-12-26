@@ -6,7 +6,7 @@ description: "Samples of what the Kenshi: Genesis overhaul mod adds to Kenshi, r
 
 Kenshi: Genesis is a large overhaul mod for Kenshi by Atlas and the Genesis Modding Guild on the Steam Workshop, in beta and in development since 2019. It rebuilds nearly every city with new layouts and architecture, gives most factions an identity of their own, adds quests and new places, and changes some of the game's rules, such as larger squads and factions and a 365-day year. It is one data file with no code and needs no other mod, so MeitouClient runs it as it is.
 
-**This page shows samples only.** Each table below lists a few entries made by Genesis itself, and only those open in the [data viewer](/fcs-viewer?mod=genesis). The mod has far more: its data file holds 26,495 entries, among them about 2,500 buildings, 1,150 squads, 750 characters, 580 pieces of armour, 109 factions and 103 races. The overview counts them all.
+**This page shows samples only.** Each table below lists a few entries made by Genesis itself, and only those open in the [data viewer](/fcs-viewer?mod=genesis). The mod has far more: its data file holds 26,495 entries, among them about 2,500 buildings, 1,150 squads, 750 characters, 580 pieces of armour, 109 factions and 103 races. The overview counts them all, except the lines characters speak.
 
 ## Credits
 

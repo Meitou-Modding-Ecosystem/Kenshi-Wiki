@@ -67,7 +67,7 @@ The tables of [`/events`](../src/content/articles/gameplay/events/events.md) (wh
 
 | File | Holds |
 | --- | --- |
-| `public/fcs-viewer/mods/<id>/index.json` | one row an entry: ID, name, type, no picture, 1 when it changes a base game entry |
+| `public/fcs-viewer/mods/<id>/index.json` | one row an entry: ID, name, type, its picture (or none), 1 when it changes a base game entry |
 | `public/fcs-viewer/mods/<id>/<Type>.json` | the type's entries; a changed base game entry has only the values the mod changes, with the base game's in `base`, and the links it takes out in `removed` |
 | `src/data/mods/<id>.json` | the counts and tables of the mod's page (`src/lib/mod-pages.mjs`) |
 | `public/fcs-viewer/mods/<id>/also.json` | its entries that other mods here also have (not base game entries): each other mod, how many values its copy differs in and the first few |
