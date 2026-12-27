@@ -118,7 +118,8 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
   const index=(await import('../public/fcs-viewer/mods/genesis/index.json',{with:{type:'json'}})).default;
   expect(index.records.length).toBeGreaterThan(18000);
   expect(genesis.tables.buildings.length).toBeGreaterThan(12);
-  const character=genesis.tables.characters[0];
+  // The first character the page lists that lives in a town (many arrive with world events instead).
+  const character=genesis.tables.characters.find(row=>Array.isArray(row[4][0]));
   await page.goto('/fcs-viewer?mod=genesis&id='+encodeURIComponent(character[0]));
   await expect(page.locator('#fcs-view h2')).toContainText(character[1]);
   await expect(page.locator('#found-at')).toHaveText('Found at');
