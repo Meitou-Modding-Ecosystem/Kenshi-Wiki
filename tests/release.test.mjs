@@ -78,3 +78,10 @@ test('the deployed address comes from Cloudflare for beta and is fixed for the l
  assert.equal(deployedUrl('staging','kenshi-wiki-beta','Deployed\n  https://kenshi-wiki-beta.example.workers.dev\n'),'https://kenshi-wiki-beta.example.workers.dev');
  assert.throws(()=>deployedUrl('staging','kenshi-wiki-beta','https://other.example.workers.dev'));
 });
+test('git output past Node’s one-megabyte default comes back whole, as a promotion’s diff needs',()=>{
+ return import('../scripts/release/common.mjs').then(({git})=>{
+  const tree=git('ls-tree','-r','HEAD');
+  assert.ok(tree.length>1024*1024,'the tree listing is over a megabyte');
+  assert.equal(tree.split('\n').length,Number(git('ls-files').split('\n').length));
+ });
+});
