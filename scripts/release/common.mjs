@@ -6,7 +6,9 @@ import {createHash} from 'node:crypto';
 export const read=p=>JSON.parse(fs.readFileSync(p));
 export function save(p,value){fs.mkdirSync(resolve(p,'..'),{recursive:true});fs.writeFileSync(p,JSON.stringify(value,null,2)+'\n');}
 export const sha=bytes=>createHash('sha256').update(bytes).digest('hex');
-export const git=(...args)=>execFileSync('git',['-c','safe.directory='+process.cwd().replaceAll('\\','/'),...args],{encoding:'utf8'}).trim();
+// A promotion's diff lists every file it changes (over a megabyte, Node's default), so git's output gets room enough for the whole tree.
+export const GIT_OUTPUT=256*1024*1024;
+export const git=(...args)=>execFileSync('git',['-c','safe.directory='+process.cwd().replaceAll('\\','/'),...args],{encoding:'utf8',maxBuffer:GIT_OUTPUT}).trim();
 const require=createRequire(import.meta.url);
 export const npm=process.env.npm_execpath || (process.platform==='win32'?join(dirname(process.execPath),'node_modules/npm/bin/npm-cli.js'):require.resolve('npm/bin/npm-cli.js'));
 export const cf=resolve('node_modules/cf/bin/cf');
