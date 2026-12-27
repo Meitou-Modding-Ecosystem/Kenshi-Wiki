@@ -183,10 +183,12 @@ test('every mod’s list of the entries other mods share with it is current, and
 });
 
 test('every race a mod makes has a picture, animal colours too', () => {
-  // Genesis is drawn without the races step until its pictures are redrawn (Rat and Corrupted Whistler have none yet).
-  for (const mod of mods.filter(m => m.id !== 'genesis')) {
+  // Races that cannot be drawn: Genesis's Lost Whistler and Skimmer Nymph name models in their author's own folder (mods/Genesis/...), which a
+  // Workshop install does not have, and its "RACE" is an unused placeholder whose head draws black.
+  const undrawable = new Set(['4999120-Whistler.mod', '1535375-Aminals.mod', '35989803-Genesis.mod']);
+  for (const mod of mods) {
     const index = read('public/fcs-viewer/mods/' + mod.id + '/index.json');
-    const missing = index.records.filter(row => index.types[row[2]] === 'Race' && !row[4] && !row[1]?.startsWith('_') && !row[3]);
+    const missing = index.records.filter(row => index.types[row[2]] === 'Race' && !row[4] && !row[1]?.startsWith('_') && !row[3] && !undrawable.has(row[0]));
     assert.deepEqual(missing.map(row => row[0] + ' ' + row[1]), [], mod.id);
   }
 });
