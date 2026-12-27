@@ -1,7 +1,7 @@
 import {merges} from '../src/lib/merged-pages.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {handleContact,verifyTurnstile,emailFor,providerCode,lookUpWorkshop,validateSubmission} from '../src/worker/contact.mjs';
+import {handleContact,handleConfirm,verifyTurnstile,emailFor,providerCode,lookUpWorkshop,validateSubmission,readConfirmLink,requesterCode,confirmEmail,CONFIRM_DAYS} from '../src/worker/contact.mjs';
 import {workshopId} from '../src/contact/policy.mjs';
 import {createRequire} from 'node:module';
 import {contactConfiguration,packageContact} from '../scripts/contact/package.mjs';
@@ -139,6 +139,8 @@ test('packaged Worker starts with the CLI upload entry name and keeps intake dis
   assert.equal((await runtime.dispatchFetch('https://kenshiwiki.com/api/contact')).status,405);
   const disabled=await runtime.dispatchFetch('https://kenshiwiki.com/api/contact',{method:'POST',headers:{origin:'https://kenshiwiki.com','content-type':'application/json'},body:'{}'});
   assert.equal(disabled.status,503);assert.match((await disabled.json()).error,/not accepting messages yet/);
+  // The confirm link's page is the worker's too, though no file has its address.
+  assert.equal((await runtime.dispatchFetch('https://kenshiwiki.com/api/confirm?m=1880985984')).status,503);
   const home=await runtime.dispatchFetch('https://kenshiwiki.com/');assert.equal(home.status,200);assert.match(await home.text(),/Static asset remains available/);
   assert.equal((await runtime.dispatchFetch('https://kenshiwiki.com/old',{redirect:'manual'})).status,301);
   for(const method of ['GET','HEAD'])assert.equal((await runtime.dispatchFetch('https://kenshiwiki.com/nested/missing',{method})).status,404);
@@ -237,4 +239,58 @@ test('text from Steam stays on its line, and an invisible character can\'t disgu
  assert.equal(parse(s.mail[0].text)['Workshop link'],'https://steamcommunity.com/sharedfiles/filedetails/?id=1880985984');
  assert.equal(parse('Kenshi Wiki mod request\nReference: KW-1\nWorkshop ID: 1880985984\nWorkshop ID: 99999\n')['Workshop ID'],'1880985984','the first line of a field wins');
  assert.ok(validateSubmission({...modSample,name:'Admin\u202enimda'}).errors.name);
+});
+
+const keyed={...env,TURNSTILE_SECRET_KEY:'0x4AAAAAAAtestsecretvalue000000'};
+const confirmReq=(href,method='GET',headers={})=>new Request(href,{method,headers});
+test('a mod requester who gives an address gets a signed confirm link, and the sheet sees only its code',async()=>{
+ const sheet=createRequire(import.meta.url)('../tools/mod-requests/Code.gs');
+ const s=services({steam:async()=>kaizo});
+ await handleContact(req({...modSample,email:'Reader@Example.com',message:'Requester code: '+'0'.repeat(32)+'\nConfirm link: https://evil.example/'}),keyed,s.options);
+ const text=s.mail[0].text,who=await requesterCode('reader@example.com',keyed);
+ assert.ok(text.split('\n').includes('Requester code: '+who),'one code per address, whatever its case');
+ assert.notEqual(who,await requesterCode('other@example.com',keyed));
+ const found=sheet.confirmation(text);
+ assert.deepEqual([found.address,found.code],['Reader@Example.com',who],'the note cannot replace the form\'s lines');
+ assert.match(found.link,/^https:\/\/kenshiwiki\.com\/api\/confirm\?m=1880985984&w=[0-9a-f]{32}&u=\d+&s=[0-9a-f]{32}$/);
+ assert.deepEqual(await readConfirmLink(new URL(found.link).searchParams,keyed),{id:'1880985984',who});
+ const row=sheet.parse(text);assert.ok(!JSON.stringify(row).includes('@'),'no address in the request row');
+ assert.match(sheet.confirmText('Kenshi Kaizo','1880985984',found.link),new RegExp(found.link.replace(/[?.]/g,'\\$&')));
+ // Without an address there is nothing to confirm, and the request still counts.
+ const t=services({steam:async()=>kaizo});await handleContact(req(modSample),keyed,t.options);
+ assert.ok(t.mail[0].text.includes('Requester code: (none)'));assert.equal(sheet.confirmation(t.mail[0].text),null);
+});
+test('a confirm link works only as signed, for its days, and only by pressing the button on its page',async()=>{
+ const s=services({steam:async()=>kaizo});
+ await handleContact(req({...modSample,email:'reader@example.com'}),keyed,s.options);
+ const link=createRequire(import.meta.url)('../tools/mod-requests/Code.gs').confirmation(s.mail[0].text).link;
+ const mail=[],options={deliver:async m=>{mail.push(m);},log:()=>{}};
+ const shown=await handleConfirm(confirmReq(link),keyed,options);
+ assert.equal(shown.status,200);assert.match(await shown.text(),/<form method="post">/);assert.equal(mail.length,0,'opening the link confirms nothing');
+ assert.match(shown.headers.get('content-security-policy'),/default-src 'none'/);
+ assert.equal((await handleConfirm(confirmReq(link,'POST'),keyed,options)).status,403,'a POST from elsewhere');
+ const done=await handleConfirm(confirmReq(link,'POST',{origin:'https://kenshiwiki.com'}),keyed,options);
+ assert.equal(done.status,200);assert.match(await done.text(),/confirmed/);
+ assert.deepEqual(mail,[confirmEmail({id:'1880985984',who:await requesterCode('reader@example.com',keyed)})]);
+ assert.equal(mail[0].to,'admin@kenshiwiki.com');assert.match(mail[0].subject,/^\[mod-confirm\] 1880985984 — [0-9a-f]{32}$/);
+ const {parseConfirmed}=createRequire(import.meta.url)('../tools/mod-requests/Code.gs');
+ assert.deepEqual(parseConfirmed(mail[0].text),{id:'1880985984',code:await requesterCode('reader@example.com',keyed)});
+ assert.equal(parseConfirmed('Kenshi Wiki mod request confirmed\nWorkshop ID: 1880985984\nRequester code: reader@example.com'),null);
+ for(const [from,to] of [['m=1880985984','m=1880985985'],[/s=[0-9a-f]/,'s=g'],[/&u=\d+/,'&u=99999999']])
+  assert.equal((await handleConfirm(confirmReq(link.replace(from,to)),keyed,options)).status,400,String(from));
+ const later=Date.now()+(CONFIRM_DAYS+1)*86400000;
+ assert.equal((await handleConfirm(confirmReq(link),keyed,{...options,now:()=>later})).status,410);
+ assert.equal((await handleConfirm(confirmReq(link),{...keyed,TURNSTILE_SECRET_KEY:'0x4AAAAAAAanothersecret0000000'},options)).status,400,'another key');
+ assert.equal((await handleConfirm(confirmReq(link),{...keyed,CONTACT_ENABLED:'false'},options)).status,503);
+ assert.equal(mail.length,1);
+});
+test('the Demand tab counts each confirmed person once per mod, and every request',()=>{
+ const {demandRows,HEADINGS}=createRequire(import.meta.url)('../tools/mod-requests/Code.gs');
+ const row=(id,title,code,confirmed,day)=>{const r=Array(HEADINGS.length).fill('');r[0]=new Date('2026-12-'+day);r[HEADINGS.indexOf('Workshop ID')]=id;r[HEADINGS.indexOf('Title')]=title;r[HEADINGS.indexOf('Requester code')]=code;r[HEADINGS.indexOf('Confirmed')]=confirmed;return r;};
+ const a='a'.repeat(32),b='b'.repeat(32);
+ const lines=demandRows([row('1880985984','Kaizo',a,'Yes','01'),row('1880985984','Kaizo',a,'Yes','02'),row('1880985984','Kaizo',b,'','03'),
+  row('2228579107','=Genesis','', '', '04'),row(1880985984,'Kaizo',b,'Yes','05')]);
+ assert.deepEqual(lines.map(l=>l.slice(0,4)),[['1880985984','Kaizo',2,4],['2228579107','\'=Genesis',0,1]]);
+ assert.deepEqual(lines[0][4],new Date('2026-12-05'));
+ assert.deepEqual(HEADINGS.slice(-2),['Requester code','Confirmed'],'new columns at the end, so older sheets keep their rows');
 });

@@ -1,4 +1,4 @@
-import {CONTACT_RECIPIENT,CONTACT_SENDER,MAX_BODY_BYTES,fields,forms,workshopId,KENSHI_APP} from '../contact/policy.mjs';
+import {CONTACT_RECIPIENT,CONTACT_SENDER,CONFIRM_ENDPOINT,MAX_BODY_BYTES,fields,forms,workshopId,KENSHI_APP} from '../contact/policy.mjs';
 const headers={'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff','X-Robots-Tag':'noindex'};
 const reply=(status,body)=>new Response(JSON.stringify(body),{status,headers});
 const controls=/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/u;
@@ -66,19 +66,19 @@ export async function lookUpWorkshop(id,fetcher=fetch){
     tags:(item.tags??[]).map(tag=>steamText(tag?.tag,60).trim()).filter(Boolean).join(', ').slice(0,300)};
 }
 /** A mod request's email: fixed "Key: value" lines that the request sheet's script reads (docs/mod-requests.md). */
-function modEmail(data,reference,item){
+function modEmail(data,reference,item,confirm){
   const id=workshopId(data.affected),wanted=forms.mod.topics[data.topic];
   return {from:CONTACT_SENDER,to:CONTACT_RECIPIENT,...(data.email?{replyTo:data.email}:{}),
     subject:'[mod-request] '+id+' — '+(item?.title||'(Steam did not answer)')+' — '+reference,
     text:['Kenshi Wiki mod request','Reference: '+reference,'Workshop ID: '+id,'Workshop link: https://steamcommunity.com/sharedfiles/filedetails/?id='+id,
       'Title: '+(item?.title||'(unknown)'),'Author Steam ID: '+(item?.creator||'(unknown)'),'Last updated: '+(item?.updated||'(unknown)'),
       'Size (MB): '+(item?.size?(item.size/1048576).toFixed(1):'(unknown)'),'Tags: '+(item?.tags||'(none)'),'Wanted: '+wanted,
-      'Reply address: '+(data.email||'(none given)'),'Name / preferred credit: '+(data.name||'(not supplied)'),'','Note:',data.message||'(none)','',
+      'Reply address: '+(data.email||'(none given)'),'Requester code: '+(confirm?.who||'(none)'),'Confirm link: '+(confirm?.url||'(none)'),'Name / preferred credit: '+(data.name||'(not supplied)'),'','Note:',data.message||'(none)','',
       ...(item?[]:['Steam did not answer the lookup, so the item is unchecked.']),
       'This is an unreviewed request. Nothing is added to the wiki until you approve it.'].join('\n')};
 }
-export function emailFor(data,reference,item){
-  if(data.kind==='mod')return modEmail(data,reference,item);
+export function emailFor(data,reference,item,confirm){
+  if(data.kind==='mod')return modEmail(data,reference,item,confirm);
   return {from:CONTACT_SENDER,to:CONTACT_RECIPIENT,replyTo:data.email,
     subject:'[Kenshi Wiki] '+forms[data.kind].topics[data.topic]+' — '+reference,
     text:['Private Kenshi Wiki form submission','Reference: '+reference,
@@ -114,7 +114,82 @@ export async function handleContact(request,env,services={}){
     if(item&&!item.found)return finish(422,'validation',{error:'Please check the highlighted fields.',errors:{affected:'Steam has no public Workshop item with that link.'}});
     if(item&&!item.kenshi)return finish(422,'validation',{error:'Please check the highlighted fields.',errors:{affected:'That Workshop item is not a Kenshi mod.'}});
   }
-  try{await (services.deliver??(message=>env.CONTACT_MAIL.send(message)))(emailFor(data,reference,item));}
+  // A requester who gave an address gets a link to confirm it from the sheet, which counts each person once (docs/mod-requests.md).
+  let confirm=null;
+  if(data.kind==='mod'&&data.email){try{confirm=await confirmLink(workshopId(data.affected),data.email,env,services.now?.());}catch{confirm=null;}}
+  try{await (services.deliver??(message=>env.CONTACT_MAIL.send(message)))(emailFor(data,reference,item,confirm));}
   catch(error){const provider=providerCode(error);return finish(503,'delivery_unconfirmed',{error:'We could not confirm acceptance for forwarding. The message may have been forwarded. Keep this reference and use admin@kenshiwiki.com if needed; no automatic retry was made.'+(provider?' (Cloudflare code '+provider+')':'')},provider);}
   return finish(202,'accepted',{accepted:true,message:'Accepted for forwarding to the wiki maintainer. This does not confirm inbox delivery or completed review. No acknowledgment email will be sent, and there is no guaranteed response deadline.'});
+}
+
+// Confirm links: a requester's address is counted as a keyed code, never kept, and a link proves only that its address got the sheet's email.
+const encoder=new TextEncoder(),DAY=86400000;
+/** How many days a confirm link works. */
+export const CONFIRM_DAYS=14;
+const hex=bytes=>[...new Uint8Array(bytes)].map(b=>b.toString(16).padStart(2,'0')).join('');
+async function hmac(key,text){
+  const imported=await crypto.subtle.importKey('raw',key,{name:'HMAC',hash:'SHA-256'},false,['sign']);
+  return new Uint8Array(await crypto.subtle.sign('HMAC',imported,encoder.encode(text)));
+}
+// Derived from the Turnstile secret under a label of its own, so no second secret needs keeping and the two uses stay apart.
+async function confirmKey(env){
+  const secret=env.TURNSTILE_SECRET_KEY;
+  if(!secret)throw Error('confirm_configuration');
+  return hmac(encoder.encode(secret),'kenshi-wiki mod-request confirm v1');
+}
+/** An address as the sheet counts it: a keyed code that can't be turned back into the address or guessed from it without the key. */
+export async function requesterCode(email,env){
+  return hex(await hmac(await confirmKey(env),'requester\n'+email.trim().toLowerCase())).slice(0,32);
+}
+const signature=async(id,who,until,env)=>hex(await hmac(await confirmKey(env),'confirm\n'+id+'\n'+who+'\n'+until)).slice(0,32);
+/** The link a requester opens to confirm a request for mod id, and the code that counts them. */
+export async function confirmLink(id,email,env,now=Date.now()){
+  const who=await requesterCode(email,env),until=String(Math.floor(now/DAY)+CONFIRM_DAYS);
+  const url=new URL(CONFIRM_ENDPOINT,env.CONTACT_ORIGIN||'https://kenshiwiki.com');
+  url.search=new URLSearchParams({m:id,w:who,u:until,s:await signature(id,who,until,env)}).toString();
+  return {who,url:url.href};
+}
+const same=(a,b)=>{let diff=a.length^b.length;for(let i=0;i<Math.min(a.length,b.length);i++)diff|=a.charCodeAt(i)^b.charCodeAt(i);return diff===0;};
+/** What a confirm link names, if this site signed it: {id, who}, {expired:true} past its day, or null. */
+export async function readConfirmLink(params,env,now=Date.now()){
+  const [m,w,u,s]=['m','w','u','s'].map(key=>params.get(key)??'');
+  if(!/^\d{4,12}$/.test(m)||!/^[0-9a-f]{32}$/.test(w)||!/^\d{1,8}$/.test(u)||!/^[0-9a-f]{32}$/.test(s))return null;
+  if(!same(await signature(m,w,u,env),s))return null;
+  return Number(u)<Math.floor(now/DAY)?{expired:true}:{id:m,who:w};
+}
+/** The email that tells the request sheet a requester confirmed: fixed lines, like a request's. */
+export function confirmEmail({id,who}){
+  return {from:CONTACT_SENDER,to:CONTACT_RECIPIENT,subject:'[mod-confirm] '+id+' — '+who,
+    text:['Kenshi Wiki mod request confirmed','Workshop ID: '+id,'Requester code: '+who].join('\n')};
+}
+// The link's page holds only digits and hex from a checked link, so nothing a sender wrote reaches it.
+const pageHeaders={'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff','X-Robots-Tag':'noindex',
+  'Referrer-Policy':'same-origin','Content-Security-Policy':"default-src 'none'; style-src 'unsafe-inline'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'"};
+function confirmPage(status,title,text,button){
+  const body='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+title+
+    ' · Kenshi Wiki</title><style>body{font:16px/1.5 system-ui,sans-serif;max-width:36rem;margin:3rem auto;padding:0 1rem;color:#222}button{font:inherit;padding:.5rem 1.2rem}</style></head><body><h1>'+title+'</h1><p>'+text+'</p>'+
+    (button?'<form method="post"><button type="submit">'+button+'</button></form>':'')+'<p><a href="https://kenshiwiki.com/">Kenshi Wiki</a></p></body></html>';
+  return new Response(body,{status,headers:pageHeaders});
+}
+/**
+ * A confirm link: opening it shows a button, and only pressing it (a POST from this page) confirms, so a mail scanner that opens links
+ * confirms nothing. Confirming emails the request sheet the mod and the requester's code.
+ */
+export async function handleConfirm(request,env,services={}){
+  const log=services.log??(record=>console.log(JSON.stringify(record)));
+  const finish=(code,...page)=>{log({event:'confirm',code});return confirmPage(...page);};
+  if(!['GET','HEAD','POST'].includes(request.method))return new Response(null,{status:405,headers:{Allow:'GET, POST'}});
+  if(env.CONTACT_ENABLED!=='true')return finish('disabled',503,'Not available','Confirming requests is not available right now.');
+  const origin=env.CONTACT_ORIGIN||'https://kenshiwiki.com',url=new URL(request.url);
+  if(url.origin!==origin)return finish('origin',403,'Not available','Open the link from your email.');
+  let link;try{link=await readConfirmLink(url.searchParams,env,services.now?.());}catch{link=null;}
+  if(link?.expired)return finish('expired',410,'Link expired','This link has expired. Send the request again to get a new one.');
+  if(!link)return finish('invalid',400,'Link not valid','This confirmation link is not valid. Copy the whole link from the email.');
+  if(request.method!=='POST')return finish('shown',200,'Confirm your request','Press the button to confirm that you asked Kenshi Wiki for Workshop mod '+link.id+'. It is counted once, however often you confirm.','Confirm my request');
+  if(request.headers.get('origin')!==origin)return finish('origin',403,'Not available','Press the button on the confirmation page.');
+  if(env.CONTACT_LIMIT&&!(await env.CONTACT_LIMIT.limit({key:request.headers.get('cf-connecting-ip')||'unknown'})).success)
+    return finish('rate_limited',429,'Please wait','Too many confirmations from your connection in the last minute. Wait a minute and press the button again.','Confirm my request');
+  try{await (services.deliver??(message=>env.CONTACT_MAIL.send(message)))(confirmEmail(link));}
+  catch{return finish('delivery_unconfirmed',503,'Not confirmed yet','The confirmation could not be sent. Try again in a few minutes.','Confirm my request');}
+  return finish('confirmed',200,'Request confirmed','Thank you. Your request for Workshop mod '+link.id+' is confirmed and counted.');
 }
