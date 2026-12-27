@@ -23,7 +23,7 @@ A head's entry holds only textures, so it is drawn on the bare body of the races
 The FCS keeps peoples and kinds of animal in one type, Races, and the animals themselves in another. The viewer keeps the two types and lists the
 races in two parts: a race that an Animals entry has is a kind of animal (`animalRaces` in `index.json`).
 
-A race of people is drawn on a character who wears nothing. An animal race takes its animal's picture; in a mod (`--mod`), each race the mod makes that an animal
+A race of people is drawn on a character who wears nothing; one that character cannot be (a robot body with women only, an animal body nothing is born as) on the first character or animal of that race, or of a race with the same body model. An animal race takes its animal's picture; in a mod (`--mod`), each race the mod makes that an animal
 lists, such as a colour or a tame kind, is drawn as the first animal that lists it, born as that race, because an animal's own picture shows only
 one of its races. A weapon with no model at all, such as martial arts bindings, shows its flat inventory icon.
 
