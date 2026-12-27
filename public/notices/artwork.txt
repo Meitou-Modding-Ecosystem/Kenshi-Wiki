@@ -137,5 +137,5 @@ exporter in scripts/fcs-export, which uses MeitouClient (GPL-3.0-or-later), and 
 No model files are published. Each entry on /fcs-viewer shows the pictures that belong to it, by the game record's ID. public/fcs-viewer/data/*.json are the
 base game's data records. The base game's models, textures and icons are Lo-Fi Games' Kenshi artwork.
 Pictures of a mod's entries (/fcs-viewer?mod=<id>) are drawn from the base game's files and the mod's own; the mod's own art belongs to its
-authors, named on its page on the mods site (https://mods.kenshiwiki.com/mods/...) and in src/lib/fcs-mods.mjs. public/fcs-viewer/mods/<id>/*.json are that mod's data records. Kenshi: Genesis's pictures and samples are shown with permission from Atlas. For the other mods, no separate redistribution permission is recorded for this artwork or data. Concerns can be sent through
+authors, named on its page on the mods site (https://mods.kenshiwiki.com/mods/...) and in src/lib/fcs-mods.mjs. public/fcs-viewer/mods/<id>/*.json are that mod's data records. Kenshi: Genesis's pictures and data are shown with credit to Atlas and the Genesis Modding Guild. For the other mods, no separate redistribution permission is recorded for this artwork or data. Concerns can be sent through
 /contact/copyright; a picture or entry can be removed on request.

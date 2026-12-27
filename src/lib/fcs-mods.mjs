@@ -1,6 +1,6 @@
 // Mods whose data the viewer shows beside the base game, and whose page the wiki has. English only: mod pages are not translated.
 // under: the .mod files it is built on, in load order (build.mjs --under); what it changes in them counts as changed.
-// sample: show only that many entries made in its own file for each table of its page, and only those in the viewer (Genesis: samples with credit).
+// sample: show only that many entries made in its own file for each table of its page, and only those in the viewer.
 // found: the least share of its own characters and squads that live somewhere (the mod tests check it; default 0.5). Lower it only for a mod whose
 // people arrive mostly with world events and campaigns, and say so.
 // file: the .mod file's name, which ends the string ids of the records made in it (a list for a set of mods shown as one). Data: scripts/mod-data/build.mjs (docs/fcs-viewer.md "Mods").
@@ -14,7 +14,7 @@ export const mods = [
     // Most of KUO's own people arrive with world events and campaigns, not in towns.
     found: 0.3,
     under: ['Kaizo Expanded.mod', 'Universal Wasteland Expansion.mod', 'UWE - Kaizo Compatibility Patch.mod']},
-  {id: 'genesis', name: 'Kenshi Genesis', short: 'Genesis', author: 'Atlas', file: 'Genesis.mod', workshop: '2228579107', updated: '2023-07-05', page: '/mods/kenshi-genesis', sample: 12},
+  {id: 'genesis', name: 'Kenshi Genesis', short: 'Genesis', author: 'Atlas', file: 'Genesis.mod', workshop: '2228579107', updated: '2023-07-05', page: '/mods/kenshi-genesis'},
 ];
 // Code mods: a page each, with no viewer data (their few records show nothing; what they do is in code).
 export const codeMods = [
