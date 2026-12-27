@@ -78,7 +78,7 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
   await page.goto('/fcs-viewer?mod=uwe&id='+encodeURIComponent(id));
   await expect(page.locator('#picture')).toHaveCount(1);
   await expect(page.locator('#fcs-view figcaption a')).toHaveAttribute('href',new RegExp('id='+encodeURIComponent(entry.borrowed[1]).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'$'));
-  await page.goto('/fcs-viewer?mod=genesis&type=Dialogue');
+  await page.goto('/fcs-viewer?mod=genesis&type=AmbientSound');
   await expect(page.locator('#fcs-status')).toHaveText('No entries of this type in Kenshi Genesis.');
   await expect(page.locator('#fcs-view .fcs-tile, #fcs-view li')).toHaveCount(0);
   expect(errors).toEqual([]);
@@ -108,14 +108,18 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
   for(const mod of mods)await expect(page.locator('.mod-index a[href="/fcs-viewer?mod='+mod.id+'"]')).toHaveCount(1);
   await expect(page.locator('main a[href="/contact/mod-request"]')).toHaveCount(1);
  });
- test('the Genesis page shows only samples, with credits, and its sampled entries open in the viewer',async({page})=>{
+ test('the Genesis page lists all of its entries, with credits, and they open in the viewer',async({page})=>{
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
   const genesis=(await import('../src/data/mods/genesis.json',{with:{type:'json'}})).default;
   await page.goto('/mods/kenshi-genesis#credits');
   await expect(page.locator('#credits')).toBeInViewport();
   await expect(page.locator('main')).toContainText('Atlas');
-  for(const [name,rows] of Object.entries(genesis.tables))if(rows.length){expect(rows.length).toBeLessThanOrEqual(12);await expect(page.locator('.mod-table[data-mod-list='+name+'] tbody tr')).toHaveCount(rows.length);}
-  const character=genesis.tables.characters[0];
+  for(const [name,rows] of Object.entries(genesis.tables))if(rows.length){await expect(page.locator('.mod-table[data-mod-list='+name+'] tbody tr')).toHaveCount(rows.length);}
+  const index=(await import('../public/fcs-viewer/mods/genesis/index.json',{with:{type:'json'}})).default;
+  expect(index.records.length).toBeGreaterThan(18000);
+  expect(genesis.tables.buildings.length).toBeGreaterThan(12);
+  // The first character the page lists that lives in a town (many arrive with world events instead).
+  const character=genesis.tables.characters.find(row=>Array.isArray(row[4][0]));
   await page.goto('/fcs-viewer?mod=genesis&id='+encodeURIComponent(character[0]));
   await expect(page.locator('#fcs-view h2')).toContainText(character[1]);
   await expect(page.locator('#found-at')).toHaveText('Found at');
@@ -151,7 +155,7 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
   await page.goto('/fcs-viewer?mod=uwe&id='+encodeURIComponent('1533662-rebirth.mod'));
   await expect(page).toHaveURL(/\/fcs-viewer\?id=1533662-rebirth\.mod$/);
   await expect(page.locator('#fcs-status')).not.toContainText('no entry');
-  await page.goto('/fcs-viewer?mod=genesis&type=Weather');
+  await page.goto('/fcs-viewer?mod=genesis&type=Camera');
   await expect(page.locator('#fcs-status')).toHaveText('No entries of this type in Kenshi Genesis.');
   await expect(page.locator('#fcs-view .fcs-tile')).toHaveCount(0);
   expect(errors).toEqual([]);
