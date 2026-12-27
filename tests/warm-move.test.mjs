@@ -45,6 +45,10 @@ test('a byte-identical file move updates the warm Astro build; a separate canoni
     row.status='open';row.resolution=null;
   }
   writeFileSync(gapFile,JSON.stringify(gaps));
+  const mergedFile=join(root,'src/data/merged-pages.json'), {pages}=JSON.parse(readFileSync(mergedFile));
+  const kept=members=>Object.fromEntries(Object.entries(members??{}).filter(([path])=>pilotPaths.has(path)));
+  for(const page of pages)page.groups=page.groups.map(group=>({...group,members:kept(group.members)})).filter(group=>Object.keys(group.members).length&&(!group.article||Object.keys(kept(group.article)).length));
+  writeFileSync(mergedFile,JSON.stringify({pages:pages.filter(page=>pilotPaths.has(page.path)&&page.groups.length)}));
   const record = registry.articles.find(a=>a.id==='modding/blender-plugins');
   const docs = recordedSource(record.sourceFile,record.sourceRevision,registry.revision);
   const editable = articleFiles(root).find(e=>e.data.articleId===record.id).filePath;

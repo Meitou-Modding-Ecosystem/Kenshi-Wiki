@@ -1881,7 +1881,56 @@
   "by Cattrina": "Автор: Cattrina",
   "This page is a candidate for deletion.": "Эта страница предложена к удалению.",
   "If you disagree with its deletion, please explain why at <1>Category talk:Candidates for deletion</1> or improve the page and remove the <2/> tag.": "Если вы не согласны, объясните почему на странице <1>Category talk:Candidates for deletion</1> или улучшите статью и уберите метку <2/>.",
-  "Remember to check what links here and <1>the page history</1> before deleting.": "Перед удалением проверьте, что сюда ссылается, и <1>историю страницы</1>."
+  "Remember to check what links here and <1>the page history</1> before deleting.": "Перед удалением проверьте, что сюда ссылается, и <1>историю страницы</1>.",
+  "World states": "Состояния мира",
+  "Weakened": "Ослабленный",
+  "Sources of the articles on this page": "Источники статей на этой странице",
+  "Edit this section": "Править этот раздел",
+  "All research": "Все исследования",
+  "Branch": "Ветка",
+  "Outpost Type": "Тип форпоста",
+  "Harpoon Turrets": "Гарпун-турели",
+  "Wells": "Колодцы",
+  "Shopping by town": "Покупки по городам",
+  "animals": "животные",
+  "robots": "роботы",
+  "humans": "люди",
+  "Edge Type 2": "Тип лезвия 2",
+  "Edge Type 3": "Тип лезвия 3",
+  "Your own smiths": "Ваши кузнецы",
+  "Range (m)": "Дальность (м)",
+  "Reload (s)": "Перезарядка (с)",
+  "Show the table": "Показать таблицу",
+  "Weapon classes": "Классы оружия",
+  "About katanas": "О катанах",
+  "About sabres": "О саблях",
+  "About hackers": "О рубачах",
+  "About heavy weapons": "О тяжелом оружии",
+  "About blunt weapons": "О дробящем оружии",
+  "About polearms": "О древках",
+  "Attack bonus": "Бонус атаки",
+  "Defence bonus": "Бонус обороны",
+  "Compare weapons": "Сравнение оружия",
+  "Crossbow stats": "Характеристики арбалетов",
+  "Crossbows: bolts, damage and advice": "Арбалеты: болты, урон и советы",
+  "Cut and blunt damage": "Режущий и дробящий урон",
+  "Damage comparison": "Сравнение урона",
+  "Modifier comparison": "Сравнение модификаторов",
+  "Every quality": "Все уровни качества",
+  "One quality, all stats": "Одно качество, все характеристики",
+  "Every weapon at every quality level. Pick a weapon for where to buy or craft it.": "Всё оружие на каждом уровне качества. Выберите оружие, чтобы узнать, где его купить или как изготовить.",
+  "Least strength needed": "Меньше нужной силы",
+  "Lowest value": "Ниже цена",
+  "Strength needed": "Нужная сила",
+  "Made by": "Изготовитель",
+  "Makers in the world": "Мастера этого мира",
+  "Show": "Показать",
+  "Sort by": "Сортировка",
+  "Stat": "Характеристика",
+  "Show the classes and makers": "Показать классы и изготовителей",
+  "The stronger the shading, the higher the number.": "Чем насыщеннее цвет ячейки, тем больше число.",
+  "The top number is cut damage, <1>the bottom one blunt damage</1>. The stronger the shading, the more damage in total.": "Верхнее число — режущий урон, <1>нижнее — дробящий</1>. Чем насыщеннее цвет ячейки, тем больше урон в сумме.",
+  "Your own smiths cannot make this quality.": "Ваши кузнецы не могут изготовить оружие такого качества."
  },
  "patterns": [
   [
@@ -2447,6 +2496,50 @@
   [
    "^[Ss]elf healing: [Ff]alse$",
    "Самолечение: нет"
+  ],
+  [
+   "c\\. ?(\\d[\\d,.]*)–(\\d[\\d,.]*)",
+   "$1–$2 к."
+  ],
+  [
+   "Shopping in (.+)",
+   "Покупки: $1"
+  ],
+  [
+   "([^,]+) territory\\.",
+   "Территория: $1."
+  ],
+  [
+   "Held by the ([^,]+)",
+   "Под властью: $1"
+  ],
+  [
+   "Held by ([^,]+)",
+   "Под властью: $1"
+  ],
+  [
+   "([^,]+) is alive",
+   "$1: жив(а)"
+  ],
+  [
+   "([^,]+) is dead or captured",
+   "$1: мёртв(а) или в плену"
+  ],
+  [
+   "you killed or captured ([^,]+)",
+   "вы убили или захватили: $1"
+  ],
+  [
+   "you have not killed or captured ([^,]+)",
+   "вы не убивали и не захватывали: $1"
+  ],
+  [
+   "([^,]+) is allied with you",
+   "$1 — ваш союзник"
+  ],
+  [
+   "(Bar|Shop|House|Slave Shop|General Shop|Weapon Shop|Armour Shop|Clothes Shop|Clothing Shop|Mechanical Shop|Farm Shop|Ranger Shop|Travel Gear|General Storage|Bakery|Armoury|Robotics Shop|Thieves in the bar) (\\d+)",
+   "$1 $2"
   ]
  ],
  "scripts": {
@@ -2487,7 +2580,11 @@
   "No settings match.": "Подходящих настроек нет.",
   "Please check the highlighted fields.": "Проверьте выделенные поля.",
   "Verification expired or did not pass. Please complete it again.": "Срок проверки истёк, или она не пройдена. Пройдите её ещё раз.",
+  "Too many messages from your connection in the last minute. Your text is still here; wait a minute and send it again.": "За последнюю минуту с вашего подключения отправлено слишком много сообщений. Ваш текст сохранён; подождите минуту и отправьте его снова.",
   "Verification is unavailable. Your text is still here; try again or email admin@kenshiwiki.com.": "Проверка недоступна. Ваш текст остался здесь; попробуйте ещё раз или напишите на admin@kenshiwiki.com.",
-  "Accepted for forwarding to the wiki maintainer. This does not confirm inbox delivery or completed review. No acknowledgment email will be sent, and there is no guaranteed response deadline.": "Сообщение принято к пересылке. Это не подтверждает доставку или рассмотрение. Письмо с подтверждением не придёт, срок ответа не гарантируется."
+  "Accepted for forwarding to the wiki maintainer. This does not confirm inbox delivery or completed review. No acknowledgment email will be sent, and there is no guaranteed response deadline.": "Сообщение принято к пересылке. Это не подтверждает доставку или рассмотрение. Письмо с подтверждением не придёт, срок ответа не гарантируется.",
+  "No shop here sells that.": "Здесь этого нигде не продают.",
+  "{1} found in {2} shops": "Найдено товаров: {1}, магазинов: {2}",
+  "{1} of {2} towns": "Городов: {1} из {2}"
  }
 }

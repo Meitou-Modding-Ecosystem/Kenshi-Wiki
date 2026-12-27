@@ -11,7 +11,7 @@ const phone = matchMedia('(max-width: 760px)');
 const systemDark = matchMedia('(prefers-color-scheme: dark)');
 const pageTheme = document.documentElement;
 const more = document.getElementById('site-more');
-const toolsMenu = document.getElementById('tools');
+const toolsMenu = document.getElementById('wiki-tools');
 const headerPopups = [more, document.getElementById('languages'), toolsMenu, document.getElementById('article-tools'), ...document.querySelectorAll('details.edit-file')].filter(Boolean);
 for (const editor of document.querySelectorAll('details.edit-file')) {
   const copy = editor.querySelector('[data-copy-file]');

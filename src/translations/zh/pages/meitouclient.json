@@ -45,5 +45,7 @@
  "Hero’s showcase on YouTube": "Hero 在 YouTube 上的展示视频",
  "Writing code mods (GitHub Wiki)": "编写代码模组（GitHub Wiki）",
  "RE_Kenshi port wishlist": "RE_Kenshi 移植愿望清单",
- "<1>Dedicated servers:</1> <2>Dedicated server guide</2> · Container image <3/>": "<1>专用服务器：</1><2>专用服务器指南</2> · 容器镜像 <3/>"
+ "<1>Dedicated servers:</1> <2>Dedicated server guide</2> · Container image <3/>": "<1>专用服务器：</1><2>专用服务器指南</2> · 容器镜像 <3/>",
+ "Translation": "翻译",
+ "<1><2>Translation</2>:</1> How to translate multiplayer chat and the game’s text with LibreTranslate, Google or Azure, and what it costs.": "<1><2>翻译</2>：</1>如何用 LibreTranslate、Google 或 Azure 翻译多人游戏聊天和游戏文本，以及花费多少。"
 }

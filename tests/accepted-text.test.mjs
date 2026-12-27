@@ -44,7 +44,7 @@ test('PR #57 acceptance does not exempt surrounding text, table values, links or
   for(const mutate of [
     $=>$('.lead-text p').first().append(' An unapproved sentence.'),
     $=>$('.article-body td').first().text('99.99x'),
-    $=>$('.article-body a').first().attr('href','/wrong-destination'),
+    $=>$('.article-body a:not(.self-link)').first().attr('href','/wrong-destination'),
     $=>$('#hunger').attr('id','lost-hunger')
   ])assert.throws(()=>verify(edit(mutate)));
 });

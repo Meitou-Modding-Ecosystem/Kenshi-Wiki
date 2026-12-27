@@ -1,17 +1,23 @@
 ---
 import data from '../data/fcs.json';
 import {typeGroups} from '../lib/fcs-types.mjs';
+import {mods} from '../lib/fcs-mods.mjs';
+import {sitesOf} from '../lib/sites.mjs';
+// A published wiki keeps no mod data: a mod's entries open on the mods site (docs/mods-site.md).
+const modsSite=sitesOf(import.meta.env.WIKI_RELEASE_TARGET?.trim())?.mods ?? '';
 import '../styles/fcs.css';
 const number=new Intl.NumberFormat('en');
 const groups=typeGroups.map(([title,types])=>[title,types.filter(([type])=>data.counts[type])]);
 ---
-<section class="fcs" id="fcs-viewer" aria-label="Game data">
+<section class="fcs" id="fcs-viewer" aria-label="Game data" data-mods-site={modsSite}>
   <form class="fcs-search" id="fcs-search" role="search" hidden>
     <label for="fcs-query">Find an entry</label>
     <input type="search" id="fcs-query" name="q" autocomplete="off" placeholder="Name or ID, such as Beak Thing"/>
     <label for="fcs-type">in</label>
     <select id="fcs-type" name="type"><option value="">all {number.format(data.records)} entries</option>
       {groups.map(([title,types])=><optgroup label={title}>{types.map(([type,label])=><option value={type}>{label}</option>)}</optgroup>)}</select>
+    <label for="fcs-mod">from</label>
+    <select id="fcs-mod" name="mod"><option value="">the base game</option>{mods.map(mod=><option value={mod.id}>{mod.name} (mod)</option>)}</select>
   </form>
   <noscript><p class="utility-note">The viewer needs JavaScript to open an entry.</p></noscript>
   <p class="fcs-status" id="fcs-status" role="status"></p>

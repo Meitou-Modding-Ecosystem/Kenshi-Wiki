@@ -145,6 +145,10 @@
               "href": "/major-towns"
             },
             {
+              "label": "Shopping by town",
+              "href": "/shopping"
+            },
+            {
               "label": "Zones",
               "href": "/category/zones"
             },
@@ -921,6 +925,10 @@
             {
               "label": "Multiplayer and Clans",
               "href": "/meitouclient/multiplayer"
+            },
+            {
+              "label": "Translation",
+              "href": "/meitouclient/translation"
             },
             {
               "label": "Obsolete Workshop mods",

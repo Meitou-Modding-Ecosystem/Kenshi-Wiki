@@ -11,6 +11,10 @@ test('only ported and built-in mods are listed, in name order, without copying n
  const mods=readPorts(head+'Zed,Ported,https://steamcommunity.com/workshop/filedetails/?id=5,https://steamcommunity.com/sharedfiles/filedetails/?edit=true&id=6,Port by dxseba,private chatter,\n"Alpha\n",Redundant in Meitou,,,,,\nLater,Not started,,,,,\nHalf,Partial,,,,,\nNOTE TO ANYONE,,,,,,\n');
  assert.deepEqual(mods,[{name:'Alpha',status:'Built in',original:[],port:[],by:'',note:false},{name:'Zed',status:'Ported',original:[steam(5)],port:[steam(6)],by:'dxseba',note:true}]);
 });
+test('a mod typed over the first headings is still read, and so are the rows below it',()=>{
+ const mods=readPorts('Typed over,Ported,'+steam(3)+',Port Link,Ported By,Notes,\nBelow,Redundant in Meitou,,,,,\n');
+ assert.deepEqual(mods.map(m=>[m.name,m.status,m.original]),[['Below','Built in',[]],['Typed over','Ported',[steam(3)]]]);
+});
 test('links are limited to known mod hosts',()=>{
  assert.deepEqual(links('javascript:alert(1) http://steamcommunity.com/sharedfiles/filedetails/?id=1 https://evil.example/?id=2 https://steamcommunity.com.evil.example/a https://steamcommunity.com/linkfilter/?url=https://evil.example https://user@github.com/a/b'),[]);
  assert.deepEqual(links('https://www.nexusmods.com/kenshi/mods/1?tab=posts '+steam(9)+' (dxseba) '+steam(9)),['https://www.nexusmods.com/kenshi/mods/1',steam(9)]);

@@ -1,4 +1,5 @@
 import {expectEditable} from './edit-target.mjs';
+import {shoppingPages} from '../src/lib/shopping-pages.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -25,8 +26,8 @@ import {randomPaths,searchCandidates,normalizeTitle,titleSuggestions} from '../s
 import {articleFiles} from '../scripts/article-files.mjs';
 test('final local destinations, search scope and random exclusions use registered identities',()=>{
  if(utilityStage<4)return;
- const atlas=buildCatalog(articleFiles()),coverage=JSON.parse(fs.readFileSync('reports/utilities/search-coverage.json'));assert.deepEqual(coverage.records.map(a=>[a.title,a.path]),searchCandidates(atlas));assert.deepEqual(coverage.random.paths,randomPaths(atlas));assert.equal(coverage.indexed,atlas.searchTitles.length);assert.equal(coverage.random.count,atlas.byId.size-71);assert.equal(coverage.version,'1.6.0');
- for(const a of atlas.byId.values())assert.equal(randomPaths(atlas).includes(a.path),!a.categories.some(c=>['Removed Content','Candidates for deletion'].includes(c)));
+ const atlas=buildCatalog(articleFiles()),coverage=JSON.parse(fs.readFileSync('reports/utilities/search-coverage.json'));assert.deepEqual(coverage.records.map(a=>[a.title,a.path]),searchCandidates(atlas));assert.deepEqual(coverage.random.paths,randomPaths(atlas));const merged=[...atlas.byId.values()].filter(a=>a.host),hidden=a=>a.categories.some(c=>['Removed Content','Candidates for deletion'].includes(c));assert.equal(coverage.indexed,atlas.searchTitles.length-merged.length);assert.equal(coverage.random.count,atlas.byId.size-71-merged.filter(a=>!hidden(a)).length);assert.equal(coverage.version,'1.6.0');
+ for(const a of atlas.byId.values())assert.equal(randomPaths(atlas).includes(a.path),!a.host&&!a.categories.some(c=>['Removed Content','Candidates for deletion'].includes(c)));
  assert.equal(atlas.href('/unwritten-book#chapter'),'/unwritten-book#chapter');assert.equal(atlas.href('https://kenshiwiki.com/catun?q=1#town-override'),'/catun?q=1#town-override');assert.equal(atlas.href('https://kenshi.wiki/catun?q=1#town-override'),'/catun?q=1#town-override');assert.equal(normalizeTitle(' PACK_BULL '),'pack bull');assert.equal(titleSuggestions(atlas.searchTitles,'samurai').length,8);
  for(const target of ['/pagefind','/pagefind/pagefind.js','/404']){const bad=structuredClone(snapshot);bad.articles[0].path=target;assert.throws(()=>buildCatalog([],bad),/collid|duplicate/)}
  const sitemap=fs.readFileSync('dist/sitemap-0.xml','utf8');for(const path of ['/search','/random','/404'])assert.ok(!sitemap.includes('<loc>https://kenshiwiki.com'+path+'</loc>'));for(const p of atlas.local)if(p.startsWith('/category/'))assert.ok(sitemap.includes('<loc>https://kenshiwiki.com'+p+'</loc>'));
@@ -41,7 +42,7 @@ test('original guidance is additive, searchable and excluded from article identi
  assert.ok(atlas.local.has(path));
  assert.deepEqual(searchCandidates(atlas).filter(([,p])=>p===path),[['Copyright and permissions',path]]);
  assert.ok(!randomPaths(atlas).includes(path));
- assert.equal(atlas.searchTitles.length,2191+originalUtilities.length);
+ assert.equal(atlas.searchTitles.length,2191+originalUtilities.length+shoppingPages.length);
  const collision=structuredClone(snapshot);collision.articles[0].path=path;
  assert.throws(()=>buildCatalog([],collision),/duplicate/i);
  const aliasCollision=structuredClone(snapshot);aliasCollision.redirects.push({from:path,to:'/catun',status:301});

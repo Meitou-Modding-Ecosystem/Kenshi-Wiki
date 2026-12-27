@@ -1,8 +1,10 @@
 import {activeUtilityPaths,originalUtilities,contactEndpoints,proseUtilities,historicalSourceRedirects,isGeneratedUtilityPath,utilityStage} from './utility-routes.mjs';
+import {shoppingPages} from './shopping-pages.mjs';
 import {workRoute,workIndexRoute,isWorkRoute} from './work-routes.mjs';
 import policy from '../../conversion/category-policy.json' with { type: 'json' };
 import reference from '../../conversion/reference.json' with { type: 'json' };
 
+import {merges,scopedId} from './merged-pages.mjs';
 import additions from '../../conversion/additions.json' with {type:'json'};
 // The imported registry stays frozen. An article that gives up its address is listed in additions.json.
 export function applyMoves(base, moves=[]) {
@@ -44,7 +46,7 @@ function claim(map, key, owner) {
   map.set(key, owner);
 }
 
-export function buildCatalog(entries = [], reference = effectiveSnapshot, deployedRedirects = []) {
+export function buildCatalog(entries = [], reference = effectiveSnapshot, deployedRedirects = [], merged = merges) {
   const byId = new Map();
   const articles = new Map();
   const publicPaths = new Map();
@@ -52,7 +54,7 @@ export function buildCatalog(entries = [], reference = effectiveSnapshot, deploy
   for(const endpoint of contactEndpoints)claim(publicPaths,endpoint,'contact endpoint');
   claim(publicPaths,workRoute,'maintenance utility');
   claim(publicPaths,workIndexRoute,'maintenance index');
-  for (const path of [...reference.portals, ...reference.utilities, ...reference.endpoints, ...originalUtilities.map(p=>p.path)]) claim(publicPaths, path, 'non-article route');
+  for (const path of [...reference.portals, ...reference.utilities, ...reference.endpoints, ...originalUtilities.map(p=>p.path), ...shoppingPages.map(p=>p.path)]) claim(publicPaths, path, 'non-article route');
   for (const name of Object.keys(policy.excluded)) claim(publicPaths, categoryPath(name), 'excluded category');
   const redirects = new Map();
   for (const rule of reference.redirects) {
@@ -94,9 +96,19 @@ export function buildCatalog(entries = [], reference = effectiveSnapshot, deploy
     claim(editableFiles, filePath.toLowerCase(), 'editable file');
     Object.assign(article, {filePath, title: data.title, categories: data.categories});
   }
+  // An article that shares a page is known by its section there. A partial corpus keeps it apart until both are in.
+  const moved = new Map();
+  for (const member of merged.members.values()) {
+    const article = articles.get(member.from);
+    if (!article?.filePath || !articles.get(member.host)?.filePath) continue;
+    articles.delete(member.from);
+    moved.set(member.from, member.path);
+    Object.assign(article, {path: member.path, formerPath: member.from, host: member.host});
+  }
+  for (const [from, to] of [...redirects, ...moved]) redirects.set(from, moved.get(to) ?? to);
   const categories = new Map();
   const slugOwners = new Map();
-  for (const article of articles.values()) {
+  for (const article of byId.values()) {
     for (const name of displayCategories(article.categories)) {
       if (!categories.has(name)) {
         const path = categoryPath(name);
@@ -113,10 +125,10 @@ export function buildCatalog(entries = [], reference = effectiveSnapshot, deploy
   const compare = new Intl.Collator('en', {numeric:true, sensitivity:'base'});
   for (const group of categories.values()) group.members.sort((a,b) =>
     compare.compare(a.title,b.title) || a.path.localeCompare(b.path,'en'));
-  const local = new Set([...activeUtilityPaths,workRoute,'/', ...entries.map(e => byId.get(e.data.articleId).path), ...policy.reviewedCategories.map(categoryPath), ...policy.reviewedPortals]);
+  const local = new Set([...activeUtilityPaths,...shoppingPages.map(p=>p.path),workRoute,'/', ...entries.map(e => byId.get(e.data.articleId)).filter(a => !a.host).map(a => a.path), ...policy.reviewedCategories.map(categoryPath), ...policy.reviewedPortals]);
   const searchTitles = [
-    ['Pages needing work',workRoute], ...proseUtilities.map(p=>[p.title,p.path]),
-    ...[...articles.values()].map(a => [a.title, a.path]),
+    ['Pages needing work',workRoute], ...[...proseUtilities,...shoppingPages].map(p=>[p.title,p.path]),
+    ...[...byId.values()].map(a => [a.title, a.path]),
     ...reference.portals.map(path => [path.slice(1,2).toUpperCase() + path.slice(2), path])
   ];
   function href(path) {
@@ -125,11 +137,17 @@ export function buildCatalog(entries = [], reference = effectiveSnapshot, deploy
     if (!path.startsWith('/') || path.startsWith('//')) return path;
     const plain = path.split(/[?#]/,1)[0];
     if (local.has(plain) || (utilityStage>=3&&historicalSourceRedirects.some(r=>r.from===plain))) return path;
-    const destination = redirects.get(plain);
-    if (destination && local.has(destination)) return destination + path.slice(plain.length);
+    const [page, anchor] = redirects.get(plain)?.split('#') ?? [];
+    if (local.has(page)) return page + (anchor ? '#' + sectionAnchor(anchor, path.slice(plain.length)) : path.slice(plain.length));
     return utilityStage>=4 ? path : origin + path;
   }
-  return {articles, byId, categories, local, href, searchTitles};
+  return {articles, byId, categories, local, href, searchTitles, redirects};
+}
+
+// A link to a heading of an article that now is a section: /iron-hq/destroyed#notes is /iron-hq#destroyed-notes.
+function sectionAnchor(anchor, rest) {
+  const fragment = rest.split('#')[1];
+  return fragment ? scopedId(anchor, fragment) : anchor;
 }
 
 export function letterGroups(members) {

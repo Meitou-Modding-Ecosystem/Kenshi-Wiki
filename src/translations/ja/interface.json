@@ -1479,7 +1479,59 @@
   "Rusting Blade": "錆びかけの刃",
   "Refitted Blade": "修理された刃",
   "Old Refitted Blade": "古い修理された刃",
-  "Main Page": "メインページ"
+  "Main Page": "メインページ",
+  "World states": "ワールドステート",
+  "Weakened": "弱体化",
+  "Sources of the articles on this page": "このページにある各記事の出典",
+  "Edit this section": "この節を編集",
+  "All research": "すべての研究",
+  "Branch": "分野",
+  "Outpost Type": "アウトポストのタイプ",
+  "Harpoon Turrets": "ハープーン砲台",
+  "Wells": "井戸",
+  "Shopping by town": "町別の買い物",
+  "animals": "動物",
+  "robots": "ロボット",
+  "humans": "人間",
+  "Edge Type 2": "エッジタイプ2",
+  "Edge Type 3": "エッジタイプ3",
+  "Your own smiths": "自分の鍛冶師",
+  "Range (m)": "射程（m）",
+  "Reload (s)": "装填（秒）",
+  "Show the table": "表を表示",
+  "Weapon classes": "武器の種類",
+  "About katanas": "刀について",
+  "About sabres": "サーベルについて",
+  "About hackers": "鉈武器について",
+  "About heavy weapons": "重武器について",
+  "About blunt weapons": "打撃武器について",
+  "About polearms": "長柄武器について",
+  "Attack bonus": "攻撃ボーナス",
+  "Defence bonus": "防衛ボーナス",
+  "Compare weapons": "武器の比較",
+  "Crossbow stats": "クロスボウの性能",
+  "Crossbows: bolts, damage and advice": "クロスボウ：ボルト、ダメージ、アドバイス",
+  "Cut and blunt damage": "斬撃と打撃ダメージ",
+  "Damage comparison": "ダメージの比較",
+  "Modifier comparison": "補正値の比較",
+  "Every quality": "すべての品質",
+  "One quality, all stats": "1つの品質の全性能",
+  "Every weapon at every quality level. Pick a weapon for where to buy or craft it.": "すべての武器を品質ごとに表示します。武器を選ぶと、買える場所や作り方が分かります。",
+  "Least strength needed": "必要筋力が低い順",
+  "Lowest value": "価格が安い順",
+  "Strength needed": "必要筋力",
+  "Made by": "製作者",
+  "Makers in the world": "世界の製作者",
+  "Show": "表示",
+  "Sort by": "並べ替え",
+  "Stat": "性能",
+  "Show the classes and makers": "種類と製作者を表示",
+  "The stronger the shading, the higher the number.": "色が濃いほど数値が高くなります。",
+  "The top number is cut damage, <1>the bottom one blunt damage</1>. The stronger the shading, the more damage in total.": "上の数字は斬撃ダメージ、<1>下は打撃ダメージ</1>です。色が濃いほど合計ダメージが高くなります。",
+  "Your own smiths cannot make this quality.": "自分の鍛冶師はこの品質を作れません。",
+  "Mk I": "Mk I",
+  "Mk II": "Mk II",
+  "Mk III": "Mk III"
  },
  "patterns": [
   [
@@ -2045,6 +2097,50 @@
   [
    "^[Ss]elf healing: [Ff]alse$",
    "自己回復：なし"
+  ],
+  [
+   "c\\. ?(\\d[\\d,.]*)–(\\d[\\d,.]*)",
+   "$1～$2 キャット"
+  ],
+  [
+   "Shopping in (.+)",
+   "$1での買い物"
+  ],
+  [
+   "([^,]+) territory\\.",
+   "$1の領土。"
+  ],
+  [
+   "Held by the ([^,]+)",
+   "$1が支配"
+  ],
+  [
+   "Held by ([^,]+)",
+   "$1が支配"
+  ],
+  [
+   "([^,]+) is alive",
+   "$1が生存"
+  ],
+  [
+   "([^,]+) is dead or captured",
+   "$1が死亡または捕縛"
+  ],
+  [
+   "you killed or captured ([^,]+)",
+   "自分で$1を殺害または捕縛した"
+  ],
+  [
+   "you have not killed or captured ([^,]+)",
+   "自分で$1を殺害も捕縛もしていない"
+  ],
+  [
+   "([^,]+) is allied with you",
+   "$1と同盟している"
+  ],
+  [
+   "(Bar|Shop|House|Slave Shop|General Shop|Weapon Shop|Armour Shop|Clothes Shop|Clothing Shop|Mechanical Shop|Farm Shop|Ranger Shop|Travel Gear|General Storage|Bakery|Armoury|Robotics Shop|Thieves in the bar) (\\d+)",
+   "$1 $2"
   ]
  ],
  "scripts": {
@@ -2085,7 +2181,11 @@
   "No settings match.": "一致する設定がありません。",
   "Please check the highlighted fields.": "強調表示された項目をご確認ください。",
   "Verification expired or did not pass. Please complete it again.": "認証の有効期限が切れたか、認証に失敗しました。もう一度認証してください。",
+  "Too many messages from your connection in the last minute. Your text is still here; wait a minute and send it again.": "直前の1分間に、この接続から送信されたメッセージが多すぎます。入力した内容はそのまま残っています。1分待ってからもう一度送信してください。",
   "Verification is unavailable. Your text is still here; try again or email admin@kenshiwiki.com.": "認証を利用できません。入力した文章はここに残っています。もう一度試すか、admin@kenshiwiki.com にメールをお送りください。",
-  "Accepted for forwarding to the wiki maintainer. This does not confirm inbox delivery or completed review. No acknowledgment email will be sent, and there is no guaranteed response deadline.": "Wiki の管理者への転送を受け付けました。これは受信箱への到着や確認の完了を示すものではありません。受付確認のメールは送信されず、返信の期限も保証されません。"
+  "Accepted for forwarding to the wiki maintainer. This does not confirm inbox delivery or completed review. No acknowledgment email will be sent, and there is no guaranteed response deadline.": "Wiki の管理者への転送を受け付けました。これは受信箱への到着や確認の完了を示すものではありません。受付確認のメールは送信されず、返信の期限も保証されません。",
+  "No shop here sells that.": "ここで売っている店はありません。",
+  "{1} found in {2} shops": "{2} 軒の店で {1} 件見つかりました",
+  "{1} of {2} towns": "{2} 町中 {1} 町"
  }
 }

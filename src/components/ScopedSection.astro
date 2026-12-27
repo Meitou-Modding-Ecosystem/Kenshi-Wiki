@@ -1,0 +1,5 @@
+---
+import {scopeSection} from '../lib/merged-pages.mjs';
+const {anchor,level}=Astro.props;
+---
+<Fragment set:html={scopeSection(await Astro.slots.render('default'),{anchor,level})}/>

@@ -1,0 +1,792 @@
+{"pages":[
+ {"path":"/admag","groups":[
+  {"heading":"World states","members":{
+   "/admag/berserkers":"Berserkers",
+   "/admag/weakened":"Weakened"
+  }}
+ ]},
+ {"path":"/ark","groups":[
+  {"heading":"World states","members":{
+   "/ark/crab-raiders":"Crab Raiders",
+   "/ark/vagrants":"Vagrants"
+  }}
+ ]},
+ {"path":"/backpacks","groups":[
+  {"members":{
+   "/bull-backpack":"Bull Backpack",
+   "/garru-backpack":"Garru Backpack",
+   "/large-backpack":"Large Backpack",
+   "/medium-backpack":"Medium Backpack",
+   "/scavengers-basket":"Scavenger's Basket",
+   "/shopkeepers-goods-bag":"Shopkeepers goods bag",
+   "/small-backpack":"Small Backpack",
+   "/small-thieves-backpack":"Small Thieves Backpack",
+   "/thieves-backpack":"Thieves Backpack",
+   "/traders-wooden-backpack":"Trader's Wooden Backpack",
+   "/traders-backpack-large":"Traders Backpack Large",
+   "/traders-backpack-medium":"Traders Backpack Medium",
+   "/wooden-backpack":"Wooden Backpack"
+  }}
+ ]},
+ {"path":"/bad-teeth","groups":[
+  {"heading":"World states","members":{
+   "/bad-teeth/destroyed":"Destroyed",
+   "/bad-teeth/half-destroyed":"Half-destroyed",
+   "/bad-teeth/krals-chosen":"Kral's Chosen",
+   "/bad-teeth/shek-kingdom":"Shek Kingdom",
+   "/bad-teeth/united-cities":"United Cities"
+  }}
+ ]},
+ {"path":"/bakery","groups":[
+  {"members":{
+   "/empire-bakery":"Empire Bakery",
+   "/holy-bakery":"Holy Bakery"
+  }}
+ ]},
+ {"path":"/bark","groups":[
+  {"heading":"World states","members":{
+   "/bark/empire-peasants":"Empire Peasants",
+   "/bark/half-destroyed":"Half-destroyed",
+   "/bark/malnourished":"Malnourished"
+  }}
+ ]},
+ {"path":"/bars","groups":[
+  {"members":{
+   "/adventurer-bar":"Adventurer Bar",
+   "/bar-of-mourn":"Bar of Mourn",
+   "/black-market-bar":"Black Market Bar",
+   "/blackshifter-casino-bar":"Blackshifter Casino Bar",
+   "/crab-bar":"Crab Bar",
+   "/the-dancing-skeleton":"The Dancing Skeleton",
+   "/deadcat-bar":"Deadcat Bar",
+   "/empire-big-bar":"Empire Big Bar",
+   "/empire-bar":"Empire Bar",
+   "/small-empire-bar":"Small Empire Bar",
+   "/flats-lagoon-bar":"Flats Lagoon Bar",
+   "/flotsam-bar":"Flotsam Bar",
+   "/holy-nation-bar":"Holy Nation Bar",
+   "/independent-bar":"Independent Bar",
+   "/shek-bar":"Shek Bar",
+   "/skeleton-bar":"Skeleton Bar",
+   "/tech-hunter-bar":"Tech Hunter Bar"
+  }}
+ ]},
+ {"path":"/biofuel-distillery","groups":[
+  {"members":{
+   "/biofuel-distillery-greenfruit":"Biofuel Distillery (Greenfruit)",
+   "/biofuel-distillery-hemp":"Biofuel Distillery (Hemp)",
+   "/biofuel-distillery-wheatstraw":"Biofuel Distillery (Wheatstraw)"
+  }}
+ ]},
+ {"path":"/blister-hill","groups":[
+  {"heading":"World states","members":{
+   "/blister-hill/destroyed":"Destroyed",
+   "/blister-hill/flotsam-ninjas":"Flotsam Ninjas",
+   "/blister-hill/holy-nation-outlaws":"Holy Nation Outlaws",
+   "/blister-hill/united-cities":"United Cities"
+  }}
+ ]},
+ {"path":"/boot-shop","groups":[
+  {"members":{
+   "/holy-boot-shop":"Holy Boot Shop"
+  }}
+ ]},
+ {"path":"/brink","groups":[
+  {"heading":"World states","members":{
+   "/brink/destroyed":"Destroyed",
+   "/brink/malnourished":"Malnourished",
+   "/brink/reavers":"Reavers"
+  }}
+ ]},
+ {"path":"/catun","groups":[
+  {"heading":"World states","members":{
+   "/catun/fishmen":"Fishmen"
+  }}
+ ]},
+ {"path":"/clothing-shop","groups":[
+  {"members":{
+   "/clothes-shop":"Clothes Shop",
+   "/mongrel-clothes-shop":"Mongrel Clothes Shop",
+   "/used-clothing-shop":"Used Clothing Shop"
+  }}
+ ]},
+ {"path":"/clownsteady","groups":[
+  {"heading":"World states","members":{
+   "/clownsteady/empire-peasants":"Empire Peasants",
+   "/clownsteady/malnourished":"Malnourished"
+  }}
+ ]},
+ {"path":"/cpu-unit","groups":[
+  {"members":{
+   "/cpu-of-cat-lon":"CPU of Cat-Lon",
+   "/cpu-of-general-hat-12":"CPU of General Hat-12",
+   "/cpu-of-general-jang":"CPU of General Jang",
+   "/cpu-of-rhinobot":"CPU of Rhinobot",
+   "/cpu-of-the-head-of-agriculture":"CPU of the Head of Agriculture",
+   "/old-cpu-unit":"Old CPU Unit"
+  }}
+ ]},
+ {"path":"/crab-town","groups":[
+  {"heading":"World states","members":{
+   "/crab-town/fishmen":"Fishmen"
+  }}
+ ]},
+ {"path":"/crab-village","groups":[
+  {"heading":"World states","members":{
+   "/crab-village/destroyed":"Destroyed",
+   "/crab-village/reavers":"Reavers"
+  }}
+ ]},
+ {"path":"/cult-village","groups":[
+  {"heading":"World states","members":{
+   "/cult-village/slave-traders":"Slave Traders"
+  }}
+ ]},
+ {"path":"/distant-hive-village","groups":[
+  {"heading":"World states","members":{
+   "/distant-hive-village/fogmen":"Fogmen",
+   "/distant-hive-village/slave-traders":"Slave Traders"
+  }}
+ ]},
+ {"path":"/drifters-last","groups":[
+  {"heading":"World states","members":{
+   "/drifters-last/free-traders":"Free Traders",
+   "/drifters-last/half-destroyed":"Half-destroyed"
+  }}
+ ]},
+ {"path":"/drin","groups":[
+  {"heading":"World states","members":{
+   "/drin/destroyed":"Destroyed",
+   "/drin/the-holy-nation":"The Holy Nation"
+  }}
+ ]},
+ {"path":"/equipment-shops","groups":[
+  {"members":{
+   "/armour-kings-shop":"Armour King's Shop",
+   "/crab-smithy":"Crab Smithy",
+   "/drifters-last-general-shop":"Drifter's Last General Shop",
+   "/empire-armor-shop":"Empire Armor Shop",
+   "/empire-armory":"Empire Armory",
+   "/flotsam-armory":"Flotsam Armory",
+   "/heft-armory":"Heft Armory",
+   "/holy-armor-shop":"Holy Armor Shop",
+   "/holy-armory":"Holy Armory",
+   "/mercenary-smithy":"Mercenary Smithy",
+   "/mongrel-armor-shop":"Mongrel Armor Shop",
+   "/ronin-armor-shop":"Ronin Armor Shop",
+   "/shek-armor-shop":"Shek Armor Shop",
+   "/catun-scrapmasters":"Catun Scrapmasters",
+   "/empire-weapon-shop":"Empire Weapon Shop",
+   "/holy-weapon-shop":"Holy Weapon Shop",
+   "/mongrel-weapon-shop":"Mongrel Weapon Shop",
+   "/ronin-weapon-shop":"Ronin Weapon Shop",
+   "/shark-smithy":"Shark Smithy",
+   "/shek-weapon-shop":"Shek Weapon Shop",
+   "/small-empire-weapon-shop":"Small Empire Weapon Shop"
+  }}
+ ]},
+ {"path":"/eyesocket","groups":[
+  {"heading":"World states","members":{
+   "/eyesocket/destroyed":"Destroyed"
+  }}
+ ]},
+ {"path":"/fabric-looms","groups":[
+  {"members":{
+   "/fabric-loom-cotton":"Fabric Loom (cotton)",
+   "/fabric-loom-hemp":"Fabric Loom (hemp)"
+  }}
+ ]},
+ {"path":"/fishing-village","groups":[
+  {"heading":"World states","members":{
+   "/fishing-village/slave-traders":"Slave Traders"
+  }}
+ ]},
+ {"path":"/flotsam-village","groups":[
+  {"heading":"World states","members":{
+   "/flotsam-village/cannibals":"Cannibals"
+  }}
+ ]},
+ {"path":"/fort-simion","groups":[
+  {"heading":"World states","members":{
+   "/fort-simion/rebel-swordsmen":"Rebel Swordsmen",
+   "/fort-simion/yabuta-outlaws":"Yabuta Outlaws"
+  }}
+ ]},
+ {"path":"/general-shop","groups":[
+  {"members":{
+   "/empire-general-shop":"Empire General Shop",
+   "/holy-general-shop":"Holy General Shop",
+   "/swamp-general-shop":"Swamp General Shop"
+  }}
+ ]},
+ {"path":"/grayflayer-village","groups":[
+  {"heading":"World states","members":{
+   "/grayflayer-village/band-of-bones":"Band of Bones",
+   "/grayflayer-village/swampers":"Swampers"
+  }}
+ ]},
+ {"path":"/headgear-shop","groups":[
+  {"members":{
+   "/holy-headgear-shop":"Holy Headgear Shop",
+   "/sho-battai-headgear-shop":"Sho-Battai Headgear Shop"
+  }}
+ ]},
+ {"path":"/heft","groups":[
+  {"heading":"World states","members":{
+   "/heft/empire-peasants":"Empire Peasants",
+   "/heft/malnourished":"Malnourished"
+  }}
+ ]},
+ {"path":"/heng","groups":[
+  {"heading":"World states","members":{
+   "/heng/empire-peasants":"Empire Peasants",
+   "/heng/half-destroyed":"Half-destroyed",
+   "/heng/malnourished":"Malnourished"
+  }}
+ ]},
+ {"path":"/holy-citizen","groups":[
+  {"members":{
+   "/holy-citizen/female":"Female",
+   "/holy-citizen/male":"Male"
+  }}
+ ]},
+ {"path":"/holy-farms","groups":[
+  {"members":{
+   "/holy-farm/slave-traders":"Slave Traders"
+  }}
+ ]},
+ {"path":"/holy-military-base","groups":[
+  {"heading":"World states","members":{
+   "/holy-military-base/destroyed":"Destroyed",
+   "/holy-military-base/fogmen":"Fogmen"
+  }}
+ ]},
+ {"path":"/holy-mines","groups":[
+  {"heading":"World states","members":{
+   "/holy-mines/destroyed":"Destroyed",
+   "/holy-mines/krals-chosen":"Kral's Chosen",
+   "/holy-mines/shek-kingdom":"Shek Kingdom",
+   "/holy-mines/slave-traders":"Slave Traders"
+  }}
+ ]},
+ {"path":"/hospital","groups":[
+  {"members":{
+   "/holy-hospital":"Holy Hospital"
+  }}
+ ]},
+ {"path":"/hydroponics","groups":[
+  {"members":{
+   "/hydroponic-hemp":"Hydroponic Hemp",
+   "/hydroponic-riceweed":"Hydroponic Riceweed",
+   "/hydroponic-vegetables":"Hydroponic Vegetables",
+   "/hydroponic-wheatstraw":"Hydroponic Wheatstraw"
+  }}
+ ]},
+ {"path":"/iron-hq","groups":[
+  {"heading":"World states","members":{
+   "/iron-hq/destroyed":"Destroyed",
+   "/iron-hq/southern-hive":"Southern Hive"
+  }}
+ ]},
+ {"path":"/lighting","groups":[
+  {"members":{
+   "/ceiling-fan-lamp":"Ceiling Fan Lamp",
+   "/ceiling-lamp":"Ceiling Lamp",
+   "/electrical-torch-post":"Electrical Torch Post",
+   "/light-post":"Light Post",
+   "/searchlight":"Searchlight",
+   "/spotlight":"Spotlight",
+   "/torch-post":"Torch Post"
+  }}
+ ]},
+ {"path":"/lore-books","groups":[
+  {"members":{
+   "/a-holy-purpose":"A Holy Purpose",
+   "/beautiful-tengu-a-tribute":"Beautiful Tengu: A Tribute",
+   "/birth-of-the-phoenix":"Birth Of The Phoenix",
+   "/book-of-grace":"Book Of Grace",
+   "/book-of-sacrifice":"Book Of Sacrifice",
+   "/flotsam-safehouse-note":"Flotsam Safehouse Note",
+   "/forbidden-sympathy":"Forbidden Sympathy",
+   "/holy-edict":"Holy Edict",
+   "/king-shagers-reign":"King Shager's Reign",
+   "/krals-last-stand":"Kral's Last Stand",
+   "/letter-from-a-freedom-fighter":"Letter From A Freedom Fighter",
+   "/letter-from-bad-teeth":"Letter From Bad Teeth",
+   "/letter-of-farewell":"Letter Of Farewell",
+   "/letter-of-parting":"Letter Of Parting",
+   "/letter-of-the-condemned":"Letter Of The Condemned",
+   "/letter-to-a-priest":"Letter To A Priest",
+   "/letter-to-darkbrow":"Letter To Darkbrow",
+   "/letter-to-priest-ton":"Letter To Priest Ton",
+   "/ludins-reports":"Ludin's Reports",
+   "/memo-from-big-grim":"Memo From Big Grim",
+   "/men-of-dirt":"Men of Dirt",
+   "/mission-graeme-status":"Mission Graeme: Status",
+   "/molls-speech":"Moll's Speech",
+   "/money-is-freedom":"Money is Freedom",
+   "/note-from-blue-eyes":"Note From Blue Eyes",
+   "/note-from-moll":"Note From Moll",
+   "/priest-tyluigs-note":"Priest Tyluig's Note",
+   "/priest-varloos-note":"Priest Varloo's Note",
+   "/puppet":"Puppet",
+   "/shagers-overthrow":"Shager's Overthrow",
+   "/suicide-note":"Suicide Note",
+   "/the-blessing-of-slavery":"The Blessing Of Slavery",
+   "/the-cannibal-plains-de-evolution-of-man":"The Cannibal Plains: De-evolution Of Man?",
+   "/the-holy-crusade":"The Holy Crusade",
+   "/the-holy-flame":"The Holy Flame",
+   "/the-little-boy-that-got-dismembered-by-skeletons":"The Little Boy That Got Dismembered By Skeletons",
+   "/the-pacifier-guidance-for-a-troublemaker":"The Pacifier: Guidance for a Troublemaker",
+   "/the-red-rebellion":"The Red Rebellion",
+   "/the-united-cities-a-united-power":"The United Cities, A United Power",
+   "/unknown-old-book":"Unknown Old Book",
+   "/way-of-the-warrior-the-book-of-kral":"Way Of The Warrior: The Book Of Kral"
+  }}
+ ]},
+ {"path":"/manhunter-base","groups":[
+  {"heading":"World states","members":{
+   "/manhunter-base/mercenary-guild":"Mercenary Guild"
+  }}
+ ]},
+ {"path":"/maps","groups":[
+  {"members":{
+   "/ancient-military-documents":"Ancient Military Documents",
+   "/bugmasters-map":"Bugmaster's Map",
+   "/engineers-map":"Engineers Map",
+   "/glorious-holy-map":"Glorious Holy Map",
+   "/map-of-the-ashlands":"Map of the Ashlands",
+   "/map-of-the-border-zone":"Map of the Border Zone",
+   "/map-of-the-shek-kingdom":"Map of the Shek Kingdom",
+   "/map-of-the-swamps":"Map of the Swamps",
+   "/map-of-the-united-cities-central-territories":"Map of the United Cities (Central Territories)",
+   "/map-of-the-united-cities-extended-territories":"Map of the United Cities (Extended Territories)",
+   "/map-of-vain":"Map of Vain",
+   "/map-to-mongrel":"Map to Mongrel",
+   "/map-to-worlds-end":"Map to World's End",
+   "/old-treasure-map":"Old Treasure Map",
+   "/secret-holy-nation-documents":"Secret Holy Nation Documents",
+   "/tech-hunter-library-map":"Tech Hunter Library Map",
+   "/tech-hunters-map":"Tech Hunters Map"
+  }}
+ ]},
+ {"path":"/new-kralia","groups":[
+  {"heading":"World states","members":{
+   "/new-kralia/destroyed":"Destroyed"
+  }}
+ ]},
+ {"path":"/okrans-fist","groups":[
+  {"heading":"World states","members":{
+   "/okrans-fist/cannibals":"Cannibals",
+   "/okrans-fist/half-destroyed":"Half-destroyed"
+  }}
+ ]},
+ {"path":"/okrans-shield","groups":[
+  {"heading":"World states","members":{
+   "/okrans-shield/destroyed":"Destroyed",
+   "/okrans-shield/reavers":"Reavers",
+   "/okrans-shield/shek-kingdom":"Shek Kingdom",
+   "/okrans-shield/united-cities":"United Cities"
+  }}
+ ]},
+ {"path":"/police-station","groups":[
+  {"members":{
+   "/holy-nation-police-station":"Holy Nation Police Station",
+   "/shek-police-station":"Shek Police Station"
+  }}
+ ]},
+ {"path":"/port-north","groups":[
+  {"heading":"World states","members":{
+   "/port-north/destroyed":"Destroyed",
+   "/port-north/empire-peasants":"Empire Peasants"
+  }}
+ ]},
+ {"path":"/port-south","groups":[
+  {"heading":"World states","members":{
+   "/port-south/destroyed":"Destroyed",
+   "/port-south/empire-peasants":"Empire Peasants"
+  }}
+ ]},
+ {"path":"/ranger-shop","groups":[
+  {"members":{
+   "/adventurer-ranger-shop":"Adventurer Ranger Shop",
+   "/empire-ranger-shop":"Empire Ranger Shop"
+  }}
+ ]},
+ {"path":"/reaver-camp","groups":[
+  {"heading":"World states","members":{
+   "/reaver-camp/destroyed":"Destroyed",
+   "/reaver-camp/southern-hive":"Southern Hive"
+  }}
+ ]},
+ {"path":"/rebirth","groups":[
+  {"heading":"World states","members":{
+   "/rebirth/flotsam-ninjas":"Flotsam Ninjas",
+   "/rebirth/holy-nation-outlaws":"Holy Nation Outlaws"
+  }}
+ ]},
+ {"path":"/robot-limbs","groups":[
+  {"members":{
+   "/economy-arm-left":"Economy Arm (left)",
+   "/economy-arm-right":"Economy Arm (right)",
+   "/economy-leg-left":"Economy Leg (left)",
+   "/economy-leg-right":"Economy Leg (right)",
+   "/industrial-lifter-arm-left":"Industrial Lifter Arm (left)",
+   "/industrial-lifter-arm-right":"Industrial Lifter Arm (right)",
+   "/klr-series-arm-left":"KLR Series Arm (left)",
+   "/klr-series-arm-right":"KLR Series Arm (right)",
+   "/klr-series-leg-left":"KLR Series Leg (left)",
+   "/klr-series-leg-right":"KLR Series Leg (right)",
+   "/scout-leg-left":"Scout Leg (left)",
+   "/scout-leg-right":"Scout Leg (right)",
+   "/skeleton-arm-left":"Skeleton Arm (left)",
+   "/skeleton-arm-right":"Skeleton Arm (right)",
+   "/skeleton-leg-left":"Skeleton Leg (left)",
+   "/skeleton-leg-right":"Skeleton Leg (right)",
+   "/steady-arm-left":"Steady Arm (left)",
+   "/stealth-leg-left":"Stealth Leg (left)",
+   "/stealth-leg-right":"Stealth Leg (right)",
+   "/thiefs-arm-right":"Thief's Arm (right)"
+  }}
+ ]},
+ {"path":"/robotics-shop","groups":[
+  {"members":{
+   "/robotics-workshop":"Robotics Workshop",
+   "/hive-robotics-shop":"Hive Robotics Shop",
+   "/mongrel-robotics-workshop":"Mongrel Robotics Workshop"
+  }}
+ ]},
+ {"path":"/rot","groups":[
+  {"heading":"World states","members":{
+   "/rot/spiders":"Spiders"
+  }}
+ ]},
+ {"path":"/settled-nomads","groups":[
+  {"heading":"World states","members":{
+   "/settled-nomads/slave-traders":"Slave Traders"
+  }}
+ ]},
+ {"path":"/sho-battai","groups":[
+  {"heading":"World states","members":{
+   "/sho-battai/cannibals":"Cannibals",
+   "/sho-battai/civil-war":"Civil war",
+   "/sho-battai/empire-peasants":"Empire Peasants",
+   "/sho-battai/half-destroyed":"Half-destroyed",
+   "/sho-battai/malnourished":"Malnourished"
+  }}
+ ]},
+ {"path":"/skinhouse","groups":[
+  {"heading":"World states","members":{
+   "/skinhouse/destroyed":"Destroyed",
+   "/skinhouse/southern-hive":"Southern Hive"
+  }}
+ ]},
+ {"path":"/skinhouse-hq","groups":[
+  {"heading":"World states","members":{
+   "/skinhouse-hq/destroyed":"Destroyed"
+  }}
+ ]},
+ {"path":"/slave","groups":[
+  {"members":{
+   "/slave/civilian":"Civilian",
+   "/slave/outlaw":"Outlaw",
+   "/slave/ronin":"Ronin",
+   "/slave/tough":"Tough",
+   "/slave/tough-not-hiver":"Tough (not Hiver)",
+   "/slave/warrior":"Warrior"
+  }}
+ ]},
+ {"path":"/slave-farm","groups":[
+  {"heading":"World states","members":{
+   "/slave-farm/destroyed":"Destroyed"
+  }}
+ ]},
+ {"path":"/slave-farm-south","groups":[
+  {"heading":"World states","members":{
+   "/slave-farm-south/free-traders":"Free Traders"
+  }}
+ ]},
+ {"path":"/squin","groups":[
+  {"heading":"World states","members":{
+   "/squin/berserkers":"Berserkers",
+   "/squin/krals-chosen":"Kral's Chosen",
+   "/squin/mukai":"Mukai"
+  }}
+ ]},
+ {"path":"/stack","groups":[
+  {"heading":"World states","members":{
+   "/stack/destroyed":"Destroyed",
+   "/stack/krals-chosen":"Kral's Chosen",
+   "/stack/shek-kingdom":"Shek Kingdom"
+  }}
+ ]},
+ {"path":"/stoat","groups":[
+  {"heading":"World states","members":{
+   "/stoat/civil-war":"Civil war",
+   "/stoat/half-destroyed":"Half-destroyed",
+   "/stoat/malnourished":"Malnourished",
+   "/stoat/tech-hunters":"Tech Hunters",
+   "/stoat/yabuta-outlaws":"Yabuta Outlaws"
+  }}
+ ]},
+ {"path":"/storage","groups":[
+  {"members":{
+   "/animal-feeder":"Animal Feeder",
+   "/armour-storage":"Armour Storage",
+   "/boltbox":"Boltbox",
+   "/bread-basket":"Bread Basket",
+   "/crossbow-locker":"Crossbow Locker",
+   "/fabric-chest":"Fabric Chest",
+   "/flour-storage":"Flour Storage",
+   "/food-store":"Food Store",
+   "/general-storage-boxes":"General Storage Boxes",
+   "/general-storage-chest":"General Storage Chest",
+   "/grog-barrels":"Grog Barrels",
+   "/medicrate":"Medicrate",
+   "/metal-chest":"Metal Chest",
+   "/rum-barrels":"Rum Barrels",
+   "/sake-barrels":"Sake Barrels",
+   "/shop-counter":"Shop Counter",
+   "/storage-armour-plate":"Storage: Armour Plate",
+   "/storage-building-materials":"Storage: Building Materials",
+   "/storage-cactus":"Storage: Cactus",
+   "/storage-chainmail":"Storage: Chainmail",
+   "/storage-copper":"Storage: Copper",
+   "/storage-copper-alloys":"Storage: Copper Alloys",
+   "/storage-cotton":"Storage: Cotton",
+   "/storage-crossbow-parts":"Storage: Crossbow Parts",
+   "/storage-electricals":"Storage: Electricals",
+   "/storage-fuel":"Storage: Fuel",
+   "/storage-greenfruit":"Storage: Greenfruit",
+   "/storage-hashish":"Storage: Hashish",
+   "/storage-hemp":"Storage: Hemp",
+   "/storage-iron-plates":"Storage: Iron Plates",
+   "/storage-leather":"Storage: Leather",
+   "/storage-meat":"Storage: Meat",
+   "/storage-ore":"Storage: Ore",
+   "/storage-riceweed":"Storage: Riceweed",
+   "/storage-robotics":"Storage: Robotics",
+   "/storage-skins":"Storage: Skins",
+   "/storage-steel-bars":"Storage: Steel Bars",
+   "/storage-stones":"Storage: Stones",
+   "/storage-wheatstraw":"Storage: Wheatstraw",
+   "/weapon-cabinet":"Weapon Cabinet",
+   "/weapon-stand":"Weapon Stand"
+  }}
+ ]},
+ {"path":"/technology","layout":"research","groups":[
+  {"article":{"/core-tech": "Core"},"members":{
+   "/gear-storage-tech":"Gear Storage",
+   "/item-storage-tech":"Item Storage",
+   "/public-sales-tech":"Public Sales",
+   "/small-house-tech":"Small House",
+   "/tech-level-tech":"Tech Level",
+   "/beds-tech":"Beds",
+   "/medium-building-shells-tech":"Medium Building Shells",
+   "/heavy-building-foundations-tech":"Heavy Building Foundations",
+   "/large-building-shells-tech":"Large Building Shells",
+   "/outpost-type-tech":"Outpost Type",
+   "/copper-alloys-tech":"Copper Alloys"
+  }},
+  {"article":{"/crafting-tech": "Crafting"},"members":{
+   "/fabric-manufacture-tech":"Fabric Manufacture",
+   "/basic-first-aid-kits-tech":"Basic First Aid Kits",
+   "/hemp-based-fabric-tech":"Hemp-Based Fabric",
+   "/sleeping-bags-tech":"Sleeping Bags",
+   "/robotics-tech":"Robotics",
+   "/automatic-loom-cotton-tech":"Automatic Loom (Cotton)",
+   "/automatic-loom-hemp-tech":"Automatic Loom (Hemp)",
+   "/hiver-skeleton-arms-tech":"Hiver Skeleton Arms",
+   "/hiver-skeleton-legs-tech":"Hiver Skeleton Legs",
+   "/skeleton-arms-tech":"Skeleton Arms",
+   "/skeleton-legs-tech":"Skeleton Legs",
+   "/durable-arms-tech":"Durable Arms",
+   "/extra-durable-legs-tech":"Extra Durable Legs",
+   "/extra-strong-arms-tech":"Extra Strong Arms",
+   "/high-speed-legs-tech":"High-Speed Legs",
+   "/stealth-legs-tech":"Stealth Legs"
+  }},
+  {"article":{"/defense-tech": "Defense"},"members":{
+   "/makeshift-walls-tech":"Makeshift Walls",
+   "/corpse-disposal-tech":"Corpse Disposal",
+   "/crossbow-turret-strings-tech":"Crossbow Turret Strings",
+   "/defensive-walls-tech":"Defensive Walls",
+   "/mounted-crossbows-tech":"Mounted Crossbows",
+   "/composite-runners-tech":"Composite Runners",
+   "/crossbow-turret-spotlight-fitting-tech":"Crossbow Turret Spotlight Fitting",
+   "/harpoon-turret-spotlight-fitting-tech":"Harpoon Turret Spotlight Fitting",
+   "/harpoon-turrets-tech":"Harpoon Turrets",
+   "/imprisonment-tech":"Imprisonment",
+   "/advanced-harpoonery-tech":"Advanced Harpoonery",
+   "/double-barrel-harpoon-turret-tech":"Double-Barrel Harpoon Turret",
+   "/double-barrel-turret-spotlight-fitting-tech":"Double-Barrel Turret Spotlight Fitting",
+   "/large-defensive-walls-tech":"Large Defensive Walls",
+   "/revolving-barrel-harpoon-turret-tech":"Revolving-Barrel Harpoon Turret",
+   "/strong-defensive-walls-tech":"Strong Defensive Walls"
+  }},
+  {"article":{"/electrics-tech": "Electrics"},"members":{
+   "/fuel-generator-theory-tech":"Fuel Generator Theory",
+   "/indoor-lighting-tech":"Indoor Lighting",
+   "/wind-generator-theory-tech":"Wind Generator Theory",
+   "/basic-exterior-lighting-tech":"Basic Exterior Lighting",
+   "/biofuel-tech":"Biofuel",
+   "/light-post-tech":"Light Post",
+   "/light-wind-generator-theory-tech":"Light Wind Generator Theory",
+   "/batteries-tech":"Batteries",
+   "/battery-capacity-tech":"Battery Capacity",
+   "/battery-power-tech":"Battery Power",
+   "/electrical-crafting-tech":"Electrical Crafting",
+   "/heavy-generator-theory-tech":"Heavy Generator Theory",
+   "/hemp-oil-biofuel-tech":"Hemp Oil Biofuel",
+   "/light-post-efficiency-tech":"Light Post Efficiency",
+   "/search-lights-tech":"Search Lights",
+   "/skeleton-repair-beds-tech":"Skeleton Repair Beds",
+   "/upgraded-small-generators-tech":"Upgraded Small Generators",
+   "/advanced-wind-generator-theory-tech":"Advanced Wind Generator Theory",
+   "/advanced-battery-capacity-tech":"Advanced Battery Capacity",
+   "/advanced-battery-power-tech":"Advanced Battery Power",
+   "/amplified-generators-tech":"Amplified Generators"
+  }},
+  {"article":{"/farming-tech": "Farming"},"members":{
+   "/baking-tech":"Baking",
+   "/cactus-farming-tech":"Cactus Farming",
+   "/cooking-tech":"Cooking",
+   "/cotton-farming-tech":"Cotton Farming",
+   "/riceweed-farming-tech":"Riceweed Farming",
+   "/wheatstraw-farming-tech":"Wheatstraw Farming",
+   "/advanced-cooking-tech":"Advanced Cooking",
+   "/desert-cooking-tech":"Desert Cooking",
+   "/grog-distillation-tech":"Grog Distillation",
+   "/hemp-farming-tech":"Hemp Farming",
+   "/rum-brewing-tech":"Rum Brewing",
+   "/sake-distillation-tech":"Sake Distillation",
+   "/hashish-production-tech":"Hashish Production",
+   "/automatic-flour-grinding-tech":"Automatic Flour Grinding",
+   "/hydroponics-tech":"Hydroponics"
+  }},
+  {"article":{"/industry-tech": "Industry"},"members":{
+   "/improved-stone-mining-tech":"Improved Stone Mining",
+   "/iron-plates-tech":"Iron Plates",
+   "/ore-mining":"Ore Mining",
+   "/storage-boxes-tech":"Storage Boxes",
+   "/storage-boxes-farming-tech":"Storage Boxes: Farming",
+   "/storage-boxes-ore-tech":"Storage Boxes: Ore",
+   "/powered-stone-refinery-tech":"Powered Stone Refinery",
+   "/storage-boxes-crafting-tech":"Storage Boxes: Crafting",
+   "/wells-tech":"Wells",
+   "/automated-mining-tech-tech":"Automated Mining Tech",
+   "/ore-drill-tech":"Ore Drill",
+   "/rain-collector-tech":"Rain Collector",
+   "/steel-bars-tech":"Steel Bars",
+   "/stone-refinery-upgrade-tech":"Stone Refinery Upgrade",
+   "/advanced-stone-mining-tech":"Advanced Stone Mining",
+   "/semi-automatic-ore-drill-tech":"Semi-Automatic Ore Drill",
+   "/fully-automatic-ore-drill-tech":"Fully Automatic Ore Drill",
+   "/hybrid-stone-mine-tech":"Hybrid Stone Mine",
+   "/automated-hybrid-mine-tech":"Automated Hybrid Mine"
+  }},
+  {"article":{"/smithing-tech": "Smithing"},"members":{
+   "/basic-weapon-grades-tech":"Basic Weapon Grades",
+   "/basic-weapon-smithing-tech":"Basic Weapon Smithing",
+   "/clothing-manufacture-tech":"Clothing Manufacture",
+   "/hats-and-headgear-tech":"Hats and Headgear",
+   "/simple-clothing-types-tech":"Simple Clothing Types",
+   "/weapon-smithing-tech":"Weapon Smithing",
+   "/crossbow-bolts-tech":"Crossbow Bolts",
+   "/heavy-weapons-tech":"Heavy Weapons",
+   "/leather-armour-crafting-tech":"Leather Armour Crafting",
+   "/weapon-melting-tech":"Weapon Melting",
+   "/advanced-weapon-smithing-tech":"Advanced Weapon Smithing",
+   "/crossbow-crafting-tech":"Crossbow Crafting",
+   "/medicine-tech":"Medicine",
+   "/plate-armour-crafting-tech":"Plate Armour Crafting",
+   "/splints-tech":"Splints",
+   "/advanced-medicine-tech":"Advanced Medicine",
+   "/advanced-splints-tech":"Advanced Splints",
+   "/advanced-weapon-grades-tech":"Advanced Weapon Grades",
+   "/chain-armour-crafting-tech":"Chain Armour Crafting",
+   "/edgewalkers-tech":"Edgewalkers"
+  }},
+  {"article":{"/training-tech": "Training"},"members":{
+   "/lockpick-training-tech":"Lockpick Training",
+   "/simple-training-dummies-tech":"Simple Training Dummies",
+   "/assassin-training-tech":"Assassin Training",
+   "/better-training-dummies-tech":"Better Training Dummies",
+   "/thievery-training-tech":"Thievery Training",
+   "/turret-training-tech":"Turret Training",
+   "/advanced-training-dummies-tech":"Advanced Training Dummies"
+  }},
+  {"members":{
+   "/tech-tree":"Tech tree"
+  }}
+ ]},
+ {"path":"/trade-goods-trader","groups":[
+  {"members":{
+   "/trade-goods-trader-generic":"Trade Goods Trader - Generic",
+   "/adventurer-mechanical-shop":"Adventurer Mechanical Shop",
+   "/empire-mechanical-shop":"Empire Mechanical Shop",
+   "/holy-mechanical-shop":"Holy Mechanical Shop",
+   "/ronin-mechanical-shop":"Ronin Mechanical Shop"
+  }}
+ ]},
+ {"path":"/traders","groups":[
+  {"members":{
+   "/ashland-trade-culture":"Ashland Trade Culture",
+   "/empire-trade-culture":"Empire Trade Culture",
+   "/free-traders-trade-culture":"Free Traders Trade Culture",
+   "/empire-lawless-trade-culture":"Empire Lawless Trade Culture",
+   "/empire-southwest-trade-culture":"Empire Southwest Trade Culture",
+   "/the-holy-nation-trade-culture":"The Holy Nation Trade Culture",
+   "/southeast-trade-culture":"Southeast Trade Culture",
+   "/shek-kingdom-trade-culture":"Shek Kingdom Trade Culture",
+   "/skeletons-trade-culture":"Skeletons Trade Culture",
+   "/slavers-trade-culture":"Slavers Trade Culture",
+   "/swamper-trade-culture":"Swamper Trade Culture"
+  }}
+ ]},
+ {"path":"/traders-edge","groups":[
+  {"heading":"World states","members":{
+   "/traders-edge/anti-slavers":"Anti-Slavers",
+   "/traders-edge/destroyed":"Destroyed",
+   "/traders-edge/empire-peasants":"Empire Peasants",
+   "/traders-edge/malnourished":"Malnourished"
+  }}
+ ]},
+ {"path":"/training","groups":[
+  {"members":{
+   "/assassination-dummy":"Assassination Dummy",
+   "/locksmith-training-box":"Locksmith Training Box",
+   "/thief-training-boxes":"Thief Training Boxes",
+   "/training-dummy":"Training Dummy",
+   "/training-turret":"Training Turret"
+  }}
+ ]},
+ {"path":"/travel-supplies-shops","groups":[
+  {"members":{
+   "/travel-gear":"Travel Gear",
+   "/travel-and-repairs-shop":"Travel and Repairs Shop",
+   "/tech-hunter-shop":"Tech Hunter Shop",
+   "/mercenary-travel-gear":"Mercenary Travel Gear",
+   "/mongrel-tech-workshop":"Mongrel Tech Workshop",
+   "/deadcat-big-shop":"Deadcat Big Shop",
+   "/rot-big-shop":"Rot Big Shop",
+   "/shark-big-shop":"Shark Big Shop",
+   "/shark-travel-shop":"Shark Travel Shop"
+  }}
+ ]},
+ {"path":"/weapons","layout":"weapons","groups":[
+  {"members":{
+   "/katanas":"Katanas",
+   "/sabres":"Sabres",
+   "/hackers":"Hackers",
+   "/heavy-weapons":"Heavy Weapons",
+   "/blunt-weapons":"Blunt Weapons",
+   "/polearms":"Polearms"
+  }},
+  {"heading":"Compare weapons","members":{
+   "/weapons/classes":"Weapon classes",
+   "/weapons/damage":"Damage comparison",
+   "/weapons/modifiers":"Modifier comparison"
+  }}
+ ]}
+]}

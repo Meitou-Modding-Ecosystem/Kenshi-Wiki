@@ -40,10 +40,11 @@ test('the complete modes retain the pre-policy browser and catalog inventories',
  const actual=inventory();for(const f of expectedBrowser)assert.ok(actual.browser.includes(f),f);for(const f of expectedCatalog)assert.ok(actual.catalog.includes(f),f);
 });
 
-test('existing site collisions remain open diagnostics; new collisions fail',()=>{
- assert.equal(checkDuplicateIds('/npc-shopping-behavior',['tools','tools'])[0].status,'open');
- assert.equal(checkDuplicateIds('/old-world',['content','content'])[0].status,'open');
- assert.throws(()=>checkDuplicateIds('/catun',['new','new']));
- assert.throws(()=>checkDuplicateIds('/old-world',['content','content','content']));
- assert.deepEqual(checkDuplicateIds('/old-world',['content']),[]);
+test('recorded collisions remain open diagnostics; new collisions fail',()=>{
+ const recorded=[{path:'/old-world',id:'content',count:2,status:'open'}],check=(path,ids)=>checkDuplicateIds(path,ids,recorded);
+ assert.equal(check('/old-world',['content','content'])[0].status,'open');
+ assert.throws(()=>check('/catun',['new','new']));
+ assert.throws(()=>check('/old-world',['content','content','content']));
+ assert.deepEqual(check('/old-world',['content']),[]);
+ assert.throws(()=>checkDuplicateIds('/old-world',['content','content']),'Headings no longer share an id with the layout');
 });

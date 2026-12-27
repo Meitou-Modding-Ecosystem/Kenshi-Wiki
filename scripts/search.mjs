@@ -26,23 +26,23 @@ async function indexPages(pages,language,outputPath,maxFragments){
  const written=await index.writeFiles({outputPath});assert.ok(!written.errors?.length,JSON.stringify(written.errors));
  return records;
 }
-// Keeps the translations within the hosting's file limit (docs/translations.md).
-const translatedFragments=200;
+// Keeps the site within the hosting's file limit (docs/translations.md): each language's search entries go into at most this many files.
+const searchFragments=200;
 if(utilityStage>=4){
  const atlas=buildCatalog(articleFiles()),candidates=searchCandidates(atlas);
  let records;
  try{
- records=await indexPages(candidates.map(([title,path])=>({title,path,file:'dist'+path+'.html'})),'en','dist/pagefind');
+ records=await indexPages(candidates.map(([title,path])=>({title,path,file:'dist'+path+'.html'})),'en','dist/pagefind',searchFragments);
  for(const {code,pagefind:language,name}of languages){
   const translated=translatedPaths().get(code);if(!translated.size)continue;
   const pages=candidates.filter(([,path])=>translated.has(path)).map(([,path])=>{
    const file='dist'+localPath(code,path)+'.html',title=load(fs.readFileSync(file,'utf8'))('article h1,.work-page>h1').first().text().replace(/\s+/g,' ').trim();
    return {title,path:localPath(code,path),file};
   });
-  await indexPages(pages,language,'dist/'+code+'/pagefind',translatedFragments);console.log('Pagefind indexed '+pages.length+' pages in '+name+'.');
+  await indexPages(pages,language,'dist/'+code+'/pagefind',searchFragments);console.log('Pagefind indexed '+pages.length+' pages in '+name+'.');
  }
  }finally{await pagefind.close();}
- assert.equal(records.length,atlas.searchTitles.length);
+ assert.equal(records.length,atlas.searchTitles.filter(([,path])=>!path.includes('#')).length);
  fs.mkdirSync('reports/utilities',{recursive:true});fs.writeFileSync('reports/utilities/search-coverage.json',JSON.stringify({version:'1.6.0',language:'Shared English-controls index includes Turkish text verbatim; Turkish stemming is not claimed.',indexed:records.length,excluded:['navigation','source controls','maintenance entries and history','categories','Home','search','random','404'],records,random:{count:randomPaths(atlas).length,paths:randomPaths(atlas),excludedCategories:['Removed Content','Candidates for deletion']}},null,2)+'\n');
  console.log('Pagefind indexed '+records.length+' canonical pages.');
 }

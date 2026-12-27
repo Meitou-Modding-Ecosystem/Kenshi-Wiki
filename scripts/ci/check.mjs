@@ -15,9 +15,11 @@ if(audit&&process.env.GITHUB_ACTIONS)assert.equal(process.env.WIKI_EXPECTED_SHA,
 const published={WIKI_RELEASE_TARGET:'production',WIKI_EDIT_BRANCH:'main'};
 const required=plan.build?['build','catalog','browser','package',...(plan.editing?['editing']:[])]:['catalog'];
 async function browser(files,env,folder){
- const runtime=await openPreview('127.0.0.1',0);
- try{await gate(folder,'browser',[npm,'exec','--','playwright','test',...files],{...env,WIKI_PREVIEW_URL:(await runtime.ready).origin});}
- finally{await runtime.dispose();}
+ const runtime=await openPreview('127.0.0.1',0),wiki=(await runtime.ready).origin;
+ // A published build is two sites: the mod pages are tested on the mods site's package (docs/mods-site.md).
+ const mods=fs.existsSync('.mods-site/.cloudflare/output')&&env.WIKI_RELEASE_TARGET!=='local'?await openPreview('127.0.0.1',0,{mods:true,wikiOrigin:wiki}):null;
+ try{await gate(folder,'browser',[npm,'exec','--','playwright','test',...files],{...env,WIKI_PREVIEW_URL:wiki,...(mods?{WIKI_MODS_PREVIEW_URL:(await mods.ready).origin}:{})});}
+ finally{await runtime.dispose();await mods?.dispose();}
  fs.copyFileSync('reports/release/browser.json',folder+'/browser.json');
  fs.unlinkSync('reports/release/browser.json');
  return read(folder+'/browser.json').stats;

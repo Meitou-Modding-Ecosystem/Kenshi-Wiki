@@ -8,7 +8,7 @@ jobs:
   checks:
     name: Development readiness
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
+    timeout-minutes: 45
     concurrency:
       group: wiki-pr-${{ github.event.pull_request.number }}
       cancel-in-progress: true

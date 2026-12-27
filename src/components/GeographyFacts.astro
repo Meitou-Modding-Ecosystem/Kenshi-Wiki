@@ -1,9 +1,10 @@
 ---
 import FactParts from './FactParts.astro';
-const {title, groups, href, image, caption} = Astro.props;
+// A merged article's heading already names it (named={false}).
+const {named=true, title, groups, href, image, caption} = Astro.props;
 ---
 <aside class="factbox" aria-label={title + ' facts'}>
-  <h2>{title}</h2>
+  {named && <h2>{title}</h2>}
   {image && <img class="fact-image" src={image.src} alt={image.alt} width="128" height="128"/>}
   {caption && <p class="fact-caption">{caption}</p>}
   {groups.map(group => <>

@@ -8,8 +8,8 @@ Browse Kenshi's own data the way the Forgotten Construction Set (FCS), the game'
 
 ## About this data
 
-- **What is here:** the data of the base game, without mods. Names of values are the ones the FCS uses.
+- **What is here:** the data of the base game, or of a mod picked beside the search. Names of values are the ones the FCS uses.
 - **What is left out:** the lines characters speak, with their conditions and effects. A dialogue shows how many it has.
 - **Links:** up to three numbers follow a linked entry. They are the values the FCS shows beside it, and what they mean depends on the list. In a list of items, for example, they can be an amount and a chance.
-- **Pictures:** drawn from the game's models and textures for this wiki. A character is shown in one possible outfit, because the game picks clothes, weapons and often the face at random. A head is shown without hair, on the body of each race that has it. Squads, research and other entries without art of their own are listed with a picture of something they contain.
-- **Artwork:** the models, textures and icons are Lo-Fi Games' work. See the [artwork notices](/notices/artwork.txt).
+- **Pictures:** drawn for this wiki from the game's models and textures, and for a mod's entries from the mod's own as well. A character is shown in one possible outfit, because the game picks clothes, weapons and often the face at random. A head is shown without hair, on the body of each race that has it. Squads, research and other entries without art of their own are listed with a picture of something they contain.
+- **Artwork:** the base game's models, textures and icons are Lo-Fi Games' work, and a mod's own art is its authors' work. See the [artwork notices](/notices/artwork.txt).

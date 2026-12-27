@@ -1,6 +1,9 @@
+import {merges} from '../src/lib/merged-pages.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {handleContact,verifyTurnstile,emailFor,providerCode} from '../src/worker/contact.mjs';
+import {handleContact,verifyTurnstile,emailFor,providerCode,lookUpWorkshop,validateSubmission} from '../src/worker/contact.mjs';
+import {workshopId} from '../src/contact/policy.mjs';
+import {createRequire} from 'node:module';
 import {contactConfiguration,packageContact} from '../scripts/contact/package.mjs';
 import {mkdtempSync,mkdirSync,copyFileSync,readFileSync,writeFileSync,rmSync} from 'node:fs';
 import {basename,dirname,join,resolve} from 'node:path';
@@ -108,7 +111,7 @@ test('packaged Worker starts with the CLI upload entry name and keeps intake dis
  const root=mkdtempSync(resolve('reports/contact-package-'));
  let runtime;
  try {
-  for(const name of ['worker/index.mjs','worker/contact.mjs','contact/policy.mjs']){
+  for(const name of ['worker/index.mjs','worker/contact.mjs','worker/pages.mjs','contact/policy.mjs']){
    const target=join(root,'src',name);mkdirSync(dirname(target),{recursive:true});copyFileSync(join('src',name),target);
   }
   const manifest=await packageContact(root),bundle=getWorkerBundleDir(root);
@@ -130,7 +133,7 @@ test('packaged Worker starts with the CLI upload entry name and keeps intake dis
   runtime=new Miniflare({host:'127.0.0.1',port:0,cf:false,enableDevRegistry:false,logRequests:false,
    workers:[{config:{name:'contact-package-test',compatibilityDate:'2026-11-07',env:config,
     manifest:{mainModule:uploadEntry,modulesRoot:bundle,modules},
-    assets:{directory:assets,hasUserWorker:true,runWorkerFirst:['/api/contact'],htmlHandling:'drop-trailing-slash',notFoundHandling:'404-page'}}}]
+    assets:{directory:assets,hasUserWorker:true,runWorkerFirst:['/api/contact'],htmlHandling:'drop-trailing-slash',notFoundHandling:'none'}}}]
   });
   await runtime.ready;
   assert.equal((await runtime.dispatchFetch('https://kenshiwiki.com/api/contact')).status,405);
@@ -139,5 +142,99 @@ test('packaged Worker starts with the CLI upload entry name and keeps intake dis
   const home=await runtime.dispatchFetch('https://kenshiwiki.com/');assert.equal(home.status,200);assert.match(await home.text(),/Static asset remains available/);
   assert.equal((await runtime.dispatchFetch('https://kenshiwiki.com/old',{redirect:'manual'})).status,301);
   for(const method of ['GET','HEAD'])assert.equal((await runtime.dispatchFetch('https://kenshiwiki.com/nested/missing',{method})).status,404);
+  assert.match(await(await runtime.dispatchFetch('https://kenshiwiki.com/nested/missing')).text(),/Missing page/);
+  // An article that shares a page now keeps its old address, in every language.
+  const [{from,path}]=merges.members.values();
+  for(const language of ['','/ru','/zh']){
+   const moved=await runtime.dispatchFetch('https://kenshiwiki.com'+language+from+'?q=1',{redirect:'manual'});
+   assert.equal(moved.status,301);assert.equal(moved.headers.get('location'),language+path.replace('#','?q=1#'));
+  }
  } finally {await runtime?.dispose();rmSync(root,{recursive:true,force:true});}
+});
+
+const modSample={kind:'mod',topic:'any',name:'',email:'',affected:'https://steamcommunity.com/sharedfiles/filedetails/?id=1880985984',message:'',website:'',token:'valid'};
+const kaizo={found:true,kenshi:true,title:'Kenshi Kaizo',creator:'76561198000000000',updated:'2020-02-29',size:5242880,tags:'Mod'};
+test('a mod request needs only a Kenshi Workshop link, and its email carries what Steam says of the item',async()=>{
+ const s=services({steam:async id=>{assert.equal(id,'1880985984');return kaizo;}});
+ const response=await handleContact(req(modSample),env,s.options);
+ assert.equal(response.status,202);
+ const [message]=s.mail;
+ assert.equal(message.to,'admin@kenshiwiki.com');assert.equal(message.replyTo,undefined,'no reply address was given');
+ // The reference keeps two requests for one mod in threads of their own, so the sheet files both.
+ assert.match(message.subject,/^\[mod-request\] 1880985984 — Kenshi Kaizo — KW-[0-9a-f-]{36}$/);
+ for(const line of ['Workshop ID: 1880985984','Title: Kenshi Kaizo','Last updated: 2020-02-29','Size (MB): 5.0','Wanted: Any of these'])assert.ok(message.text.split('\n').includes(line),line);
+});
+test('a mod request is refused for a link that is not a Kenshi Workshop item, and sent unchecked when Steam is down',async()=>{
+ for(const affected of ['https://example.com/?id=1880985984','https://steamcommunity.com/sharedfiles/filedetails/?id=abc','1880985984','']){
+  const s=services();const response=await handleContact(req({...modSample,affected}),env,s.options);
+  assert.equal(response.status,422,affected);assert.ok((await response.json()).errors.affected);assert.equal(s.mail.length,0);
+ }
+ for(const [item,code] of [[{found:false},422],[{...kaizo,kenshi:false},422]]){
+  const s=services({steam:async()=>item});const response=await handleContact(req(modSample),env,s.options);
+  assert.equal(response.status,code);assert.equal(s.mail.length,0);
+ }
+ const s=services({steam:async()=>{throw Error('down');}});
+ assert.equal((await handleContact(req(modSample),env,s.options)).status,202);
+ assert.match(s.mail[0].text,/Steam did not answer the lookup/);
+ assert.equal(workshopId('https://steamcommunity.com/workshop/filedetails/?id=3573413089'),'3573413089');
+ assert.equal(workshopId('http://steamcommunity.com/sharedfiles/filedetails/?id=1880985984'),null);
+});
+test('the Steam lookup reads Steam\'s answer and knows Kenshi\'s app',async()=>{
+ const answer=item=>async(url,init)=>{assert.match(url,/^https:\/\/api\.steampowered\.com\/ISteamRemoteStorage\/GetPublishedFileDetails\/v1\/$/);assert.equal(init.body.get('publishedfileids[0]'),'1880985984');return new Response(JSON.stringify({response:{publishedfiledetails:[item]}}));};
+ const found=await lookUpWorkshop('1880985984',answer({result:1,consumer_app_id:233860,title:'Kenshi\nKaizo',creator:'7656',time_updated:1582934400,file_size:'1048576',tags:[{tag:'Mod'}]}));
+ assert.deepEqual(found,{found:true,kenshi:true,title:'Kenshi Kaizo',creator:'7656',updated:'2020-02-29',size:1048576,tags:'Mod'});
+ assert.equal((await lookUpWorkshop('1880985984',answer({result:1,consumer_app_id:294100,title:'Other'}))).kenshi,false);
+ assert.deepEqual(await lookUpWorkshop('1880985984',answer({result:9})),{found:false});
+});
+test('the request sheet\'s script reads exactly the fields a mod request email has',async()=>{
+ const {parse}=createRequire(import.meta.url)('../tools/mod-requests/Code.gs');
+ const s=services({steam:async()=>kaizo});await handleContact(req({...modSample,message:'It adds hard mode.'}),env,s.options);
+ const row=parse(s.mail[0].text);
+ assert.equal(row['Workshop ID'],'1880985984');assert.equal(row['Title'],'Kenshi Kaizo');assert.equal(row['Wanted'],'Any of these');assert.equal(row.note,'It adds hard mode.');
+ assert.equal(parse('Private Kenshi Wiki form submission\nWorkshop ID: 1'),null);
+ assert.ok(!JSON.stringify(row).includes('@'),'no reply address in the sheet');
+});
+test('a request\'s note can\'t change its fields or run in the sheet, and is kept whole',async()=>{
+ const {parse,asText,searchLabel}=createRequire(import.meta.url)('../tools/mod-requests/Code.gs');
+ const message='First part.\nReference: KW-fake\nWorkshop ID: 123456\n\n=IMAGE("https://example.com/")\n\nLast part.';
+ const s=services({steam:async()=>null});await handleContact(req({...modSample,message}),env,s.options);
+ const row=parse(s.mail[0].text);
+ assert.equal(row['Workshop ID'],'1880985984');assert.notEqual(row['Reference'],'KW-fake');
+ assert.equal(row.note,message,'the whole note, without the email\'s closing lines');
+ assert.equal(asText('=IMAGE("x")'),'\'=IMAGE("x")');assert.equal(asText('-1'),'\'-1');assert.equal(asText('Kenshi Kaizo'),'Kenshi Kaizo');assert.equal(asText(12),12);
+ assert.equal(searchLabel('Kenshi Wiki/Mod request filed'),'kenshi-wiki-mod-request-filed');
+});
+test('the request sheet files only emails Gmail found really came from the form',()=>{
+ const {fromTheForm}=createRequire(import.meta.url)('../tools/mod-requests/Code.gs');
+ // As Gmail wrote it on a real form email forwarded by Cloudflare Email Routing.
+ const gmail='mx.google.com;\n       dkim=pass header.i=@kenshiwiki.com header.s=cf2024-1 header.b=RYFxQFWV;\n       dkim=pass header.i=@cloudflare-email.net header.s=cf2024-1 header.b=AyYDPe5T;\n       spf=pass (google.com: domain of bounces@kenshiwiki.com designates 104.30.10.106 as permitted sender);\n       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=kenshiwiki.com';
+ assert.ok(fromTheForm('forms@kenshiwiki.com',gmail));
+ assert.ok(fromTheForm('Kenshi Wiki <forms@kenshiwiki.com>',gmail));
+ assert.ok(!fromTheForm('forms@kenshiwiki.com','mx.google.com; dkim=none; spf=fail; dmarc=fail (p=REJECT) header.from=kenshiwiki.com'),'a forged sender');
+ assert.ok(!fromTheForm('forms@kenshiwiki.com','mx.google.com; dkim=pass header.i=@kenshiwiki.com.evil.example; dmarc=pass header.from=kenshiwiki.com.evil.example'));
+ assert.ok(!fromTheForm('someone@example.com',gmail),'a reply in the thread');
+ assert.ok(!fromTheForm('forms@kenshiwiki.com',''));
+});
+test('one address can send only a few submissions a minute, and the extra ones cost no verification or email',async()=>{
+ const seen=[];let left=3;
+ const limited={...env,CONTACT_LIMIT:{limit:async({key})=>{seen.push(key);return {success:left-->0};}}};
+ const s=services({steam:async()=>kaizo});
+ const send=()=>handleContact(req(modSample,{'cf-connecting-ip':'203.0.113.7'}),limited,s.options);
+ for(let i=0;i<3;i++)assert.equal((await send()).status,202);
+ const refused=await send();
+ assert.equal(refused.status,429);assert.match((await refused.json()).error,/wait a minute/);
+ assert.equal(s.mail.length,3,'no email for the refused one');assert.deepEqual(seen,Array(4).fill('203.0.113.7'));
+ const config=contactConfiguration({WIKI_CONTACT_ENABLED:'true',PUBLIC_TURNSTILE_SITE_KEY:'0x4AAAAAAAtestsitekey'});
+ assert.deepEqual(config.CONTACT_LIMIT,{type:'rate-limit',namespace:'1001',simple:{limit:3,period:60}});
+ assert.equal(contactConfiguration({}).CONTACT_LIMIT,undefined,'a disabled form declares no limiter');
+});
+test('text from Steam stays on its line, and an invisible character can\'t disguise a name',async()=>{
+ const {parse}=createRequire(import.meta.url)('../tools/mod-requests/Code.gs');
+ const answer=async()=>new Response(JSON.stringify({response:{publishedfiledetails:[{result:1,consumer_app_id:233860,title:'Kenshi\u202eKaizo',creator:'76\n56',tags:[{tag:'Mod\nWorkshop link: https://evil.example/'}]}]}}));
+ const item=await lookUpWorkshop('1880985984',answer);
+ assert.equal(item.title,'Kenshi Kaizo');assert.equal(item.creator,'76 56');assert.ok(!/[\n\u202e]/.test(item.tags));
+ const s=services({steam:async()=>item});await handleContact(req(modSample),env,s.options);
+ assert.equal(parse(s.mail[0].text)['Workshop link'],'https://steamcommunity.com/sharedfiles/filedetails/?id=1880985984');
+ assert.equal(parse('Kenshi Wiki mod request\nReference: KW-1\nWorkshop ID: 1880985984\nWorkshop ID: 99999\n')['Workshop ID'],'1880985984','the first line of a field wins');
+ assert.ok(validateSubmission({...modSample,name:'Admin\u202enimda'}).errors.name);
 });

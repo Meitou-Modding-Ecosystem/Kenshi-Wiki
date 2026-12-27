@@ -26,7 +26,7 @@ const current = kind === 'home' ? '/' : '#firstHeading';
       <div class="menu-list"><a href={path} hreflang="en" lang="en" data-language="en" aria-current="page">English</a>
         {translations.map(l=><a href={l.href} hreflang={l.tag} lang={l.tag} data-language={l.code} data-translated={l.translated||undefined}>{l.name}</a>)}</div></details>}
     <nav class="wide-tools" aria-label="Wiki tools"><Tools {edit} {history} {recent} {href}/></nav>
-    <details class="pop small-tools" id="tools"><summary>Wiki tools</summary><div class="menu-list"><Tools {edit} {history} {recent} {href} compact/></div></details>
+    <details class="pop small-tools" id="wiki-tools"><summary>Wiki tools</summary><div class="menu-list"><Tools {edit} {history} {recent} {href} compact/></div></details>
   </div>
   <div class="context-row" id={kind==='article'?'catlinks':undefined}>
     {kind==='article' && <span id="mw-normal-catlinks" class="category-bookmark" aria-hidden="true"></span>}

@@ -1,0 +1,8 @@
+---
+import ShoppingPage from '../components/ShoppingPage.astro';
+import {shoppingIndex} from '../lib/shopping-pages.mjs';
+import {townsHtml} from '../lib/shopping-html.mjs';
+---
+<ShoppingPage {...shoppingIndex} description="Every town in Kenshi with a shop, and what you can buy there." html={townsHtml()}>
+  <p>Pick what you need, then pick a town. A tick leads to the shop.</p>
+</ShoppingPage>
