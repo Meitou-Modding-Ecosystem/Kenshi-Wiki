@@ -38,10 +38,13 @@ export async function gatherPictures(ids, typeOf, {objects, characters, heads, i
 export const weaponCaption = v => v.assumed ? 'Shown with ' + v.manufacturer + "'s finish" : [v.manufacturer, v.modelName].filter(Boolean).join(': ');
 
 /** What shows the thing itself first and each picture once. A weapon's blade gets its look from its maker, so only its icons and sheath are right: out of
- * its sheath first, then the sheath. */
+ * its sheath first, then the sheath. A weapon with no model at all (martial arts bindings) shows its flat inventory icon. */
 export function ordered(type, list) {
   const rank = ([caption]) => /normal|mask|metalness/i.test(caption) ? 2 : /^(live ammo|extra mesh)/.test(caption) ? 1 : 0, seen = new Set();
-  if (type === 'Weapon') list = [...list.filter(p => p[0].includes(': ') || p[0].startsWith('Shown with ')), ...list.filter(p => p[0] === 'sheath')];
+  if (type === 'Weapon') {
+    const shown = [...list.filter(p => p[0].includes(': ') || p[0].startsWith('Shown with ')), ...list.filter(p => p[0] === 'sheath')];
+    list = shown.length ? shown : list.filter(p => p[0] === 'icon').map(([, file]) => ['Icon', file]);
+  }
   return list.filter(([, file]) => !seen.has(file) && seen.add(file)).sort((a, b) => rank(a) - rank(b));
 }
 

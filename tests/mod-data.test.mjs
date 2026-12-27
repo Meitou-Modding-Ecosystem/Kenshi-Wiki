@@ -181,3 +181,12 @@ test('every mod’s list of the entries other mods share with it is current, and
     assert.ok(back && back[1] === count, mod + ' ' + id + ' ' + other);
   }
 });
+
+test('every race a mod makes has a picture, animal colours too', () => {
+  // Genesis is drawn without the races step until its pictures are redrawn (Rat and Corrupted Whistler have none yet).
+  for (const mod of mods.filter(m => m.id !== 'genesis')) {
+    const index = read('public/fcs-viewer/mods/' + mod.id + '/index.json');
+    const missing = index.records.filter(row => index.types[row[2]] === 'Race' && !row[4] && !row[1]?.startsWith('_') && !row[3]);
+    assert.deepEqual(missing.map(row => row[0] + ' ' + row[1]), [], mod.id);
+  }
+});
