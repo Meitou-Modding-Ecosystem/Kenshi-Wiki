@@ -63,7 +63,7 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
   await page.goto('/fcs-viewer?mod=kuo&id='+encodeURIComponent(id));
   await expect(page.locator('.fcs-found')).toContainText(index.names[squad]);
   await expect(page.locator('.fcs-found a',{hasText:index.names[squad]})).toHaveCount(0);
-  for(const [path,workshopId] of [['/mods/supply-lines','3853017634'],['/mods/dustlife','3861739608']]){
+  for(const [path,workshopId] of [['/mods/supply-lines','3853017634'],['/mods/dustlife','3861739608'],['/mods/leaf','3846717847']]){
    await page.goto(path);
    await expect(page.locator('.mod-banner a.mod-get')).toHaveAttribute('href','https://steamcommunity.com/sharedfiles/filedetails/?id='+workshopId);
    await expect(page.locator('#what-it-does')).toHaveCount(1);

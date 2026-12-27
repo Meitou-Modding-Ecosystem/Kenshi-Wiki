@@ -20,6 +20,7 @@ export const mods = [
 export const codeMods = [
   {id: 'supply-lines', name: "PZA's Supply Lines", author: 'PZA', workshop: '3853017634', updated: '2026-12-25', page: '/mods/supply-lines'},
   {id: 'dustlife', name: 'Dustlife', author: 'PZA', workshop: '3861739608', updated: '2026-12-25', page: '/mods/dustlife'},
+  {id: 'leaf', name: "PZA's LEAF", author: 'PZA', workshop: '3846717847', updated: '2026-12-26', page: '/mods/leaf'},
 ];
 export const modById = id => mods.find(mod => mod.id === id) ?? codeMods.find(mod => mod.id === id);
 export const workshopUrl = mod => 'https://steamcommunity.com/sharedfiles/filedetails/?id=' + mod.workshop;
