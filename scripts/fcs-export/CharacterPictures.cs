@@ -51,6 +51,16 @@ static class CharacterPictures
         foreach (var r in db.OfType(FcsRecordType.Race).Where(r => !animalRaces.Contains(r.StringId)))
             yield return new Job(r.StringId, PlainCharacter, null, r.StringId, stand);
 
+        // A mod's own animal race (a colour, a tame kind) is often one of several an animal may be born as: it is drawn as the first animal that lists
+        // it, in that race, as the base game's animal picture shows only one of them.
+        if (Scope.Drawing)
+        {
+            var drawn = new HashSet<string>(StringComparer.Ordinal);
+            foreach (var a in db.OfType(FcsRecordType.AnimalCharacter).OrderBy(a => a.StringId, StringComparer.Ordinal))
+                foreach (var race in a.GetReferences("race").Select(r => r.TargetStringId))
+                    if (db.Find(race) is { } r && Scope.Own(r) && drawn.Add(race)) yield return new Job(race, a.StringId, null, race, Idle(db, a));
+        }
+
         var factions = Factions(db);
         foreach (var c in db.OfType(FcsRecordType.Character))
             yield return new Job(c.StringId, c.StringId, factions.GetValueOrDefault(c.StringId), null, stand);
