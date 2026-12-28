@@ -79,8 +79,8 @@ A modder who made a Meitou port reports it with the form's **Report a Meitou por
   needs it). Every 15 minutes the script then:
   - tries to add it to the community port sheet's `Remaining` tab (`PORT_SHEET` in `Code.gs`; empty it to stop): marks the original's row
     Ported and fills its empty port link and credit, or adds a row. The **Port sheet** column says what happened, or why nothing was written
-    (no edit access, headings changed, sheet gone); a "Not written" row is tried again each run. The script's account needs edit access to
-    that sheet, and `setUp` must be run again once after this change so it may open other sheets;
+    (edit access removed, headings changed, sheet gone); a "Not written" row is tried again each run. Anyone with the link can edit that
+    sheet, so no access needs granting; `setUp` must be run again once after this change so the script may open other sheets;
   - rewrites the **Approved ports** tab: each approved port's Workshop ID, original link and credit, nothing else.
 - **Wiki:** the Approved ports tab is published to the web as CSV (**File → Share → Publish to web**, that tab only, **Comma-separated
   values**), and its link is `reportsUrl` in `scripts/meitou/reported.mjs` (the repository variable `PORT_REPORTS_CSV` overrides it). The
