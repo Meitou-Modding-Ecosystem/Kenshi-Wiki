@@ -1,5 +1,7 @@
 // A mod page's tables: a filter, New or changed, and the first rows with a button for the rest. Without JavaScript every row shows.
 // A table's map (src/lib/world-map.mjs), just before it, marks only the rows the filter keeps.
+import {enableMapSizes} from '../lib/world-map.mjs';
+enableMapSizes();
 const first = 15, count = new Intl.NumberFormat('en');
 
 for (const box of document.querySelectorAll('.mod-table')) {

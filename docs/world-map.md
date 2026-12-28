@@ -9,6 +9,9 @@ distance and direction stay beside it.
 | The viewer's *Where it is* (a mod's town) | the town, with a close-up |
 | The viewer's *Found at* (a mod's character, squad or item) | each town it is found at, with a close-up of the first |
 
+A map is drawn small, with the cities as dots; its *Larger map* button, or a click on the map outside an X, draws it large with the cities
+named, and *Smaller map* shrinks it again.
+
 Code: `src/lib/world-map.mjs` (one tree drawn as HTML for pages and as elements in the viewer), styles `src/styles/world-map.css`, tests
 `tests/world-map.test.mjs`.
 
