@@ -1,10 +1,11 @@
 ---
-import {forms,fields} from '../contact/policy.mjs';
+import {forms,fields,optionalFields} from '../contact/policy.mjs';
 import {contactSettings} from '../contact/config.mjs';
 import '../styles/contact.css';
 const {kind='general'}=Astro.props;
 // A mod request asks for a Workshop link; its reply address and note are optional (docs/mod-requests.md).
 const mod=kind==='mod';
+// A port report (the mod form's "ported" topic) asks for the port's link and the original's; the script swaps in its texts when it is chosen.
 const {sitekey,origin}=contactSettings(process.env);
 ---
 <section class="contact-intake" data-pagefind-ignore>
@@ -18,13 +19,19 @@ const {sitekey,origin}=contactSettings(process.env);
     <label for="contact-email">Reply email ({mod?'optional':'required'})</label>
     <input id="contact-email" name="email" type="email" autocomplete="email" maxlength={fields.email} required={!mod} aria-describedby="error-email"/>
     <p class="field-error" id="error-email" hidden></p>
-    <label for="contact-name">Name or preferred credit (optional)</label>
+    <label for="contact-name"><span data-ported={mod?'Name to credit as the porter (optional)':undefined}>Name or preferred credit (optional)</span></label>
     <input id="contact-name" name="name" autocomplete="name" maxlength={fields.name} aria-describedby="error-name"/>
     <p class="field-error" id="error-name" hidden></p>
-    <label for="contact-affected">{mod?'Steam Workshop link (required)':'Affected URL or file ('+(kind==='copyright'?'required':'optional')+')'}</label>
+    <label for="contact-affected">{mod?<span data-ported="Steam Workshop link of your Meitou port (required)">Steam Workshop link (required)</span>:'Affected URL or file ('+(kind==='copyright'?'required':'optional')+')'}</label>
     <textarea id="contact-affected" name="affected" rows="2" maxlength={fields.affected} required={kind==='copyright'||mod} aria-describedby="affected-help error-affected"></textarea>
-    <p class="field-help" id="affected-help">{mod?'The address of the mod\'s Workshop page, such as https://steamcommunity.com/sharedfiles/filedetails/?id=1880985984. One mod per request.':'Wiki page links, image addresses or repository file paths. You can list more than one.'}</p>
+    <p class="field-help" id="affected-help">{mod?<span data-ported="The address of your port's Workshop page. It must stay public: once the report is approved, the wiki reads the port's title and author from Steam.">The address of the mod's Workshop page, such as https://steamcommunity.com/sharedfiles/filedetails/?id=1880985984. One mod per request.</span>:'Wiki page links, image addresses or repository file paths. You can list more than one.'}</p>
     <p class="field-error" id="error-affected" hidden></p>
+    {mod&&<div data-topic-only="ported" hidden>
+      <label for="contact-original">Original RE_Kenshi mod (optional)</label>
+      <input id="contact-original" name="original" type="url" maxlength={optionalFields.original} disabled aria-describedby="original-help error-original"/>
+      <p class="field-help" id="original-help">The Steam Workshop, Nexus Mods or GitHub link of the mod you ported, so the Ported mods list can match the two. Your port and the credit above are listed on the wiki once approved.</p>
+      <p class="field-error" id="error-original" hidden></p>
+    </div>}
     <label for="contact-message">{mod?'Anything we should know (optional)':'Explanation or proposed contribution (required)'}</label>
     <textarea id="contact-message" name="message" rows="7" maxlength={fields.message} required={!mod} aria-describedby="message-help error-message"></textarea>
     <p class="field-help" id="message-help">{mod?'For example, what the mod adds or why you would like it covered.':kind==='copyright'?'Describe the concern or permission, include original-source links where available, and say what resolution you would like.':'Explain your question or correction, or describe the proposed contribution with sources and any requested credit.'} Up to 10,000 characters; text and links only.</p>
