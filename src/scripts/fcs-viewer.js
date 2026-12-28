@@ -3,6 +3,7 @@ import {search,articleFor,colour} from '../lib/fcs-search.mjs';
 import {placeInPack,readPack} from '../lib/fcs-packs.mjs';
 import {mods,workshopUrl} from '../lib/fcs-mods.mjs';
 import {loadTitles} from './title-search.js';
+import {mapElement} from '../lib/world-map.mjs';
 
 const page = 120, listed = 24;
 const form = document.querySelector('#fcs-search'), query = document.querySelector('#fcs-query'), typeSelect = document.querySelector('#fcs-type'), modSelect = document.querySelector('#fcs-mod');
@@ -136,7 +137,7 @@ async function showEntry(id, ticket) {
   const article = el('p', {class: 'fcs-article', hidden: true});
   view.replaceChildren(...modBanner(), crumbs(type), el('h2', {tabindex: '-1', id: 'entry'}, row[1] || row[0], mod ? [' ', el('span', {class: 'fcs-mod-tag'}, mod.short)] : null),
     el('p', {class: 'fcs-facts'}, typeLabels[type], ' · ID ', el('code', {}, id), ' · from ', entry.files.join(', '), mod ? ' · ' + kindOf(row) : null), article,
-    ...[mod ? changes(row, entry) : null, mod ? otherMods(id, also) : null, mod ? foundAt(row, entry) : null, pictures(row, entry), mod && row[4] ? null : values(entry), linked(entry), removedLinks(entry), placed(entry), from(entry)].filter(Boolean));
+    ...[mod ? changes(row, entry) : null, mod ? otherMods(id, also) : null, pictures(row, entry), mod ? foundAt(row, entry) : null, mod && row[4] ? null : values(entry), linked(entry), removedLinks(entry), placed(entry), from(entry)].filter(Boolean));
   document.title = (row[1] || row[0]) + ' · ' + pageTitle;
   if (articleTypes.has(type) && !mod) loadTitles().then(titles => {
     const path = articleFor(row[1], titles);
@@ -264,7 +265,11 @@ function foundAt(row, entry) {
   const own = typeOf(row) === 'Town' && where(row[0]);
   if (!towns.length && !own) return null;
   const item = ([town, squad, how]) => el('li', {}, link(town), where(town) ? ' (' + where(town) + ')' : '', ', ' + foundHow[how] + ' ', link(squad));
-  return section(own ? 'Where it is' : 'Found at', own ? el('p', {}, own[0].toUpperCase() + own.slice(1) + '.') : null, towns.length ? el('ul', {class: 'fcs-found'}, towns.map(item)) : null);
+  // The world map marks the place, or each town it is found at, with a close-up of the first (src/lib/world-map.mjs).
+  const marked = own ? [row[0]] : [...new Set(towns.map(([town]) => town))];
+  const marks = marked.map(town => ({xz: index.at?.[town], name: name(town), href: entryUrl(town)}));
+  const map = mapElement(marks, {label: own ? name(row[0]) : marked.length > 1 ? 'a town where it is found' : name(marked[0]), closeUp: true});
+  return section(own ? 'Where it is' : 'Found at', own ? el('p', {}, own[0].toUpperCase() + own.slice(1) + '.') : null, towns.length ? el('ul', {class: 'fcs-found'}, towns.map(item)) : null, map);
 }
 function placeText(place) {
   if (!place) return '';
