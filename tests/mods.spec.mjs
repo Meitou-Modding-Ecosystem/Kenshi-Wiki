@@ -148,6 +148,11 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
   await page.goto('/fcs-viewer?mod=uwe&id='+encodeURIComponent(king[0]));
   const art=page.locator('.fcs-pictures img').first();await expect.poll(()=>art.evaluate(img=>img.naturalWidth)).toBeGreaterThan(100);
   const found=page.locator('#found-at');await expect(found).toHaveText('Found at');
+  // The map starts small and its button draws it large and small again.
+  const map=page.locator('.fcs-found ~ .world-map, #fcs-view .world-map').first(),size=map.locator('.world-map-size'),width=()=>map.locator('.world-map-frame').first().evaluate(e=>e.getBoundingClientRect().width);
+  const small=await width();expect(small).toBeLessThanOrEqual(300);
+  await size.click();await expect(size).toHaveAttribute('aria-expanded','true');await expect(size).toHaveText('Smaller map');expect(await width()).toBeGreaterThan(small);
+  await size.click();await expect(size).toHaveText('Larger map');expect(await width()).toBeCloseTo(small,0);
   await expect(page.locator('.fcs-found li').first()).toContainText(/Fort Desolation \(\d+(\.\d)? km [a-z-]+ of .+\), with Desolate Plunderer HQ/);
   await page.locator('.fcs-found a',{hasText:'Fort Desolation'}).click();
   await expect(page.locator('#where-it-is')).toHaveText('Where it is');await expect(page.locator('#fcs-view')).toContainText(/km [a-z-]+ of /);

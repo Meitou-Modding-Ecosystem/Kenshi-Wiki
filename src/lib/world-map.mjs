@@ -62,7 +62,8 @@ export function mapTree(marks, {label, closeUp = false} = {}) {
   const kind = 'world-map' + (closeUp ? ' with-close-up' : '') + (shown.length > many ? ' many' : '');
   return ['figure', {class: kind, 'data-pagefind-ignore': ''},
     ['div', {class: 'world-map-frames'}, ...frames],
-    ['figcaption', {}, 'Each X marks ' + label + '. ' + worldMap.credit]];
+    ['figcaption', {}, 'Each X marks ' + label + '. ' + worldMap.credit + ' ',
+      ['button', {type: 'button', class: 'world-map-size', 'aria-expanded': 'false'}, 'Larger map']]];
 }
 
 /** A close-up of one mark: the large picture moved so that the mark lies in its middle, the other marks near it with it. */
@@ -89,6 +90,25 @@ export function mapHtml(marks, options) {
   };
   const tree = mapTree(marks, options);
   return tree ? html(tree) : '';
+}
+
+/**
+ * A map is drawn small; its button, or a click on it outside a mark, draws it large, and the button small again. One listener on the document
+ * serves every map, those the viewer draws later too.
+ */
+export function enableMapSizes(document = globalThis.document) {
+  if (document.worldMapSizes) return;
+  document.worldMapSizes = true;
+  document.addEventListener('click', event => {
+    const target = event.target instanceof Element ? event.target : null;
+    const button = target?.closest('.world-map-size'), frame = !button && !target?.closest('a') && target?.closest('.world-map:not(.large) .world-map-frames');
+    if (!button && !frame) return;
+    const map = (button ?? frame).closest('.world-map'), large = !map.classList.contains('large');
+    map.classList.toggle('large', large);
+    const toggle = map.querySelector('.world-map-size');
+    toggle.setAttribute('aria-expanded', String(large));
+    toggle.textContent = large ? 'Smaller map' : 'Larger map';
+  });
 }
 
 /** The map as elements, for the viewer (mapTree), or null when no mark is on the map. */

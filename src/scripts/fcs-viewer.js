@@ -3,8 +3,9 @@ import {search,articleFor,colour} from '../lib/fcs-search.mjs';
 import {placeInPack,readPack} from '../lib/fcs-packs.mjs';
 import {mods,workshopUrl} from '../lib/fcs-mods.mjs';
 import {loadTitles} from './title-search.js';
-import {mapElement} from '../lib/world-map.mjs';
+import {mapElement,enableMapSizes} from '../lib/world-map.mjs';
 
+enableMapSizes();
 const page = 120, listed = 24;
 const form = document.querySelector('#fcs-search'), query = document.querySelector('#fcs-query'), typeSelect = document.querySelector('#fcs-type'), modSelect = document.querySelector('#fcs-mod');
 const status = document.querySelector('#fcs-status'), view = document.querySelector('#fcs-view'), types = document.querySelector('#fcs-types');
