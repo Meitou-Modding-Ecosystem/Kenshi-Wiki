@@ -4,7 +4,7 @@ title: "New Weapons Dissemination Mod (mod)"
 description: "What the New Weapons Dissemination Mod mod adds to Kenshi and changes in it, read from its own data, with every entry in the data viewer."
 ---
 
-New Weapons Dissemination Mod is a mod for Kenshi by ikahurula on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1552374986).
+New Weapons Dissemination Mod is a mod for Kenshi by ikahurula on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1552374986). It adds about forty weapons, many of them modelled on Japanese arms (tachi, oodachi, nata naginata, tessen, sasumata, oomiyari), with lore-friendly names, and hands them out across the world: shops sell them, many existing characters and squads carry them, and a few new characters carry Meitou-grade ones. It also adds research to craft them and a handful of new characters and squads, so enemies use the new weapons too. It collects the author's earlier single-weapon mods into one data file and needs no other mod. A lighter version is published separately on the Workshop.
 
 Everything on this page is read from the mod's own data file (807 entries, version of 12 January 2023). The lines characters speak are left out, as they are for the base game. That leaves 707 entries, and each one opens in the [data viewer](/fcs-viewer?mod=new-weapons-dissemination-mod).
 
