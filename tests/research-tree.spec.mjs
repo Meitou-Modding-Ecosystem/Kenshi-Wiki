@@ -1,4 +1,6 @@
 import {test,expect} from '@playwright/test';
+// A published build has mod data only on the mods site, which serves this page too (docs/mods-site.md); a local build is one site.
+if(process.env.WIKI_MODS_PREVIEW_URL)test.use({baseURL:process.env.WIKI_MODS_PREVIEW_URL});
 test('the research tree merges chosen mods in load order and explains a research',async({page})=>{
  const errors=[];page.on('pageerror',error=>errors.push(error.message));
  await page.goto('/fcs-viewer?mod=uwe');
