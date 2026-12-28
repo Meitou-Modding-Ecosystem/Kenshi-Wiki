@@ -20,6 +20,7 @@ const groups=sortedTypeGroups.map(([title,types])=>[title,types.filter(([type])=
     <label for="fcs-mod">from</label>
     <select id="fcs-mod" name="mod"><option value="">the base game</option>{mods.map(mod=><option value={mod.id}>{mod.name} (mod)</option>)}</select>
   </form>
+  <p class="fcs-tools"><a class="fcs-tool" id="fcs-research" href="/research-tree">Research tree</a> See the research tree with the mods you choose, in load order.</p>
   <noscript><p class="utility-note">The viewer needs JavaScript to open an entry.</p></noscript>
   <p class="fcs-status" id="fcs-status" role="status"></p>
   <div id="fcs-view" hidden></div>

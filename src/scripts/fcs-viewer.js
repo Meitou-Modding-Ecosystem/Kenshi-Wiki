@@ -299,6 +299,7 @@ async function show({focus = false, top = 0} = {}) {
   const modsSite = document.querySelector('#fcs-viewer').dataset.modsSite;
   if (mod && modsSite && location.origin !== modsSite) { location.replace(modsSite + location.pathname + location.search + location.hash); return; }
   if (modSelect) modSelect.value = mod?.id ?? '';
+  researchLink();
   if (document.activeElement !== query) query.value = text;
   typeSelect.value = type;
   const home = !id && !text && !type && !mod;
@@ -318,6 +319,12 @@ async function show({focus = false, top = 0} = {}) {
   if (ticket !== shown) return;
   if (focus) view.querySelector('h2')?.focus({preventScroll: true});
   scroller.scrollTop = top;
+}
+
+/** The research tree button opens the tree with the mod shown, if any. */
+function researchLink() {
+  const link = document.querySelector('#fcs-research');
+  if (link) link.href = '/research-tree' + (mod ? '?mods=' + mod.id : '');
 }
 
 /** A mod's types, each with how many entries the mod adds or changes. */
