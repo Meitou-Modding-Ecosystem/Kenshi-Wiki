@@ -137,7 +137,7 @@ async function showEntry(id, ticket) {
   const article = el('p', {class: 'fcs-article', hidden: true});
   view.replaceChildren(...modBanner(), crumbs(type), el('h2', {tabindex: '-1', id: 'entry'}, row[1] || row[0], mod ? [' ', el('span', {class: 'fcs-mod-tag'}, mod.short)] : null),
     el('p', {class: 'fcs-facts'}, typeLabels[type], ' · ID ', el('code', {}, id), ' · from ', entry.files.join(', '), mod ? ' · ' + kindOf(row) : null), article,
-    ...[mod ? changes(row, entry) : null, mod ? otherMods(id, also) : null, mod ? foundAt(row, entry) : null, pictures(row, entry), mod && row[4] ? null : values(entry), linked(entry), removedLinks(entry), placed(entry), from(entry)].filter(Boolean));
+    ...[mod ? changes(row, entry) : null, mod ? otherMods(id, also) : null, pictures(row, entry), mod ? foundAt(row, entry) : null, mod && row[4] ? null : values(entry), linked(entry), removedLinks(entry), placed(entry), from(entry)].filter(Boolean));
   document.title = (row[1] || row[0]) + ' · ' + pageTitle;
   if (articleTypes.has(type) && !mod) loadTitles().then(titles => {
     const path = articleFor(row[1], titles);
