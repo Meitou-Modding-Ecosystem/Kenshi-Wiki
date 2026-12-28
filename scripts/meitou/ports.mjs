@@ -1,11 +1,10 @@
-// Refreshes src/data/meitou-ports.json from the community port sheet.
-// Anyone can edit the sheet, so only known statuses, plain text and links to
-// known mod hosts are kept. Free-text notes are never copied.
+// Reads the community port sheet into src/data/meitou-ports.json. The sheet was retired on 2026-12-28: that file is its final copy, made
+// from an export that kept each cell's link target, and nothing reads the sheet any more. Rerun only on such an export, as CSV:
+// node scripts/meitou/ports.mjs --file=<export.csv>
+// Anyone could edit the sheet, so only known statuses, plain text and links to known mod hosts are kept. Free-text notes are never copied.
 import fs from 'node:fs';
 import {fileURLToPath} from 'node:url';
 
-export const sheetUrl='https://docs.google.com/spreadsheets/d/1h6HXRgT1MbioPtgj3enuXIdevj2JWaRU8qSz-99Haoo/edit?gid=746963385';
-const csvUrl='https://docs.google.com/spreadsheets/d/1h6HXRgT1MbioPtgj3enuXIdevj2JWaRU8qSz-99Haoo/export?format=csv&gid=746963385';
 const dataFile=fileURLToPath(new URL('../../src/data/meitou-ports.json',import.meta.url));
 const statuses=new Map([['ported','Ported'],['redundant in meitou','Built in']]);
 const hosts=new Set(['steamcommunity.com','www.nexusmods.com','github.com']);
@@ -64,16 +63,11 @@ export function update(previous,mods,today){
 }
 if(process.argv[1]===fileURLToPath(import.meta.url)){
   const file=process.argv.find(a=>a.startsWith('--file='))?.slice(7);
-  let csv;
-  if(file)csv=fs.readFileSync(file,'utf8');
-  else{
-    const response=await fetch(csvUrl,{signal:AbortSignal.timeout(30_000)});
-    if(!response.ok||!response.headers.get('content-type')?.startsWith('text/csv'))throw Error('The sheet could not be read: HTTP '+response.status+'. Check that anyone with the link can view it.');
-    csv=await response.text();
-  }
+  if(!file)throw Error('The port sheet is retired: give an export of it with --file=<export.csv>.');
+  const csv=fs.readFileSync(file,'utf8');
   const previous=fs.existsSync(dataFile)?JSON.parse(fs.readFileSync(dataFile,'utf8')):{mods:[]};
   const next=update(process.argv.includes('--allow-shrink')?{...previous,mods:previous.mods.slice(0,0)}:previous,readPorts(csv),new Date().toISOString().slice(0,10));
   // One mod per line keeps each day's change readable in Git history.
-  fs.writeFileSync(dataFile,`{\n"updated": ${JSON.stringify(next.updated)},\n"mods": [\n${next.mods.map(m=>JSON.stringify(m)).join(',\n')}\n]\n}\n`);
+  fs.writeFileSync(dataFile,`{\n"updated": ${JSON.stringify(next.updated)},\n"mods": [\n${next.mods.map(({note,...m})=>JSON.stringify(m)).join(',\n')}\n]\n}\n`);
   console.log(`${next.mods.length} mods listed; ${next===previous?'no change':'list updated'}.`);
 }

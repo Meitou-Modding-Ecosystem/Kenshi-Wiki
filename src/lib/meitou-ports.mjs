@@ -1,7 +1,22 @@
 import {load} from 'cheerio';
-import {sheetUrl} from '../../scripts/meitou/ports.mjs';
 const host=url=>({'steamcommunity.com':'Steam Workshop','www.nexusmods.com':'Nexus Mods','github.com':'GitHub'})[new URL(url).hostname];
 const count=(n,one,many)=>n+' '+(n===1?one:many);
+
+/**
+ * The retired community sheet's final list with the approved port reports added (docs/mod-requests.md "Port reports"). A report whose port or original
+ * the sheet already lists completes that row: Ported, with the port's link, and its credit where the sheet has none. The rest are added.
+ */
+export function mergePorts(sheet,reported){
+  const mods=sheet.mods.map(mod=>({...mod}));
+  for(const report of reported.mods){
+    const same=mods.find(mod=>report.port.some(url=>mod.port.includes(url))||report.original.some(url=>mod.original.includes(url)));
+    if(!same){mods.push({name:report.name,status:'Ported',original:report.original,port:report.port,by:report.by});continue;}
+    same.status='Ported';same.port=[...new Set([...same.port,...report.port])];same.by||=report.by;
+  }
+  const order=new Intl.Collator('en',{numeric:true,sensitivity:'base'});
+  mods.sort((a,b)=>order.compare(a.name,b.name)||(a.name<b.name?-1:a.name>b.name?1:0));
+  return {updated:[sheet.updated,reported.updated].filter(Boolean).sort().at(-1),mods};
+}
 
 // Returns the searchable list placed at <div data-meitou-ports></div>.
 export function portsHtml({updated,mods}){
@@ -18,8 +33,7 @@ export function portsHtml({updated,mods}){
     else name.text(mod.name);
     if(mod.status==='Built in')port.text('Not needed');
     else if(mod.port.length)anchors(port,mod.port,(url,i)=>host(url)+(mod.port.length>1?' '+(i+1):''));
-    else port.text('No link in the sheet');
-    if(mod.note)port.append($('<span class="ports-note">').append($('<a>').attr('href',sheetUrl).text('See sheet note')));
+    else port.text('No link recorded');
     row.append(name,$('<td>').text(mod.status),port,$('<td translate="no">').text(mod.by||'—'));table.find('tbody').append(row);
   }
   box.append($('<div class="table-scroll ports-table" role="region" tabindex="0" aria-label="Ported and built-in RE_Kenshi mods table"></div>').append(table));

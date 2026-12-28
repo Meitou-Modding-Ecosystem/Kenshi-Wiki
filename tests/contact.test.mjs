@@ -294,3 +294,60 @@ test('the Demand tab counts each confirmed person once per mod, and every reques
  assert.deepEqual(lines[0][4],new Date('2026-12-05'));
  assert.deepEqual(HEADINGS.slice(-2),['Requester code','Confirmed'],'new columns at the end, so older sheets keep their rows');
 });
+
+const portReport={...modSample,topic:'ported',name:'dxseba',affected:'https://steamcommunity.com/sharedfiles/filedetails/?id=3845649561',original:'https://steamcommunity.com/workshop/filedetails/?id=3742288543&searchtext=medic'};
+const medic={found:true,kenshi:true,title:'Advanced Medic AI',creator:'7656',updated:'2025-01-01',size:1024,tags:'Mod'};
+test('a port report names the port and may name its original, and the form checks both on Steam',async()=>{
+ const asked=[];const s=services({steam:async id=>{asked.push(id);return id==='3845649561'?{...medic,title:'Advanced Medic AI Port'}:medic;}});
+ assert.equal((await handleContact(req({...portReport,email:'porter@example.invalid'}),env,s.options)).status,202);
+ assert.deepEqual(asked,['3845649561','3742288543']);
+ const lines=s.mail[0].text.split('\n');
+ for(const line of ['Workshop ID: 3845649561','Title: Advanced Medic AI Port','Wanted: Report a Meitou port I made','Original link: https://steamcommunity.com/sharedfiles/filedetails/?id=3742288543','Original title: Advanced Medic AI','Name / preferred credit: dxseba','Confirm link: (none)'])assert.ok(lines.includes(line),line);
+ assert.equal(s.mail[0].replyTo,'porter@example.invalid');assert.equal(lines.at(-1),'This is an unreviewed port report. Nothing is listed until you approve it.');
+ // The original is optional, may be off the Workshop, and an older page that doesn't send the field still works.
+ for(const original of ['','https://www.nexusmods.com/kenshi/mods/1234?tab=files','https://github.com/Example/RE_Mod',undefined]){
+  const t=services({steam:async()=>medic});const data={...portReport,original};if(original===undefined)delete data.original;
+  assert.equal((await handleContact(req(data),env,t.options)).status,202,String(original));
+ }
+ assert.equal((await handleContact(req({...modSample}),env,services({steam:async()=>medic}).options)).status,202,'a request without the field');
+});
+test('a port report\'s original must be a known mod link, not the port itself, and only port reports take one',async()=>{
+ for(const [data,field] of [[{...portReport,original:'https://evil.example/mod'},'original'],[{...portReport,original:'http://github.com/a/b'},'original'],
+  [{...portReport,original:portReport.affected},'original'],[{...portReport,original:'https://github.com/a/b\nBcc: x'},'original'],
+  [{...modSample,original:'https://github.com/a/b'},'original'],[{...sample,original:'https://github.com/a/b'},'original'],[{...portReport,original:7},'original']]){
+  const s=services({steam:async()=>medic});const response=await handleContact(req(data),env,s.options);
+  assert.equal(response.status,422,JSON.stringify(data.original));assert.ok((await response.json()).errors[field]);assert.equal(s.mail.length,0);
+ }
+ for(const [item,status] of [[{found:false},422],[{...medic,kenshi:false},422]]){
+  const s=services({steam:async id=>id==='3845649561'?medic:item});const response=await handleContact(req(portReport),env,s.options);
+  assert.equal(response.status,status);assert.ok((await response.json()).errors.original);
+ }
+});
+test('the request sheet files a port report on its own tab, with its credit and original',async()=>{
+ const sheet=createRequire(import.meta.url)('../tools/mod-requests/Code.gs');
+ const s=services({steam:async id=>id==='3845649561'?{...medic,title:'Advanced Medic AI Port'}:medic});
+ await handleContact(req({...portReport,message:'Works on 0.50.'}),env,s.options);
+ const body=s.mail[0].text,request=sheet.parse(body);
+ assert.equal(request['Wanted'],sheet.PORT_REPORT);assert.equal(request['Original title'],'Advanced Medic AI');assert.equal(request.note,'Works on 0.50.');
+ assert.equal(sheet.credit(body),'dxseba');assert.equal(sheet.credit(body.replace('dxseba','(not supplied)')),'');
+ assert.equal(sheet.credit(body.replace('Works on 0.50.','Name / preferred credit: impostor')),'dxseba','a note can\'t change the credit');
+ assert.equal(sheet.given('(unknown)'),'');assert.equal(sheet.given('(none given)'),'');
+});
+test('approved port reports are listed once each, and only the port, original and credit are published',()=>{
+ const {approvedRows,PORT_HEADINGS}=createRequire(import.meta.url)('../tools/mod-requests/Code.gs');
+ const row=(id,decision,by='dxseba')=>{const r=Array(PORT_HEADINGS.length).fill('');const set=(k,v)=>{r[PORT_HEADINGS.indexOf(k)]=v;};
+  set('Port Workshop ID',id);set('Original link','https://steamcommunity.com/sharedfiles/filedetails/?id=1');set('Ported by',by);set('Decision',decision);set('Note','private');return r;};
+ assert.deepEqual(approvedRows([row('3845649561','Approved'),row('3845649561','Approved'),row('4000','To decide'),row('5000','Declined'),row('6000','Approved','=cmd'),row('x','Approved')]),
+  [['3845649561','https://steamcommunity.com/sharedfiles/filedetails/?id=1','dxseba'],['6000','https://steamcommunity.com/sharedfiles/filedetails/?id=1',"'=cmd"]]);
+});
+test('an approved port is added to the community sheet only once, completing the original\'s row when it is there',()=>{
+ const {portSheetEdit}=createRequire(import.meta.url)('../tools/mod-requests/Code.gs');
+ const head=['','Status','','Port Link','Ported By','Notes'],link=id=>'https://steamcommunity.com/sharedfiles/filedetails/?id='+id;
+ const report={id:'3845649561',title:'Advanced Medic AI Port',link:link(3845649561),originalTitle:'Advanced Medic AI',original:link(3742288543),by:'dxseba'};
+ assert.deepEqual(portSheetEdit([head,['Medic','Ported','',link(3845649561)+'&searchtext=','','']],report),{result:'Already listed, row 2'});
+ assert.deepEqual(portSheetEdit([head,['Medic','Not started',link(3742288543),'','Someone','']],report),{row:1,cells:[[1,'Ported'],[3,link(3845649561)]],result:'Updated row 2'});
+ assert.deepEqual(portSheetEdit([head,['Other','Ported',link(37422885430),'','',''],['','','','','',''],['Later','','','','','']],{...report,by:'=x'}),
+  {row:4,cells:[[0,'Advanced Medic AI'],[1,'Ported'],[3,link(3845649561)],[2,link(3742288543)],[4,"'=x"]],result:'Added row 5'},'a longer id is another mod');
+ assert.deepEqual(portSheetEdit([['Name','State'],['a','b']],report),{result:'Not written: the sheet\'s headings changed'});
+ assert.deepEqual(portSheetEdit([],report),{result:'Not written: the sheet\'s headings changed'});
+});

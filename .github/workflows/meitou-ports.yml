@@ -1,14 +1,16 @@
 name: Update ported mods
-# Copies the community port sheet into the wiki once a day, as a pull request
-# into beta that merges itself when Development readiness passes. The live site
-# gets the list with the next promotion to main. GitHub runs the schedule from main.
+# Copies the approved port reports (read from Steam) into the wiki once a day,
+# as a pull request into beta that merges itself when Development readiness
+# passes. The retired community port sheet's final list is
+# src/data/meitou-ports.json and is no longer read. The live site gets the list
+# with the next promotion to main. GitHub runs the schedule from main.
 on:
   schedule:
     - cron: '17 9 * * *'
   workflow_dispatch:
   push:
     branches: [beta]
-    paths: [scripts/meitou/ports.mjs, .github/workflows/meitou-ports.yml]
+    paths: [scripts/meitou/reported.mjs, .github/workflows/meitou-ports.yml]
 permissions:
   contents: read
 concurrency:
@@ -21,7 +23,7 @@ jobs:
     timeout-minutes: 10
     env:
       BRANCH: update/ported-mods
-      LIST: src/data/meitou-ports.json
+      LIST: src/data/meitou-reported-ports.json
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
@@ -30,11 +32,17 @@ jobs:
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
         with:
           node-version-file: .node-version
-      - name: Read the sheet
+      # The request sheet's published Approved ports tab (docs/mod-requests.md "Port reports"); each port is read from Steam.
+      - name: Read the approved port reports
+        id: reports
+        continue-on-error: true
+        env:
+          PORT_REPORTS_CSV: ${{ vars.PORT_REPORTS_CSV }}
+        run: node scripts/meitou/reported.mjs
+      - name: Compare the lists
         id: sheet
         run: |
-          node scripts/meitou/ports.mjs
-          if git diff --quiet -- "$LIST"; then echo "No change."; else echo "changed=true" >> "$GITHUB_OUTPUT"; fi
+          if git diff --quiet -- $LIST; then echo "No change."; else echo "changed=true" >> "$GITHUB_OUTPUT"; fi
       - name: Check for the bot's key
         if: steps.sheet.outputs.changed == 'true'
         env:
@@ -61,16 +69,21 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Update the list of ported mods' -- "$LIST"
+          git commit -m 'Update the list of ported mods' -- $LIST
           gh auth setup-git
           number=$(gh pr list --head "$BRANCH" --base beta --state open --json number --jq '.[0].number // empty')
-          if [ -n "$number" ] && git fetch origin "$BRANCH" && git diff --quiet FETCH_HEAD HEAD -- "$LIST"; then
+          if [ -n "$number" ] && git fetch origin "$BRANCH" && git diff --quiet FETCH_HEAD HEAD -- $LIST; then
             echo "Pull request $number already holds this list."
           else
             git push --force origin "HEAD:refs/heads/$BRANCH"
           fi
           if [ -z "$number" ]; then
             gh pr create --head "$BRANCH" --base beta --title 'Update the list of ported mods' \
-              --body 'The daily copy of the community port sheet. It merges when the checks pass.'
+              --body 'The daily copy of the approved port reports. It merges when the checks pass.'
           fi
           gh pr merge "$BRANCH" --auto --merge --delete-branch
+      - name: Report a source that failed
+        if: steps.reports.outcome == 'failure'
+        run: |
+          echo "::error title=Port reports not fully read::The approved ports tab or Steam could not be read; see the step's log."
+          exit 1
