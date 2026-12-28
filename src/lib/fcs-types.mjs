@@ -8,6 +8,8 @@ export const typeGroups = [
   ['Behaviour', [['AiPackage','AI packages'],['AiTask','AI tasks'],['DaySchedule','Day schedules'],['DialoguePackage','Dialogue packages'],['Dialogue','Dialogues'],['CombatTechnique','Combat moves'],['LocationalDamage','Body parts'],['Animation','Animations'],['AnimalAnimation','Animal animations'],['AnimationEvent','Animation events'],['AnimationFile','Animation files']]],
   ['Materials and effects', [['MaterialSpec','Building materials'],['MaterialSpecsClothing','Clothing materials'],['MaterialSpecsCollection','Material collections'],['Effect','Effects'],['EffectFogVolume','Fog volumes'],['AmbientSound','Ambient sounds'],['Camera','Cameras']]],
 ];
+// The same groups with each group's types in A to Z order of their labels, as the overviews and the type picker show them.
+export const sortedTypeGroups = typeGroups.map(([title, types]) => [title, [...types].sort((a, b) => a[1].localeCompare(b[1], 'en'))]);
 export const typeLabels = Object.fromEntries(typeGroups.flatMap(([, types]) => types));
 
 // The types whose names are things a wiki article can be about: a material called "Iron" is not the item.

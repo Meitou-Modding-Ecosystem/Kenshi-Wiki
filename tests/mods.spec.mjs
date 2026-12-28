@@ -78,6 +78,12 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
   await page.goto('/fcs-viewer?mod=uwe&id='+encodeURIComponent(id));
   await expect(page.locator('#picture')).toHaveCount(1);
   await expect(page.locator('#fcs-view figcaption a')).toHaveAttribute('href',new RegExp('id='+encodeURIComponent(entry.borrowed[1]).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'$'));
+  await page.goto('/fcs-viewer?mod=uwe');
+  const groups=page.locator('#fcs-view .fcs-group');await expect(groups.first().locator('h3')).toHaveText('People and animals');
+  for(const group of await groups.all()){
+   await expect(group.locator('h3')).toHaveAttribute('id',/^group-/);
+   const names=await group.locator('.fcs-name').allTextContents();expect(names).toEqual([...names].sort((a,b)=>a.localeCompare(b,'en')));
+  }
   await page.goto('/fcs-viewer?mod=genesis&type=AmbientSound');
   await expect(page.locator('#fcs-status')).toHaveText('No entries of this type in Kenshi Genesis.');
   await expect(page.locator('#fcs-view .fcs-tile, #fcs-view li')).toHaveCount(0);
