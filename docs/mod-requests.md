@@ -8,7 +8,7 @@ data is read from the copy Steam serves (docs/fcs-viewer.md "Mods"), only after 
 - It is the contact form's third kind (`mod` in `src/contact/policy.mjs`): Turnstile, a fixed recipient, nothing stored on the site.
 - **Fields:**
   - the Workshop link (required, a `steamcommunity.com/sharedfiles/filedetails/?id=` address);
-  - what is wanted: data in the viewer, a wiki page, a Meitou port, or any of these;
+  - what is wanted: data in the viewer, a wiki page, a Meitou port, or any of these; or a report of a finished Meitou port (below);
   - an optional note;
   - an optional reply email and name.
 - After Turnstile passes, the Worker asks Steam's public `GetPublishedFileDetails` (no key) about the item. It refuses an item Steam doesn't
@@ -44,7 +44,8 @@ What it trusts:
 - Reply addresses stay in the emails and never go into the sheet; a requester appears there only as a code (below).
 - A confirmation email counts only with the same checks, and only its two fixed lines are read.
 
-The community port sheet the Meitou page reads (`meitou-ports.yml`) isn't the owner's, so requests never write to it.
+The community port sheet the Meitou page reads (`meitou-ports.yml`) isn't the owner's, so requests never write to it; only an approved port report
+tries to (below).
 
 ## Counting people
 
@@ -65,3 +66,27 @@ Each mod's **Demand** row counts its requests and the people who confirmed one, 
 - **Viewer data and pages:** run `Add-WikiMod` on the PC with the game, which downloads the item with anonymous SteamCMD, exports it and opens a pull
   request into `beta`. Then set the row to Done.
 - **Meitou port:** the request form is where readers ask for an RE_Kenshi mod to be ported (the Meitou page and the MeitouClient pages send them here, not to the community port sheet). Pass wanted ports on to the people who make them; scripts/meitou/ports.mjs still reads the port sheet for the Ported mods list.
+
+## Port reports
+
+A modder who made a Meitou port reports it with the form's **Report a Meitou port I made** topic (`ported`, linked as
+`/contact/mod-request?topic=ported`):
+
+- **Fields:** the port's Workshop link (required), the original mod's link (optional: a Workshop item, `www.nexusmods.com/kenshi/mods/<n>` or a
+  GitHub repository), the name to credit (optional) and a note. Both Workshop items are checked on Steam as the report is sent, and the email
+  adds `Original link` and `Original title` lines. A report is not counted and gets no confirm link.
+- **Sheet:** `Code.gs` files it on the **Port reports** tab with Decision **To decide**. Set it to **Approved** (edit the credit first if it
+  needs it). Every 15 minutes the script then:
+  - tries to add it to the community port sheet's `Remaining` tab (`PORT_SHEET` in `Code.gs`; empty it to stop): marks the original's row
+    Ported and fills its empty port link and credit, or adds a row. The **Port sheet** column says what happened, or why nothing was written
+    (no edit access, headings changed, sheet gone); a "Not written" row is tried again each run. The script's account needs edit access to
+    that sheet, and `setUp` must be run again once after this change so it may open other sheets;
+  - rewrites the **Approved ports** tab: each approved port's Workshop ID, original link and credit, nothing else.
+- **Wiki:** the Approved ports tab is published to the web as CSV (**File → Share → Publish to web**, that tab only, **Comma-separated
+  values**), and its link is `reportsUrl` in `scripts/meitou/reported.mjs` (the repository variable `PORT_REPORTS_CSV` overrides it). The
+  daily **Update ported mods** job (`scripts/meitou/reported.mjs`) reads it, asks Steam for each port (gone or not Kenshi's: left out; Steam unreachable: last entry
+  kept), names it after the original's Workshop title or else the port's, credits the report's name or else the port's Steam author, and writes
+  `src/data/meitou-reported-ports.json`. The Meitou page merges it into the sheet's list (`mergePorts`): a report completes the row that
+  already has its port or original, otherwise it is added. To list an approval at once, run the job from **Actions**.
+- The two sources are read in separate steps: if the community sheet is taken down or its layout changes, the reported ports still update,
+  and the run is marked failed so it is noticed.

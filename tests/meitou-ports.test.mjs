@@ -1,7 +1,8 @@
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';
 import {load} from 'cheerio';import {parse} from 'yaml';
 import {parseCsv,links,readPorts,update} from '../scripts/meitou/ports.mjs';
-import {portsHtml} from '../src/lib/meitou-ports.mjs';
+import {portsHtml,mergePorts} from '../src/lib/meitou-ports.mjs';
+import {reportsUrl,publishedCsv,readReports,scrape,collect,personaName,update as updateReported} from '../scripts/meitou/reported.mjs';
 const head=',Status,https://steamcommunity.com/workshop/filedetails/?id=1,Port Link,Ported By,Notes,\n';
 const steam=id=>'https://steamcommunity.com/sharedfiles/filedetails/?id='+id;
 test('CSV cells keep quoted commas, quotes and line breaks',()=>{
@@ -40,7 +41,13 @@ test('the saved list is valid and the daily job proposes it to beta, never pushi
  assert.match(commands,/gh pr create --head "\$BRANCH" --base beta /);assert.match(commands,/gh pr merge "\$BRANCH" --auto --merge /);
  // The sheet is read before the bot's key is used, and only the last step gets its token.
  const read=steps.findIndex(s=>s.id==='sheet'),bot=steps.findIndex(s=>s.id==='bot');assert.ok(read>0&&read<bot);
- assert.deepEqual(steps.filter(s=>JSON.stringify(s).includes('steps.bot.outputs.token')),[steps.at(-1)]);
+ const open=steps.findIndex(s=>s.name==='Open the pull request');assert.ok(open>bot);
+ assert.deepEqual(steps.filter(s=>JSON.stringify(s).includes('steps.bot.outputs.token')),[steps[open]]);
+ // Either source may fail without stopping the other's update; a failure still turns the run red, after the pull request.
+ for(const id of ['community','reports']){const i=steps.findIndex(s=>s.id===id);assert.ok(i>0&&i<read);assert.equal(steps[i]['continue-on-error'],true);}
+ assert.equal(steps.findIndex(s=>s.id==='reports'),steps.findIndex(s=>s.env?.PORT_REPORTS_CSV==='${{ vars.PORT_REPORTS_CSV }}'));
+ assert.ok(steps.at(-1).if.includes("steps.reports.outcome == 'failure'"));assert.match(steps.at(-1).run,/exit 1/);
+ assert.match(env.LIST,/meitou-reported-ports\.json/);
 });
 test('site pages send port requests to the request form, not the tracking sheet',()=>{
  const pages=['meitou.md','meitouclient/index.md','meitouclient/obsolete-mods.md'].map(p=>fs.readFileSync('src/content/site/'+p,'utf8'));
@@ -48,4 +55,52 @@ test('site pages send port requests to the request form, not the tracking sheet'
   assert.doesNotMatch(text,/docs\.google\.com\/spreadsheets/);
   assert.match(text,/\]\(\/contact\/mod-request\?topic=port\)/);
  }
+});
+
+const published='https://docs.google.com/spreadsheets/d/e/2PACX-1vTabcdefghijklmnopqrstuvwxyz/pub?gid=1&single=true&output=csv';
+const kenshi=(title,creator='76561198000000001')=>({found:true,kenshi:true,title,creator});
+test('the approved ports are read only from a published Google Sheets CSV',()=>{
+ assert.ok(publishedCsv(published));assert.ok(publishedCsv(reportsUrl));
+ for(const link of ['http://docs.google.com/spreadsheets/d/e/2PACX-1vTabcdefghijklmnopqrstuvwxyz/pub?output=csv','https://docs.google.com.evil.example/spreadsheets/d/e/2PACX-1vTabcdefghijklmnopqrstuvwxyz/pub?output=csv',
+  'https://docs.google.com/spreadsheets/d/1h6HXRgT1MbioPtgj3enuXIdevj2JWaRU8qSz-99Haoo/export?format=csv',published.replace('output=csv','output=html'),'',undefined])assert.equal(publishedCsv(link),false,String(link));
+});
+test('approved reports keep each port once, known links only, and a plain credit',()=>{
+ const reports=readReports('Port Workshop ID,Original link,Ported by\n3845649561,'+steam(3742288543)+',"dx\u202eseba"\n3845649561,,again\nnot an id,,x\n1111,https://evil.example/a,"=HYPERLINK(""x"")"\n2222,'+steam(2222)+',\n');
+ assert.deepEqual(reports,[{id:'3845649561',original:[steam(3742288543)],by:'dx seba'},{id:'1111',original:[],by:'=HYPERLINK("x")'},{id:'2222',original:[],by:''}]);
+ assert.throws(()=>readReports('Workshop,Link\n1,2\n'),/column/);
+});
+test('a reported port is named and credited from Steam, and leaves the list when Steam no longer has it',async()=>{
+ const items={'3845649561':kenshi('Advanced Medic AI Port'),'3742288543':kenshi('Advanced Medic AI'),'4000':{found:false},'5000':{found:true,kenshi:false,title:'RimWorld mod'}};
+ const services={steam:async id=>items[id],persona:async id=>{assert.equal(id,'76561198000000001');return 'dxseba';}};
+ assert.deepEqual(await scrape({id:'3845649561',original:[steam(3742288543)],by:''},services),
+  {id:'3845649561',name:'Advanced Medic AI',status:'Ported',original:[steam(3742288543)],port:[steam(3845649561)],by:'dxseba'});
+ assert.equal((await scrape({id:'3845649561',original:['https://www.nexusmods.com/kenshi/mods/1'],by:'Credit'},services)).name,'Advanced Medic AI Port','a port of a mod off the Workshop is named after itself');
+ assert.equal((await scrape({id:'3845649561',original:[],by:'Credit'},services)).by,'Credit','the reported credit wins');
+ assert.equal(await scrape({id:'4000',original:[],by:''},services),null);assert.equal(await scrape({id:'5000',original:[],by:''},services),null);
+});
+test('a port Steam could not be asked about keeps its last entry, and an unchanged list keeps its date',async()=>{
+ const kept={id:'7000',name:'Kept',status:'Ported',original:[],port:[steam(7000)],by:'x'};
+ const {mods,failed}=await collect([{id:'7000',original:[],by:''},{id:'8000',original:[],by:''},{id:'3845649561',original:[],by:'B'}],{mods:[kept]},
+  {steam:async id=>{if(id!=='3845649561')throw Error('down');return kenshi('Alpha');},persona:async()=>''});
+ assert.deepEqual(failed,['7000','8000']);assert.deepEqual(mods.map(m=>m.name),['Alpha','Kept']);
+ const previous={updated:'2026-12-01',mods};assert.equal(updateReported(previous,structuredClone(mods),'2026-12-02'),previous);
+ assert.equal(updateReported(previous,mods.slice(1),'2026-12-02').updated,'2026-12-02');
+});
+test('a Steam persona name is read from the profile XML as plain text',async()=>{
+ const xml=name=>async url=>{assert.equal(url,'https://steamcommunity.com/profiles/76561198000000001/?xml=1');return new Response('<profile><steamID><![CDATA['+name+']]></steamID></profile>');};
+ assert.equal(await personaName('76561198000000001',xml('<b>dx\nseba</b>')),'<b>dx seba</b>');
+ assert.equal(await personaName('../x',xml('no')),'');
+});
+test('approved reports complete the sheet\'s rows or join the list, and the page shows them',()=>{
+ const sheet={updated:'2026-12-20',mods:[{name:'Medic',status:'Built in',original:[steam(1)],port:[],by:'',note:true},{name:'Other',status:'Ported',original:[],port:[steam(5)],by:'Sheet',note:false}]};
+ const reported={updated:'2026-12-27',mods:[{id:'2',name:'Medic',status:'Ported',original:[steam(1)],port:[steam(2)],by:'Porter'},
+  {id:'5',name:'Other port',status:'Ported',original:[],port:[steam(5)],by:'Reporter'},{id:'9',name:'Brand new',status:'Ported',original:[],port:[steam(9)],by:'Z'}]};
+ const merged=mergePorts(sheet,reported);
+ assert.equal(merged.updated,'2026-12-27');
+ assert.deepEqual(merged.mods,[{name:'Brand new',status:'Ported',original:[],port:[steam(9)],by:'Z',note:false},
+  {name:'Medic',status:'Ported',original:[steam(1)],port:[steam(2)],by:'Porter',note:true},{name:'Other',status:'Ported',original:[],port:[steam(5)],by:'Sheet',note:false}]);
+ assert.equal(sheet.mods[0].status,'Built in','the sheet\'s list is not changed in place');
+ assert.equal(mergePorts(sheet,{updated:'',mods:[]}).updated,'2026-12-20');
+ const $=load(portsHtml(merged));assert.equal($('tbody tr').length,3);
+ const saved=JSON.parse(fs.readFileSync('src/data/meitou-reported-ports.json','utf8'));assert.ok(Array.isArray(saved.mods));
 });

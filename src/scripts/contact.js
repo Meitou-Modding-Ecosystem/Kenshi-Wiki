@@ -6,6 +6,13 @@ if(form){
   // A link can choose the topic, as /contact/mod-request?topic=port does from the Meitou pages.
   const topic=form.elements.namedItem('topic'),asked=new URLSearchParams(location.search).get('topic');
   if(topic&&[...topic.options].some(o=>o.value===asked))topic.value=asked;
+  // A port report shows its own field and texts; a hidden field is disabled, so it is not sent.
+  function showTopic(){
+    const ported=topic?.value==='ported';
+    for(const el of form.querySelectorAll('[data-ported]')){el.dataset.other??=el.textContent;el.textContent=ported?el.dataset.ported:el.dataset.other;}
+    for(const el of form.querySelectorAll('[data-topic-only]')){el.hidden=el.dataset.topicOnly!==topic.value;for(const field of el.querySelectorAll('input'))field.disabled=el.hidden;}
+  }
+  if(topic){showTopic();topic.addEventListener('change',showTopic);}
   function show(message,errors={}){
     result.replaceChildren();const p=document.createElement('p');p.textContent=message;result.append(p);
     for(const el of form.querySelectorAll('.field-error')){el.hidden=true;el.textContent='';}

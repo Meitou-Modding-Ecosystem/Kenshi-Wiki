@@ -1,4 +1,4 @@
-import {CONTACT_RECIPIENT,CONTACT_SENDER,CONFIRM_ENDPOINT,MAX_BODY_BYTES,fields,forms,workshopId,KENSHI_APP} from '../contact/policy.mjs';
+import {CONTACT_RECIPIENT,CONTACT_SENDER,CONFIRM_ENDPOINT,MAX_BODY_BYTES,fields,optionalFields,forms,workshopId,originalLink,PORT_REPORT,KENSHI_APP} from '../contact/policy.mjs';
 const headers={'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff','X-Robots-Tag':'noindex'};
 const reply=(status,body)=>new Response(JSON.stringify(body),{status,headers});
 const controls=/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/u;
@@ -9,7 +9,7 @@ const hidden=/[\p{Cf}\u2028\u2029]/u;
 const steamText=(value,max)=>String(value??'').replace(/[\r\n\u0000-\u001f\u007f\u2028\u2029]|\p{Cf}/gu,' ').slice(0,max);
 export function validateSubmission(input){
   if(!input||typeof input!=='object'||Array.isArray(input))return {errors:{form:'Send the form as a JSON object.'}};
-  if(Object.keys(input).some(k=>!['kind','topic',...Object.keys(fields)].includes(k)))return {errors:{form:'Unexpected form fields. Reload the form and try again.'}};
+  if(Object.keys(input).some(k=>!['kind','topic',...Object.keys(fields),...Object.keys(optionalFields)].includes(k)))return {errors:{form:'Unexpected form fields. Reload the form and try again.'}};
   const errors={},data={};
   if(typeof input.kind!=='string'||!Object.hasOwn(forms,input.kind))errors.form='Choose a valid contact form.';
   else {data.kind=input.kind;if(typeof input.topic!=='string'||!Object.hasOwn(forms[input.kind].topics,input.topic))errors.topic='Choose a listed topic.';else data.topic=input.topic;}
@@ -18,11 +18,21 @@ export function validateSubmission(input){
     if(input[key].length>max||controls.test(input[key])){errors[key]='This field is too long or contains unsupported characters.';continue;}
     data[key]=input[key].trim();
   }
+  for(const [key,max] of Object.entries(optionalFields)){
+    const value=input[key]??'';
+    if(typeof value!=='string'||value.length>max||oneLine.test(value)||hidden.test(value)){errors[key]='Use a single link in this field.';continue;}
+    data[key]=value.trim();
+  }
   if(data.name&&(oneLine.test(input.name)||hidden.test(input.name)))errors.name='Use a single line for your name or preferred credit.';
   const optionalEmail=data.kind==='mod'&&!data.email;
   if(!optionalEmail&&(!data.email||/^\.|\.@|\.\./.test(data.email)||data.email.split('@')[0].length>64||data.email.split('@').slice(1).join('@').split('.').some(label=>label.length>63)||oneLine.test(input.email??'')||!/^[-A-Za-z0-9.!#$%&'*+/=?^_`{|}~]+@[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?(?:\.[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?)+$/.test(data.email)))errors.email='Enter a valid reply email address.';
   if(!data.message&&data.kind!=='mod')errors.message='Explain your question, proposal or concern.';
   if(data.kind==='mod'&&!workshopId(data.affected))errors.affected='Paste the mod\'s Steam Workshop link, such as https://steamcommunity.com/sharedfiles/filedetails/?id=1880985984.';
+  // A port report names the port as its Workshop link, and may name the original mod it ports; no other topic takes an original.
+  const report=data.kind==='mod'&&data.topic===PORT_REPORT;
+  if(data.original&&!report)errors.original='Leave this field empty unless you are reporting a port.';
+  else if(data.original&&!originalLink(data.original))errors.original='Paste the original mod\'s Steam Workshop, Nexus Mods or GitHub link.';
+  else if(data.original&&workshopId(data.original)&&workshopId(data.original)===workshopId(data.affected))errors.original='Paste the original mod here, and your port above.';
   if(data.kind==='copyright'&&!data.affected)errors.affected='Identify the affected wiki URL or file.';
   if(!data.token)errors.token='Complete the verification before sending.';
   if(data.website)errors.form='The submission could not be accepted.';
@@ -66,19 +76,21 @@ export async function lookUpWorkshop(id,fetcher=fetch){
     tags:(item.tags??[]).map(tag=>steamText(tag?.tag,60).trim()).filter(Boolean).join(', ').slice(0,300)};
 }
 /** A mod request's email: fixed "Key: value" lines that the request sheet's script reads (docs/mod-requests.md). */
-function modEmail(data,reference,item,confirm){
-  const id=workshopId(data.affected),wanted=forms.mod.topics[data.topic];
+function modEmail(data,reference,item,confirm,original){
+  const id=workshopId(data.affected),wanted=forms.mod.topics[data.topic],link=data.original?originalLink(data.original):'';
+  // A port report also names the mod it ports, which the request sheet files with it (docs/mod-requests.md "Port reports").
+  const ported=data.topic===PORT_REPORT?['Original link: '+(link||'(none given)'),'Original title: '+(original?.title||'(unknown)')]:[];
   return {from:CONTACT_SENDER,to:CONTACT_RECIPIENT,...(data.email?{replyTo:data.email}:{}),
     subject:'[mod-request] '+id+' — '+(item?.title||'(Steam did not answer)')+' — '+reference,
     text:['Kenshi Wiki mod request','Reference: '+reference,'Workshop ID: '+id,'Workshop link: https://steamcommunity.com/sharedfiles/filedetails/?id='+id,
       'Title: '+(item?.title||'(unknown)'),'Author Steam ID: '+(item?.creator||'(unknown)'),'Last updated: '+(item?.updated||'(unknown)'),
-      'Size (MB): '+(item?.size?(item.size/1048576).toFixed(1):'(unknown)'),'Tags: '+(item?.tags||'(none)'),'Wanted: '+wanted,
+      'Size (MB): '+(item?.size?(item.size/1048576).toFixed(1):'(unknown)'),'Tags: '+(item?.tags||'(none)'),'Wanted: '+wanted,...ported,
       'Reply address: '+(data.email||'(none given)'),'Requester code: '+(confirm?.who||'(none)'),'Confirm link: '+(confirm?.url||'(none)'),'Name / preferred credit: '+(data.name||'(not supplied)'),'','Note:',data.message||'(none)','',
       ...(item?[]:['Steam did not answer the lookup, so the item is unchecked.']),
-      'This is an unreviewed request. Nothing is added to the wiki until you approve it.'].join('\n')};
+      data.topic===PORT_REPORT?'This is an unreviewed port report. Nothing is listed until you approve it.':'This is an unreviewed request. Nothing is added to the wiki until you approve it.'].join('\n')};
 }
-export function emailFor(data,reference,item,confirm){
-  if(data.kind==='mod')return modEmail(data,reference,item,confirm);
+export function emailFor(data,reference,item,confirm,original){
+  if(data.kind==='mod')return modEmail(data,reference,item,confirm,original);
   return {from:CONTACT_SENDER,to:CONTACT_RECIPIENT,replyTo:data.email,
     subject:'[Kenshi Wiki] '+forms[data.kind].topics[data.topic]+' — '+reference,
     text:['Private Kenshi Wiki form submission','Reference: '+reference,
@@ -114,10 +126,19 @@ export async function handleContact(request,env,services={}){
     if(item&&!item.found)return finish(422,'validation',{error:'Please check the highlighted fields.',errors:{affected:'Steam has no public Workshop item with that link.'}});
     if(item&&!item.kenshi)return finish(422,'validation',{error:'Please check the highlighted fields.',errors:{affected:'That Workshop item is not a Kenshi mod.'}});
   }
+  // A reported port's original on the Workshop is checked the same way, so the sheet gets its title.
+  let original=null;
+  const originalId=data.kind==='mod'&&data.original?workshopId(data.original):null;
+  if(originalId){
+    try{original=await (services.steam??lookUpWorkshop)(originalId);}catch{original=null;}
+    if(original&&!original.found)return finish(422,'validation',{error:'Please check the highlighted fields.',errors:{original:'Steam has no public Workshop item with that link.'}});
+    if(original&&!original.kenshi)return finish(422,'validation',{error:'Please check the highlighted fields.',errors:{original:'That Workshop item is not a Kenshi mod.'}});
+  }
   // A requester who gave an address gets a link to confirm it from the sheet, which counts each person once (docs/mod-requests.md).
   let confirm=null;
-  if(data.kind==='mod'&&data.email){try{confirm=await confirmLink(workshopId(data.affected),data.email,env,services.now?.());}catch{confirm=null;}}
-  try{await (services.deliver??(message=>env.CONTACT_MAIL.send(message)))(emailFor(data,reference,item,confirm));}
+  // A port report asks for nothing, so it is not counted.
+  if(data.kind==='mod'&&data.topic!==PORT_REPORT&&data.email){try{confirm=await confirmLink(workshopId(data.affected),data.email,env,services.now?.());}catch{confirm=null;}}
+  try{await (services.deliver??(message=>env.CONTACT_MAIL.send(message)))(emailFor(data,reference,item,confirm,original));}
   catch(error){const provider=providerCode(error);return finish(503,'delivery_unconfirmed',{error:'We could not confirm acceptance for forwarding. The message may have been forwarded. Keep this reference and use admin@kenshiwiki.com if needed; no automatic retry was made.'+(provider?' (Cloudflare code '+provider+')':'')},provider);}
   return finish(202,'accepted',{accepted:true,message:'Accepted for forwarding to the wiki maintainer. This does not confirm inbox delivery or completed review. No acknowledgment email will be sent, and there is no guaranteed response deadline.'});
 }

@@ -2,6 +2,8 @@
 // Install: Extensions → Apps Script in a new Google Sheet, paste this file, run setUp once and allow it to read your Gmail and edit the sheet.
 // It keeps no reply addresses: those stay in the emails, so you can answer from Gmail. A requester who gave one is sent a confirm link from this
 // sheet's Google account (at most one a day per address), and the Demand tab counts each confirmed person once per mod.
+// Port reports (modders saying they made a Meitou port) go to the Port reports tab. Set one's Decision to Approved: the script then tries to
+// add it to the community port sheet, and lists it on the Approved ports tab, which the wiki reads once it is published (docs/mod-requests.md).
 
 const SHEET = 'Requests';
 const DEMAND = 'Demand';
@@ -12,7 +14,23 @@ const HEADINGS = ['Received', 'Reference', 'Workshop ID', 'Title', 'Workshop lin
   'Note', 'Viewer data', 'Wiki page', 'Meitou port', 'Your notes', 'Requester code', 'Confirmed'];
 const DEMAND_HEADINGS = ['Workshop ID', 'Title', 'People confirmed', 'Requests', 'Last request'];
 const ACTIONS = ['To decide', 'Approved', 'Done', 'Declined'];
-const FIELDS = ['Reference', 'Workshop ID', 'Title', 'Workshop link', 'Author Steam ID', 'Last updated', 'Size (MB)', 'Wanted'];
+const FIELDS = ['Reference', 'Workshop ID', 'Title', 'Workshop link', 'Author Steam ID', 'Last updated', 'Size (MB)', 'Wanted', 'Original link',
+  'Original title'];
+const PORTS = 'Port reports';
+const APPROVED = 'Approved ports';
+/** The form's topic for a port report, as its email's Wanted line names it (src/contact/policy.mjs). */
+const PORT_REPORT = 'Report a Meitou port I made';
+const PORT_HEADINGS = ['Received', 'Reference', 'Port Workshop ID', 'Port title', 'Port link', 'Original title', 'Original link', 'Ported by',
+  'Note', 'Decision', 'Port sheet', 'Your notes'];
+/** What the wiki reads (scripts/meitou/reported.mjs): the port, the mod it ports and the credit, nothing else of the report. */
+const APPROVED_HEADINGS = ['Port Workshop ID', 'Original link', 'Ported by'];
+const DECISIONS = ['To decide', 'Approved', 'Declined'];
+/**
+ * The community port sheet the wiki also reads (scripts/meitou/ports.mjs). It isn't the owner's: an approved port is added only where this
+ * Google account may edit it, and the result is noted on its row. Empty it to stop trying.
+ */
+const PORT_SHEET = '1h6HXRgT1MbioPtgj3enuXIdevj2JWaRU8qSz-99Haoo';
+const PORT_SHEET_TAB = 'Remaining';
 
 /** Makes the sheet and its headings, and files new requests every 15 minutes. Run it once. */
 function setUp() {
@@ -28,13 +46,15 @@ function fileRequests() {
   fileNewRequests();
   fileConfirmations();
   countDemand();
+  listApprovedPorts();
 }
 
 /** Adds one row per new request email and labels its thread, so no email is filed twice. */
 function fileNewRequests() {
   const sheet = requestSheet(), label = GmailApp.getUserLabelByName(LABEL) || GmailApp.createLabel(LABEL);
   const rule = SpreadsheetApp.newDataValidation().requireValueInList(ACTIONS, true).setAllowInvalid(false).build();
-  const known = new Set(sheet.getLastRow() > 1 ? sheet.getRange(2, 2, sheet.getLastRow() - 1, 1).getValues().map(row => row[0]) : []);
+  const ports = portSheet();
+  const known = new Set([sheet, ports].flatMap(tab => tab.getLastRow() > 1 ? tab.getRange(2, 2, tab.getLastRow() - 1, 1).getValues().map(row => row[0]) : []));
   // Gmail's search writes a label's spaces and slashes as hyphens.
   const threads = GmailApp.search('from:forms@kenshiwiki.com subject:"[mod-request]" -label:' + searchLabel(LABEL) + ' newer_than:30d', 0, 50);
   for (const thread of threads) {
@@ -45,6 +65,8 @@ function fileNewRequests() {
       if (!fromTheForm(message.getFrom(), message.getHeader('Authentication-Results'))) continue;
       const request = parse(message.getPlainBody());
       if (!request || known.has(request['Reference'])) continue;
+      known.add(request['Reference']);
+      if (request['Wanted'] === PORT_REPORT) { filePortReport(message, request, message.getPlainBody()); continue; }
       const wanted = request['Wanted'];
       const asks = name => wanted === 'Any of these' || wanted === name ? 'To decide' : '';
       const confirm = confirmation(message.getPlainBody());
@@ -52,7 +74,6 @@ function fileNewRequests() {
         asks('Show its data in the data viewer'), asks('Write a wiki page about it'), asks('Request a Meitou port'), '',
         confirm ? confirm.code : '', '']);
       sheet.getRange(sheet.getLastRow(), HEADINGS.indexOf('Viewer data') + 1, 1, 3).setDataValidation(rule);
-      known.add(request['Reference']);
       if (confirm) sendConfirmLink(confirm, request['Title'], request['Workshop ID']);
     }
     thread.addLabel(label);
@@ -74,7 +95,7 @@ function parse(body) {
   let end = lines.length;
   const trim = () => { while (end > note + 1 && lines[end - 1].trim() === '') end--; };
   trim();
-  if (end > note + 1 && lines[end - 1].startsWith('This is an unreviewed request.')) end--;
+  if (end > note + 1 && /^This is an unreviewed (request|port report)\./.test(lines[end - 1])) end--;
   trim();
   if (end > note + 1 && lines[end - 1].startsWith('Steam did not answer the lookup')) end--;
   trim();
@@ -173,6 +194,119 @@ function countDemand() {
   demand.setFrozenRows(1);
 }
 
+// Port reports: a modder says they made a Meitou port. Nothing is listed until the owner sets the Decision to Approved.
+
+/** Files one port report as a row of the Port reports tab. Its credit is the form's name line, which the wiki shows once approved. */
+function filePortReport(message, request, body) {
+  const sheet = portSheet(), rule = SpreadsheetApp.newDataValidation().requireValueInList(DECISIONS, true).setAllowInvalid(false).build();
+  sheet.appendRow([message.getDate(), ...[request['Reference'], request['Workshop ID'], request['Title'], request['Workshop link'],
+    given(request['Original title']), given(request['Original link']), credit(body), request.note].map(asText), 'To decide', '', '']);
+  sheet.getRange(sheet.getLastRow(), PORT_HEADINGS.indexOf('Decision') + 1).setDataValidation(rule);
+}
+
+/** A field's value, or empty for the form's "(unknown)" and "(none given)". */
+function given(value) {
+  return /^\((unknown|none given|none|not supplied)\)$/.test(value || '') ? '' : value || '';
+}
+
+/** The credit a port report gives, from its fixed "Name / preferred credit" line. */
+function credit(body) {
+  const lines = body.split(/\r?\n/), note = lines.indexOf('Note:');
+  const line = (note < 0 ? lines : lines.slice(0, note)).find(text => text.startsWith('Name / preferred credit: '));
+  return line ? given(line.slice('Name / preferred credit: '.length).trim()) : '';
+}
+
+/**
+ * Every 15 minutes: tries to add each approved port to the community port sheet (once it worked, never again) and rewrites the Approved
+ * ports tab the wiki reads.
+ */
+function listApprovedPorts() {
+  const sheet = portSheet();
+  const rows = sheet.getLastRow() > 1 ? sheet.getRange(2, 1, sheet.getLastRow() - 1, PORT_HEADINGS.length).getValues() : [];
+  const decision = PORT_HEADINGS.indexOf('Decision'), result = PORT_HEADINGS.indexOf('Port sheet');
+  rows.forEach((row, i) => {
+    if (row[decision] !== 'Approved' || /^(Added|Updated|Already)/.test(String(row[result])) || !PORT_SHEET) return;
+    sheet.getRange(i + 2, result + 1).setValue(addToPortSheet(portReport(row)));
+  });
+  const book = SpreadsheetApp.getActiveSpreadsheet(), approved = book.getSheetByName(APPROVED) || book.insertSheet(APPROVED);
+  const lines = [APPROVED_HEADINGS, ...approvedRows(rows)];
+  approved.clearContents();
+  approved.getRange(1, 1, lines.length, APPROVED_HEADINGS.length).setValues(lines);
+  approved.setFrozenRows(1);
+}
+
+/** A Port reports row as the fields the port sheet and the wiki use. */
+function portReport(row) {
+  const at = name => String(row[PORT_HEADINGS.indexOf(name)] || '');
+  return {id: at('Port Workshop ID'), title: at('Port title'), link: at('Port link'), originalTitle: at('Original title'),
+    original: at('Original link'), by: at('Ported by')};
+}
+
+/** The Approved ports tab's rows: each approved port once, with its original's link and its credit. */
+function approvedRows(rows) {
+  const decision = PORT_HEADINGS.indexOf('Decision'), seen = new Set(), out = [];
+  for (const row of rows) {
+    const report = portReport(row);
+    if (row[decision] !== 'Approved' || !/^\d{4,12}$/.test(report.id) || seen.has(report.id)) continue;
+    seen.add(report.id);
+    out.push([report.id, asText(report.original), asText(report.by)]);
+  }
+  return out;
+}
+
+/** Adds an approved port to the community port sheet and says what happened. It never throws: the sheet may be gone, locked or changed. */
+function addToPortSheet(report) {
+  try {
+    const tab = SpreadsheetApp.openById(PORT_SHEET).getSheetByName(PORT_SHEET_TAB);
+    if (!tab) return 'Not written: the sheet has no ' + PORT_SHEET_TAB + ' tab';
+    const values = tab.getDataRange().getValues(), edit = portSheetEdit(values, report);
+    if (edit.cells) for (const [column, value] of edit.cells) tab.getRange(edit.row + 1, column + 1).setValue(value);
+    return edit.result;
+  } catch (error) {
+    return 'Not written: ' + String(error && error.message || error).slice(0, 200);
+  }
+}
+
+/**
+ * What to change in the port sheet's values for an approved port: nothing when the port is listed already, the original mod's row when it
+ * is listed (set to Ported, with the port's link and credit where they are empty), else a new row. Columns are found by heading, as the wiki
+ * reads them: the name left of Status and the original's link right of it.
+ */
+function portSheetEdit(values, report) {
+  const header = (values[0] || []).map(cell => String(cell).trim()), status = header.indexOf('Status');
+  const port = header.indexOf('Port Link'), by = header.indexOf('Ported By');
+  if (status < 1 || port < 0 || by < 0) return {result: 'Not written: the sheet\'s headings changed'};
+  const mentions = (cell, link) => {
+    const id = (link.match(/[?&]id=(\d{4,12})\b/) || [])[1];
+    return id ? new RegExp('[?&]id=' + id + '(?!\\d)').test(String(cell)) : !!link && String(cell).includes(link);
+  };
+  const listed = values.findIndex((row, i) => i > 0 && mentions(row[port], report.link));
+  if (listed > 0) return {result: 'Already listed, row ' + (listed + 1)};
+  const original = report.original ? values.findIndex((row, i) => i > 0 && mentions(row[status + 1], report.original)) : -1;
+  if (original > 0) {
+    const row = values[original], cells = [[status, 'Ported']];
+    if (!String(row[port]).trim()) cells.push([port, report.link]);
+    if (!String(row[by]).trim() && report.by) cells.push([by, asText(report.by)]);
+    return {row: original, cells, result: 'Updated row ' + (original + 1)};
+  }
+  const cells = [[status - 1, asText(report.originalTitle || report.title)], [status, 'Ported'], [port, report.link]];
+  if (report.original) cells.push([status + 1, report.original]);
+  if (report.by) cells.push([by, asText(report.by)]);
+  const last = values.reduce((end, row, i) => row.some(cell => String(cell).trim()) ? i : end, 0);
+  return {row: last + 1, cells, result: 'Added row ' + (last + 2)};
+}
+
+function portSheet() {
+  const book = SpreadsheetApp.getActiveSpreadsheet();
+  let sheet = book.getSheetByName(PORTS);
+  if (!sheet) {
+    sheet = book.insertSheet(PORTS);
+    sheet.appendRow(PORT_HEADINGS);
+    sheet.setFrozenRows(1);
+  }
+  return sheet;
+}
+
 /** Keeps text as text: the sheet would run a value starting with =, +, - or @ as a formula. */
 function asText(value) {
   return typeof value === 'string' && /^[=+\-@]/.test(value) ? "'" + value : value;
@@ -207,4 +341,5 @@ function requestSheet() {
 }
 
 // Exposed for the repository's tests, which run this file in Node.
-if (typeof module !== 'undefined') module.exports = {parse, asText, searchLabel, fromTheForm, confirmation, confirmText, parseConfirmed, demandRows, FIELDS, HEADINGS};
+if (typeof module !== 'undefined') module.exports = {parse, asText, searchLabel, fromTheForm, confirmation, confirmText, parseConfirmed, demandRows, credit, given, portReport,
+  approvedRows, portSheetEdit, FIELDS, HEADINGS, PORT_HEADINGS, PORT_REPORT};

@@ -8,6 +8,8 @@ Ask for a Kenshi mod from the Steam Workshop to be covered on the [mods site](/m
 
 To ask for an RE_Kenshi mod to be ported to [MeitouClient](/meitou), paste its Workshop link and choose **Request a Meitou port**. First check [Ported mods](/meitou#ported-mods): it may already have a Meitou version, or MeitouClient may do its job already.
 
+Made a Meitou port yourself? Choose **Report a Meitou port I made** and paste your port's Workshop link. Once it is approved, it is listed in [Ported mods](/meitou#ported-mods) with the credit you give, or else its Steam author.
+
 ## How requests are handled
 
 - Send the mod's Steam Workshop link. Only Kenshi mods on the Steam Workshop can be requested, one per request. Steam is checked as you send, so the request carries the mod's title, author and last update.

@@ -128,3 +128,19 @@ test('a mod request needs only a Steam Workshop link',async({page})=>{
  await page.locator('#contact-send').click();
  await expect(page.locator('#contact-result')).toContainText('does not confirm inbox delivery');
 });
+test('a modder reports a finished port with its Workshop link and, if they like, the original',async({page})=>{
+ await page.goto(base+'/contact/mod-request');
+ await expect(page.locator('#contact-original')).toBeHidden();
+ await page.goto(base+'/contact/mod-request?topic=ported');
+ await expect(page.locator('#contact-topic')).toHaveValue('ported');
+ await expect(page.locator('label[for="contact-affected"]')).toHaveText('Steam Workshop link of your Meitou port (required)');
+ await expect(page.locator('#contact-original')).toBeVisible();await expect(page.locator('#contact-original')).toBeEnabled();
+ await page.locator('#contact-affected').fill('https://steamcommunity.com/sharedfiles/filedetails/?id=3845649561');
+ await page.locator('#contact-original').fill('https://steamcommunity.com/sharedfiles/filedetails/?id=3742288543');
+ await page.locator('#contact-send').click();
+ await expect(page.locator('#contact-result')).toContainText('does not confirm inbox delivery');
+ await page.goto(base+'/contact/mod-request?topic=ported');
+ await page.locator('#contact-topic').selectOption('port');
+ await expect(page.locator('label[for="contact-affected"]')).toHaveText('Steam Workshop link (required)');
+ await expect(page.locator('#contact-original')).toBeHidden();await expect(page.locator('#contact-original')).toBeDisabled();
+});
