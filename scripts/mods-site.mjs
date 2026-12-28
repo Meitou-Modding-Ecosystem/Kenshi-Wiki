@@ -5,7 +5,7 @@ import {join,dirname} from 'node:path';
 import {cleanBuildOutputDir,writeAssets,writeRootConfig,writeWorkerConfig,getWorkerBundleDir,readBuildOutput} from '@cloudflare/build-output-utils';
 
 /** What the mods site serves from the build: its pages, the data viewer with every mod's data, and what any page needs to show. */
-export const modsSiteFiles = ['mod-list.html', 'mods', 'fcs-viewer.html', 'fcs-viewer', '404.html', '_astro', 'fonts', 'icons', 'images', 'notices', 'favicon.ico',
+export const modsSiteFiles = ['mod-list.html', 'mods', 'fcs-viewer.html', 'research-tree.html', 'fcs-viewer', '404.html', '_astro', 'fonts', 'icons', 'images', 'notices', 'favicon.ico',
   'kenshi-logo.png', 'kenshi-wordmark.png', 'search-titles.json'];
 
 /** Whether a built file belongs to the mods site only, and leaves the wiki's package. */
