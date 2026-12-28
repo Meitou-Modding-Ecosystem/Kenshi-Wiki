@@ -23,7 +23,7 @@ MeitouClient can't load RE_Kenshi plugins directly, so each one needs a Meitou v
 
 <div data-meitou-ports></div>
 
-This list is copied once a day from the community’s [port tracking sheet](https://docs.google.com/spreadsheets/d/1h6HXRgT1MbioPtgj3enuXIdevj2JWaRU8qSz-99Haoo/edit?gid=746963385). The sheet also shows mods that are planned, partly working or not started.
+This list is updated once a day from the community’s port tracker. To ask for a mod to be ported, use the [mod request form](/contact/mod-request).
 
 ## Common questions
 
@@ -33,7 +33,7 @@ Look for the mod in [Ported mods](#ported-mods). If it says **Ported**, use the 
 
 ### What if my mod isn’t listed?
 
-Check its progress or ask for a port on the [tracking sheet](https://docs.google.com/spreadsheets/d/1h6HXRgT1MbioPtgj3enuXIdevj2JWaRU8qSz-99Haoo/edit?gid=746963385). Mod authors can follow [Does my RE_Kenshi mod need a port?](/modding/meitou/porting-re-kenshi-mods).
+Ask for a port with the [mod request form](/contact/mod-request): paste the mod’s Steam Workshop link and choose **Request a Meitou port**. Requests are counted, so the people making ports can see which mods are wanted most. Mod authors can follow [Does my RE_Kenshi mod need a port?](/modding/meitou/porting-re-kenshi-mods).
 
 ### Do ordinary Workshop mods work?
 
