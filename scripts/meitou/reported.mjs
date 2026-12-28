@@ -6,6 +6,8 @@ import {fileURLToPath} from 'node:url';
 import {parseCsv,links} from './ports.mjs';
 import {lookUpWorkshop} from '../../src/worker/contact.mjs';
 
+/** The request sheet's Approved ports tab, published to the web as CSV. PORT_REPORTS_CSV, when set, reads another. */
+export const reportsUrl='https://docs.google.com/spreadsheets/d/e/2PACX-1vQyoB3AyOAZokoHSnDJ1gzHKr9J6xmIFQz0DwGGNQZLiG-Pkhhd23_a905IHEewIjcyDKQ30JM0sIJ3/pub?gid=1261817637&single=true&output=csv';
 const dataFile=fileURLToPath(new URL('../../src/data/meitou-reported-ports.json',import.meta.url));
 const steam=id=>'https://steamcommunity.com/sharedfiles/filedetails/?id='+id;
 const plain=(value,limit)=>(value??'').normalize('NFC').replace(/[\p{Cc}\p{Cf}]+/gu,' ').replace(/\s+/g,' ').trim().slice(0,limit).trim();
@@ -77,10 +79,9 @@ export function update(previous,mods,today){
 }
 
 if(process.argv[1]===fileURLToPath(import.meta.url)){
-  const file=process.argv.find(a=>a.startsWith('--file='))?.slice(7),source=process.env.PORT_REPORTS_CSV??'';
+  const file=process.argv.find(a=>a.startsWith('--file='))?.slice(7),source=process.env.PORT_REPORTS_CSV||reportsUrl;
   let csv;
   if(file)csv=fs.readFileSync(file,'utf8');
-  else if(!source){console.log('PORT_REPORTS_CSV is not set, so no reported ports are read (docs/mod-requests.md "Port reports").');process.exit(0);}
   else{
     if(!publishedCsv(source))throw Error('PORT_REPORTS_CSV must be a Google Sheets tab published to the web as CSV.');
     const response=await fetch(source,{signal:AbortSignal.timeout(30_000)});

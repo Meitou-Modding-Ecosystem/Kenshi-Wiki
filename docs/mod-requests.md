@@ -82,9 +82,9 @@ A modder who made a Meitou port reports it with the form's **Report a Meitou por
     (no edit access, headings changed, sheet gone); a "Not written" row is tried again each run. The script's account needs edit access to
     that sheet, and `setUp` must be run again once after this change so it may open other sheets;
   - rewrites the **Approved ports** tab: each approved port's Workshop ID, original link and credit, nothing else.
-- **Wiki:** publish the Approved ports tab once (**File → Share → Publish to web**, that tab only, **Comma-separated values**) and save the
-  link as the repository variable `PORT_REPORTS_CSV` (**Settings → Secrets and variables → Actions → Variables**). The daily **Update ported
-  mods** job (`scripts/meitou/reported.mjs`) reads it, asks Steam for each port (gone or not Kenshi's: left out; Steam unreachable: last entry
+- **Wiki:** the Approved ports tab is published to the web as CSV (**File → Share → Publish to web**, that tab only, **Comma-separated
+  values**), and its link is `reportsUrl` in `scripts/meitou/reported.mjs` (the repository variable `PORT_REPORTS_CSV` overrides it). The
+  daily **Update ported mods** job (`scripts/meitou/reported.mjs`) reads it, asks Steam for each port (gone or not Kenshi's: left out; Steam unreachable: last entry
   kept), names it after the original's Workshop title or else the port's, credits the report's name or else the port's Steam author, and writes
   `src/data/meitou-reported-ports.json`. The Meitou page merges it into the sheet's list (`mergePorts`): a report completes the row that
   already has its port or original, otherwise it is added. To list an approval at once, run the job from **Actions**.

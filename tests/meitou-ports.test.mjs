@@ -2,7 +2,7 @@ import test from 'node:test';import assert from 'node:assert/strict';import fs f
 import {load} from 'cheerio';import {parse} from 'yaml';
 import {parseCsv,links,readPorts,update} from '../scripts/meitou/ports.mjs';
 import {portsHtml,mergePorts} from '../src/lib/meitou-ports.mjs';
-import {publishedCsv,readReports,scrape,collect,personaName,update as updateReported} from '../scripts/meitou/reported.mjs';
+import {reportsUrl,publishedCsv,readReports,scrape,collect,personaName,update as updateReported} from '../scripts/meitou/reported.mjs';
 const head=',Status,https://steamcommunity.com/workshop/filedetails/?id=1,Port Link,Ported By,Notes,\n';
 const steam=id=>'https://steamcommunity.com/sharedfiles/filedetails/?id='+id;
 test('CSV cells keep quoted commas, quotes and line breaks',()=>{
@@ -60,7 +60,7 @@ test('site pages send port requests to the request form, not the tracking sheet'
 const published='https://docs.google.com/spreadsheets/d/e/2PACX-1vTabcdefghijklmnopqrstuvwxyz/pub?gid=1&single=true&output=csv';
 const kenshi=(title,creator='76561198000000001')=>({found:true,kenshi:true,title,creator});
 test('the approved ports are read only from a published Google Sheets CSV',()=>{
- assert.ok(publishedCsv(published));
+ assert.ok(publishedCsv(published));assert.ok(publishedCsv(reportsUrl));
  for(const link of ['http://docs.google.com/spreadsheets/d/e/2PACX-1vTabcdefghijklmnopqrstuvwxyz/pub?output=csv','https://docs.google.com.evil.example/spreadsheets/d/e/2PACX-1vTabcdefghijklmnopqrstuvwxyz/pub?output=csv',
   'https://docs.google.com/spreadsheets/d/1h6HXRgT1MbioPtgj3enuXIdevj2JWaRU8qSz-99Haoo/export?format=csv',published.replace('output=csv','output=html'),'',undefined])assert.equal(publishedCsv(link),false,String(link));
 });
