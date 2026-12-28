@@ -2,6 +2,8 @@
 import {mods} from '../lib/fcs-mods.mjs';
 import {sitesOf} from '../lib/sites.mjs';
 // A published wiki keeps no mod data: a tree with mods opens on the mods site (docs/mods-site.md).
+// The mods to add, by name A to Z (the list in fcs-mods.mjs is in the order they came to the wiki).
+const byName=[...mods].sort((a,b)=>a.name.localeCompare(b.name,'en',{sensitivity:'base'}));
 const modsSite=sitesOf(import.meta.env.WIKI_RELEASE_TARGET?.trim())?.mods ?? '';
 import '../styles/research-tree.css';
 ---
@@ -11,7 +13,7 @@ import '../styles/research-tree.css';
     <div class="rt-mods">
       <label for="rt-mod-search">Add mods</label>
       <input type="search" id="rt-mod-search" autocomplete="off" placeholder="Find a mod" aria-controls="rt-mod-list"/>
-      <ul id="rt-mod-list" class="rt-mod-list">{mods.map(mod=><li data-name={mod.name.toLowerCase()+' '+mod.short.toLowerCase()}><label><input type="checkbox" value={mod.id}/> {mod.name}</label></li>)}</ul>
+      <ul id="rt-mod-list" class="rt-mod-list">{byName.map(mod=><li data-name={mod.name.toLowerCase()+' '+mod.short.toLowerCase()}><label><input type="checkbox" value={mod.id}/> {mod.name}</label></li>)}</ul>
     </div>
     <div class="rt-order">
       <h2 id="load-order">Load order</h2>

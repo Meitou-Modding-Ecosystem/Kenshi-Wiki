@@ -1,7 +1,7 @@
 # Research tree
 
-`/research-tree` shows the research tree that the base game and a chosen set of mods make together, in the order they load, laid out as
-MeitouClient's research tab lays it out. Its text is `src/content/site/research-tree.md`; the data viewer links to it at the top
+`/research-tree` shows the research tree that the base game and a chosen set of mods (picked from a list A to Z) make together, in the order
+they load, laid out as MeitouClient's research tab lays it out. Its text is `src/content/site/research-tree.md`; the data viewer links to it at the top
 (`#fcs-research`, which carries the mod shown).
 
 ## Address
