@@ -23,7 +23,7 @@ MeitouClient can't load RE_Kenshi plugins directly, so each one needs a Meitou v
 
 <div data-meitou-ports></div>
 
-This list is updated once a day from the community’s port tracker and from ports their makers have reported. To ask for a mod to be ported, use the [mod request form](/contact/mod-request?topic=port).
+This list keeps every entry of the community’s port tracker, retired in December 2026, and adds ports their makers have reported, once a day. To ask for a mod to be ported, use the [mod request form](/contact/mod-request?topic=port).
 
 ## Common questions
 

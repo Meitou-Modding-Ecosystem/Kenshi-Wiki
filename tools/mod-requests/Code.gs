@@ -2,8 +2,8 @@
 // Install: Extensions → Apps Script in a new Google Sheet, paste this file, run setUp once and allow it to read your Gmail and edit the sheet.
 // It keeps no reply addresses: those stay in the emails, so you can answer from Gmail. A requester who gave one is sent a confirm link from this
 // sheet's Google account (at most one a day per address), and the Demand tab counts each confirmed person once per mod.
-// Port reports (modders saying they made a Meitou port) go to the Port reports tab. Set one's Decision to Approved: the script then tries to
-// add it to the community port sheet, and lists it on the Approved ports tab, which the wiki reads once it is published (docs/mod-requests.md).
+// Port reports (modders saying they made a Meitou port) go to the Port reports tab. Set one's Decision to Approved: the script then lists it
+// on the Approved ports tab, which the wiki reads once it is published (docs/mod-requests.md).
 
 const SHEET = 'Requests';
 const DEMAND = 'Demand';
@@ -26,10 +26,10 @@ const PORT_HEADINGS = ['Received', 'Reference', 'Port Workshop ID', 'Port title'
 const APPROVED_HEADINGS = ['Port Workshop ID', 'Original link', 'Ported by'];
 const DECISIONS = ['To decide', 'Approved', 'Declined'];
 /**
- * The community port sheet the wiki also reads (scripts/meitou/ports.mjs). It isn't the owner's: an approved port is added only where this
- * Google account may edit it, and the result is noted on its row. Empty it to stop trying.
+ * A community port sheet to add approved ports to as well, where this Google account may edit it; the result is noted on the report's row.
+ * Empty: the community sheet was retired on 2026-12-28, and the wiki keeps its final list.
  */
-const PORT_SHEET = '1h6HXRgT1MbioPtgj3enuXIdevj2JWaRU8qSz-99Haoo';
+const PORT_SHEET = '';
 const PORT_SHEET_TAB = 'Remaining';
 
 /** Makes the sheet and its headings, and files new requests every 15 minutes. Run it once. */
@@ -217,8 +217,8 @@ function credit(body) {
 }
 
 /**
- * Every 15 minutes: tries to add each approved port to the community port sheet (once it worked, never again) and rewrites the Approved
- * ports tab the wiki reads.
+ * Every 15 minutes: rewrites the Approved ports tab the wiki reads, and, while PORT_SHEET names a sheet, tries to add each approved port
+ * to it (once it worked, never again).
  */
 function listApprovedPorts() {
   const sheet = portSheet();

@@ -44,8 +44,8 @@ What it trusts:
 - Reply addresses stay in the emails and never go into the sheet; a requester appears there only as a code (below).
 - A confirmation email counts only with the same checks, and only its two fixed lines are read.
 
-The community port sheet the Meitou page reads (`meitou-ports.yml`) isn't the owner's, so requests never write to it; only an approved port report
-tries to (below).
+The community port sheet was retired on 2026-12-28. Its final list is `src/data/meitou-ports.json`, made from an export that kept each cell's
+link target (`scripts/meitou/ports.mjs --file=<export.csv>` reads one); nothing reads or writes the sheet any more.
 
 ## Counting people
 
@@ -65,7 +65,7 @@ Each mod's **Demand** row counts its requests and the people who confirmed one, 
 
 - **Viewer data and pages:** run `Add-WikiMod` on the PC with the game, which downloads the item with anonymous SteamCMD, exports it and opens a pull
   request into `beta`. Then set the row to Done.
-- **Meitou port:** the request form is where readers ask for an RE_Kenshi mod to be ported (the Meitou page and the MeitouClient pages send them here, not to the community port sheet). Pass wanted ports on to the people who make them; scripts/meitou/ports.mjs still reads the port sheet for the Ported mods list.
+- **Meitou port:** the request form is where readers ask for an RE_Kenshi mod to be ported (the Meitou page and the MeitouClient pages send them here). Pass wanted ports on to the people who make them; finished ports come back as port reports (below).
 
 ## Port reports
 
@@ -77,16 +77,12 @@ A modder who made a Meitou port reports it with the form's **Report a Meitou por
   adds `Original link` and `Original title` lines. A report is not counted and gets no confirm link.
 - **Sheet:** `Code.gs` files it on the **Port reports** tab with Decision **To decide**. Set it to **Approved** (edit the credit first if it
   needs it). Every 15 minutes the script then:
-  - tries to add it to the community port sheet's `Remaining` tab (`PORT_SHEET` in `Code.gs`; empty it to stop): marks the original's row
-    Ported and fills its empty port link and credit, or adds a row. The **Port sheet** column says what happened, or why nothing was written
-    (edit access removed, headings changed, sheet gone); a "Not written" row is tried again each run. Anyone with the link can edit that
-    sheet, so no access needs granting; `setUp` must be run again once after this change so the script may open other sheets;
+  - only while `PORT_SHEET` in `Code.gs` names a sheet laid out like the retired community sheet (empty since it was retired): adds the port
+    there, marking the original's row Ported or adding a row, and notes the result in the **Port sheet** column;
   - rewrites the **Approved ports** tab: each approved port's Workshop ID, original link and credit, nothing else.
 - **Wiki:** the Approved ports tab is published to the web as CSV (**File → Share → Publish to web**, that tab only, **Comma-separated
   values**), and its link is `reportsUrl` in `scripts/meitou/reported.mjs` (the repository variable `PORT_REPORTS_CSV` overrides it). The
   daily **Update ported mods** job (`scripts/meitou/reported.mjs`) reads it, asks Steam for each port (gone or not Kenshi's: left out; Steam unreachable: last entry
   kept), names it after the original's Workshop title or else the port's, credits the report's name or else the port's Steam author, and writes
-  `src/data/meitou-reported-ports.json`. The Meitou page merges it into the sheet's list (`mergePorts`): a report completes the row that
+  `src/data/meitou-reported-ports.json`. The Meitou page merges it into the retired sheet's final list (`mergePorts`): a report completes the row that
   already has its port or original, otherwise it is added. To list an approval at once, run the job from **Actions**.
-- The two sources are read in separate steps: if the community sheet is taken down or its layout changes, the reported ports still update,
-  and the run is marked failed so it is noticed.

@@ -38,7 +38,6 @@
 .ports-filter output {color:var(--quiet);font-size:15px}
 .utility-article .ports-table {max-width:70rem;max-height:32rem;overflow:auto;border-block:1px solid var(--edge)}
 .utility-article .ports-table thead th {position:sticky;top:0;background:var(--chrome)}
-.ports-note {display:block;font-size:14px}
 .hatnote {font-style:italic;color:var(--quiet)}
 .ports-table td:nth-child(2) {white-space:nowrap}
 .utility-article .settings-table {max-width:78rem}
