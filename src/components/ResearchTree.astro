@@ -1,0 +1,36 @@
+---
+import {mods} from '../lib/fcs-mods.mjs';
+import {sitesOf} from '../lib/sites.mjs';
+// A published wiki keeps no mod data: a tree with mods opens on the mods site (docs/mods-site.md).
+// The mods to add, by name A to Z (the list in fcs-mods.mjs is in the order they came to the wiki).
+const byName=[...mods].sort((a,b)=>a.name.localeCompare(b.name,'en',{sensitivity:'base'}));
+const modsSite=sitesOf(import.meta.env.WIKI_RELEASE_TARGET?.trim())?.mods ?? '';
+import '../styles/research-tree.css';
+---
+<section class="rt" id="research-tree" aria-label="Research tree" data-mods-site={modsSite} data-pagefind-ignore>
+  <noscript><p class="utility-note">The research tree needs JavaScript.</p></noscript>
+  <div class="rt-setup" hidden>
+    <div class="rt-mods">
+      <label for="rt-mod-search">Add mods</label>
+      <input type="search" id="rt-mod-search" autocomplete="off" placeholder="Find a mod" aria-controls="rt-mod-list"/>
+      <ul id="rt-mod-list" class="rt-mod-list">{byName.map(mod=><li data-name={mod.name.toLowerCase()+' '+mod.short.toLowerCase()}><label><input type="checkbox" value={mod.id}/> {mod.name}</label></li>)}</ul>
+    </div>
+    <div class="rt-order">
+      <h2 id="load-order">Load order</h2>
+      <p class="rt-hint">The base game loads first, then these from top to bottom. Where two change the same value, the lower one wins. Drag a mod, or use its arrows, to move it.</p>
+      <ol id="rt-order" class="rt-order-list"><li class="rt-base">Base game</li></ol>
+    </div>
+  </div>
+  <div class="rt-bar" hidden>
+    <label for="rt-search">Find research</label>
+    <input type="search" id="rt-search" autocomplete="off" placeholder="Research, building or item"/>
+    <output id="rt-count" for="rt-search"></output>
+  </div>
+  <nav class="rt-categories" id="rt-categories" aria-label="Research categories" hidden></nav>
+  <p class="rt-status" id="rt-status" role="status"></p>
+  <div class="rt-main" hidden>
+    <div class="rt-canvas" id="rt-canvas" role="region" aria-label="Research tree" tabindex="0"></div>
+    <aside class="rt-dossier" id="rt-dossier" aria-live="polite"></aside>
+  </div>
+</section>
+<script>import '../scripts/research-tree.js';</script>

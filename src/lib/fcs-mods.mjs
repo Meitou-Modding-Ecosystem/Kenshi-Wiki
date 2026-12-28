@@ -15,11 +15,13 @@ export const mods = [
     found: 0.3,
     under: ['Kaizo Expanded.mod', 'Universal Wasteland Expansion.mod', 'UWE - Kaizo Compatibility Patch.mod']},
   {id: 'genesis', name: 'Kenshi Genesis', short: 'Genesis', author: 'Atlas', file: 'Genesis.mod', workshop: '2228579107', updated: '2023-07-05', page: '/mods/kenshi-genesis'},
+  {id: 'new-weapons-dissemination-mod', name: 'New Weapons Dissemination Mod', short: 'New Weapons Dissemination Mod', author: 'ikahurula', file: 'New Weapons Dissemination Mod.mod', workshop: '1552374986', updated: '2023-01-12', page: '/mods/new-weapons-dissemination-mod'},
 ];
 // Code mods: a page each, with no viewer data (their few records show nothing; what they do is in code).
 export const codeMods = [
   {id: 'supply-lines', name: "PZA's Supply Lines", author: 'PZA', workshop: '3853017634', updated: '2026-12-25', page: '/mods/supply-lines'},
   {id: 'dustlife', name: 'Dustlife', author: 'PZA', workshop: '3861739608', updated: '2026-12-25', page: '/mods/dustlife'},
+  {id: 'leaf', name: "PZA's LEAF", author: 'PZA', workshop: '3846717847', updated: '2026-12-26', page: '/mods/leaf'},
 ];
 export const modById = id => mods.find(mod => mod.id === id) ?? codeMods.find(mod => mod.id === id);
 export const workshopUrl = mod => 'https://steamcommunity.com/sharedfiles/filedetails/?id=' + mod.workshop;

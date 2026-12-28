@@ -8,6 +8,7 @@
 .mod-kind.changed {color:#8a5a12}
 :root[data-theme=dark] .mod-kind.new {color:#8fd19c}
 :root[data-theme=dark] .mod-kind.changed {color:#e8b867}
+.utility-prose pre {overflow-x:auto;max-width:100%;padding:10px 12px;border:1px solid var(--edge);border-radius:2px;background:var(--cell);font-size:15px;line-height:1.5}
 .mod-tools {display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:6px 0}
 .mod-tools input,.mod-tools select {font:inherit;min-height:38px;padding:4px 8px;border:1px solid var(--strong);border-radius:2px;background:var(--cell);color:var(--text)}
 .mod-tools output {color:var(--quiet);font-size:14px}

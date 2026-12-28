@@ -1,9 +1,11 @@
-import {typeLabels,articleTypes} from '../lib/fcs-types.mjs';
+import {typeLabels,articleTypes,sortedTypeGroups} from '../lib/fcs-types.mjs';
 import {search,articleFor,colour} from '../lib/fcs-search.mjs';
 import {placeInPack,readPack} from '../lib/fcs-packs.mjs';
 import {mods,workshopUrl} from '../lib/fcs-mods.mjs';
 import {loadTitles} from './title-search.js';
+import {mapElement,enableMapSizes} from '../lib/world-map.mjs';
 
+enableMapSizes();
 const page = 120, listed = 24;
 const form = document.querySelector('#fcs-search'), query = document.querySelector('#fcs-query'), typeSelect = document.querySelector('#fcs-type'), modSelect = document.querySelector('#fcs-mod');
 const status = document.querySelector('#fcs-status'), view = document.querySelector('#fcs-view'), types = document.querySelector('#fcs-types');
@@ -136,7 +138,7 @@ async function showEntry(id, ticket) {
   const article = el('p', {class: 'fcs-article', hidden: true});
   view.replaceChildren(...modBanner(), crumbs(type), el('h2', {tabindex: '-1', id: 'entry'}, row[1] || row[0], mod ? [' ', el('span', {class: 'fcs-mod-tag'}, mod.short)] : null),
     el('p', {class: 'fcs-facts'}, typeLabels[type], ' · ID ', el('code', {}, id), ' · from ', entry.files.join(', '), mod ? ' · ' + kindOf(row) : null), article,
-    ...[mod ? changes(row, entry) : null, mod ? otherMods(id, also) : null, mod ? foundAt(row, entry) : null, pictures(row, entry), mod && row[4] ? null : values(entry), linked(entry), removedLinks(entry), placed(entry), from(entry)].filter(Boolean));
+    ...[mod ? changes(row, entry) : null, mod ? otherMods(id, also) : null, pictures(row, entry), mod ? foundAt(row, entry) : null, mod && row[4] ? null : values(entry), linked(entry), removedLinks(entry), placed(entry), from(entry)].filter(Boolean));
   document.title = (row[1] || row[0]) + ' · ' + pageTitle;
   if (articleTypes.has(type) && !mod) loadTitles().then(titles => {
     const path = articleFor(row[1], titles);
@@ -264,7 +266,11 @@ function foundAt(row, entry) {
   const own = typeOf(row) === 'Town' && where(row[0]);
   if (!towns.length && !own) return null;
   const item = ([town, squad, how]) => el('li', {}, link(town), where(town) ? ' (' + where(town) + ')' : '', ', ' + foundHow[how] + ' ', link(squad));
-  return section(own ? 'Where it is' : 'Found at', own ? el('p', {}, own[0].toUpperCase() + own.slice(1) + '.') : null, towns.length ? el('ul', {class: 'fcs-found'}, towns.map(item)) : null);
+  // The world map marks the place, or each town it is found at, with a close-up of the first (src/lib/world-map.mjs).
+  const marked = own ? [row[0]] : [...new Set(towns.map(([town]) => town))];
+  const marks = marked.map(town => ({xz: index.at?.[town], name: name(town), href: entryUrl(town)}));
+  const map = mapElement(marks, {label: own ? name(row[0]) : marked.length > 1 ? 'a town where it is found' : name(marked[0]), closeUp: true});
+  return section(own ? 'Where it is' : 'Found at', own ? el('p', {}, own[0].toUpperCase() + own.slice(1) + '.') : null, towns.length ? el('ul', {class: 'fcs-found'}, towns.map(item)) : null, map);
 }
 function placeText(place) {
   if (!place) return '';
@@ -293,6 +299,7 @@ async function show({focus = false, top = 0} = {}) {
   const modsSite = document.querySelector('#fcs-viewer').dataset.modsSite;
   if (mod && modsSite && location.origin !== modsSite) { location.replace(modsSite + location.pathname + location.search + location.hash); return; }
   if (modSelect) modSelect.value = mod?.id ?? '';
+  researchLink();
   if (document.activeElement !== query) query.value = text;
   typeSelect.value = type;
   const home = !id && !text && !type && !mod;
@@ -314,14 +321,23 @@ async function show({focus = false, top = 0} = {}) {
   scroller.scrollTop = top;
 }
 
+/** The research tree button opens the tree with the mod shown, if any. */
+function researchLink() {
+  const link = document.querySelector('#fcs-research');
+  if (link) link.href = '/research-tree' + (mod ? '?mods=' + mod.id : '');
+}
+
 /** A mod's types, each with how many entries the mod adds or changes. */
 function showModTypes() {
   const counts = new Map();
   for (const row of index.records) { const c = counts.get(row[2]) ?? [0, 0]; c[row[4] ? 1 : 0]++; counts.set(row[2], c); }
   status.textContent = count.format(index.records.length) + ' entries';
-  const tiles = index.types.map((type, i) => el('li', {}, el('a', {class: 'fcs-tile', href: listUrl(type)}, el('span', {class: 'fcs-name'}, typeLabels[type]),
-    el('span', {class: 'fcs-note'}, count.format(counts.get(i)?.[0] ?? 0) + ' new · ' + count.format(counts.get(i)?.[1] ?? 0) + ' changed'))));
-  view.replaceChildren(...modBanner(), el('h2', {tabindex: '-1', id: 'entries'}, mod.name), el('ul', {class: 'fcs-tiles'}, tiles));
+  const tile = type => { const i = index.types.indexOf(type); return el('li', {}, el('a', {class: 'fcs-tile', href: listUrl(type)}, el('span', {class: 'fcs-name'}, typeLabels[type]),
+    el('span', {class: 'fcs-note'}, count.format(counts.get(i)?.[0] ?? 0) + ' new · ' + count.format(counts.get(i)?.[1] ?? 0) + ' changed'))); };
+  // Under the base game's group headings, A to Z within each group (fcs-types.mjs).
+  const groups = sortedTypeGroups.map(([title, types]) => [title, types.map(([type]) => type).filter(type => index.types.includes(type))]).filter(([, types]) => types.length);
+  const sections = groups.map(([title, types]) => el('section', {class: 'fcs-group'}, el('h3', {id: 'group-' + title.toLowerCase().replace(/[^a-z]+/g, '-')}, title), el('ul', {class: 'fcs-tiles'}, types.map(tile))));
+  view.replaceChildren(...modBanner(), el('h2', {tabindex: '-1', id: 'entries'}, mod.name), ...sections);
   document.title = mod.name + ' · ' + pageTitle;
 }
 

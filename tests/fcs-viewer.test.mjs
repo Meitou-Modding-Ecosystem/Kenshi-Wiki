@@ -134,3 +134,11 @@ test('a weapon drawn in the finish all are shown with says whose it is, and come
   assert.equal(weaponCaption({manufacturer: 'Edgewalkers', modelName: 'Edge Type 1'}), 'Edgewalkers: Edge Type 1');
   assert.deepEqual(ordered('Weapon', [['sheath', 'a'], ['bare sword', 'b'], ["Shown with Ancient's finish", 'c']]), [["Shown with Ancient's finish", 'c'], ['sheath', 'a']]);
 });
+test('each type group lists its types A to Z, and no type is lost',async()=>{
+ const {typeGroups,sortedTypeGroups}=await import('../src/lib/fcs-types.mjs');
+ for(const [i,[title,types]] of sortedTypeGroups.entries()){
+  assert.equal(title,typeGroups[i][0]);
+  assert.deepEqual(types.map(t=>t[1]),[...types.map(t=>t[1])].sort((a,b)=>a.localeCompare(b,'en')));
+  assert.deepEqual(new Set(types.map(t=>t[0])),new Set(typeGroups[i][1].map(t=>t[0])));
+ }
+});
