@@ -3,6 +3,9 @@ const form=document.querySelector('#contact-form');
 if(form){
   const send=form.querySelector('#contact-send'),result=form.querySelector('#contact-result'),availability=form.querySelector('#contact-availability');
   let widget=null,token='',busy=false;
+  // A link can choose the topic, as /contact/mod-request?topic=port does from the Meitou pages.
+  const topic=form.elements.namedItem('topic'),asked=new URLSearchParams(location.search).get('topic');
+  if(topic&&[...topic.options].some(o=>o.value===asked))topic.value=asked;
   function show(message,errors={}){
     result.replaceChildren();const p=document.createElement('p');p.textContent=message;result.append(p);
     for(const el of form.querySelectorAll('.field-error')){el.hidden=true;el.textContent='';}

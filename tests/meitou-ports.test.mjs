@@ -42,3 +42,10 @@ test('the saved list is valid and the daily job proposes it to beta, never pushi
  const read=steps.findIndex(s=>s.id==='sheet'),bot=steps.findIndex(s=>s.id==='bot');assert.ok(read>0&&read<bot);
  assert.deepEqual(steps.filter(s=>JSON.stringify(s).includes('steps.bot.outputs.token')),[steps.at(-1)]);
 });
+test('site pages send port requests to the request form, not the tracking sheet',()=>{
+ const pages=['meitou.md','meitouclient/index.md','meitouclient/obsolete-mods.md'].map(p=>fs.readFileSync('src/content/site/'+p,'utf8'));
+ for(const text of pages){
+  assert.doesNotMatch(text,/docs\.google\.com\/spreadsheets/);
+  assert.match(text,/\]\(\/contact\/mod-request\?topic=port\)/);
+ }
+});

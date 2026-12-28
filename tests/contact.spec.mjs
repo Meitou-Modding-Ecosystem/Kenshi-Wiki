@@ -109,6 +109,12 @@ test('verification arriving after the timeout recovers once without losing the d
   await expect(page.locator('#contact-result')).toContainText('Accepted for forwarding');
  }finally{release();}
 });
+test('a port request link opens the form on Request a Meitou port',async({page})=>{
+ await page.goto(base+'/contact/mod-request?topic=port');
+ await expect(page.locator('#contact-topic')).toHaveValue('port');
+ await page.goto(base+'/contact/mod-request?topic=nonsense');
+ await expect(page.locator('#contact-topic')).toHaveValue('any');
+});
 test('a mod request needs only a Steam Workshop link',async({page})=>{
  await page.goto(base+'/contact/mod-request');
  await expect(page.locator('#contact-send')).toBeEnabled();
