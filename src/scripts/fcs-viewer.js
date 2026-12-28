@@ -1,4 +1,4 @@
-import {typeLabels,articleTypes} from '../lib/fcs-types.mjs';
+import {typeLabels,articleTypes,sortedTypeGroups} from '../lib/fcs-types.mjs';
 import {search,articleFor,colour} from '../lib/fcs-search.mjs';
 import {placeInPack,readPack} from '../lib/fcs-packs.mjs';
 import {mods,workshopUrl} from '../lib/fcs-mods.mjs';
@@ -319,9 +319,12 @@ function showModTypes() {
   const counts = new Map();
   for (const row of index.records) { const c = counts.get(row[2]) ?? [0, 0]; c[row[4] ? 1 : 0]++; counts.set(row[2], c); }
   status.textContent = count.format(index.records.length) + ' entries';
-  const tiles = index.types.map((type, i) => el('li', {}, el('a', {class: 'fcs-tile', href: listUrl(type)}, el('span', {class: 'fcs-name'}, typeLabels[type]),
-    el('span', {class: 'fcs-note'}, count.format(counts.get(i)?.[0] ?? 0) + ' new · ' + count.format(counts.get(i)?.[1] ?? 0) + ' changed'))));
-  view.replaceChildren(...modBanner(), el('h2', {tabindex: '-1', id: 'entries'}, mod.name), el('ul', {class: 'fcs-tiles'}, tiles));
+  const tile = type => { const i = index.types.indexOf(type); return el('li', {}, el('a', {class: 'fcs-tile', href: listUrl(type)}, el('span', {class: 'fcs-name'}, typeLabels[type]),
+    el('span', {class: 'fcs-note'}, count.format(counts.get(i)?.[0] ?? 0) + ' new · ' + count.format(counts.get(i)?.[1] ?? 0) + ' changed'))); };
+  // Under the base game's group headings, A to Z within each group (fcs-types.mjs).
+  const groups = sortedTypeGroups.map(([title, types]) => [title, types.map(([type]) => type).filter(type => index.types.includes(type))]).filter(([, types]) => types.length);
+  const sections = groups.map(([title, types]) => el('section', {class: 'fcs-group'}, el('h3', {id: 'group-' + title.toLowerCase().replace(/[^a-z]+/g, '-')}, title), el('ul', {class: 'fcs-tiles'}, types.map(tile))));
+  view.replaceChildren(...modBanner(), el('h2', {tabindex: '-1', id: 'entries'}, mod.name), ...sections);
   document.title = mod.name + ' · ' + pageTitle;
 }
 
