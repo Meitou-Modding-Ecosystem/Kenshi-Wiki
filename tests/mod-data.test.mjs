@@ -115,6 +115,23 @@ for (const mod of mods) {
     for (const place of Object.values(index.places)) if (place) assert.ok(baseIds.has(place[0]), place[0]);
   });
 
+  test(mod.name + ': each placed town’s position on the world map agrees with the distance and direction its page gives', () => {
+    assert.ok(index.at, 'index.json has positions');
+    // Positions are rounded to a world unit, so a distance may round the other way at a tenth of a kilometre's edge. A landmark's position is
+    // the one it has with the mod, which can move a base game town.
+    for (const [town, xz] of Object.entries(index.at)) {
+      const told = index.places[town];
+      if (!told) continue;
+      assert.ok(index.at[told[0]], town + ': its landmark ' + told[0] + ' has a position');
+      if (told.length > 1) assert.ok(Math.abs(Math.hypot(xz[0] - index.at[told[0]][0], xz[1] - index.at[told[0]][1]) / 10000 - told[1]) <= 0.051, town);
+    }
+    // A town whose position could not be read again from its level files keeps only its written place: at most 1 in 200.
+    const placed = Object.keys(index.at).length, told = Object.keys(index.places).length;
+    assert.ok(placed >= told * 0.995, placed + ' of ' + told + ' places on the map');
+    for (const [id, xz] of Object.entries(page.at ?? {})) assert.deepEqual(xz, index.at[id], id);
+    for (const row of page.tables.settlements) if (index.at[row[0]]) assert.ok(page.at?.[row[0]], row[0] + ' ' + row[1]);
+  });
+
   test(mod.name + ': what characters say is left out, every picture it names is in the pictures folder, and it has no model files', () => {
     for (const type of ['DialogueLine', 'DialogAction', 'WordSwaps']) assert.ok(!index.types.includes(type));
     const exists = name => fs.existsSync('public/fcs-viewer/pictures/' + name + '.webp');

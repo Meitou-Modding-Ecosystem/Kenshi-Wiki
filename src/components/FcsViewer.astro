@@ -6,6 +6,7 @@ import {sitesOf} from '../lib/sites.mjs';
 // A published wiki keeps no mod data: a mod's entries open on the mods site (docs/mods-site.md).
 const modsSite=sitesOf(import.meta.env.WIKI_RELEASE_TARGET?.trim())?.mods ?? '';
 import '../styles/fcs.css';
+import '../styles/world-map.css';
 const number=new Intl.NumberFormat('en');
 const groups=typeGroups.map(([title,types])=>[title,types.filter(([type])=>data.counts[type])]);
 ---

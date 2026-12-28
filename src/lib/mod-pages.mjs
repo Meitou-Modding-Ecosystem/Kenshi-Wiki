@@ -6,6 +6,7 @@ import fu from '../data/mods/fu.json' with {type: 'json'};
 import kuo from '../data/mods/kuo.json' with {type: 'json'};
 import genesis from '../data/mods/genesis.json' with {type: 'json'};
 import {modById,mods,codeMods,workshopUrl} from './fcs-mods.mjs';
+import {mapHtml} from './world-map.mjs';
 
 const data = {uwe, kaizo, ser, fu, kuo, genesis};
 const number = new Intl.NumberFormat('en');
@@ -59,8 +60,15 @@ export function tableHtml(mod, mine, name, href, list = name) {
     columns.map(([, at, kind]) => '<td' + (kind === 'number' ? ' class="num"' : '') + '>' + cell(row[at], kind, viewer) + '</td>').join('') + '</tr>').join('');
   const changed = rows.filter(row => row[2]).length;
   // Left out of the wiki's search: a search for a base game place or item should find its own page, not every mod table that names it.
-  return '<div class="mod-table" data-pagefind-ignore data-mod-list="' + escape(list) + '"><p class="mod-table-count">' + number.format(rows.length - changed) + ' new, ' + number.format(changed) +
+  return placesMap(mod, mine, name, rows, viewer) + '<div class="mod-table" data-pagefind-ignore data-mod-list="' + escape(list) + '"><p class="mod-table-count">' + number.format(rows.length - changed) + ' new, ' + number.format(changed) +
     ' changed from the base game.</p><table><thead><tr>' + head + '</tr></thead><tbody>' + body + '</tbody></table></div>';
+}
+
+/** Over the settlements table, the world map with an X for each of them that the level files place (`at`, scripts/mod-data/build.mjs). */
+function placesMap(mod, mine, name, rows, viewer) {
+  if (name !== 'settlements' || !mine.at) return '';
+  const marks = rows.filter(row => mine.at[row[0]]).map(row => ({xz: mine.at[row[0]], name: row[1], href: viewer(row[0]), id: row[0]}));
+  return mapHtml(marks, {label: 'a place in ' + mod.short});
 }
 
 /** One file of a set of mods: what it adds and changes, as a table. */

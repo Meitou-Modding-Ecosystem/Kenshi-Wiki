@@ -3,6 +3,7 @@
 import UtilityArticle from './UtilityArticle.astro';
 import {modById,workshopUrl} from '../lib/fcs-mods.mjs';
 import '../styles/mods.css';
+import '../styles/world-map.css';
 const {id}=Astro.props;
 const mod=modById(id);
 const updated=new Date(mod.updated+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});

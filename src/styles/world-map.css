@@ -1,0 +1,20 @@
+/* The world map (src/lib/world-map.mjs): the picture, the base game's cities named, an X for each place marked. */
+.world-map {margin:12px 0}
+.world-map-frames {display:grid;grid-template-columns:minmax(0,1fr);gap:10px;max-width:640px}
+.world-map.with-close-up .world-map-frames {grid-template-columns:minmax(0,3fr) minmax(0,2fr);max-width:none}
+.world-map-frame {position:relative;aspect-ratio:1;overflow:hidden;border:1px solid var(--edge);border-radius:2px;background:#6f8784}
+.world-map-frame > img {position:absolute;left:0;top:0;width:100%;height:auto;max-width:none}
+.world-map-town {position:absolute;transform:translate(6px,-50%);color:#fff;font-size:11px;line-height:1;white-space:nowrap;text-shadow:0 0 2px #000,0 0 3px #000;pointer-events:none}
+.world-map-town::before {content:"";position:absolute;left:-8px;top:50%;width:5px;height:5px;margin-top:-2.5px;border-radius:50%;background:#f3e6c4;box-shadow:0 0 0 1px #000}
+.world-map-close .world-map-town {display:none}
+.world-map-mark {position:absolute;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:2px}
+.world-map-mark::before,.world-map-mark::after {content:"";position:absolute;left:50%;top:-1px;width:4px;height:20px;margin-left:-2px;background:#d8261e;box-shadow:0 0 0 1.5px #1a0c08;transform:rotate(45deg)}
+.world-map-mark::after {transform:rotate(-45deg)}
+.world-map-mark:hover::before,.world-map-mark:hover::after,.world-map-mark:focus-visible::before,.world-map-mark:focus-visible::after {background:#ffd34d}
+.world-map-mark:focus-visible {outline:2px solid #ffd34d;outline-offset:2px}
+.world-map-close .world-map-mark {width:30px;height:30px;margin:-15px 0 0 -15px}
+.world-map-close .world-map-mark::before,.world-map-close .world-map-mark::after {height:32px;width:6px;margin-left:-3px}
+.world-map figcaption {margin-top:4px;color:var(--quiet);font-size:14px}
+@media(max-width:640px){.world-map.with-close-up .world-map-frames{grid-template-columns:minmax(0,1fr)}.world-map-town{font-size:9px}}
+.world-map.many .world-map-mark {width:10px;height:10px;margin:-5px 0 0 -5px}
+.world-map.many .world-map-mark::before,.world-map.many .world-map-mark::after {top:-1px;width:3px;height:12px;margin-left:-1.5px;box-shadow:0 0 0 1px #1a0c08}
