@@ -31,7 +31,9 @@ test('sheet text cannot add markup to the page',()=>{
  assert.equal($('img,b').length,0);assert.equal($('tbody th').text(),'<img src=x onerror=alert(1)>');
 });
 test('the saved list is valid and the daily job proposes it to beta, never pushing to a protected branch',()=>{
- const saved=JSON.parse(fs.readFileSync('src/data/meitou-ports.json','utf8'));assert.ok(saved.mods.length);
+ // The retired community sheet's final list: all 124 of its entries stay, and nothing links back to the sheet.
+ const saved=JSON.parse(fs.readFileSync('src/data/meitou-ports.json','utf8'));assert.equal(saved.mods.length,124);
+ assert.doesNotMatch(portsHtml(saved),/docs\.google\.com|sheet note/);
  for(const mod of saved.mods){assert.ok(['Ported','Built in'].includes(mod.status));for(const url of [...mod.original,...mod.port])assert.deepEqual(links(url),[url]);}
  const flow=parse(fs.readFileSync('.github/workflows/meitou-ports.yml','utf8'));assert.equal(flow.on.schedule.length,1);assert.equal(flow.on.pull_request,undefined);
  assert.deepEqual(flow.permissions,{contents:'read'});
@@ -43,8 +45,9 @@ test('the saved list is valid and the daily job proposes it to beta, never pushi
  const read=steps.findIndex(s=>s.id==='sheet'),bot=steps.findIndex(s=>s.id==='bot');assert.ok(read>0&&read<bot);
  const open=steps.findIndex(s=>s.name==='Open the pull request');assert.ok(open>bot);
  assert.deepEqual(steps.filter(s=>JSON.stringify(s).includes('steps.bot.outputs.token')),[steps[open]]);
- // Either source may fail without stopping the other's update; a failure still turns the run red, after the pull request.
- for(const id of ['community','reports']){const i=steps.findIndex(s=>s.id===id);assert.ok(i>0&&i<read);assert.equal(steps[i]['continue-on-error'],true);}
+ // The retired community sheet is no longer read; a failed report read still turns the run red, after the pull request.
+ const reports=steps.findIndex(s=>s.id==='reports');assert.ok(reports>0&&reports<read);assert.equal(steps[reports]['continue-on-error'],true);
+ assert.doesNotMatch(commands,/ports\.mjs/);assert.doesNotMatch(JSON.stringify(flow),/docs\.google\.com\/spreadsheets\/d\/1h6H/);
  assert.equal(steps.findIndex(s=>s.id==='reports'),steps.findIndex(s=>s.env?.PORT_REPORTS_CSV==='${{ vars.PORT_REPORTS_CSV }}'));
  assert.ok(steps.at(-1).if.includes("steps.reports.outcome == 'failure'"));assert.match(steps.at(-1).run,/exit 1/);
  assert.match(env.LIST,/meitou-reported-ports\.json/);
@@ -92,13 +95,13 @@ test('a Steam persona name is read from the profile XML as plain text',async()=>
  assert.equal(await personaName('../x',xml('no')),'');
 });
 test('approved reports complete the sheet\'s rows or join the list, and the page shows them',()=>{
- const sheet={updated:'2026-12-20',mods:[{name:'Medic',status:'Built in',original:[steam(1)],port:[],by:'',note:true},{name:'Other',status:'Ported',original:[],port:[steam(5)],by:'Sheet',note:false}]};
+ const sheet={updated:'2026-12-20',mods:[{name:'Medic',status:'Built in',original:[steam(1)],port:[],by:''},{name:'Other',status:'Ported',original:[],port:[steam(5)],by:'Sheet',note:false}]};
  const reported={updated:'2026-12-27',mods:[{id:'2',name:'Medic',status:'Ported',original:[steam(1)],port:[steam(2)],by:'Porter'},
   {id:'5',name:'Other port',status:'Ported',original:[],port:[steam(5)],by:'Reporter'},{id:'9',name:'Brand new',status:'Ported',original:[],port:[steam(9)],by:'Z'}]};
  const merged=mergePorts(sheet,reported);
  assert.equal(merged.updated,'2026-12-27');
- assert.deepEqual(merged.mods,[{name:'Brand new',status:'Ported',original:[],port:[steam(9)],by:'Z',note:false},
-  {name:'Medic',status:'Ported',original:[steam(1)],port:[steam(2)],by:'Porter',note:true},{name:'Other',status:'Ported',original:[],port:[steam(5)],by:'Sheet',note:false}]);
+ assert.deepEqual(merged.mods,[{name:'Brand new',status:'Ported',original:[],port:[steam(9)],by:'Z'},
+  {name:'Medic',status:'Ported',original:[steam(1)],port:[steam(2)],by:'Porter'},{name:'Other',status:'Ported',original:[],port:[steam(5)],by:'Sheet',note:false}]);
  assert.equal(sheet.mods[0].status,'Built in','the sheet\'s list is not changed in place');
  assert.equal(mergePorts(sheet,{updated:'',mods:[]}).updated,'2026-12-20');
  const $=load(portsHtml(merged));assert.equal($('tbody tr').length,3);

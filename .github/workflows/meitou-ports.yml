@@ -1,8 +1,8 @@
 name: Update ported mods
-# Copies the community port sheet and the approved port reports (read from
-# Steam) into the wiki once a day, as a pull request into beta that merges
-# itself when Development readiness passes. Either source failing leaves the
-# other's update going through, and the run red. The live site gets the list
+# Copies the approved port reports (read from Steam) into the wiki once a day,
+# as a pull request into beta that merges itself when Development readiness
+# passes. The retired community port sheet's final list is
+# src/data/meitou-ports.json and is no longer read. The live site gets the list
 # with the next promotion to main. GitHub runs the schedule from main.
 on:
   schedule:
@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
   push:
     branches: [beta]
-    paths: [scripts/meitou/ports.mjs, scripts/meitou/reported.mjs, .github/workflows/meitou-ports.yml]
+    paths: [scripts/meitou/reported.mjs, .github/workflows/meitou-ports.yml]
 permissions:
   contents: read
 concurrency:
@@ -23,7 +23,7 @@ jobs:
     timeout-minutes: 10
     env:
       BRANCH: update/ported-mods
-      LIST: src/data/meitou-ports.json src/data/meitou-reported-ports.json
+      LIST: src/data/meitou-reported-ports.json
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
@@ -32,11 +32,6 @@ jobs:
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
         with:
           node-version-file: .node-version
-      # Anyone can edit the community sheet, and it may be taken down: a failure here doesn't stop the reported ports.
-      - name: Read the community sheet
-        id: community
-        continue-on-error: true
-        run: node scripts/meitou/ports.mjs
       # The request sheet's published Approved ports tab (docs/mod-requests.md "Port reports"); each port is read from Steam.
       - name: Read the approved port reports
         id: reports
@@ -84,15 +79,11 @@ jobs:
           fi
           if [ -z "$number" ]; then
             gh pr create --head "$BRANCH" --base beta --title 'Update the list of ported mods' \
-              --body 'The daily copy of the community port sheet and the approved port reports. It merges when the checks pass.'
+              --body 'The daily copy of the approved port reports. It merges when the checks pass.'
           fi
           gh pr merge "$BRANCH" --auto --merge --delete-branch
       - name: Report a source that failed
-        if: steps.community.outcome == 'failure' || steps.reports.outcome == 'failure'
-        env:
-          COMMUNITY: ${{ steps.community.outcome }}
-          REPORTS: ${{ steps.reports.outcome }}
+        if: steps.reports.outcome == 'failure'
         run: |
-          [ "$COMMUNITY" != failure ] || echo "::error title=Community sheet not read::The port sheet could not be read or has changed layout; its part of the list was kept as it was."
-          [ "$REPORTS" != failure ] || echo "::error title=Port reports not fully read::The approved ports tab or Steam could not be read; see the step's log."
+          echo "::error title=Port reports not fully read::The approved ports tab or Steam could not be read; see the step's log."
           exit 1
