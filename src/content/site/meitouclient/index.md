@@ -52,5 +52,5 @@ MeitouClient separates vanilla fidelity from optional upgrades so players can tu
 - **Source code and docs:** [GitHub repository](https://github.com/VlcekM/MeitouClient) · [Engine and architecture docs](https://github.com/VlcekM/MeitouClient/blob/master/docs/README.md)
 - **Community and support:** [Meitou Discord](https://discord.gg/DVAHH2n9DR) · [Support on Ko-fi](https://ko-fi.com/martinvlcek)
 - **Video showcase:** [Hero's showcase on YouTube](https://www.youtube.com/watch?v=-GCkYYJ2isA)
-- **Modding:** [Writing code mods (GitHub Wiki)](https://github.com/VlcekM/MeitouClient/wiki/Writing-code-mods) · [RE_Kenshi port wishlist](https://docs.google.com/spreadsheets/d/1h6HXRgT1MbioPtgj3enuXIdevj2JWaRU8qSz-99Haoo/edit?gid=0#gid=0) · [Meitou community mods](/modding/meitou)
+- **Modding:** [Writing code mods (GitHub Wiki)](https://github.com/VlcekM/MeitouClient/wiki/Writing-code-mods) · [Request an RE_Kenshi port](/contact/mod-request?topic=port) · [Meitou community mods](/modding/meitou)
 - **Dedicated servers:** [Dedicated server guide](https://github.com/VlcekM/MeitouClient/blob/master/docs/dedicated-server.md) · Container image `ghcr.io/vlcekm/meitou-server`

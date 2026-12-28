@@ -1,13 +1,14 @@
 ---
 import data from '../data/fcs.json';
-import {typeGroups} from '../lib/fcs-types.mjs';
+import {sortedTypeGroups} from '../lib/fcs-types.mjs';
 import {mods} from '../lib/fcs-mods.mjs';
 import {sitesOf} from '../lib/sites.mjs';
 // A published wiki keeps no mod data: a mod's entries open on the mods site (docs/mods-site.md).
 const modsSite=sitesOf(import.meta.env.WIKI_RELEASE_TARGET?.trim())?.mods ?? '';
 import '../styles/fcs.css';
+import '../styles/world-map.css';
 const number=new Intl.NumberFormat('en');
-const groups=typeGroups.map(([title,types])=>[title,types.filter(([type])=>data.counts[type])]);
+const groups=sortedTypeGroups.map(([title,types])=>[title,types.filter(([type])=>data.counts[type])]);
 ---
 <section class="fcs" id="fcs-viewer" aria-label="Game data" data-mods-site={modsSite}>
   <form class="fcs-search" id="fcs-search" role="search" hidden>
@@ -19,6 +20,7 @@ const groups=typeGroups.map(([title,types])=>[title,types.filter(([type])=>data.
     <label for="fcs-mod">from</label>
     <select id="fcs-mod" name="mod"><option value="">the base game</option>{mods.map(mod=><option value={mod.id}>{mod.name} (mod)</option>)}</select>
   </form>
+  <p class="fcs-tools"><a class="fcs-tool" id="fcs-research" href="/research-tree">Research tree</a> See the research tree with the mods you choose, in load order.</p>
   <noscript><p class="utility-note">The viewer needs JavaScript to open an entry.</p></noscript>
   <p class="fcs-status" id="fcs-status" role="status"></p>
   <div id="fcs-view" hidden></div>

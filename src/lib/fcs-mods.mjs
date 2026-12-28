@@ -15,6 +15,7 @@ export const mods = [
     found: 0.3,
     under: ['Kaizo Expanded.mod', 'Universal Wasteland Expansion.mod', 'UWE - Kaizo Compatibility Patch.mod']},
   {id: 'genesis', name: 'Kenshi Genesis', short: 'Genesis', author: 'Atlas', file: 'Genesis.mod', workshop: '2228579107', updated: '2023-07-05', page: '/mods/kenshi-genesis'},
+  {id: 'new-weapons-dissemination-mod', name: 'New Weapons Dissemination Mod', short: 'New Weapons Dissemination Mod', author: 'ikahurula', file: 'New Weapons Dissemination Mod.mod', workshop: '1552374986', updated: '2023-01-12', page: '/mods/new-weapons-dissemination-mod'},
 ];
 // Code mods: a page each, with no viewer data (their few records show nothing; what they do is in code).
 export const codeMods = [

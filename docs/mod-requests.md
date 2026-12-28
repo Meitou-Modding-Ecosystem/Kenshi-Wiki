@@ -64,4 +64,4 @@ Each mod's **Demand** row counts its requests and the people who confirmed one, 
 
 - **Viewer data and pages:** run `Add-WikiMod` on the PC with the game, which downloads the item with anonymous SteamCMD, exports it and opens a pull
   request into `beta`. Then set the row to Done.
-- **Meitou port:** ask for it where the community keeps its port list.
+- **Meitou port:** the request form is where readers ask for an RE_Kenshi mod to be ported (the Meitou page and the MeitouClient pages send them here, not to the community port sheet). Pass wanted ports on to the people who make them; scripts/meitou/ports.mjs still reads the port sheet for the Ported mods list.

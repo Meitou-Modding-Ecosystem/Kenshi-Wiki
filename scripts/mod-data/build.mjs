@@ -103,7 +103,10 @@ function addLinkedFrom() {
   }
 }
 
-/** Where things are found (places.mjs): an entry's `found` lists [town, squad, how]; `places` gives each such town's place near a base game town. */
+/**
+ * Where things are found (places.mjs): an entry's `found` lists [town, squad, how]; `places` gives each such town's place near a base game town, and `at`
+ * its position in world units ([x, z], rounded), which the world map marks (src/lib/world-map.mjs).
+ */
 function addPlaces() {
   for (const type of baseIndex.types) baseEntry(type, '');
   const baseIds = baseIndex.records.map(row => row[0]);
@@ -116,12 +119,17 @@ function addPlaces() {
   const found = foundAt(ids, references, positions, wanted);
   // Landmarks: the base game's towns (kind 2) that the level data places.
   const landmarks = new Map([...positions].filter(([id, {town}]) => town === id && baseRows.has(id) && baseEntry('Town', id)?.fields?.type === 2).map(([id, {xz}]) => [id, xz]));
-  const places = {};
-  const place = town => { if (!(town in places) && positions.has(town)) places[town] = near(positions.get(town).xz, landmarks); };
+  const places = {}, at = {};
+  const place = town => {
+    if (town in places || !positions.has(town)) return;
+    places[town] = near(positions.get(town).xz, landmarks);
+    // The landmark too: a mod can move a base game town, and the place is told from where it stands with the mod.
+    for (const id of [town, places[town]?.[0]]) if (id) at[id] = (landmarks.get(id) ?? positions.get(id).xz).map(Math.round);
+  };
   for (const [id, list] of found) { entries.get(id).found = list.slice(0, 12); for (const [town] of list) place(town); }
   for (const record of kept) if (record.type === 'Town') place(record.id);
   console.log(mod.id + ': ' + found.size + ' entries found at ' + Object.keys(places).length + ' placed towns');
-  return {places, found};
+  return {places, found, at};
 }
 
 /**
@@ -155,7 +163,7 @@ function writeViewerData() {
   // Names of what its found towns and squads point to and the viewer has no entries for: in the mods it is built on, or left out of samples.
   const names = {};
   for (const record of written) for (const [town, squad] of entries.get(record.id).found ?? []) for (const id of [town, squad]) if (!shown.has(id) && !baseRows.has(id)) names[id] = nameOf(id);
-  fs.writeFileSync(path.join(outFolder, 'index.json'), JSON.stringify({mod: mod.id, types, records: rows, places: places.places, ...Object.keys(names).length && {names}}));
+  fs.writeFileSync(path.join(outFolder, 'index.json'), JSON.stringify({mod: mod.id, types, records: rows, places: places.places, at: places.at, ...Object.keys(names).length && {names}}));
   for (const type of types) {
     const records = Object.fromEntries(written.filter(record => record.type === type).map(record => [record.id, shownEntry(entries.get(record.id))]));
     fs.writeFileSync(path.join(outFolder, type + '.json'), JSON.stringify(records));
@@ -228,6 +236,8 @@ function writePageData() {
   const ids = mod.sample ? new Set(Object.values(tables).flat().map(row => row[0])) : new Set(kept.map(record => record.id));
   fs.mkdirSync(path.dirname(pageFile), {recursive: true});
   const page = {records: ids.size, all: all.size, counts, merged: Object.entries(merged).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'en')), tables};
+  // The settlements' positions, for the page's map (mod-pages.mjs mapHtml).
+  page.at = Object.fromEntries(tables.settlements.map(row => row[0]).filter(id => places.at[id]).map(id => [id, places.at[id]]));
   if (Array.isArray(mod.file)) page.parts = parts(row, of);
   fs.writeFileSync(pageFile, JSON.stringify(page));
   return ids;

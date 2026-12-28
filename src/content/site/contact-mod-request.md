@@ -1,10 +1,12 @@
 ---
 pageId: contact-mod-request
 title: Request a mod
-description: Ask for a Kenshi mod from the Steam Workshop to be covered on the mods site, or ask for a Meitou port of it.
+description: Ask for a Kenshi mod from the Steam Workshop to be covered on the mods site, or ask for an RE_Kenshi mod to be ported to MeitouClient.
 ---
 
 Ask for a Kenshi mod from the Steam Workshop to be covered on the [mods site](/mod-list): its data in the data viewer, a page about what it does, or a Meitou port of it.
+
+To ask for an RE_Kenshi mod to be ported to [MeitouClient](/meitou), paste its Workshop link and choose **Request a Meitou port**. First check [Ported mods](/meitou#ported-mods): it may already have a Meitou version, or MeitouClient may do its job already.
 
 ## How requests are handled
 

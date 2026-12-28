@@ -78,6 +78,12 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
   await page.goto('/fcs-viewer?mod=uwe&id='+encodeURIComponent(id));
   await expect(page.locator('#picture')).toHaveCount(1);
   await expect(page.locator('#fcs-view figcaption a')).toHaveAttribute('href',new RegExp('id='+encodeURIComponent(entry.borrowed[1]).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'$'));
+  await page.goto('/fcs-viewer?mod=uwe');
+  const groups=page.locator('#fcs-view .fcs-group');await expect(groups.first().locator('h3')).toHaveText('People and animals');
+  for(const group of await groups.all()){
+   await expect(group.locator('h3')).toHaveAttribute('id',/^group-/);
+   const names=await group.locator('.fcs-name').allTextContents();expect(names).toEqual([...names].sort((a,b)=>a.localeCompare(b,'en')));
+  }
   await page.goto('/fcs-viewer?mod=genesis&type=AmbientSound');
   await expect(page.locator('#fcs-status')).toHaveText('No entries of this type in Kenshi Genesis.');
   await expect(page.locator('#fcs-view .fcs-tile, #fcs-view li')).toHaveCount(0);
@@ -142,6 +148,11 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
   await page.goto('/fcs-viewer?mod=uwe&id='+encodeURIComponent(king[0]));
   const art=page.locator('.fcs-pictures img').first();await expect.poll(()=>art.evaluate(img=>img.naturalWidth)).toBeGreaterThan(100);
   const found=page.locator('#found-at');await expect(found).toHaveText('Found at');
+  // The map starts small and its button draws it large and small again.
+  const map=page.locator('.fcs-found ~ .world-map, #fcs-view .world-map').first(),size=map.locator('.world-map-size'),width=()=>map.locator('.world-map-frame').first().evaluate(e=>e.getBoundingClientRect().width);
+  const small=await width();expect(small).toBeLessThanOrEqual(300);
+  await size.click();await expect(size).toHaveAttribute('aria-expanded','true');await expect(size).toHaveText('Smaller map');expect(await width()).toBeGreaterThan(small);
+  await size.click();await expect(size).toHaveText('Larger map');expect(await width()).toBeCloseTo(small,0);
   await expect(page.locator('.fcs-found li').first()).toContainText(/Fort Desolation \(\d+(\.\d)? km [a-z-]+ of .+\), with Desolate Plunderer HQ/);
   await page.locator('.fcs-found a',{hasText:'Fort Desolation'}).click();
   await expect(page.locator('#where-it-is')).toHaveText('Where it is');await expect(page.locator('#fcs-view')).toContainText(/km [a-z-]+ of /);
