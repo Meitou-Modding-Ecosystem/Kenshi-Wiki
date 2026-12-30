@@ -1,7 +1,7 @@
 // Lists a new mod on the wiki and drafts its page, for Add-WikiMod.ps1 (docs/fcs-viewer.md "Adding a mod from the Workshop").
 //   node scripts/mod-data/register.mjs entry <spec.json> [root]   lists the mod: src/lib/fcs-mods.mjs, its route
 //   node scripts/mod-data/register.mjs page <mod id> [root]       after build.mjs: adds its data to src/lib/mod-pages.mjs and drafts its page
-// A spec is {id, name, short, author, file (a name or a list), workshop or github (Owner/Repo, for a mod published as GitHub releases), updated, slug, under?, sample?, code?}; code: true lists a code mod, with a page and no data.
+// A spec is {id, name, short, author, file (a name or a list), workshop and/or github (Owner/Repo, for a mod published as GitHub releases; the Workshop is linked when both are given), updated, slug, under?, sample?, code?}; code: true lists a code mod, with a page and no data.
 // Both steps refuse to run twice for the same mod and leave every file as it was when anything is missing.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -78,13 +78,13 @@ const notes = {
   weapons: 'Most valuable first.', armour: 'Most valuable first.', items: 'Most valuable first.',
 };
 /** Where the mod is published, as a Markdown link. */
-const source = spec => spec.github ? '[GitHub](https://github.com/' + spec.github + '/releases)' : 'the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=' + spec.workshop + ')';
+const source = spec => spec.workshop ? 'the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=' + spec.workshop + ')' : '[GitHub](https://github.com/' + spec.github + '/releases)';
 const date = updated => new Date(updated + 'T00:00:00Z').toLocaleDateString('en-GB', {day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'});
 const frontmatter = (spec, description) => '---\npageId: mod-' + spec.slug + '\ntitle: ' + JSON.stringify(spec.name + ' (mod)') + '\ndescription: ' + JSON.stringify(description) + '\n---\n\n';
 
 /** A code mod's page: what can be said without its data. */
 export function codePage(spec) {
-  return frontmatter(spec, 'The ' + spec.name + ' code mod for Kenshi, by ' + spec.author + ' on the ' + (spec.github ? 'GitHub' : 'Steam Workshop') + '.') +
+  return frontmatter(spec, 'The ' + spec.name + ' code mod for Kenshi, by ' + spec.author + ' on the ' + (spec.workshop ? 'Steam Workshop' : 'GitHub') + '.') +
     spec.name + ' is a code mod for Kenshi by ' + spec.author + ' on ' + source(spec) + '. What it does is in its code, so the data viewer has no entries for it.\n';
 }
 

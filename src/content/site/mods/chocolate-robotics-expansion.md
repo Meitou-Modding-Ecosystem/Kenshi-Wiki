@@ -4,7 +4,7 @@ title: "Chocolate Robotics Expansion (mod)"
 description: "What the Chocolate Robotics Expansion mod for MeitouClient adds to Kenshi and changes in it: robotic limbs, exoskeletons and power armour, with every entry in the data viewer."
 ---
 
-Chocolate Robotics Expansion is a mod for Kenshi by TheIvoryDisaster on [GitHub](https://github.com/Meitou-Modding-Ecosystem/ChocolateRoboticsExpansion/releases). It is a code mod for [MeitouClient](/meitouclient) only: it does not run in the original game.
+Chocolate Robotics Expansion is a mod for Kenshi by TheIvoryDisaster on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866596621), with its code and releases on [GitHub](https://github.com/Meitou-Modding-Ecosystem/ChocolateRoboticsExpansion). It is a code mod for [MeitouClient](/meitouclient) only: it does not run in the original game.
 
 It puts the robotics and cybernetics of several community mods into one package, and adds its own:
 
@@ -16,7 +16,7 @@ It puts the robotics and cybernetics of several community mods into one package,
 
 When one of the source mods is installed as well, the mod uses that mod's copy of each item instead of its own, unless the player picks its own in the settings. What the sets and abilities do in play is in the code, not the data: see the mod's [power armour guide](https://github.com/Meitou-Modding-Ecosystem/ChocolateRoboticsExpansion/blob/main/docs/power-armour.md).
 
-The mod makes its entries in code when the game loads, so it ships no data file of its own. Everything on this page is read from the entries it makes over the base game alone, in version 0.39.15 of 30 December 2026, the newest release: 248 entries, each of which opens in the [data viewer](/fcs-viewer?mod=cre). The faster copies of the game's dodges it makes for limb chips are left out: they are disabled, so nobody uses them by themselves.
+The mod makes its entries in code when the game loads, so it ships no data file of its own. Everything on this page is read from the entries it makes over the base game alone, in version 0.39.15 of 30 December 2026 (0.39.17 makes the same entries): 248 entries, each of which opens in the [data viewer](/fcs-viewer?mod=cre). The faster copies of the game's dodges it makes for limb chips are left out: they are disabled, so nobody uses them by themselves.
 
 ## Overview
 

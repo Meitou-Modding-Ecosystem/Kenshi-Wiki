@@ -3,7 +3,7 @@
 // sample: show only that many entries made in its own file for each table of its page, and only those in the viewer.
 // found: the least share of its own characters and squads that live somewhere (the mod tests check it; default 0.5). Lower it only for a mod whose
 // people arrive mostly with world events and campaigns, and say so.
-// github: Owner/Repo for a mod published as GitHub releases rather than on the Workshop (the page links its releases).
+// github: Owner/Repo for a mod published as GitHub releases; the page links its releases unless the mod has a workshop id as well.
 // file: the .mod file's name, which ends the string ids of the records made in it (a list for a set of mods shown as one). Data: scripts/mod-data/build.mjs (docs/fcs-viewer.md "Mods").
 export const mods = [
   {id: 'uwe', name: 'Universal Wasteland Expansion', short: 'UWE', author: 'TreadLightly77', file: 'Universal Wasteland Expansion.mod', workshop: '2142406806', updated: '2025-06-26', page: '/mods/universal-wasteland-expansion'},
@@ -17,7 +17,7 @@ export const mods = [
     under: ['Kaizo Expanded.mod', 'Universal Wasteland Expansion.mod', 'UWE - Kaizo Compatibility Patch.mod']},
   {id: 'genesis', name: 'Kenshi Genesis', short: 'Genesis', author: 'Atlas', file: 'Genesis.mod', workshop: '2228579107', updated: '2023-07-05', page: '/mods/kenshi-genesis'},
   {id: 'new-weapons-dissemination-mod', name: 'New Weapons Dissemination Mod', short: 'New Weapons Dissemination Mod', author: 'ikahurula', file: 'New Weapons Dissemination Mod.mod', workshop: '1552374986', updated: '2023-01-12', page: '/mods/new-weapons-dissemination-mod'},
-  {id: 'cre', name: 'Chocolate Robotics Expansion', short: 'CRE', author: 'TheIvoryDisaster', file: 'ChocolateRoboticsExpansion.mod', github: 'Meitou-Modding-Ecosystem/ChocolateRoboticsExpansion', updated: '2026-12-30', page: '/mods/chocolate-robotics-expansion'},
+  {id: 'cre', name: 'Chocolate Robotics Expansion', short: 'CRE', author: 'TheIvoryDisaster', file: 'ChocolateRoboticsExpansion.mod', workshop: '3866596621', github: 'Meitou-Modding-Ecosystem/ChocolateRoboticsExpansion', updated: '2026-12-30', page: '/mods/chocolate-robotics-expansion'},
 ];
 // Code mods: a page each, with no viewer data (their few records show nothing; what they do is in code).
 export const codeMods = [
@@ -28,6 +28,6 @@ export const codeMods = [
 export const modById = id => mods.find(mod => mod.id === id) ?? codeMods.find(mod => mod.id === id);
 export const workshopUrl = mod => 'https://steamcommunity.com/sharedfiles/filedetails/?id=' + mod.workshop;
 /** Where players get the mod: its Workshop page, or its GitHub releases for a mod not on the Workshop. */
-export const getUrl = mod => mod.github ? 'https://github.com/' + mod.github + '/releases' : workshopUrl(mod);
+export const getUrl = mod => mod.workshop ? workshopUrl(mod) : 'https://github.com/' + mod.github + '/releases';
 /** The name of the place getUrl leads to. */
-export const getWhere = mod => mod.github ? 'GitHub' : 'Steam Workshop';
+export const getWhere = mod => mod.workshop ? 'Steam Workshop' : 'GitHub';
