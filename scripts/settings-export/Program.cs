@@ -120,29 +120,19 @@ static class GraphicsRows
             return first ? (choice == 0 ? 2 : 1) + (second ? 1 : 0) : 0;
         }
 
-        if (tier == QualityTiers.LowPreset)
-        {
-            if (s.Key == WorldFrame.ParticleSliders[0]) return 1;
-            if (s.Key == WorldFrame.UpscalerSliders[0]) return 0;
-            if (s.Key == WorldFrame.UpscalerSliders[1]) return WorldOptions.LowEndRenderScale;
-        }
+        if (LowTierSliders.All.FirstOrDefault(r => r.Label == s.Key)?.At(tier) is { } low) return low;
 
         return QualityTiers.PresetSliders.FirstOrDefault(p => p.Label == s.Key) is { } preset ? SliderAt(preset, s, tier) : s.Shown;
     }
 
     static bool SwitchAt(string label, bool start, int tier)
     {
-        if (tier == QualityTiers.LowPreset && QualityTiers.LowOffSwitches.Concat(QualityTiers.LowOffToggles).Contains(label)) return false;
+        if (QualityTiers.HoldsLookOff(tier) && QualityTiers.LowOffSwitches.Concat(QualityTiers.LowOffToggles).Contains(label)) return false;
         return QualityTiers.PresetToggles.FirstOrDefault(p => p.Label == label) is { } preset ? QualityTiers.SwitchTarget(preset, start, tier) : start;
     }
 
-    static float SliderAt(QualityTiers.PresetSlider p, SettingDescription s, int tier)
-    {
-        if (QualityTiers.TableValue(p, tier) is not { } factor) return s.Shown;
-        if (float.IsNegativeInfinity(factor)) return s.Min;
-        bool share = tier != QualityTiers.HighPreset && (p.Scale || p.Mode is not null) && !(tier == QualityTiers.LowPreset && p.LowFixed);
-        return Math.Clamp(share && factor != p.High ? s.Shown * factor : factor, s.Min, s.Max);
-    }
+    static float SliderAt(QualityTiers.PresetSlider p, SettingDescription s, int tier) =>
+        QualityTiers.TierValue(p, s.Shown, s.Min, s.Max, tier);
 }
 
 /// <summary>
