@@ -18,7 +18,7 @@ When hosting a session or configuring a dedicated server, choose either `--playe
 | --- | --- | --- |
 | Factions | All players share the single player faction. | Each player founds or joins a separate human faction. |
 | Cats, research, and bases | Shared across all players. | Tracked independently per clan. |
-| Character and squad caps | Shared faction cap (default 30 characters, 20 per squad, 10 squads; configurable). | Per-player character cap (default 10 characters per seated player in the clan; configurable 1 to 256). |
+| Character and squad caps | Shared faction cap (default 30 characters, 20 per squad, 10 squads; configurable). | Per-player character cap (default 10 characters per seated player in the clan; configurable 1 to 2048). |
 | Pausing and game speed | Slowest voted speed wins; any player can pause. | Slowest active vote wins; only admins can pause. |
 | Diplomacy and PvP | No player-vs-player faction wars. | Coalitions, N-to-N wars, pairwise treaties, Mutual War, PvP zones, and boss loot claims. |
 
@@ -114,10 +114,10 @@ On servers with `--boss-loot-claim-seconds` above 0 (default `120` seconds), def
 
 Press **Enter** (default `OpenChat` key) to open chat and **Tab** to cycle channels:
 
-- **Channels and shouting:** **Global** (`[G]`), **Local** (`[L]`, default 2250-unit radius from your first living selected character, configured with `--chat-local-radius`), **Faction** (`[F]`), and **Coalition** (`[C]`). Sent messages also appear as overhead speech bubbles above the speaking character. Prefixing a message with `#` shouts in bold uppercase (larger in both chat and speech bubbles).
-- **Mentions, shared locations, and highlights:** Type `@name` (with Tab autocomplete) to mention and ping a player. Type `@location` to insert your camera coordinates as a clickable link that opens the map and places a temporary 5-minute marker visible to recipients. Players carrying a [Meitou](/meitou-weapons)-grade weapon have their names highlighted yellow in chat with a tooltip (disable with `--no-meitou-chat-highlight`), while admin blue names take precedence over Meitou yellow.
+- **Channels and shouting:** **Global** (`[G]`), **Local** (`[L]`, default 2250-unit radius from your first living selected character, configured with `--chat-local-radius`), **Faction** (`[F]`), and **Coalition** (`[C]`), plus optional persistent custom channels (`--player-chat-channels`) and Global opt-out (`--global-chat-opt-out`). Sent messages also appear as overhead speech bubbles above the speaking character. Prefixing a message with `#` shouts in bold uppercase (larger in both chat and speech bubbles).
+- **Mentions, shared locations, and highlights:** Type `@name` (with Tab autocomplete) to mention and ping a player. Type `@location` to insert your camera coordinates as a clickable link that opens the map and places a temporary 5-minute marker visible to recipients. Players carrying a [Meitou](/meitou-weapons)-grade weapon have their names highlighted yellow in chat with a tooltip (disable with `--no-meitou-chat-highlight`), while admin blue names take precedence over Meitou yellow. Servers can also enable automatic [chat translation](/meitouclient/translation) with `--chat-translation`.
 - **3D proximity voice chat:** Built-in Opus voice chat runs over unreliable UDP or Steam P2P (with TCP fallback) with stereo spatialisation and distance rolloff matching the Local chat radius by default (configured with `--voice-radius`, disabled with `--no-voice`). Configure **Push to talk** (default `V`), **Voice activation**, microphone gain, and voice volume in Audio settings. Speaking indicators appear on overhead name tags and HUD overlays; open the Players window (**O** or `/players`) to locally **Mute voice** on any player, or use `/ignore <name>` to mute both their text and voice.
-- **Chat commands:** `/players` (opens the roster, also on **O** or **Esc -> Players**), `/motd` (reopens the server's MOTD and Clans onboarding guide), `/unstuck`, `/ignore <name>`, `/unignore <name>`, `/ignored`, `/help`, and admin `/announce <text>` or `/say <text>`.
+- **Chat commands:** `/players` (opens the roster, also on **O** or **Esc -> Players**), `/motd` (reopens the server's MOTD and Clans onboarding guide), `/hub` (Hub restoration contributions when progression is enabled), `/titles` (Clans chat badges), `/unstuck`, `/ignore <name>`, `/unignore <name>`, `/ignored`, `/help`, and admin `/announce <text>`, `/say <text>`, `/granttitle`, `/revoketitle`, `/grantadmin`, and `/revokeadmin`.
 - **Unstuck:** Typing `/unstuck` or clicking **Esc -> Unstuck** starts a 10-game-second wind-up (cancelled by combat, hits, imprisonment, or being picked up) with a 5-minute per-character cooldown, relocating stuck characters to safe walkable ground outside foreign outposts and locked buildings.
 
 <div class="utility-gallery">
@@ -125,12 +125,20 @@ Press **Enter** (default `OpenChat` key) to open chat and **Tab** to cycle chann
 <figure><img src="/images/meitouclient/clans-unstuck.jpg" alt="A lone character standing on a high plateau overlooking canyon terrain" width="960" height="540" loading="lazy"><figcaption>Use /unstuck for stuck characters or Restart Clan from the pause menu for a fresh start.</figcaption></figure>
 </div>
 
+## Clans progression and Hub restoration
+
+Dedicated Clans servers can opt in with `--clan-progression on` (`"clanProgression": true` in `meitou.server.json`):
+
+- **Hub restoration (`/hub`):** Enabled by default behind `clanProgression` (`--hub-restoration on|off`, custom bills via `--hub-costs`). Clans contribute Cats and materials toward five shared restoration tiers, expanding the build exclusion radius, adding 40 sale plots per tier (200 at tier V), guards, civilian walkers, +10,000 Cats per vendor per tier, and new public buildings (Watchtower, Barracks, shops, Hospital, and five large bars). Admins can cycle tiers 0 to 5 from F10 when `--admin-hub-tier on` is set.
+- **Chat titles and badges (`/titles`):** Enabled by default behind `clanProgression` (`--chat-titles on|off`) for faction badge rentals, plus admin-awarded Veteran and Distinguished Veteran badges (`granttitle` / `revoketitle`).
+
 ## Hosting, dedicated servers, and server rules
 
 - **Transports:** **UDP** (default, port `27015`), **TCP**, or **Steam P2P** (Friends-Only lobbies, Steam Rich Presence, Join Game, and `meitou://` invite links).
+- **Official community server:** Listed in the launcher's **Servers** tab with a verified shield at `play.cmp.martinvlcek.sk:27015`.
 - **In-game hosting:** Open **Multiplayer** from the title screen to host a new game or an existing save in the background (with `--stop-with-host`) or join by IP/address, invite link, or recent servers list.
-- **Dedicated server:** Run `MeitouClient --server --no-gpu --listen 27015` with CLI flags or a `meitou.server.json` config file, or deploy the official Docker image `ghcr.io/vlcekm/meitou-server`. Dedicated servers support an allowlist (`allowlist.txt`), persistent kicks/bans/mutes (`moderation.json`), Source RCON (`--rcon-port`), a Web Admin Dashboard (`--admin-port`) with live player/property maps, load charts, chat/RCON console, and character history, and in-game admin cheats (including editing player-faction relations, clearing corpses/limbs, hiding admin player names, and controlling NPCs).
-- **Mod parity:** Clients and servers verify a SHA-256 manifest of active mods and load order. If a client's mods differ, the join screen offers one-click **Use the server's mods and join** or **Sync from Steam Workshop and join**.
+- **Dedicated server:** Run `MeitouClient --server --no-gpu --listen 27015` with CLI flags or a `meitou.server.json` config file, or deploy the official Docker image `ghcr.io/vlcekm/meitou-server`. Dedicated UDP/TCP servers support up to **500** players (hosted and Steam clamp to 200), login pacing (`--join-rate`, `--max-queue`), an allowlist (`allowlist.txt`), a SQLite server database (`multiplayer/server.sqlite3` for tickets, bans, mutes, warnings, channels, Global opt-outs, and remembered admin logins), Discord webhooks (`--ticket-webhook`, `--moderation-webhook`), Source RCON (`--rcon-port`), an 8-tab Web Admin Dashboard (`--admin-port`: Overview, Economy via `economy.sqlite3`, Map, Chat, Players, Tickets, History via `characters.sqlite3`, and Server), optional anonymous combat CSV logging (`--combat-data`), and in-game admin cheats and tickets (**Esc -> Admin help** / **Tickets**).
+- **Mod parity:** Clients and servers verify a SHA-256 manifest of active mods and load order (server-only API 11 plugins under `plugins/` or `--plugins-dir` are excluded). If a client's mods differ, the join screen offers one-click **Use the server's mods and join** or **Sync from Steam Workshop and join**.
 - **Offline characters and sleep:** Safe unattended player characters leave the world after 60 game seconds (immediately inside a placed town or their own outpost), and factions with all players offline enter dormant sleep after 300 game seconds so unloaded zones stop costing simulation time.
 
 ### Common optional server rules
@@ -140,31 +148,52 @@ All rules below can be passed as CLI flags or camelCase keys in `meitou.server.j
 | Flag / config key | Effect |
 | --- | --- |
 | `--freeze-offline` / `freezeOffline` | Suspends offline factions' characters, construction, production, farms, and power draw. |
-| `--no-offline-raids` / `noOfflineRaids` | Prevents hostile campaigns from targeting offline factions and retreats active raids. |
+| `--no-offline-raids [on\|off]` / `noOfflineRaids` | Prevents hostile campaigns from targeting offline factions and retreats active raids (default on). |
+| `--no-offline-break-ins [on\|off]` / `noOfflineBreakIns` | Blocks NPCs from bashing doors/gates/walls or picking/cutting locks into offline factions' bases (default on). |
+| `--local-raid-spawns [on\|off]` / `localRaidSpawns` | Spawns hostile raids outside player outposts after the countdown (default on in Clans, off in Co-op). |
+| `--raid-scaling outposts\|tier\|off` / `raidScaling` | Clans: scales raid size by outpost count (default) or target tier. |
+| `--raid-budget <n>` / `raidBudget` | Server-wide cap on marching and assaulting player raids (default `20`; `0` holds new starts). |
+| `--adaptive-patrol-spawns on\|off` / `adaptivePatrolSpawns` | Allows closer wild patrol spawns away from cameras on crowded servers (default on). |
 | `--offline-cages-open` / `offlineCagesOpen` | Lets prisoners escape or be freed from cages, poles, and peelers owned by an offline clan. |
 | `--mutual-war` / `mutualWar` | Requires mutual war declarations and protects non-warring clans from PvP harm and theft. |
-| `--pvp-zone <biomes>` / `pvpZone` | Sets free-PvP biome groups (default `Bast`; `off` disables). |
+| `--pvp-zone <biomes>` / `pvpZone` | Sets free-PvP biome groups in Clans (default `Bast`; `off` disables). |
 | `--max-coalition-factions <n>` / `maxCoalitionFactions` | Caps how many human factions may join one coalition (`0` = unlimited). |
 | `--war-open-reinforcements` / `warOpenReinforcements` | Allows factions to join an active N-to-N war with only the joined side's war leader approving instead of both. |
 | `--boss-loot-claim-seconds <s>` / `bossLootClaimSeconds` | Exclusive timed loot/carry claim on a downed unique boss for the faction or coalition dealing >50% damage (default `120`; `0` disables). |
+| `--logout-near-enemies <s>` / `logoutNearEnemies` | Game seconds a nearby enemy keeps a character in the world after its player logs off (`0` = no limit). |
+| `--no-sparring` / `noSparring` | Disables consensual 1v1 sparring in Clans mode. |
+| `--sparring-xp <x>` / `sparringXp` | Clans: combat XP multiplier while sparring (default `0.5`; `0` = none, `1` = normal). |
+| `--start-stats <n\|n-n>` / `startStats` | Sets starting stats (`15`) or range (`10-20`, 1 to 100) for new players' characters. |
+| `--max-players <n>` / `maxPlayers` | Caps seated players including host (`0` = unlimited; up to 500 dedicated UDP/TCP, 200 hosted/Steam). |
+| `--join-rate <n>` / `joinRate` | Max players admitted per second from the login queue (default `2` dedicated, `0` host). |
+| `--max-queue <n>` / `maxQueue` | Max clients waiting in the login queue when full or pacing (default `64` dedicated, `0` host). |
+| `--public-host <name>` / `publicHost` | DNS-only A record hostname advertised with `--public` (no port). |
 | `--no-voice` / `noVoice` | Disables 3D proximity voice chat on the server (enabled by default). |
 | `--voice-radius <units>` / `voiceRadius` | Sets proximity voice range in world units (defaults to `--chat-local-radius`, `2250`). |
-| `--bed-heal-rate <x>` / `bedHealRate` | Multiplies raised beds' healing bonus (default `2`; `1` matches original Kenshi). |
-| `--bedroll-heal-rate <x>` / `bedrollHealRate` | Multiplies bedrolls' healing bonus (default `2`; `1` matches original Kenshi). |
-| `--characters-per-player <n>` / `charactersPerPlayer` | Sets per-player character cap added to a clan in Clans mode (1 to 256, default `10`). |
+| `--chat-translation <service>` / `chatTranslation` | Enables server-side chat translation (`off`, `libretranslate`, `google`, `azure`). |
+| `--player-chat-channels` / `playerChatChannels` | Allows non-admins to create and manage custom chat channels. |
+| `--global-chat-opt-out` / `globalChatOptOut` | Allows players to opt out of Global chat (announcements still arrive). |
+| `--characters-per-player <n>` / `charactersPerPlayer` | Sets per-player character cap added to a clan in Clans mode (1 to 2048, default `10`). |
 | `--coop-faction-size <n>` / `coopFactionSize` | Sets shared faction character cap in Co-op mode (default `30`; also `--coop-squad-size` `20`, `--coop-max-squads` `10`). |
 | `--shared-hidden-slots` / `sharedHiddenSlots` | Shares hidden equipment slots with other players instead of keeping them local to the owning faction's view. |
 | `--no-meitou-chat-highlight` / `noMeitouChatHighlight` | Disables yellow chat name highlights and tooltips for players carrying a Meitou weapon. |
 | `--learn-in-place` / `learnInPlace` | Blueprints and map items are right-clicked to learn where they lie and cannot be moved or hoarded. |
-| `--vendor-respawn` / `vendorRespawn` | Replaces killed or kidnapped town shop vendors after 24 game hours. |
-| `--daily-restock` / `dailyRestock` | Restocks NPC traders 24 game hours after the first trade with them since their last refill. |
+| `--vendor-respawn [hours]` / `vendorRespawn` | Replaces killed or kidnapped town shop vendors after that many game hours (`12` when bare/`true`; `0` disables). |
+| `--vendor-leash <metres>` / `vendorLeash` | Shop squad combat/aid radius around the shop (default `30` in Clans, `0` in Co-op). |
+| `--daily-restock` / `dailyRestock` | Restocks NPC traders at midnight each game day regardless of trading. |
 | `--per-player-vendor-cats` / `perPlayerVendorCats` | Gives each player faction its own share of an NPC trader's Cats purse. |
+| `--bar-recruit-respawn <hours>` / `barRecruitRespawn` | Replenishes depleted non-unique bar recruit squads (default `24` in Clans, `0` in Co-op). |
+| `--bar-recruit-despawn <hours>` / `barRecruitDespawn` | Despawns unhired non-unique bar recruits to free slots (default `48` in Clans, `0` in Co-op). |
 | `--boss-respawn <hours>` / `bossRespawn` | Respawns dead or imprisoned unique characters (including unique animals and boss home loot) after the configured game hours. |
 | `--nest-respawn <hours>` / `nestRespawn` | Rebuilds wiped-out nests after the configured game hours when no player outpost blocks them. |
 | `--loot-respawn <hours>` / `lootRespawn` | Refills camp ground items and non-shop town containers after the configured game hours. |
 | `--unique-respawn <hours>` / `uniqueRespawn` | Restores missing town artifacts and special items after the configured game hours. |
 | `--blueprint-recovery <days>` / `blueprintRecovery` | Restores a destroyed one-time-loot blueprint once to its original container after the delay. |
+| `--combat-data` / `combatData` | Records anonymous player fight, knockout, death, and loot CSV logs in `combat-data/`. |
 | `--no-takeovers` / `noTakeovers` | Prevents world-state town overrides from replacing towns. |
 | `--no-camera-leash` / `noCameraLeash` | Disables the server-enforced camera leash for non-admin clients. |
 | `--free-building-moves` / `freeBuildingMoves` | Removes the dedicated-server limit on Build Mode gizmo move distance. |
 | `--pause-when-empty` / `pauseWhenEmpty` | Pauses the simulation automatically when no players are connected. |
+| `--slowshift on\|off\|always` / `slowshift` | Switches between 30 and 15 ticks per game second under load (`on`, default), keeps 30 (`off`), or keeps 15 (`always`). |
+| `--nav-zone-budget <n>` / `navZoneBudget` | Evicts unused navmesh zones above this count (default: auto by available RAM). |
+| `--nav-background-rebuild on\|off` / `navBackgroundRebuild` | Keeps compatible cached navmesh zones playable while refreshing in background (default on). |

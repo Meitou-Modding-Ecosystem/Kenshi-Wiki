@@ -15,7 +15,7 @@ test('every settings page has its table, once, and every setting a default and a
 });
 test('the page names the version its tables were read from',()=>assert.ok(prose.includes('version '+data.version.slice(1))));
 test('presets that agree are named together',()=>{
-  assert.deepEqual(presetLines(data.presets,['Off','On','On','On','On']),['Low: Off','Medium to Extreme: On']);
-  assert.deepEqual(presetLines(data.presets,['1','1','2','3','4']),['Low and Medium: 1','High: 2','Ultra: 3','Extreme: 4']);
+  assert.deepEqual(presetLines(data.presets,['Off','Off','On','On','On','On']),['Potato and Low: Off','Medium to Extreme: On']);
+  assert.deepEqual(presetLines(data.presets,['1','1','2','3','4','5']),['Potato and Low: 1','Medium: 2','High: 3','Ultra: 4','Extreme: 5']);
 });
 test('an unknown page stops the build',()=>assert.throws(()=>settingsHtml(data,'Sounds'),/No Meitou settings page/));
