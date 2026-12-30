@@ -4,10 +4,12 @@ import fs from 'node:fs';
 import {readMod} from '../scripts/mod-data/read-mod.mjs';
 import {sharedEntries,differences} from '../scripts/mod-data/link-mods.mjs';
 import {townPositions,mergedReferences,foundAt,near} from '../scripts/mod-data/places.mjs';
-import {mods,codeMods,workshopUrl} from '../src/lib/fcs-mods.mjs';
+import {mods,codeMods,getUrl} from '../src/lib/fcs-mods.mjs';
 import {typeLabels} from '../src/lib/fcs-types.mjs';
 import {tableHtml,countsHtml} from '../src/lib/mod-pages.mjs';
 import {originalUtilities} from '../src/lib/utility-routes.mjs';
+/** Where a mod's page sends players: its Workshop item, or a GitHub repository's releases. */
+const source = /^https:\/\/(steamcommunity\.com\/sharedfiles\/filedetails\/\?id=\d+|github\.com\/[\w.-]+\/[\w.-]+\/releases)$/;
 const read = file => JSON.parse(fs.readFileSync(file, 'utf8'));
 const baseIndex = read('public/fcs-viewer/data/index.json'), baseIds = new Set(baseIndex.records.map(row => row[0]));
 
@@ -149,8 +151,8 @@ for (const mod of mods) {
     }
   });
 
-  test(mod.name + ': its page names it a mod, links its Workshop page and lists only entries the viewer has', () => {
-    assert.match(workshopUrl(mod), /^https:\/\/steamcommunity\.com\/sharedfiles\/filedetails\/\?id=\d+$/);
+  test(mod.name + ': its page names it a mod, links its Workshop or GitHub page and lists only entries the viewer has', () => {
+    assert.match(getUrl(mod), source);
     assert.ok(originalUtilities.some(page => page.path === mod.page && page.renderer === 'mod'));
     assert.ok(!fs.existsSync('src/translations/ru/pages' + mod.page + '.json'), 'mod pages are English only');
     assert.doesNotThrow(() => countsHtml(page), 'every type is in an overview group');
@@ -177,7 +179,7 @@ for (const mod of mods) {
 }
 
 for (const mod of codeMods) test(mod.name + ': a code mod has a page that names it a mod and links its Workshop page, and no viewer data', () => {
-  assert.match(workshopUrl(mod), /^https:\/\/steamcommunity\.com\/sharedfiles\/filedetails\/\?id=\d+$/);
+  assert.match(getUrl(mod), source);
   assert.ok(originalUtilities.some(page => page.path === mod.page && page.renderer === 'mod'));
   assert.ok(fs.existsSync('src/content/site' + mod.page + '.md'));
   assert.ok(!fs.existsSync('public/fcs-viewer/mods/' + mod.id));

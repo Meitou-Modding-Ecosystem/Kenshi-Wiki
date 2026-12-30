@@ -1,7 +1,7 @@
 // Lists a new mod on the wiki and drafts its page, for Add-WikiMod.ps1 (docs/fcs-viewer.md "Adding a mod from the Workshop").
 //   node scripts/mod-data/register.mjs entry <spec.json> [root]   lists the mod: src/lib/fcs-mods.mjs, its route
 //   node scripts/mod-data/register.mjs page <mod id> [root]       after build.mjs: adds its data to src/lib/mod-pages.mjs and drafts its page
-// A spec is {id, name, short, author, file (a name or a list), workshop, updated, slug, under?, sample?, code?}; code: true lists a code mod, with a page and no data.
+// A spec is {id, name, short, author, file (a name or a list), workshop or github (Owner/Repo, for a mod published as GitHub releases), updated, slug, under?, sample?, code?}; code: true lists a code mod, with a page and no data.
 // Both steps refuse to run twice for the same mod and leave every file as it was when anything is missing.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -22,10 +22,12 @@ function replaceOnce(text, marker, replacement, file) {
 
 /** Checks a spec and fills in what can be derived. */
 export function checkSpec(spec) {
-  for (const key of ['id', 'name', 'author', 'workshop', 'updated', 'slug']) if (!spec[key]) throw Error('The spec needs ' + key);
+  for (const key of ['id', 'name', 'author', 'updated', 'slug']) if (!spec[key]) throw Error('The spec needs ' + key);
+  if (!spec.workshop && !spec.github) throw Error('The spec needs workshop or github');
   if (!/^[a-z][a-z0-9-]*$/.test(spec.id)) throw Error('A mod id is lower-case letters, digits and hyphens: ' + spec.id);
   if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(spec.slug)) throw Error('A page slug is lower-case words joined by hyphens: ' + spec.slug);
-  if (!/^\d+$/.test(spec.workshop)) throw Error('A Workshop id is digits: ' + spec.workshop);
+  if (spec.github && !/^[\w.-]+\/[\w.-]+$/.test(spec.github)) throw Error('github is Owner/Repo: ' + spec.github);
+  if (spec.workshop && !/^\d+$/.test(spec.workshop)) throw Error('A Workshop id is digits: ' + spec.workshop);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(spec.updated)) throw Error('updated is a date, YYYY-MM-DD: ' + spec.updated);
   if (!spec.code && !spec.file) throw Error('The spec needs file, the .mod file name (or names)');
   // Names come from the Workshop and the .mod file, which anyone writes, and go into the page's Markdown, where HTML would run.
@@ -35,7 +37,7 @@ export function checkSpec(spec) {
 
 /** The line of src/lib/fcs-mods.mjs that lists the mod. */
 export function modLine(spec) {
-  const keys = spec.code ? ['id', 'name', 'author', 'workshop', 'updated', 'page'] : ['id', 'name', 'short', 'author', 'file', 'workshop', 'updated', 'page', 'under', 'sample'];
+  const keys = spec.code ? ['id', 'name', 'author', 'workshop', 'github', 'updated', 'page'] : ['id', 'name', 'short', 'author', 'file', 'workshop', 'github', 'updated', 'page', 'under', 'sample'];
   return '  {' + keys.filter(key => spec[key] != null && !(Array.isArray(spec[key]) && !spec[key].length)).map(key => key + ': ' + literal(spec[key])).join(', ') + '},\n';
 }
 
@@ -46,7 +48,7 @@ export function registerEntry(spec, root = '.') {
   const out = {};
   let mods = read(files.mods);
   if (new RegExp("\\bid: '" + spec.id + "'").test(mods)) throw Error(spec.id + ' is already listed in ' + files.mods);
-  if (mods.includes("workshop: '" + spec.workshop + "'")) throw Error('Workshop item ' + spec.workshop + ' is already listed in ' + files.mods);
+  if (spec.workshop && mods.includes("workshop: '" + spec.workshop + "'")) throw Error('Workshop item ' + spec.workshop + ' is already listed in ' + files.mods);
   // Each list ends with its own "];": the data mods' first, then the code mods'.
   const list = spec.code ? 'export const codeMods = [' : 'export const mods = [';
   const start = mods.indexOf(list);
@@ -75,13 +77,15 @@ const notes = {
   characters: "Unique characters. Found at names the towns whose squads they belong to; a character with none there arrives with a world event or a faction's campaign instead. The data viewer lists every character, and for each one the squad it is with.",
   weapons: 'Most valuable first.', armour: 'Most valuable first.', items: 'Most valuable first.',
 };
+/** Where the mod is published, as a Markdown link. */
+const source = spec => spec.github ? '[GitHub](https://github.com/' + spec.github + '/releases)' : 'the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=' + spec.workshop + ')';
 const date = updated => new Date(updated + 'T00:00:00Z').toLocaleDateString('en-GB', {day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'});
 const frontmatter = (spec, description) => '---\npageId: mod-' + spec.slug + '\ntitle: ' + JSON.stringify(spec.name + ' (mod)') + '\ndescription: ' + JSON.stringify(description) + '\n---\n\n';
 
 /** A code mod's page: what can be said without its data. */
 export function codePage(spec) {
-  return frontmatter(spec, 'The ' + spec.name + ' code mod for Kenshi, by ' + spec.author + ' on the Steam Workshop.') +
-    spec.name + ' is a code mod for Kenshi by ' + spec.author + ' on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=' + spec.workshop + '). What it does is in its code, so the data viewer has no entries for it.\n';
+  return frontmatter(spec, 'The ' + spec.name + ' code mod for Kenshi, by ' + spec.author + ' on the ' + (spec.github ? 'GitHub' : 'Steam Workshop') + '.') +
+    spec.name + ' is a code mod for Kenshi by ' + spec.author + ' on ' + source(spec) + '. What it does is in its code, so the data viewer has no entries for it.\n';
 }
 
 /** A data mod's draft page from its built data (src/data/mods/<id>.json): every table that has rows, its files and the mods it merged. */
@@ -89,7 +93,7 @@ export function dataPage(spec, data) {
   const files = [spec.file].flat().map(file => file.replace(/\.mod$/, ''));
   const kept = data.records, all = data.all;
   let text = frontmatter(spec, 'What the ' + spec.name + ' mod adds to Kenshi and changes in it, read from its own data, with every entry in the data viewer.') +
-    spec.name + ' is a mod for Kenshi by ' + spec.author + ' on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=' + spec.workshop + ').' +
+    spec.name + ' is a mod for Kenshi by ' + spec.author + ' on ' + source(spec) + '.' +
     (spec.under?.length ? ' It is built on ' + spec.under.map(file => file.replace(/\.mod$/, '')).join(', then ') + ', which load before it in that order.' : '') + '\n\n' +
     'Everything on this page is read from the mod\'s own data ' + (files.length > 1 ? files.length + ' files' : 'file') + ' (' + all.toLocaleString('en') + ' entries, version of ' + date(spec.updated) + '). ' +
     'The lines characters speak are left out, as they are for the base game. That leaves ' + kept.toLocaleString('en') + ' entries, and each one opens in the [data viewer](/fcs-viewer?mod=' + spec.id + ').\n\n' +

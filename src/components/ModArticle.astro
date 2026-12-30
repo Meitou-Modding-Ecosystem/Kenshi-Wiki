@@ -1,7 +1,7 @@
 ---
-// A mod's wiki page (src/lib/fcs-mods.mjs): the banner naming it a mod, with its Workshop link, over its article. docs/fcs-viewer.md "Mods".
+// A mod's wiki page (src/lib/fcs-mods.mjs): the banner naming it a mod, with its Workshop (or GitHub) link, over its article. docs/fcs-viewer.md "Mods".
 import UtilityArticle from './UtilityArticle.astro';
-import {modById,workshopUrl} from '../lib/fcs-mods.mjs';
+import {modById,getUrl,getWhere} from '../lib/fcs-mods.mjs';
 import '../styles/mods.css';
 import '../styles/world-map.css';
 const {id}=Astro.props;
@@ -12,7 +12,7 @@ const updated=new Date(mod.updated+'T00:00:00Z').toLocaleDateString('en-GB',{day
   <aside slot="before-prose" class="mod-banner" aria-label="Mod">
     <span class="mod-tag">Mod</span>
     <p><strong>This page is about a mod, not the base game.</strong> {mod.name} by {mod.author}, last updated {updated}.</p>
-    <a class="mod-get" href={workshopUrl(mod)}>Get it on Steam Workshop</a>
+    <a class="mod-get" href={getUrl(mod)}>Get it on {getWhere(mod)}</a>
   </aside>
   <script>import '../scripts/mod-page.js';</script>
 </UtilityArticle>

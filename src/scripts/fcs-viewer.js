@@ -1,7 +1,7 @@
 import {typeLabels,articleTypes,sortedTypeGroups} from '../lib/fcs-types.mjs';
 import {search,articleFor,colour} from '../lib/fcs-search.mjs';
 import {placeInPack,readPack} from '../lib/fcs-packs.mjs';
-import {mods,workshopUrl} from '../lib/fcs-mods.mjs';
+import {mods,getUrl,getWhere} from '../lib/fcs-mods.mjs';
 import {loadTitles} from './title-search.js';
 import {mapElement,enableMapSizes} from '../lib/world-map.mjs';
 
@@ -177,8 +177,8 @@ function otherMods(id, also) {
 function modBanner() {
   if (!mod) return [];
   return [el('aside', {class: 'fcs-mod', 'aria-label': 'Mod'}, el('span', {class: 'fcs-mod-tag'}, 'Mod'),
-    el('p', {}, el('strong', {}, mod.name), ' by ' + mod.author + ', from the Steam Workshop. This is a mod’s data, not the base game’s. ', el('a', {href: mod.page}, 'Wiki page'), ' · ', el('a', {href: '/fcs-viewer'}, 'Base game data')),
-    el('a', {class: 'fcs-mod-get', href: workshopUrl(mod)}, 'Get it on Steam Workshop'))];
+    el('p', {}, el('strong', {}, mod.name), ' by ' + mod.author + ', from ' + (mod.github ? 'GitHub' : 'the Steam Workshop') + '. This is a mod’s data, not the base game’s. ', el('a', {href: mod.page}, 'Wiki page'), ' · ', el('a', {href: '/fcs-viewer'}, 'Base game data')),
+    el('a', {class: 'fcs-mod-get', href: getUrl(mod)}, 'Get it on ' + getWhere(mod)))];
 }
 
 /**
