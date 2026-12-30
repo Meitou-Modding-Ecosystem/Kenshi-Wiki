@@ -4,7 +4,7 @@ title: "MeitouClient: Settings"
 description: Every setting in MeitouClient, what it does, its default, what it can be set to and how the original game has it.
 ---
 
-Every setting in MeitouClient's settings window, page by page: what it does, what a new install has, and what you can change it to. The list is read from the game itself, version 0.43.3, and the descriptions are the game's own.
+Every setting in MeitouClient's settings window, page by page: what it does, what a new install has, and what you can change it to. The list is read from the game itself, version 0.59.2, and the descriptions are the game's own.
 
 Open the window with **Settings** on the title screen or in the Escape menu. The Meitou Launcher has the Display and Graphics settings too.
 
@@ -13,7 +13,7 @@ In the descriptions, *the game* means original Kenshi. A setting with a **Faithf
 ## Setting many at once
 
 - **Look** (Graphics page): Faithful or Meitou. Faithful turns every Meitou change to the picture off, except those that only save work. Under Meitou you can pick a look preset or save your own.
-- **Quality preset** (Graphics page): Low, Medium, High, Ultra or Extreme sets distances, shadows, detail and effects for your graphics card. High is the default, and the launcher picks one for your computer on the first start. Changing one of its settings yourself turns it into Custom. The tables say what each preset sets, for a card with ray tracing. Without ray tracing, the settings that need it stay off.
+- **Quality preset** (Graphics page): Potato, Low, Medium, High, Ultra or Extreme sets distances, shadows, detail and effects for your graphics card. High is the default, and the launcher picks one for your computer on the first start. Changing one of its settings yourself turns it into Custom. The tables say what each preset sets, for a card with ray tracing. Without ray tracing, the settings that need it stay off.
 - **All gameplay changes** (Advanced page) and **All fixes** (Fixes page): set the whole page to the original game or to Meitou.
 
 On a multiplayer server, the settings that change the world are the server's. They are greyed and marked "Overridden by host".

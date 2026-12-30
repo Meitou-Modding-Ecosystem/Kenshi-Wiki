@@ -6,7 +6,7 @@ description: How characters choose what to do in MeitouClient, what it changes i
 
 MeitouClient runs the same AI goals and AI packages as original Kenshi, from the same game files. A mod made in the [Forgotten Construction Set](/forgotten-construction-set) that changes them works without a port. This page is about what is different, and lists every goal of the base game. For the list of enums and what the fields mean, see [AI Goals](/ai-goals).
 
-Settings and defaults are those of version 0.43.3.
+Settings and defaults are those of version 0.59.2.
 
 ## How a character chooses
 

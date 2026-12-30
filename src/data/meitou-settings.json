@@ -1,6 +1,7 @@
 {
- "version": "v0.43.3",
+ "version": "v0.59.2",
  "presets": [
+  "Potato",
   "Low",
   "Medium",
   "High",
@@ -71,21 +72,22 @@
       "Off",
       "On"
      ],
-     "vulkanOnly": false
+     "vulkanOnly": true
     },
     {
      "name": "Frame generation by",
-     "about": "FSR 3: any GPU, needs the FidelityFX library. DLSS: Windows with an RTX 40 or later, needs Streamline's frame generation DLLs.",
+     "about": "FSR 3: any GPU, needs the FidelityFX library. DLSS: Windows with an RTX 40 or later, needs Streamline's frame generation DLLs. FSR 4: RX 9000 or later, needs the optional ML frame generation library.",
      "default": "FSR 3",
      "choices": [
       "FSR 3",
-      "DLSS"
+      "DLSS",
+      "FSR 4"
      ],
-     "vulkanOnly": false
+     "vulkanOnly": true
     },
     {
      "name": "HDR output",
-     "about": "An HDR10 picture for an HDR display (turn HDR on in Windows first). Not with frame generation.",
+     "about": "An HDR10 picture for an HDR display (turn HDR on in Windows first).",
      "default": "Off",
      "choices": [
       "Off",
@@ -125,6 +127,16 @@
      "vulkanOnly": false
     },
     {
+     "name": "Simulation downshift",
+     "about": "Drops the simulation to 15 ticks per game second under heavy load: smoother frame rates at high speeds in crowds, but coarser physics, combat and AI steps while active.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
      "name": "Character texture quality",
      "about": "Adjust character texture quality.",
      "default": "Maximum",
@@ -137,6 +149,7 @@
      ],
      "presets": [
       "Low",
+      "Medium",
       "High",
       "Maximum",
       "Maximum",
@@ -158,6 +171,7 @@
      "presets": [
       "Low",
       "High",
+      "High",
       "Maximum",
       "Maximum",
       "Maximum"
@@ -177,6 +191,7 @@
      ],
      "presets": [
       "Low",
+      "Medium",
       "High",
       "Maximum",
       "Maximum",
@@ -197,6 +212,7 @@
      ],
      "presets": [
       "1x",
+      "2x",
       "4x",
       "16x",
       "16x",
@@ -219,6 +235,7 @@
      ],
      "presets": [
       "Off",
+      "FXAA",
       "TAA",
       "TAA",
       "TAA",
@@ -242,12 +259,25 @@
     },
     {
      "name": "FSR version",
-     "about": "Which FSR runs. Auto picks FSR 4 on AMD graphics cards that run it, else FSR 3.1.",
-     "default": "FSR 3.1",
+     "about": "Which FSR runs. Auto picks FSR 4 on AMD graphics cards that run it, else FSR 3.1. On integrated graphics FSR can cost more than it saves: no anti-aliasing and a low render scale are faster there.",
+     "default": "Auto",
      "choices": [
       "Auto",
       "FSR 4",
       "FSR 3.1"
+     ],
+     "vulkanOnly": true
+    },
+    {
+     "name": "FSR 4 variant",
+     "about": "Which FSR 4.1.2 network runs. Auto lets the library choose; forcing a network only works with the fsr4up-vk library on Linux.",
+     "default": "Auto",
+     "choices": [
+      "Auto",
+      "FP8 (RX 9000)",
+      "INT8 (RX 7000)",
+      "INT8 (RX 6000)",
+      "Lite"
      ],
      "vulkanOnly": true
     },
@@ -273,7 +303,8 @@
       "100%"
      ],
      "presets": [
-      "83%",
+      "75%",
+      "100%",
       "67%",
       "67%",
       "67%",
@@ -285,7 +316,7 @@
     {
      "name": "Upscaler sharpness",
      "about": "Sharpen the image after resolution reconstruction.",
-     "default": "0.50",
+     "default": "0.30",
      "range": [
       "0.00",
       "1.00"
@@ -330,6 +361,7 @@
       "Off",
       "Off",
       "Off",
+      "Off",
       "On",
       "On"
      ],
@@ -345,6 +377,7 @@
       "On"
      ],
      "presets": [
+      "Off",
       "Off",
       "On",
       "On",
@@ -377,6 +410,7 @@
       "Off",
       "Off",
       "Off",
+      "Off",
       "On",
       "On"
      ],
@@ -396,9 +430,28 @@
       "Off",
       "Off",
       "Off",
+      "Off",
       "On"
      ],
      "impact": "High impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Simple shadow filter",
+     "about": "Faster shadows for weak graphics: 4 samples a pixel instead of 12. Edges are smooth instead of grainy.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "presets": [
+      "Off",
+      "On",
+      "Off",
+      "Off",
+      "Off",
+      "Off"
+     ],
      "vulkanOnly": false
     },
     {
@@ -412,6 +465,7 @@
       "Traced (ray tracing)"
      ],
      "presets": [
+      "Off",
       "Off",
       "Meitou cascades",
       "Meitou cascades",
@@ -431,6 +485,7 @@
      ],
      "presets": [
       "Off",
+      "5,000",
       "6,000",
       "10,000",
       "15,000",
@@ -449,7 +504,8 @@
       "High · 4096"
      ],
      "presets": [
-      "High · 4096",
+      "Low · 1024",
+      "Low · 1024",
       "Medium · 2048",
       "High · 4096",
       "High · 4096",
@@ -468,6 +524,7 @@
       "High"
      ],
      "presets": [
+      "Low",
       "Low",
       "Medium",
       "High",
@@ -497,6 +554,7 @@
       "6"
      ],
      "presets": [
+      "4",
       "4",
       "4",
       "5",
@@ -562,6 +620,7 @@
       "Faithful (original ambient)",
       "Faithful (original ambient)",
       "Faithful (original ambient)",
+      "Faithful (original ambient)",
       "Meitou (bounced light)",
       "Meitou (bounced light)"
      ],
@@ -622,6 +681,7 @@
       "Off",
       "Off",
       "Off",
+      "Off",
       "On",
       "On"
      ],
@@ -641,6 +701,7 @@
       "Off (flat ambient)",
       "Off (flat ambient)",
       "Off (flat ambient)",
+      "Off (flat ambient)",
       "Probes + hybrid cache",
       "Probes + hybrid cache"
      ],
@@ -656,6 +717,7 @@
       "GTAO"
      ],
      "presets": [
+      "Off",
       "Off",
       "SSAO",
       "GTAO",
@@ -675,6 +737,7 @@
      ],
      "presets": [
       "Low",
+      "Low",
       "Medium",
       "Medium",
       "High",
@@ -692,6 +755,7 @@
       "Meitou (shadowed haze)"
      ],
      "presets": [
+      "Faithful (flat haze)",
       "Faithful (flat haze)",
       "Meitou (shadowed haze)",
       "Meitou (shadowed haze)",
@@ -746,6 +810,7 @@
      ],
      "presets": [
       "Low",
+      "Low",
       "Medium",
       "High",
       "High",
@@ -772,6 +837,17 @@
      "range": [
       "0",
       "200"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Sun light strength",
+     "about": "Scale direct sunlight brightness across terrain, buildings, characters and water.",
+     "default": "1.00",
+     "range": [
+      "0.00",
+      "5.00"
      ],
      "impact": "No impact",
      "vulkanOnly": false
@@ -814,6 +890,7 @@
      ],
      "presets": [
       "Faithful (flat)",
+      "Faithful (flat)",
       "Meitou (waves and surf)",
       "Meitou (waves and surf)",
       "Meitou (waves and surf)",
@@ -825,7 +902,7 @@
     {
      "name": "Water reflection",
      "about": "Choose which parts of the scene appear in reflections.",
-     "default": "Characters",
+     "default": "Everything",
      "choices": [
       "Off",
       "Landscape",
@@ -836,7 +913,8 @@
      "presets": [
       "Off",
       "Landscape",
-      "Characters",
+      "Landscape",
+      "Everything",
       "Everything",
       "Everything"
      ],
@@ -846,15 +924,16 @@
     {
      "name": "Reflection range multiplier",
      "about": "Scale how far away reflected objects are drawn.",
-     "default": "0.60x",
+     "default": "3.00x",
      "range": [
       "0.10x",
       "50.00x"
      ],
      "presets": [
       "0.60x",
-      "1.00x",
       "0.60x",
+      "1.00x",
+      "3.00x",
       "6.00x",
       "6.00x"
      ],
@@ -872,7 +951,8 @@
       "8x"
      ],
      "presets": [
-      "2x",
+      "Off",
+      "Off",
       "2x",
       "4x",
       "4x",
@@ -890,6 +970,7 @@
       "1,024"
      ],
      "presets": [
+      "256",
       "256",
       "256",
       "512",
@@ -962,6 +1043,7 @@
      ],
      "presets": [
       "Off",
+      "Off",
       "Meitou (foam, waves)",
       "Meitou (foam, waves)",
       "Meitou (foam, waves)",
@@ -979,6 +1061,7 @@
       "On"
      ],
      "presets": [
+      "Off",
       "Off",
       "Off",
       "Off",
@@ -1021,6 +1104,7 @@
      "presets": [
       "Off",
       "Off",
+      "Off",
       "On",
       "On",
       "On"
@@ -1049,6 +1133,7 @@
      ],
      "presets": [
       "Off",
+      "Off",
       "On",
       "On",
       "On",
@@ -1066,6 +1151,7 @@
       "Meitou (traced)"
      ],
      "presets": [
+      "Faithful (sky only)",
       "Faithful (sky only)",
       "Faithful (sky only)",
       "Meitou (traced)",
@@ -1090,7 +1176,8 @@
       "32.0 px"
      ],
      "presets": [
-      "16.0 px",
+      "28.0 px",
+      "24.0 px",
       "24.0 px",
       "16.0 px",
       "9.6 px",
@@ -1108,6 +1195,7 @@
       "100,000"
      ],
      "presets": [
+      "10,000",
       "15,000",
       "20,000",
       "30,000",
@@ -1127,7 +1215,8 @@
      ],
      "presets": [
       "Off",
-      "Meitou (relief march)",
+      "Off",
+      "Off",
       "Meitou (relief march)",
       "Meitou (relief march)",
       "Meitou (relief march)"
@@ -1144,6 +1233,7 @@
       "Meitou (tessellated)"
      ],
      "presets": [
+      "Off",
       "Off",
       "Meitou (tessellated)",
       "Meitou (tessellated)",
@@ -1165,6 +1255,7 @@
       "Off",
       "Off",
       "Off",
+      "Off",
       "On",
       "On"
      ],
@@ -1181,6 +1272,7 @@
       "High"
      ],
      "presets": [
+      "Low",
       "Low",
       "Medium",
       "High",
@@ -1203,17 +1295,18 @@
     {
      "name": "Ground displacement distance",
      "about": "Adjust ground displacement distance.",
-     "default": "50 m",
+     "default": "100 m",
      "range": [
       "10 m",
       "200 m"
      ],
      "presets": [
-      "25 m",
-      "38 m",
+      "50 m",
       "50 m",
       "75 m",
-      "75 m"
+      "100 m",
+      "150 m",
+      "150 m"
      ],
      "impact": "Low impact",
      "vulkanOnly": false
@@ -1232,17 +1325,18 @@
     {
      "name": "Ground parallax distance",
      "about": "Adjust ground parallax distance.",
-     "default": "50 m",
+     "default": "60 m",
      "range": [
       "10 m",
       "150 m"
      ],
      "presets": [
-      "25 m",
-      "38 m",
-      "50 m",
-      "75 m",
-      "75 m"
+      "30 m",
+      "30 m",
+      "45 m",
+      "60 m",
+      "90 m",
+      "90 m"
      ],
      "impact": "Medium impact",
      "vulkanOnly": false
@@ -1256,6 +1350,7 @@
       "Meitou (footprints)"
      ],
      "presets": [
+      "Off",
       "Off",
       "Meitou (footprints)",
       "Meitou (footprints)",
@@ -1287,6 +1382,7 @@
      "presets": [
       "Off",
       "Off",
+      "Off",
       "Meitou (blended)",
       "Meitou (blended)",
       "Meitou (blended)"
@@ -1304,6 +1400,7 @@
      ],
      "presets": [
       "On",
+      "Off",
       "Off",
       "Off",
       "Off",
@@ -1341,17 +1438,18 @@
     {
      "name": "Foliage draw distance multiplier",
      "about": "Scale how far trees and other foliage remain visible.",
-     "default": "1.00x",
+     "default": "4.00x",
      "range": [
       "0.25x",
       "80.00x"
      ],
      "presets": [
       "1.00x",
-      "0.50x",
-      "1.00x",
       "2.00x",
-      "2.00x"
+      "2.00x",
+      "4.00x",
+      "8.00x",
+      "8.00x"
      ],
      "impact": "Low impact",
      "vulkanOnly": false
@@ -1365,7 +1463,8 @@
       "8.00x"
      ],
      "presets": [
-      "1.00x",
+      "0.40x",
+      "0.60x",
       "0.75x",
       "1.00x",
       "2.00x",
@@ -1377,17 +1476,18 @@
     {
      "name": "Large foliage range",
      "about": "Maximum visibility range for the largest foliage.",
-     "default": "20,000",
+     "default": "50,000",
      "range": [
       "1,000",
       "120,000"
      ],
      "presets": [
-      "2,020",
-      "10,000",
-      "20,000",
-      "30,000",
-      "30,000"
+      "5,050",
+      "12,500",
+      "25,000",
+      "50,000",
+      "75,000",
+      "75,000"
      ],
      "impact": "Low impact",
      "vulkanOnly": false
@@ -1395,17 +1495,18 @@
     {
      "name": "Medium foliage range",
      "about": "Maximum visibility range for medium-sized foliage.",
-     "default": "10,000",
+     "default": "12,000",
      "range": [
       "400",
       "80,000"
      ],
      "presets": [
-      "1,010",
-      "5,000",
-      "10,000",
-      "15,000",
-      "15,000"
+      "1,212",
+      "6,000",
+      "6,000",
+      "12,000",
+      "18,000",
+      "18,000"
      ],
      "impact": "Low impact",
      "vulkanOnly": false
@@ -1413,17 +1514,18 @@
     {
      "name": "Small foliage range",
      "about": "Maximum visibility range for small foliage.",
-     "default": "4,000",
+     "default": "3,500",
      "range": [
       "200",
       "40,000"
      ],
      "presets": [
-      "404",
-      "2,000",
-      "4,000",
-      "6,000",
-      "6,000"
+      "354",
+      "1,750",
+      "1,750",
+      "3,500",
+      "5,250",
+      "5,250"
      ],
      "impact": "Low impact",
      "vulkanOnly": false
@@ -1431,17 +1533,18 @@
     {
      "name": "Grass draw distance multiplier",
      "about": "Scale the distance at which grass disappears.",
-     "default": "1.00x",
+     "default": "8.00x",
      "range": [
       "0.25x",
       "80.00x"
      ],
      "presets": [
-      "1.00x",
-      "0.50x",
-      "1.00x",
       "2.00x",
-      "2.00x"
+      "2.80x",
+      "4.00x",
+      "8.00x",
+      "16.00x",
+      "16.00x"
      ],
      "impact": "Low impact",
      "vulkanOnly": false
@@ -1456,6 +1559,7 @@
      ],
      "presets": [
       "0.10x",
+      "0.40x",
       "0.50x",
       "1.00x",
       "1.00x",
@@ -1476,19 +1580,70 @@
      "vulkanOnly": false
     },
     {
+     "name": "Impostor vegetation",
+     "about": "Draw distant trees, plants and bushes as baked billboards. Off: keep full 3D vegetation meshes.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Impostor rocks",
+     "about": "Draw distant rocks and natural formations as baked billboards. Off: keep full 3D rock meshes.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Impostor ruins",
+     "about": "Draw distant ruined building meshes as baked billboards. Off: keep full 3D ruin meshes.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Impostor debris",
+     "about": "Draw distant debris, wrecks and scenery clutter as baked billboards. Off: keep full 3D debris meshes.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Impostor resources",
+     "about": "Draw distant mineable resource nodes as baked billboards. Off: keep full 3D resource meshes.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
      "name": "Impostor distance",
      "about": "Distance where foliage changes to billboard images.",
-     "default": "5,000",
+     "default": "4,000",
      "range": [
       "500",
       "40,000"
      ],
      "presets": [
       "1,150",
-      "3,000",
-      "5,000",
-      "7,500",
-      "7,500"
+      "1,600",
+      "2,400",
+      "4,000",
+      "6,000",
+      "6,000"
      ],
      "impact": "Low impact",
      "vulkanOnly": false
@@ -1496,17 +1651,18 @@
     {
      "name": "Large impostor distance",
      "about": "Billboard transition distance for large foliage.",
-     "default": "10,000",
+     "default": "12,000",
      "range": [
       "500",
       "40,000"
      ],
      "presets": [
       "4,000",
-      "5,000",
-      "10,000",
-      "15,000",
-      "15,000"
+      "4,800",
+      "6,000",
+      "12,000",
+      "18,000",
+      "18,000"
      ],
      "impact": "Low impact",
      "vulkanOnly": false
@@ -1531,6 +1687,7 @@
      ],
      "presets": [
       "Off",
+      "Off",
       "On",
       "On",
       "On",
@@ -1547,6 +1704,7 @@
       "Meitou (bends under bodies)"
      ],
      "presets": [
+      "Off",
       "Off",
       "Meitou (bends under bodies)",
       "Meitou (bends under bodies)",
@@ -1624,7 +1782,8 @@
       "400,000"
      ],
      "presets": [
-      "5,000",
+      "4,000",
+      "9,000",
       "12,000",
       "20,000",
       "40,000",
@@ -1642,7 +1801,8 @@
       "400,000"
      ],
      "presets": [
-      "37,500",
+      "30,000",
+      "67,500",
       "90,000",
       "150,000",
       "225,000",
@@ -1660,7 +1820,8 @@
       "100 zones"
      ],
      "presets": [
-      "10 zones",
+      "3 zones",
+      "5 zones",
       "6 zones",
       "10 zones",
       "10 zones",
@@ -1679,6 +1840,7 @@
      ],
      "presets": [
       "0.25x",
+      "0.50x",
       "0.60x",
       "1.00x",
       "2.00x",
@@ -1779,6 +1941,7 @@
      ],
      "presets": [
       "Faithful (plain)",
+      "Faithful (plain)",
       "Meitou (hair, cloth, skin, eyes, metal)",
       "Meitou (hair, cloth, skin, eyes, metal)",
       "Meitou (hair, cloth, skin, eyes, metal)",
@@ -1864,11 +2027,22 @@
      "presets": [
       "Off",
       "Off",
+      "Off",
       "On",
       "On",
       "On"
      ],
      "impact": "Medium impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Dynamic hair fitting",
+     "about": "Fit hair procedurally under open hats, crowns and hoods instead of hiding it completely; full helmets still hide hair.",
+     "default": "Meitou (Dynamic Hair Fitting)",
+     "choices": [
+      "Faithful (Vanilla Hair Culling)",
+      "Meitou (Dynamic Hair Fitting)"
+     ],
      "vulkanOnly": false
     },
     {
@@ -1902,6 +2076,7 @@
       "Meitou (walls, floors, objects)"
      ],
      "presets": [
+      "Faithful (terrain only)",
       "Faithful (terrain only)",
       "Faithful (terrain only)",
       "Meitou (walls, floors, objects)",
@@ -1950,6 +2125,14 @@
      "range": [
       "1,000",
       "8,000"
+     ],
+     "presets": [
+      "2,500",
+      "3,250",
+      "3,250",
+      "3,250",
+      "3,250",
+      "3,250"
      ],
      "impact": "Low impact",
      "vulkanOnly": false
@@ -2127,6 +2310,7 @@
      ],
      "presets": [
       "Quarter resolution",
+      "Half resolution",
       "Automatic",
       "Automatic",
       "Automatic",
@@ -2145,6 +2329,7 @@
      ],
      "presets": [
       "0.10x",
+      "0.40x",
       "0.50x",
       "1.00x",
       "1.00x",
@@ -2186,6 +2371,7 @@
      "presets": [
       "Off",
       "Off",
+      "Off",
       "On",
       "On",
       "On"
@@ -2221,6 +2407,17 @@
    "name": "Colour",
    "rows": [
     {
+     "name": "Exposure",
+     "about": "Scale overall scene brightness before tone mapping, on top of auto-exposure.",
+     "default": "1.00",
+     "range": [
+      "0.25",
+      "4.00"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
      "name": "Tone map and grade",
      "about": "Use hybrid tone mapping and scene colour grading.",
      "default": "Meitou (hybrid, graded)",
@@ -2234,12 +2431,13 @@
     {
      "name": "Tone map",
      "about": "Choose how bright scene colours fit the display range.",
-     "default": "ACES",
+     "default": "AgX",
      "choices": [
       "Shoulder",
       "ACES",
       "Hybrid",
-      "AgX"
+      "AgX",
+      "Custom"
      ],
      "impact": "No impact",
      "vulkanOnly": false
@@ -2256,12 +2454,89 @@
      "vulkanOnly": false
     },
     {
+     "name": "Custom curve: shadows",
+     "about": "Deepen shadow contrast (toe) on the custom tone curve.",
+     "default": "0.35",
+     "range": [
+      "0.00",
+      "1.00"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Custom curve: midtones",
+     "about": "Adjust midtone brightness and steepness (slope) on the custom tone curve.",
+     "default": "1.15",
+     "range": [
+      "0.50",
+      "2.00"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Custom curve: highlights",
+     "about": "Control how softly bright highlights roll off (shoulder) on the custom tone curve.",
+     "default": "0.55",
+     "range": [
+      "0.00",
+      "1.00"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
      "name": "Colour grading",
      "about": "Apply the scene's colour and contrast adjustments.",
      "default": "On",
      "choices": [
       "Off",
       "On"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Grading: saturation",
+     "about": "Scale colour vividness after tone mapping (1 = neutral).",
+     "default": "1.06",
+     "range": [
+      "0.00",
+      "2.00"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Grading: contrast",
+     "about": "Adjust S-curve contrast around mid-grey after tone mapping (1 = neutral).",
+     "default": "1.05",
+     "range": [
+      "0.50",
+      "2.00"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Grading: shadows",
+     "about": "Lift or darken shadow tones after tone mapping (0 = neutral).",
+     "default": "0.00",
+     "range": [
+      "-0.50",
+      "0.50"
+     ],
+     "impact": "No impact",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Grading: highlights",
+     "about": "Lift or tame bright highlights after tone mapping (0 = neutral).",
+     "default": "0.00",
+     "range": [
+      "-0.50",
+      "0.50"
      ],
      "impact": "No impact",
      "vulkanOnly": false
@@ -2451,10 +2726,10 @@
     {
      "name": "Heat haze",
      "about": "Use Meitou's reduced heat distortion strength.",
-     "default": "Meitou (strength 0.5)",
+     "default": "Meitou (strength 0,5)",
      "choices": [
       "Faithful (strength 1)",
-      "Meitou (strength 0.5)"
+      "Meitou (strength 0,5)"
      ],
      "impact": "Low impact",
      "vulkanOnly": false
@@ -2699,9 +2974,29 @@
      "vulkanOnly": false
     },
     {
+     "name": "Player tag dots",
+     "about": "Replace overlapping overhead player name tags with small faction dots in multiplayer when more than this many player characters are on screen. Always uses dots at any count; Off never uses dots.",
+     "default": "20",
+     "range": [
+      "Always",
+      "Off"
+     ],
+     "vulkanOnly": false
+    },
+    {
      "name": "Show mod information",
      "about": "The mods an item or building comes from, shown at the bottom of the item tooltip and the building description.",
      "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Item comparison",
+     "about": "When hovering an unequipped item, show the matching equipped item beside it.",
+     "default": "Off",
      "choices": [
       "Off",
       "On"
@@ -2739,6 +3034,16 @@
      "vulkanOnly": false
     },
     {
+     "name": "Show town limits",
+     "about": "Draws town limits as a white circle with a fading wall in build mode and when hovering the town panel.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
      "name": "Censorship",
      "about": "Swaps a few strong words in the dialogue for milder ones (the game's censorship option).",
      "default": "Off",
@@ -2760,7 +3065,27 @@
     },
     {
      "name": "Feedback button",
-     "about": "The FEEDBACK button at the top right during play. Off, it still shows on the title screen and in the Esc menu.",
+     "about": "The FEEDBACK button during play (movable in HUD layout edit). Off, it still shows on the title screen and in the Esc menu.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Admin help button",
+     "about": "Show the Admin help button in multiplayer.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Check my feedback for activity",
+     "about": "On the main menu, check your submitted GitHub feedback issues for new comments or status changes.",
      "default": "On",
      "choices": [
       "Off",
@@ -2775,6 +3100,38 @@
      "choices": [
       "Off",
       "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Translate my chat messages",
+     "about": "On a server that translates chat, your messages may be sent to its translation service so players of other languages can read them. Off, they are never sent and others read them as you wrote them.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Show chat translations",
+     "about": "On a server that translates chat, other players' messages in another language are shown translated into the game's language. Point at the sender's name to read the original.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "My translation service",
+     "about": "Translates other players' chat messages with a translation service of your own, for a server that does not translate chat. If the server does, yours replaces it for what you read. Google and Azure need a key and may charge for each character sent; LibreTranslate is free on your own computer. Click How to set it up for a guide.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "LibreTranslate",
+      "Google",
+      "Azure"
      ],
      "vulkanOnly": false
     },
@@ -3401,7 +3758,7 @@
     },
     {
      "name": "Edit Hud",
-     "about": "Choose the control for edit hud.",
+     "about": "Open or close the HUD layout editor.",
      "default": "Not set",
      "vulkanOnly": false
     },
@@ -3434,6 +3791,36 @@
      "about": "On a server: mute or unmute your microphone for proximity voice chat.",
      "default": "Not set",
      "vulkanOnly": false
+    },
+    {
+     "name": "Toggle Chat",
+     "about": "On a server: show or hide the chat panel.",
+     "default": "Not set",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Toggle Console",
+     "about": "Open or close the developer console (Delete or Backspace unbinds it).",
+     "default": "Insert / Ctrl+`",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Toggle Replay Mode",
+     "about": "Enter or leave live-rewind Replay Mode to scrub recent gameplay with the full game HUD (rebindable).",
+     "default": "Not set",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Toggle Replay Record",
+     "about": "Start or stop recording a .mrep replay file (rebindable).",
+     "default": "Not set",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Save Instant Replay",
+     "about": "Save the rolling instant-replay buffer to a .mrep clip file (rebindable).",
+     "default": "Not set",
+     "vulkanOnly": false
     }
    ]
   },
@@ -3441,27 +3828,6 @@
    "menu": "Advanced",
    "name": "Advanced",
    "rows": [
-    {
-     "name": "Big head mode",
-     "about": "classic arcade big-head mode: enlarges every character's head (humans, custom races and animals), along with jaws, hair, beards, helmets and head-attached gear, around the neck-head joint (drawing only; off by default)",
-     "default": "Off",
-     "choices": [
-      "Off",
-      "On"
-     ],
-     "vulkanOnly": false
-    },
-    {
-     "name": "Bobblehead wobble",
-     "about": "optional spring-damper wobble for Big head mode: heads bobble in response to movement, turns and combat, stepped in game time and paused cleanly with the game (drawing only; off by default)",
-     "default": "Off",
-     "choices": [
-      "Off",
-      "On"
-     ],
-     "under": "Big head mode",
-     "vulkanOnly": false
-    },
     {
      "name": "Interior lamps",
      "about": "Keep the lamps of building interiors lit by day too. Stealth counts their light.",
@@ -3529,17 +3895,6 @@
      "vulkanOnly": false
     },
     {
-     "name": "Late dodges and blocks",
-     "about": "Balance change: a dodge or block that succeeds its roll but starts a moment late still works, instead of failing as in the game. Makes skilled fighters much harder to wear down when several enemies attack at once.",
-     "default": "Off",
-     "choices": [
-      "Off",
-      "On"
-     ],
-     "original": "Off",
-     "vulkanOnly": false
-    },
-    {
      "name": "Squads keep their people",
      "about": "Roaming squads keep their characters when they leave the area around your squads, and travel on as themselves. In the game they are removed and new ones are made later.",
      "default": "On",
@@ -3574,7 +3929,7 @@
     },
     {
      "name": "Wild squads stay",
-     "about": "Animals, bandits and other wild squads keep their characters, wounds and places when the area around them unloads, and are there again when you come back. In the game they are removed and new ones are made.",
+     "about": "Animals, bandits and other wild squads keep their characters, wounds and places when the area around them unloads, and are there again when you come back. Each area keeps at most as many squads as it makes itself; the rest are removed. In the game all of them are removed and new ones are made.",
      "default": "On",
      "choices": [
       "Off",
@@ -4039,7 +4394,29 @@
      "about": "How fast every character recovers: treated wounds heal, stun wears off and lost blood comes back this many times faster (the game: 1x). Bleeding, untreated wounds and repair beds are unchanged.",
      "default": "1x",
      "range": [
-      "0.25x",
+      "0,25x",
+      "10x"
+     ],
+     "original": "1x",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Bed healing",
+     "about": "What a bed's healing bonus is multiplied by (the game: 1).",
+     "default": "1x",
+     "range": [
+      "0,25x",
+      "10x"
+     ],
+     "original": "1x",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Bedroll healing",
+     "about": "What a bedroll's healing bonus is multiplied by (the game: 1).",
+     "default": "1x",
+     "range": [
+      "0,25x",
       "10x"
      ],
      "original": "1x",
@@ -4083,7 +4460,7 @@
      "about": "The game speed of the second speed button (two arrows) and its key (the game: 2x).",
      "default": "2x",
      "range": [
-      "1.5x",
+      "1,5x",
       "4x"
      ],
      "original": "2x",
@@ -4210,7 +4587,7 @@
     },
     {
      "name": "Research town buildings",
-     "about": "Buildings and furniture of the game's own that no research unlocks, such as the swamp and Lagoon houses, the Hive Commune Hut, old storage and shop counters, cages, torches and tier V walls, unlock with the research for the player's buildings of their size or use, at prices in line with the game's own. One a mod already unlocks is left to that mod. Off, they are not offered, as in the game; ones already built stay.",
+     "about": "Buildings and furniture of the game's own that no research unlocks, such as the swamp and Lagoon houses, storage, cages, torches and tier V walls, unlock with the research for the player's buildings of their size or use, at prices in line with the game's own. One a mod already unlocks is left to that mod. Off, they are not offered, as in the game; ones already built stay.",
      "default": "Off",
      "choices": [
       "Off",
@@ -4273,6 +4650,16 @@
      "vulkanOnly": false
     },
     {
+     "name": "Highlight toggles",
+     "about": "A press of the Highlight key lights the signs, outlines the characters and labels the ground items until the next press, instead of while it is held. Stealing, looting and picking locks still need the key held.",
+     "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
      "name": "Building outline",
      "about": "Outline and tint the selected building, and the building under the cursor in the colour of what a right click would do, like a character under the cursor, except while its interior is shown.",
      "default": "On",
@@ -4314,16 +4701,6 @@
       "On"
      ],
      "original": "Off",
-     "vulkanOnly": false
-    },
-    {
-     "name": "luckyren Mode",
-     "about": "A character that takes a fatal hit explodes, covers everything around in blood and sends bones flying everywhere. Its gear falls to the ground around the spot.",
-     "default": "Off",
-     "choices": [
-      "Off",
-      "On"
-     ],
      "vulkanOnly": false
     },
     {
@@ -4456,6 +4833,16 @@
      "vulkanOnly": false
     },
     {
+     "name": "Debug menu",
+     "about": "Enable the F10 (Ctrl+F10 on macOS) debug menu shortcut for developer tools and world repair. On by default.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
      "name": "Splash screens",
      "about": "Faithful shows the game's logos at startup (Faithful UI); a key or a click skips each one. Meitou shows the menu as soon as the game has loaded.",
      "default": "Meitou",
@@ -4468,7 +4855,7 @@
     },
     {
      "name": "Mod loading screens",
-     "about": "Faithful shows only the game's loading screen pictures. Meitou also shows the pictures that enabled mods add (Meitou UI).",
+     "about": "Faithful shows only the game's loading screen pictures and replaces tips with the last mod's tips.txt. Meitou also shows mod pictures and merges tips from every enabled mod's tips.txt.",
      "default": "Meitou",
      "choices": [
       "Faithful",
@@ -4556,6 +4943,26 @@
       "6.0 s"
      ],
      "vulkanOnly": false
+    },
+    {
+     "name": "Instant replay",
+     "about": "Keeps a rolling replay buffer in memory while playing so Photo mode can scrub back and save clips at any moment.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Instant replay length",
+     "about": "Game seconds kept in the rolling instant-replay buffer.",
+     "default": "120 s",
+     "range": [
+      "30 s",
+      "300 s"
+     ],
+     "vulkanOnly": false
     }
    ]
   },
@@ -4631,7 +5038,7 @@
     },
     {
      "name": "Machine volume",
-     "about": "Volume of the working machines' hum and grinding: drills, wells, generators, wind generators, batteries, processors, stills, looms, benches and lamps (the game: 100%).",
+     "about": "Volume of the working machines' hum and grinding: drills, wells, generators, wind generators, batteries, processors, stills, looms, benches, ovens, lamps and miners (the game: 100%).",
      "default": "100%",
      "range": [
       "0%",
@@ -4756,6 +5163,16 @@
      "vulkanOnly": false
     },
     {
+     "name": "Indoor voice muffling",
+     "about": "How much proximity voice chat is muffled across building walls (inside vs outside, or in different buildings). 0%: off.",
+     "default": "30%",
+     "range": [
+      "0%",
+      "100%"
+     ],
+     "vulkanOnly": false
+    },
+    {
      "name": "Microphone gain",
      "about": "Input gain applied to your microphone before transmitting.",
      "default": "100%",
@@ -4872,6 +5289,16 @@
      "vulkanOnly": false
     },
     {
+     "name": "Blood",
+     "about": "Shows blood pools, smears, splashes and weapon/clothing blood (seeded from settings.cfg; the game: on).",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
      "name": "Tutorials",
      "about": "Shows the tutorial hints as you play (the game: on).",
      "default": "On",
@@ -4910,6 +5337,17 @@
      "vulkanOnly": false
     },
     {
+     "name": "Prisoners don't lead raids",
+     "about": "When a faction gathers a raid, a leader who is held prisoner is passed over and the next one who is free leads it. In the game the prisoner leads it from the cage, so the raid appears around that cage, even inside your walls.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
      "name": "Guards stop passing bodies",
      "about": "A guard picks up a knocked-out prisoner only when a cage is free for them, and never takes one from a guard of his own faction. The game lets guards lift and grab prisoners anyway, so at a full prison they hand the same body round without end.",
      "default": "On",
@@ -4923,6 +5361,28 @@
     {
      "name": "Guards give up lost suspects",
      "about": "A guard who loses sight of the character he was arresting gives up and goes back to his duties. The game has him take the fight up again wherever the character is, so he can run straight to someone hiding out of sight.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Release outside locked jails",
+     "about": "When guards release you or someone pays your bail, you leave a locked jail outside its door to avoid a trespassing charge.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Town guards protect resident shops",
+     "about": "Town guards defend non-hostile resident shops of another faction (such as Skeleton Doctors in Mongrel and United Cities), witness crimes against them, answer their alarms, and neighbouring shops treat goods stolen from them as local. In the game, guards ignore them and neighbouring shops fence their goods at 100% chance.",
      "default": "On",
      "choices": [
       "Off",
@@ -5328,6 +5788,17 @@
      "vulkanOnly": false
     },
     {
+     "name": "Hide robot replies from organics",
+     "about": "Hides player replies to robot-only lines when the talker is neither a robot nor fitted with a robot limb. In the game, an organic talker whose squad includes a skeleton can say robot repair lines.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
      "name": "Freed prisoners always thank you",
      "about": "A prisoner you free right after talking to them thanks you, and joins you if they offer to. In the game they stay silent while their last line is still showing, and stand where they were freed.",
      "default": "On",
@@ -5394,9 +5865,177 @@
      "vulkanOnly": false
     },
     {
+     "name": "Eat from a food store with a full bag",
+     "about": "A hungry character whose bag has no room for the food a store would hand over eats a bite from the store. In the game the take needs room, so a bag filled with anything (ore, bars, crops) leaves the character idle and hungry.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Prosthetic unarmed damage bonus",
+     "about": "Fitted prosthetics add their unarmed damage bonus to martial arts attacks. In the game the stat is shown on the item tooltip but never applied.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Removing a prosthetic leg doesn't knock you out",
+     "about": "Taking off or swapping a prosthetic leg while standing drops the character straight into crawling instead of knocking them unconscious for 3 seconds. In the game the 3-second knockout triggers playing dead near enemies, allowing repeated Toughness XP without fighting.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Player dogs play near their squad and obey Hold",
+     "about": "Your dogs run in short legs round the nearest squad mate when they play with a severed limb, and on Hold they leave limbs alone. In the game they run off far with a limb, whatever their orders.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Workers skip leftovers that don't fit",
+     "about": "At a full bench a worker whose pack has no room for a leftover ingredient leaves it there and takes the finished item instead, so the work goes on. In the game the worker keeps going for the leftover and the bench stands still.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
      "name": "Guards spare their own",
      "about": "Slavers and other cage guards leave their own faction's people in their cages alone instead of making them slaves. In the game they enslave them too. Arrests that end in slavery are not affected.",
      "default": "Off",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Groups keep to one route",
+     "about": "Characters who start near each other on the same order share one route all the way, and change it together. In the game each soon finds a route of its own, so a group can split up around an obstacle.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Check the way ahead",
+     "about": "The way ahead is tested for the group's largest member, so a gap too narrow for it is found before the group gets there.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Distance checked ahead",
+     "about": "How far ahead of the group's front its way is tested.",
+     "default": "400 m",
+     "range": [
+      "20 m",
+      "400 m"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Places checked at once",
+     "about": "How many places along that distance are tested at the same time. More find a block sooner.",
+     "default": "8",
+     "range": [
+      "1",
+      "20"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Remember dead ends",
+     "about": "Dead ends a group has found are avoided on later trips too, and kept in your saves.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Groups wait for slow members",
+     "about": "In Group speed, characters ahead slow down while someone falls behind. In the game a slow starter, such as a Garru, is left behind. Only works while Groups keep to one route is on.",
+     "default": "On",
+     "choices": [
+      "Off",
+      "On"
+     ],
+     "original": "Off",
+     "vulkanOnly": false
+    },
+    {
+     "name": "Slow down from a gap of",
+     "about": "The gap to the next character behind at which one starts to slow down.",
+     "default": "10 m",
+     "range": [
+      "1 m",
+      "50 m"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Full speed again at a gap of",
+     "about": "The gap to the next character behind at which one stops slowing down.",
+     "default": "5 m",
+     "range": [
+      "1 m",
+      "50 m"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Largest slowdown",
+     "about": "How far below the slowest member's top speed a character ahead may go. At 100% it stops and waits.",
+     "default": "50%",
+     "range": [
+      "0%",
+      "100%"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Largest slowdown at a gap of",
+     "about": "The gap to the next character behind at which the slowdown is largest.",
+     "default": "50 m",
+     "range": [
+      "5 m",
+      "200 m"
+     ],
+     "vulkanOnly": false
+    },
+    {
+     "name": "Everyone starts and turns alike",
+     "about": "Everyone, animals and other factions included, speeds up and turns as quickly as a human does. In the game large animals take far longer to get going and swing wide around corners.",
+     "default": "On",
      "choices": [
       "Off",
       "On"
