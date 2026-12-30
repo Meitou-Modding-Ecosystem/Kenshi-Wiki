@@ -177,7 +177,7 @@ function otherMods(id, also) {
 function modBanner() {
   if (!mod) return [];
   return [el('aside', {class: 'fcs-mod', 'aria-label': 'Mod'}, el('span', {class: 'fcs-mod-tag'}, 'Mod'),
-    el('p', {}, el('strong', {}, mod.name), ' by ' + mod.author + ', from ' + (mod.github ? 'GitHub' : 'the Steam Workshop') + '. This is a mod’s data, not the base game’s. ', el('a', {href: mod.page}, 'Wiki page'), ' · ', el('a', {href: '/fcs-viewer'}, 'Base game data')),
+    el('p', {}, el('strong', {}, mod.name), ' by ' + mod.author + ', from ' + (mod.workshop ? 'the Steam Workshop' : 'GitHub') + '. This is a mod’s data, not the base game’s. ', el('a', {href: mod.page}, 'Wiki page'), ' · ', el('a', {href: '/fcs-viewer'}, 'Base game data')),
     el('a', {class: 'fcs-mod-get', href: getUrl(mod)}, 'Get it on ' + getWhere(mod)))];
 }
 
