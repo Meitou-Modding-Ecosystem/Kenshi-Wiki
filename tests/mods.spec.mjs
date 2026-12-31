@@ -36,6 +36,8 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
    const people=page.locator('.mod-table[data-mod-list=characters]');
    await expect(people.locator('tbody tr')).toHaveCount(data.tables.characters.length);
    const drawn=data.tables.characters.find(row=>row[4].length>1);
+   // A mod with no placed characters (Amputations adds only two benches) has no "Found at" to check: its viewer view still opens.
+   if(!drawn){await page.goto('/fcs-viewer?mod='+id);await expect(page.locator('#fcs-view > h2')).toBeVisible();continue;}
    await page.goto('/fcs-viewer?mod='+id+'&id='+encodeURIComponent(drawn[0]));
    await expect(page.locator('#found-at')).toHaveText('Found at');
    await expect(page.locator('.fcs-found li').first()).toContainText(drawn[4][0][1]);
