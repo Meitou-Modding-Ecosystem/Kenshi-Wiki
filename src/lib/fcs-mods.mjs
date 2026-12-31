@@ -22,7 +22,7 @@ export const mods = [
   {id: 'reactive-world', name: 'Reactive World', short: 'Reactive World', author: 'Shidan', file: 'Reactive World.mod', workshop: '1358096888', updated: '2026-08-09', page: '/mods/reactive-world'},
   {id: 'amputations', name: 'Amputations', short: 'Amputations', author: 'Jame', file: 'OperatingTables.mod', workshop: '3842289155', updated: '2026-12-22', page: '/mods/amputations'},
   {id: 'building-variety', name: 'Building Variety', short: 'BV', author: 'Jame', file: 'BuildingVariety.mod', workshop: '3846561746', updated: '2026-12-24', page: '/mods/building-variety'},
-  {id: 'landmark-banners', name: 'Landmark Banners', short: 'Landmark Banners', author: 'BeatTheCount', file: 'LandmarkBanners.mod', workshop: '3839659223', updated: '2026-11-29', page: '/mods/landmark-banners'},
+  {id: 'landmark-banners', meitou: true, name: 'Landmark Banners', short: 'Landmark Banners', author: 'BeatTheCount', file: 'LandmarkBanners.mod', workshop: '3839659223', updated: '2026-11-29', page: '/mods/landmark-banners'},
 ];
 // Code mods: a page each, with no viewer data (their few records show nothing; what they do is in code).
 export const codeMods = [
