@@ -9,11 +9,12 @@ import newWeaponsDisseminationMod from '../data/mods/new-weapons-dissemination-m
 import cre from '../data/mods/cre.json' with {type: 'json'};
 import livingWorld from '../data/mods/living-world.json' with {type: 'json'};
 import reactiveWorld from '../data/mods/reactive-world.json' with {type: 'json'};
+import amputations from '../data/mods/amputations.json' with {type: 'json'};
 import twr from '../data/mods/twr.json' with {type: 'json'};
 import {modById,mods,codeMods,getUrl,getWhere} from './fcs-mods.mjs';
 import {mapHtml} from './world-map.mjs';
 
-const data = {uwe, kaizo, ser, fu, kuo, genesis, 'new-weapons-dissemination-mod': newWeaponsDisseminationMod, cre, 'living-world': livingWorld, 'reactive-world': reactiveWorld, twr};
+const data = {uwe, kaizo, ser, fu, kuo, genesis, 'new-weapons-dissemination-mod': newWeaponsDisseminationMod, cre, 'living-world': livingWorld, 'reactive-world': reactiveWorld, amputations, twr};
 const number = new Intl.NumberFormat('en');
 const escape = text => String(text ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const amount = value => value == null || value === '' ? '' : number.format(value);
