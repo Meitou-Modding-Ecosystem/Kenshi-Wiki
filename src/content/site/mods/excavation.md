@@ -26,7 +26,7 @@ Its settings cover digging speed, hunger while digging, pickaxe wear, stone from
 ## Requirements and compatibility
 
 - MeitouClient 0.46.2 or newer; its author tested it on 0.61.0. It is a MeitouClient code mod and does not work in the original game, even with RE_Kenshi.
-- It needs no other mod. It loads alongside Fiefdom, but a cave should not be made a town in both.
+- It needs no other mod. It loads alongside [Fiefdom](/mods/fiefdom), but a cave should not be made a town in both.
 - Back up your save before adding or updating it. To remove it, use Close all caves in digging mode (press ?) and save; your own digs stay.
 
 ## Source and licence
