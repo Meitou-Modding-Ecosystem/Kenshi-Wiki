@@ -2,6 +2,8 @@
  "<1>Article:</1> Play Kenshi with Meitou": "<1>Статья:</1> Играйте в Kenshi с Meitou",
  "Play Kenshi with Meitou": "Играйте в Kenshi с Meitou",
  "Article: Play Kenshi with Meitou": "Статья: Играйте в Kenshi с Meitou",
+ "<1>Article:</1> Play Kenshi with Meitou: multiplayer, Mac and Linux": "<1>Статья:</1> Играйте в Kenshi с Meitou: мультиплеер, Mac и Linux",
+ "Article: Play Kenshi with Meitou: multiplayer, Mac and Linux": "Статья: Играйте в Kenshi с Meitou: мультиплеер, Mac и Linux",
  "Get started": "Начало работы",
  "Common questions": "Частые вопросы",
  "Will my RE_Kenshi mods work?": "Будут ли работать мои моды RE_Kenshi?",
@@ -48,5 +50,6 @@
  "<1><2>Make a saddle pack</2>:</1> a small first project.": "<1><2>Создание вьючной сумки</2>:</1> небольшой первый проект.",
  "Subsections of Common questions": "Подразделы: частые вопросы",
  "Start with Meitou": "Начните играть с Meitou",
- "Ported and built-in RE_Kenshi mods table": "Таблица: портированные и встроенные моды RE_Kenshi"
+ "Ported and built-in RE_Kenshi mods table": "Таблица: портированные и встроенные моды RE_Kenshi",
+ "Make a code mod": "Создать мод с кодом"
 }

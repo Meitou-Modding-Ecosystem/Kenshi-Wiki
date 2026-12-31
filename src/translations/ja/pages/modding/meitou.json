@@ -24,5 +24,11 @@
  "<1>Create your first mod</1>. Build a C# library against your installed client and identify its entry type in the <2><3/> manifest</2>": "<1>最初の MOD を作る</1>。インストール済みのクライアントに対して C# ライブラリをビルドし、エントリーの型を <2><3/> マニフェスト</2>に指定します。",
  "<1>Choose what it changes</1>. The guide shows how to add a dialogue condition, react to a combat hit, or extend the interface.": "<1>何を変えるか選ぶ</1>。ガイドでは、会話の条件を追加する方法、戦闘の命中に反応する方法、画面を拡張する方法を説明しています。",
  "<1>Check it in game</1>. Enable the mod in the launcher and try the feature. To check that simulation results repeat, run <2/> on a save. It compares three runs and reports the first tick that differs. See <3>troubleshooting</3> if the mod fails to load.": "<1>ゲーム内で確かめる</1>。ランチャーで MOD を有効にし、機能を試します。シミュレーションの結果が再現されるか確かめるには、セーブデータに対して <2/> を実行します。3 回の実行を比べ、最初に異なるティックを報告します。MOD が読み込まれない場合は、<3>トラブルシューティング</3>を参照してください。",
- "Subsections of Browse mods": "「MOD を見る」の小見出し"
+ "Subsections of Browse mods": "「MOD を見る」の小見出し",
+ "<1>Article:</1> Make a Meitou code mod": "<1>記事：</1>Meitou のコード MOD を作る",
+ "Make a Meitou code mod": "Meitou のコード MOD を作る",
+ "Article: Make a Meitou code mod": "記事：Meitou のコード MOD を作る",
+ "Translation": "Translation",
+ "MeitouClient code mods run C# inside the game. This page shows how to start one. Mods already made for Meitou are on the <1>Kenshi mods site</1>": "MeitouClient のコード MOD はゲーム内で C# を実行します。このページでは作り始め方を紹介します。すでにある Meitou 用 MOD は <1>Kenshi MOD サイト</1>にまとめています",
+ "The <1>Kenshi mods site</1> lists every Meitou mod and Workshop mod the wiki describes. To have one added, <2>request it</2> with its Steam Workshop link.": "<1>Kenshi MOD サイト</1>には、このウィキが紹介する Meitou 用 MOD とワークショップ MOD がすべて載っています。追加してほしい MOD は、Steam ワークショップのリンクを添えて<2>リクエスト</2>してください。"
 }

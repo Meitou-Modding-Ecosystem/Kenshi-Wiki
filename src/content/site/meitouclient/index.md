@@ -26,7 +26,7 @@ MeitouClient distributes no original game assets: a legally installed copy of Ke
 - **[Multiplayer and Clans](/meitouclient/multiplayer):** How experimental Co-op and Clans multiplayer works, including faction roles, squad delegation, coalitions, N-to-N wars, Mutual War, PvP zones, boss loot claims, Clans progression and Hub restoration, player shops and rentals, chat translation, proximity voice chat, and dedicated servers.
 - **[Translation](/meitouclient/translation):** How to translate multiplayer chat and the game's text with LibreTranslate, Google or Azure, and what it costs.
 - **[Obsolete Workshop mods](/meitouclient/obsolete-mods):** A table of Steam Workshop and RE_Kenshi mods replaced by MeitouClient's built-in settings, optional fixes, and engine features.
-- **[Meitou community mods](/modding/meitou):** Browse community C# code mods built for MeitouClient, or read the [code mod hooks guide](/modding/meitou/code-mod-hooks), [porting RE_Kenshi mods](/modding/meitou/porting-re-kenshi-mods), and [Make a saddle pack](/modding/meitou/make-a-saddle-pack).
+- **[Meitou community mods](/mod-list):** Browse community C# code mods built for MeitouClient, or read the [code mod hooks guide](/modding/meitou/code-mod-hooks), [porting RE_Kenshi mods](/modding/meitou/porting-re-kenshi-mods), and [Make a saddle pack](/modding/meitou/make-a-saddle-pack).
 
 ## What MeitouClient changes
 
@@ -52,5 +52,5 @@ MeitouClient separates vanilla fidelity from optional upgrades so players can tu
 - **Source code and docs:** [GitHub repository](https://github.com/VlcekM/MeitouClient) · [Engine and architecture docs](https://github.com/VlcekM/MeitouClient/blob/master/docs/README.md)
 - **Community and support:** [Meitou Discord](https://discord.gg/DVAHH2n9DR) · [Support on Ko-fi](https://ko-fi.com/martinvlcek)
 - **Video showcase:** [Hero's showcase on YouTube](https://www.youtube.com/watch?v=-GCkYYJ2isA)
-- **Modding:** [Writing code mods (GitHub Wiki)](https://github.com/VlcekM/MeitouClient/wiki/Writing-code-mods) · [Request an RE_Kenshi port](/contact/mod-request?topic=port) · [Meitou community mods](/modding/meitou)
+- **Modding:** [Writing code mods (GitHub Wiki)](https://github.com/VlcekM/MeitouClient/wiki/Writing-code-mods) · [Request an RE_Kenshi port](/contact/mod-request?topic=port) · [Meitou community mods](/mod-list)
 - **Dedicated servers:** [Dedicated server guide](https://github.com/VlcekM/MeitouClient/blob/master/docs/dedicated-server.md) · Container image `ghcr.io/vlcekm/meitou-server`

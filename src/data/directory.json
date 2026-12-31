@@ -941,6 +941,10 @@
           "links": [
             {
               "label": "Community mods",
+              "href": "/mod-list"
+            },
+            {
+              "label": "Make a code mod",
               "href": "/modding/meitou"
             },
             {

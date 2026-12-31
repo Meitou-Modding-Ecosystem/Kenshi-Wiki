@@ -23,5 +23,11 @@
  "<1>Create your first mod</1>. Build a C# library against your installed client and identify its entry type in the <2><3/> manifest</2>": "<1>Создайте свой первый мод</1>. Соберите библиотеку на C# для установленного у вас клиента и укажите её входной тип в <2>манифесте <3/></2>",
  "<1>Choose what it changes</1>. The guide shows how to add a dialogue condition, react to a combat hit, or extend the interface.": "<1>Выберите, что он меняет</1>. Руководство показывает, как добавить условие диалога, реагировать на попадание в бою или дополнить интерфейс.",
  "<1>Check it in game</1>. Enable the mod in the launcher and try the feature. To check that simulation results repeat, run <2/> on a save. It compares three runs and reports the first tick that differs. See <3>troubleshooting</3> if the mod fails to load.": "<1>Проверьте в игре</1>. Включите мод в лаунчере и попробуйте его в деле. Чтобы убедиться, что симуляция повторяется, запустите <2/> на сохранении. Проверка сравнит три прогона и сообщит первый такт с расхождением. Если мод не загружается, смотрите раздел <3>«Устранение неполадок»</3>.",
- "Written by Prd (mattresspad), under <1>CC BY-SA 4.0</1>. <2>Original guide or article revision</2>": "Written by Prd (mattresspad), under <1>CC BY-SA 4.0</1>. <2>Original guide or article revision</2>"
+ "Written by Prd (mattresspad), under <1>CC BY-SA 4.0</1>. <2>Original guide or article revision</2>": "Written by Prd (mattresspad), under <1>CC BY-SA 4.0</1>. <2>Original guide or article revision</2>",
+ "<1>Article:</1> Make a Meitou code mod": "<1>Статья:</1> Создать мод с кодом для Meitou",
+ "Make a Meitou code mod": "Создать мод с кодом для Meitou",
+ "Article: Make a Meitou code mod": "Статья: Создать мод с кодом для Meitou",
+ "Translation": "Translation",
+ "MeitouClient code mods run C# inside the game. This page shows how to start one. Mods already made for Meitou are on the <1>Kenshi mods site</1>": "Моды с кодом для MeitouClient выполняют C# внутри игры. На этой странице показано, как начать свой. Уже готовые моды для Meitou собраны на <1>сайте модов Kenshi</1>",
+ "The <1>Kenshi mods site</1> lists every Meitou mod and Workshop mod the wiki describes. To have one added, <2>request it</2> with its Steam Workshop link.": "<1>Сайт модов Kenshi</1> перечисляет все моды для Meitou и моды из Мастерской, которые описывает вики. Чтобы добавить мод, <2>отправьте запрос</2> со ссылкой на его страницу в Мастерской Steam."
 }

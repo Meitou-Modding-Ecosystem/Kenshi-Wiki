@@ -24,5 +24,11 @@
  "<1>Create your first mod</1>. Build a C# library against your installed client and identify its entry type in the <2><3/> manifest</2>": "<1>创建你的第一个模组</1>。针对已安装的客户端构建 C# 库，并在 <2><3/> 清单</2>中标明其入口类型",
  "<1>Choose what it changes</1>. The guide shows how to add a dialogue condition, react to a combat hit, or extend the interface.": "<1>选择它要更改的内容</1>。该指南展示了如何添加对话条件、对战斗命中作出反应或扩展界面。",
  "<1>Check it in game</1>. Enable the mod in the launcher and try the feature. To check that simulation results repeat, run <2/> on a save. It compares three runs and reports the first tick that differs. See <3>troubleshooting</3> if the mod fails to load.": "<1>在游戏中检查</1>。在启动器中启用该模组并尝试其功能。要检查模拟结果是否可重复，请对存档运行 <2/>。它会比较三次运行，并报告首个出现差异的刻。如果模组加载失败，参见<3>故障排除</3>。",
- "Subsections of Browse mods": "“浏览模组”的子章节"
+ "Subsections of Browse mods": "“浏览模组”的子章节",
+ "<1>Article:</1> Make a Meitou code mod": "<1>条目：</1>制作 Meitou 代码模组",
+ "Make a Meitou code mod": "制作 Meitou 代码模组",
+ "Article: Make a Meitou code mod": "条目：制作 Meitou 代码模组",
+ "Translation": "Translation",
+ "MeitouClient code mods run C# inside the game. This page shows how to start one. Mods already made for Meitou are on the <1>Kenshi mods site</1>": "MeitouClient 代码模组在游戏内运行 C#。本页介绍如何开始制作。已有的 Meitou 模组列在 <1>Kenshi 模组站</1>",
+ "The <1>Kenshi mods site</1> lists every Meitou mod and Workshop mod the wiki describes. To have one added, <2>request it</2> with its Steam Workshop link.": "<1>Kenshi 模组站</1>列出了本维基介绍的所有 Meitou 模组和创意工坊模组。想添加一个模组，请附上它的 Steam 创意工坊链接<2>提交请求</2>。"
 }

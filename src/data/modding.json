@@ -26,7 +26,7 @@
       "articles": [
         {
           "id": "modding/meitou",
-          "description": "Browse community releases for MeitouClient, meet their creators, and learn how to make a code mod."
+          "description": "Start a C# code mod for MeitouClient, and find where community Meitou mods are listed."
         },
         {
           "id": "modding/meitou/code-mod-hooks",

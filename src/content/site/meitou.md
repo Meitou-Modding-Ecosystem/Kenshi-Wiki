@@ -1,7 +1,7 @@
 ---
 pageId: meitou
-title: Play Kenshi with Meitou
-description: Get started with MeitouClient, check which RE_Kenshi mods have been ported or built in, and find multiplayer and modding guides.
+title: "Play Kenshi with Meitou: multiplayer, Mac and Linux"
+description: "Play the Kenshi you own with MeitouClient: faster loading, modern graphics, co-op multiplayer, Windows, Mac and Linux, your saves and most mods. Free and open source."
 ---
 
 <p class="hatnote">For the weapon grade, see <a href="/meitou-weapons">Meitou</a>.</p>
@@ -58,6 +58,6 @@ Yes, though multiplayer is experimental. Share one faction in Co-op, or lead you
 ## Explore Meitou
 
 - **[What MeitouClient changes](/meitouclient):** graphics, performance, fixes and tools.
-- **[Community mods](/modding/meitou):** mods made for Meitou by the community.
+- **[Community mods](/mod-list):** mods made for Meitou by the community.
 - **[Make a code mod](/modding/meitou#make-a-code-mod):** build your first Meitou mod, or see the [available hooks](/modding/meitou/code-mod-hooks).
 - **[Make a saddle pack](/modding/meitou/make-a-saddle-pack):** a small first project.

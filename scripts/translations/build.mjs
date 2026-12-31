@@ -55,6 +55,7 @@ export function translatePage(html,path,language,words,has=()=>false){
   }
   regroup($,language);
   $('link[rel=canonical]').attr('href','https://kenshiwiki.com'+localPath(code,path));
+  $('meta[property="og:url"]').attr('content','https://kenshiwiki.com'+localPath(code,path));$('meta[property="og:title"]').attr('content',$('title').text());$('meta[property="og:description"]').attr('content',$('meta[name=description]').attr('content'));
   const edit=editableSource(pageFile(code,path),process.env.WIKI_EDIT_BRANCH?.trim());
   if(edit.url)$('a[href*="/Kenshi-Wiki/edit/"]').attr('href',edit.url);
   $('.edit-panel code').text(edit.file);
