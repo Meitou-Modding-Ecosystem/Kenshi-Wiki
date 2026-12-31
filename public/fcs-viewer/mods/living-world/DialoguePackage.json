@@ -1,0 +1,1 @@
+{"11529-Dialogue (10).mod":{"files":["Dialogue (10).mod"],"references":{"inheritsFrom":[["16181-Dialogue.mod",0,0,0]]},"from":{"dialogue package":["1535295-LivingWorld.mod","1535299-LivingWorld.mod"]}},"64902-rebirth.mod":{"files":["rebirth.mod"],"references":{"dialogs":[["1535099-herotalks.mod",1,0,0]]}}}
