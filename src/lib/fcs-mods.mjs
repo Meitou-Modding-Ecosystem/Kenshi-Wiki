@@ -20,6 +20,7 @@ export const mods = [
   {id: 'cre', name: 'Chocolate Robotics Expansion', short: 'CRE', author: 'TheIvoryDisaster', file: 'ChocolateRoboticsExpansion.mod', workshop: '3866596621', github: 'Meitou-Modding-Ecosystem/ChocolateRoboticsExpansion', updated: '2026-12-30', page: '/mods/chocolate-robotics-expansion'},
   {id: 'living-world', name: 'Living World', short: 'Living World', author: 'Mad Scientist', file: 'LivingWorld.mod', workshop: '1772722749', updated: '2021-11-28', page: '/mods/living-world'},
   {id: 'reactive-world', name: 'Reactive World', short: 'Reactive World', author: 'Shidan', file: 'Reactive World.mod', workshop: '1358096888', updated: '2026-08-09', page: '/mods/reactive-world'},
+  {id: 'amputations', name: 'Amputations', short: 'Amputations', author: 'Jame', file: 'OperatingTables.mod', workshop: '3842289155', updated: '2026-12-22', page: '/mods/amputations'},
 ];
 // Code mods: a page each, with no viewer data (their few records show nothing; what they do is in code).
 export const codeMods = [
