@@ -20,11 +20,14 @@ export const mods = [
   {id: 'cre', name: 'Chocolate Robotics Expansion', short: 'CRE', author: 'TheIvoryDisaster', file: 'ChocolateRoboticsExpansion.mod', workshop: '3866596621', github: 'Meitou-Modding-Ecosystem/ChocolateRoboticsExpansion', updated: '2026-12-30', page: '/mods/chocolate-robotics-expansion'},
   {id: 'living-world', name: 'Living World', short: 'Living World', author: 'Mad Scientist', file: 'LivingWorld.mod', workshop: '1772722749', updated: '2021-11-28', page: '/mods/living-world'},
   {id: 'reactive-world', name: 'Reactive World', short: 'Reactive World', author: 'Shidan', file: 'Reactive World.mod', workshop: '1358096888', updated: '2026-08-09', page: '/mods/reactive-world'},
+  {id: 'twr', name: 'The Wasteland Remembers', short: 'TWR', author: 'aaallleeeccc', file: 'LivingWasteland.mod', workshop: '3839368189', updated: '2026-12-31', page: '/mods/the-wasteland-remembers',
+    // Its outlaws, rivals, bounty hunters and bar recruits are spawned by its code, not by towns.
+    found: 0.15},
 ];
 // Code mods: a page each, with no viewer data (their few records show nothing; what they do is in code).
 export const codeMods = [
   {id: 'supply-lines', name: "PZA's Supply Lines", author: 'PZA', workshop: '3853017634', updated: '2026-12-25', page: '/mods/supply-lines'},
-  {id: 'dustlife', name: 'Dustlife', author: 'PZA', workshop: '3861739608', updated: '2026-12-25', page: '/mods/dustlife'},
+  {id: 'dustlife', name: 'Dustlife', author: 'PZA', workshop: '3861739608', github: 'Meitou-Modding-Ecosystem/Dustlife', updated: '2026-12-31', page: '/mods/dustlife'},
   {id: 'leaf', name: "PZA's LEAF", author: 'PZA', workshop: '3846717847', updated: '2026-12-26', page: '/mods/leaf'},
   {id: 'excavation', name: 'Excavation', author: 'PaiDelaDeNike', workshop: '3859655142', updated: '2026-12-31', page: '/mods/excavation'},
   {id: 'unintrusive-character-titles', name: 'Unintrusive Character Titles', author: 'Jame', workshop: '3852688498', updated: '2026-12-31', page: '/mods/unintrusive-character-titles'},
