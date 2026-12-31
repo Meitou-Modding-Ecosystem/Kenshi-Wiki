@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import {readMod} from '../scripts/mod-data/read-mod.mjs';
 import {sharedEntries,differences} from '../scripts/mod-data/link-mods.mjs';
 import {townPositions,mergedReferences,foundAt,near} from '../scripts/mod-data/places.mjs';
-import {mods,codeMods,getUrl} from '../src/lib/fcs-mods.mjs';
+import {mods,codeMods,getUrl,modsByName} from '../src/lib/fcs-mods.mjs';
 import {typeLabels} from '../src/lib/fcs-types.mjs';
 import {tableHtml,countsHtml} from '../src/lib/mod-pages.mjs';
 import {originalUtilities} from '../src/lib/utility-routes.mjs';
@@ -210,4 +210,14 @@ test('every race a mod makes has a picture, animal colours too', () => {
     const missing = index.records.filter(row => index.types[row[2]] === 'Race' && !row[4] && !row[1]?.startsWith('_') && !row[3] && !undrawable.has(row[0]));
     assert.deepEqual(missing.map(row => row[0] + ' ' + row[1]), [], mod.id);
   }
+});
+
+test('the mod pickers list every mod with viewer data A to Z, the base game first', () => {
+  assert.deepEqual(modsByName.map(mod => mod.id).sort(), mods.map(mod => mod.id).sort());
+  for (let k = 1; k < modsByName.length; k++)
+    assert.ok(modsByName[k - 1].name.localeCompare(modsByName[k].name, 'en', {sensitivity: 'base'}) <= 0, modsByName[k - 1].name + ' before ' + modsByName[k].name);
+
+  const viewer = fs.readFileSync('src/components/FcsViewer.astro', 'utf8');
+  assert.match(viewer, /<select id="fcs-mod" name="mod"><option value="">the base game<\/option>\{modsByName\.map\(/);
+  assert.match(fs.readFileSync('src/components/ResearchTree.astro', 'utf8'), /\{modsByName\.map\(/);
 });

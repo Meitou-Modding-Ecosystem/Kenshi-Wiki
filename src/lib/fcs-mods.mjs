@@ -26,6 +26,9 @@ export const codeMods = [
   {id: 'leaf', name: "PZA's LEAF", author: 'PZA', workshop: '3846717847', updated: '2026-12-26', page: '/mods/leaf'},
 ];
 export const modById = id => mods.find(mod => mod.id === id) ?? codeMods.find(mod => mod.id === id);
+/** The mods with viewer data by name, A to Z, for pickers: the list above is in the order they came to the wiki. */
+export const modsByName = [...mods].sort((a, b) => a.name.localeCompare(b.name, 'en', {sensitivity: 'base'}));
+
 export const workshopUrl = mod => 'https://steamcommunity.com/sharedfiles/filedetails/?id=' + mod.workshop;
 /** Where players get the mod: its Workshop page, or its GitHub releases for a mod not on the Workshop. */
 export const getUrl = mod => mod.workshop ? workshopUrl(mod) : 'https://github.com/' + mod.github + '/releases';
