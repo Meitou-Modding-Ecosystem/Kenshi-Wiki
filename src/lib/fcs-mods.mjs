@@ -22,6 +22,9 @@ export const mods = [
   {id: 'reactive-world', name: 'Reactive World', short: 'Reactive World', author: 'Shidan', file: 'Reactive World.mod', workshop: '1358096888', updated: '2026-08-09', page: '/mods/reactive-world'},
   {id: 'amputations', name: 'Amputations', short: 'Amputations', author: 'Jame', file: 'OperatingTables.mod', workshop: '3842289155', updated: '2026-12-22', page: '/mods/amputations'},
   {id: 'building-variety', name: 'Building Variety', short: 'BV', author: 'Jame', file: 'BuildingVariety.mod', workshop: '3846561746', updated: '2026-12-24', page: '/mods/building-variety'},
+  {id: 'guild-and-quests', name: 'Guild & Quests', short: 'G&Q', author: 'BeatTheCount', file: 'GuildQuests.mod', workshop: '3834435274', updated: '2026-12-28', page: '/mods/guild-quests', under: ['Little Garden.mod', 'Random Furniture.mod', 'beakthing statue.mod', 'Interior Plus.mod', 'Weapon statue.mod', 'Shek Statue.mod', 'Samurai of the Nameless.mod', 'Bounty Hunter Hq.mod'],
+    // Its examiners, rival camps, robbers, caravans and guild staff are spawned by its code.
+    found: 0.2},
 ];
 // Code mods: a page each, with no viewer data (their few records show nothing; what they do is in code).
 export const codeMods = [
