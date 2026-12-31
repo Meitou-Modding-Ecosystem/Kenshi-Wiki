@@ -971,6 +971,10 @@
                   "href": "/mods/leaf/spec"
                 },
                 {
+                  "label": "Blender plugins",
+                  "href": "/modding/blender-plugins"
+                },
+                {
                   "label": "Data viewer",
                   "href": "/fcs-viewer"
                 },
