@@ -36,9 +36,16 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
    const people=page.locator('.mod-table[data-mod-list=characters]');
    await expect(people.locator('tbody tr')).toHaveCount(data.tables.characters.length);
    const drawn=data.tables.characters.find(row=>row[4].length>1);
-   await page.goto('/fcs-viewer?mod='+id+'&id='+encodeURIComponent(drawn[0]));
-   await expect(page.locator('#found-at')).toHaveText('Found at');
-   await expect(page.locator('.fcs-found li').first()).toContainText(drawn[4][0][1]);
+   if(drawn){
+    await page.goto('/fcs-viewer?mod='+id+'&id='+encodeURIComponent(drawn[0]));
+    await expect(page.locator('#found-at')).toHaveText('Found at');
+    await expect(page.locator('.fcs-found li').first()).toContainText(drawn[4][0][1]);
+   }else{
+    // A mod with no characters found in towns, such as one of furniture or buildings: its first listed entry opens with its picture.
+    const [first]=Object.values(data.tables).find(rows=>rows.length);
+    await page.goto('/fcs-viewer?mod='+id+'&id='+encodeURIComponent(first[0]));
+    const picture=page.locator('.fcs-pictures img').first();await expect.poll(()=>picture.evaluate(img=>img.naturalWidth)).toBeGreaterThan(0);
+   }
   }
   expect(errors).toEqual([]);
  });
