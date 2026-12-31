@@ -102,6 +102,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 .twig summary { border-color: transparent; background: transparent }
 .twig ul { list-style: none; padding: 0 0 0 9px; margin: 2px 0 5px; border-left: 1px solid var(--edge) }
 .twig li a { display: block; padding: 3px 4px; color: var(--link); text-decoration: none; overflow-wrap: anywhere; font-size: 13px }
+.twig-group summary { padding: 3px 4px; font-size: 13px; font-weight: 500; color: var(--link) }
+.twig-group ul { margin-left: 4px }
 .rail a:hover, .rail summary:hover, .rail button:hover { background-color: var(--hover) }
 .rail-base { grid-row: 3; min-width: 0; position: relative; border-top: 1px solid var(--edge); background: var(--chrome) }
 .settings-button { min-height: 34px; height: 100%; width: 100%; display: flex; align-items: center; justify-content: space-between; padding: 4px 11px 4px 17px; border: 0; font-size: 13px; color: var(--link); background: transparent; text-align: left }

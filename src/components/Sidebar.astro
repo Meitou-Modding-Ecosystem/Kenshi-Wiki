@@ -15,7 +15,7 @@ const { kind, outline, href } = Astro.props;
       <Outline sections={outline}/></details></nav>}
     <nav class="topic-tree" aria-labelledby="tree-title"><h2 id="tree-title">Browse topics</h2>
       {directory.navigation.map(section=><details class="branch"><summary>{section.title}</summary><div class="twigs">
-        {section.groups.map(g=><details class="twig"><summary>{g.title}</summary><ul>{g.links.map(l=><li><a href={href(l.href)}>{l.label}</a></li>)}</ul></details>)}</div></details>)}
+        {section.groups.map(g=><details class="twig"><summary>{g.title}</summary><ul>{g.links.map(l=>l.links?<li class="twig-group"><details><summary>{l.label}</summary><ul>{l.links.map(n=><li><a href={href(n.href)}>{n.label}</a></li>)}</ul></details></li>:<li><a href={href(l.href)}>{l.label}</a></li>)}</ul></details>)}</div></details>)}
     </nav>
     <nav class="maintenance-nav" aria-label="Contribute"><a href="/pages-needing-work">Pages needing work</a></nav>
   </div>
