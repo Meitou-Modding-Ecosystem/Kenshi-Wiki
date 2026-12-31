@@ -3,7 +3,7 @@ import ports from '../src/data/meitou-ports.json' with {type:'json'};
 for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{width:390,height:844}]])test.describe(device+' Meitou landing page',()=>{
  test.use({viewport});
  test('ported mods can be searched and the page leads to every Meitou guide',async({page})=>{
-  await page.goto('/meitou');await expect(page.locator('h1')).toHaveText('Play Kenshi with Meitou');
+  await page.goto('/meitou');await expect(page.locator('h1')).toHaveText('Play Kenshi with Meitou: multiplayer, Mac and Linux');
   const rows=page.locator('.meitou-ports tbody tr'),search=page.getByLabel('Find a mod');
   await expect(rows).toHaveCount(ports.mods.length);
   await search.fill(ports.mods[0].name);await expect(rows.first()).toBeVisible();expect(await rows.filter({visible:true}).count()).toBeLessThan(ports.mods.length);
