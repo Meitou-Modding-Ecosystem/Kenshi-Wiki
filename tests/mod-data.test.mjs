@@ -176,7 +176,20 @@ for (const mod of mods) {
       if (rows.length) assert.ok(html.includes('/fcs-viewer?mod=' + mod.id + '&amp;id='), name);
     }
   });
+
+  test(mod.name + ': it has a digest of what it changes, five paragraphs at most, with no headings', () => {
+    const file = 'src/data/mod-digests/' + mod.id + '.md';
+    assert.ok(fs.existsSync(file), file + ' is missing: write what the mod changes in the game (docs/fcs-viewer.md "Mods")');
+    const paragraphs = fs.readFileSync(file, 'utf8').trim().split(/\n\s*\n/);
+    assert.ok(paragraphs.length >= 1 && paragraphs.length <= 5, file + ' has ' + paragraphs.length + ' paragraphs');
+    for (const paragraph of paragraphs) assert.doesNotMatch(paragraph, /^(#|---|[-*] |\d+\. )/m, file + ': plain paragraphs only');
+  });
 }
+
+test('every digest belongs to a mod with viewer data', () => {
+  const ids = new Set(mods.map(mod => mod.id));
+  for (const file of fs.readdirSync('src/data/mod-digests')) assert.ok(ids.has(file.replace(/\.md$/, '')), file);
+});
 
 for (const mod of codeMods) test(mod.name + ': a code mod has a page that names it a mod and links its Workshop page, and no viewer data', () => {
   assert.match(getUrl(mod), source);

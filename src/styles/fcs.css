@@ -57,6 +57,8 @@
 .fcs-mod p {margin:0;font-size:15px}
 .fcs-mod-tag {display:inline-block;padding:0 7px;border-radius:2px;background:var(--brass);color:var(--page);font-size:13px;font-weight:700;line-height:1.6;vertical-align:.15em}
 .fcs-mod-get {display:inline-flex;align-items:center;min-height:40px;padding:4px 12px;border-radius:2px;background:var(--text);color:var(--page);font-weight:600;text-decoration:none;white-space:nowrap}
+.fcs-digest {max-width:75ch;margin:0 0 18px}
+.fcs-digest p {margin:0 0 12px}
 .fcs-mod-get:hover {background:var(--link);color:var(--page)}
 .utility-article .fcs-changes {table-layout:fixed}
 .fcs-changes th:first-child {width:34%}

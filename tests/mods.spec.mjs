@@ -79,6 +79,9 @@ for(const [device,viewport] of [['desktop',{width:1280,height:900}],['phone',{wi
   await expect(page.locator('#picture')).toHaveCount(1);
   await expect(page.locator('#fcs-view figcaption a')).toHaveAttribute('href',new RegExp('id='+encodeURIComponent(entry.borrowed[1]).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'$'));
   await page.goto('/fcs-viewer?mod=uwe');
+  // The mod's digest sits under its name, above its types.
+  await expect(page.locator('#fcs-view > h2 + .fcs-digest + .fcs-group')).toHaveCount(1);
+  await expect(page.locator('#fcs-view .fcs-digest p').first()).toContainText('Universal Wasteland Expansion is a total overhaul');
   const groups=page.locator('#fcs-view .fcs-group');await expect(groups.first().locator('h3')).toHaveText('People and animals');
   for(const group of await groups.all()){
    await expect(group.locator('h3')).toHaveAttribute('id',/^group-/);
