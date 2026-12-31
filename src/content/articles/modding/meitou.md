@@ -1,17 +1,28 @@
 ---
 articleId: modding/meitou
-title: Make a Meitou code mod
-description: "Write a C# code mod for MeitouClient, the open-source Kenshi engine: first steps, hooks, porting RE_Kenshi plugins, and where to list your mod."
+title: Meitou community mods
+description: "Where to find community mods for MeitouClient, the open-source Kenshi engine, and how to write a C# code mod of your own."
 categories:
   - Modding
 layout: modding
 ---
 
-MeitouClient code mods run C# inside the game. This page shows how to start one. Mods already made for Meitou are on the [Kenshi mods site](/mod-list).
+Community mods for MeitouClient are described on the [Kenshi mods site](/mod-list), beside the Workshop's data mods. This page shows how to make one of your own.
 
 ## Browse mods
 
 The [Kenshi mods site](/mod-list) lists every Meitou mod and Workshop mod the wiki describes. To have one added, [request it](/contact/mod-request) with its Steam Workshop link.
+
+<div class="community-mod-list">
+
+- ### [Execution](/mods/execution)
+- ### [Guild & Quests](/mods/guild-and-quests)
+- ### [Kenshi Ultimate Overhaul](/mods/kenshi-ultimate-overhaul)
+- ### [Landmark Banners](/mods/landmark-banners)
+- ### [TimeLight Map](/mods/timelight-map)
+
+</div>
+
 
 You can also meet authors and discuss releases in the **meitou-mods** channel on the [Meitou Discord](https://discord.gg/DVAHH2n9DR).
 
