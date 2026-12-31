@@ -1,0 +1,17 @@
+---
+import {wikiMods,getUrl,getWhere} from '../lib/fcs-mods.mjs';
+const {href}=Astro.props;
+const list=wikiMods();
+const groups=[
+ {id:'made-for-meitouclient',heading:'Made for MeitouClient',mods:list.filter(mod=>mod.meitou)},
+ {id:'kenshi-mods-that-run-on-it',heading:'Kenshi mods that run on it',note:'Mods made for the original game run on MeitouClient unchanged.',mods:list.filter(mod=>!mod.meitou)}];
+---
+<section lang="en" class="wiki-mods" aria-labelledby="mods-on-this-wiki"><h2 id="mods-on-this-wiki" tabindex="-1">Mods on this wiki</h2>
+  <p>Each of these has a page here saying what it does. A data mod also has every entry in the <a href={href('/fcs-viewer')}>data viewer</a>, with pictures; a code mod's changes are all in its code. The <a href={href('/mod-list')}>list of mods</a> has the same mods.</p>
+  {groups.map(group=><>
+    <h3 id={group.id} tabindex="-1">{group.heading}</h3>
+    {group.note && <p>{group.note}</p>}
+    <table><thead><tr><th scope="col">Mod</th><th scope="col">By</th><th scope="col">Entries</th><th scope="col">Download</th></tr></thead>
+      <tbody>{group.mods.map(mod=><tr><th scope="row"><a href={href(mod.page)}>{mod.name}</a></th><td>{mod.author}</td><td>{mod.data?<a href={href('/fcs-viewer?mod='+mod.id)}>Data viewer</a>:'Code only'}</td><td><a href={getUrl(mod)}>{getWhere(mod)}</a></td></tr>)}</tbody></table>
+  </>)}
+</section>

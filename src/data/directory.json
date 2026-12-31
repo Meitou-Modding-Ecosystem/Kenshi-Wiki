@@ -952,6 +952,39 @@
               "href": "/modding/meitou/porting-re-kenshi-mods"
             },
             {
+              "label": "Tools for Meitou Mod Authors",
+              "links": [
+                {
+                  "label": "LEAF loose clothing physics",
+                  "href": "/mods/leaf"
+                },
+                {
+                  "label": "LEAF: rigging conventions",
+                  "href": "/mods/leaf/rigging"
+                },
+                {
+                  "label": "LEAF: leaf.json reference",
+                  "href": "/mods/leaf/spec"
+                },
+                {
+                  "label": "AI goals",
+                  "href": "/meitouclient/ai-goals"
+                },
+                {
+                  "label": "Blender plugins",
+                  "href": "/modding/blender-plugins"
+                },
+                {
+                  "label": "FCS data viewer",
+                  "href": "/fcs-viewer"
+                },
+                {
+                  "label": "Research tree",
+                  "href": "/research-tree"
+                }
+              ]
+            },
+            {
               "label": "Make a saddle pack",
               "href": "/modding/meitou/make-a-saddle-pack"
             }

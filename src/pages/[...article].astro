@@ -5,6 +5,7 @@ import {crossbowSection} from '../lib/weapon-html.mjs';
 import MergedSources from '../components/MergedSources.astro';
 import {merges} from '../lib/merged-pages.mjs';
 import WorkNote from '../components/WorkNote.astro';
+import WikiMods from '../components/WikiMods.astro';
 import '../styles/work.css';
 import GeographyFacts from '../components/GeographyFacts.astro';
 import ImportedHistory from '../components/ImportedHistory.astro';
@@ -34,6 +35,8 @@ const squads=data.categories.includes('Factions') ? factionSquads(data.title) : 
 const titled=new Map(wiki.entries.map(e=>[e.data.title.toLowerCase(),wiki.byId.get(e.data.articleId).path]));
 const squadTable=squads && squadsHtml(squads,href,name=>titled.get(name.toLowerCase()));
 if (squadTable) outline.push({id:'squad-templates', label:'Squad templates', children:[]});
+const wikiModList=article.id==='modding/meitou';
+if (wikiModList) outline.push({id:'mods-on-this-wiki', label:'Mods on this wiki', children:[{id:'made-for-meitouclient', label:'Made for MeitouClient', children:[]},{id:'kenshi-mods-that-run-on-it', label:'Kenshi mods that run on it', children:[]}]});
 // The events' addresses are their article ids; their titles are the articles' own.
 const shopping=townShopping.find(page=>page.article===article.path) ?? (data.layout==='shop' ? shoppingIndex : null);
 const eventTable=article.id==='events' && eventsHtml(outpostEvents,href,{title:id=>wiki.entries.find(e=>e.data.articleId===id).data.title,path:id=>wiki.byId.get(id).path,faction:name=>titled.get(name.toLowerCase())});
@@ -88,6 +91,7 @@ const correction=correctionLink(origin+article.path);
       <Fragment set:html={eventTable}/></section>}
     {tablesFirst && <><div class="article-body merged-articles"><WeaponTools/><MergedArticles {host} {wiki}/></div><div class="lead-text" set:html={intro}/></>}
     <div id="mw-content-text" class="article-body" set:html={body}/>
+    {wikiModList && <WikiMods {href}/>}
     {squadTable && <section lang="en" class="game-data-squads" aria-labelledby="squad-templates"><h2 id="squad-templates">Squad templates</h2><Fragment set:html={squadTable}/></section>}
     {host && !tablesFirst && <div class="article-body merged-articles"><MergedArticles {host} {wiki}/></div>}
     {importedGeography && <ImportedHistory {article}/>}
