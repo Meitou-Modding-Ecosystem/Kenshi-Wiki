@@ -26,6 +26,7 @@ export const codeMods = [
   {id: 'supply-lines', name: "PZA's Supply Lines", author: 'PZA', workshop: '3853017634', updated: '2026-12-25', page: '/mods/supply-lines'},
   {id: 'dustlife', name: 'Dustlife', author: 'PZA', workshop: '3861739608', updated: '2026-12-25', page: '/mods/dustlife'},
   {id: 'leaf', name: "PZA's LEAF", author: 'PZA', workshop: '3846717847', updated: '2026-12-26', page: '/mods/leaf'},
+  {id: 'excavation', name: 'Excavation', author: 'PaiDelaDeNike', workshop: '3859655142', updated: '2026-12-31', page: '/mods/excavation'},
 ];
 export const modById = id => mods.find(mod => mod.id === id) ?? codeMods.find(mod => mod.id === id);
 /** The mods with viewer data by name, A to Z, for pickers: the list above is in the order they came to the wiki. */
