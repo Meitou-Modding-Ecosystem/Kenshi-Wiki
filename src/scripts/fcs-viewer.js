@@ -337,8 +337,14 @@ function showModTypes() {
   // Under the base game's group headings, A to Z within each group (fcs-types.mjs).
   const groups = sortedTypeGroups.map(([title, types]) => [title, types.map(([type]) => type).filter(type => index.types.includes(type))]).filter(([, types]) => types.length);
   const sections = groups.map(([title, types]) => el('section', {class: 'fcs-group'}, el('h3', {id: 'group-' + title.toLowerCase().replace(/[^a-z]+/g, '-')}, title), el('ul', {class: 'fcs-tiles'}, types.map(tile))));
-  view.replaceChildren(...modBanner(), el('h2', {tabindex: '-1', id: 'entries'}, mod.name), ...sections);
+  view.replaceChildren(...modBanner(), el('h2', {tabindex: '-1', id: 'entries'}, mod.name), ...digest(), ...sections);
   document.title = mod.name + ' · ' + pageTitle;
+}
+
+/** What the mod shown changes in the game overall, in a few paragraphs (src/data/mod-digests), under its name. */
+function digest() {
+  const written = document.querySelector('template[data-mod-digest="' + mod.id + '"]');
+  return written ? [el('section', {class: 'fcs-digest', 'aria-label': 'What ' + mod.short + ' changes'}, written.content.cloneNode(true))] : [];
 }
 
 function go(url, options) {

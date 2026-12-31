@@ -1,0 +1,7 @@
+Second Empire Restored by Jcolesandwich makes the Second Empire a fourth great power beside the Holy Nation, the Shek Kingdom and the United Cities. It is a reworked version of For The Empire by Mastero, and its author says it is not lore-friendly. It changes nothing in farming, crafting or research.
+
+The Empire starts the game holding Black Scratch, Black Desert City, Iron HQ, Ark and Spring, among others. The Anti-Slavers, Crab Raiders, Skeleton Bandits and Reavers are gone, their places and people handed to the Empire, so Tinfist and Cat-Lon fight on the same side. Generals Jang and Hat-12 and the Head of Agriculture rule cities instead of hiding in the Ashlands domes, Shek Enforcers serve in its army, Hydraulic Knights take the Cannibal Hunters' place and the Deadcat gain soldiers of their own.
+
+Conquest follows Mastero's rules, through 23 new world states and 81 town overrides. Allied with the Empire, you can help it take the whole map. Otherwise it only takes cities near its own lands. Killing the generals in key cities and Tinfist and Cat-Lon ends it, and its conquests stop while either of those two is dead. You can join through Chief Officer Yung in the Hub's bar, through Grey at Spring once you prove yourself, or with the new Second Empire Savior start.
+
+Its banners and armour are orange to match the Ancient Samurai Armour, and three pieces of Second Empire samurai armour are added to the plate armour bench. It changes 189 base game towns, so it does not mix with other mods that change world states, such as Kaizo or Reactive World.

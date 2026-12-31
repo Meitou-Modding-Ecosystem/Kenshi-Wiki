@@ -117,10 +117,14 @@ or the base game data changes.
 A mod shown by samples (`sample: <n>` in `fcs-mods.mjs`) keeps, in each table of its page, the first n rows made in its own file, and the viewer
 has only those entries; what links to them from entries left out is not listed, and found squads and towns left out are named in the index.
 
+Each data mod has a digest, `src/data/mod-digests/<id>.md`: what it changes in the game overall, in plain paragraphs (five at most, no headings),
+shown under the mod's name above its types when the mod is picked. Start from its Workshop description and check it against its data: say what it
+changes in farming, crafting, research and the production chains, or that it changes none of them. The mod tests fail for a data mod without one.
+
 A code mod whose few records would show nothing gets a page only: list it in `codeMods` in `src/lib/fcs-mods.mjs` and write its page; the viewer
 has no data for it.
 
-To add a mod: list it in `src/lib/fcs-mods.mjs`, run the script, add its data to `src/lib/mod-pages.mjs`, link it in the *Mods* line of `src/content/site/fcs-viewer.md`, and write its page with a route in
+To add a mod: list it in `src/lib/fcs-mods.mjs`, run the script, add its data to `src/lib/mod-pages.mjs`, link it in the *Mods* line of `src/content/site/fcs-viewer.md`, write its digest, and write its page with a route in
 `src/lib/utility-routes.mjs` and `src/content.config.ts`.
 
 ### Adding a mod from the Workshop
@@ -140,6 +144,6 @@ PowerShell 5.1 or PowerShell 7, with git, node, dotnet, gh and a MeitouClient ch
 - On a branch `add-mod/<id>` from `origin/beta`, `scripts/mod-data/register.mjs` lists the mod (its entry, route, page id and viewer link), then
   `build.mjs`, `pictures.mjs` and `build.mjs` again make its data, `register.mjs page` drafts its page from the tables that have rows, and the mod
   tests run. Logs are in `<work folder>\logs`.
-- The pull request stays open: the draft page says only who made the mod. Write what it does, then merge.
+- The pull request stays open: the draft page says only who made the mod, and the mod has no digest yet. Write what it does in both, then merge.
 - `-ExportOnly` only downloads and draws; `-NoPullRequest` commits without pushing. An item with several `.mod` files needs `-ModFile`; a set
   of mods shown as one (as Faction Upgrades) is still added by hand.

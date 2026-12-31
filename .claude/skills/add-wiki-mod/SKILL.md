@@ -58,6 +58,10 @@ because of the drawing. This skill adds the steps that need judgement.
    - The draft at `src/content/site/mods/<slug>.md` says only who made the mod. Add what it adds and changes, from the Workshop description, checked against the counts in `src/data/mods/<id>.json`.
    - Say whether it needs other mods.
    - Credit the author, and any mods it merges.
+   - Write its digest, `src/data/mod-digests/<id>.md`: what it changes in the game overall, in at most five plain paragraphs. Borrow from the Workshop
+     description, and where that is thin, read the mod's data (`public/fcs-viewer/mods/<id>/`, compared with `public/fcs-viewer/data/`): new and
+     changed crops (FarmData), benches and what they make (BuildingFunctionality), research, constants and world states. Say which of farming,
+     crafting and production it changes, or that it changes none.
    - Run `node --test tests/mod-data.test.mjs tests/mod-register.test.mjs`. Commit and push to the script's branch, `add-mod/<id>`.
 
 6. **Fill in the pull request.** Use `gh pr edit <n> --body-file`. Include:

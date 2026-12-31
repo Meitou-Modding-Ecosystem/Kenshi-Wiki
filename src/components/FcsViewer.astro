@@ -8,6 +8,8 @@ const modsSite=sitesOf(import.meta.env.WIKI_RELEASE_TARGET?.trim())?.mods ?? '';
 import '../styles/fcs.css';
 import '../styles/world-map.css';
 const number=new Intl.NumberFormat('en');
+// Each data mod's digest (src/data/mod-digests/<id>.md), shown above its types when the mod is picked (docs/fcs-viewer.md "Mods").
+const digests=Object.entries(import.meta.glob('../data/mod-digests/*.md',{eager:true})).map(([file,md])=>[file.replace(/^.*\/|\.md$/g,''),md.Content]);
 const groups=sortedTypeGroups.map(([title,types])=>[title,types.filter(([type])=>data.counts[type])]);
 ---
 <section class="fcs" id="fcs-viewer" aria-label="Game data" data-mods-site={modsSite}>
@@ -24,6 +26,7 @@ const groups=sortedTypeGroups.map(([title,types])=>[title,types.filter(([type])=
   <noscript><p class="utility-note">The viewer needs JavaScript to open an entry.</p></noscript>
   <p class="fcs-status" id="fcs-status" role="status"></p>
   <div id="fcs-view" hidden></div>
+  {digests.map(([id,Digest])=><template data-mod-digest={id}><Digest/></template>)}
   <div id="fcs-types">{groups.map(([title,types])=><section class="fcs-group"><h2>{title}</h2>
     {[types.filter(([type])=>data.samples[type]),types.filter(([type])=>!data.samples[type])].filter(part=>part.length).map(part=><ul class="fcs-tiles">{part.map(([type,label])=><li><a class="fcs-tile" href={'/fcs-viewer?type='+type}>
       {data.samples[type]&&<span class="fcs-thumb"><img src={'/fcs-viewer/pictures/'+data.samples[type]+'.webp'} alt="" loading="lazy" decoding="async"/></span>}
