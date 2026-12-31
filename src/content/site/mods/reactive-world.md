@@ -4,7 +4,7 @@ title: "Reactive World (mod)"
 description: "What the Reactive World mod adds to Kenshi and changes in it, read from its own data, with every entry in the data viewer."
 ---
 
-Reactive World is a mod for Kenshi by Shidan on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1358096888).
+Reactive World is a mod for Kenshi by Shidan on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1358096888). It adds world reactions where the base game has none: the Dust Bandits split into rival bands when the Dust King falls, the cannibals become 17 warring tribes, Holy Nation remnants raid the player after its leaders die, and the Shek, the Flotsam Ninjas and the Holy Nation rebuild the towns they take. It adds new bandit factions, a quest to revive Deadcat and a world state checker at Waystation bars. It merges Rustled's Unique Settlement Placements, used with permission. It is one data file with no code and needs no other mod, so MeitouClient runs it as it is. Its author says it is not compatible with [Living World](/mods/living-world) or Project Genesis on its own.
 
 Everything on this page is read from the mod's own data file (3,347 entries, version of 9 August 2026). The lines characters speak are left out, as they are for the base game. That leaves 1,236 entries, and each one opens in the [data viewer](/fcs-viewer?mod=reactive-world).
 
