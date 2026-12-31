@@ -27,6 +27,11 @@ export const codeMods = [
   {id: 'dustlife', name: 'Dustlife', author: 'PZA', workshop: '3861739608', updated: '2026-12-25', page: '/mods/dustlife'},
   {id: 'leaf', name: "PZA's LEAF", author: 'PZA', workshop: '3846717847', updated: '2026-12-26', page: '/mods/leaf'},
   {id: 'excavation', name: 'Excavation', author: 'PaiDelaDeNike', workshop: '3859655142', updated: '2026-12-31', page: '/mods/excavation'},
+  {id: 'unintrusive-character-titles', name: 'Unintrusive Character Titles', author: 'Jame', workshop: '3852688498', updated: '2026-12-31', page: '/mods/unintrusive-character-titles'},
+  {id: 'dynamic-names', name: 'Dynamic Names', author: 'Jame', workshop: '3853164842', updated: '2026-12-25', page: '/mods/dynamic-names'},
+  {id: 'fiefdom', name: 'Fiefdom', author: 'Jame', workshop: '3843652260', updated: '2026-12-31', page: '/mods/fiefdom'},
+  {id: 'body-sliders', name: 'Body Sliders', author: 'Jame', workshop: '3858878124', updated: '2026-12-29', page: '/mods/body-sliders'},
+  {id: 'execution', name: 'Execution', author: 'Jame', workshop: '3838346946', updated: '2026-12-21', page: '/mods/execution'},
 ];
 export const modById = id => mods.find(mod => mod.id === id) ?? codeMods.find(mod => mod.id === id);
 /** The mods with viewer data by name, A to Z, for pickers: the list above is in the order they came to the wiki. */
