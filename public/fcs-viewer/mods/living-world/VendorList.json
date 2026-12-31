@@ -1,0 +1,1 @@
+{"5007303-LivingWorld.mod":{"files":["LivingWorld.mod"],"fields":{"money item prob":0,"items count":5,"money item max":0,"money item min":0},"references":{"items":[["1946-gamedata.base",100,0,0],["43955-rebirth.mod",100,0,0]]},"from":{"vendors":["5007302-LivingWorld.mod"]},"borrowed":["b9603c4b93e0","1946-gamedata.base"]}}
