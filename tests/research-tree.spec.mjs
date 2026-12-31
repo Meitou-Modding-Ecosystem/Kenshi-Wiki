@@ -12,7 +12,7 @@ test('the research tree merges chosen mods in load order and explains a research
  // The mods to add are listed by name, A to Z.
  const names=await page.locator('#rt-mod-list label').allTextContents();
  expect(names.length).toBeGreaterThan(1);expect(names).toEqual([...names].sort((a,b)=>a.trim().localeCompare(b.trim(),'en',{sensitivity:'base'})));
- await page.locator('#rt-mod-search').fill('wasteland');
+ await page.locator('#rt-mod-search').fill('universal');
  await expect(page.locator('#rt-mod-list li:not([hidden])')).toHaveCount(1);
  await page.locator('#rt-mod-list input[value=uwe]').check();
  await expect(page).toHaveURL(/mods=uwe/);
