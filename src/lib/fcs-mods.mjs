@@ -43,6 +43,9 @@ export const codeMods = [
   {id: 'body-sliders', name: 'Body Sliders', author: 'Jame', workshop: '3858878124', updated: '2026-12-29', about: 'Body shape sliders and presets in the character editor, from slimmer to much heavier.', page: '/mods/body-sliders'},
   {id: 'execution', name: 'Execution', author: 'Jame', workshop: '3838346946', updated: '2026-12-21', about: 'Execute a knocked-out enemy, or cut off a limb, from a new order in the context menu.', page: '/mods/execution'},
   {id: 'timelight-map', name: 'TimeLight Map', author: 'pizzy', workshop: '3839458940', updated: '2026-12-29', about: 'A live 3D minimap that follows your squad, with hostiles, routes, injuries and towns.', page: '/mods/timelight-map'},
+  {id: 'bathhouse', name: 'Bathhouse', author: 'TheIvoryDisaster', workshop: '3848783775', github: 'Meitou-Modding-Ecosystem/Bathhouse', updated: '2026-12-27', about: 'Build, staff and run a bathhouse and tea parlour that travellers visit, pay for and review.', page: '/mods/bathhouse'},
+  {id: 'husbandry', name: 'Husbandry', author: 'TheIvoryDisaster', workshop: '3855327618', github: 'Meitou-Modding-Ecosystem/Husbandry', updated: '2026-12-30', about: 'Hitch, breed, train and catch animals, with a Beastmaster in Mourn and Beast Capsules.', page: '/mods/husbandry'},
+  {id: 'storage', name: 'Storage', author: 'TheIvoryDisaster', workshop: '3848810521', github: 'Meitou-Modding-Ecosystem/Storage', updated: '2026-12-30', about: 'A storehouse whose flow grid sends haulers between every storage and machine in range, plus production holds.', page: '/mods/storage'},
 ];
 export const modById = id => mods.find(mod => mod.id === id) ?? codeMods.find(mod => mod.id === id);
 /** The mods with viewer data by name, A to Z, for pickers: the list above is in the order they came to the wiki. */
