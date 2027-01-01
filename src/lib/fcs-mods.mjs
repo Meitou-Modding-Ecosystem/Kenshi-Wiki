@@ -41,6 +41,7 @@ export const codeMods = [
   {id: 'fiefdom', name: 'Fiefdom', author: 'Jame', workshop: '3843652260', updated: '2026-12-31', page: '/mods/fiefdom'},
   {id: 'body-sliders', name: 'Body Sliders', author: 'Jame', workshop: '3858878124', updated: '2026-12-29', page: '/mods/body-sliders'},
   {id: 'execution', name: 'Execution', author: 'Jame', workshop: '3838346946', updated: '2026-12-21', page: '/mods/execution'},
+  {id: 'timelight-map', name: 'TimeLight Map', author: 'pizzy', workshop: '3839458940', updated: '2026-12-29', about: 'A live 3D minimap that follows your squad, with hostiles, routes, injuries and towns.', page: '/mods/timelight-map'},
 ];
 export const modById = id => mods.find(mod => mod.id === id) ?? codeMods.find(mod => mod.id === id);
 /** The mods with viewer data by name, A to Z, for pickers: the list above is in the order they came to the wiki. */
