@@ -25,7 +25,7 @@ export const mods = [
   {id: 'twr', name: 'The Wasteland Remembers', short: 'TWR', author: 'aaallleeeccc', file: 'LivingWasteland.mod', workshop: '3839368189', updated: '2026-12-31', page: '/mods/the-wasteland-remembers',
     // Its outlaws, rivals, bounty hunters and bar recruits are spawned by its code, not by towns.
     found: 0.15},
-  {id: 'guild-and-quests', meitou: true, name: 'Guild & Quests', short: 'G&Q', author: 'BeatTheCount', file: 'GuildQuests.mod', workshop: '3834435274', updated: '2026-12-28', page: '/mods/guild-quests', under: ['Little Garden.mod', 'Random Furniture.mod', 'beakthing statue.mod', 'Interior Plus.mod', 'Weapon statue.mod', 'Shek Statue.mod', 'Samurai of the Nameless.mod', 'Bounty Hunter Hq.mod'],
+  {id: 'guild-and-quests', meitou: true, name: 'Guild & Quests', short: 'G&Q', author: 'BeatTheCount', file: 'GuildQuests.mod', workshop: '3834435274', updated: '2026-12-28', about: 'Join the Adventurers Guild in 20 towns, with quest boards and trials to climb the guild ranks.', page: '/mods/guild-quests', under: ['Little Garden.mod', 'Random Furniture.mod', 'beakthing statue.mod', 'Interior Plus.mod', 'Weapon statue.mod', 'Shek Statue.mod', 'Samurai of the Nameless.mod', 'Bounty Hunter Hq.mod'],
     // Its examiners, rival camps, robbers, caravans and guild staff are spawned by its code.
     found: 0.2},
 ];
