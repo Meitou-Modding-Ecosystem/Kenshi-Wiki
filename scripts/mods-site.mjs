@@ -2,6 +2,8 @@
 // and viewer are always the wiki's of the same commit, and each keeps its own copy: neither reads the other's files.
 import fs from 'node:fs';
 import {join,dirname} from 'node:path';
+import {languages} from '../src/lib/languages.mjs';
+import {movedToMods} from '../src/lib/sites.mjs';
 import {cleanBuildOutputDir,writeAssets,writeRootConfig,writeWorkerConfig,getWorkerBundleDir,readBuildOutput} from '@cloudflare/build-output-utils';
 
 /** What the mods site serves from the build: its pages, the data viewer with every mod's data, and what any page needs to show. */
@@ -19,7 +21,11 @@ export function trimWiki(assetsDir, sites) {
   const redirects = join(assetsDir, '_redirects');
   // Appended: Cloudflare stops applying the external redirects that follow a splat rule (the historical source redirects).
   const before = fs.readFileSync(redirects, 'utf8').replace(/\n*$/, '\n');
-  fs.writeFileSync(redirects, before + '# The mod pages moved to the mods site (docs/mods-site.md).\n/mod-list ' + sites.mods + '/ 301\n/mods/* ' + sites.mods + '/mods/:splat 301\n');
+  // Wiki pages whose content moved to the mods site go there, in every language.
+  const moved = Object.entries(movedToMods).flatMap(([from, to]) => [from, ...languages.map(({code}) => '/' + code + from)].map(path => [path, to]));
+  for (const [path] of moved) fs.rmSync(join(assetsDir, path.slice(1) + '.html'), {force: true});
+  fs.writeFileSync(redirects, before + '# The mod pages moved to the mods site (docs/mods-site.md).\n/mod-list ' + sites.mods + '/ 301\n'
+    + moved.map(([path, to]) => path + ' ' + sites.mods + to + ' 301\n').join('') + '/mods/* ' + sites.mods + '/mods/:splat 301\n');
 }
 
 /** The pictures only mods use, left as files once the wiki's data has packed its own (scripts/pack-pictures.mjs). */

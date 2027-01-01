@@ -12,6 +12,8 @@ import goals from '../data/ai-goals.json';
 import {changesHtml,goalsHtml} from '../lib/meitou-ai-goals.mjs';
 import {prepareArticle} from '../lib/article.mjs';
 import {modSlotHtml} from '../lib/mod-pages.mjs';
+import {mods,codeMods} from '../lib/fcs-mods.mjs';
+import {canonicalUrl} from '../lib/sites.mjs';
 import {proseUtilities,utilitySource} from '../lib/utility-routes.mjs';
 import {correctionLink} from '../lib/page-source.mjs';
 import '../styles/utilities.css';
@@ -31,6 +33,16 @@ for(const table of $body('table').toArray()){
  const label=el.find('caption').first().text() || el.prevAll('h2,h3,h4,h5,h6').first().text() || entry.data.title;
  el.wrap($body('<div class="table-scroll" role="region" tabindex="0"></div>').attr('aria-label',label+' table'));
 }
+// Search engines read the list of mods as a list, and the Meitou start page as the software it is with its common questions.
+let structuredData;
+if(definition.id==='mod-list')structuredData={'@context':'https://schema.org','@type':'CollectionPage',name:entry.data.seoTitle??entry.data.title,description:entry.data.description,url:canonicalUrl(definition.path),
+ mainEntity:{'@type':'ItemList',itemListElement:[...mods,...codeMods].map((mod,i)=>({'@type':'ListItem',position:i+1,name:mod.name,url:canonicalUrl(mod.page)}))}};
+if(definition.id==='meitou'){
+ const faq=$body('#common-questions').nextUntil('h2').filter('h3').toArray().map(h=>({'@type':'Question',name:$body(h).text().trim(),acceptedAnswer:{'@type':'Answer',text:$body(h).nextUntil('h2,h3').text().replace(/\s+/g,' ').trim()}}));
+ structuredData=[{'@context':'https://schema.org','@type':'SoftwareApplication',name:'MeitouClient',applicationCategory:'GameApplication',operatingSystem:'Windows, Linux, macOS',
+  description:entry.data.description,url:canonicalUrl(definition.path),downloadUrl:'https://github.com/VlcekM/MeitouClient/releases/latest',offers:{'@type':'Offer',price:'0',priceCurrency:'USD'}},
+  ...(faq.length?[{'@context':'https://schema.org','@type':'FAQPage',mainEntity:faq}]:[])];
+}
 const {intro,outline}=prepared;
 const body=$body.root().html();
 outline.push({id:'source-history',label:'Sources and history',children:[]});
@@ -40,7 +52,7 @@ const meitouSection=['meitouclient','fcs','mod'].includes(definition.renderer);
 const meitouLinks=[['/meitou','Start here'],['/meitouclient','Overview'],['/meitouclient/settings','Settings'],['/meitouclient/ai-goals','AI goals'],['/meitouclient/multiplayer','Multiplayer and Clans'],['/meitouclient/translation','Translation'],['/meitouclient/obsolete-mods','Obsolete Workshop mods'],['/modding/meitou','Community mods']];
 const source=utilitySource(definition,entry.filePath,import.meta.env.WIKI_EDIT_BRANCH?.trim() || 'main');
 ---
-<Frame kind="article" publicPath={definition.path} title={entry.data.title} description={entry.data.description} {href} {outline} editableFile={entry.filePath} history={source.history}>
+<Frame kind="article" publicPath={definition.path} title={entry.data.title} pageTitle={entry.data.seoTitle} {structuredData} description={entry.data.description} {href} {outline} editableFile={entry.filePath} history={source.history}>
  <article class="utility-article" data-utility-id={definition.id}>
   <h1 id="firstHeading" tabindex="-1">{entry.data.title}</h1>
   {definition.renderer==='meitouclient' && <nav class="utility-subnav" aria-label="MeitouClient section">{meitouLinks.map(([path,label])=><a href={href(path)} aria-current={definition.path===path?'page':undefined}>{label}</a>)}</nav>}

@@ -23,3 +23,4 @@
 .mod-track .changed {background:#b98330}
 .mod-bar-value {color:var(--quiet);font-variant-numeric:tabular-nums}
 @media(max-width:640px){.mod-banner{grid-template-columns:minmax(0,1fr)}.mod-tag{justify-self:start}.mod-bar{grid-template-columns:minmax(0,1fr);gap:2px}}
+.mod-index .mod-tag {margin-left:4px;padding:0 6px;font-size:12px;line-height:1.5;vertical-align:1px}
