@@ -29,6 +29,7 @@ export const mods = [
   {id: 'guild-and-quests', meitou: true, name: 'Guild & Quests', short: 'G&Q', author: 'BeatTheCount', file: 'GuildQuests.mod', workshop: '3834435274', updated: '2026-12-28', about: 'Join the Adventurers Guild in 20 towns, with quest boards and trials to climb the guild ranks.', page: '/mods/guild-quests', under: ['Little Garden.mod', 'Random Furniture.mod', 'beakthing statue.mod', 'Interior Plus.mod', 'Weapon statue.mod', 'Shek Statue.mod', 'Samurai of the Nameless.mod', 'Bounty Hunter Hq.mod'],
     // Its examiners, rival camps, robbers, caravans and guild staff are spawned by its code.
     found: 0.2},
+  {id: 'landmark-banners', meitou: true, name: 'Landmark Banners', short: 'Landmark Banners', author: 'BeatTheCount', file: 'LandmarkBanners.mod', workshop: '3839659223', updated: '2026-11-29', about: 'Colored banner signs on town buildings, so you can spot a bar, doctor or shop from the street.', page: '/mods/landmark-banners'},
 ];
 // Code mods: a page each, with no viewer data (their few records show nothing; what they do is in code).
 export const codeMods = [
@@ -41,6 +42,7 @@ export const codeMods = [
   {id: 'fiefdom', name: 'Fiefdom', author: 'Jame', workshop: '3843652260', updated: '2026-12-31', about: 'Outposts become self-running towns with residents, jobs, shops, guards and caravans.', page: '/mods/fiefdom'},
   {id: 'body-sliders', name: 'Body Sliders', author: 'Jame', workshop: '3858878124', updated: '2026-12-29', about: 'Body shape sliders and presets in the character editor, from slimmer to much heavier.', page: '/mods/body-sliders'},
   {id: 'execution', name: 'Execution', author: 'Jame', workshop: '3838346946', updated: '2026-12-21', about: 'Execute a knocked-out enemy, or cut off a limb, from a new order in the context menu.', page: '/mods/execution'},
+  {id: 'timelight-map', name: 'TimeLight Map', author: 'pizzy', workshop: '3839458940', updated: '2026-12-29', about: 'A live 3D minimap that follows your squad, with hostiles, routes, injuries and towns.', page: '/mods/timelight-map'},
 ];
 export const modById = id => mods.find(mod => mod.id === id) ?? codeMods.find(mod => mod.id === id);
 /** The mods with viewer data by name, A to Z, for pickers: the list above is in the order they came to the wiki. */
