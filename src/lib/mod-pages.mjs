@@ -14,11 +14,12 @@ import buildingVariety from '../data/mods/building-variety.json' with {type: 'js
 import twr from '../data/mods/twr.json' with {type: 'json'};
 import guildAndQuests from '../data/mods/guild-and-quests.json' with {type: 'json'};
 import landmarkBanners from '../data/mods/landmark-banners.json' with {type: 'json'};
+import husbandry from '../data/mods/husbandry.json' with {type: 'json'};
 import bathhouse from '../data/mods/bathhouse.json' with {type: 'json'};
 import {modById,mods,codeMods,getUrl,getWhere} from './fcs-mods.mjs';
 import {mapHtml} from './world-map.mjs';
 
-const data = {uwe, kaizo, ser, fu, kuo, genesis, 'new-weapons-dissemination-mod': newWeaponsDisseminationMod, cre, 'living-world': livingWorld, 'reactive-world': reactiveWorld, amputations, 'building-variety': buildingVariety, 'landmark-banners': landmarkBanners, 'guild-and-quests': guildAndQuests, twr, 'guild-and-quests': guildAndQuests, 'landmark-banners': landmarkBanners, bathhouse};
+const data = {uwe, kaizo, ser, fu, kuo, genesis, 'new-weapons-dissemination-mod': newWeaponsDisseminationMod, cre, 'living-world': livingWorld, 'reactive-world': reactiveWorld, amputations, 'building-variety': buildingVariety, 'landmark-banners': landmarkBanners, 'guild-and-quests': guildAndQuests, twr, 'guild-and-quests': guildAndQuests, 'landmark-banners': landmarkBanners, husbandry, bathhouse};
 const number = new Intl.NumberFormat('en');
 const escape = text => String(text ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const amount = value => value == null || value === '' ? '' : number.format(value);
