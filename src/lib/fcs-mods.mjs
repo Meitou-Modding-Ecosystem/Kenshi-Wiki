@@ -25,7 +25,7 @@ export const mods = [
   {id: 'twr', name: 'The Wasteland Remembers', short: 'TWR', author: 'aaallleeeccc', file: 'LivingWasteland.mod', workshop: '3839368189', updated: '2026-12-31', page: '/mods/the-wasteland-remembers',
     // Its outlaws, rivals, bounty hunters and bar recruits are spawned by its code, not by towns.
     found: 0.15},
-  {id: 'landmark-banners', meitou: true, name: 'Landmark Banners', short: 'Landmark Banners', author: 'BeatTheCount', file: 'LandmarkBanners.mod', workshop: '3839659223', updated: '2026-11-29', page: '/mods/landmark-banners'},
+  {id: 'landmark-banners', meitou: true, name: 'Landmark Banners', short: 'Landmark Banners', author: 'BeatTheCount', file: 'LandmarkBanners.mod', workshop: '3839659223', updated: '2026-11-29', about: 'Colored banner signs on town buildings, so you can spot a bar, doctor or shop from the street.', page: '/mods/landmark-banners'},
 ];
 // Code mods: a page each, with no viewer data (their few records show nothing; what they do is in code).
 export const codeMods = [
