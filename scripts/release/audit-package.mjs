@@ -6,6 +6,7 @@ import {load} from 'cheerio';
 import {readBuildOutput} from '@cloudflare/build-output-utils';
 import {read,save} from './common.mjs';
 import {isIndexablePath} from '../../src/lib/utility-routes.mjs';
+import {isMovedPath} from '../../src/lib/sites.mjs';
 import {editableSource,recordedSource} from '../../src/lib/page-source.mjs';
 import {buildCatalog,effectiveSnapshot} from '../../src/lib/catalog.mjs';
 import {articleFiles} from '../article-files.mjs';
@@ -33,7 +34,8 @@ export async function auditPackage(manifest){
   const actual=decodeURIComponent(new URL(edit).pathname.split('/edit/main/')[1]);assert.ok(fs.existsSync(actual),actual);edits++;
   const row=articles.get(path);if(row){const evidence=recordedSource(row.sourceFile,row.sourceRevision,row.historyRevision??effectiveSnapshot.revision);assert.equal(edit,editableSource(row.filePath,'main').url);const hrefs=new Set($('a').map((_,a)=>$(a).attr('href')).get());assert.ok(hrefs.has(evidence.markdown),'source '+path);assert.ok(hrefs.has(evidence.history),'history '+path);sourcePairs+=1+checkMergedSources($,path,atlas,'main').length;}
  }
- assert.equal(sourcePairs,manifest.counts.articles);
+ // A page moved to the mods site is built but not published, so it has no source pair in the package.
+ assert.equal(sourcePairs,manifest.counts.articles-[...articles.keys()].filter(isMovedPath).length);
  const record={sourceSha:manifest.sourceSha,target:manifest.target,worker:manifest.worker,html,indexable,editTargets:edits,pinnedArticleSourcePairs:sourcePairs,globalNoindex};
  save('reports/release/package-audit.json',record);return record;
 }
