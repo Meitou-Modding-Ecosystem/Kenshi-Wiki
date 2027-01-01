@@ -1,12 +1,15 @@
 ---
 pageId: meitou
 title: Play Kenshi with Meitou
-description: Get started with MeitouClient, check which RE_Kenshi mods have been ported or built in, and find multiplayer and modding guides.
+seoTitle: "Play Kenshi with MeitouClient: Multiplayer, Mac, Linux and Mods"
+description: "MeitouClient is a free, open-source engine for the Kenshi you own: faster loading, modern graphics, fixes, co-op, Mac and Linux. It keeps your saves and mods."
 ---
 
 <p class="hatnote">For the weapon grade, see <a href="/meitou-weapons">Meitou</a>.</p>
 
 [MeitouClient](/meitouclient) is a free, open-source engine that runs the Kenshi you already own on Windows, Linux and macOS. It brings faster loading, modern graphics, built-in fixes and experimental multiplayer, and it works with your existing saves and most ordinary mods.
+
+Coming back to Kenshi? Pick up where you left off: MeitouClient keeps your saves, runs new [community mods](/mod-list), and lets you try co-op with friends.
 
 <nav class="meitou-actions" aria-label="Start with Meitou"><a href="https://github.com/VlcekM/MeitouClient/releases/latest">Download the launcher</a><a href="#ported-mods">Check your mods</a><a href="/meitouclient/multiplayer">Play together</a><a href="https://discord.gg/DVAHH2n9DR">Join the Discord</a></nav>
 
@@ -58,6 +61,6 @@ Yes, though multiplayer is experimental. Share one faction in Co-op, or lead you
 ## Explore Meitou
 
 - **[What MeitouClient changes](/meitouclient):** graphics, performance, fixes and tools.
-- **[Community mods](/modding/meitou):** mods made for Meitou by the community.
-- **[Make a code mod](/modding/meitou#make-a-code-mod):** build your first Meitou mod, or see the [available hooks](/modding/meitou/code-mod-hooks).
+- **[Kenshi mods](/mod-list):** community mods made for Meitou, and Workshop mods with every entry in the data viewer.
+- **[Make a code mod](/mod-list#make-a-meitou-code-mod):** build your first Meitou mod, or see the [available hooks](/modding/meitou/code-mod-hooks).
 - **[Make a saddle pack](/modding/meitou/make-a-saddle-pack):** a small first project.

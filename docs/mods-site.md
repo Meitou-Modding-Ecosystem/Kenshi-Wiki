@@ -14,6 +14,9 @@ mod's data. kenshiwiki.com keeps the base game's viewer and its own `/mods` arti
   mods site. Its viewer opens a mod's entries (`?mod=`) on the mods site.
 - The mods site's worker (`src/worker/mods.mjs`) runs only for addresses it has no file for, and sends them to the wiki: its pages link to
   articles, categories and search by plain paths. Its "Kenshi Wiki" home link is rewritten to the wiki.
+- Wiki pages whose content moved to the mods site are listed in `movedToMods` (`src/lib/sites.mjs`): the community mods page
+  (`/modding/meitou`) is now the mods site's home. A local build keeps the page, which the conversion checks read; the wiki's package drops it
+  and its translations and redirects them there, and the sitemaps leave it out.
 - A mod page's canonical address is on the mods site (`canonicalUrl` in `src/lib/sites.mjs`), and the wiki's sitemap leaves it out; the mods
   site writes its own `sitemap.xml`.
 

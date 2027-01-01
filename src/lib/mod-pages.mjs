@@ -9,10 +9,15 @@ import newWeaponsDisseminationMod from '../data/mods/new-weapons-dissemination-m
 import cre from '../data/mods/cre.json' with {type: 'json'};
 import livingWorld from '../data/mods/living-world.json' with {type: 'json'};
 import reactiveWorld from '../data/mods/reactive-world.json' with {type: 'json'};
+import amputations from '../data/mods/amputations.json' with {type: 'json'};
+import buildingVariety from '../data/mods/building-variety.json' with {type: 'json'};
+import twr from '../data/mods/twr.json' with {type: 'json'};
+import guildAndQuests from '../data/mods/guild-and-quests.json' with {type: 'json'};
+import landmarkBanners from '../data/mods/landmark-banners.json' with {type: 'json'};
 import {modById,mods,codeMods,getUrl,getWhere} from './fcs-mods.mjs';
 import {mapHtml} from './world-map.mjs';
 
-const data = {uwe, kaizo, ser, fu, kuo, genesis, 'new-weapons-dissemination-mod': newWeaponsDisseminationMod, cre, 'living-world': livingWorld, 'reactive-world': reactiveWorld};
+const data = {uwe, kaizo, ser, fu, kuo, genesis, 'new-weapons-dissemination-mod': newWeaponsDisseminationMod, cre, 'living-world': livingWorld, 'reactive-world': reactiveWorld, amputations, 'building-variety': buildingVariety, 'landmark-banners': landmarkBanners, 'guild-and-quests': guildAndQuests, twr, 'guild-and-quests': guildAndQuests, 'landmark-banners': landmarkBanners};
 const number = new Intl.NumberFormat('en');
 const escape = text => String(text ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const amount = value => value == null || value === '' ? '' : number.format(value);
@@ -108,10 +113,12 @@ export function mergedHtml(mine) {
 }
 
 
-/** The mods index (/mods): one row per data mod or per code mod, with its author, its page and, for a data mod, its entries in the viewer. */
+/** The list of mods (the mods site's home): one row per data mod or per code mod, with what it does, its author, its page and, for a data mod,
+ * its entries in the viewer. A data mod made for MeitouClient says so. */
 export function indexHtml(kind, href) {
   const list = kind === 'code' ? codeMods : mods;
-  const rows = list.map(mod => '<tr><th scope="row"><a href="' + escape(href(mod.page)) + '">' + escape(mod.name) + '</a></th><td>' + escape(mod.author) + '</td><td>'
+  const rows = list.map(mod => '<tr><th scope="row"><a href="' + escape(href(mod.page)) + '">' + escape(mod.name) + '</a>'
+    + (kind !== 'code' && mod.meitou ? ' <span class="mod-tag">MeitouClient</span>' : '') + '</th><td>' + escape(mod.about ?? '') + '</td><td>' + escape(mod.author) + '</td><td>'
     + (kind === 'code' ? '' : '<a href="' + escape(href('/fcs-viewer') + '?mod=' + mod.id) + '">Entries</a> · ') + '<a href="' + escape(getUrl(mod)) + '">' + getWhere(mod) + '</a></td></tr>');
-  return '<div class="table-scroll"><table class="mod-table mod-index"><thead><tr><th scope="col">Mod</th><th scope="col">Author</th><th scope="col">Links</th></tr></thead><tbody>' + rows.join('') + '</tbody></table></div>';
+  return '<div class="table-scroll"><table class="mod-table mod-index"><thead><tr><th scope="col">Mod</th><th scope="col">What it does</th><th scope="col">Author</th><th scope="col">Links</th></tr></thead><tbody>' + rows.join('') + '</tbody></table></div>';
 }

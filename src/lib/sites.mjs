@@ -12,6 +12,13 @@ export const modListPath = '/mod-list';
 /** Whether a page belongs to the mods site: the mod pages and their list. The data viewer is on both. */
 export const isModsPath = path => path === modListPath || path.startsWith('/mods/');
 
+/** Wiki pages whose content moved to the mods site, and where it is there. A local build keeps the page, which the conversion checks read; the
+ * wiki's package sends it, and its translations, to the mods site, and the sitemaps leave it out. */
+export const movedToMods = {'/modding/meitou': '/'};
+
+/** Whether an English path moved to the mods site. */
+export const isMovedPath = path => Object.hasOwn(movedToMods, path);
+
 /** A page's own address: a mods site page's on the mods site, any other on the wiki. */
 export const canonicalUrl = path => isModsPath(path) ? modsOrigin + (path === modListPath ? '/' : path) : wikiOrigin + path;
 

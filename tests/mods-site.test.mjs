@@ -28,6 +28,9 @@ test('a published wiki leaves out the mods site\'s files and pictures and sends 
   write(root, '_redirects', '/old /new 301\n');
   write(root, 'mod-list.html');
   write(root, 'mods/kenshi-kaizo.html');
+  write(root, 'modding/meitou.html');
+  write(root, 'ja/modding/meitou.html');
+  write(root, 'modding/meitou/code-mod-hooks.html');
   write(root, 'fcs-viewer/mods/kaizo/index.json', '{}');
   write(root, 'fcs-viewer/data/index.json', '{}');
   write(root, 'fcs-viewer.html', '<img src="/fcs-viewer/pictures/page.webp">');
@@ -43,6 +46,12 @@ test('a published wiki leaves out the mods site\'s files and pictures and sends 
   assert.match(redirects, /^\/mods\/\* https:\/\/mods\.kenshiwiki\.com\/mods\/:splat 301$/m);
   assert.match(redirects, /^\/mod-list https:\/\/mods\.kenshiwiki\.com\/ 301$/m);
   assert.match(redirects, /^\/old \/new 301$/m, 'the wiki\'s own redirects stay');
+  // The community mods page moved to the mods site's home, in every language; the guides under it stay.
+  assert.match(redirects, /^\/modding\/meitou https:\/\/mods\.kenshiwiki\.com\/ 301$/m);
+  assert.match(redirects, /^\/ja\/modding\/meitou https:\/\/mods\.kenshiwiki\.com\/ 301$/m);
+  assert.ok(redirects.indexOf('/modding/meitou ') < redirects.indexOf('/mods/*'), 'before the splat rule');
+  assert.ok(!left.includes('modding/meitou.html') && !left.includes('ja/modding/meitou.html'));
+  assert.ok(left.includes('modding/meitou/code-mod-hooks.html'));
   // A splat rule stops Cloudflare applying the external redirects after it, so the mods site's come last.
   assert.ok(redirects.indexOf('/old /new') < redirects.indexOf('/mods/*'), 'the mods site\'s redirects come after the wiki\'s');
 });

@@ -55,5 +55,5 @@ These Lo-Fi Games images are retained from the prototype’s Steam-art collectio
 
 - [World of Kenshi](/world-of-kenshi)
 - [Kenshi community mods](/mods)
-- [Modding with Meitou](/modding/meitou)
+- [Modding with Meitou](/mod-list)
 - [Pages needing work](/pages-needing-work)
