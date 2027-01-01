@@ -30,6 +30,7 @@ export const mods = [
     // Its examiners, rival camps, robbers, caravans and guild staff are spawned by its code.
     found: 0.2},
   {id: 'landmark-banners', meitou: true, name: 'Landmark Banners', short: 'Landmark Banners', author: 'BeatTheCount', file: 'LandmarkBanners.mod', workshop: '3839659223', updated: '2026-11-29', about: 'Colored banner signs on town buildings, so you can spot a bar, doctor or shop from the street.', page: '/mods/landmark-banners'},
+  {id: 'husbandry', meitou: true, name: 'Husbandry', short: 'Husbandry', author: 'TheIvoryDisaster', file: 'Husbandry.mod', workshop: '3855327618', updated: '2026-12-30', github: 'Meitou-Modding-Ecosystem/Husbandry', about: 'Raise, breed, train and catch animals: hitching posts, six trainable skills, a Beastmaster in Mourn and Beast Capsules.', page: '/mods/husbandry', under: ['AnimalBehaviors.mod']},
 ];
 // Code mods: a page each, with no viewer data (their few records show nothing; what they do is in code).
 export const codeMods = [
