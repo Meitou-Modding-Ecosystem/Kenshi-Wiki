@@ -8,7 +8,7 @@ import {isIndexablePath,contactEndpoints} from '../../src/lib/utility-routes.mjs
 import {targetOf,regressions} from '../gaps/core.mjs';
 import {changedTargets,checkDuplicateIds,checkMergedSources,mergedSourcePage} from './current-core.mjs';
 import {read,save} from '../release/common.mjs';
-import {canonicalUrl,isModsPath} from '../../src/lib/sites.mjs';
+import {canonicalUrl,isModsPath,isMovedPath} from '../../src/lib/sites.mjs';
 
 const plan=read('reports/ci/plan.json'),atlas=buildCatalog(articleFiles(),effectiveSnapshot,assetRedirects('public/_redirects'));
 const redirects=atlas.redirects;
@@ -59,6 +59,6 @@ for(const category of categories){
 assert.deepEqual(read('dist/search-titles.json'),atlas.searchTitles);
 const xml=fs.readFileSync('dist/sitemap-0.xml','utf8');
 const sitemap=[...xml.matchAll(/<loc>https:\/\/kenshiwiki\.com([^<]*)<\/loc>/g)].map(m=>m[1]||'/').sort();
-assert.deepEqual(sitemap,[...atlas.local].filter(path=>isIndexablePath(path)&&!isModsPath(path)).sort(),'Sitemap/registered path agreement');
+assert.deepEqual(sitemap,[...atlas.local].filter(path=>isIndexablePath(path)&&!isModsPath(path)&&!isMovedPath(path)).sort(),'Sitemap/registered path agreement');
 save('reports/ci/current.json',{sourceSha:plan.sourceSha,scope:'Current affected routes and inbound links; not a full frozen-source preservation sign-off',changed:[...changed],affected:[...affected],categories:categories.length,articles:atlas.byId.size,search:atlas.searchTitles.length,inherited,duplicateIds,productionTrafficChanged:false});
 console.log('Checked '+affected.size+' affected routes, '+categories.length+' category indexes and all registered search/sitemap paths.');

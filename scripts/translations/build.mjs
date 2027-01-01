@@ -6,6 +6,7 @@ import assert from 'node:assert/strict';
 import {load} from 'cheerio';
 import {languages,translatedPaths,localPath,pageFile,pageFiles,translationsRoot} from '../../src/lib/languages.mjs';
 import {isIndexablePath} from '../../src/lib/utility-routes.mjs';
+import {isMovedPath} from '../../src/lib/sites.mjs';
 import {editableSource} from '../../src/lib/page-source.mjs';
 import {merges} from '../../src/lib/merged-pages.mjs';
 import {selfLink,unlinkedHeadings} from '../../src/lib/heading-links.mjs';
@@ -105,7 +106,7 @@ function build(){
     }
     // A reader can still find pages that are only in English.
     fs.writeFileSync('dist/'+code+'/search-titles.json',JSON.stringify(home.map(([title,path])=>titles.has(path)?[titles.get(path),localPath(code,path)]:[title,path])));
-    const urls=[...paths].filter(isIndexablePath).sort().map(path=>'<url><loc>https://kenshiwiki.com'+localPath(code,path)+'</loc></url>');
+    const urls=[...paths].filter(path=>isIndexablePath(path)&&!isMovedPath(path)).sort().map(path=>'<url><loc>https://kenshiwiki.com'+localPath(code,path)+'</loc></url>');
     fs.writeFileSync('dist/sitemap-'+code+'.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+urls.join('')+'</urlset>');
     const index=fs.readFileSync('dist/sitemap-index.xml','utf8');
     fs.writeFileSync('dist/sitemap-index.xml',index.replace('<sitemap><loc>https://kenshiwiki.com/sitemap-'+code+'.xml</loc></sitemap>','').replace('</sitemapindex>','<sitemap><loc>https://kenshiwiki.com/sitemap-'+code+'.xml</loc></sitemap></sitemapindex>'));

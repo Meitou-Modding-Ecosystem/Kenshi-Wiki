@@ -23,9 +23,10 @@ const siteData={'@context':'https://schema.org','@type':'WebSite',name:'Kenshi W
 <!doctype html><html lang="en"><head>
   <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
   <link rel="icon" href="/favicon.ico" type="image/x-icon"/>
-  <title>{kind==='home'?title:title+' · Kenshi Wiki'}</title><meta name="description" content={description}/>
+  <title>{Astro.props.pageTitle ?? (kind==='home'?title:title+' · Kenshi Wiki')}</title><meta name="description" content={description}/>
+  {Astro.props.canonical!==false && <><meta property="og:type" content={kind==='home'?'website':'article'}/><meta property="og:site_name" content="Kenshi Wiki"/><meta property="og:title" content={Astro.props.pageTitle ?? title}/><meta property="og:description" content={description}/><meta property="og:url" content={canonicalUrl(path)}/><meta property="og:image" content={new URL('/kenshi-logo.png',canonicalUrl(path)).href}/><meta name="twitter:card" content="summary"/></>}
   {Astro.props.noindex && <meta name="robots" content="noindex,follow"/>}
-  {Astro.props.canonical!==false && <link rel="canonical" href={canonicalUrl(path)}/>}{Astro.props.canonical!==false && alternates.length>0 && [{tag:'en',href:path},...alternates,{tag:'x-default',href:path}].map(l=><link rel="alternate" hreflang={l.tag} href={origin+l.href}/>)}{kind==='home' && <script type="application/ld+json" set:html={JSON.stringify(siteData)}/>}
+  {Astro.props.canonical!==false && <link rel="canonical" href={canonicalUrl(path)}/>}{Astro.props.canonical!==false && alternates.length>0 && [{tag:'en',href:path},...alternates,{tag:'x-default',href:path}].map(l=><link rel="alternate" hreflang={l.tag} href={origin+l.href}/>)}{kind==='home' && <script type="application/ld+json" set:html={JSON.stringify(siteData)}/>}{Astro.props.structuredData && <script type="application/ld+json" set:html={JSON.stringify(Astro.props.structuredData).replaceAll('<','\\u003c')}/>}
   <script is:inline>
     let palette=new URLSearchParams(location.search).get('theme');
     try {palette ||= localStorage.getItem('wiki-theme')} catch {}

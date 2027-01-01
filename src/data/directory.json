@@ -941,7 +941,7 @@
           "links": [
             {
               "label": "Community mods",
-              "href": "/modding/meitou"
+              "href": "/mod-list"
             },
             {
               "label": "Code mod hooks",
