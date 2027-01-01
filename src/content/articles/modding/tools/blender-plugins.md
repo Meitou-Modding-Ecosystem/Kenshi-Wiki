@@ -13,6 +13,21 @@ Kenshi's models, skeletons, animations and collision files need a plugin before 
 
 These notes come from tests in November 2026: each plugin imported and exported 37 base game models, plus the male human with its skeleton and 174 animations, and the results were compared with the game's own files.
 
+## Blendshi: armour, races and tattoos
+
+[Download the newest Blendshi on GitHub](https://github.com/Meitou-Modding-Ecosystem/Blendshi/releases/latest)
+
+Blendshi is a Blender extension for making worn gear, not a general model importer. It builds a scene from your own Kenshi install: the man and the woman with the game's skin and skeletons, and the game's walk, run, idle and sitting animations to check a fit with. You bind armour to the skeleton, and it exports the item's meshes for men and women and its colour and normal textures as the game's files. They work in Kenshi and in [MeitouClient](/meitou).
+
+- **Version and platforms:** 0.17.0 (January 2027), for Blender 4.2 and later, as a zip for Windows, Linux and macOS. Install it with Edit > Preferences > Get Extensions > Install from Disk, without unzipping. It is open source under GPL-3.0-or-later, and it includes no game files.
+- **Armour:** binds pieces worn or rigid, eases them where animations stretch them, keeps them out of the body, and hides the body under them by region. A check plays a clip and lists the frames where a piece sinks into the body or stretches.
+- **Fixing models:** copies a front skirt to the back, raises sleeves, paints metal, splits a T-posed cuirass into a chest and arm parts, and bakes a node-built look or a high poly into one set of textures.
+- **Animations:** imports the clips of any Kenshi .skeleton file. Exporting a clip needs PZA's Kenshi Motion Lab.
+- **Races and limbs:** lines a body of your own up on the man, scaled to his height, and fits it onto the game's male or female skeleton as a race. It also makes prosthetic arms.
+- **Tattoos:** lays a PNG on a mesh, either painted into its texture or exported for Meitoos, a Meitou tattoo mod.
+
+To open or export other models, skeletons or collision files, use one of the three plugins below.
+
 ## Which plugin to use
 
 | Plugin | Version | Blender versions | Tested in |
