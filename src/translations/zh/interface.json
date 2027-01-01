@@ -1,5 +1,12 @@
 {
  "text": {
+   "Tools for Meitou Mod Authors": "Meitou 模组作者工具",
+   "LEAF loose clothing physics": "LEAF 宽松衣物物理",
+   "LEAF: rigging conventions": "LEAF：绑定规范",
+   "LEAF: leaf.json reference": "LEAF：leaf.json 参考",
+   "Research tree": "研究树",
+   "Play Kenshi with MeitouClient: Multiplayer, Mac, Linux and Mods": "用 MeitouClient 玩 Kenshi：多人联机、Mac、Linux 与模组",
+   "MeitouClient is a free, open-source engine for the Kenshi you own: faster loading, modern graphics, fixes, co-op, Mac and Linux. It keeps your saves and mods.": "MeitouClient 是为你已拥有的 Kenshi 打造的免费开源引擎：加载更快、画面更现代、内置修复、合作联机，支持 Mac 和 Linux，并保留你的存档和模组。",
   "Skip to wiki content": "跳到正文",
   "More": "更多",
   "Steam Workshop": "Steam 创意工坊",

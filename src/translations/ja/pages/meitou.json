@@ -45,5 +45,7 @@
  "<1><2>Make a saddle pack</2>:</1> a small first project.": "<1><2>鞍袋を作る</2>：</1>最初の小さなプロジェクト。",
  "Subsections of Common questions": "「よくある質問」の小見出し",
  "Start with Meitou": "Meitou を始める",
- "Ported and built-in RE_Kenshi mods table": "移植済み・組み込み済みの RE_Kenshi MOD の表"
+ "Ported and built-in RE_Kenshi mods table": "移植済み・組み込み済みの RE_Kenshi MOD の表",
+ "Coming back to Kenshi? Pick up where you left off: MeitouClient keeps your saves, runs new <1>community mods</1>, and lets you try co-op with friends.": "Kenshi に戻ってきましたか？続きから遊べます。MeitouClient はセーブをそのまま使え、新しい<1>コミュニティ MOD</1>が動き、友達と協力プレイもできます。",
+ "<1><2>Kenshi mods</2>:</1> community mods made for Meitou, and Workshop mods with every entry in the data viewer.": "<1><2>Kenshi MOD</2>：</1>Meitou 向けのコミュニティ MOD と、すべての項目をデータビューアーで見られるワークショップ MOD。"
 }
