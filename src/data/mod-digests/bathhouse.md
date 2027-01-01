@@ -1,0 +1,5 @@
+Bathhouse by TheIvoryDisaster lets you build, staff and run a bathhouse in your outpost. Groups of guests walk in from nearby towns, check in at a counter, soak in hot tubs, drink tea or lie down for a massage, then pay and leave a review. It is a MeitouClient code mod: its code makes its buildings, items, jobs and research as the game loads, and its data file holds their models.
+
+Those are 35 building models, each with its part and material: five tubs, a steam boiler and water cistern, a check-in counter, lockers and massage beds, a towel loom, soap press, washing machine, tea dryer, pottery kiln and tea bench, racks and shelves for every item, and decorations such as a zen garden, an Okran diorama and a gorillo statue. It also has the materials of its robes and towels.
+
+It adds a production chain of its own: fabrics into towels, hemp into soap, greenfruit into tea, raw stone into teaware, and tea sets brewed at the tea bench while the building is hot. A washing machine cleans used towels and robes with soap. It adds six free research topics, from Bathhouse Basics to Blood Baths. It does not change farming or the base game's crafting.
