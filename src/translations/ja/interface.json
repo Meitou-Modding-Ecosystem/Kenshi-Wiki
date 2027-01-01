@@ -1,5 +1,12 @@
 {
  "text": {
+   "Tools for Meitou Mod Authors": "Meitou MOD 作者向けツール",
+   "LEAF loose clothing physics": "LEAF 衣服の揺れ物理",
+   "LEAF: rigging conventions": "LEAF：リギングの決まり",
+   "LEAF: leaf.json reference": "LEAF：leaf.json リファレンス",
+   "Research tree": "研究ツリー",
+   "Play Kenshi with MeitouClient: Multiplayer, Mac, Linux and Mods": "MeitouClient で Kenshi をプレイ：マルチプレイ、Mac、Linux、MOD",
+   "MeitouClient is a free, open-source engine for the Kenshi you own: faster loading, modern graphics, fixes, co-op, Mac and Linux. It keeps your saves and mods.": "MeitouClient は、お持ちの Kenshi のための無料オープンソースエンジンです。読み込みが速く、グラフィックは現代的で、修正、協力プレイ、Mac と Linux に対応し、セーブと MOD もそのまま使えます。",
   "{#}x": "{#}x",
   "{#}x{#}": "{#}x{#}",
   "{#}x → {#}x": "{#}x → {#}x",

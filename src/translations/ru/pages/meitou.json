@@ -48,5 +48,7 @@
  "<1><2>Make a saddle pack</2>:</1> a small first project.": "<1><2>Создание вьючной сумки</2>:</1> небольшой первый проект.",
  "Subsections of Common questions": "Подразделы: частые вопросы",
  "Start with Meitou": "Начните играть с Meitou",
- "Ported and built-in RE_Kenshi mods table": "Таблица: портированные и встроенные моды RE_Kenshi"
+ "Ported and built-in RE_Kenshi mods table": "Таблица: портированные и встроенные моды RE_Kenshi",
+ "Coming back to Kenshi? Pick up where you left off: MeitouClient keeps your saves, runs new <1>community mods</1>, and lets you try co-op with friends.": "Вернулись в Kenshi? Продолжайте с того места, где остановились: MeitouClient сохраняет ваши сохранения, запускает новые <1>моды сообщества</1> и позволяет играть вместе с друзьями.",
+ "<1><2>Kenshi mods</2>:</1> community mods made for Meitou, and Workshop mods with every entry in the data viewer.": "<1><2>Моды Kenshi</2>:</1> моды сообщества для Meitou и моды из Мастерской, каждая запись которых есть в просмотрщике данных."
 }
