@@ -1,0 +1,5 @@
+Husbandry by TheIvoryDisaster lets you raise, breed, train and catch animals. Hitch beasts at a post where pairs breed, drill them in six new skills at a Training Post, buy stock from a Beastmaster in Mourn, and carry tamed beasts in Beast Capsules. It is a MeitouClient code mod built on Animal Behaviors: its code makes its buildings, items, skills and research as the game loads, and its data file holds their models.
+
+Those are five building models, each with its part and material: the Hitching Post, Training Post, Pet Station, Bone Pile and Capsule Bench. It also has the materials of its Beast, Blue and Gold Beast Capsules.
+
+It adds one crafting station, the Capsule Bench, which makes Beast Capsules from Iron Plates and Leather, and Blue and Gold capsules from Electrical Components with Iron Plates or Steel Bars. Hunting animals bring back Raw Meat, and Fetch animals carry goods from your machines to storage. It adds the Animal Husbandry, Advanced Capture and Pre-Collapse Capture research. It does not change farming or the base game's crafting.
