@@ -110,6 +110,27 @@ On servers with `--boss-loot-claim-seconds` above 0 (default `120` seconds), def
 <figure><img src="/images/meitouclient/clans-market.jpg" alt="MeitouClient Overview Market tab listing a Small Shack for rent alongside building access and property controls" width="960" height="540" loading="lazy"><figcaption>Worldwide Market tab for player shops, buy orders, and house listings.</figcaption></figure>
 </div>
 
+### Outpost founding and upkeep
+
+In Clans mode, upkeep is due **at midnight each in-game day** by default. At least one clan member must be online then. If the whole clan is offline, the game skips that day and never bills it later. Check **Plots → Fee ledger** for your clan's estimate and payment history.
+
+**Founding** costs 25,000 Cats for your first outpost, 100,000 for the second, 250,000 for the third and 500,000 for each additional one. Build mode quotes the one-time fee and the new daily total before you confirm. Only new outposts left after merging count toward the fee.
+
+**Daily upkeep** adds two amounts for each active outpost.
+
+| Outpost tier | Base Cats per day |
+| --- | ---: |
+| 0 | 1,000 |
+| 1 | 2,000 |
+| 2 | 3,000 |
+| 3 | 5,000 |
+
+Add 1,000 Cats for each earlier active outpost in the same clan, in town number order. The first has no surcharge, the second adds 1,000, the third adds 2,000, and so on. The count continues across tiers.
+
+With four tier 0 outposts and one tier 3, the base fees total 9,000 Cats (4 × 1,000 + 5,000). Expansion adds 10,000 (0 + 1,000 + 2,000 + 3,000 + 4,000). **You pay 19,000 Cats per in-game day** before any guard wages.
+
+Retained mercenary guards have separate wages. Hosts can change the [billing rules](#common-optional-server-rules).
+
 ## Chat, proximity voice, map sharing, and Unstuck
 
 Press **Enter** (default `OpenChat` key) to open chat and **Tab** to cycle channels:
@@ -147,6 +168,9 @@ All rules below can be passed as CLI flags or camelCase keys in `meitou.server.j
 
 | Flag / config key | Effect |
 | --- | --- |
+| `--outpost-upkeep <t0,t1,t2,t3>` / `outpostUpkeep` | Sets [outpost base rates](#outpost-founding-and-upkeep) by tier. Use `0` to disable founding fees, tier prices and expansion charges. |
+| `--offline-upkeep` / `offlineUpkeep` | Charges property and outpost upkeep even when the entire clan is offline. Off by default. |
+| `--real-day-billing` / `realDayBilling` | Bills upkeep and rentals once per real UTC day. Off by default. |
 | `--freeze-offline` / `freezeOffline` | Suspends offline factions' characters, construction, production, farms, and power draw. |
 | `--no-offline-raids [on\|off]` / `noOfflineRaids` | Prevents hostile campaigns from targeting offline factions and retreats active raids (default on). |
 | `--no-offline-break-ins [on\|off]` / `noOfflineBreakIns` | Blocks NPCs from bashing doors/gates/walls or picking/cutting locks into offline factions' bases (default on). |
